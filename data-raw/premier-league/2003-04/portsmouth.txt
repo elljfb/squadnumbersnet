@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Portsmouth_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shaka Hislop|GK|Trinidad and Tobago|wiki=Shaka Hislop
+2|Linvoy Primus|DF|England|wiki=Linvoy Primus
+3|Dejan Stefanović|DF|Serbia and Montenegro|wiki=Dejan Stefanović
+4|Boris Živković|DF|Croatia|wiki=Boris Živković
+5|Hayden Foxe|DF|Australia|wiki=Hayden Foxe
+6|Arjan de Zeeuw|DF|Netherlands|wiki=Arjan de Zeeuw
+7|Kevin Harper|MF|Scotland|wiki=Kevin Harper
+8|Tim Sherwood|MF|England|wiki=Tim Sherwood
+9|Svetoslav Todorov|FW|Bulgaria|wiki=Svetoslav Todorov
+10|Teddy Sheringham|FW|England|wiki=Teddy Sheringham
+11|Nigel Quashie|MF|Scotland|wiki=Nigel Quashie
+14|Matthew Taylor|MF|England|wiki=Matthew Taylor (footballer, born 1981)
+15|Amdy Faye|MF|Senegal|wiki=Amdy Faye
+16|Carl Robinson|MF|Wales|wiki=Carl Robinson
+17|Vincent Péricard|FW|France|wiki=Vincent Péricard
+19|Steve Stone|MF|England|wiki=Steve Stone (footballer)
+20|Yakubu|FW|Nigeria|wiki=Yakubu (footballer)
+21|Deon Burton|FW|Jamaica|wiki=Deon Burton
+22|Richard Hughes|MF|Scotland|wiki=Richard Hughes (footballer)
+23|Patrik Berger|MF|Czech Republic|wiki=Patrik Berger
+24|Pavel Srníček|GK|Czech Republic|wiki=Pavel Srníček
+25|Harald Wapenaar|GK|Netherlands|wiki=Harald Wapenaar
+26|Gary O'Neil|MF|England|wiki=Gary O'Neil
+28|Sebastian Schemmel|DF|France|wiki=Sebastian Schemmel
+28|Sébastien Schemmel|DF|France|wiki=Sébastien Schemmel
+30|Alexei Smertin|MF|Russia|wiki=Alexei Smertin
+30|Alexey Smertin|MF|Russia|wiki=Alexey Smertin|club=Chelsea
+31|Jason Roberts|FW|Grenada|wiki=Jason Roberts (footballer)
+31|Richard Duffy|DF|Wales|wiki=Richard Duffy
+32|Lomana Tresor LuaLua|FW|DR Congo|wiki=Lomana Tresor LuaLua|club=Newcastle United
+32|Lomano Tresor LuaLua|FW|DR Congo|wiki=Lomano Tresor LuaLua
+33|John Curtis|DF|England|wiki=John Curtis (footballer, born 1978)
+34|Petri Pasanen|DF|Finland|wiki=Petri Pasanen|club=Ajax Amsterdam
+37|Ivica Mornar|FW|Croatia|wiki=Ivica Mornar
+38|Sebastian Olszar|FW|Poland|wiki=Sebastian Olszar
+39|Eyal Berkovic|MF|Israel|wiki=Eyal Berkovic
+40|Alan Knight|GK|England|wiki=Alan Knight (footballer, born 1961)
+[left]
+18|Lee Bradbury|FW|England|wiki=Lee Bradbury|club=Walsall
+24|Yoshi Kawaguchi|GK|Japan|wiki=Yoshikatsu Kawaguchi|club=FC Nordsjælland
+36|Courtney Pitt|MF|England|wiki=Courtney Pitt|club=Oxford United
+-|Carl Pettefer|MF|England|wiki=Carl Pettefer|club=Southend United
+-|Jamie Vincent|DF|England|wiki=Jamie Vincent|club=Derby County
+-|Lewis Buxton|DF|England|wiki=Lewis Buxton|club=AFC Bournemouth
+-|Neil Barrett|MF|England|wiki=Neil Barrett (footballer)|club=Dundee
+-|Rowan Vine|FW|England|wiki=Rowan Vine|club=Colchester United

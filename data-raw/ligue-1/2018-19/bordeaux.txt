@@ -1,0 +1,51 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_FC_Girondins_de_Bordeaux_season
+# verified: false
+# captain: Benoît Costil
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Benoît Costil|GK|France|wiki=Benoît Costil
+2|Milan Gajić|DF|Serbia|wiki=Milan Gajić (footballer, born 1996)
+3|Sergi Palencia|DF|Spain|wiki=Sergi Palencia|club=Barcelona
+4|Jules Koundé|DF|France|wiki=Jules Koundé
+5|Otávio|MF|Brazil|wiki=Otávio Henrique Santos
+6|Igor Lewczuk|DF|Poland|wiki=Igor Lewczuk
+7|Jimmy Briand|FW|France|wiki=Jimmy Briand
+8|Paul Baysse|DF|France|wiki=Paul Baysse
+8|Yann Karamoh|FW|France|wiki=Yann Karamoh|club=Inter Milan
+9|Andreas Cornelius|FW|Denmark|wiki=Andreas Cornelius|club=Atalanta
+10|Samuel Kalu|MF|Nigeria|wiki=Samuel Kalu
+11|François Kamano|FW|Guinea|wiki=François Kamano
+12|Nicolas de Préville|FW|France|wiki=Nicolas de Préville
+13|Younousse Sankharé|MF|Senegal|wiki=Younousse Sankharé
+14|Vukašin Jovanović|DF|Serbia|wiki=Vukašin Jovanović (footballer, born 1996)
+16|Gaëtan Poussin|GK|France|wiki=Gaëtan Poussin
+17|Aurélien Tchouaméni|MF|France|wiki=Aurélien Tchouaméni
+18|Jaroslav Plašil|MF|Czech Republic|wiki=Jaroslav Plašil
+19|Lukas Lerager|MF|Denmark|wiki=Lukas Lerager
+19|Yacine Adli|MF|France|wiki=Yacine Adli
+20|Youssouf Sabaly|DF|Senegal|wiki=Youssouf Sabaly
+23|Valentín Vada|MF|Argentina|wiki=Valentín Vada
+24|Albert Lottin|MF|France|wiki=Albert Lottin
+24|Gaëtan Laborde|FW|France|wiki=Gaëtan Laborde
+25|Pablo|DF|Brazil|wiki=Pablo Nascimento Castro
+25|Pablo|DF|Brazil|wiki=Pablo (footballer, born June 1991)
+26|Toma Bašić|MF|Croatia|wiki=Toma Bašić
+27|Josh Maja|FW|England|wiki=Josh Maja
+28|Zaydou Youssouf|MF|France|wiki=Zaydou Youssouf
+29|Maxime Poundjé|MF|France|wiki=Maxime Poundjé
+31|Ibrahim Diarra|FW|France
+32|Michaël Nilor|FW|France
+33|Alexandre Lauray|DF|France|wiki=Alexandre Lauray
+33|David Cardoso|DF|MAC|wiki=David Cardoso
+34|Till Cissokho|DF|France|wiki=Till Cissokho
+35|Yassine Benrahou|MF|Morocco|wiki=Yassine Benrahou
+40|Over Mandanda|GK|France
+-|Driss Trichard|FW|France
+[loaned-out]
+-|Aaron Boupendza|FW|Gabon|wiki=Aaron Boupendza|club=Tours
+-|Alexandre Mendy|FW|France|wiki=Alexandre Mendy (footballer, born 1994)|club=Guingamp
+-|Daniel Mancini|MF|Argentina|wiki=Daniel Mancini (footballer)|club=Auxerre
+-|Jérôme Prior|GK|France|wiki=Jérôme Prior|club=Miedź Legnica
+-|Jonathan Cafú|FW|Brazil|wiki=Jonathan Cafú|club=Red Star Belgrade
+-|Paul Bernardoni|GK|France|wiki=Paul Bernardoni|club=Nîmes
+-|Raoul Bellanova|DF|Italy|wiki=Raoul Bellanova|club=Milan

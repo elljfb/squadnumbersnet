@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Birmingham_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Maik Taylor|GK|Northern Ireland|wiki=Maik Taylor
+2|Olivier Tebily|DF|Ivory Coast|wiki=Olivier Tebily
+3|Jamie Clapham|DF|England|wiki=Jamie Clapham
+4|Kenny Cunningham|DF|Republic of Ireland|wiki=Kenny Cunningham
+5|Matthew Upson|DF|England|wiki=Matthew Upson
+6|Muzzy Izzet|MF|Turkey|wiki=Muzzy Izzet
+7|Jesper Grønkjær|MF|Denmark|wiki=Jesper Grønkjær
+7|Robbie Blake|FW|England|wiki=Robbie Blake
+8|Jermaine Pennant|MF|England|wiki=Jermaine Pennant
+8|Robbie Savage|MF|Wales|wiki=Robbie Savage
+9|Mikael Forssell|FW|Finland|wiki=Mikael Forssell
+9|Walter Pandiani|FW|Uruguay|wiki=Walter Pandiani
+10|David Dunn|MF|England|wiki=David Dunn
+11|Stan Lazaridis|MF|Australia|wiki=Stan Lazaridis
+12|Ian Bennett|GK|England|wiki=Ian Bennett (footballer)
+14|Njazi Kuqi|FW|Finland|wiki=Njazi Kuqi
+14|Stern John|FW|Trinidad and Tobago|wiki=Stern John
+15|Martin Taylor|DF|England|wiki=Martin Taylor (footballer, born 1979)
+16|Emile Heskey|FW|England|wiki=Emile Heskey
+18|Nico Vaesen|GK|Belgium|wiki=Nico Vaesen
+19|Clinton Morrison|FW|Republic of Ireland|wiki=Clinton Morrison
+20|Salif Diao|MF|Senegal|wiki=Salif Diao
+21|Julian Gray|MF|England|wiki=Julian Gray
+22|Damien Johnson|MF|Northern Ireland|wiki=Damien Johnson
+24|Darren Carter|MF|England|wiki=Darren Carter
+25|Stephen Clemence|MF|England|wiki=Stephen Clemence
+29|Mario Melchiot|DF|Netherlands|wiki=Mario Melchiot
+32|Darren Anderton|MF|England|wiki=Darren Anderton
+33|Dwight Yorke|FW|Trinidad and Tobago|wiki=Dwight Yorke
+36|Mehdi Nafti|MF|Tunisia|wiki=Mehdi Nafti

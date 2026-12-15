@@ -1,0 +1,30 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2011-2012_du_Toulouse_Football_Club
+# verified: false
+# captain: Daniel Congré
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Rémy Riou|GK|France|wiki=Rémy Riou
+2|Mohamed Fofana|DF|Mali|wiki=Mohamed Fofana (footballer, born March 1985)
+3|Daniel Congré|DF|France|wiki=Daniel Congré
+4|Jean-Daniel Akpa-Akpro|MF|France|wiki=Jean-Daniel Akpa Akpro
+5|Paulo Machado|MF|Portugal|wiki=Paulo Machado
+6|Antoine Devaux|MF|France|wiki=Antoine Devaux
+7|Umut Bulut|FW|Turkey|wiki=Umut Bulut
+8|Étienne Didot|MF|France|wiki=Étienne Didot
+10|Franck Tabanou|MF|France|wiki=Franck Tabanou
+12|Cheikh M'Bengue|DF|Senegal|wiki=Cheikh M'Bengue
+14|Pantxi Sirieix|MF|France|wiki=Pantxi Sirieix
+15|Mickaël Firmin|DF|France
+16|Marc Vidal|GK|France|wiki=Marc Vidal (footballer, born 1991)
+17|Adrien Regattin|MF|France|wiki=Adrien Regattin
+19|Emmanuel Rivière|FW|France|wiki=Emmanuel Rivière
+19|Serge Aurier|DF|France|wiki=Serge Aurier
+22|Moussa Sissoko|MF|France|wiki=Moussa Sissoko
+23|Aymen Abdennour|DF|Tunisia|wiki=Aymen Abdennour
+24|Pavle Ninkov|DF|Serbia|wiki=Pavle Ninkov
+25|Daniel Braaten|FW|Norway|wiki=Daniel Braaten
+26|Wissam Ben Yedder|MF|France|wiki=Wissam Ben Yedder
+29|Étienne Capoue|MF|France|wiki=Étienne Capoue
+30|Yohann Pelé|GK|France|wiki=Yohann Pelé
+40|Ali Ahamada|GK|France|wiki=Ali Ahamada

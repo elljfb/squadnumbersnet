@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Turn-_und_Sportverein_M%C3%BCnchen_von_1860_2002-2003
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Michael Hofmann|GK|Germany
+2|Martin Stranzl|DF|Austria|wiki=Martin Stranzl
+2|Stephan Paßlack|DF|Germany|wiki=Stephan Paßlack
+3|Ned Zelić|DF|Australia|wiki=Ned Zelic
+4|Marco Kurz|DF|Germany|wiki=Marco Kurz
+5|Tomáš Votava|DF|Czech Republic|wiki=Tomáš Votava
+6|Roman Týce|MF|Czech Republic|wiki=Roman Týce
+8|Vidar Riseth|MF|Norway|wiki=Vidar Riseth
+9|Martin Max|FW|Germany|wiki=Martin Max
+10|Thomas Häßler|MF|Germany|wiki=Thomas Häßler
+11|Bernhard Winkler|FW|Germany
+12|Filip Tapalović|MF|Croatia|wiki=Filip Tapalović
+13|Harald Cerny|MF|Austria|wiki=Harald Cerny
+14|Erik Mykland|MF|Norway|wiki=Erik Mykland
+15|Holger Greilich|DF|Germany
+16|Christian Holzer|MF|Germany
+17|Daniel Borimirov|MF|Bulgaria|wiki=Daniel Borimirov
+18|Paul Agostino|FW|Australia|wiki=Paul Agostino
+21|Markus Schroth|FW|Germany|wiki=Markus Schroth
+23|Thomas Riedl|MF|Germany|wiki=Thomas Riedl
+24|Uwe Ehlers|DF|Germany|wiki=Uwe Ehlers
+25|Achim Pfuderer|DF|Germany
+26|Marcus Pürk|MF|Austria
+28|Daniel Bierofka|MF|Germany|wiki=Daniel Bierofka
+29|Simon Jentzsch|GK|Germany|wiki=Simon Jentzsch
+38|Markus Esche|GK|Germany
+39|Axel Keller|GK|Germany
+44|Torben Hoffmann|DF|Germany
+-|Markus Beierle|FW|Germany
+-|Necat Aygün|DF|Turkey

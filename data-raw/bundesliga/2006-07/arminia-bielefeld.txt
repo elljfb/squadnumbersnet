@@ -1,0 +1,34 @@
+# source: https://it.wikipedia.org/wiki/Deutscher_Sportclub_Arminia_Bielefeld_2006-2007
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Mathias Hain|GK|Germany|wiki=Mathias Hain
+2|Markus Schuler|DF|Germany
+3|Márcio Borges|DF|Brazil
+4|Petr Gabriel|DF|Czech Republic|wiki=Petr Gabriel
+5|Rüdiger Kauf|MF|Germany|wiki=Rüdiger Kauf
+6|Markus Bollmann|DF|Germany
+7|Thorben Marx|MF|Germany|wiki=Thorben Marx
+8|Tobias Rau|MF|Germany|wiki=Tobias Rau
+9|Christian Eigler|FW|Germany|wiki=Christian Eigler
+10|Fatmir Vata|MF|Albania|wiki=Fatmir Vata
+11|David Kobylík|MF|Czech Republic|wiki=David Kobylík
+13|Tim Danneberg|MF|Germany
+14|Jonas Kamper|MF|Denmark|wiki=Jonas Kamper
+15|Abdelaziz Ahanfouf|FW|Morocco|wiki=Abdelaziz Ahanfouf
+16|Heiko Westermann|DF|Germany|wiki=Heiko Westermann
+17|Umut Koçin|MF|Turkey
+18|Artur Wichniarek|FW|Poland|wiki=Artur Wichniarek
+19|Bernd Korzynietz|DF|Germany
+20|Jörg Böhme|MF|Germany|wiki=Jörg Böhme
+21|Ioannis Masmanidis|MF|Germany|wiki=Ioannis Masmanidis
+22|Sibusiso Zuma|FW|South Africa|wiki=Sibusiso Zuma
+23|Marc Ziegler|GK|Germany|wiki=Marc Ziegler
+24|Marcel Ndjeng|MF|Cameroon|wiki=Marcel Ndjeng
+25|Kamil Vacek|MF|Czech Republic|wiki=Kamil Vacek
+28|Pascal Formann|GK|Germany
+30|Nils Fischer|DF|Germany
+31|Radim Kučera|DF|Czech Republic|wiki=Radim Kučera
+32|Robert Tesche|MF|Germany|wiki=Robert Tesche
+34|Maik Rodenberg|DF|Germany

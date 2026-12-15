@@ -1,0 +1,39 @@
+{
+  "season": "2009-10",
+  "competition": "ligue-1",
+  "team": "grenoble",
+  "source": "https://fr.wikipedia.org/wiki/Saison_2009-2010_du_Grenoble_Foot_38",
+  "verified": false,
+  "entries": [
+    {
+      "number": 26,
+      "player": "3mszw2",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "wk5aye",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "tmzpqa",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "b66f9w",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "hcb3rr",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "evs3nv",
+      "status": "squad"
+    }
+  ]
+}

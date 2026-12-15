@@ -1,0 +1,51 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Empoli_FC_season
+# verified: false
+# captain: Sebastiano Luperto
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Samuele Perisan|GK|Italy|wiki=Samuele Perisan
+2|Saba Goglichidze|DF|Georgia
+3|Giuseppe Pezzella|DF|Italy|wiki=Giuseppe Pezzella
+4|Sebastian Walukiewicz|DF|Poland|wiki=Sebastian Walukiewicz
+5|Alberto Grassi|MF|Italy|wiki=Alberto Grassi
+7|Stiven Shpendi|FW|Albania|wiki=Stiven Shpendi|club=Cesena
+8|Viktor Kovalenko|MF|Ukraine|wiki=Viktor Kovalenko (footballer)|club=Atalanta
+9|Francesco Caputo|FW|Italy|wiki=Francesco Caputo
+10|M'Baye Niang|FW|Senegal|wiki=M'Baye Niang
+11|Emmanuel Gyasi|FW|Ghana|wiki=Emmanuel Gyasi
+13|Liberato Cacace|DF|New Zealand|wiki=Liberato Cacace
+16|Luca Belardinelli|MF|Italy|wiki=Luca Belardinelli
+17|Alberto Cerri|FW|Italy|wiki=Alberto Cerri|club=Como
+18|Răzvan Marin|MF|Romania|wiki=Răzvan Marin|club=Cagliari
+19|Bartosz Bereszyński|DF|Poland|wiki=Bartosz Bereszyński|club=Sampdoria
+20|Matteo Cancellieri|FW|Italy|wiki=Matteo Cancellieri|club=Lazio
+21|Jacopo Fazzini|MF|Italy|wiki=Jacopo Fazzini
+23|Mattia Destro|FW|Italy|wiki=Mattia Destro
+24|Tyronne Ebuehi|DF|Nigeria|wiki=Tyronne Ebuehi
+25|Elia Caprile|GK|Italy|wiki=Elia Caprile|club=Napoli
+27|Szymon Żurkowski|MF|Poland|wiki=Szymon Żurkowski|club=Spezia
+28|Nicolò Cambiaghi|FW|Italy|wiki=Nicolò Cambiaghi|club=Atalanta
+29|Youssef Maleh|MF|Morocco|wiki=Youssef Maleh|club=Lecce
+30|Simone Bastoni|MF|Italy|wiki=Simone Bastoni|club=Spezia
+33|Sebastiano Luperto|DF|Italy|wiki=Sebastiano Luperto
+34|Ardian Ismajli|DF|Albania|wiki=Ardian Ismajli
+99|Etrit Berisha|GK|Albania|wiki=Etrit Berisha
+[loaned-out]
+-|Alessio Rossi|MF|Italy|club=Foggia
+-|Davide Merola|FW|Italy|wiki=Davide Merola|club=Pescara
+-|Duccio Degli Innocenti|MF|Italy|wiki=Duccio Degli Innocenti|club=Lecco
+-|Emmanuel Ekong|FW|Sweden|wiki=Emmanuel Ekong|club=Istra 1961
+-|Francesco Donati|DF|Italy|wiki=Francesco Donati|club=Arezzo
+-|Gabriele Guarino|DF|Italy|club=Modena
+-|Giacomo Siniega|DF|Italy|club=Torres
+-|Iwo Kaczmarski|MF|Poland|wiki=Iwo Kaczmarski|club=Miedź Legnica
+-|Jordan Boli|DF|France|club=Carrarese
+-|Liam Henderson|MF|Scotland|wiki=Liam Henderson|club=Palermo
+-|Lorenzo Ignacchiti|MF|Italy|club=Pontedera
+-|Lovro Štubljar|GK|Slovenia|club=Domzale
+-|Luca Marianucci|DF|Italy|wiki=Luca Marianucci|club=Pro Sesto
+-|Niccolò Chiorra|GK|Italy|club=Lucchese
+-|Nicolas Haas|MF|Switzerland|wiki=Nicolas Haas|club=Luzern
+-|Nicolò Evangelisti|DF|Italy|club=Pineto Calcio
+-|Petar Stojanović|DF|Slovenia|wiki=Petar Stojanović (footballer)|club=Sampdoria
+-|Samuele Angori|DF|Italy|wiki=Samuele Angori|club=Pontedera

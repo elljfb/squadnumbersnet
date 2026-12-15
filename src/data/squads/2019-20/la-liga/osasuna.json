@@ -1,0 +1,203 @@
+{
+  "season": "2019-20",
+  "competition": "la-liga",
+  "team": "osasuna",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_CA_Osasuna_season",
+  "verified": false,
+  "captain": "tk3y44",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9n93gw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ahcdem",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "5986yq",
+      "status": "squad",
+      "otherClub": "Real Sociedad",
+      "otherTeam": "real-sociedad"
+    },
+    {
+      "number": 4,
+      "player": "tq49yh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2prby7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tk3y44",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qc3dcn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "g47d56",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2ysk6v",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "d2wynd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "kbxtz4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "3ben67",
+      "status": "squad",
+      "otherClub": "Getafe",
+      "otherTeam": "getafe"
+    },
+    {
+      "number": 12,
+      "player": "j6zy65",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "e9nq65",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gfd877",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "w5ahnv",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 16,
+      "player": "bb3nxn",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wbz7db",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5ce8da",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "4dyyh7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5tt5cx",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vpgv8v",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "6smjvb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "y4grzw",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "xc2ah5",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "y5tygy",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "9zv5sf",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "3bx8zw",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "fpfxcd",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 33,
+      "player": "7599kq",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "ssfhkz",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "5ra2jw",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "pt73dh",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ggdkkm",
+      "status": "squad",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": null,
+      "player": "m93n4r",
+      "status": "loaned-out",
+      "otherClub": "Numancia",
+      "otherTeam": "numancia"
+    },
+    {
+      "number": null,
+      "player": "qsvrqj",
+      "status": "loaned-out",
+      "otherClub": "Lugo"
+    }
+  ]
+}

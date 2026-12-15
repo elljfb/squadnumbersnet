@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Juventus_FC_season
+# verified: false
+# captain: Gianluca Vialli
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Angelo Peruzzi|GK|Italy|wiki=Angelo Peruzzi
+2|Ciro Ferrara|DF|Italy|wiki=Ciro Ferrara
+3|Moreno Torricelli|DF|Italy|wiki=Moreno Torricelli
+4|Massimo Carrera|DF|Italy|wiki=Massimo Carrera
+5|Sergio Porrini|DF|Italy|wiki=Sergio Porrini
+6|Paulo Sousa|MF|Portugal|wiki=Paulo Sousa
+7|Angelo Di Livio|MF|Italy|wiki=Angelo Di Livio
+8|Antonio Conte|MF|Italy|wiki=Antonio Conte
+9|Gianluca Vialli|FW|Italy|wiki=Gianluca Vialli
+10|Alessandro Del Piero|FW|Italy|wiki=Alessandro Del Piero
+11|Fabrizio Ravanelli|FW|Italy|wiki=Fabrizio Ravanelli
+12|Michelangelo Rampulla|GK|Italy|wiki=Michelangelo Rampulla
+13|Giancarlo Marocchi|MF|Italy|wiki=Giancarlo Marocchi
+14|Didier Deschamps|MF|France|wiki=Didier Deschamps
+15|Alessio Tacchinardi|MF|Italy|wiki=Alessio Tacchinardi
+16|Luca Fusi|DF|Italy|wiki=Luca Fusi
+17|Tommaso Rocchi|FW|Italy|wiki=Tommaso Rocchi
+18|Vladimir Jugović|MF|FR Yugoslavia|wiki=Vladimir Jugović
+19|Attilio Lombardo|MF|Italy|wiki=Attilio Lombardo
+20|Pietro Vierchowod|DF|Italy|wiki=Pietro Vierchowod
+21|Michele Padovano|FW|Italy|wiki=Michele Padovano
+22|Gianluca Pessotto|DF|Italy|wiki=Gianluca Pessotto
+23|Juan Pablo Sorín|MF|Argentina|wiki=Juan Pablo Sorín
+24|Simone Loria|DF|Italy|wiki=Simone Loria
+24|Visentin|GK|Italy
+27|Baccin|DF|Italy

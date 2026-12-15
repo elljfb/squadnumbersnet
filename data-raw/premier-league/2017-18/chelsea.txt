@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Chelsea_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Willy Caballero|GK|Argentina|wiki=Willy Caballero
+2|Antonio Rüdiger|DF|Germany|wiki=Antonio Rüdiger
+3|Marcos Alonso|DF|Spain|wiki=Marcos Alonso Mendoza
+4|Cesc Fàbregas|MF|Spain|wiki=Cesc Fàbregas
+6|Danny Drinkwater|MF|England|wiki=Danny Drinkwater
+7|N'Golo Kanté|MF|France|wiki=N'Golo Kanté
+8|Ross Barkley|MF|England|wiki=Ross Barkley
+9|Álvaro Morata|FW|Spain|wiki=Álvaro Morata
+10|Eden Hazard|MF|Belgium|wiki=Eden Hazard
+11|Pedro|MF|Spain|wiki=Pedro (footballer, born July 1987)
+13|Thibaut Courtois|GK|Belgium|wiki=Thibaut Courtois
+14|Tiémoué Bakayoko|MF|France|wiki=Tiémoué Bakayoko
+15|Victor Moses|MF|Nigeria|wiki=Victor Moses
+16|Kenedy|MF|Brazil|wiki=Kenedy (footballer)
+17|Charly Musonda|MF|Belgium|wiki=Charly Musonda (footballer, born 1996)
+18|Olivier Giroud|FW|France|wiki=Olivier Giroud
+21|Davide Zappacosta|DF|Italy|wiki=Davide Zappacosta
+22|Willian|MF|Brazil|wiki=Willian (footballer, born 1988)
+23|Michy Batshuayi|FW|Belgium|wiki=Michy Batshuayi
+24|Gary Cahill|DF|England|wiki=Gary Cahill
+27|Andreas Christensen|DF|Denmark|wiki=Andreas Christensen
+28|César Azpilicueta|DF|Spain|wiki=César Azpilicueta
+30|David Luiz|DF|Brazil|wiki=David Luiz
+33|Emerson|DF|Italy|wiki=Emerson Palmieri
+35|Jake Clarke-Salter|DF|England|wiki=Jake Clarke-Salter
+36|Kyle Scott|MF|United States|wiki=Kyle Scott
+37|Eduardo|GK|Portugal|wiki=Eduardo Carvalho
+38|Jérémie Boga|MF|Ivory Coast|wiki=Jérémie Boga
+44|Ethan Ampadu|MF|Wales|wiki=Ethan Ampadu
+50|Trevoh Chalobah|DF|England|wiki=Trevoh Chalobah
+66|Dujon Sterling|DF|England|wiki=Dujon Sterling
+70|Callum Hudson-Odoi|MF|England|wiki=Callum Hudson-Odoi

@@ -1,0 +1,214 @@
+{
+  "season": "2022-23",
+  "competition": "bundesliga",
+  "team": "rb-leipzig",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_RB_Leipzig_season",
+  "verified": false,
+  "captain": "e7p33d",
+  "entries": [
+    {
+      "number": 1,
+      "player": "e7p33d",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "z29kmg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pkvgag",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "87mxxt",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5jkfh6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "9jv43r",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "eez86d",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "kwhay2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "bzq5pw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "eyrzs9",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "b8jppm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pcesy9",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bnbxz6",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8e88rw",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "4x243y",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ab6vhh",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6rz2jq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "528zra",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "9hchyn",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "qk9bjf",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9na7ps",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "3z7vhe",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "fdvhyy",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "85qcjv",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "stwpny",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "x4rb38",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "arayqt",
+      "status": "squad",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 37,
+      "player": "dps49f",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "8hypeb",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "7q9dhb",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "8jrkrv",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "dmb93z",
+      "status": "left",
+      "otherClub": "Dynamo Dresden"
+    },
+    {
+      "number": null,
+      "player": "5vd8rk",
+      "status": "left",
+      "otherClub": "Sligo Rovers"
+    },
+    {
+      "number": null,
+      "player": "pmwn4f",
+      "status": "left",
+      "otherClub": "Arminia Bielefeld",
+      "otherTeam": "arminia-bielefeld"
+    },
+    {
+      "number": null,
+      "player": "8b9hw5",
+      "status": "left",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": null,
+      "player": "2hmq9s",
+      "status": "left",
+      "otherClub": "Eintracht Braunschweig",
+      "otherTeam": "eintracht-braunschweig"
+    },
+    {
+      "number": null,
+      "player": "ea3s64",
+      "status": "left",
+      "otherClub": "Holstein Kiel",
+      "otherTeam": "holstein-kiel"
+    },
+    {
+      "number": null,
+      "player": "3ateb2",
+      "status": "left",
+      "otherClub": "Schalke 04",
+      "otherTeam": "schalke-04"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Bolton_Wanderers_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kevin Poole|GK|England|wiki=Kevin Poole
+2|Anthony Barness|DF|England|wiki=Anthony Barness
+3|Simon Charlton|DF|England|wiki=Simon Charlton
+4|Kevin Nolan|MF|England|wiki=Kevin Nolan
+5|Bruno Ngotty|DF|France|wiki=Bruno Ngotty
+6|Youri Djorkaeff|MF|France|wiki=Youri Djorkaeff
+7|Stelios Giannakopoulos|MF|Greece|wiki=Stelios Giannakopoulos
+8|Per Frandsen|MF|Denmark|wiki=Per Frandsen
+9|Henrik Pedersen|FW|Denmark|wiki=Henrik Pedersen (footballer)
+10|Jay-Jay Okocha|MF|Nigeria|wiki=Jay-Jay Okocha
+11|Ricardo Gardner|MF|Jamaica|wiki=Ricardo Gardner
+13|Mário Jardel|FW|Brazil|wiki=Mário Jardel
+14|Kevin Davies|FW|England|wiki=Kevin Davies
+15|Ibrahim Ba|MF|France|wiki=Ibrahim Ba
+16|Iván Campo|DF|Spain|wiki=Iván Campo
+17|Florent Laville|DF|France|wiki=Florent Laville
+18|Nicky Hunt|DF|England|wiki=Nicky Hunt
+20|Jeff Smith|MF|England|wiki=Jeff Smith (footballer, born 1980)
+22|Jussi Jääskeläinen|GK|Finland|wiki=Jussi Jääskeläinen
+23|Danny Livesey|DF|England|wiki=Danny Livesey
+25|Javi Moreno|FW|Spain|wiki=Javi Moreno (footballer, born 1974)|club=Atlético Madrid
+26|Emerson Thome|DF|Brazil|wiki=Emerson Thome
+31|Charlie Comyn-Platt|DF|England|wiki=Charlie Comyn-Platt
+32|Ricardo Vaz Tê|FW|Portugal|wiki=Ricardo Vaz Tê
+36|Ricky Shakes|FW|England|wiki=Ricky Shakes
+42|Steve Howey|DF|England|wiki=Steve Howey (footballer)
+[left]
+12|Jonathan Walters|FW|Republic of Ireland|wiki=Jonathan Walters|club=Hull City
+19|Delroy Facey|FW|England|wiki=Delroy Facey|club=West Bromwich Albion
+19|Jon Otsemobor|DF|England|wiki=Jon Otsemobor|club=Liverpool
+21|Gareth Farrelly|MF|Republic of Ireland|wiki=Gareth Farrelly|club=Wigan Athletic
+24|Jermaine Johnson|MF|Jamaica|wiki=Jermaine Johnson (soccer)|club=Oldham Athletic
+25|Glen Little|MF|England|wiki=Glen Little|club=Burnley
+28|Cleveland Taylor|MF|Jamaica|wiki=Cleveland Taylor|club=Scunthorpe United

@@ -1,0 +1,40 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Venezia_2001-2002
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Pierluigi Brivio|GK|Italy|wiki=Pierluigi Brivio
+2|Patrizio Balleello|DF|Italy
+3|Stefano Bettarini|DF|Italy|wiki=Stefano Bettarini
+4|Tomislav Rukavina|MF|Croatia|wiki=Tomislav Rukavina
+5|Pablo García|MF|Uruguay|wiki=Pablo García (footballer, born 1977)
+6|Mario Cvitanović|DF|Croatia|wiki=Mario Cvitanović
+7|Valentino Lai|MF|Sweden|wiki=Valentino Lai
+8|Antonio Marasco|MF|Italy|wiki=Antonio Marasco
+9|Filippo Maniero|FW|Italy|wiki=Filippo Maniero
+10|Arturo Di Napoli|FW|Italy|wiki=Arturo Di Napoli
+11|Fabian Natale Valtolina|MF|Italy|wiki=Fabian Valtolina
+13|Ighli Vannucchi|MF|Italy|wiki=Ighli Vannucchi
+14|Frank Oliver Ongfiang|MF|Cameroon|wiki=Franck Ongfiang
+15|Kewullay Conteh|DF|Sierra Leone|wiki=Kewullay Conteh
+16|Ivone De Franceschi|MF|Italy|wiki=Ivone De Franceschi
+18|Fábio Bilica|DF|Brazil|wiki=Fábio Bilica
+19|Generoso Rossi|GK|Italy|wiki=Generoso Rossi
+20|Mario Alberto Santana|MF|Argentina|wiki=Mario Santana
+21|Igor Budan|FW|Croatia|wiki=Igor Budan
+23|Simone Pavan|DF|Italy|wiki=Simone Pavan
+25|Matías Donnet|MF|Argentina|wiki=Matías Donnet
+26|Daniel Andersson|MF|Sweden|wiki=Daniel Andersson (footballer, born 1977)
+28|Federico Magallanes|FW|Uruguay|wiki=Federico Magallanes
+29|Francesco Bison|GK|Italy
+30|Mauro Bressan|MF|Italy|wiki=Mauro Bressan
+31|William Viali|DF|Italy|wiki=William Viali
+[left]
+7|Mariano Sotgia|MF|Italy
+14|Stefano Morrone|MF|Italy|wiki=Stefano Morrone
+20|Fabio Bazzani|FW|Italy|wiki=Fabio Bazzani
+22|Jimmy Algerino|DF|France|wiki=Jimmy Algerino
+24|Joachim Björklund|DF|Sweden|wiki=Joachim Björklund
+-|Alessio Bandieri|GK|Italy|wiki=Alessio Bandieri
+-|Paulo da Silva Barrios|DF|Paraguay|wiki=Paulo da Silva
+-|Rubén Maldonado|DF|Paraguay|wiki=Rubén Maldonado

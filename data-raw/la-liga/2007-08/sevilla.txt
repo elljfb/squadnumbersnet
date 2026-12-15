@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Sevilla_FC_season
+# verified: false
+# captain: Javi Navarro
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Andrés Palop|GK|Spain|wiki=Andrés Palop
+2|Javi Navarro|DF|Spain|wiki=Javi Navarro (footballer, born 1974)
+3|Ivica Dragutinovic|DF|Serbia|wiki=Ivica Dragutinovic
+4|Dani Alves|DF|Brazil|wiki=Dani Alves
+5|Duda|MF|Portugal|wiki=Duda (Portuguese footballer)
+6|Adriano|DF|Brazil|wiki=Adriano Correia Claro
+7|Jesús Navas|MF|Spain|wiki=Jesús Navas
+8|Christian Poulsen|MF|Denmark|wiki=Christian Poulsen
+10|Luís Fabiano|FW|Brazil|wiki=Luís Fabiano
+11|Renato|MF|Brazil|wiki=Renato Dirnei Florêncio
+12|Frédéric Kanouté|FW|Mali|wiki=Frédéric Kanouté
+13|Morgan de Sanctis|GK|Italy|wiki=Morgan de Sanctis
+14|Julien Escudé|DF|France|wiki=Julien Escudé
+15|Aquivaldo Mosquera|DF|Colombia|wiki=Aquivaldo Mosquera
+17|Diego Capel|MF|Spain|wiki=Diego Capel
+18|David Prieto|DF|Spain|wiki=David Prieto Galvez
+19|Javier Chevantón|FW|Uruguay|wiki=Javier Chevantón
+20|Tom De Mul|MF|Belgium|wiki=Tom De Mul
+21|Seydou Keita|MF|Mali|wiki=Seydou Keita (footballer)
+22|Arouna Koné|FW|Ivory Coast|wiki=Arouna Koné
+23|Khalid Boulahrouz|DF|Netherlands|wiki=Khalid Boulahrouz|club=Chelsea
+25|Enzo Maresca|MF|Italy|wiki=Enzo Maresca
+26|José Angel Crespo|DF|Spain|wiki=José Angel Crespo
+27|Alejandro Alfaro|MF|Spain|wiki=Alejandro Alfaro
+28|Federico Fazio|DF|Argentina|wiki=Federico Fazio
+29|Pablo Vargas|GK|Spain|wiki=Pablo Vargas
+31|Lolo|DF|Spain|wiki=Manuel Ortiz Toribio
+32|Casado|DF|Spain|wiki=José Manuel Casado
+33|Antonio Vera|MF|Spain|wiki=Antonio Vera
+34|Manuel Redondo|DF|Spain|wiki=Manuel Redondo
+35|Juanjo|FW|Spain|wiki=Juan José Expósito Ruiz

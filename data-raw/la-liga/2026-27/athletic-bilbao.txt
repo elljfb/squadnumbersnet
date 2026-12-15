@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/Athletic_Bilbao
+# verified: false
+# captain: Iñaki Williams
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Unai Simón|GK|Spain|wiki=Unai Simón
+3|Dani Vivian|DF|Spain|wiki=Daniel Vivian
+4|Aitor Paredes|DF|Spain|wiki=Aitor Paredes
+5|Yeray Álvarez|DF|Spain|wiki=Yeray Álvarez
+6|Beñat Prados|MF|Spain|wiki=Beñat Prados
+7|Álex Berenguer|FW|Spain|wiki=Álex Berenguer
+8|Oihan Sancet|MF|Spain|wiki=Oihan Sancet
+9|Iñaki Williams|FW|Ghana|wiki=Iñaki Williams
+10|Nico Williams|FW|Spain|wiki=Nico Williams
+11|Gorka Guruzeta|FW|Spain|wiki=Gorka Guruzeta
+12|Jesús Areso|DF|Spain|wiki=Jesús Areso
+13|Álex Padilla|GK|Mexico|wiki=Alex Padilla (footballer)
+14|Aymeric Laporte|DF|Spain|wiki=Aymeric Laporte
+15|Hugo Rincón|DF|Spain|wiki=Hugo Rincón
+16|Iñigo Ruiz de Galarreta|MF|Spain|wiki=Iñigo Ruiz de Galarreta
+17|Yuri Berchiche|DF|Spain|wiki=Yuri Berchiche
+18|Mikel Jauregizar|MF|Spain|wiki=Mikel Jauregizar
+20|Alejandro Rego|MF|Spain|wiki=Alejandro Rego
+21|Maroan Sannadi|FW|Morocco|wiki=Maroan Sannadi
+22|Nico Serrano|FW|Spain|wiki=Nico Serrano
+23|Robert Navarro|FW|Spain|wiki=Robert Navarro (footballer)
+24|Beñat Gerenabarrena|MF|Spain|wiki=Beñat Gerenabarrena
+25|Álvaro Djaló|FW|Guinea-Bissau|wiki=Álvaro Djaló
+28|Peio Canales|MF|Spain|wiki=Peio Canales
+31|Johaneko Louis-Jean|DF|France|wiki=Johaneko Louis-Jean
+33|Christian Imga|FW|Spain|wiki=Christian Imga
+34|Txus Vizcay|FW|Spain|wiki=Txus Vizcay
+35|Aritz Conde|FW|Spain|wiki=Aritz Conde
+44|Selton Sánchez|MF|Spain|wiki=Selton Sánchez
+-|Unai Egiluz|DF|Spain|wiki=Unai Egiluz
+[loaned-out]
+-|Adama Boiro|DF|Spain|wiki=Adama Boiro|club=West Ham United
+-|Aingeru Olabarrieta|FW|Spain|wiki=Aingeru Olabarrieta|club=Eldense
+-|Andoni Gorosabel|DF|Spain|wiki=Andoni Gorosabel|club=Espanyol
+-|Eder García|MF|Spain|wiki=Eder García|club=Córdoba
+-|Elijah Gift|FW|Spain|wiki=Elijah Gift|club=Eibar
+-|Ibai Sanz|FW|Spain|wiki=Ibai Sanz Bancalero|club=Córdoba

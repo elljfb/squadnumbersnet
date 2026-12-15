@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Arsenal_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Manuel Almunia|GK|Spain|wiki=Manuel Almunia
+2|Abou Diaby|MF|France|wiki=Abou Diaby
+3|Bacary Sagna|DF|France|wiki=Bacary Sagna
+4|Cesc Fàbregas|MF|Spain|wiki=Cesc Fàbregas
+5|Thomas Vermaelen|DF|Belgium|wiki=Thomas Vermaelen
+6|Laurent Koscielny|DF|France|wiki=Laurent Koscielny
+7|Tomáš Rosický|MF|Czech Republic|wiki=Tomáš Rosický
+8|Samir Nasri|MF|France|wiki=Samir Nasri
+10|Robin van Persie|FW|Netherlands|wiki=Robin van Persie
+11|Carlos Vela|FW|Mexico|wiki=Carlos Vela
+13|Jens Lehmann|GK|Germany|wiki=Jens Lehmann
+14|Theo Walcott|MF|England|wiki=Theo Walcott
+15|Denílson|MF|Brazil|wiki=Denílson Pereira Neves
+16|Aaron Ramsey|MF|Wales|wiki=Aaron Ramsey
+17|Alex Song|MF|Cameroon|wiki=Alex Song
+18|Sébastien Squillaci|DF|France|wiki=Sébastien Squillaci
+19|Jack Wilshere|MF|England|wiki=Jack Wilshere
+20|Johan Djourou|DF|Switzerland|wiki=Johan Djourou
+21|Łukasz Fabiański|GK|Poland|wiki=Łukasz Fabiański
+22|Gaël Clichy|DF|France|wiki=Gaël Clichy
+23|Andrey Arshavin|MF|Russia|wiki=Andrey Arshavin
+24|Vito Mannone|GK|Italy|wiki=Vito Mannone
+27|Emmanuel Eboué|MF|Ivory Coast|wiki=Emmanuel Eboué
+28|Kieran Gibbs|DF|England|wiki=Kieran Gibbs
+29|Marouane Chamakh|FW|Morocco|wiki=Marouane Chamakh
+30|Armand Traoré|DF|France|wiki=Armand Traoré
+35|Emmanuel Frimpong|MF|England|wiki=Emmanuel Frimpong
+40|Craig Eastmond|DF|England|wiki=Craig Eastmond
+41|Jay Emmanuel-Thomas|MF|England|wiki=Jay Emmanuel-Thomas
+44|Conor Henderson|MF|Republic of Ireland|wiki=Conor Henderson
+46|Henri Lansbury|MF|England|wiki=Henri Lansbury
+48|Ignasi Miquel|DF|Spain|wiki=Ignasi Miquel
+52|Nicklas Bendtner|FW|Denmark|wiki=Nicklas Bendtner
+53|Wojciech Szczęsny|GK|Poland|wiki=Wojciech Szczęsny

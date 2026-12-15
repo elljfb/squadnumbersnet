@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_Everton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Thomas Myhre|GK|Norway|wiki=Thomas Myhre
+2|Alec Cleland|DF|Scotland|wiki=Alec Cleland
+3|Michael Ball|DF|England|wiki=Michael Ball (footballer)
+4|Olivier Dacourt|MF|France|wiki=Olivier Dacourt
+5|Dave Watson|DF|England|wiki=Dave Watson
+6|David Unsworth|DF|England|wiki=David Unsworth
+7|John Collins|MF|Scotland|wiki=John Collins (footballer, born 1968)
+9|Kevin Campbell|FW|England|wiki=Kevin Campbell (footballer)|club=Trabzonspor
+10|Don Hutchison|MF|Scotland|wiki=Don Hutchison
+11|Scot Gemmill|MF|Scotland|wiki=Scot Gemmill
+12|Craig Short|DF|England|wiki=Craig Short
+13|Paul Gerrard|GK|England|wiki=Paul Gerrard
+14|Tony Grant|MF|England|wiki=Tony Grant (English footballer)
+15|Marco Materazzi|DF|Italy|wiki=Marco Materazzi
+16|Michael Branch|FW|England|wiki=Michael Branch (footballer)
+17|Gareth Farrelly|MF|Republic of Ireland|wiki=Gareth Farrelly
+18|David Weir|DF|Scotland|wiki=David Weir (Scottish footballer)
+19|John Oster|MF|Wales|wiki=John Oster
+21|Mitch Ward|MF|England|wiki=Mitch Ward
+22|Peter Degn|MF|Denmark|wiki=Peter Degn
+24|Matt McKay|MF|England|wiki=Matt McKay (English footballer)
+25|Danny Williamson|MF|England|wiki=Danny Williamson (footballer)
+26|Ibrahima Bakayoko|FW|Ivory Coast|wiki=Ibrahima Bakayoko
+27|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne
+28|Slaven Bilić|DF|Croatia|wiki=Slaven Bilić
+29|Danny Cadamarteri|FW|England|wiki=Danny Cadamarteri
+30|Phil Jevons|FW|England|wiki=Phil Jevons
+31|Terry Phelan|DF|Republic of Ireland|wiki=Terry Phelan
+32|John O'Kane|DF|England|wiki=John O'Kane
+33|Joe Parkinson|MF|England|wiki=Joe Parkinson
+34|Francis Jeffers|FW|England|wiki=Francis Jeffers
+35|Steve Simonsen|GK|England|wiki=Steve Simonsen
+36|Jamie Milligan|MF|England|wiki=Jamie Milligan
+37|Adam Farley|DF|England|wiki=Adam Farley
+38|Carl Regan|DF|England|wiki=Carl Regan
+39|Wayne McDermott|MF|England
+[left]
+9|Duncan Ferguson|FW|Scotland|wiki=Duncan Ferguson|club=Newcastle United
+11|John Spencer|FW|Scotland|wiki=John Spencer (Scottish footballer)|club=Motherwell
+18|Mickaël Madar|FW|France|wiki=Mickaël Madar|club=Paris Saint-Germain
+20|Tony Thomas|DF|England|wiki=Tony Thomas (footballer)|club=Motherwell
+22|Gavin McCann|MF|England|wiki=Gavin McCann|club=Sunderland
+23|Carl Tiler|DF|England|wiki=Carl Tiler|club=Charlton Athletic
+26|Graham Allen|DF|England|wiki=Graham Allen (footballer)|club=Tranmere Rovers

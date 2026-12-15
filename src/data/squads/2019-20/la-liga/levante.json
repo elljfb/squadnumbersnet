@@ -1,0 +1,213 @@
+{
+  "season": "2019-20",
+  "competition": "la-liga",
+  "team": "levante",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Levante_UD_season",
+  "verified": false,
+  "captain": "n9gqvt",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mdjyma",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "cm7pvc",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "qat9z4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "dxxwtj",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "erdvtd",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "k9ag3d",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "j9ct7p",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "yrbk7q",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kn9pmc",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mrp5h3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "zxnnfw",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "n9gqvt",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "p9xfh7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "w67hz7",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "pve5v7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "5egveq",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "cc378q",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cnsadd",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "8shygf",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "35a8qc",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "zcjd8k",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "h4znjk",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 22,
+      "player": "a2hpqk",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "h5wwys",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "8khyfw",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "n54f5j",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "wrbt2t",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "xhjaz9",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "q5by5e",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "g4ffq9",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "3st2bg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ddxr4d",
+      "status": "loaned-out",
+      "otherClub": "Rayo Vallecano",
+      "otherTeam": "rayo-vallecano"
+    },
+    {
+      "number": null,
+      "player": "34wyp5",
+      "status": "loaned-out",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    },
+    {
+      "number": null,
+      "player": "6z9agf",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "heedyc",
+      "status": "loaned-out",
+      "otherClub": "Ponferradina"
+    },
+    {
+      "number": null,
+      "player": "dbaag4",
+      "status": "loaned-out",
+      "otherClub": "Ponferradina"
+    },
+    {
+      "number": null,
+      "player": "e8s2ng",
+      "status": "loaned-out",
+      "otherClub": "Tondela"
+    },
+    {
+      "number": null,
+      "player": "h8dmav",
+      "status": "loaned-out",
+      "otherClub": "Zaragoza",
+      "otherTeam": "zaragoza"
+    }
+  ]
+}

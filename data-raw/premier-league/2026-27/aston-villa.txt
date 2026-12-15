@@ -1,0 +1,42 @@
+# asOf: 2026-09-02
+# source: https://en.wikipedia.org/wiki/Aston_Villa_F.C.
+# verified: false
+# captain: John McGinn
+[squad]
+1|Zion Suzuki|GK|Japan
+2|Matty Cash|DF|Poland
+3|Victor Lindelöf|DF|Sweden
+4|Taylor Harwood-Bellis|DF|England
+5|Tyrone Mings|DF|England
+6|Ross Barkley|MF|England
+7|John McGinn|MF|Scotland
+8|Boubacar Kamara|MF|France
+10|Emiliano Buendía|FW|Argentina
+11|Nicolas Jackson|FW|Senegal
+13|Matteo Ruggeri|DF|Italy
+14|Pau Torres|DF|Spain
+17|Alejandro Garnacho|FW|Argentina|loan=Chelsea
+18|Tammy Abraham|FW|England
+19|Ibrahim Mbaye|FW|Senegal
+22|Ian Maatsen|DF|Netherlands
+24|Amadou Onana|MF|Belgium
+26|Lamare Bogarde|MF|Netherlands
+27|Leon Goretzka|MF|Germany
+29|Aaron Wan-Bissaka|DF|DR Congo|loan=West Ham United
+35|João Gomes|MF|Brazil
+39|Brian Madjo|FW|England
+40|Marco Bizot|GK|Netherlands
+42|James Wright|GK|England
+44|Johan Manzambi|MF|Switzerland
+47|Alysson|FW|Brazil
+48|Modou Kéba Cissé|DF|Senegal
+53|George Hemmings|MF|England
+[loaned-out]
+16|Andrés García|DF|Spain
+28|Zépiqueno Redmond|FW|Netherlands
+29|Evann Guessand|FW|Ivory Coast|loan=Crystal Palace
+32|Kosta Nedeljković|DF|Serbia
+33|Samuel Iling-Junior|FW|England
+46|Joe Gauci|GK|Australia
+48|Oliwier Zych|GK|Poland
+58|Yasin Özcan|DF|Turkey

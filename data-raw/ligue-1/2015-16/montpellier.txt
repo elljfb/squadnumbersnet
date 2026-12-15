@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Montpellier_HSC_season
+# verified: false
+# captain: Hilton
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Laurent Pionnier|GK|France|wiki=Laurent Pionnier
+2|Mamadou N'Diaye|DF|Senegal|wiki=Mamadou N'Diaye (footballer, born 1995)
+3|Daniel Congré|DF|France|wiki=Daniel Congré
+4|Hilton|DF|Brazil|wiki=Vitorino Hilton
+6|Joris Marveaux|MF|France|wiki=Joris Marveaux
+8|Jonas Martin|MF|France|wiki=Jonas Martin
+9|Mustapha Yatabaré|FW|Mali|wiki=Mustapha Yatabaré|club=Trabzonspor
+10|Ryad Boudebouz|MF|Algeria|wiki=Ryad Boudebouz
+12|Florian Sotoca|FW|France
+13|Ellyes Skhiri|MF|Tunisia|wiki=Ellyes Skhiri
+14|Bryan Dabo|MF|France|wiki=Bryan Dabo
+15|Ramy Bensebaini|DF|Algeria|wiki=Ramy Bensebaini|club=Paradou
+16|Geoffrey Jourdren|GK|France|wiki=Geoffrey Jourdren
+17|Paul Lasne|MF|France|wiki=Paul Lasne
+19|Souleymane Camara|FW|Senegal|wiki=Souleymane Camara
+20|Morgan Sanson|MF|France|wiki=Morgan Sanson
+21|William Rémy|DF|France|wiki=William Rémy
+22|Sébastien Wüthrich|MF|Switzerland|wiki=Sébastien Wüthrich
+23|Jamel Saihi|MF|Tunisia|wiki=Jamel Saihi
+24|Jérôme Roussillon|DF|France|wiki=Jérôme Roussillon
+25|Mathieu Deplagne|DF|France|wiki=Mathieu Deplagne
+26|Kévin Bérigaud|FW|France|wiki=Kévin Bérigaud
+28|Djamel Bakar|FW|Comoros|wiki=Djamel Bakar
+29|Rodrigue Ninga|FW|Chad|wiki=Rodrigue Ninga
+30|Jonathan Ligali|GK|France|wiki=Jonathan Ligali
+31|Quentin Cornette|FW|France|wiki=Quentin Cornette
+32|Jean Deza|FW|Peru|wiki=Jean Deza
+33|Anthony Ribelin|MF|France|wiki=Anthony Ribelin
+35|Dylan Gissi|DF|Switzerland|wiki=Dylan Gissi
+[loaned-out]
+-|Nicolas Saint-Ruf|DF|France|wiki=Nicolas Saint-Ruf|club=Orléans
+-|Steve Mounié|FW|Benin|wiki=Steve Mounié|club=Nîmes

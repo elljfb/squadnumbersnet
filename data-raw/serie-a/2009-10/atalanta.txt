@@ -1,0 +1,41 @@
+# source: https://it.wikipedia.org/wiki/Atalanta_Bergamasca_Calcio_2009-2010
+# verified: false
+# captain: Cristiano Doni
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Andrea Consigli|GK|Italy|wiki=Andrea Consigli
+2|Leonardo Talamonti|DF|Argentina|wiki=Leonardo Talamonti
+4|Daniele Capelli|DF|Italy|wiki=Daniele Capelli
+5|Thomas Manfredini|DF|Italy|wiki=Thomas Manfredini
+6|Gianpaolo Bellini|DF|Italy|wiki=Gianpaolo Bellini
+8|György Garics|DF|Austria|wiki=György Garics
+9|Nicola Amoruso|FW|Italy|wiki=Nicola Amoruso
+13|Federico Peluso|DF|Italy|wiki=Federico Peluso
+15|Diego De Ascentis|MF|Italy|wiki=Diego De Ascentis
+16|Édgar Barreto|MF|Paraguay|wiki=Édgar Barreto
+17|Tiberio Guarente|MF|Italy|wiki=Tiberio Guarente
+18|Fabio Caserta|MF|Italy|wiki=Fabio Caserta
+19|Javier Ernesto Chevantón|FW|Uruguay|wiki=Javier Chevantón
+20|Jaime Valdés|MF|Chile|wiki=Jaime Valdés
+21|Ivan Radovanović|MF|Serbia|wiki=Ivan Radovanović
+22|Simone Padoin|MF|Italy|wiki=Simone Padoin
+25|Paolo Zanetti|MF|Italy|wiki=Paolo Zanetti
+26|Maximiliano Pellegrino|DF|Argentina|wiki=Maximiliano Pellegrino
+32|Ferdinando Coppola|GK|Italy|wiki=Ferdinando Coppola
+38|Manolo Gabbiadini|FW|Italy|wiki=Manolo Gabbiadini
+70|Fabio Ceravolo|FW|Italy|wiki=Fabio Ceravolo
+72|Cristiano Doni|MF|Italy|wiki=Cristiano Doni
+74|Sergio Volpi|MF|Italy|wiki=Sergio Volpi
+77|Paolo Bianco|DF|Italy|wiki=Paolo Bianco
+79|Adriano Ferreira Pinto|MF|Brazil|wiki=Ferreira Pinto (footballer, born 1979)
+90|Simone Tiribocchi|FW|Italy|wiki=Simone Tiribocchi
+91|Francesco Rossi|GK|Italy|wiki=Francesco Rossi (footballer, born 1991)
+99|Simone Zaza|FW|Italy|wiki=Simone Zaza
+[left]
+7|Nicola Madonna|MF|Italy|wiki=Nicola Madonna
+9|Robert Acquafresca|FW|Italy|wiki=Robert Acquafresca
+11|Christian Tiboni|FW|Italy
+19|Miguel Layún|MF|Mexico|wiki=Miguel Layún
+23|Costinha|MF|Portugal|wiki=Costinha
+28|Giacomo Bonaventura|MF|Italy|wiki=Giacomo Bonaventura

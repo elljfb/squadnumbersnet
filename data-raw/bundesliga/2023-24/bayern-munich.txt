@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_FC_Bayern_Munich_season
+# verified: false
+# captain: Manuel Neuer
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manuel Neuer|GK|Germany|wiki=Manuel Neuer
+2|Dayot Upamecano|DF|France|wiki=Dayot Upamecano
+3|Kim Min-jae|DF|South Korea|wiki=Kim Min-jae (footballer)
+4|Matthijs de Ligt|DF|Netherlands|wiki=Matthijs de Ligt
+5|Benjamin Pavard|DF|France|wiki=Benjamin Pavard
+6|Joshua Kimmich|MF|Germany|wiki=Joshua Kimmich
+7|Serge Gnabry|FW|Germany|wiki=Serge Gnabry
+8|Leon Goretzka|MF|Germany|wiki=Leon Goretzka
+9|Harry Kane|FW|England|wiki=Harry Kane
+10|Leroy Sané|FW|Germany|wiki=Leroy Sané
+11|Kingsley Coman|FW|France|wiki=Kingsley Coman
+13|Eric Maxim Choupo-Moting|FW|Cameroon|wiki=Eric Maxim Choupo-Moting
+14|Paul Wanner|MF|Germany|wiki=Paul Wanner
+15|Eric Dier|DF|England|wiki=Eric Dier|club=Tottenham Hotspur
+16|Luca Denk|DF|Germany|wiki=Luca Denk
+17|Bryan Zaragoza|FW|Spain|wiki=Bryan Zaragoza|club=Granada
+18|Daniel Peretz|GK|Israel|wiki=Daniel Peretz
+19|Alphonso Davies|DF|Canada|wiki=Alphonso Davies
+20|Bouna Sarr|DF|Senegal|wiki=Bouna Sarr
+22|Raphaël Guerreiro|DF|Portugal|wiki=Raphaël Guerreiro
+23|Sacha Boey|DF|France|wiki=Sacha Boey
+25|Thomas Müller|FW|Germany|wiki=Thomas Müller
+26|Sven Ulreich|GK|Germany|wiki=Sven Ulreich
+27|Konrad Laimer|MF|Austria|wiki=Konrad Laimer
+28|Tarek Buchmann|DF|Germany|wiki=Tarek Buchmann
+32|Gabriel Vidović|FW|Croatia|wiki=Gabriel Vidović
+34|Lovro Zvonarek|MF|Croatia|wiki=Lovro Zvonarek
+36|Noël Aséko Nkili|MF|Germany|wiki=Noël Aséko Nkili
+38|Max Scholze|DF|Germany|wiki=Max Scholze
+38|Ryan Gravenberch|MF|Netherlands|wiki=Ryan Gravenberch
+39|Mathys Tel|FW|France|wiki=Mathys Tel
+40|Noussair Mazraoui|DF|Morocco|wiki=Noussair Mazraoui
+41|Frans Krätzig|DF|Germany|wiki=Frans Krätzig
+41|Matteo Pérez Vinlöf|DF|Sweden|wiki=Matteo Pérez Vinlöf
+42|Jamal Musiala|MF|Germany|wiki=Jamal Musiala
+43|Tom Ritzy Hülsmann|GK|Germany|wiki=Tom Ritzy Hülsmann
+44|Adam Aznou|DF|Morocco|wiki=Adam Aznou
+44|Josip Stanišić|DF|Croatia|wiki=Josip Stanišić
+45|Aleksandar Pavlović|MF|Germany|wiki=Aleksandar Pavlović (footballer)
+46|Arijon Ibrahimović|FW|Germany|wiki=Arijon Ibrahimović
+46|Jonathan Asp Jensen|MF|Denmark|wiki=Jonathan Asp Jensen
+46|Taichi Fukui|MF|Japan|wiki=Taichi Fukui
+48|Max Schmitt|GK|Germany|wiki=Max Schmitt (footballer)

@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/1997%E2%80%9398_Crystal_Palace_F.C._season
+# verified: false
+# captain: Andy Linighan
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kevin Miller|GK|England|wiki=Kevin Miller (footballer)
+2|Marc Edworthy|DF|England|wiki=Marc Edworthy
+3|Dean Gordon|DF|England|wiki=Dean Gordon
+4|Andy Roberts|MF|England|wiki=Andy Roberts (footballer)
+4|Saša Ćurčić|MF|FR Yugoslavia|wiki=Saša Ćurčić
+5|Dave Tuttle|DF|England|wiki=Dave Tuttle
+6|Andy Linighan|DF|England|wiki=Andy Linighan
+7|Attilio Lombardo|MF|Italy|wiki=Attilio Lombardo
+8|Paul Warhurst|DF|England|wiki=Paul Warhurst
+9|Neil Shipperley|FW|England|wiki=Neil Shipperley
+10|Bruce Dyer|FW|England|wiki=Bruce Dyer
+11|Dougie Freedman|FW|Scotland|wiki=Dougie Freedman
+11|Michele Padovano|FW|Italy|wiki=Michele Padovano
+12|Carl Veart|FW|Australia|wiki=Carl Veart
+12|Tomas Brolin|FW|Sweden|wiki=Tomas Brolin
+13|Carlo Nash|GK|England|wiki=Carlo Nash
+14|Simon Rodger|MF|England|wiki=Simon Rodger
+15|Gareth Davies|DF|Wales|wiki=Gareth Davies (footballer, born 1973)
+15|Marcus Bent|FW|England|wiki=Marcus Bent
+16|Rob Quinn|MF|Republic of Ireland|wiki=Rob Quinn
+17|Jamie Smith|DF|England|wiki=Jamie Smith (footballer, born 1974)
+17|Kevin Muscat|DF|Australia|wiki=Kevin Muscat
+18|George Ndah|FW|England|wiki=George Ndah
+18|Valérien Ismaël|DF|France|wiki=Valérien Ismaël
+20|Leon McKenzie|FW|England|wiki=Leon McKenzie
+21|Sagi Burton|DF|England|wiki=Sagi Burton
+22|Hermann Hreiðarsson|DF|Iceland|wiki=Hermann Hreiðarsson
+24|Neil Emblen|MF|England|wiki=Neil Emblen
+26|Jamie Fullarton|MF|Scotland|wiki=Jamie Fullarton
+27|Itzik Zohar|MF|Israel|wiki=Itzik Zohar
+27|Matt Jansen|FW|England|wiki=Matt Jansen
+32|Danny Boxall|DF|Republic of Ireland|wiki=Danny Boxall
+33|Ivano Bonetti|MF|Italy|wiki=Ivano Bonetti
+33|Patricio Billio|MF|Italy|wiki=Patricio Billio
+34|Rory Ginty|MF|Republic of Ireland|wiki=Rory Ginty
+35|Clinton Morrison|FW|England|wiki=Clinton Morrison
+40|Tony Folan|MF|Republic of Ireland|wiki=Tony Folan
+[left]
+33|Dean Wordsworth|DF|England|club=Stevenage Borough
+33|Patrizio Billio|MF|Italy|wiki=Patrizio Billio|club=AC Milan
+34|Tony Scully|MF|Republic of Ireland|wiki=Tony Scully|club=Manchester City
+-|Jason Harris|FW|England|wiki=Jason Harris (footballer born 1976)|club=Leyton Orient

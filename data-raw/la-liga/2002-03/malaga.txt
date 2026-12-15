@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_M%C3%A1laga_CF_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rafa|GK|Spain|wiki=Rafael González Robles
+2|Roberto Rojas|DF|Spain|wiki=Roberto Rojas (Spanish footballer)
+3|Francis Bravo|DF|Spain|wiki=Francisco Javier López Bravo
+4|Litos|DF|Portugal|wiki=Carlos de Oliveira Magalhães
+5|Mikel Roteta|DF|Spain|wiki=Mikel Roteta
+6|Raúl Iznata|DF|Spain|wiki=Raúl Iznata
+7|Julio Dely Valdés|FW|Panama|wiki=Julio Dely Valdés
+9|Darío Silva|FW|Uruguay|wiki=Darío Silva
+11|Kiki Musampa|MF|Netherlands|wiki=Kiki Musampa
+12|Vicente Valcarce|DF|Spain|wiki=Vicente Valcarce
+13|Pedro Contreras|GK|Spain|wiki=Pedro Contreras
+14|Marcelo Romero|MF|Uruguay|wiki=Marcelo Romero
+15|Manu Sánchez|MF|Spain|wiki=Manu Sánchez (footballer, born 1979)
+17|Miguel Ángel|MF|Spain|wiki=Miguel Ángel Lozano
+18|Ivan Leko|MF|Croatia|wiki=Ivan Leko
+19|Fernando Sanz|DF|Spain|wiki=Fernando Sanz
+20|Gerardo|DF|Spain|wiki=Gerardo García León
+21|Josemi|DF|Spain|wiki=Josemi
+23|Sandro|MF|Spain|wiki=Sandro (footballer, born 1974)
+24|Manuel Canabal|FW|Spain|wiki=Manuel Canabal
+25|Francesc Arnau|GK|Spain|wiki=Francesc Arnau
+26|Juanito|MF|Spain|wiki=Juanito (footballer, born 1980)
+27|Nacho|DF|Spain|wiki=Nacho (footballer, born June 1980)
+28|Koke|FW|Spain|wiki=Koke (footballer, born 1983)
+29|Alexis|DF|Spain|wiki=Alexis (footballer, born 1985)
+30|Juan Rodríguez|MF|Spain|wiki=Juan Rodríguez (footballer, born 1982)
+[left]
+8|Francisco Manuel Ruano|MF|Spain|wiki=Francisco Manuel Ruano|club=Córdoba
+10|Edgar|FW|Portugal|wiki=Edgar Pacheco (footballer, born 1977)|club=Getafe

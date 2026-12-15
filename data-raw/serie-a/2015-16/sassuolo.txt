@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_US_Sassuolo_Calcio_season
+# verified: false
+# captain: Francesco Magnanelli
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alberto Pomini|GK|Italy|wiki=Alberto Pomini
+3|Alessandro Longhi|DF|Italy|wiki=Alessandro Longhi (footballer)
+4|Francesco Magnanelli|MF|Italy|wiki=Francesco Magnanelli
+5|Luca Antei|DF|Italy|wiki=Luca Antei
+6|Lorenzo Pellegrini|MF|Italy|wiki=Lorenzo Pellegrini
+7|Simone Missiroli|MF|Italy|wiki=Simone Missiroli
+8|Davide Biondini|MF|Italy|wiki=Davide Biondini
+9|Diego Falcinelli|FW|Italy|wiki=Diego Falcinelli
+10|Karim Laribi|MF|Italy|wiki=Karim Laribi
+11|Šime Vrsaljko|DF|Croatia|wiki=Šime Vrsaljko
+13|Federico Peluso|DF|Italy|wiki=Federico Peluso
+15|Francesco Acerbi|DF|Italy|wiki=Francesco Acerbi
+16|Matteo Politano|FW|Italy|wiki=Matteo Politano|club=Roma
+17|Nicola Sansone|FW|Italy|wiki=Nicola Sansone
+20|Lorenzo Ariaudo|DF|Italy|wiki=Lorenzo Ariaudo
+21|Leonardo Fontanesi|DF|Italy|wiki=Leonardo Fontanesi
+23|Marcello Gazzola|DF|Italy|wiki=Marcello Gazzola
+25|Domenico Berardi|FW|Italy|wiki=Domenico Berardi
+26|Emanuele Terranova|DF|Italy|wiki=Emanuele Terranova
+28|Paolo Cannavaro|DF|Italy|wiki=Paolo Cannavaro
+29|Marcello Trotta|FW|Italy|wiki=Marcello Trotta
+32|Alfred Duncan|MF|Ghana|wiki=Alfred Duncan
+47|Andrea Consigli|GK|Italy|wiki=Andrea Consigli
+79|Gianluca Pegolo|GK|Italy|wiki=Gianluca Pegolo
+83|Antonio Floro Flores|FW|Italy|wiki=Antonio Floro Flores
+92|Grégoire Defrel|FW|France|wiki=Grégoire Defrel
+98|Claud Adjapong|DF|Ghana|wiki=Claud Adjapong
+99|Sergio Floccari|FW|Italy|wiki=Sergio Floccari

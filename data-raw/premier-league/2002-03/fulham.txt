@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Fulham_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Edwin van der Sar|GK|Netherlands|wiki=Edwin van der Sar
+2|Steve Finnan|DF|Republic of Ireland|wiki=Steve Finnan
+3|Rufus Brevett|DF|England|wiki=Rufus Brevett
+4|Andy Melville|DF|Wales|wiki=Andy Melville
+6|Junichi Inamoto|MF|Japan|wiki=Junichi Inamoto|club=Gamba Osaka
+7|Steve Marlet|FW|France|wiki=Steve Marlet
+8|Lee Clark|MF|England|wiki=Lee Clark (footballer)
+9|Facundo Sava|FW|Argentina|wiki=Facundo Sava
+10|John Collins|MF|Scotland|wiki=John Collins (footballer, born 1968)
+11|Luís Boa Morte|FW|Portugal|wiki=Luís Boa Morte
+12|Maik Taylor|GK|Northern Ireland|wiki=Maik Taylor
+13|Ross Flitney|GK|England|wiki=Ross Flitney
+14|Steed Malbranque|MF|France|wiki=Steed Malbranque
+15|Barry Hayles|FW|Jamaica|wiki=Barry Hayles
+16|Zat Knight|DF|England|wiki=Zat Knight
+17|Martin Djetou|DF|France|wiki=Martin Djetou|club=Parma
+18|Sylvain Legwinski|MF|France|wiki=Sylvain Legwinski
+19|Bjarne Goldbæk|MF|Denmark|wiki=Bjarne Goldbæk
+20|Louis Saha|FW|France|wiki=Louis Saha
+21|Martín Herrera|GK|Argentina|wiki=Martín Herrera
+23|Sean Davis|MF|England|wiki=Sean Davis (footballer, born 1979)
+24|Alain Goma|DF|France|wiki=Alain Goma
+25|Abdeslam Ouaddou|DF|Morocco|wiki=Abdeslam Ouaddou
+26|Jon Harley|DF|England|wiki=Jon Harley
+27|Pierre Womé|DF|Cameroon|wiki=Pierre Womé|club=Bologna
+31|Darren Pratley|MF|England|wiki=Darren Pratley
+33|Calum Willock|FW|England|wiki=Calum Willock
+34|Elvis Hammond|FW|Ghana|wiki=Elvis Hammond
+36|Mark Hudson|DF|England|wiki=Mark Hudson (footballer, born 1982)
+38|Luke Cornwall|FW|England|wiki=Luke Cornwall
+39|Dean Leacock|DF|England|wiki=Dean Leacock
+40|Andrejs Štolcers|MF|Latvia|wiki=Andrejs Štolcers
+[left]
+5|Chris Coleman|DF|Wales|wiki=Chris Coleman (footballer)
+30|Glyn Thompson|GK|England|wiki=Glyn Thompson|club=Northampton Town
+31|Eddie Lewis|MF|United States|wiki=Eddie Lewis (American soccer)|club=Preston North End
+35|Kieran McAnespie|DF|Scotland|wiki=Kieran McAnespie|club=Plymouth Argyle

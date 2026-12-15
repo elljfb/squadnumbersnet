@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Cagliari_Calcio_season
+# verified: false
+# captain: João Pedro
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Simone Aresti|GK|Italy|wiki=Simone Aresti
+2|Diego Godín|DF|Uruguay|wiki=Diego Godín
+3|Alessandro Tripaldelli|DF|Italy|wiki=Alessandro Tripaldelli
+4|Radja Nainggolan|MF|Belgium|wiki=Radja Nainggolan|club=Inter Milan
+6|Marko Rog|MF|Croatia|wiki=Marko Rog
+8|Răzvan Marin|MF|Romania|wiki=Răzvan Marin|club=Ajax
+9|Giovanni Simeone|FW|Argentina|wiki=Giovanni Simeone
+10|João Pedro|MF|Brazil|wiki=João Pedro (footballer, born 1992)
+12|Fabrizio Caligara|MF|Italy|wiki=Fabrizio Caligara
+14|Alessandro Deiola|MF|Italy|wiki=Alessandro Deiola
+14|Simone Pinna|DF|Italy|wiki=Simone Pinna
+15|Ragnar Klavan|DF|Estonia|wiki=Ragnar Klavan
+16|Arturo Calabresi|DF|Italy|wiki=Arturo Calabresi|club=Bologna
+17|Mattéo Tramoni|MF|France|wiki=Mattéo Tramoni
+18|Nahitan Nández|MF|Uruguay|wiki=Nahitan Nández
+19|Fabio Pisacane|DF|Italy|wiki=Fabio Pisacane
+19|Kwadwo Asamoah|MF|Ghana|wiki=Kwadwo Asamoah
+20|Gastón Pereiro|MF|Uruguay|wiki=Gastón Pereiro
+21|Christian Oliva|MF|Uruguay|wiki=Christian Oliva
+22|Charalampos Lykogiannis|DF|Greece|wiki=Charalampos Lykogiannis
+23|Luca Ceppitelli|DF|Italy|wiki=Luca Ceppitelli
+24|Daniele Rugani|DF|Italy|wiki=Daniele Rugani|club=Juventus
+24|Paolo Faragò|MF|Italy|wiki=Paolo Faragò
+25|Gabriele Zappa|DF|Italy|wiki=Gabriele Zappa|club=Pescara
+26|Zito Luvumbo|FW|Angola|wiki=Zito Luvumbo
+27|Alberto Cerri|FW|Italy|wiki=Alberto Cerri
+28|Alessio Cragno|GK|Italy|wiki=Alessio Cragno
+30|Leonardo Pavoletti|FW|Italy|wiki=Leonardo Pavoletti
+31|Guglielmo Vicario|GK|Italy|wiki=Guglielmo Vicario
+32|Alfred Duncan|MF|Ghana|wiki=Alfred Duncan|club=Fiorentina
+32|Kiril Despodov|FW|Bulgaria|wiki=Kiril Despodov
+33|Riccardo Sottil|FW|Italy|wiki=Riccardo Sottil|club=Fiorentina
+37|Adam Ounas|FW|Algeria|wiki=Adam Ounas
+40|Sebastian Walukiewicz|DF|Poland|wiki=Sebastian Walukiewicz
+44|Andrea Carboni|DF|Italy|wiki=Andrea Carboni
+93|Marko Pajač|DF|Croatia|wiki=Marko Pajač
+[loaned-out]
+-|Damir Ceter|FW|Colombia|wiki=Damir Ceter|club=Pescara
+-|Diego Farias|FW|Brazil|wiki=Diego Farias|club=Spezia
+-|Federico Marigosu|MF|Italy|wiki=Federico Marigosu|club=Olbia
+-|Filip Bradarić|MF|Croatia|wiki=Filip Bradarić|club=Al-Ain FC
+-|Luca Gagliano|FW|Italy|wiki=Luca Gagliano|club=Olbia
+-|Riccardo Ladinetti|FW|Italy|wiki=Riccardo Ladinetti|club=Olbia

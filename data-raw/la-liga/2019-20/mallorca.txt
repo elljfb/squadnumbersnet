@@ -1,0 +1,53 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_RCD_Mallorca_season
+# verified: false
+# captain: Xisco Campos
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manolo Reina|GK|Spain|wiki=Manolo Reina
+2|Joan Sastre|DF|Spain|wiki=Joan Sastre (footballer)
+2|Joan Sastre|DF|Spain|wiki=Joan Sastre Vanrell
+3|Lumor Agbenyenu|DF|Ghana|wiki=Lumor Agbenyenu|club=Sporting CP
+4|Josep Señé|MF|Spain|wiki=Josep Señé
+5|Xisco Campos|DF|Spain|wiki=Xisco Campos
+6|Marc Pedraza|MF|Spain|wiki=Marc Pedraza
+7|Alejandro Pozo|MF|Spain|wiki=Alejandro Pozo|club=Sevilla
+7|Aridai Cabrera|FW|Spain|wiki=Aridai Cabrera
+8|Salva Sevilla|MF|Spain|wiki=Salva Sevilla
+9|Abdón|FW|Spain|wiki=Abdón Prats
+10|Álex Alegría|FW|Spain|wiki=Álex Alegría
+10|Ki Sung-yueng|MF|South Korea|wiki=Ki Sung-yueng
+11|Lago Junior|FW|Ivory Coast|wiki=Lago Junior
+12|Iddrisu Baba|MF|Ghana|wiki=Iddrisu Baba
+13|Fabri|GK|Spain|wiki=Fabricio Agosto|club=Fulham
+13|Fabri|GK|Spain|wiki=Fabricio Agosto Ramírez
+14|Dani Rodríguez|MF|Spain|wiki=Dani Rodríguez (footballer, born 1988)
+15|Fran Gámez|DF|Spain|wiki=Fran Gámez
+16|Yannis Salibur|FW|France|wiki=Yannis Salibur
+17|Aleksandar Trajkovski|FW|North Macedonia|wiki=Aleksandar Trajkovski
+18|Leonardo Koutris|DF|Greece|wiki=Leonardo Koutris|club=Olympiacos
+19|Pablo Chavarría|FW|Argentina|wiki=Pablo Chavarría
+20|Aleksandar Sedlar|DF|Serbia|wiki=Aleksandar Sedlar
+21|Antonio Raíllo|DF|Spain|wiki=Antonio Raíllo
+22|Ante Budimir|FW|Croatia|wiki=Ante Budimir
+23|Aleix Febas|MF|Spain|wiki=Aleix Febas
+24|Martin Valjent|DF|Slovakia|wiki=Martin Valjent
+25|Miquel Parera|GK|Spain|wiki=Miquel Parera
+26|Takefusa Kubo|MF|Japan|wiki=Takefusa Kubo|club=Real Madrid
+29|Cucho Hernández|FW|Colombia|wiki=Cucho Hernández|club=Watford
+41|Luka Romero|MF|Argentina|wiki=Luka Romero
+42|Rafael Obrador|DF|Spain|wiki=Rafael Obrador
+-|Baba Rahman|DF|Ghana|wiki=Baba Rahman|club=Chelsea
+[loaned-out]
+-|Álex López|FW|Spain|wiki=Álex López (footballer, born 1993)|club=Extremadura
+-|Antonio Sánchez|MF|Spain|wiki=Antonio Sánchez Navarro|club=Mirandés
+-|Bryan Reyna|MF|Peru|wiki=Bryan Reyna|club=Las Rozas
+-|Carlos Castro|FW|Spain|wiki=Carlos Castro García|club=Lugo
+-|Enzo Lombardo|MF|France|wiki=Enzo Lombardo|club=Racing Santander
+-|Franco Russo|DF|Argentina|wiki=Franco Russo|club=Ponferradina
+-|Igor Zlatanović|FW|Serbia|wiki=Igor Zlatanović|club=Numancia
+-|Iñigo Ruiz de Galarreta|MF|Spain|wiki=Iñigo Ruiz de Galarreta|club=Las Palmas
+-|Moyita|FW|Spain|wiki=Sergio Dueñas Ruiz|club=Rayo Majadahonda
+-|Pablo Valcarce|MF|Spain|wiki=Pablo Valcarce|club=Ponferradina
+-|Pierre Cornud|DF|France|wiki=Pierre Cornud|club=Ibiza
+-|Sergio Buenacasa|FW|Spain|wiki=Sergio Buenacasa|club=Málaga
+-|Stoichkov|FW|Spain|wiki=Stoichkov (Spanish footballer)|club=Alcorcón

@@ -1,0 +1,218 @@
+{
+  "season": "1994-95",
+  "competition": "premier-league",
+  "team": "norwich-city",
+  "source": "https://en.wikipedia.org/wiki/1994%E2%80%9395_Norwich_City_F.C._season",
+  "verified": false,
+  "captain": "4r8ff5",
+  "entries": [
+    {
+      "number": 1,
+      "player": "zr285v",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "f6szbe",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "9vt93e",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "z39wzx",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4r8ff5",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "q58frp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "e6khdy",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "v7gbk2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "8vdadj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3stcw8",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "f4vhcf",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "y6ggw8",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "x72cxw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "nk7h83",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2hm26n",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "nj64dz",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "a4g7kb",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "dhwc2a",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wgf7es",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "637m7w",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "j43dd9",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nejayj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "4wzaq6",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "bxr345",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "sh8p36",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "zz3cgv",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "s7khk3",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "74atex",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "5e3ggv",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "qnqvyh",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "9c3hze",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "pge6pm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "en98ry",
+      "status": "left",
+      "otherClub": "Wimbledon",
+      "otherTeam": "wimbledon"
+    },
+    {
+      "number": 12,
+      "player": "e292w2",
+      "status": "left",
+      "otherClub": "Swindon Town",
+      "otherTeam": "swindon-town"
+    },
+    {
+      "number": 12,
+      "player": "4hwnnw",
+      "status": "left",
+      "otherClub": "Leicester City",
+      "otherTeam": "leicester-city"
+    },
+    {
+      "number": 13,
+      "player": "q5tnwb",
+      "status": "left",
+      "otherClub": "Motherwell"
+    },
+    {
+      "number": 34,
+      "player": "j7z9xz",
+      "status": "left",
+      "otherClub": "Bolton Wanderers",
+      "otherTeam": "bolton-wanderers"
+    },
+    {
+      "number": 34,
+      "player": "54ngw5",
+      "status": "left",
+      "otherClub": "Oldham Athletic",
+      "otherTeam": "oldham-athletic"
+    },
+    {
+      "number": 34,
+      "player": "k5kgr5",
+      "status": "left",
+      "otherClub": "Sheffield United",
+      "otherTeam": "sheffield-united"
+    }
+  ]
+}

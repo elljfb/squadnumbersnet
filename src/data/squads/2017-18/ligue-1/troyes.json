@@ -1,0 +1,160 @@
+{
+  "season": "2017-18",
+  "competition": "ligue-1",
+  "team": "troyes",
+  "source": "https://fr.wikipedia.org/wiki/Saison_2017-2018_de_l'ESTAC_Troyes",
+  "verified": false,
+  "captain": "6dfgsg",
+  "entries": [
+    {
+      "number": 1,
+      "player": "2g2v6w",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jrtcxp",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "c7xtwk",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "njq4t6",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "wc8rvc",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "tq8dyp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "z3bekd",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "cer2qq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6dfgsg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "877jat",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "7727y8",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "cj86a7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "rgydfx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "qj93ad",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "snd9cp",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bhbqsp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ejard3",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2998sf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4dpgre",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nwtj7a",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "htxkka",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "9e3eec",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "hhgzqm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "v58t6v",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "gpbtbq",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "mqw6ja",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "tfjnqe",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "mfc97w",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9hrt23",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7rh2kg",
+      "status": "squad"
+    }
+  ]
+}

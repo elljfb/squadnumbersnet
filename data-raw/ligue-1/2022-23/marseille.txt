@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Olympique_de_Marseille_season
+# verified: false
+# captain: Matteo Guendouzi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Simon Ngapandouetnbu|GK|Cameroon|wiki=Simon Ngapandouetnbu
+3|Eric Bailly|DF|Ivory Coast|wiki=Eric Bailly|club=Manchester United
+4|Samuel Gigot|DF|France|wiki=Samuel Gigot
+5|Leonardo Balerdi|DF|Argentina|wiki=Leonardo Balerdi
+6|Matteo Guendouzi|MF|France|wiki=Matteo Guendouzi
+7|Jonathan Clauss|DF|France|wiki=Jonathan Clauss
+8|Azzedine Ounahi|MF|Morocco|wiki=Azzedine Ounahi
+8|Gerson|MF|Brazil|wiki=Gerson (footballer, born 1997)
+9|Arkadiusz Milik|FW|Poland|wiki=Arkadiusz Milik
+9|Vitinha|FW|Portugal|wiki=Vitinha (footballer, born March 2000)
+10|Dimitri Payet|MF|France|wiki=Dimitri Payet
+11|Luis Suárez|FW|Colombia|wiki=Luis Suárez (footballer, born 1997)
+12|Bamba Dieng|FW|Senegal|wiki=Bamba Dieng
+13|Cédric Bakambu|FW|DR Congo|wiki=Cédric Bakambu
+15|Duje Ćaleta-Car|DF|Croatia|wiki=Duje Ćaleta-Car
+16|Pau López|GK|Spain|wiki=Pau López
+17|Cengiz Ünder|FW|Turkey|wiki=Cengiz Ünder
+18|Isaak Touré|DF|France|wiki=Isaak Touré
+18|Ruslan Malinovskyi|MF|Ukraine|wiki=Ruslan Malinovskyi|club=Atalanta
+21|Valentin Rongier|MF|France|wiki=Valentin Rongier
+22|Pape Gueye|MF|Senegal|wiki=Pape Gueye
+23|Sead Kolašinac|DF|Bosnia and Herzegovina|wiki=Sead Kolašinac
+27|Jordan Veretout|MF|France|wiki=Jordan Veretout
+29|Issa Kaboré|DF|Burkina Faso|wiki=Issa Kaboré|club=Manchester City
+29|Pol Lirola|DF|Spain|wiki=Pol Lirola
+30|Nuno Tavares|DF|Portugal|wiki=Nuno Tavares|club=Arsenal
+32|Salim Ben Seghir|FW|France|wiki=Salim Ben Seghir
+33|François-Régis Mughe|FW|Cameroon|wiki=François-Régis Mughe
+36|Rubén Blanco|GK|Spain|wiki=Rubén Blanco|club=Celta Vigo
+42|Yakine Said M'Madi|DF|Comoros|wiki=Yakine Said M'Madi
+47|Bartuğ Elmaz|MF|Turkey|wiki=Bartuğ Elmaz
+70|Alexis Sánchez|FW|Chile|wiki=Alexis Sánchez
+77|Amine Harit|MF|Morocco|wiki=Amine Harit
+99|Chancel Mbemba|DF|DR Congo|wiki=Chancel Mbemba
+[loaned-out]
+-|Jordan Amavi|DF|France|wiki=Jordan Amavi|club=Getafe
+-|Kevin Strootman|MF|Netherlands|wiki=Kevin Strootman|club=Genoa
+-|Konrad de la Fuente|FW|United States|wiki=Konrad de la Fuente|club=Olympiacos
+-|Luis Henrique|FW|Brazil|wiki=Luis Henrique (footballer, born 2001)|club=Botafogo
+-|Nemanja Radonjić|FW|Serbia|wiki=Nemanja Radonjić|club=Torino

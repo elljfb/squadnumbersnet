@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Chelsea_F.C._season
+# verified: false
+# captain: John Terry
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Petr Čech|GK|Czech Republic|wiki=Petr Čech
+2|Branislav Ivanović|DF|Serbia|wiki=Branislav Ivanović
+3|Ashley Cole|DF|England|wiki=Ashley Cole
+5|Michael Essien|MF|Ghana|wiki=Michael Essien
+6|Ricardo Carvalho|DF|Portugal|wiki=Ricardo Carvalho
+8|Frank Lampard|MF|England|wiki=Frank Lampard
+9|Franco Di Santo|FW|Argentina|wiki=Franco Di Santo
+10|Joe Cole|FW|England|wiki=Joe Cole
+11|Didier Drogba|FW|Ivory Coast|wiki=Didier Drogba
+12|Mikel John Obi|MF|Nigeria|wiki=Mikel John Obi
+13|Michael Ballack|MF|Germany|wiki=Michael Ballack
+15|Florent Malouda|MF|France|wiki=Florent Malouda
+16|Scott Sinclair|FW|England|wiki=Scott Sinclair
+17|José Bosingwa|DF|Portugal|wiki=José Bosingwa
+18|Ricardo Quaresma|MF|Portugal|wiki=Ricardo Quaresma|club=Inter Milan
+18|Wayne Bridge|DF|England|wiki=Wayne Bridge
+19|Paulo Ferreira|DF|Portugal|wiki=Paulo Ferreira
+20|Deco|MF|Portugal|wiki=Deco
+21|Salomon Kalou|FW|Ivory Coast|wiki=Salomon Kalou
+23|Carlo Cudicini|GK|Italy|wiki=Carlo Cudicini
+24|Shaun Wright-Phillips|MF|England|wiki=Shaun Wright-Phillips
+26|John Terry|DF|England|wiki=John Terry
+27|Mineiro|MF|Brazil|wiki=Mineiro (footballer, born 1975)
+30|Rhys Taylor|GK|Wales|wiki=Rhys Taylor
+33|Alex|DF|Brazil|wiki=Alex (footballer, born June 1982)
+35|Juliano Belletti|DF|Brazil|wiki=Juliano Belletti
+39|Nicolas Anelka|FW|France|wiki=Nicolas Anelka
+40|Hilário|GK|Portugal|wiki=Hilário (footballer, born 1975)
+41|Sam Hutchinson|DF|England|wiki=Sam Hutchinson
+42|Michael Mancienne|DF|England|wiki=Michael Mancienne
+43|Miroslav Stoch|FW|Slovakia|wiki=Miroslav Stoch
+50|Jacob Mellis|MF|England|wiki=Jacob Mellis

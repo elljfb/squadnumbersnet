@@ -1,0 +1,153 @@
+{
+  "season": "2019-20",
+  "competition": "la-liga",
+  "team": "eibar",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_SD_Eibar_season",
+  "verified": false,
+  "captain": "me2tp7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mne9rp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "9hfbcm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ma5b2r",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "me2tp7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "pwnt65",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "47y6j5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "f4634y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8r6n2p",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6tn5pc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "grtbew",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mt3dyq",
+      "status": "squad",
+      "otherClub": "Vitória de Guimarães"
+    },
+    {
+      "number": 12,
+      "player": "edfrky",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "qfh3fa",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ecfr3r",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "chqfhw",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "32npcy",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dqrkgp",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "zwzczt",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 19,
+      "player": "eeps79",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "tftp5a",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "kcjnxx",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "pab4nz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4wsxpg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xh9je2",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xm78g9",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "w3wsxe",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "cn5cfv",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "3cygqx",
+      "status": "squad"
+    }
+  ]
+}

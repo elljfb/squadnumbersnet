@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Angers_SCO_season
+# verified: false
+# captain: Thomas Mangani
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Batista Mendy|MF|France|wiki=Batista Mendy
+3|Souleyman Doumbia|DF|Ivory Coast|wiki=Souleyman Doumbia
+5|Thomas Mangani|MF|France|wiki=Thomas Mangani
+6|Enzo Ebosse|DF|Cameroon|wiki=Enzo Ebosse
+7|Sofiane Boufal|MF|Morocco|wiki=Sofiane Boufal
+8|Ismaël Traoré|DF|Ivory Coast|wiki=Ismaël Traoré
+9|Casimir Ninga|FW|Chad|wiki=Casimir Ninga
+10|Angelo Fulgini|MF|France|wiki=Angelo Fulgini
+11|Jimmy Cabot|MF|France|wiki=Jimmy Cabot
+12|Zinédine Ould Khaled|MF|France|wiki=Zinédine Ould Khaled
+15|Pierrick Capelle|MF|France|wiki=Pierrick Capelle
+16|Anthony Mandrea|GK|France|wiki=Anthony Mandrea
+17|Noah Fatar|FW|France|wiki=Noah Fatar
+18|Azzedine Ounahi|MF|Morocco|wiki=Azzedine Ounahi
+19|Stéphane Bahoken|FW|Cameroon|wiki=Stéphane Bahoken
+21|Mohamed-Ali Cho|FW|France|wiki=Mohamed-Ali Cho
+22|Marin Jakoliš|FW|Croatia|wiki=Marin Jakoliš
+23|Nabil Bentaleb|MF|Algeria|wiki=Nabil Bentaleb
+24|Romain Thomas|DF|France|wiki=Romain Thomas
+25|Abdoulaye Bamba|DF|Ivory Coast|wiki=Abdoulaye Bamba
+26|Waniss Taïbi|MF|France|wiki=Waniss Taïbi
+27|Mathias Pereira Lage|MF|Portugal|wiki=Mathias Pereira Lage
+29|Vincent Manceau|DF|France|wiki=Vincent Manceau
+30|Danijel Petković|GK|Montenegro|wiki=Danijel Petković
+35|Jason Mbock|MF|France|wiki=Jason Mbock
+37|Kevin Bemanga|MF|France
+[loaned-out]
+-|Anthony Gomez Mancini|MF|France|club=Burnley
+-|Antonin Bobichon|MF|France|wiki=Antonin Bobichon|club=Nancy Lorraine
+-|Farid El Melali|FW|Algeria|wiki=Farid El Melali|club=Pau
+-|Loïs Diony|FW|France|wiki=Loïs Diony|club=Red Star Belgrade
+-|Paul Bernardoni|GK|France|wiki=Paul Bernardoni|club=Saint-Étienne
+-|Rachid Alioui|FW|Morocco|wiki=Rachid Alioui|club=Kortrijk
+-|Sada Thioub|FW|Senegal|wiki=Sada Thioub|club=Saint-Étienne

@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Fabien Barthez|GK|France|wiki=Fabien Barthez
+2|Gary Neville|DF|England|wiki=Gary Neville
+3|Denis Irwin|DF|Republic of Ireland|wiki=Denis Irwin
+4|Juan Sebastián Verón|MF|Argentina|wiki=Juan Sebastián Verón
+5|Ronny Johnsen|DF|Norway|wiki=Ronny Johnsen
+6|Jaap Stam|DF|Netherlands|wiki=Jaap Stam
+6|Laurent Blanc|DF|France|wiki=Laurent Blanc
+7|David Beckham|MF|England|wiki=David Beckham
+8|Nicky Butt|MF|England|wiki=Nicky Butt
+9|Andy Cole|FW|England|wiki=Andy Cole
+10|Ruud van Nistelrooy|FW|Netherlands|wiki=Ruud van Nistelrooy
+11|Ryan Giggs|MF|Wales|wiki=Ryan Giggs
+12|Phil Neville|DF|England|wiki=Phil Neville
+13|Roy Carroll|GK|Northern Ireland|wiki=Roy Carroll
+14|David May|DF|England|wiki=David May (footballer)
+15|Luke Chadwick|MF|England|wiki=Luke Chadwick
+16|Roy Keane|MF|Republic of Ireland|wiki=Roy Keane
+17|Raimond van der Gouw|GK|Netherlands|wiki=Raimond van der Gouw
+18|Paul Scholes|MF|England|wiki=Paul Scholes
+19|Dwight Yorke|FW|Trinidad and Tobago|wiki=Dwight Yorke
+20|Ole Gunnar Solskjær|FW|Norway|wiki=Ole Gunnar Solskjær
+21|Diego Forlán|FW|Uruguay|wiki=Diego Forlán
+22|Ronnie Wallwork|DF|England|wiki=Ronnie Wallwork
+23|Michael Clegg|DF|England|wiki=Michael Clegg (footballer)
+24|Wes Brown|DF|England|wiki=Wes Brown
+25|Quinton Fortune|MF|South Africa|wiki=Quinton Fortune
+27|Mikaël Silvestre|DF|France|wiki=Mikaël Silvestre
+28|Michael Stewart|MF|Scotland|wiki=Michael Stewart (footballer)
+30|John O'Shea|DF|Republic of Ireland|wiki=John O'Shea
+32|Bojan Djordjic|MF|Sweden|wiki=Bojan Djordjic
+34|Lee Roche|DF|England|wiki=Lee Roche
+36|Jimmy Davis|FW|England|wiki=Jimmy Davis (footballer)
+37|Danny Webber|FW|England|wiki=Danny Webber
+40|Daniel Nardiello|FW|England|wiki=Daniel Nardiello

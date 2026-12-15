@@ -1,0 +1,342 @@
+{
+  "season": "2018-19",
+  "competition": "ligue-1",
+  "team": "monaco",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_AS_Monaco_FC_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "rf9mvx",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jnr633",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "7a6v2y",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "msc6hz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "5a8jda",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "9pxbsz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ywtqsp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vab9cm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "jbcchk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xbp5ke",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6hycx5",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7gt6mb",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "4jhjd2",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "x8pgx3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "fmr9dn",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6y5vcj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "43tht5",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jhf4pg",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "68wwtg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wq56dq",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "f5rnw7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "de9vnn",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6jaemd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hp6gnx",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "f5pe32",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "k6b45m",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2rmk78",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rm6jk9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "fbgfd9",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "vcgj2m",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7rksk4",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "j7tr4m",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "mqw6ja",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "wbg8zz",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "ykc6ph",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "q55pf6",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "fw22ne",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "5pyrv5",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "bzdw53",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "74trrx",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "8pfdat",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "7q9dhb",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "44efx8",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "nb8exb",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "qjben4",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "wc2q6w",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "n7y4tp",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "279z96",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "95t9h6",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "gwjjzg",
+      "status": "loaned-out",
+      "otherClub": "Extremadura",
+      "otherTeam": "extremadura"
+    },
+    {
+      "number": null,
+      "player": "aetqja",
+      "status": "loaned-out",
+      "otherClub": "Nantes",
+      "otherTeam": "nantes"
+    },
+    {
+      "number": null,
+      "player": "96yxvh",
+      "status": "loaned-out",
+      "otherClub": "Xanthi"
+    },
+    {
+      "number": null,
+      "player": "nx576k",
+      "status": "loaned-out",
+      "otherClub": "Olympiacos"
+    },
+    {
+      "number": null,
+      "player": "sh88yf",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "8wye4r",
+      "status": "loaned-out",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    },
+    {
+      "number": null,
+      "player": "cecc2h",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "k9cwj6",
+      "status": "loaned-out",
+      "otherClub": "Cholet"
+    },
+    {
+      "number": null,
+      "player": "mrd9rm",
+      "status": "loaned-out",
+      "otherClub": "Porto"
+    },
+    {
+      "number": null,
+      "player": "w7qmz4",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "pjc4ys",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "7gpch5",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "rntheh",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "arhp3n",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    }
+  ]
+}

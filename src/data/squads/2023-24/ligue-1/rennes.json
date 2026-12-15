@@ -1,0 +1,171 @@
+{
+  "season": "2023-24",
+  "competition": "ligue-1",
+  "team": "rennes",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Stade_Rennais_FC_season",
+  "verified": false,
+  "captain": "zgrfdz",
+  "entries": [
+    {
+      "number": 1,
+      "player": "zqtryx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "v5sb7r",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "g7dzth",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "zwa6ey",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ybky73",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "abrcnw",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "gvs8cj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ezav4k",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "z5jesb",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zgrfdz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4vqses",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "4mhrmr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "hztf7y",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3q2pyg",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "d4vtxt",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kmkgqv",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "5g293m",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rbk6gb",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "wbgg6k",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "p2gsvb",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "hsg2ve",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "yjh3ze",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "z9p22g",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "r55ymw",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "hs6j87",
+      "status": "loaned-out",
+      "otherClub": "Quevilly-Rouen"
+    },
+    {
+      "number": null,
+      "player": "6tmn5e",
+      "status": "loaned-out",
+      "otherClub": "Lorient",
+      "otherTeam": "lorient"
+    },
+    {
+      "number": null,
+      "player": "vryn8f",
+      "status": "loaned-out",
+      "otherClub": "Troyes",
+      "otherTeam": "troyes"
+    },
+    {
+      "number": null,
+      "player": "79e4dk",
+      "status": "loaned-out",
+      "otherClub": "Clermont",
+      "otherTeam": "clermont"
+    },
+    {
+      "number": null,
+      "player": "z3m8kv",
+      "status": "loaned-out",
+      "otherClub": "Burnley",
+      "otherTeam": "burnley"
+    },
+    {
+      "number": null,
+      "player": "6v7anc",
+      "status": "loaned-out",
+      "otherClub": "Nantes",
+      "otherTeam": "nantes"
+    }
+  ]
+}

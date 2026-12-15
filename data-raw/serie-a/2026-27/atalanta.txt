@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/Atalanta_BC
+# verified: false
+# captain: Éderson
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+3|Odilon Kossounou|DF|Ivory Coast|wiki=Odilon Kossounou
+4|Isak Hien|DF|Sweden|wiki=Isak Hien
+7|Kamaldeen Sulemana|FW|Ghana|wiki=Kamaldeen Sulemana
+8|Mario Pašalić|MF|Croatia|wiki=Mario Pašalić
+9|Gianluca Scamacca|FW|Italy|wiki=Gianluca Scamacca
+10|Lazar Samardžić|MF|Serbia|wiki=Lazar Samardžić
+11|Jonathan Rowe|FW|England|wiki=Jonathan Rowe (footballer, born 2003)|club=Bologna
+13|Éderson|MF|Brazil|wiki=Éderson (footballer, born 1999)
+16|Raoul Bellanova|DF|Italy|wiki=Raoul Bellanova
+17|Charles De Ketelaere|MF|Belgium|wiki=Charles De Ketelaere
+18|Giacomo Raspadori|FW|Italy|wiki=Giacomo Raspadori
+19|Franck Kessié|MF|Ivory Coast|wiki=Franck Kessié
+22|Thomas Pompei|GK|Italy|wiki=Thomas Pompei
+23|Sead Kolašinac|DF|Bosnia and Herzegovina|wiki=Sead Kolašinac
+29|Marco Carnesecchi|GK|Italy|wiki=Marco Carnesecchi
+31|Thomas Kristensen|DF|Denmark|wiki=Thomas Thiesson Kristensen|club=Udinese
+40|Relja Obrić|DF|Slovenia|wiki=Relja Obrić
+42|Giorgio Scalvini|DF|Italy|wiki=Giorgio Scalvini
+47|Lorenzo Bernasconi|DF|Italy|wiki=Lorenzo Bernasconi
+57|Marco Sportiello|GK|Italy|wiki=Marco Sportiello
+59|Nicola Zalewski|MF|Poland|wiki=Nicola Zalewski
+70|Gianluca Gaetano|MF|Italy|wiki=Gianluca Gaetano
+77|Davide Zappacosta|DF|Italy|wiki=Davide Zappacosta
+90|Nikola Krstović|FW|Montenegro|wiki=Nikola Krstović
+99|Eljif Elmas|MF|North Macedonia|wiki=Eljif Elmas|club=RB Leipzig
+[loaned-out]
+-|Ben Godfrey|DF|England|wiki=Ben Godfrey|club=Rangers
+-|Daniel Maldini|FW|Italy|wiki=Daniel Maldini|club=Cagliari
+-|El Bilal Touré|FW|Mali|wiki=El Bilal Touré|club=Parma
+-|Giorgio Cittadini|DF|Italy|wiki=Giorgio Cittadini|club=Frosinone
+-|Giovanni Bonfanti|DF|Italy|wiki=Giovanni Bonfanti|club=Las Palmas
+-|Honest Ahanor|DF|Italy|wiki=Honest Ahanor|club=Crystal Palace
+-|Ibrahim Sulemana|MF|Ghana|wiki=Ibrahim Sulemana (footballer, born 2003)|club=Sassuolo

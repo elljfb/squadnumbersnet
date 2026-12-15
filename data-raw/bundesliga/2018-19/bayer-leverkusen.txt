@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Bayer_04_Leverkusen_season
+# verified: false
+# captain: Lars Bender
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Lukáš Hrádecký|GK|Finland|wiki=Lukáš Hrádecký
+3|Panagiotis Retsos|DF|Greece|wiki=Panagiotis Retsos
+4|Jonathan Tah|DF|Germany|wiki=Jonathan Tah
+5|Sven Bender|MF|Germany|wiki=Sven Bender
+6|Aleksandar Dragović|DF|Austria|wiki=Aleksandar Dragović
+7|Paulinho|FW|Brazil|wiki=Paulinho (footballer, born July 2000)
+8|Lars Bender|MF|Germany|wiki=Lars Bender
+9|Leon Bailey|FW|Jamaica|wiki=Leon Bailey
+10|Julian Brandt|FW|Germany|wiki=Julian Brandt
+11|Isaac Kiese Thelin|FW|Sweden|wiki=Isaac Kiese Thelin|club=Anderlecht
+13|Lucas Alario|FW|Argentina|wiki=Lucas Alario
+15|Julian Baumgartlinger|MF|Austria|wiki=Julian Baumgartlinger
+16|Tin Jedvaj|DF|Croatia|wiki=Tin Jedvaj
+17|Joel Pohjanpalo|FW|Finland|wiki=Joel Pohjanpalo
+18|Wendell|DF|Brazil|wiki=Wendell (footballer, born 1993)
+20|Charles Aránguiz|MF|Chile|wiki=Charles Aránguiz
+21|Dominik Kohr|MF|Germany|wiki=Dominik Kohr
+22|Vladlen Yurchenko|MF|Ukraine|wiki=Vladlen Yurchenko
+23|Mitchell Weiser|DF|Germany|wiki=Mitchell Weiser
+24|Thorsten Kirschbaum|GK|Germany|wiki=Thorsten Kirschbaum
+28|Ramazan Özcan|GK|Austria|wiki=Ramazan Özcan
+29|Kai Havertz|MF|Germany|wiki=Kai Havertz
+30|Sam Schreck|MF|Germany|wiki=Sam Schreck
+31|Kevin Volland|FW|Germany|wiki=Kevin Volland
+32|Jakub Bednarczyk|MF|Poland|wiki=Jakub Bednarczyk
+33|Jan Boller|DF|Germany|wiki=Jan Boller
+35|Adrian Stanilewicz|MF|Poland|wiki=Adrian Stanilewicz
+38|Karim Bellarabi|MF|Germany|wiki=Karim Bellarabi
+[left]
+-|Niklas Lomb|GK|Germany|wiki=Niklas Lomb|club=SV Sandhausen
+-|Tomasz Kucz|GK|Poland|wiki=Tomasz Kucz|club=Dunajská Streda

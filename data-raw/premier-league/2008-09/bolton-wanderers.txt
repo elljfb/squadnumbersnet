@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Bolton_Wanderers_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ádám Bogdán|GK|Hungary|wiki=Ádám Bogdán
+2|Nicky Hunt|DF|England|wiki=Nicky Hunt
+3|Jlloyd Samuel|DF|England|wiki=Jlloyd Samuel
+4|Kevin Nolan|MF|England|wiki=Kevin Nolan
+5|Gary Cahill|DF|England|wiki=Gary Cahill
+6|Fabrice Muamba|MF|England|wiki=Fabrice Muamba
+7|Matthew Taylor|MF|England|wiki=Matthew Taylor (footballer, born 1981)
+9|Johan Elmander|FW|Sweden|wiki=Johan Elmander
+10|Ebi Smolarek|FW|Poland|wiki=Ebi Smolarek
+11|Ricardo Gardner|MF|Jamaica|wiki=Ricardo Gardner
+12|Ian Walker|GK|England|wiki=Ian Walker (footballer)
+14|Kevin Davies|FW|England|wiki=Kevin Davies
+15|Grétar Steinsson|DF|Iceland|wiki=Grétar Steinsson
+16|Mark Davies|MF|England|wiki=Mark Davies (footballer, born 1988)
+17|Riga Mustapha|MF|Netherlands|wiki=Riga Mustapha
+18|Heiðar Helguson|FW|Iceland|wiki=Heiðar Helguson
+18|Sébastien Puygrenier|DF|France|wiki=Sébastien Puygrenier
+19|Gavin McCann|MF|England|wiki=Gavin McCann
+20|Ricardo Vaz Tê|FW|Portugal|wiki=Ricardo Vaz Tê
+21|Ariza Makukula|FW|Portugal|wiki=Ariza Makukula
+22|Jussi Jääskeläinen|GK|Finland|wiki=Jussi Jääskeläinen
+23|Blerim Džemaili|MF|Switzerland|wiki=Blerim Džemaili
+24|Danny Shittu|DF|Nigeria|wiki=Danny Shittu
+25|Tamir Cohen|MF|Israel|wiki=Tamir Cohen
+26|Ali Al-Habsi|GK|Oman|wiki=Ali Al-Habsi
+27|James Sinclair|DF|England|wiki=James Sinclair (footballer)
+28|Jarosław Fojut|DF|Poland|wiki=Jarosław Fojut
+29|Zoltán Harsányi|FW|Slovakia|wiki=Zoltán Harsányi
+31|Andy O'Brien|DF|Republic of Ireland|wiki=Andy O'Brien (footballer)
+35|Tope Obadeyi|FW|England|wiki=Tope Obadeyi
+43|Nathan Woolfe|FW|England|wiki=Nathan Woolfe

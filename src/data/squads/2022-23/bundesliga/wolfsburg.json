@@ -1,0 +1,221 @@
+{
+  "season": "2022-23",
+  "competition": "bundesliga",
+  "team": "wolfsburg",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_VfL_Wolfsburg_season",
+  "verified": false,
+  "captain": "ve4hzf",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jwwxyp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ex7dex",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "4skapn",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "82yysp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7ekj44",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "pb63vg",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "a4w56y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "87ksdn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kgme73",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "jq9cvp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "d6kws3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "bs6bdg",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "fg7xx4",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8fzybv",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jskwwr",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mqbzmd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "me8zpm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tzenta",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "zs37zm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "et4zy5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "h3fcdp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "f26xfm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ve4hzf",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "hq23wr",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "m36hrz",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "sfxyfv",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "pxp6ch",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "p3kfar",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "qke6xd",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "b6kc28",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "64q547",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "vcxnpz",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "j3frsd",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "p7hxht",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "b9xcs4",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "m5pj8q",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "pjhgm6",
+      "status": "left",
+      "otherClub": "NAC Breda"
+    },
+    {
+      "number": 26,
+      "player": "vgtyjh",
+      "status": "left",
+      "otherClub": "SKN St. Pölten"
+    },
+    {
+      "number": 39,
+      "player": "6mbpan",
+      "status": "left",
+      "otherClub": "1. FC Heidenheim",
+      "otherTeam": "heidenheim"
+    },
+    {
+      "number": 49,
+      "player": "cv8ds3",
+      "status": "left",
+      "otherClub": "NAC Breda"
+    },
+    {
+      "number": null,
+      "player": "yvc8w8",
+      "status": "left",
+      "otherClub": "Nürnberg II"
+    }
+  ]
+}

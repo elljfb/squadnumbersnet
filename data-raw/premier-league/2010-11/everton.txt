@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Everton_F.C._season
+# verified: false
+# captain: Phil Neville
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ján Mucha|GK|Slovakia|wiki=Ján Mucha
+2|Tony Hibbert|DF|England|wiki=Tony Hibbert
+3|Leighton Baines|DF|England|wiki=Leighton Baines
+5|John Heitinga|DF|Netherlands|wiki=John Heitinga
+6|Phil Jagielka|DF|England|wiki=Phil Jagielka
+7|Diniyar Bilyaletdinov|MF|Russia|wiki=Diniyar Bilyaletdinov
+8|Louis Saha|FW|France|wiki=Louis Saha
+10|Mikel Arteta|MF|Spain|wiki=Mikel Arteta
+12|Iain Turner|GK|Scotland|wiki=Iain Turner
+14|James Vaughan|FW|England|wiki=James Vaughan (footballer, born 1988)
+15|Sylvain Distin|DF|France|wiki=Sylvain Distin
+16|Jermaine Beckford|FW|England|wiki=Jermaine Beckford
+17|Tim Cahill|MF|Australia|wiki=Tim Cahill
+18|Phil Neville|MF|England|wiki=Phil Neville
+19|Magaye Gueye|FW|France|wiki=Magaye Gueye
+20|Steven Pienaar|MF|South Africa|wiki=Steven Pienaar
+21|Leon Osman|MF|England|wiki=Leon Osman
+22|Yakubu|FW|Nigeria|wiki=Yakubu (footballer)
+23|Séamus Coleman|DF|Republic of Ireland|wiki=Séamus Coleman
+24|Tim Howard|GK|United States|wiki=Tim Howard
+25|Marouane Fellaini|MF|Belgium|wiki=Marouane Fellaini
+26|Jack Rodwell|MF|England|wiki=Jack Rodwell
+27|Apostolos Vellios|FW|Greece|wiki=Apostolos Vellios
+28|Victor Anichebe|FW|Nigeria|wiki=Victor Anichebe
+29|João Silva|MF|Portugal|wiki=João Pedro Pereira Silva
+30|Shkodran Mustafi|DF|Germany|wiki=Shkodran Mustafi
+33|Adam Forshaw|MF|England|wiki=Adam Forshaw
+34|Shane Duffy|DF|Republic of Ireland|wiki=Shane Duffy
+34|Shane Duffy|DF|Republic of Ireland|wiki=Shane Duffy (soccer player)
+35|Kieran Agard|FW|England|wiki=Kieran Agard
+37|Jose Baxter|FW|England|wiki=Jose Baxter
+38|James Wallace|MF|England|wiki=James Wallace (footballer, born 1991)

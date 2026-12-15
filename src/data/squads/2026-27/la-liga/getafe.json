@@ -1,0 +1,162 @@
+{
+  "season": "2026-27",
+  "competition": "la-liga",
+  "team": "getafe",
+  "source": "https://en.wikipedia.org/wiki/Getafe_CF",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "8en8n2",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "2xswt7",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "dq59k4",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5bmcfw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qspmjd",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "rezyt4",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fe5247",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "q6brjv",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "h4znjk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jnnfxa",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "nkd5xc",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6xd3mw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "nzhjtq",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jm9ec5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "p33wbp",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6fyb9v",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kb8amh",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "scsnas",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "s6hrst",
+      "status": "squad",
+      "otherClub": "Como",
+      "otherTeam": "como"
+    },
+    {
+      "number": 21,
+      "player": "akm3ag",
+      "status": "squad",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 22,
+      "player": "wsfv2s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "k8ent3",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 24,
+      "player": "z7yckr",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "2vm255",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": null,
+      "player": "5ce5r9",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": null,
+      "player": "884qq2",
+      "status": "loaned-out",
+      "otherClub": "Unionistas"
+    },
+    {
+      "number": null,
+      "player": "dj67md",
+      "status": "loaned-out",
+      "otherClub": "Real Unión"
+    },
+    {
+      "number": null,
+      "player": "556asa",
+      "status": "loaned-out",
+      "otherClub": "Volos"
+    }
+  ]
+}

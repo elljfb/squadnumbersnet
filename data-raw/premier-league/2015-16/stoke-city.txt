@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Stoke_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jack Butland|GK|England|wiki=Jack Butland
+2|Phil Bardsley|DF|Scotland|wiki=Phil Bardsley
+3|Erik Pieters|DF|Netherlands|wiki=Erik Pieters
+5|Marc Muniesa|DF|Spain|wiki=Marc Muniesa
+6|Glenn Whelan|MF|Republic of Ireland|wiki=Glenn Whelan
+7|Stephen Ireland|MF|Republic of Ireland|wiki=Stephen Ireland
+8|Glen Johnson|DF|England|wiki=Glen Johnson (English footballer)
+9|Peter Odemwingie|FW|Nigeria|wiki=Peter Odemwingie
+10|Marko Arnautović|FW|Austria|wiki=Marko Arnautović
+11|Joselu|FW|Spain|wiki=Joselu
+12|Marc Wilson|DF|Republic of Ireland|wiki=Marc Wilson (Irish footballer)
+14|Ibrahim Afellay|MF|Netherlands|wiki=Ibrahim Afellay
+15|Marco van Ginkel|MF|Netherlands|wiki=Marco van Ginkel
+16|Charlie Adam|MF|Scotland|wiki=Charlie Adam
+17|Ryan Shawcross|DF|England|wiki=Ryan Shawcross
+18|Mame Biram Diouf|FW|Senegal|wiki=Mame Biram Diouf
+19|Jonathan Walters|FW|Republic of Ireland|wiki=Jonathan Walters
+20|Geoff Cameron|DF|United States|wiki=Geoff Cameron
+21|Giannelli Imbula|MF|France|wiki=Giannelli Imbula
+21|Steve Sidwell|MF|England|wiki=Steve Sidwell
+22|Xherdan Shaqiri|MF|Switzerland|wiki=Xherdan Shaqiri
+23|Dionatan Teixeira|DF|Slovakia|wiki=Dionatan Teixeira
+24|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+25|Peter Crouch|FW|England|wiki=Peter Crouch
+26|Philipp Wollscheid|DF|Germany|wiki=Philipp Wollscheid
+27|Bojan|FW|Spain|wiki=Bojan Krkić
+29|Jakob Haugaard|GK|Denmark|wiki=Jakob Haugaard
+34|Ollie Shenton|MF|England|wiki=Ollie Shenton

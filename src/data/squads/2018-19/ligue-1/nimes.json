@@ -1,0 +1,153 @@
+{
+  "season": "2018-19",
+  "competition": "ligue-1",
+  "team": "nimes",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_N%C3%AEmes_Olympique_season",
+  "verified": false,
+  "captain": "xb3cpq",
+  "entries": [
+    {
+      "number": 1,
+      "player": "gz65km",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "85j8a7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mz6pqb",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vq5xdj",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 7,
+      "player": "3mwgtk",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qgvwfb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "9ggg58",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "j56x5a",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "x256bm",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "yp2y7g",
+      "status": "squad",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    },
+    {
+      "number": 14,
+      "player": "6kxbb9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wgqdxn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ssbdnb",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "n3kcq3",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "syazxj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ytdk7e",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xb3cpq",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "m4xaf8",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "yy4qzz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7xkh4d",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "kpwv6p",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "5qqgf3",
+      "status": "squad",
+      "otherClub": "Angers",
+      "otherTeam": "angers"
+    },
+    {
+      "number": 26,
+      "player": "wxdrs3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "8n7s8e",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8zwa42",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "atzgbh",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6fv7e4",
+      "status": "squad",
+      "otherClub": "Bordeaux",
+      "otherTeam": "bordeaux"
+    }
+  ]
+}

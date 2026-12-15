@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/1997%E2%80%9398_Everton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Neville Southall|GK|Wales|wiki=Neville Southall
+2|Earl Barrett|DF|England|wiki=Earl Barrett
+3|Andy Hinchcliffe|DF|England|wiki=Andy Hinchcliffe
+4|Danny Williamson|MF|England|wiki=Danny Williamson (footballer)
+5|Dave Watson|DF|England|wiki=Dave Watson
+6|Terry Phelan|DF|Republic of Ireland|wiki=Terry Phelan
+7|Graham Stuart|MF|England|wiki=Graham Stuart (footballer)
+7|Mickaël Madar|FW|France|wiki=Mickaël Madar
+8|Nick Barmby|MF|England|wiki=Nick Barmby
+9|Duncan Ferguson|FW|Scotland|wiki=Duncan Ferguson
+10|Don Hutchison|MF|Scotland|wiki=Don Hutchison
+10|Gary Speed|MF|Wales|wiki=Gary Speed
+11|John Spencer|FW|Scotland|wiki=John Spencer (Scottish footballer)|club=QPR
+12|Craig Short|DF|England|wiki=Craig Short
+13|Paul Gerrard|GK|England|wiki=Paul Gerrard
+14|Tony Grant|MF|England|wiki=Tony Grant (English footballer)
+15|Claus Thomsen|DF|Denmark|wiki=Claus Thomsen
+15|Peter Beagrie|MF|England|wiki=Peter Beagrie|club=Bradford City
+16|Michael Branch|FW|England|wiki=Michael Branch (footballer)
+17|Gareth Farrelly|MF|Republic of Ireland|wiki=Gareth Farrelly
+18|Joe Parkinson|MF|England|wiki=Joe Parkinson
+19|John Oster|MF|Wales|wiki=John Oster
+20|Tony Thomas|DF|England|wiki=Tony Thomas (footballer)
+21|Mitch Ward|MF|England|wiki=Mitch Ward
+22|Gavin McCann|MF|England|wiki=Gavin McCann
+23|Carl Tiler|DF|England|wiki=Carl Tiler
+24|Jon O'Connor|DF|England|wiki=Jon O'Connor
+25|Michael Ball|DF|England|wiki=Michael Ball (footballer)
+26|Graham Allen|DF|England|wiki=Graham Allen (footballer)
+27|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne
+28|Slaven Bilić|DF|Croatia|wiki=Slaven Bilić
+29|Danny Cadamarteri|FW|England|wiki=Danny Cadamarteri
+30|Phil Jevons|FW|England|wiki=Phil Jevons
+31|Thomas Myhre|GK|Norway|wiki=Thomas Myhre
+32|John O'Kane|DF|England|wiki=John O'Kane
+33|John O'Toole|GK|England
+34|Francis Jeffers|FW|England|wiki=Francis Jeffers
+[left]
+32|Chris Lane|MF|England|club=Hereford United
+35|John Hills|DF|England|wiki=John Hills (footballer)|club=Blackpool

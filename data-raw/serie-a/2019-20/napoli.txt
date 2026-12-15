@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_SSC_Napoli_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alex Meret|GK|Italy|wiki=Alex Meret
+2|Kévin Malcuit|DF|France|wiki=Kévin Malcuit
+4|Diego Demme|MF|Germany|wiki=Diego Demme
+5|Allan|MF|Brazil|wiki=Allan (footballer, born 1991)
+6|Mário Rui|DF|Portugal|wiki=Mário Rui
+7|José Callejón|FW|Spain|wiki=José Callejón
+8|Fabián Ruiz|MF|Spain|wiki=Fabián Ruiz
+9|Fernando Llorente|FW|Spain|wiki=Fernando Llorente
+11|Hirving Lozano|FW|Mexico|wiki=Hirving Lozano
+12|Eljif Elmas|MF|North Macedonia|wiki=Eljif Elmas
+13|Sebastiano Luperto|DF|Italy|wiki=Sebastiano Luperto
+14|Dries Mertens|FW|Belgium|wiki=Dries Mertens
+19|Nikola Maksimović|DF|Serbia|wiki=Nikola Maksimović
+20|Piotr Zieliński|MF|Poland|wiki=Piotr Zieliński
+21|Matteo Politano|FW|Italy|wiki=Matteo Politano
+22|Giovanni Di Lorenzo|DF|Italy|wiki=Giovanni Di Lorenzo
+23|Elseid Hysaj|DF|Albania|wiki=Elseid Hysaj
+24|Lorenzo Insigne|FW|Italy|wiki=Lorenzo Insigne
+25|David Ospina|GK|Colombia|wiki=David Ospina
+26|Kalidou Koulibaly|DF|Senegal|wiki=Kalidou Koulibaly
+27|Orestis Karnezis|GK|Greece|wiki=Orestis Karnezis
+31|Faouzi Ghoulam|DF|Algeria|wiki=Faouzi Ghoulam
+34|Amin Younes|MF|Germany|wiki=Amin Younes
+44|Kostas Manolas|DF|Greece|wiki=Kostas Manolas
+68|Stanislav Lobotka|MF|Slovakia|wiki=Stanislav Lobotka
+70|Gianluca Gaetano|MF|Italy|wiki=Gianluca Gaetano
+99|Arkadiusz Milik|FW|Poland|wiki=Arkadiusz Milik

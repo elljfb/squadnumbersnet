@@ -1,0 +1,49 @@
+---
+import PlayerLink from './PlayerLink.astro';
+import ShirtNumber from './ShirtNumber.astro';
+import { url, type Assignment } from '../lib/data';
+
+interface Props {
+  rows: Assignment[];
+  /** 'squad' shows "on loan from", 'loaned-out' shows "on loan to". */
+  kind?: 'squad' | 'loaned-out' | 'left';
+}
+const { rows, kind = 'squad' } = Astro.props;
+---
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">No.</th>
+        <th scope="col">Player</th>
+        <th scope="col">Pos</th>
+        <th scope="col" class="hide-sm">Nationality</th>
+        <th scope="col">{kind === 'squad' ? 'Notes' : kind === 'left' ? 'Moved to' : 'On loan at'}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map((a) => (
+        <tr>
+          <td class="num"><ShirtNumber number={a.number} team={a.team} /></td>
+          <td><PlayerLink player={a.player} /></td>
+          <td class="muted">{a.player.position}</td>
+          <td class="muted hide-sm">{a.player.nationality}</td>
+          <td>
+            {a.isCaptain && <span class="tag captain">Captain</span>}{' '}
+            {a.otherClub && (
+              kind === 'squad'
+                ? <span class="tag loan">On loan</span>
+                : null
+            )}{' '}
+            {a.otherClub && (
+              <span class="muted">
+                {kind === 'squad' ? 'from ' : ''}
+                {a.otherTeam ? <a href={url.team(a.otherTeam)}>{a.otherClub}</a> : a.otherClub}
+              </span>
+            )}
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

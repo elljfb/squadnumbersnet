@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Leicester_City_F.C._season
+# verified: false
+# captain: Steve Walsh
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kevin Poole|GK|England|wiki=Kevin Poole
+2|Simon Grayson|DF|England|wiki=Simon Grayson
+3|Mike Whitlow|DF|England|wiki=Mike Whitlow
+4|Julian Watts|DF|England|wiki=Julian Watts
+5|Steve Walsh|DF|England|wiki=Steve Walsh (footballer)
+6|Muzzy Izzet|MF|Turkey|wiki=Muzzy Izzet
+7|Neil Lennon|MF|Northern Ireland|wiki=Neil Lennon
+8|Scott Taylor|MF|England|wiki=Scott Taylor (footballer born 1970)
+9|Steve Claridge|FW|England|wiki=Steve Claridge
+10|Garry Parker|MF|England|wiki=Garry Parker
+11|Emile Heskey|FW|England|wiki=Emile Heskey
+12|Mark Robins|FW|England|wiki=Mark Robins
+13|Kasey Keller|GK|United States|wiki=Kasey Keller
+14|Colin Hill|DF|England|wiki=Colin Hill (footballer)
+15|Pontus Kåmark|DF|Sweden|wiki=Pontus Kåmark
+16|Franck Rolling|DF|France|wiki=Franck Rolling
+17|Spencer Prior|DF|England|wiki=Spencer Prior
+18|Matt Elliott|DF|Scotland|wiki=Matt Elliott (footballer)
+19|Rob Ullathorne|DF|England|wiki=Robert Ullathorne
+20|Ian Marshall|FW|England|wiki=Ian Marshall (English footballer)
+21|Jamie Lawrence|MF|Jamaica|wiki=Jamie Lawrence (footballer, born 1970)
+22|Neil Lewis|DF|England|wiki=Neil Lewis (footballer)
+24|Steve Guppy|MF|England|wiki=Steve Guppy
+25|Stuart Wilson|MF|England|wiki=Stuart Wilson (footballer)
+26|Stuart Campbell|MF|Scotland|wiki=Stuart Campbell (footballer)
+28|Sascha Lenhart|MF|Germany|wiki=Sascha Lenhart
+[left]
+24|Jimmy Willis|DF|England|wiki=Jimmy Willis (footballer)
+24|Stuart Slater|MF|England|wiki=Stuart Slater|club=Watford

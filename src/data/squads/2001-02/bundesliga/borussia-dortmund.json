@@ -1,0 +1,195 @@
+{
+  "season": "2001-02",
+  "competition": "bundesliga",
+  "team": "borussia-dortmund",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Borussia_Dortmund_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "qqbkbm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "aendcz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "gqnnsb",
+      "status": "squad",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": 4,
+      "player": "7wphb3",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tjq4zb",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "yzvx9q",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "cfd338",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "rp6ta3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qy2vxb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "k65pzd",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "6pzym7",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "myejsd",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "fjreat",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "q2n8pz",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "24c54b",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cn5s57",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "eths7v",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "a8p4sy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "nkp3eb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "frq32h",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nactj4",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "g63k45",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "yf6jsd",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "xfd3m3",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "xzjnnp",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "j42ejg",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "hh7yej",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "x9h93k",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "e5f8td",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "c562wk",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "966aqt",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "66qm49",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "56fhy2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "a98thz",
+      "status": "left",
+      "otherClub": "Bolton Wanderers",
+      "otherTeam": "bolton-wanderers"
+    },
+    {
+      "number": 16,
+      "player": "7ypa9d",
+      "status": "left"
+    },
+    {
+      "number": 40,
+      "player": "gg2vvs",
+      "status": "left",
+      "otherClub": "Hannover 96",
+      "otherTeam": "hannover-96"
+    }
+  ]
+}

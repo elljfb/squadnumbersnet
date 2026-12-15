@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Empoli_FC_season
+# verified: false
+# captain: Davide Moro
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Luca Castellazzi|GK|Italy|wiki=Luca Castellazzi
+1|Maurizio Pugliesi|GK|Italy|wiki=Maurizio Pugliesi
+2|Vincent Laurini|DF|France|wiki=Vincent Laurini
+5|Davide Moro|MF|Italy|wiki=Davide Moro
+5|Riccardo Saponara|MF|Italy|wiki=Riccardo Saponara
+6|Mirko Valdifiori|MF|Italy|wiki=Mirko Valdifiori
+7|Massimo Maccarone|MF|Italy|wiki=Massimo Maccarone
+8|Franco Signorelli|MF|Venezuela|wiki=Franco Signorelli
+9|Levan Mchedlidze|FW|Georgia|wiki=Levan Mchedlidze
+10|Francesco Tavano|FW|Italy|wiki=Francesco Tavano
+11|Daniele Croce|MF|Italy|wiki=Daniele Croce
+13|Diego Laxalt|MF|Uruguay|wiki=Diego Laxalt
+16|Matteo Biggeri|GK|Italy
+17|Tiberio Guarente|MF|Italy|wiki=Tiberio Guarente
+18|Simone Verdi|MF|Italy|wiki=Simone Verdi|club=Torino
+19|Federico Barba|DF|Italy|wiki=Federico Barba
+20|Manuel Pucciarelli|FW|Italy|wiki=Manuel Pucciarelli
+21|Mário Rui|DF|Portugal|wiki=Mário Rui
+22|Matteo Bianchetti|DF|Italy|wiki=Matteo Bianchetti
+23|Elseid Hysaj|DF|Albania|wiki=Elseid Hysaj
+24|Daniele Rugani|DF|Italy|wiki=Daniele Rugani|club=Juventus
+25|Joshua Brillante|MF|Australia|wiki=Joshua Brillante
+25|Matteo Bachini|DF|Italy
+26|Lorenzo Tonelli|DF|Italy|wiki=Lorenzo Tonelli
+27|Ludovico Gargiulo|MF|Italy|wiki=Ludovico Gargiulo
+27|Piotr Zieliński|MF|Poland|wiki=Piotr Zieliński
+28|Davide Bassi|GK|Italy|wiki=Davide Bassi
+30|Andrea Gemignani|DF|Italy|wiki=Andrea Gemignani
+32|Alessandro Giacomel|GK|Italy|wiki=Alessandro Giacomel
+33|Luigi Sepe|GK|Italy|wiki=Luigi Sepe|club=Napoli
+50|Michele Somma|DF|Italy|wiki=Michele Somma
+58|Luca Martinelli|DF|Italy|wiki=Luca Martinelli
+77|Irakli Shekiladze|FW|Georgia|wiki=Irakli Shekiladze
+88|Matías Vecino|MF|Uruguay|wiki=Matías Vecino
+95|Emanuele Rovini|FW|Italy
+99|Rodrigo Aguirre|FW|Uruguay|wiki=Rodrigo Aguirre|club=Udinese

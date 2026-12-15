@@ -1,0 +1,212 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "koln",
+  "source": "https://en.wikipedia.org/wiki/1._FC_K%C3%B6ln",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "8v25e4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "w5ma6x",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "j5ys59",
+      "status": "squad",
+      "otherClub": "Crystal Palace",
+      "otherTeam": "crystal-palace"
+    },
+    {
+      "number": 4,
+      "player": "54jtdd",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3ateb2",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "j9ctjy",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "a4w56y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "cgqhg3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "p3reff",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "y84ckt",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "nct63x",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8q95vh",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ewrn44",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kz25hf",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bzs3g9",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xratt2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ykqmhd",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "v2cwvv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "wzghdy",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "vqqmvp",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "yayr79",
+      "status": "squad",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": 28,
+      "player": "qxnqey",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "t93hm9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ggaycr",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "k82z37",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "2gh7f3",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "efcygr",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "3vwghw",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "5938x3",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "zzjhgk",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 49,
+      "player": "vvwbp2",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wpt9d2",
+      "status": "left",
+      "otherClub": "VfL Osnabrück"
+    },
+    {
+      "number": null,
+      "player": "prfd7h",
+      "status": "left",
+      "otherClub": "Roda JC"
+    },
+    {
+      "number": null,
+      "player": "ckh83b",
+      "status": "left",
+      "otherClub": "Rot-Weiss Essen"
+    },
+    {
+      "number": null,
+      "player": "bk3np5",
+      "status": "left",
+      "otherClub": "OB"
+    },
+    {
+      "number": null,
+      "player": "3vyths",
+      "status": "left",
+      "otherClub": "Widzew Łódź"
+    },
+    {
+      "number": null,
+      "player": "d9mj3v",
+      "status": "left",
+      "otherClub": "Thun"
+    },
+    {
+      "number": null,
+      "player": "5c68k4",
+      "status": "left",
+      "otherClub": "St. Pauli"
+    }
+  ]
+}

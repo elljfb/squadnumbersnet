@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Getafe_Club_de_F%C3%BAtbol_2024-2025
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Jiří Letáček|GK|Czech Republic|wiki=Jiří Letáček
+2|Djené|DF|Togo|wiki=Djené
+3|Fabrizio Angileri|DF|Argentina|wiki=Fabrizio Angileri
+4|Juan Berrocal|DF|Spain|wiki=Juan Berrocal
+5|Luis Milla|MF|Spain|wiki=Luis Milla (footballer, born 1994)
+6|Christantus Uche|MF|Nigeria|wiki=Christantus Uche
+7|Álex Sola|FW|Spain|wiki=Álex Sola
+8|Mauro Arambarri|MF|Uruguay|wiki=Mauro Arambarri
+9|Borja Mayoral|FW|Spain|wiki=Borja Mayoral
+10|Bertuğ Yıldırım|FW|Turkey|wiki=Bertuğ Yıldırım
+11|Ramón Terrats|MF|Spain|wiki=Ramon Terrats
+12|Allan Nyom|DF|Cameroon|wiki=Allan Nyom
+13|David Soria|GK|Spain|wiki=David Soria
+14|Juan Bernat|DF|Spain|wiki=Juan Bernat
+15|Omar Alderete|DF|Paraguay|wiki=Omar Alderete
+16|Diego Rico|DF|Spain|wiki=Diego Rico
+17|Carles Pérez|FW|Spain|wiki=Carles Pérez
+18|Álvaro Rodríguez|FW|Uruguay|wiki=Álvaro Rodríguez (footballer, born 2004)
+19|Peter González|FW|Dominican Republic|wiki=Peter González (footballer)
+20|Yellu Santiago|MF|Serbia|wiki=Yellu Santiago
+21|Juan Iglesias|DF|Spain|wiki=Juan Iglesias
+22|Domingos Duarte|DF|Portugal|wiki=Domingos Duarte
+24|Juanmi|FW|Spain|wiki=Juanmi (footballer, born 1993)
+26|Alberto Risco|MF|Spain|wiki=Alberto Risco
+28|Ismael Bekhoucha|DF|Spain|wiki=Ismael Bekhoucha
+29|Coba da Costa|FW|Spain|wiki=Coba da Costa
+30|Gorka Rivera|FW|Spain
+34|David Argüelles|DF|Spain
+36|Abdoulaye Keita|FW|Spain
+[left]
+11|Carles Aleñá|MF|Spain|wiki=Carles Aleñá
+27|Nabil Aberdin|DF|Morocco|wiki=Nabil Aberdin
+31|John Patrick|DF|Republic of Ireland|wiki=John Patrick (footballer, born 2003)

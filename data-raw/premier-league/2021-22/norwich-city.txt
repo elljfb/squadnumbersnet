@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Norwich_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tim Krul|GK|Netherlands|wiki=Tim Krul
+2|Max Aarons|DF|England|wiki=Max Aarons
+3|Sam Byram|DF|England|wiki=Sam Byram
+4|Ben Gibson|DF|England|wiki=Ben Gibson
+5|Grant Hanley|DF|Scotland|wiki=Grant Hanley
+6|Christoph Zimmermann|DF|Germany|wiki=Christoph Zimmermann
+7|Lukas Rupp|MF|Germany|wiki=Lukas Rupp
+8|Billy Gilmour|MF|Scotland|wiki=Billy Gilmour (footballer)
+9|Jordan Hugill|FW|England|wiki=Jordan Hugill
+10|Kieran Dowell|MF|England|wiki=Kieran Dowell
+11|Przemysław Płacheta|MF|Poland|wiki=Przemysław Płacheta
+14|Todd Cantwell|MF|England|wiki=Todd Cantwell
+15|Ozan Kabak|DF|Turkey|wiki=Ozan Kabak
+16|Mathias Normann|MF|Norway|wiki=Mathias Normann
+17|Milot Rashica|MF|Kosovo|wiki=Milot Rashica
+18|Christos Tzolis|MF|Greece|wiki=Christos Tzolis
+19|Jacob Sørensen|MF|Denmark|wiki=Jacob Sørensen (footballer, born 1998)
+20|Pierre Lees-Melou|MF|France|wiki=Pierre Lees-Melou
+21|Brandon Williams|DF|England|wiki=Brandon Williams (footballer)
+22|Teemu Pukki|FW|Finland|wiki=Teemu Pukki
+23|Kenny McLean|MF|Scotland|wiki=Kenny McLean
+24|Josh Sargent|FW|United States|wiki=Josh Sargent
+25|Onel Hernández|MF|Cuba|wiki=Onel Hernández
+26|Bali Mumba|DF|England|wiki=Bali Mumba
+28|Angus Gunn|GK|England|wiki=Angus Gunn
+30|Dimitris Giannoulis|DF|Greece|wiki=Dimitris Giannoulis
+31|Sam McCallum|DF|England|wiki=Sam McCallum
+33|Michael McGovern|GK|Northern Ireland|wiki=Michael McGovern (footballer)
+35|Adam Idah|FW|Republic of Ireland|wiki=Adam Idah
+40|Jonathan Tomkinson|DF|United States
+41|Abu Kamara|DF|England
+42|Liam Gibbs|MF|England|wiki=Liam Gibbs
+43|Tom Dickson-Peters|FW|Scotland
+44|Andrew Omobamidele|DF|Republic of Ireland|wiki=Andrew Omobamidele
+45|Tony Springett|MF|Republic of Ireland|wiki=Tony Springett
+46|Jonathan Rowe|FW|England|wiki=Jonathan Rowe (footballer, born 2003)
+58|Jon McCracken|GK|Scotland
+-|Danel Sinani|MF|Luxembourg|wiki=Danel Sinani
+-|Daniel Barden|GK|Wales|wiki=Daniel Barden (footballer)
+-|Josh Martin|FW|England|wiki=Josh Martin (footballer)
+-|Josip Drmić|FW|Switzerland|wiki=Josip Drmić
+-|Louis Thompson|MF|Wales|wiki=Louis Thompson
+-|Sebastian Soto|FW|United States|wiki=Sebastian Soto (soccer, born 2000)
+-|Timm Klose|DF|Switzerland|wiki=Timm Klose
+-|Tom Trybull|MF|Germany|wiki=Tom Trybull

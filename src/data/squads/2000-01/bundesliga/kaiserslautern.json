@@ -1,0 +1,167 @@
+{
+  "season": "2000-01",
+  "competition": "bundesliga",
+  "team": "kaiserslautern",
+  "source": "https://en.wikipedia.org/wiki/2000%E2%80%9301_1._FC_Kaiserslautern_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "4jhnh6",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "wsgb22",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "erdj8n",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "j7eett",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "kneenh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8mr2gm",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "7vsjca",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "jfd2as",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qwb5sr",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "9dzjpa",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "4hdy6e",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "r69sfn",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jabfp9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "nvdkfk",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "vbfjp6",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "vwytxr",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "xppffb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "cckpjj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9aact5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "aqbga4",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "azpejx",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5da7r4",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "9fqdmq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "exbxg5",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "36hsk6",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "3eprd9",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "97e2cg",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "jxfrdc",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "nmwjyx",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ha3ajg",
+      "status": "left",
+      "otherClub": "FC Basel"
+    },
+    {
+      "number": 19,
+      "player": "w9ptdm",
+      "status": "left",
+      "otherClub": "Brescia",
+      "otherTeam": "brescia"
+    }
+  ]
+}

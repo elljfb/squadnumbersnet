@@ -1,0 +1,122 @@
+{
+  "season": "2026-27",
+  "competition": "premier-league",
+  "team": "everton",
+  "source": "https://en.wikipedia.org/wiki/Everton_F.C.",
+  "verified": false,
+  "captain": "rmpmkx",
+  "entries": [
+    {
+      "number": 1,
+      "player": "v9dcts",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "pbneq3",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "63hmcm",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tfyn4y",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "rmpmkx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "3mbzt6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4vxa8f",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 11,
+      "player": "4dndfx",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "7hg4d8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "y7nwke",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "px7rjy",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7nkg55",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "cggccb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "q3wtzf",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ccaakx",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jp93a6",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "4292t2",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "m3rxpw",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "rbw6ht",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "6xm99x",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "3scefn",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "teks7z",
+      "status": "loaned-out"
+    }
+  ]
+}

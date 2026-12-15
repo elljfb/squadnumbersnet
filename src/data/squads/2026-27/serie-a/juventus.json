@@ -1,0 +1,223 @@
+{
+  "season": "2026-27",
+  "competition": "serie-a",
+  "team": "juventus",
+  "source": "https://en.wikipedia.org/wiki/Juventus_FC",
+  "verified": false,
+  "captain": "347xh8",
+  "entries": [
+    {
+      "number": 1,
+      "player": "hr2g9m",
+      "status": "squad",
+      "otherClub": "VfL Wolfsburg",
+      "otherTeam": "wolfsburg"
+    },
+    {
+      "number": 2,
+      "player": "hhr8ga",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "5sd2hw",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "jrgb4g",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "347xh8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ca3n44",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6yndrb",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "7d2h66",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "dn34dp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "vegt6n",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "s7p9wz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hpqtx5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6zajaa",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "g5yx2n",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "86r62k",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "99r9wv",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "v22mj9",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wc2q6w",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ch8r5p",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "qyzz45",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4kv8jh",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xgheh9",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "vrn39g",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 26,
+      "player": "f39afg",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "23zf6m",
+      "status": "squad",
+      "otherClub": "Newcastle United",
+      "otherTeam": "newcastle-united"
+    },
+    {
+      "number": 29,
+      "player": "8smf3v",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 31,
+      "player": "5excs6",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "fy89gh",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "f36kg6",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "e8a96b",
+      "status": "loaned-out",
+      "otherClub": "Cremonese",
+      "otherTeam": "cremonese"
+    },
+    {
+      "number": null,
+      "player": "gk86tx",
+      "status": "loaned-out",
+      "otherClub": "Beşiktaş"
+    },
+    {
+      "number": null,
+      "player": "6qf3x6",
+      "status": "loaned-out",
+      "otherClub": "Avellino"
+    },
+    {
+      "number": null,
+      "player": "5qakse",
+      "status": "loaned-out",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": null,
+      "player": "3bcafs",
+      "status": "loaned-out",
+      "otherClub": "Carrarese"
+    },
+    {
+      "number": null,
+      "player": "zjh8f3",
+      "status": "loaned-out",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": null,
+      "player": "dmmmdm",
+      "status": "loaned-out",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": null,
+      "player": "tdnkbp",
+      "status": "loaned-out",
+      "otherClub": "Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": null,
+      "player": "vnemff",
+      "status": "loaned-out",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "season": "2022-23",
+  "competition": "ligue-1",
+  "team": "angers",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Angers_SCO_season",
+  "verified": false,
+  "captain": "5m4w4s",
+  "entries": [
+    {
+      "number": 1,
+      "player": "6fv7e4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "svcnsv",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "q4thg4",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "fz8sxn",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "e3axqg",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5m4w4s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ya7p87",
+      "status": "squad",
+      "otherClub": "Metz",
+      "otherTeam": "metz"
+    },
+    {
+      "number": 8,
+      "player": "5jeza6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "b4ynfp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "x3bsrb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "em5g5p",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "776agg",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jbz6e9",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ktp3p5",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xqqfmf",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2vmbmc",
+      "status": "squad",
+      "otherClub": "Brighton & Hove Albion",
+      "otherTeam": "brighton"
+    },
+    {
+      "number": 20,
+      "player": "mteyc7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "zbj28e",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zjwx8d",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "x75tqd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "6najd3",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "y28nwz",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "mqbcca",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "8rxp37",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "btys54",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "c52kfe",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "5beycm",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "42374y",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "yy4qzz",
+      "status": "squad"
+    },
+    {
+      "number": 94,
+      "player": "s3pymd",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_OGC_Nice_season
+# verified: false
+# captain: Dante
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Stanley Nsoki|DF|France|wiki=Stanley Nsoki
+3|Robson Bambu|DF|Brazil|wiki=Robson Bambu
+4|Dante|DF|Brazil|wiki=Dante (footballer)
+5|Flavius Daniliuc|DF|Austria|wiki=Flavius Daniliuc
+6|Morgan Schneiderlin|MF|France|wiki=Morgan Schneiderlin
+7|Myziane Maolida|FW|France|wiki=Myziane Maolida
+8|Pierre Lees-Melou|MF|France|wiki=Pierre Lees-Melou
+9|Kasper Dolberg|FW|Denmark|wiki=Kasper Dolberg
+10|Alexis Claude-Maurice|FW|France|wiki=Alexis Claude-Maurice
+11|Amine Gouiri|FW|France|wiki=Amine Gouiri
+12|Racine Coly|DF|Senegal|wiki=Racine Coly
+13|Hassane Kamara|DF|France|wiki=Hassane Kamara
+14|Dan Ndoye|FW|Switzerland|wiki=Dan Ndoye
+16|Teddy Boulhendi|GK|Algeria
+18|William Saliba|DF|France|wiki=William Saliba|club=Arsenal
+19|Khéphren Thuram|MF|France|wiki=Khéphren Thuram
+20|Youcef Atal|DF|Algeria|wiki=Youcef Atal
+21|Danilo Barbosa|MF|Brazil|wiki=Danilo Barbosa
+22|Rony Lopes|MF|Portugal|wiki=Rony Lopes|club=Sevilla
+23|Jordan Lotomba|DF|Switzerland|wiki=Jordan Lotomba
+24|Andy Pelmard|DF|France|wiki=Andy Pelmard
+25|Jean-Clair Todibo|DF|France|wiki=Jean-Clair Todibo|club=Barcelona
+27|Alexis Trouillet|MF|France|wiki=Alexis Trouillet
+28|Hicham Boudaoui|MF|Algeria|wiki=Hicham Boudaoui
+29|Jeff Reine-Adélaïde|MF|France|wiki=Jeff Reine-Adélaïde|club=Lyon
+30|Yoan Cardinale|GK|France|wiki=Yoan Cardinale
+32|Hicham Mahou|DF|France|wiki=Hicham Mahou
+33|Théo Pionnier|DF|France|wiki=Théo Pionnier
+34|Deji Sotona|FW|Republic of Ireland|wiki=Deji Sotona
+35|Malik Sellouki|MF|France|wiki=Malik Sellouki
+36|Salim Ben Seghir|FW|France|wiki=Salim Ben Seghir
+38|Noah Crétier|DF|France|wiki=Noah Crétier
+40|Walter Benítez|GK|Argentina|wiki=Walter Benítez (footballer)
+[loaned-out]
+-|Armel Zohouri|DF|Ivory Coast|wiki=Armel Zohouri|club=Lausanne
+-|Evann Guessand|FW|France|wiki=Evann Guessand|club=Lausanne
+-|Ibrahim Cissé|DF|Ivory Coast|wiki=Ibrahim Cissé (Ivorian footballer)|club=Châteauroux
+-|Ihsan Sacko|FW|France|wiki=Ihsan Sacko|club=Cosenza
+-|Lucas Da Cunha|FW|France|wiki=Lucas Da Cunha|club=Lausanne
+-|Pedro Brazão|MF|Portugal|wiki=Pedro Brazão|club=Lausanne
+-|Trazié Thomas|MF|Ivory Coast|wiki=Trazié Thomas|club=Lausanne
+-|Wylan Cyprien|MF|France|wiki=Wylan Cyprien|club=Parma

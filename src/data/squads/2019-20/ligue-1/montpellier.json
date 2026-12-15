@@ -1,0 +1,165 @@
+{
+  "season": "2019-20",
+  "competition": "ligue-1",
+  "team": "montpellier",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Montpellier_HSC_season",
+  "verified": false,
+  "captain": "wnnnwe",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r9ms5a",
+      "status": "squad",
+      "otherClub": "Real Sociedad",
+      "otherTeam": "real-sociedad"
+    },
+    {
+      "number": 2,
+      "player": "fjtws3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zamsvd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zrkrmf",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "m3283y",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "pahd3s",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "795g7h",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "v6vdpq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fszy45",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "x256bm",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "vq5xdj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7chve5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wfnyy6",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "nfmac2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9xsezt",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wnnnwe",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "bgsbvx",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "r7q94e",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "9asxaz",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "786tsr",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "p8vqyj",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "wpjzn3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "59sa5j",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "j9mphx",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "f2w6n4",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "kgme73",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "rtydmq",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7a59d8",
+      "status": "loaned-out",
+      "otherClub": "FC Chambly"
+    },
+    {
+      "number": null,
+      "player": "mke3vy",
+      "status": "loaned-out",
+      "otherClub": "Quevilly-Rouen"
+    },
+    {
+      "number": null,
+      "player": "sjsvnj",
+      "status": "loaned-out",
+      "otherClub": "Béziers"
+    }
+  ]
+}

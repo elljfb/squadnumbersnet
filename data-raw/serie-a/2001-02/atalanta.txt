@@ -1,0 +1,36 @@
+# source: https://it.wikipedia.org/wiki/Atalanta_Bergamasca_Calcio_2001-2002
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Massimo Taibi|GK|Italy|wiki=Massimo Taibi
+2|Fabio Rustico|DF|Italy
+3|Gianpaolo Bellini|DF|Italy|wiki=Gianpaolo Bellini
+4|Massimo Paganin|DF|Italy|wiki=Massimo Paganin
+5|Alex Pinardi|MF|Italy|wiki=Alex Pinardi
+6|Ousmane Dabo|MF|France|wiki=Ousmane Dabo
+7|Daniele Berretta|MF|Italy|wiki=Daniele Berretta
+8|Luciano Zauri|MF|Italy|wiki=Luciano Zauri
+9|Fausto Rossini|FW|Italy|wiki=Fausto Rossini
+10|Luca Saudati|FW|Italy|wiki=Luca Saudati
+11|Gianni Comandini|FW|Italy|wiki=Gianni Comandini
+12|Davide Pinato|GK|Italy|wiki=Davide Pinato
+13|Piá|FW|Brazil|wiki=Piá (footballer, born 1982)
+15|Luca Cavalli|MF|Italy
+16|Vinicio Espinal|MF|Dominican Republic|wiki=Vinicio Espinal
+17|Pierluigi Orlandini|MF|Italy|wiki=Pierluigi Orlandini
+19|Damiano Zenoni|DF|Italy|wiki=Damiano Zenoni
+20|Massimo Carrera|DF|Italy|wiki=Massimo Carrera
+21|Corrado Colombo|FW|Italy|wiki=Corrado Colombo
+22|Alex Calderoni|GK|Italy|wiki=Alex Calderoni
+24|Fabiano|DF|Brazil|wiki=Fabiano (footballer, born 1982)
+26|Luigi Sala|DF|Italy|wiki=Luigi Sala
+27|Cristiano Doni|MF|Italy|wiki=Cristiano Doni
+29|Yuri Breviario|MF|Italy
+31|Paolo Foglio|DF|Italy|wiki=Paolo Foglio
+32|Cesare Natali|DF|Italy|wiki=Cesare Natali
+33|Gianluca Falsini|DF|Italy|wiki=Gianluca Falsini
+39|Rolando Bianchi|FW|Italy|wiki=Rolando Bianchi
+[left]
+23|Alessandro Rinaldi|MF|Italy|wiki=Alessandro Rinaldi (footballer)
+25|Federico Pettinà|MF|Italy

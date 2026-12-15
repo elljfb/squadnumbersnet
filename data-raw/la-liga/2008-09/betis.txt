@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Real_Betis_season
+# verified: false
+# captain: Juanito
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ricardo|GK|Portugal|wiki=Ricardo (footballer, born 1976)
+2|Melli|DF|Spain|wiki=Melli (Spanish footballer)
+3|Fernando Vega|DF|Spain|wiki=Fernando Vega (footballer, born 1984)
+4|Juanito|DF|Spain|wiki=Juan Gutiérrez Moreno
+5|David Rivas|DF|Spain|wiki=David Rivas
+6|Branko Ilič|DF|Slovenia|wiki=Branko Ilič
+7|Juanma|MF|Spain|wiki=Juanma (footballer born 1981)
+8|Arzu|MF|Spain|wiki=Arzu (footballer)
+9|Sergio García|FW|Spain|wiki=Sergio García de la Fuente
+10|Edú|FW|Brazil|wiki=Luís Eduardo Schmidt
+11|Mark González|MF|Chile|wiki=Mark González
+12|Damià Abella|DF|Spain|wiki=Damià Abella
+13|Casto|GK|Spain|wiki=Casto (footballer)
+14|Capi|MF|Spain|wiki=Capi (footballer, born 1977)
+15|Fabián Monzón|DF|Argentina|wiki=Luciano Fabián Monzón
+16|Mariano Pavone|FW|Argentina|wiki=Mariano Pavone
+17|Ricardo Oliveira|FW|Brazil|wiki=Ricardo Oliveira
+18|Alberto Rivera|MF|Spain|wiki=Alberto Rivera Pizarro
+19|Xisco|FW|Spain|wiki=Xisco (footballer born 1980)
+20|Achille Emana|MF|Cameroon|wiki=Achille Emana
+21|Mehmet Aurélio|MF|Turkey|wiki=Mehmet Aurélio
+22|Willian Lima|DF|Brazil|wiki=Willian Lanes de Lima
+23|Nélson|DF|Portugal|wiki=Nélson Marcos
+25|David Odonkor|MF|Germany|wiki=David Odonkor
+27|Juande|MF|Spain|wiki=Juande
+30|Diego Segura|FW|Spain
+[loaned-out]
+-|Juan Pablo Caffa|MF|Argentina|wiki=Juan Pablo Caffa|club=Real Zaragoza
+-|Nano|DF|Spain|wiki=Nano (footballer, born 1984)|club=Real Valladolid

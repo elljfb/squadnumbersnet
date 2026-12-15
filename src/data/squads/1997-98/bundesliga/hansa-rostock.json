@@ -1,0 +1,149 @@
+{
+  "season": "1997-98",
+  "competition": "bundesliga",
+  "team": "hansa-rostock",
+  "source": "https://en.wikipedia.org/wiki/1997%E2%80%9398_FC_Hansa_Rostock_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "j4qx7n",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "b8dnw7",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "e2rbnh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "q3pxdq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "kqgrjr",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gwre3k",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "caaaga",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "7mfceg",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "gzkgpk",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "t3kevz",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qy53xj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "y4wz8m",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "wmcws4",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6t4st9",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "mc3kpp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "9n88dh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5n6dk2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8pf8d7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fp4fr5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "mq27rf",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "x8hfkw",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "tst8ph",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "37chqa",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rsxxbw",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zgvwrv",
+      "status": "left",
+      "otherClub": "Fortuna Düsseldorf",
+      "otherTeam": "fortuna-dusseldorf"
+    },
+    {
+      "number": 6,
+      "player": "m5vps4",
+      "status": "left",
+      "otherClub": "1. FC Nürnberg",
+      "otherTeam": "nurnberg"
+    },
+    {
+      "number": 11,
+      "player": "nxbhs8",
+      "status": "left",
+      "otherClub": "Carl Zeiss Jena"
+    }
+  ]
+}

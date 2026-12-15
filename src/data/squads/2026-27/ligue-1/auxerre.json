@@ -1,0 +1,200 @@
+{
+  "season": "2026-27",
+  "competition": "ligue-1",
+  "team": "auxerre",
+  "source": "https://en.wikipedia.org/wiki/AJ_Auxerre",
+  "verified": false,
+  "captain": "7cn8hk",
+  "entries": [
+    {
+      "number": 1,
+      "player": "7gpch5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "v56xkv",
+      "status": "squad",
+      "otherClub": "Lens",
+      "otherTeam": "lens"
+    },
+    {
+      "number": 4,
+      "player": "s2wnjd",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7cn8hk",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "hgryne",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "7w85pf",
+      "status": "squad",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 13,
+      "player": "j3x897",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "7q7636",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "tq9r8j",
+      "status": "squad",
+      "otherClub": "Saint-Étienne",
+      "otherTeam": "saint-etienne"
+    },
+    {
+      "number": 18,
+      "player": "xgz9x5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mfvx93",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qjnze9",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "q6mg8p",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "83zbpz",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "bhaman",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "7tfx4q",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ykc6ph",
+      "status": "squad",
+      "otherClub": "Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": 29,
+      "player": "j8n8g9",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "hfn2tk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "cx6nty",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "gbwb76",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "wa27cc",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "6t8gnq",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "enjdt8",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "vcfwrp",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "8sscgg",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "9kwmy9",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "wykyx8",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "n4snnw",
+      "status": "squad"
+    },
+    {
+      "number": 93,
+      "player": "ynxwrh",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ts3sqw",
+      "status": "loaned-out",
+      "otherClub": "Piast Gliwice"
+    },
+    {
+      "number": null,
+      "player": "926t4r",
+      "status": "loaned-out",
+      "otherClub": "Dynamo Moscow"
+    },
+    {
+      "number": null,
+      "player": "fpq9sp",
+      "status": "loaned-out",
+      "otherClub": "Viborg"
+    },
+    {
+      "number": null,
+      "player": "zfdt2f",
+      "status": "loaned-out",
+      "otherClub": "Bolton Wanderers",
+      "otherTeam": "bolton-wanderers"
+    },
+    {
+      "number": null,
+      "player": "7mv8c9",
+      "status": "loaned-out",
+      "otherClub": "Bastia",
+      "otherTeam": "bastia"
+    }
+  ]
+}

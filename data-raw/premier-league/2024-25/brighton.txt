@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Brighton_%26_Hove_Albion_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Bart Verbruggen|GK|Netherlands|wiki=Bart Verbruggen
+2|Tariq Lamptey|DF|Ghana|wiki=Tariq Lamptey
+3|Igor Julio|DF|Brazil|wiki=Igor Julio
+4|Adam Webster|DF|England|wiki=Adam Webster (footballer, born 1995)
+5|Lewis Dunk|DF|England|wiki=Lewis Dunk
+6|James Milner|MF|England|wiki=James Milner
+7|Solly March|MF|England|wiki=Solly March
+8|Brajan Gruda|MF|Germany|wiki=Brajan Gruda
+9|João Pedro|FW|Brazil|wiki=João Pedro (footballer, born 2001)
+10|Julio Enciso|MF|Paraguay|wiki=Julio Enciso (footballer, born 2004)
+11|Billy Gilmour|MF|Scotland|wiki=Billy Gilmour
+11|Simon Adingra|MF|Ivory Coast|wiki=Simon Adingra
+14|Georginio Rutter|FW|France|wiki=Georginio Rutter
+15|Jakub Moder|MF|Poland|wiki=Jakub Moder
+16|Eiran Cashin|DF|Republic of Ireland|wiki=Eiran Cashin
+17|Yankuba Minteh|MF|Gambia|wiki=Yankuba Minteh
+18|Danny Welbeck|FW|England|wiki=Danny Welbeck
+20|Carlos Baleba|MF|Cameroon|wiki=Carlos Baleba
+22|Kaoru Mitoma|MF|Japan|wiki=Kaoru Mitoma
+23|Jason Steele|GK|England|wiki=Jason Steele (footballer)
+24|Ferdi Kadıoğlu|DF|Turkey|wiki=Ferdi Kadıoğlu
+25|Diego Gómez|MF|Paraguay|wiki=Diego Gómez (Paraguayan footballer)
+26|Yasin Ayari|MF|Sweden|wiki=Yasin Ayari
+27|Mats Wieffer|MF|Netherlands|wiki=Mats Wieffer
+28|Evan Ferguson|FW|Republic of Ireland|wiki=Evan Ferguson
+29|Jan Paul van Hecke|DF|Netherlands|wiki=Jan Paul van Hecke
+30|Pervis Estupiñán|DF|Ecuador|wiki=Pervis Estupiñán
+32|Cameron Peupion|MF|Australia|wiki=Cameron Peupion
+33|Matt O'Riley|MF|Denmark|wiki=Matt O'Riley
+34|Joël Veltman|DF|Netherlands|wiki=Joël Veltman
+37|Jensen Weir|MF|England|wiki=Jensen Weir
+41|Jack Hinshelwood|MF|England|wiki=Jack Hinshelwood
+44|Ruairi McConville|DF|Northern Ireland|wiki=Ruairi McConville
+47|Imari Samuels|DF|England|wiki=Imari Samuels
+49|Odel Offiah|DF|England|wiki=Odel Offiah
+51|Mark O'Mahony|FW|Republic of Ireland|wiki=Mark O'Mahony
+72|Harry Howell|MF|England|wiki=Harry Howell (footballer)
+-|Jeremy Sarmiento|MF|Ecuador|wiki=Jeremy Sarmiento

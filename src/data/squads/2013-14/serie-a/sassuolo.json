@@ -1,0 +1,183 @@
+{
+  "season": "2013-14",
+  "competition": "serie-a",
+  "team": "sassuolo",
+  "source": "https://en.wikipedia.org/wiki/2013%E2%80%9314_US_Sassuolo_Calcio_season",
+  "verified": false,
+  "captain": "kj48z5",
+  "entries": [
+    {
+      "number": 1,
+      "player": "erxv23",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "pwstv6",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "mafgjh",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kj48z5",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "myw8vs",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "kwesr4",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "npaava",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "766qsm",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 9,
+      "player": "g8hs5y",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "g35mzp",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "eexysr",
+      "status": "squad",
+      "otherClub": "Dinamo București"
+    },
+    {
+      "number": 14,
+      "player": "tyz7gs",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "mbmcw5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "5esnwz",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "hcsnak",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "pj75se",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 20,
+      "player": "5q2f2m",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "6qj9b9",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "8bay5e",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6h4nn2",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "mgv7yv",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "pvn492",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "m6jh2j",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "m3283y",
+      "status": "squad",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": 45,
+      "player": "prk87h",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "z97k6m",
+      "status": "squad",
+      "otherClub": "Chievo",
+      "otherTeam": "chievo"
+    },
+    {
+      "number": 79,
+      "player": "zx9ajb",
+      "status": "squad"
+    },
+    {
+      "number": 83,
+      "player": "mfwpnh",
+      "status": "squad"
+    },
+    {
+      "number": 86,
+      "player": "zyjtj2",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 87,
+      "player": "7rseb9",
+      "status": "squad",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": 96,
+      "player": "25xzr6",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "tw2s7r",
+      "status": "squad"
+    }
+  ]
+}

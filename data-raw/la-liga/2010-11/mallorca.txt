@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_RCD_Mallorca_season
+# verified: false
+# captain: José Nunes
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Germán Lux|GK|Argentina|wiki=Germán Lux
+3|João Victor|MF|Brazil|wiki=João Victor de Albuquerque Bruno
+4|Iván Ramis|DF|Spain|wiki=Iván Ramis
+5|Rubén|DF|Spain|wiki=Rubén González Rocha
+7|Michaël Pereira|MF|France|wiki=Michaël Pereira
+8|Emilio Nsue|DF|Spain|wiki=Emilio Nsue
+9|Pierre Webó|FW|Cameroon|wiki=Pierre Webó
+11|Chory Castro|MF|Uruguay|wiki=Chory Castro
+13|Dudu Aouate|GK|Israel|wiki=Dudu Aouate
+14|Akihiro Ienaga|MF|Japan|wiki=Akihiro Ienaga
+16|José Nunes|DF|Portugal|wiki=José Nunes
+17|Ayoze|DF|Spain|wiki=Ayoze Díaz Díaz
+18|Víctor|FW|Spain|wiki=Víctor Casadesús
+19|José Luis Martí|MF|Spain|wiki=José Luis Martí
+20|Jonathan de Guzmán|MF|Netherlands|wiki=Jonathan de Guzmán
+21|Martí Crespí|DF|Spain|wiki=Martí Crespí
+22|Pau Cendrós|DF|Spain|wiki=Pau Cendrós
+23|Enrique Corrales|DF|Spain|wiki=Enrique Corrales
+26|Sergi Enrich|FW|Spain|wiki=Sergi Enrich
+27|Sergio Tejera|MF|Spain|wiki=Sergio Tejera
+28|Tomás Pina Isla|MF|Spain|wiki=Tomás Pina
+29|Kevin|DF|Spain|wiki=Kevin García Martínez
+30|Tomeu Nadal|GK|Spain|wiki=Tomeu Nadal
+31|Abdón|DF|Spain|wiki=Abdón Prats
+33|Ximo Navarro|DF|Spain|wiki=Joaquín Navarro Jiménez
+[left]
+2|Edson Ratinho|DF|Brazil|wiki=Edson Ratinho|club=São Paulo
+10|Fernando Cavenaghi|FW|Argentina|wiki=Fernando Cavenaghi|club=Bordeaux
+15|Tuni|MF|Spain|wiki=Tuni (footballer)|club=Gimnàstic de Tarragona

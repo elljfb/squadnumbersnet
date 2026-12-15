@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Villarreal_CF_season
+# verified: false
+# captain: Mario Gaspar
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Asenjo|GK|Spain|wiki=Sergio Asenjo
+2|Mario Gaspar|DF|Spain|wiki=Mario Gaspar
+3|Raúl Albiol|DF|Spain|wiki=Raúl Albiol
+4|Pau Torres|DF|Spain|wiki=Pau Torres
+5|Dani Parejo|MF|Spain|wiki=Dani Parejo
+6|Étienne Capoue|MF|France|wiki=Étienne Capoue
+7|Gerard Moreno|FW|Spain|wiki=Gerard Moreno
+8|Juan Foyth|DF|Argentina|wiki=Juan Foyth
+9|Paco Alcácer|FW|Spain|wiki=Paco Alcácer
+10|Vicente Iborra|MF|Spain|wiki=Vicente Iborra
+11|Samuel Chukwueze|FW|Nigeria|wiki=Samuel Chukwueze
+12|Pervis Estupiñán|DF|Ecuador|wiki=Pervis Estupiñán
+13|Gerónimo Rulli|GK|Argentina|wiki=Gerónimo Rulli
+14|Manu Trigueros|MF|Spain|wiki=Manu Trigueros
+15|Arnaut Danjuma|FW|Netherlands|wiki=Arnaut Danjuma
+16|Boulaye Dia|FW|Senegal|wiki=Boulaye Dia
+17|Dani Raba|FW|Spain|wiki=Dani Raba
+17|Giovani Lo Celso|MF|Argentina|wiki=Giovani Lo Celso|club=Tottenham
+18|Alberto Moreno|DF|Spain|wiki=Alberto Moreno
+19|Francis Coquelin|MF|France|wiki=Francis Coquelin
+20|Rubén Peña|DF|Spain|wiki=Rubén Peña
+21|Yeremy Pino|MF|Spain|wiki=Yeremy Pino
+22|Aïssa Mandi|DF|Algeria|wiki=Aïssa Mandi
+23|Moi Gómez|MF|Spain|wiki=Moi Gómez
+24|Alfonso Pedraza|DF|Spain|wiki=Alfonso Pedraza
+25|Serge Aurier|DF|Ivory Coast|wiki=Serge Aurier
+26|Nicolas Jackson|FW|Senegal|wiki=Nicolas Jackson
+27|Adrián de la Fuente|DF|Spain
+28|Nikita Iosifov|MF|Russia|wiki=Nikita Iosifov
+35|Filip Jörgensen|GK|Denmark
+37|Dani Tasende|DF|Spain
+38|Carlo Adriano|MF|Spain
+-|Jorge Cuenca|DF|Spain|wiki=Jorge Cuenca
+-|Manu Morlanes|MF|Spain|wiki=Manu Morlanes
+[loaned-out]
+-|Álex Baena|MF|Spain|wiki=Álex Baena|club=Girona
+-|Álex Millán|FW|Spain|wiki=Álex Millán|club=Union SG
+-|Fer Niño|FW|Spain|wiki=Fer Niño|club=Mallorca
+-|Haissem Hassan|FW|France|wiki=Haissem Hassan|club=Mirandés
+-|Iván Martín|MF|Spain|wiki=Iván Martín (footballer, born 1999)|club=Girona
+-|Xavi Quintillà|DF|Spain|wiki=Xavi Quintillà|club=Leganés

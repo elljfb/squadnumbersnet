@@ -1,0 +1,190 @@
+{
+  "season": "2007-08",
+  "competition": "bundesliga",
+  "team": "borussia-dortmund",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Borussia_Dortmund_season",
+  "verified": false,
+  "captain": "aendcz",
+  "entries": [
+    {
+      "number": 1,
+      "player": "exbxg5",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "asqd4r",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cvz3fd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "aendcz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "g63k45",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "x9h93k",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "r62zh5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "k96zhp",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "tg33pv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "hq7b4g",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "hfbgs6",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "r6shjc",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "fh6cev",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 16,
+      "player": "3svn8v",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "24c54b",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cn5s57",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "qtc2wt",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "z2fj68",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "h3n9yj",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2ngyfj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "j4j2d9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "cbczgb",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "hqf8kr",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "r2khfg",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "cwmzw5",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "2rghsq",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "nd3d37",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "sq73vt",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ryt4br",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "v5rjtd",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "4y3dyw",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "93nkrd",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "rabjfy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "cdqkjs",
+      "status": "left",
+      "otherClub": "Racing Santander",
+      "otherTeam": "racing-santander"
+    },
+    {
+      "number": 25,
+      "player": "cxdrs4",
+      "status": "left",
+      "otherClub": "Willem II"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Kyle Walker|DF|England|wiki=Kyle Walker
+3|Rúben Dias|DF|Portugal|wiki=Rúben Dias
+4|Kalvin Phillips|MF|England|wiki=Kalvin Phillips
+5|John Stones|DF|England|wiki=John Stones
+6|Nathan Aké|DF|Netherlands|wiki=Nathan Aké
+8|İlkay Gündoğan|MF|Germany|wiki=İlkay Gündoğan
+9|Erling Haaland|FW|Norway|wiki=Erling Haaland
+10|Jack Grealish|FW|England|wiki=Jack Grealish
+14|Aymeric Laporte|DF|Spain|wiki=Aymeric Laporte
+16|Rodri|MF|Spain|wiki=Rodri (footballer, born 1996)
+17|Kevin De Bruyne|MF|Belgium|wiki=Kevin De Bruyne
+18|Stefan Ortega|GK|Germany|wiki=Stefan Ortega
+19|Julián Álvarez|FW|Argentina|wiki=Julián Álvarez
+20|Bernardo Silva|MF|Portugal|wiki=Bernardo Silva
+21|Sergio Gómez|DF|Spain|wiki=Sergio Gómez (footballer, born 2000)
+25|Manuel Akanji|DF|Switzerland|wiki=Manuel Akanji
+26|Riyad Mahrez|FW|Algeria|wiki=Riyad Mahrez
+31|Ederson|GK|Brazil|wiki=Ederson (footballer, born 1993)
+32|Máximo Perrone|MF|Argentina|wiki=Máximo Perrone
+33|Scott Carson|GK|England|wiki=Scott Carson
+47|Phil Foden|MF|England|wiki=Phil Foden
+62|Shea Charles|MF|Northern Ireland|wiki=Shea Charles
+80|Cole Palmer|MF|England|wiki=Cole Palmer
+82|Rico Lewis|DF|England|wiki=Rico Lewis

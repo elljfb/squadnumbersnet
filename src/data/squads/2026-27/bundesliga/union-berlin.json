@@ -1,0 +1,186 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "union-berlin",
+  "source": "https://en.wikipedia.org/wiki/1._FC_Union_Berlin",
+  "verified": false,
+  "captain": "ggkks5",
+  "entries": [
+    {
+      "number": 1,
+      "player": "26b6tr",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vzksdv",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "dcyqw7",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "s64wzr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xbekr2",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "cfsr2e",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ccptrw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "f4vsnf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "g527wn",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "5fhsf9",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "rmyb8s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gz26q2",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2m22cv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "medzf9",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "7zab93",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ph88af",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5wmg8s",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vmcsrz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6c5kef",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "f56673",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "j8zy76",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "t9ysg2",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ggkks5",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "559sj4",
+      "status": "squad",
+      "otherClub": "Atlanta United"
+    },
+    {
+      "number": 30,
+      "player": "pgfrv2",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "fkmxw5",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "m2evcp",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "vebc6s",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "tppd24",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "552cem",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "xq2j8b",
+      "status": "loaned-out",
+      "otherClub": "Energie Cottbus",
+      "otherTeam": "energie-cottbus"
+    },
+    {
+      "number": null,
+      "player": "bx7wrs",
+      "status": "loaned-out",
+      "otherClub": "Erzgebirge Aue"
+    },
+    {
+      "number": null,
+      "player": "zxgmv7",
+      "status": "loaned-out",
+      "otherClub": "Waldhof Mannheim"
+    },
+    {
+      "number": null,
+      "player": "9h8ky8",
+      "status": "loaned-out",
+      "otherClub": "FSV 63 Luckenwalde"
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "season": "2021-22",
+  "competition": "bundesliga",
+  "team": "wolfsburg",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_VfL_Wolfsburg_season",
+  "verified": false,
+  "captain": "jwwxyp",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jwwxyp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ntqt7y",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "4skapn",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "82yysp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7ekj44",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "pb63vg",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8fzybv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "a4w56y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "87ksdn",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "jq9cvp",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "bhwawr",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "d6kws3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "bs6bdg",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "fg7xx4",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "acdk35",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jskwwr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "me8zpm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "93v787",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "9kqwyx",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "zs37zm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "et4zy5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "h3fcdp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "f26xfm",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "hq23wr",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "528zra",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "6hy6ne",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ve4hzf",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8cy9se",
+      "status": "squad",
+      "otherClub": "Hertha BSC",
+      "otherTeam": "hertha-bsc"
+    },
+    {
+      "number": 29,
+      "player": "p3kfar",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "m36hrz",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "sfxyfv",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "jtgx7q",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "b6kc28",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "p7hxht",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "vgtyjh",
+      "status": "left",
+      "otherClub": "SKN St. Pölten"
+    },
+    {
+      "number": 34,
+      "player": "qke6xd",
+      "status": "left",
+      "otherClub": "Borussia Dortmund",
+      "otherTeam": "borussia-dortmund"
+    },
+    {
+      "number": 35,
+      "player": "m5pj8q",
+      "status": "left",
+      "otherClub": "SKN St. Pölten"
+    },
+    {
+      "number": 37,
+      "player": "ns2fmf",
+      "status": "left",
+      "otherClub": "VfL Bochum",
+      "otherTeam": "bochum"
+    },
+    {
+      "number": 39,
+      "player": "6mbpan",
+      "status": "left",
+      "otherClub": "1. FC Heidenheim",
+      "otherTeam": "heidenheim"
+    },
+    {
+      "number": null,
+      "player": "yvc8w8",
+      "status": "left",
+      "otherClub": "Nürnberg II"
+    },
+    {
+      "number": null,
+      "player": "pqzn99",
+      "status": "left",
+      "otherClub": "SKN St. Pölten"
+    }
+  ]
+}

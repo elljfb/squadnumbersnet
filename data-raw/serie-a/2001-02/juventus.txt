@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Juventus_FC_season
+# verified: false
+# captain: Alessandro Del Piero
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gianluigi Buffon|GK|Italy|wiki=Gianluigi Buffon
+2|Ciro Ferrara|DF|Italy|wiki=Ciro Ferrara
+3|Michele Paramatti|DF|Italy|wiki=Michele Paramatti
+4|Paolo Montero|DF|Uruguay|wiki=Paolo Montero
+5|Igor Tudor|DF|Croatia|wiki=Igor Tudor
+6|Fabián O'Neill|MF|Uruguay|wiki=Fabián O'Neill
+7|Gianluca Pessotto|DF|Italy|wiki=Gianluca Pessotto
+8|Antonio Conte|MF|Italy|wiki=Antonio Conte
+9|Marcelo Salas|FW|Chile|wiki=Marcelo Salas
+10|Alessandro Del Piero|FW|Italy|wiki=Alessandro Del Piero
+11|Pavel Nedvěd|MF|Czech Republic|wiki=Pavel Nedvěd
+12|Michelangelo Rampulla|GK|Italy|wiki=Michelangelo Rampulla
+13|Mark Iuliano|DF|Italy|wiki=Mark Iuliano
+14|Cristian Zenoni|MF|Italy|wiki=Cristian Zenoni
+15|Alessandro Birindelli|DF|Italy|wiki=Alessandro Birindelli
+16|Enzo Maresca|MF|Italy|wiki=Enzo Maresca
+17|David Trezeguet|FW|France|wiki=David Trezeguet
+19|Gianluca Zambrotta|DF|Italy|wiki=Gianluca Zambrotta
+20|Alessio Tacchinardi|MF|Italy|wiki=Alessio Tacchinardi
+21|Lilian Thuram|DF|France|wiki=Lilian Thuram
+22|Fabián Carini|GK|Uruguay|wiki=Fabián Carini
+25|Marcelo Zalayeta|FW|Uruguay|wiki=Marcelo Zalayeta
+26|Edgar Davids|MF|Netherlands|wiki=Edgar Davids
+27|Nicola Amoruso|FW|Italy|wiki=Nicola Amoruso
+30|Alessandro Frara|MF|Italy|wiki=Alessandro Frara
+33|Vincent Péricard|FW|France|wiki=Vincent Péricard
+36|Ilyos Zeytulayev|MF|Uzbekistan|wiki=Ilyos Zeytulayev
+38|Tomás Guzmán|FW|Paraguay|wiki=Tomás Guzmán
+[left]
+28|Athirson|MF|Brazil|wiki=Athirson|club=Flamengo

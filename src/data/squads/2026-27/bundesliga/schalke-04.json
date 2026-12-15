@@ -1,0 +1,200 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "schalke-04",
+  "source": "https://en.wikipedia.org/wiki/FC_Schalke_04",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "44fezk",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "h3dt38",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "962rhz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ryxyep",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sg84mh",
+      "status": "squad",
+      "otherClub": "Wolverhampton Wanderers",
+      "otherTeam": "wolverhampton-wanderers"
+    },
+    {
+      "number": 8,
+      "player": "9rp4fm",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 9,
+      "player": "fw22ne",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "dkq4re",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7t2mjw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "h9tkhy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "j3txe9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8kspdf",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "7c2yd9",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "eybhk6",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "avwmm9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "mbqgjz",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "5e4qtj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3tmv6y",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ejmd7x",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xrrq79",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "3tthbm",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "mj9zxt",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "x6neqr",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "cr9d7f",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "2tzja3",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "tpabne",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "w8tr5q",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "kbbtfw",
+      "status": "loaned-out",
+      "otherClub": "Tenerife",
+      "otherTeam": "tenerife"
+    },
+    {
+      "number": null,
+      "player": "vps6my",
+      "status": "loaned-out",
+      "otherClub": "Alemannia Aachen",
+      "otherTeam": "alemannia-aachen"
+    },
+    {
+      "number": null,
+      "player": "bjrxed",
+      "status": "loaned-out",
+      "otherClub": "Santos Laguna"
+    },
+    {
+      "number": null,
+      "player": "y763gy",
+      "status": "loaned-out",
+      "otherClub": "Viktoria Köln"
+    },
+    {
+      "number": null,
+      "player": "pqyqe8",
+      "status": "loaned-out",
+      "otherClub": "Aalesunds FK"
+    },
+    {
+      "number": null,
+      "player": "mhz7ye",
+      "status": "loaned-out",
+      "otherClub": "Almere City"
+    },
+    {
+      "number": null,
+      "player": "rsasny",
+      "status": "loaned-out",
+      "otherClub": "Greuther Fürth",
+      "otherTeam": "greuther-furth"
+    },
+    {
+      "number": null,
+      "player": "b4gkze",
+      "status": "loaned-out",
+      "otherClub": "MSV Duisburg",
+      "otherTeam": "msv-duisburg"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "season": "1995-96",
+  "competition": "serie-a",
+  "team": "torino",
+  "source": "https://it.wikipedia.org/wiki/Torino_Calcio_1995-1996",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "5a3nch",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "5j43y2",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pycn88",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "x54fsp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "egrs2f",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "3seypf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "k7gdzv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wdk4ym",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "vgfaka",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "whyav7",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "r8s7js",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wa9nak",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2v4c8a",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "tc2zak",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "cr32vk",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "y93fv4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "9apxcm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "r7mm4s",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "qdm3rn",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "tqr8dr",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "qradqz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "nd6nxm",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "as82fc",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "92tyw6",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "qajfy4",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "d6pmkm",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "d382wv",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "66jf3f",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "h9jb6s",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "r479nx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "b53ngp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "fca7qe",
+      "status": "left"
+    },
+    {
+      "number": 9,
+      "player": "kyqy53",
+      "status": "left"
+    },
+    {
+      "number": 18,
+      "player": "k499s6",
+      "status": "left"
+    }
+  ]
+}

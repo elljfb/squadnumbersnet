@@ -1,0 +1,179 @@
+{
+  "season": "2026-27",
+  "competition": "la-liga",
+  "team": "valencia",
+  "source": "https://en.wikipedia.org/wiki/Valencia_CF",
+  "verified": false,
+  "captain": "ed4e9g",
+  "entries": [
+    {
+      "number": 1,
+      "player": "brkzex",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vp68ry",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "5rg9g8",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5qn6ft",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ed4e9g",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6adhpn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "7mkqfp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "tb8aah",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "k263z7",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "kgae5y",
+      "status": "squad",
+      "otherClub": "Liverpool",
+      "otherTeam": "liverpool"
+    },
+    {
+      "number": 11,
+      "player": "bys9j9",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "4f442p",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "h589pm",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zbdnyr",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "65rpjz",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "f582n8",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "e8s2ng",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "rv5r9t",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ey2m5q",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "4f5x8y",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ykbg9c",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zgbafg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2xawst",
+      "status": "squad",
+      "otherClub": "Olympiacos"
+    },
+    {
+      "number": 25,
+      "player": "2rzgk6",
+      "status": "squad",
+      "otherClub": "Ipswich Town",
+      "otherTeam": "ipswich-town"
+    },
+    {
+      "number": 39,
+      "player": "hnn4sf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "23428s",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tfc6nm",
+      "status": "loaned-out",
+      "otherClub": "Racing Santander",
+      "otherTeam": "racing-santander"
+    },
+    {
+      "number": null,
+      "player": "ykeg4x",
+      "status": "loaned-out",
+      "otherClub": "Eibar",
+      "otherTeam": "eibar"
+    },
+    {
+      "number": null,
+      "player": "ns64t5",
+      "status": "loaned-out",
+      "otherClub": "Excelsior"
+    },
+    {
+      "number": null,
+      "player": "ydyqpv",
+      "status": "loaned-out",
+      "otherClub": "Gimnàstic",
+      "otherTeam": "gimnastic"
+    },
+    {
+      "number": null,
+      "player": "7kafgj",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    }
+  ]
+}

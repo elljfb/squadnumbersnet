@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Sportiva_Livorno_Calcio_2005-2006
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Marco Amelia|GK|Italy|wiki=Marco Amelia
+2|Stefano Fanucci|DF|Italy|wiki=Stefano Fanucci
+4|Stefano Morrone|MF|Italy|wiki=Stefano Morrone
+5|Stefano Argilli|DF|Italy|wiki=Stefano Argilli
+6|Fabio Galante|DF|Italy|wiki=Fabio Galante
+7|Marc Pfertzel|DF|France|wiki=Marc Pfertzel
+9|Ibrahima Bakayoko|FW|Ivory Coast|wiki=Ibrahima Bakayoko
+11|Zé Rodolpho|MF|Brazil
+13|Jorge Vargas|DF|Chile|wiki=Jorge Vargas (footballer, born 1976)
+14|Paolo Ginestra|GK|Italy
+15|Diego De Ascentis|MF|Italy|wiki=Diego De Ascentis
+19|Paolo Acerbis|GK|Italy|wiki=Paolo Acerbis
+20|Raffaele Palladino|FW|Italy|wiki=Raffaele Palladino
+21|Paulinho|FW|Brazil|wiki=Paulinho (footballer, born January 1986)
+22|Edoardo Grosso|GK|Italy
+23|Francesco Coco|DF|Italy|wiki=Francesco Coco
+24|Giuseppe Colucci|MF|Italy|wiki=Giuseppe Colucci (footballer)
+28|Dario Passoni|MF|Italy|wiki=Dario Passoni
+29|César Prates|DF|Brazil|wiki=César Prates
+67|Gennaro Ruotolo|MF|Italy|wiki=Gennaro Ruotolo
+69|David Balleri|DF|Italy|wiki=David Balleri
+77|Alessandro Grandoni|DF|Italy|wiki=Alessandro Grandoni
+87|Alessandro Stefanini|MF|Italy
+99|Cristiano Lucarelli|FW|Italy|wiki=Cristiano Lucarelli
+-|Gabriele Falchini|FW|Italy
+[left]
+3|Andrea Giallombardo|DF|Italy|wiki=Andrea Giallombardo
+5|Alessandro Lucarelli|DF|Italy|wiki=Alessandro Lucarelli
+8|Luis Fernando Centi|MF|Italy|wiki=Luis Fernando Centi
+17|Nikola Lazetić|MF|Serbia|wiki=Nikola Lazetić
+26|Alessandro Gambadori|MF|Italy
+79|Matteo Melara|DF|Italy|wiki=Matteo Melara

@@ -1,0 +1,29 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Joe Hart|GK|England|wiki=Joe Hart
+2|Micah Richards|DF|England|wiki=Micah Richards
+3|Maicon|DF|Brazil|wiki=Maicon Sisenando
+4|Vincent Kompany|DF|Belgium|wiki=Vincent Kompany
+5|Pablo Zabaleta|DF|Argentina|wiki=Pablo Zabaleta
+6|Joleon Lescott|DF|England|wiki=Joleon Lescott
+7|James Milner|MF|England|wiki=James Milner
+8|Samir Nasri|MF|France|wiki=Samir Nasri
+10|Edin Džeko|FW|Bosnia and Herzegovina|wiki=Edin Džeko
+11|Scott Sinclair|MF|England|wiki=Scott Sinclair
+13|Aleksandar Kolarov|DF|Serbia|wiki=Aleksandar Kolarov
+14|Javi García|MF|Spain|wiki=Javi García
+16|Sergio Agüero|FW|Argentina|wiki=Sergio Agüero
+17|Jack Rodwell|MF|England|wiki=Jack Rodwell
+18|Gareth Barry|MF|England|wiki=Gareth Barry
+21|David Silva|MF|Spain|wiki=David Silva
+22|Gaël Clichy|DF|France|wiki=Gaël Clichy
+28|Kolo Touré|DF|Ivory Coast|wiki=Kolo Touré
+29|Richard Wright|GK|England|wiki=Richard Wright (footballer)
+30|Costel Pantilimon|GK|Romania|wiki=Costel Pantilimon
+32|Carlos Tevez|FW|Argentina|wiki=Carlos Tevez
+33|Matija Nastasić|DF|Serbia|wiki=Matija Nastasić
+42|Yaya Touré|MF|Ivory Coast|wiki=Yaya Touré
+60|John Guidetti|FW|Sweden|wiki=John Guidetti
+62|Abdul Razak|MF|Ivory Coast|wiki=Abdul Razak (footballer)

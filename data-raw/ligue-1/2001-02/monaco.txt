@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_AS_Monaco_FC_season
+# verified: false
+# captain: Ludovic Giuly
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Stéphane Porato|GK|France|wiki=Stéphane Porato
+3|Philippe Léonard|DF|Belgium|wiki=Philippe Léonard
+4|Rafael Márquez|DF|Mexico|wiki=Rafael Márquez
+5|Éric Cubilier|DF|France|wiki=Éric Cubilier
+6|Vladimir Jugović|MF|FR Yugoslavia|wiki=Vladimir Jugović
+7|Lucas Bernardi|MF|Argentina|wiki=Lucas Bernardi
+8|Ludovic Giuly|MF|France|wiki=Ludovic Giuly
+9|Dado Pršo|FW|Croatia|wiki=Dado Pršo
+10|Marcelo Gallardo|MF|Argentina|wiki=Marcelo Gallardo
+11|Jérôme Rothen|MF|France|wiki=Jérôme Rothen
+12|Florin Răducioiu|FW|Romania|wiki=Florin Răducioiu
+14|Eric Abidal|FW|France|wiki=Eric Abidal
+15|Cyril Rool|MF|France|wiki=Cyril Rool
+16|André Biancarelli|GK|France
+17|Cyril Domoraud|DF|Ivory Coast|wiki=Cyril Domoraud
+18|Shabani Nonda|FW|DR Congo|wiki=Shabani Nonda
+19|Grégory Lacombe|MF|France|wiki=Grégory Lacombe
+20|Oliver Bierhoff|FW|Germany|wiki=Oliver Bierhoff
+21|Pontus Farnerud|MF|Sweden|wiki=Pontus Farnerud
+22|Djibril Sidibé|DF|France|wiki=Djibril Sidibé (footballer, born 1982)
+23|Bruno Irles|DF|France|wiki=Bruno Irles
+24|José-Karl Pierre-Fanfan|DF|France|wiki=José-Karl Pierre-Fanfan
+25|Souleymane Camara|FW|Senegal|wiki=Souleymane Camara
+27|Julien Rodriguez|DF|France|wiki=Julien Rodriguez
+30|Flavio Roma|GK|Italy|wiki=Flavio Roma
+31|Gaël Givet|DF|France|wiki=Gaël Givet
+33|Alex Nyarko|MF|Ghana|wiki=Alex Nyarko
+-|Sébastien Squillaci|DF|France|wiki=Sébastien Squillaci
+-|Tony Sylva|GK|Senegal|wiki=Tony Sylva

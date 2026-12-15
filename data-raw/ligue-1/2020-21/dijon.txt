@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Dijon_FCO_season
+# verified: false
+# captain: Bruno Ecuele Manga
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Anthony Racioppi|GK|Switzerland|wiki=Anthony Racioppi
+2|Sacha Boey|DF|France|wiki=Sacha Boey
+3|Ngonda Muzinga|DF|DR Congo|wiki=Ngonda Muzinga
+4|Jonathan Panzo|DF|England|wiki=Jonathan Panzo
+5|Senou Coulibaly|DF|France|wiki=Senou Coulibaly
+6|Pape Cheikh Diop|MF|Senegal|wiki=Pape Cheikh Diop|club=Lyon
+7|Frédéric Sammaritano|MF|France|wiki=Frédéric Sammaritano
+8|Éric Ebimbe|MF|France|wiki=Eric Junior Dina Ebimbe|club=PSG
+9|Bersant Celina|MF|Kosovo|wiki=Bersant Celina
+10|Yassine Benzia|MF|Algeria|wiki=Yassine Benzia
+11|Moussa Konaté|FW|Senegal|wiki=Moussa Konaté (footballer)
+12|Arthur Zagre|DF|France|wiki=Arthur Zagre|club=Monaco
+13|Aníbal Chalá|DF|Ecuador|wiki=Aníbal Chalá
+14|Jordan Marié|MF|France|wiki=Jordan Marié
+15|Roger Assalé|FW|Ivory Coast|wiki=Roger Assalé
+16|Saturnin Allagbé|GK|Benin|wiki=Saturnin Allagbé
+17|Mama Baldé|MF|Guinea-Bissau|wiki=Mama Baldé
+18|Wilitty Younoussa|MF|Cameroon|wiki=Wilitty Younoussa
+19|Ahmad Ngouyamsa|DF|Cameroon|wiki=Ahmad Ngouyamsa
+21|Mounir Chouiar|FW|France|wiki=Mounir Chouiar
+22|Didier Ndong|MF|Gabon|wiki=Didier Ndong
+24|Wesley Lautoa|DF|New Caledonia|wiki=Wesley Lautoa
+25|Bruno Ecuele Manga|DF|Gabon|wiki=Bruno Ecuele Manga
+26|Fouad Chafik|DF|Morocco|wiki=Fouad Chafik
+27|Aboubakar Kamara|FW|Mauritania|wiki=Aboubakar Kamara|club=Fulham
+29|Alex Dobre|MF|Romania|wiki=Alex Dobre
+30|Lévi Ntumba|GK|France
+[loaned-out]
+-|Aurélien Scheidler|FW|France|wiki=Aurélien Scheidler|club=AS Nancy
+-|Bryan Soumaré|MF|France|wiki=Bryan Soumaré|club=Sochaux-Montbéliard
+-|Rayan Philippe|FW|France|wiki=Rayan Philippe|club=AS Nancy
+-|Théo Barbet|DF|France|club=Bastia-Borgo

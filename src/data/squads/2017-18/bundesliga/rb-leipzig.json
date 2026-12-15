@@ -1,0 +1,142 @@
+{
+  "season": "2017-18",
+  "competition": "bundesliga",
+  "team": "rb-leipzig",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_RB_Leipzig_season",
+  "verified": false,
+  "captain": "fhr2b3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "7wpsb8",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cpxz9f",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "87mxxt",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "66bgjf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jmsbnq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "tqpws9",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "2vggc2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "eez86d",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "kwhay2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "bzq5pw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "hrbt8j",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "b8jppm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ychr9s",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dps49f",
+      "status": "squad",
+      "otherClub": "Everton",
+      "otherTeam": "everton"
+    },
+    {
+      "number": 19,
+      "player": "ccptrw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "sb9kcx",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "cnjnpp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6rz2jq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "fhr2b3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9na7ps",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "dh4rqk",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "7djs9v",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "r7yfvk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "e7p33d",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "73mt8a",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "8jrkrv",
+      "status": "squad"
+    }
+  ]
+}

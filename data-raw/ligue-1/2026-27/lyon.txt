@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/Olympique_Lyonnais
+# verified: false
+# captain: Nicolás Tagliafico
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Dominik Greif|GK|Slovakia|wiki=Dominik Greif
+2|Mads Bidstrup|MF|Denmark|wiki=Mads Bidstrup
+3|Nicolás Tagliafico|DF|Argentina|wiki=Nicolás Tagliafico
+6|Tanner Tessmann|MF|United States|wiki=Tanner Tessmann
+7|Ernest Nuamah|FW|Ghana|wiki=Ernest Nuamah
+8|Corentin Tolisso|MF|France|wiki=Corentin Tolisso
+10|Pavel Šulc|MF|Czech Republic|wiki=Pavel Šulc
+11|Keito Nakamura|FW|Japan|wiki=Keito Nakamura
+13|Zachary Athekame|DF|Switzerland|wiki=Zachary Athekame|club=AC Milan
+16|Abner|DF|Brazil|wiki=Abner Vinícius
+17|Loïs Openda|FW|Belgium|wiki=Loïs Openda|club=Juventus
+18|Khalis Merah|MF|France|wiki=Khalis Merah
+19|Moussa Niakhaté|DF|Senegal|wiki=Moussa Niakhaté
+20|Felix Bacher|DF|Austria|wiki=Felix Bacher
+21|Ruben Kluivert|DF|Netherlands|wiki=Ruben Kluivert
+22|Clinton Mata|DF|Angola|wiki=Clinton Mata
+23|Tyler Morton|MF|England|wiki=Tyler Morton
+24|Julien Duranville|FW|Belgium|wiki=Julien Duranville
+25|Justin Bengui|GK|France|wiki=Justin Bengui
+26|Kaïl Boudache|FW|Algeria|wiki=Kaïl Boudache
+40|Rémy Descamps|GK|France|wiki=Rémy Descamps
+45|Rémi Himbert|FW|France|wiki=Rémi Himbert
+50|Lassine Diarra|GK|Mali|wiki=Lassine Diarra
+76|Mohamed Ouédraogo|DF|Burkina Faso|wiki=Mohamed Ouédraogo
+85|Noham Kamara|DF|France|wiki=Noham Kamara
+99|Noah Nartey|MF|Denmark|wiki=Noah Nartey
+[loaned-out]
+-|Daryll Benlahlou|FW|Algeria|wiki=Daryll Benlahlou|club=Montpellier
+-|Enzo Molebe|FW|France|wiki=Enzo Molebe|club=Lausanne-Sport
+-|Mahamadou Diawara|MF|France|wiki=Mahamadou Diawara|club=Red Star
+-|Matt Turner|GK|United States|wiki=Matt Turner (soccer)|club=New England Revolution
+-|Orel Mangala|MF|Belgium|wiki=Orel Mangala|club=Getafe

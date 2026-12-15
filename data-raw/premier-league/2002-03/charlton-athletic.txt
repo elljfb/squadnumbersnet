@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Charlton_Athletic_F.C._season
+# verified: false
+# captain: Graham Stuart
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Dean Kiely|GK|Republic of Ireland|wiki=Dean Kiely
+2|Radostin Kishishev|DF|Bulgaria|wiki=Radostin Kishishev
+3|Chris Powell|DF|England|wiki=Chris Powell
+4|Graham Stuart|MF|England|wiki=Graham Stuart (footballer)
+5|Richard Rufus|DF|England|wiki=Richard Rufus
+6|Mark Fish|DF|South Africa|wiki=Mark Fish
+7|Scott Parker|MF|England|wiki=Scott Parker
+8|Jesper Blomqvist|MF|Sweden|wiki=Jesper Blomqvist
+9|Jason Euell|FW|England|wiki=Jason Euell
+10|Claus Jensen|MF|Denmark|wiki=Claus Jensen
+11|John Robinson|MF|Wales|wiki=John Robinson (footballer, born 1971)
+12|Steve Brown|DF|England|wiki=Steve Brown (footballer, born 1972)
+15|Gary Rowett|DF|England|wiki=Gary Rowett
+16|Chris Bart-Williams|DF|England|wiki=Chris Bart-Williams
+17|Shaun Bartlett|FW|South Africa|wiki=Shaun Bartlett
+18|Paul Konchesky|DF|England|wiki=Paul Konchesky
+19|Luke Young|DF|England|wiki=Luke Young (footballer, born 1979)
+20|Mathias Svensson|FW|Sweden|wiki=Mathias Svensson
+21|Jonatan Johansson|FW|Finland|wiki=Jonatan Johansson (footballer)
+22|Ben Roberts|GK|England|wiki=Ben Roberts (footballer)
+23|Kevin Lisbie|FW|Jamaica|wiki=Kevin Lisbie
+24|Jonathan Fortune|DF|England|wiki=Jonathan Fortune
+25|Robbie Mustoe|MF|England|wiki=Robbie Mustoe
+27|Jamal Campbell-Ryce|MF|Jamaica|wiki=Jamal Campbell-Ryce
+30|Tahar El Khalej|DF|Morocco|wiki=Tahar El Khalej
+31|Osei Sankofa|DF|England|wiki=Osei Sankofa
+[left]
+8|Mark Kinsella|MF|Republic of Ireland|wiki=Mark Kinsella|club=Aston Villa
+14|Martin Pringle|FW|Sweden|wiki=Martin Pringle

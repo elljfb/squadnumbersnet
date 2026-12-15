@@ -1,0 +1,195 @@
+{
+  "season": "1993-94",
+  "competition": "premier-league",
+  "team": "chelsea",
+  "source": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Chelsea_F.C._season",
+  "verified": false,
+  "captain": "7kx36j",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jme5er",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "4c2eyb",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "v26km9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "j7xh64",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zxpqjv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "7v68gc",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ng5sf6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "yvx3s2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "y5rem3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "84zvct",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7kx36j",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "k96pjb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "8t7fcc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "n28cqj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2f6f7j",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "e7p5yv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8qbkae",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5rtxyx",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8ehygw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "68fbf8",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "epyepw",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4gaf4s",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "edtvcf",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ws87gm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "z97367",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "vk7b58",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ctjj9w",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "fdxwrm",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "r5sh4j",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "dw5wyt",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "tx7dp4",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "rsz589",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "s8svbf",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nv3qmw",
+      "status": "left",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 25,
+      "player": "swfs3x",
+      "status": "left",
+      "otherClub": "Blackburn Rovers",
+      "otherTeam": "blackburn-rovers"
+    },
+    {
+      "number": 28,
+      "player": "9ptzm2",
+      "status": "left",
+      "otherClub": "Grimsby Town"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Bologna_FC_1909_season
+# verified: false
+# captain: Roberto Soriano
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Luis Binks|DF|England|wiki=Luis Binks
+3|Aaron Hickey|DF|Scotland|wiki=Aaron Hickey
+4|Kevin Bonifazi|DF|Italy|wiki=Kevin Bonifazi
+5|Adama Soumaoro|DF|France|wiki=Adama Soumaoro
+6|Arthur Theate|DF|Belgium|wiki=Arthur Theate|club=Oostende
+7|Riccardo Orsolini|FW|Italy|wiki=Riccardo Orsolini
+8|Nicolás Domínguez|MF|Argentina|wiki=Nicolás Domínguez
+9|Marko Arnautović|FW|Austria|wiki=Marko Arnautović
+10|Nicola Sansone|FW|Italy|wiki=Nicola Sansone
+11|Andreas Skov Olsen|FW|Denmark|wiki=Andreas Skov Olsen
+11|Luis Rojas|MF|Chile|wiki=Luis Rojas (footballer, born 2002)|club=Crotone
+12|Marco Molla|GK|Albania
+14|Nicolas Viola|MF|Italy|wiki=Nicolas Viola
+14|Takehiro Tomiyasu|DF|Japan|wiki=Takehiro Tomiyasu
+15|Ibrahima Mbaye|DF|Senegal|wiki=Ibrahima Mbaye
+16|Kingsley Michael|MF|Nigeria|wiki=Kingsley Michael
+17|Gary Medel|DF|Chile|wiki=Gary Medel
+19|Federico Santander|FW|Paraguay|wiki=Federico Santander
+20|Michel Aebischer|MF|Switzerland|wiki=Michel Aebischer|club=Young Boys
+20|Sydney van Hooijdonk|FW|Netherlands|wiki=Sydney van Hooijdonk
+21|Roberto Soriano|MF|Italy|wiki=Roberto Soriano
+22|Francesco Bardi|GK|Italy|wiki=Francesco Bardi
+23|Nicola Bagnolini|GK|Italy|wiki=Nicola Bagnolini
+28|Lukasz Skorupski|GK|Poland|wiki=Lukasz Skorupski
+28|Łukasz Skorupski|GK|Poland|wiki=Łukasz Skorupski
+29|Lorenzo De Silvestri|DF|Italy|wiki=Lorenzo De Silvestri
+30|Jerdy Schouten|MF|Netherlands|wiki=Jerdy Schouten
+31|Riccardo Stivanello|DF|Italy|wiki=Riccardo Stivanello
+32|Mattias Svanberg|MF|Sweden|wiki=Mattias Svanberg
+33|Niklas Pyyhtiä|MF|Finland|wiki=Niklas Pyyhtiä
+35|Mitchell Dijks|DF|Netherlands|wiki=Mitchell Dijks
+44|Mattia Pagliuca|FW|Italy|wiki=Mattia Pagliuca
+55|Emanuel Vignato|MF|Italy|wiki=Emanuel Vignato
+66|Wisdom Amey|DF|Italy|wiki=Wisdom Amey
+71|Denso Kasius|DF|Netherlands|wiki=Denso Kasius
+76|Antonio Raimondo|FW|Italy|wiki=Antonio Raimondo
+77|Ebenezer Annan|DF|Ghana|wiki=Ebenezer Annan
+82|Kacper Urbański|MF|Poland|wiki=Kacper Urbański
+91|Diego Falcinelli|FW|Italy|wiki=Diego Falcinelli
+99|Musa Barrow|FW|Gambia|wiki=Musa Barrow
+-|Musa Juwara|FW|Gambia|wiki=Musa Juwara
+[loaned-out]
+-|Andri Baldursson|MF|Iceland|wiki=Andri Baldursson|club=Copenhagen
+-|César Falletti|MF|Uruguay|wiki=César Falletti|club=Ternana
+-|Emanuele Acampora|DF|Italy
+-|Federico Ravaglia|GK|Italy|wiki=Federico Ravaglia|club=Frosinone
+-|Flavio Di Dio|FW|Italy|club=Picerno
+-|Gabriele Corbo|DF|Italy|wiki=Gabriele Corbo|club=CF Montréal
+-|Gianmarco Cangiano|FW|Italy|wiki=Gianmarco Cangiano|club=Crotone
+-|Omar Khailoti|DF|Morocco|wiki=Omar Khailoti|club=Carrarese
+-|Orji Okwonkwo|FW|Nigeria|wiki=Orji Okwonkwo|club=Cittadella
+-|Sebastian Breza|GK|Canada|wiki=Sebastian Breza|club=CF Montréal
+-|Simone Rabbi|FW|Italy|wiki=Simone Rabbi|club=Piacenza
+-|Stefano Denswil|DF|Netherlands|wiki=Stefano Denswil|club=Trabzonspor

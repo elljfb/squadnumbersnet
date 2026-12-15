@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import NumberGrid from '../../components/NumberGrid.astro';
+import { allCompetitions, currentSeason, numbersInUse, wearersOf, url } from '../../lib/data';
+
+const season = await currentSeason();
+const used = await numbersInUse({ season: season.id });
+const counts = new Map(await Promise.all(used.map(async (n) => [n, (await wearersOf(n, { season: season.id })).length] as const)));
+const comps = await allCompetitions();
+---
+<BaseLayout title="Squad numbers 1–99" description="Browse by shirt number: see who wears #7, #9, #10 or any number at every club.">
+  <div class="wrap">
+    <header class="page-head">
+      <Breadcrumbs items={[{ label: 'Numbers' }]} />
+      <h1>Browse by number</h1>
+      <p class="lede">Pick a number to see everyone wearing it in {season.label}, across every league. Small figures show how many players wear it.</p>
+    </header>
+    <NumberGrid counts={counts} href={(n) => url.number(n)} />
+
+    <h2>Numbers by league</h2>
+    <p>For a league's full history of a number, browse its own grid:</p>
+    <ul>
+      {comps.map((c) => <li><a href={url.leagueNumbers(c)}>{c.name} numbers</a></li>)}
+    </ul>
+  </div>
+</BaseLayout>

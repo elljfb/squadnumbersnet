@@ -1,0 +1,168 @@
+{
+  "season": "2024-25",
+  "competition": "ligue-1",
+  "team": "nantes",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_FC_Nantes_season",
+  "verified": false,
+  "captain": "dq6dz7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "cfnhj4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "3pm734",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kgme73",
+      "status": "squad",
+      "otherClub": "VfL Wolfsburg",
+      "otherTeam": "wolfsburg"
+    },
+    {
+      "number": 4,
+      "player": "v4zzdg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "dq6dz7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "gd5dxh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8w8y3y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "k936fz",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 10,
+      "player": "jm3wzg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ne3ge2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "3eqfav",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8jkffn",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "pyyakb",
+      "status": "squad",
+      "otherClub": "Huddersfield Town",
+      "otherTeam": "huddersfield-town"
+    },
+    {
+      "number": 25,
+      "player": "p8vqyj",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bdpz5m",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "gdmgre",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "pvxym5",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "wa8xse",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "6v7anc",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "r6npjp",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "tqwwd4",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "xhrqn7",
+      "status": "squad"
+    },
+    {
+      "number": 54,
+      "player": "dnjwqv",
+      "status": "squad"
+    },
+    {
+      "number": 62,
+      "player": "v6ga6d",
+      "status": "squad"
+    },
+    {
+      "number": 66,
+      "player": "b5mxxk",
+      "status": "squad"
+    },
+    {
+      "number": 71,
+      "player": "v9ydkg",
+      "status": "squad"
+    },
+    {
+      "number": 72,
+      "player": "5sgnxn",
+      "status": "squad"
+    },
+    {
+      "number": 98,
+      "player": "mws4dc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "n2fa5y",
+      "status": "loaned-out",
+      "otherClub": "Hatayspor"
+    },
+    {
+      "number": null,
+      "player": "aec35c",
+      "status": "loaned-out",
+      "otherClub": "Aubagne"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_SD_Eibar_season
+# verified: false
+# captain: Gonzalo Escalante
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marko Dmitrović|GK|Serbia|wiki=Marko Dmitrović
+2|Jordi Calavera|DF|Spain|wiki=Jordi Calavera
+3|Pedro Bigas|DF|Spain|wiki=Pedro Bigas|club=Las Palmas
+4|Iván Ramis|DF|Spain|wiki=Iván Ramis
+5|Gonzalo Escalante|MF|Argentina|wiki=Gonzalo Escalante
+6|Sergio Álvarez|MF|Spain|wiki=Sergio Álvarez Díaz
+7|Marc Cardona|FW|Spain|wiki=Marc Cardona|club=Barcelona
+8|Pape Diop|MF|Senegal|wiki=Papakouli Diop
+9|Sergi Enrich|FW|Spain|wiki=Sergi Enrich
+11|Rubén Peña|DF|Spain|wiki=Rubén Peña
+12|Paulo Oliveira|DF|Portugal|wiki=Paulo Oliveira
+13|Asier Riesgo|GK|Spain|wiki=Asier Riesgo
+14|Fabián Orellana|MF|Chile|wiki=Fabián Orellana
+15|José Ángel|DF|Spain|wiki=José Ángel Valdés
+16|Pablo de Blasis|MF|Argentina|wiki=Pablo de Blasis
+17|Kike|FW|Spain|wiki=Kike (footballer, born November 1989)
+18|Pablo Hervías|MF|Spain|wiki=Pablo Hervías
+19|Charles|FW|Brazil|wiki=Charles (footballer, born 1984)
+20|Marc Cucurella|DF|Spain|wiki=Marc Cucurella|club=Barcelona
+21|Pedro León|MF|Spain|wiki=Pedro León
+22|Pere Milla|MF|Spain|wiki=Pere Milla
+23|Anaitz Arbilla|DF|Spain|wiki=Anaitz Arbilla
+24|Joan Jordán|MF|Spain|wiki=Joan Jordán
+29|Miguel Marí|MF|Spain
+[loaned-out]
+-|José Antonio Martínez|DF|Spain|wiki=José Antonio Martínez Gil|club=Granada
+-|Nano|FW|Spain|wiki=Nano (Spanish footballer, born 1995)|club=Tenerife
+-|Unai Elgezabal|DF|Spain|wiki=Unai Elgezabal|club=Alcorcón
+-|Yoel|GK|Spain|wiki=Yoel Rodríguez Oterino|club=Valladolid

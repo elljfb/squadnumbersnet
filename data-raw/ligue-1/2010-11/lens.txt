@@ -1,0 +1,49 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2010-2011_du_Racing_Club_de_Lens
+# verified: false
+# captain: Adil Hermach
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Vedran Runje|GK|Croatia|wiki=Vedran Runje
+3|Serge Aurier|DF|France|wiki=Serge Aurier
+4|Franck Queudrue|DF|France|wiki=Franck Queudrue
+5|Alaeddine Yahia|DF|Tunisia|wiki=Alaeddine Yahia
+6|Henri Bedimo|DF|Cameroon|wiki=Henri Bedimo
+8|Geoffrey Doumeng|MF|France|wiki=Geoffrey Doumeng
+9|Toifilou Maoulida|FW|France|wiki=Toifilou Maoulida
+10|Grégory Sertic|MF|France|wiki=Grégory Sertic
+11|Eduardo Ribeiro|FW|Brazil|wiki=Eduardo dos Santos (footballer, born 1980)
+13|Alassane Touré|DF|France|wiki=Alassane Touré
+14|Raphaël Varane|DF|France|wiki=Raphaël Varane
+15|Steven Joseph-Monrose|MF|France|wiki=Steeven Joseph-Monrose
+16|Hamdi Kasraoui|GK|Tunisia|wiki=Hamdi Kasraoui
+18|Sébastien Roudet|MF|France|wiki=Sébastien Roudet
+20|Adil Hermach|MF|Morocco|wiki=Adil Hermach
+21|Sidi Keita|MF|Mali|wiki=Sidi Yaya Keita
+22|Issam Jemâa|FW|Tunisia|wiki=Issam Jemâa
+23|Nenad Kovačević|MF|Serbia|wiki=Nenad Kovačević
+24|Éric Chelle|DF|Mali|wiki=Éric Chelle
+25|Darnel Situ|DF|France
+26|Yohan Demont|DF|France|wiki=Yohan Demont
+27|Samba Sow|MF|Mali|wiki=Samba Sow (footballer, born 1989)
+28|Kanga Akalé|MF|Ivory Coast|wiki=Kanga Akalé
+29|David Pollet|FW|Belgium|wiki=David Pollet
+30|Samuel Atrous|GK|France|wiki=Samuel Atrous
+33|Abdelhakim Omrani|FW|France|wiki=Abdelhakim Omrani
+33|Geoffrey Kondogbia|MF|France|wiki=Geoffrey Kondogbia
+-|Adama Diakité|FW|France
+-|Alexandre Coeff|MF|France|wiki=Alexandre Coeff
+-|Anthony Janeszko|FW|France
+-|Anthony Lagneau|DF|France
+-|Anthony Rogie|MF|France|wiki=Anthony Rogie
+-|Bilal Hamdi|FW|Algeria|wiki=Bilal Hamdi
+-|Dylan Deligny|MF|France
+-|François Szyszka|GK|France
+-|Kévin Goeman|GK|Belgium
+-|Mehdi Abeid|MF|France|wiki=Mehdi Abeid
+-|Nicolas Caraux|GK|France
+-|Quentin Pottiez|FW|Belgium
+-|Thomas Delaine|DF|France|wiki=Thomas Delaine
+-|Thorgan Hazard|MF|Belgium|wiki=Thorgan Hazard
+-|Yvan Dzierzynski|DF|France
+-|Zakarya Bergdich|DF|France|wiki=Zakarya Bergdich

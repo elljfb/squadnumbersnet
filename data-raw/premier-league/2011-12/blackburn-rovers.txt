@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Blackburn_Rovers_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Paul Robinson|GK|England|wiki=Paul Robinson (footballer born 1979)
+2|Míchel Salgado|DF|Spain|wiki=Míchel Salgado
+3|Martin Olsson|DF|Sweden|wiki=Martin Olsson
+4|Christopher Samba|DF|Congo|wiki=Christopher Samba
+5|Gaël Givet|DF|France|wiki=Gaël Givet
+6|Ryan Nelsen|DF|New Zealand|wiki=Ryan Nelsen
+7|Brett Emerton|MF|Australia|wiki=Brett Emerton
+8|David Dunn|MF|England|wiki=David Dunn
+9|Anthony Modeste|FW|France|wiki=Anthony Modeste (footballer born 1988)
+10|Mauro Formica|MF|Argentina|wiki=Mauro Formica
+11|Vince Grella|MF|Australia|wiki=Vince Grella
+12|Morten Gamst Pedersen|MF|Norway|wiki=Morten Gamst Pedersen
+13|Mark Bunn|GK|England|wiki=Mark Bunn (English footballer)
+14|Radosav Petrović|MF|Serbia|wiki=Radosav Petrović
+15|Steven Nzonzi|MF|France|wiki=Steven Nzonzi
+16|Scott Dann|DF|England|wiki=Scott Dann
+18|Bradley Orr|MF|England|wiki=Bradley Orr
+19|Jordan Slew|FW|England|wiki=Jordan Slew
+20|Rubén Rochina|FW|Spain|wiki=Rubén Rochina
+21|Marcus Olsson|MF|Sweden|wiki=Marcus Olsson
+22|Nick Blackman|FW|England|wiki=Nick Blackman
+23|Junior Hoilett|FW|Canada|wiki=Junior Hoilett
+24|Yakubu|FW|Nigeria|wiki=Yakubu (footballer)
+25|David Goodwillie|FW|Scotland|wiki=David Goodwillie
+29|Simon Vukčević|MF|Montenegro|wiki=Simon Vukčević
+30|Jason Roberts|FW|Grenada|wiki=Jason Roberts (footballer)
+31|Grant Hanley|DF|Scotland|wiki=Grant Hanley
+32|Bruno Ribeiro|DF|Brazil|wiki=Bruno de Paula Ribeiro Ingrácia
+33|Josh Morris|DF|England|wiki=Josh Morris (English footballer)
+34|Jake Kean|GK|England|wiki=Jake Kean
+35|Jason Lowe|MF|England|wiki=Jason Lowe (footballer)
+36|Amine Linganzi|MF|Algeria|wiki=Amine Linganzi
+37|Zac Aley|FW|England|wiki=Zac Aley
+38|Myles Anderson|DF|England|wiki=Myles Anderson
+39|Adam Henley|DF|Wales|wiki=Adam Henley
+40|Robbie Cotton|MF|England

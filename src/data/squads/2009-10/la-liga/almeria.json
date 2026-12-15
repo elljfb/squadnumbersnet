@@ -1,0 +1,227 @@
+{
+  "season": "2009-10",
+  "competition": "la-liga",
+  "team": "almeria",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_UD_Almer%C3%ADa_season",
+  "verified": false,
+  "captain": "xpcnpm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "g8ncjy",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "77e3k6",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cjmtvx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9zz6bb",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "d6fmde",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tgp4ry",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "42jqsf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "s9v5et",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "pjvknp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xpcnpm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "kyqewh",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "jkr767",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gm8vqm",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ff44h4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "259pv3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "d88g7y",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tkpp9c",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bzxqfy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "kbyf59",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "sgxz86",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "8kmne9",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ppsmqh",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "pdk27c",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "myznjz",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ca9hya",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "g2s7ah",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "tmad62",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "crmy5v",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zgvz4b",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "jkymjf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "5yeztt",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "k6rvtx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3fw8tg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ayh2nk",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "n54f5j",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tw2mdn",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qva9yr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ep6jfy",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cqt5hc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ndm58e",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "b78xwt",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "d3rwn3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "r7sg5f",
+      "status": "loaned-out",
+      "otherClub": "Real Betis",
+      "otherTeam": "betis"
+    }
+  ]
+}

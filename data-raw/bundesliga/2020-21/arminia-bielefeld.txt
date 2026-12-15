@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Arminia_Bielefeld_season
+# verified: false
+# captain: Fabian Klos
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Stefan Ortega|GK|Germany|wiki=Stefan Ortega
+2|Amos Pieper|DF|Germany|wiki=Amos Pieper
+4|Joakim Nilsson|DF|Sweden|wiki=Joakim Nilsson (footballer, born 1994)
+5|Jacob Barrett Laursen|DF|Denmark|wiki=Jacob Barrett Laursen
+6|Mike van der Hoorn|DF|Netherlands|wiki=Mike van der Hoorn
+7|Christian Gebauer|MF|Austria|wiki=Christian Gebauer
+8|Ritsu Dōan|MF|Japan|wiki=Ritsu Dōan|club=PSV
+9|Fabian Klos|FW|Germany|wiki=Fabian Klos
+10|Reinhold Yabo|MF|Germany|wiki=Reinhold Yabo
+11|Masaya Okugawa|MF|Japan|wiki=Masaya Okugawa|club=RB Salzburg
+14|Jóan Símun Edmundsson|MF|Faroe Islands|wiki=Jóan Símun Edmundsson
+15|Nathan de Medina|DF|Belgium|wiki=Nathan de Medina
+16|Fabian Kunze|MF|Germany|wiki=Fabian Kunze
+17|Cebio Soukou|MF|Benin|wiki=Cebio Soukou
+18|Sergio Córdova|FW|Venezuela|wiki=Sergio Córdova|club=Augsburg
+19|Manuel Prietl|MF|Austria|wiki=Manuel Prietl
+20|Nils Seufert|MF|Germany|wiki=Nils Seufert
+21|Andreas Voglsammer|FW|Germany|wiki=Andreas Voglsammer
+22|Noel Niemann|FW|Germany|wiki=Noel Niemann
+23|Anderson Lucoqui|DF|Angola|wiki=Anderson Lucoqui
+27|Cédric Brunner|DF|Switzerland|wiki=Cédric Brunner
+28|Michel Vlap|MF|Netherlands|wiki=Michel Vlap|club=Anderlecht
+30|Marcel Hartel|MF|Germany|wiki=Marcel Hartel
+31|Arne Maier|MF|Germany|wiki=Arne Maier|club=Hertha BSC
+33|Nikolai Rehnen|GK|Germany|wiki=Nikolai Rehnen
+34|Oscar Linnér|GK|Sweden|wiki=Oscar Linnér
+36|Sven Schipplock|FW|Germany|wiki=Sven Schipplock
+38|Jomaine Consbruch|MF|Germany|wiki=Jomaine Consbruch
+40|Arne Schulz|GK|Germany|wiki=Arne Schulz
+41|Vladislav Cherny|MF|Russia|wiki=Vladislav Cherny
+42|Julian Frommann|MF|Germany|wiki=Julian Frommann
+[loaned-out]
+-|Can Özkan|DF|Germany|wiki=Can Özkan|club=Næstved Boldklub
+-|Joey Müller|MF|Germany|club=Wuppertaler SV
+-|Mervin Kalac|FW|Germany|club=SV Lippstadt 08
+-|Sebastian Müller|FW|Germany|wiki=Sebastian Müller|club=VfL Osnabrück

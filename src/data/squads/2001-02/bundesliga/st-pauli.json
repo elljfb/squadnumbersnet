@@ -1,0 +1,166 @@
+{
+  "season": "2001-02",
+  "competition": "bundesliga",
+  "team": "st-pauli",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_FC_St._Pauli_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "k2dq55",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "dgryrd",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3k2xhf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "w9h35x",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "6y49b2",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "452zea",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "psparz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "mmrfds",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "977tgz",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "53ygcm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "5fghfr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "sng863",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8fxs95",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "rk2m3e",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "wpvmrm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bf76gt",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "mhsqh4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "v492hy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "fdhe2q",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "r4easc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "sj8vnx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "kdc4fq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "x6htjn",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xhtwbj",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "5ftbwp",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "s2e33t",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "en6byw",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "v4w3cc",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ynkyek",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dczzfx",
+      "status": "left",
+      "otherClub": "Viking"
+    },
+    {
+      "number": 33,
+      "player": "49tr9v",
+      "status": "left",
+      "otherClub": "Chicago Fire"
+    }
+  ]
+}

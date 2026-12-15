@@ -1,0 +1,172 @@
+{
+  "season": "2026-27",
+  "competition": "la-liga",
+  "team": "barcelona",
+  "source": "https://en.wikipedia.org/wiki/FC_Barcelona",
+  "verified": false,
+  "captain": "mzaxvc",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mmytmh",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "e9rzfs",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "97hz9e",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "yxjj2k",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qjxzhx",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6yj5df",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ccrsdt",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8p9wxe",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "pwgnxm",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mzaxvc",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "5cqakb",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "nh7vvm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "jk8qys",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jhc7k7",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "cdcn6z",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "m2r3hq",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "q7vd6g",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "vntamb",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "nej74q",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5jkfh6",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ct5k3z",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "r7tbc4",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "kbaczc",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5cd8c5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "cesb77",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "m4chy6",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "q8kfk5",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "g7gxae",
+      "status": "loaned-out",
+      "otherClub": "Deportivo A Coruña",
+      "otherTeam": "deportivo-a-coruna"
+    },
+    {
+      "number": null,
+      "player": "nfy9ps",
+      "status": "loaned-out",
+      "otherClub": "Ajax"
+    },
+    {
+      "number": null,
+      "player": "asd8ny",
+      "status": "loaned-out",
+      "otherClub": "Liverpool",
+      "otherTeam": "liverpool"
+    },
+    {
+      "number": null,
+      "player": "cfsm92",
+      "status": "loaned-out",
+      "otherClub": "Venezia",
+      "otherTeam": "venezia"
+    }
+  ]
+}

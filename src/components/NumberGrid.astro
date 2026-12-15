@@ -1,0 +1,15 @@
+---
+// 1–99 grid. Numbers in `counts` link to `href(n)` and show their count; the rest are greyed out.
+interface Props {
+  counts: Map<number, number>;
+  href: (n: number) => string;
+}
+const { counts, href } = Astro.props;
+const max = Math.max(99, ...counts.keys());
+const all = Array.from({ length: max }, (_, i) => i + 1);
+---
+<div class="number-grid">
+  {all.map((n) => counts.has(n)
+    ? <a href={href(n)}>{n}{counts.get(n)! > 0 && <small>{counts.get(n)}</small>}</a>
+    : <a class="empty" aria-hidden="true">{n}</a>)}
+</div>

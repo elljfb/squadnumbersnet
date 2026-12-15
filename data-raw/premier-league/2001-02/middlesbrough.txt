@@ -1,0 +1,51 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Middlesbrough_F.C._season
+# verified: false
+# captain: Paul Ince
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Schwarzer|GK|Australia|wiki=Mark Schwarzer
+2|Curtis Fleming|DF|Republic of Ireland|wiki=Curtis Fleming
+3|Dean Gordon|DF|England|wiki=Dean Gordon
+4|Steve Vickers|DF|England|wiki=Steve Vickers (footballer)
+5|Gianluca Festa|DF|Italy|wiki=Gianluca Festa
+6|Gareth Southgate|DF|England|wiki=Gareth Southgate
+7|Robbie Mustoe|MF|England|wiki=Robbie Mustoe
+8|Szilárd Németh|FW|Slovakia|wiki=Szilárd Németh (footballer)
+9|Paul Ince|MF|England|wiki=Paul Ince
+10|Benito Carbone|FW|Italy|wiki=Benito Carbone|club=Bradford City
+10|Brian Deane|FW|England|wiki=Brian Deane
+11|Alen Bokšić|FW|Croatia|wiki=Alen Bokšić
+12|Jonathan Greening|MF|England|wiki=Jonathan Greening
+14|Mickaël Debève|MF|France|wiki=Mickaël Debève
+14|Paul Okon|MF|Australia|wiki=Paul Okon
+15|Marlon Beresford|GK|England|wiki=Marlon Beresford
+16|Joseph-Désiré Job|FW|Cameroon|wiki=Joseph-Désiré Job
+17|Ugo Ehiogu|DF|England|wiki=Ugo Ehiogu
+18|Andy Campbell|FW|England|wiki=Andy Campbell
+19|Hamilton Ricard|FW|Colombia|wiki=Hamilton Ricard
+20|Dean Windass|FW|England|wiki=Dean Windass
+21|Mark Wilson|MF|England|wiki=Mark Wilson (English footballer)
+22|Mark Summerbell|MF|England|wiki=Mark Summerbell
+23|Carlos Marinelli|MF|Argentina|wiki=Carlos Marinelli
+24|Phil Stamp|MF|England|wiki=Phil Stamp
+25|Mark Crossley|GK|Wales|wiki=Mark Crossley
+26|Noel Whelan|FW|England|wiki=Noel Whelan (footballer)
+27|Robbie Stockdale|DF|Scotland|wiki=Robbie Stockdale
+28|Colin Cooper|DF|England|wiki=Colin Cooper
+29|Jason Gavin|DF|Republic of Ireland|wiki=Jason Gavin (footballer)
+30|Stuart Parnaby|DF|England|wiki=Stuart Parnaby
+31|Luke Wilkshire|MF|Australia|wiki=Luke Wilkshire
+32|Allan Johnston|MF|Scotland|wiki=Allan Johnston
+33|David Murphy|DF|England|wiki=David Murphy (footballer, born 1984)
+34|Stewart Downing|MF|England|wiki=Stewart Downing
+36|Mark Hudson|MF|England|wiki=Mark Hudson (footballer, born 1980)
+37|Franck Queudrue|DF|France|wiki=Franck Queudrue|club=Lens
+38|Sam Russell|GK|England|wiki=Sam Russell (footballer, born 1982)
+39|Brad Jones|GK|Australia|wiki=Brad Jones (footballer)
+-|Anthony Ormerod|MF|England|wiki=Anthony Ormerod
+[left]
+12|Keith O'Neill|MF|Republic of Ireland|wiki=Keith O'Neill (footballer)|club=Coventry City
+32|Steve Baker|DF|England|wiki=Steve Baker (footballer born 1978)|club=Scarborough
+34|Chris Bennion|GK|Scotland|wiki=Chris Bennion|club=Scunthorpe United
+35|Sean Kilgannon|MF|Scotland|wiki=Sean Kilgannon|club=Dunfermline Athletic
+-|Stephen Brackstone|MF|England|wiki=Stephen Brackstone|club=York City

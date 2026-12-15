@@ -1,0 +1,187 @@
+{
+  "season": "1998-99",
+  "competition": "premier-league",
+  "team": "middlesbrough",
+  "source": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Middlesbrough_F.C._season",
+  "verified": false,
+  "captain": "kr7ax6",
+  "entries": [
+    {
+      "number": 1,
+      "player": "74kkqt",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "xe5xdm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "74qhda",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "mb9qkd",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ddge2k",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "dn4am9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qr9pwp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "53pgzh",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "aremwm",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "swyjet",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "wsgmvc",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "xjnjpc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6y82zf",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "h6fe7t",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "kr7ax6",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "4mz2wm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6qa7rn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bncz9h",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "8cg5fe",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hfd93h",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "63pa3s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "637m7w",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "gp37q9",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "dapw9a",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "2p39gc",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "qj2sbm",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "y5czzb",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "88bfpd",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "v7pf33",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8e9vkd",
+      "status": "left",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 12,
+      "player": "t996jg",
+      "status": "left",
+      "otherClub": "Derby"
+    },
+    {
+      "number": 23,
+      "player": "c588wx",
+      "status": "left",
+      "otherClub": "Barnsley",
+      "otherTeam": "barnsley"
+    },
+    {
+      "number": 26,
+      "player": "m78txy",
+      "status": "left",
+      "otherClub": "River Plate"
+    },
+    {
+      "number": null,
+      "player": "bw9yv5",
+      "status": "left",
+      "otherClub": "Gateshead"
+    }
+  ]
+}

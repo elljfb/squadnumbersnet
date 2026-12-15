@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/AS_Monaco_FC
+# verified: false
+# captain: Denis Zakaria
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Lukas Hradecky|GK|Finland|wiki=Lukas Hradecky
+2|Vanderson|DF|Brazil|wiki=Vanderson (footballer, born 2001)
+4|Jordan Teze|DF|Netherlands|wiki=Jordan Teze
+6|Denis Zakaria|MF|Switzerland|wiki=Denis Zakaria
+7|Mathys Detourbet|FW|France|wiki=Mathys Detourbet|club=Manchester City
+8|Lamine Camara|MF|Senegal|wiki=Lamine Camara
+9|Folarin Balogun|FW|United States|wiki=Folarin Balogun
+10|Aleksandr Golovin|MF|Russia|wiki=Aleksandr Golovin (footballer)
+11|Matthis Abline|FW|France|wiki=Matthis Abline
+13|Christian Mawissa|DF|France|wiki=Christian Mawissa
+14|Mika Biereth|FW|Denmark|wiki=Mika Biereth
+15|Eric Dier|MF|England|wiki=Eric Dier
+16|Philipp Köhn|GK|Switzerland|wiki=Philipp Köhn
+17|Stanis Idumbo|MF|DR Congo|wiki=Stanis Idumbo
+18|Takumi Minamino|MF|Japan|wiki=Takumi Minamino
+19|Pape Cabral|MF|France|wiki=Pape Cabral
+20|Flávio Nazinho|DF|Portugal|wiki=Flávio Nazinho
+22|Mohammed Salisu|DF|Ghana|wiki=Mohammed Salisu
+28|Mamadou Coulibaly|MF|France|wiki=Mamadou Coulibaly (footballer, born 2004)
+29|Paris Brunner|FW|Germany|wiki=Paris Brunner
+31|Ansu Fati|FW|Spain|wiki=Ansu Fati
+37|Edan Diop|MF|France|wiki=Edan Diop
+40|Jules Stawiecki|GK|France
+41|Aymen Assab|MF|France
+42|Oumar Konaté|FW|Ivory Coast
+44|Samuel Nibombé|DF|Belgium|wiki=Samuel Nibombé
+46|Anis Soubeir|MF|Morocco|wiki=Anis Soubeir
+47|Safouane Benzahra|FW|Morocco
+49|Ilane Touré|DF|France|wiki=Ilane Touré
+72|Sadibou Sané|DF|Senegal|wiki=Sadibou Sané
+[loaned-out]
+-|Lucas Michal|FW|France|wiki=Lucas Michal|club=Cercle Brugge
+-|Radosław Majecki|GK|Poland|wiki=Radosław Majecki|club=Pafos
+-|Thilo Kehrer|DF|Germany|wiki=Thilo Kehrer|club=Ajax
+-|Valy Konaté|DF|Ivory Coast|wiki=Valy Konaté|club=Cercle Brugge
+-|Yann Lienard|GK|France|wiki=Yann Lienard|club=Cercle Brugge

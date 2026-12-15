@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_West_Bromwich_Albion_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ben Foster|GK|England|wiki=Ben Foster (footballer)
+2|Steven Reid|DF|Republic of Ireland|wiki=Steven Reid
+3|Jonas Olsson|DF|Sweden|wiki=Jonas Olsson (footballer, born 1983)
+4|Goran Popov|DF|North Macedonia|wiki=Goran Popov|club=Dynamo Kyiv
+5|Claudio Yacob|MF|Argentina|wiki=Claudio Yacob
+6|Liam Ridgewell|DF|England|wiki=Liam Ridgewell
+7|James Morrison|MF|Scotland|wiki=James Morrison (footballer)
+8|Markus Rosenberg|FW|Sweden|wiki=Markus Rosenberg
+9|Shane Long|FW|Republic of Ireland|wiki=Shane Long
+11|Chris Brunt|MF|Northern Ireland|wiki=Chris Brunt
+13|Boaz Myhill|GK|Wales|wiki=Boaz Myhill
+14|Jerome Thomas|MF|England|wiki=Jerome Thomas
+15|George Thorne|MF|England|wiki=George Thorne (footballer)
+16|Scott Allan|MF|Scotland|wiki=Scott Allan
+17|Graham Dorrans|MF|Scotland|wiki=Graham Dorrans
+19|Luke Daniels|GK|England|wiki=Luke Daniels
+20|Romelu Lukaku|FW|Belgium|wiki=Romelu Lukaku|club=Chelsea
+21|Youssuf Mulumbu|MF|DR Congo|wiki=Youssuf Mulumbu
+22|Zoltán Gera|MF|Hungary|wiki=Zoltán Gera
+23|Gareth McAuley|DF|Northern Ireland|wiki=Gareth McAuley
+24|Peter Odemwingie|FW|Nigeria|wiki=Peter Odemwingie
+25|Craig Dawson|DF|England|wiki=Craig Dawson
+26|James Hurst|DF|England|wiki=James Hurst (footballer)
+28|Billy Jones|DF|England|wiki=Billy Jones (footballer, born 1987)
+30|Gabriel Tamaș|DF|Romania|wiki=Gabriel Tamaș
+32|Marc-Antoine Fortuné|FW|French Guiana|wiki=Marc-Antoine Fortuné
+34|Kemar Roofe|FW|England|wiki=Kemar Roofe
+35|Romaine Sawyers|MF|Saint Kitts and Nevis|wiki=Romaine Sawyers
+36|Adil Nabi|MF|England|wiki=Adil Nabi
+37|Kayleden Brown|FW|Wales|wiki=Kayleden Brown
+38|Saido Berahino|FW|England|wiki=Saido Berahino
+40|Liam O'Neil|DF|England|wiki=Liam O'Neil (footballer)
+41|Cameron Gayle|DF|England|wiki=Cameron Gayle
+42|Donervon Daniels|DF|Montserrat|wiki=Donervon Daniels
+43|Izzy Brown|FW|England|wiki=Izzy Brown
+[left]
+10|Yassine El Ghanassy|MF|Belgium|wiki=Yassine El Ghanassy|club=Gent
+18|Gonzalo Jara|DF|Chile|wiki=Gonzalo Jara (footballer, born 1985)|club=Nottingham Forest
+27|Sam Mantom|MF|England|wiki=Sam Mantom|club=Walsall
+39|Chris Wood|FW|New Zealand|wiki=Chris Wood (footballer, born 1991)|club=Leicester City

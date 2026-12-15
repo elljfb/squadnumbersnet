@@ -1,0 +1,179 @@
+{
+  "season": "2013-14",
+  "competition": "serie-a",
+  "team": "livorno",
+  "source": "https://en.wikipedia.org/wiki/2013%E2%80%9314_AS_Livorno_Calcio_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "g3dzzw",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 2,
+      "player": "edgkgd",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 3,
+      "player": "yy9fvs",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "4weg8n",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "f45s3a",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "m34p6x",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ynz59m",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "epannq",
+      "status": "squad",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": 14,
+      "player": "czcr38",
+      "status": "squad",
+      "otherClub": "Envigado"
+    },
+    {
+      "number": 15,
+      "player": "kfwxkc",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 16,
+      "player": "n7qqv7",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "sf8e8r",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2maf3s",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "n8g4zy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "cft4m7",
+      "status": "squad",
+      "otherClub": "Siena",
+      "otherTeam": "siena"
+    },
+    {
+      "number": 21,
+      "player": "6966pm",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 22,
+      "player": "ssg7nf",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "8rzxc9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "c7fw7s",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 26,
+      "player": "xn78yw",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "pjkbyj",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "74mgjw",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "wb9mbr",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "f92v7s",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "x2tbyv",
+      "status": "squad",
+      "otherClub": "Nocerina"
+    },
+    {
+      "number": 41,
+      "player": "q6fg2g",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 77,
+      "player": "x45xqj",
+      "status": "squad"
+    },
+    {
+      "number": 85,
+      "player": "xmneaj",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 95,
+      "player": "gxq8pk",
+      "status": "squad"
+    },
+    {
+      "number": 96,
+      "player": "hj86b4",
+      "status": "squad"
+    }
+  ]
+}

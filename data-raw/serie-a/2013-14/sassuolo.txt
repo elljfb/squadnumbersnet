@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_US_Sassuolo_Calcio_season
+# verified: false
+# captain: Francesco Magnanelli
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alberto Pomini|GK|Italy|wiki=Alberto Pomini
+2|Raffaele Pucino|DF|Italy|wiki=Raffaele Pucino
+3|Alessandro Longhi|DF|Italy|wiki=Alessandro Longhi (footballer)
+4|Francesco Magnanelli|MF|Italy|wiki=Francesco Magnanelli
+5|Luca Antei|DF|Italy|wiki=Luca Antei
+6|Lorenzo Ariaudo|DF|Italy|wiki=Lorenzo Ariaudo
+7|Simone Missiroli|MF|Italy|wiki=Simone Missiroli
+8|Luca Marrone|MF|Italy|wiki=Luca Marrone|club=Juventus
+9|Sergio Floccari|FW|Italy|wiki=Sergio Floccari
+10|Simone Zaza|FW|Italy|wiki=Simone Zaza
+11|Marius Alexe|FW|Romania|wiki=Marius Alexe|club=Dinamo București
+14|Gaetano Masucci|FW|Italy|wiki=Gaetano Masucci
+15|Francesco Acerbi|DF|Italy|wiki=Francesco Acerbi
+16|Davide Biondini|MF|Italy|wiki=Davide Biondini
+17|Nicola Sansone|FW|Italy|wiki=Nicola Sansone
+19|Alexis Zapata|MF|Colombia|wiki=Alexis Zapata|club=Udinese
+20|Paolo Bianco|DF|Italy|wiki=Paolo Bianco
+21|Thomas Manfredini|MF|Italy|wiki=Thomas Manfredini
+22|Matteo Brighi|MF|Italy|wiki=Matteo Brighi
+23|Marcello Gazzola|DF|Italy|wiki=Marcello Gazzola
+25|Domenico Berardi|FW|Italy|wiki=Domenico Berardi
+26|Emanuele Terranova|DF|Italy|wiki=Emanuele Terranova
+28|Paolo Cannavaro|DF|Italy|wiki=Paolo Cannavaro
+33|Pedro Mendes|DF|Portugal|wiki=Pedro Mendes (footballer, born October 1990)|club=Parma
+45|Raman Chibsah|MF|Ghana|wiki=Raman Chibsah
+70|Diego Farias|FW|Brazil|wiki=Diego Farias|club=Chievo
+79|Gianluca Pegolo|GK|Italy|wiki=Gianluca Pegolo
+83|Antonio Floro Flores|FW|Italy|wiki=Antonio Floro Flores
+86|Reto Ziegler|DF|Switzerland|wiki=Reto Ziegler|club=Juventus
+87|Aleandro Rosi|DF|Italy|wiki=Aleandro Rosi|club=Parma
+96|Antonio Sanabria|FW|Paraguay|wiki=Antonio Sanabria
+99|Ciro Polito|GK|Italy|wiki=Ciro Polito

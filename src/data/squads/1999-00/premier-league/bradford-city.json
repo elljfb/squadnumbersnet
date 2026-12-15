@@ -1,0 +1,191 @@
+{
+  "season": "1999-00",
+  "competition": "premier-league",
+  "team": "bradford-city",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Bradford_City_A.F.C._season",
+  "verified": false,
+  "captain": "w7arq2",
+  "entries": [
+    {
+      "number": 1,
+      "player": "p26kr3",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ff8hmn",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "v26km9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "znxw5p",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "w7arq2",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5r8jfn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6x6nef",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gjxrs2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ha69rw",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 10,
+      "player": "93e87y",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "edj37x",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "fc2qmq",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "23msh8",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "vba884",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "w7rmwp",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "dzkf6a",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "c4pyh6",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "9mxng5",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "svs7d2",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "vgd2yg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5mqrdr",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "p7y57w",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "prbsa3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bpmxv7",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "p7z3w4",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "2tef73",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "2jk43r",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "dbnt33",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "xcfyjw",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 34,
+      "player": "9w995f",
+      "status": "squad",
+      "otherClub": "QPR"
+    },
+    {
+      "number": 17,
+      "player": "jb86kg",
+      "status": "left",
+      "otherClub": "Southend United"
+    },
+    {
+      "number": 21,
+      "player": "evzrey",
+      "status": "left",
+      "otherClub": "Portsmouth",
+      "otherTeam": "portsmouth"
+    },
+    {
+      "number": 26,
+      "player": "e5c8yh",
+      "status": "left",
+      "otherClub": "Wigan Athletic",
+      "otherTeam": "wigan-athletic"
+    },
+    {
+      "number": 29,
+      "player": "wafzdd",
+      "status": "left",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    }
+  ]
+}

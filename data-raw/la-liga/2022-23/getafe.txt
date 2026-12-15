@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Getafe_CF_season
+# verified: false
+# captain: Djené
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kiko Casilla|GK|Spain|wiki=Kiko Casilla
+2|Djené|DF|Togo|wiki=Djené
+3|Fabrizio Angileri|DF|Argentina|wiki=Fabrizio Angileri
+4|Gastón Álvarez|DF|Uruguay|wiki=Gastón Álvarez|club=Boston River
+5|Luis Milla|MF|Spain|wiki=Luis Milla (footballer, born 1994)
+6|Domingos Duarte|DF|Portugal|wiki=Domingos Duarte
+7|Jaime Mata|FW|Spain|wiki=Jaime Mata
+8|Jaime Seoane|MF|Spain|wiki=Jaime Seoane
+9|Portu|MF|Spain|wiki=Portu|club=Real Sociedad
+10|Enes Ünal|FW|Turkey|wiki=Enes Ünal
+11|Carles Aleñá|MF|Spain|wiki=Carles Aleñá
+12|Jordan Amavi|DF|France|wiki=Jordan Amavi|club=Marseille
+13|David Soria|GK|Spain|wiki=David Soria
+14|Juanmi Latasa|FW|Spain|wiki=Juanmi Latasa|club=Real Madrid
+15|Omar Alderete|DF|Paraguay|wiki=Omar Alderete|club=Hertha BSC
+16|Ángel Algobia|MF|Spain|wiki=Ángel Algobia
+17|Munir El Haddadi|FW|Morocco|wiki=Munir El Haddadi
+18|Mauro Arambarri|MF|Uruguay|wiki=Mauro Arambarri
+19|Borja Mayoral|FW|Spain|wiki=Borja Mayoral
+20|Nemanja Maksimović|MF|Serbia|wiki=Nemanja Maksimović
+21|Juan Iglesias|DF|Spain|wiki=Juan Iglesias
+22|Damián Suárez|DF|Uruguay|wiki=Damián Suárez
+23|Stefan Mitrović|DF|Serbia|wiki=Stefan Mitrović (footballer, born 1990)
+24|Gonzalo Villar|MF|Spain|wiki=Gonzalo Villar (footballer)|club=Roma
+27|Diego Conde|GK|Spain|wiki=Diego Conde
+[loaned-out]
+-|Darío Poveda|FW|Spain|wiki=Darío Poveda|club=Cartagena
+-|Erick Cabaco|DF|Uruguay|wiki=Erick Cabaco|club=Granada
+-|Jack Harper|FW|Scotland|wiki=Jack Harper (footballer)|club=Hércules
+-|Jakub Jankto|MF|Czech Republic|wiki=Jakub Jankto|club=Sparta Prague
+-|Jonathan Silva|DF|Argentina|wiki=Jonathan Silva (footballer)|club=Granada
+-|Sabit Abdulai|MF|Ghana|wiki=Sabit Abdulai|club=Ponferradina

@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Eintracht_Frankfurt_season
+# verified: false
+# captain: Alexander Meier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Lukáš Hrádecký|GK|Finland|wiki=Lukáš Hrádecký
+2|Yanni Regäsel|DF|Germany|wiki=Yanni Regäsel
+3|Guillermo Varela|DF|Uruguay|wiki=Guillermo Varela|club=Manchester United
+4|Marco Russ|DF|Germany|wiki=Marco Russ
+5|Jesús Vallejo|DF|Spain|wiki=Jesús Vallejo|club=Real Madrid
+6|Bastian Oczipka|DF|Germany|wiki=Bastian Oczipka
+7|Danny Blum|FW|Germany|wiki=Danny Blum
+8|Szabolcs Huszti|MF|Hungary|wiki=Szabolcs Huszti
+9|Haris Seferovic|FW|Switzerland|wiki=Haris Seferovic
+10|Marco Fabián|MF|Mexico|wiki=Marco Fabián
+11|Mijat Gaćinović|MF|Serbia|wiki=Mijat Gaćinović
+13|Heinz Lindner|GK|Austria|wiki=Heinz Lindner
+14|Alexander Meier|FW|Germany|wiki=Alexander Meier
+15|Michael Hector|DF|Jamaica|wiki=Michael Hector|club=Chelsea
+17|Ante Rebić|FW|Croatia|wiki=Ante Rebić|club=Fiorentina
+18|Johannes Flum|MF|Germany|wiki=Johannes Flum
+18|Max Besuschkow|MF|Germany|wiki=Max Besuschkow
+19|David Abraham|DF|Argentina|wiki=David Abraham (footballer)
+20|Makoto Hasebe|MF|Japan|wiki=Makoto Hasebe
+21|Marc Stendera|MF|Germany|wiki=Marc Stendera
+22|Timothy Chandler|DF|United States|wiki=Timothy Chandler
+23|Anderson Bamba|DF|Brazil|wiki=Anderson Bamba
+24|Marius Wolf|FW|Germany|wiki=Marius Wolf
+25|Slobodan Medojević|MF|Serbia|wiki=Slobodan Medojević
+28|Aymen Barkok|MF|Germany|wiki=Aymen Barkok
+29|Anderson Ordóñez|DF|Ecuador|wiki=Anderson Ordóñez
+30|Luc Castaignos|FW|Netherlands|wiki=Luc Castaignos
+30|Shani Tarashaj|FW|Switzerland|wiki=Shani Tarashaj|club=Everton
+31|Branimir Hrgota|MF|Sweden|wiki=Branimir Hrgota
+32|Joel Gerezgiher|MF|Germany|wiki=Joel Gerezgiher
+33|Taleb Tawatha|DF|Israel|wiki=Taleb Tawatha
+34|Leon Bätge|GK|Germany|wiki=Leon Bätge
+36|Furkan Zorba|DF|Germany|wiki=Furkan Zorba
+37|Miguel Blanco-Lopez|MF|Germany
+38|Enis Bunjaki|FW|Germany|wiki=Enis Bunjaki
+39|Omar Mascarell|MF|Spain|wiki=Omar Mascarell

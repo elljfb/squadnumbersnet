@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Cagliari_Calcio_1999-2000
+# verified: false
+# captain: Matteo Villa
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Alessio Scarpi|GK|Italy|wiki=Alessio Scarpi
+2|Nicola Diliso|DF|Italy
+3|Gianluca Grassadonia|DF|Italy|wiki=Gianluca Grassadonia
+4|Matteo Villa|DF|Italy
+5|Gianni Cavezzi|MF|Italy|wiki=Gianni Cavezzi
+6|Diego Luis López|DF|Uruguay|wiki=Diego López (footballer, born August 1974)
+7|Jason Mayélé|FW|DR Congo|wiki=Jason Mayélé
+8|Tiziano De Patre|MF|Italy
+9|Patrick Mboma|FW|Cameroon|wiki=Patrick Mboma
+10|Fabián O'Neill|MF|Uruguay|wiki=Fabián O'Neill
+11|Daniele Conti|MF|Italy|wiki=Daniele Conti
+12|Maurizio Franzone|GK|Italy|wiki=Maurizio Franzone
+13|Fabio Macellari|DF|Italy|wiki=Fabio Macellari
+14|Daniele Berretta|MF|Italy|wiki=Daniele Berretta
+15|Jonathan Zebina|DF|France|wiki=Jonathan Zebina
+18|Nelson Abeijón|MF|Uruguay|wiki=Nelson Abeijón
+19|Raffaele Ametrano|MF|Italy|wiki=Raffaele Ametrano
+20|Giovanni Sulcis|MF|Italy|wiki=Giovanni Sulcis
+21|Bernardo Corradi|FW|Italy|wiki=Bernardo Corradi
+22|Daniele Corsi|GK|Italy
+24|François Modesto|DF|France|wiki=François Modesto
+25|Moustapha Keita|MF|France
+26|Emiliano Melis|FW|Italy|wiki=Emiliano Melis
+27|Davide Carrus|MF|Italy|wiki=Davide Carrus
+29|David Suazo|FW|Honduras|wiki=David Suazo
+30|Luís Oliveira|FW|Belgium|wiki=Luís Oliveira
+36|Stefano Bianconi|DF|Italy|wiki=Stefano Bianconi
+-|Andrea Capone|MF|Italy|wiki=Andrea Capone
+-|Giovanni Soro|MF|Italy
+[left]
+33|Domenico Morfeo|FW|Italy|wiki=Domenico Morfeo
+35|Andrea Pisanu|FW|Italy|wiki=Andrea Pisanu

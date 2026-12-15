@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: José-Karl Pierre-Fanfan
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Lionel Letizi|GK|France|wiki=Lionel Letizi
+2|Stéphane Pichot|DF|France|wiki=Stéphane Pichot
+5|Bernard Mendy|DF|France|wiki=Bernard Mendy
+6|Mario Yepes|DF|Colombia|wiki=Mario Yepes
+7|Fabrice Pancrate|MF|France|wiki=Fabrice Pancrate
+8|Reinaldo|FW|Brazil|wiki=Reinaldo da Cruz Oliveira
+9|Pauleta|FW|Portugal|wiki=Pauleta
+10|Branko Bošković|MF|Serbia and Montenegro|wiki=Branko Bošković
+11|Sergei Semak|MF|Russia|wiki=Sergei Semak
+13|Hocine Ragued|MF|Tunisia|wiki=Hocine Ragued
+14|Édouard Cissé|MF|France|wiki=Édouard Cissé
+16|Jérôme Alonzo|GK|France|wiki=Jérôme Alonzo
+17|Jean-Hugues Ateba|DF|Cameroon|wiki=Jean-Hugues Ateba
+18|Selim Benachour|MF|Tunisia|wiki=Selim Benachour
+19|Lorik Cana|MF|Albania|wiki=Lorik Cana
+20|Hélder|DF|Portugal|wiki=Hélder (footballer, born 1971)
+21|Filipe Teixeira|MF|Portugal|wiki=Filipe Teixeira
+22|Sylvain Armand|DF|France|wiki=Sylvain Armand
+23|Modeste M'bami|MF|Cameroon|wiki=Modeste M'bami
+24|José-Karl Pierre-Fanfan|DF|France|wiki=José-Karl Pierre-Fanfan
+25|Jérôme Rothen|MF|France|wiki=Jérôme Rothen
+26|Jean-Michel Badiane|DF|France|wiki=Jean-Michel Badiane
+27|Charles-Édouard Coridon|MF|Martinique|wiki=Charles-Édouard Coridon
+28|Danijel Ljuboja|FW|Serbia and Montenegro|wiki=Danijel Ljuboja
+30|Mohamed Benhamou|GK|Algeria|wiki=Mohamed Benhamou
+33|Sol Bamba|DF|Ivory Coast|wiki=Sol Bamba
+35|Nicolas Cousin|GK|France|wiki=Nicolas Cousin
+-|Boukary Dramé|DF|Senegal|wiki=Boukary Dramé
+-|Rudy Haddad|MF|France|wiki=Rudy Haddad
+-|Youness Bengelloun|DF|France|wiki=Youness Bengelloun
+[left]
+11|Fabrice Fiorèse|MF|France|wiki=Fabrice Fiorèse|club=Marseille
+12|Bartholomew Ogbeche|FW|Nigeria|wiki=Bartholomew Ogbeche|club=Metz
+15|Vedad Ibišević|FW|Bosnia and Herzegovina|wiki=Vedad Ibišević|club=Dijon
+21|Romain Rocchi|MF|France|wiki=Romain Rocchi|club=Bastia

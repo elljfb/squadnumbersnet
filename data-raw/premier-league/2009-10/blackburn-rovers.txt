@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Blackburn_Rovers_F.C._season
+# verified: false
+# captain: Ryan Nelsen
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Paul Robinson|GK|England|wiki=Paul Robinson (footballer, born 1979)
+2|Lars Jacobsen|DF|Denmark|wiki=Lars Jacobsen
+4|Christopher Samba|DF|Congo|wiki=Christopher Samba
+5|Gaël Givet|DF|France|wiki=Gaël Givet
+6|Ryan Nelsen|DF|New Zealand|wiki=Ryan Nelsen
+7|Brett Emerton|MF|Australia|wiki=Brett Emerton
+8|David Dunn|MF|England|wiki=David Dunn
+9|Jason Roberts|FW|Grenada|wiki=Jason Roberts (footballer)
+11|Vince Grella|MF|Australia|wiki=Vince Grella
+12|Morten Gamst Pedersen|MF|Norway|wiki=Morten Gamst Pedersen
+13|Zurab Khizanishvili|DF|Georgia|wiki=Zurab Khizanishvili
+14|Amine Linganzi|MF|Algeria|wiki=Amine Linganzi
+15|Steven Nzonzi|MF|France|wiki=Steven Nzonzi
+16|Steven Reid|MF|Republic of Ireland|wiki=Steven Reid
+17|Keith Andrews|MF|Republic of Ireland|wiki=Keith Andrews (footballer)
+18|El Hadji Diouf|MF|Senegal|wiki=El Hadji Diouf
+19|Aaron Doran|MF|Republic of Ireland|wiki=Aaron Doran
+20|Yıldıray Baştürk|MF|Turkey|wiki=Yıldıray Baştürk
+21|Martin Olsson|DF|Sweden|wiki=Martin Olsson
+22|Nikola Kalinić|FW|Croatia|wiki=Nikola Kalinić (footballer)
+23|David Hoilett|FW|Canada|wiki=David Hoilett
+24|Keith Treacy|MF|Republic of Ireland|wiki=Keith Treacy
+25|Alan Judge|MF|Republic of Ireland|wiki=Alan Judge (Irish footballer)
+26|Franco Di Santo|FW|Argentina|wiki=Franco Di Santo|club=Chelsea
+27|Míchel Salgado|DF|Spain|wiki=Míchel Salgado
+28|Phil Jones|DF|England|wiki=Phil Jones (footballer, born 1992)
+29|Gavin Gunning|MF|Republic of Ireland|wiki=Gavin Gunning
+30|Maceo Rigters|FW|Netherlands|wiki=Maceo Rigters
+32|Jason Brown|GK|Wales|wiki=Jason Brown (footballer)
+34|Frank Fielding|GK|England|wiki=Frank Fielding
+36|Marcus Marshall|FW|England|wiki=Marcus Marshall (footballer)
+38|Mark Bunn|GK|England|wiki=Mark Bunn (English footballer)
+39|Pascal Chimbonda|DF|France|wiki=Pascal Chimbonda
+-|Alex Marrow|MF|England|wiki=Alex Marrow
+-|Andy Haworth|MF|England|wiki=Andy Haworth

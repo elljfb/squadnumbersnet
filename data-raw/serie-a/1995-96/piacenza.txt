@@ -1,0 +1,31 @@
+# source: https://it.wikipedia.org/wiki/Piacenza_Football_Club_1995-1996
+# verified: false
+# captain: Settimio Lucci
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Massimo Taibi|GK|Italy|wiki=Massimo Taibi
+2|Cleto Polonia|DF|Italy|wiki=Cleto Polonia
+3|Massimo Brioschi|DF|Italy
+4|Stefano Maccoppi|DF|Italy|wiki=Stefano Maccoppi
+5|Stefano Rossini|DF|Italy|wiki=Stefano Rossini
+6|Settimio Lucci|DF|Italy|wiki=Settimio Lucci
+7|Francesco Turrini|MF|Italy|wiki=Francesco Turrini
+8|Eugenio Corini|MF|Italy|wiki=Eugenio Corini
+9|Angelo Carbone|MF|Italy|wiki=Angelo Carbone
+10|Daniele Moretti|MF|Italy
+11|Gianpietro Piovani|FW|Italy|wiki=Gianpiero Piovani
+12|Luigi Simoni|GK|Italy
+13|Eusebio Di Francesco|MF|Italy|wiki=Eusebio Di Francesco
+14|Mirko Conte|DF|Italy|wiki=Mirko Conte
+15|Nicola Caccia|FW|Italy|wiki=Nicola Caccia
+16|Massimiliano Cappellini|FW|Italy|wiki=Massimiliano Cappellini
+17|Gabriele Ballotta|FW|Italy
+18|Roberto Lorenzini|DF|Italy|wiki=Roberto Lorenzini
+19|Umberto Colicchio|DF|Italy
+20|Carlo Ballotta|MF|Italy
+21|Michele Marseglia|GK|Italy
+22|Cristian Trapella|DF|Italy
+23|Giuseppe Toscano|MF|Italy
+24|Leonardo Fulcini|MF|Italy
+25|Alessandro Lucarelli|DF|Italy|wiki=Alessandro Lucarelli

@@ -1,0 +1,31 @@
+# source: https://it.wikipedia.org/wiki/Sevilla_F%C3%BAtbol_Club_2008-2009
+# verified: false
+# captain: Javi Navarro
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Andrés Palop|GK|Spain|wiki=Andrés Palop
+2|Javi Navarro|DF|Spain|wiki=Javi Navarro (footballer, born 1974)
+3|Ivica Dragutinović|DF|Serbia|wiki=Ivica Dragutinović
+4|Sébastien Squillaci|DF|France|wiki=Sébastien Squillaci
+5|Aldo Duscher|MF|Argentina|wiki=Aldo Duscher
+6|Adriano Correia|MF|Brazil|wiki=Adriano (footballer, born 1984)
+7|Jesús Navas|MF|Spain|wiki=Jesús Navas
+8|Enzo Maresca|MF|Italy|wiki=Enzo Maresca
+9|Arouna Koné|FW|Ivory Coast|wiki=Arouna Koné
+10|Luis Fabiano|FW|Brazil|wiki=Luís Fabiano
+11|Renato|MF|Brazil|wiki=Renato (footballer, born 1979)
+12|Frédéric Kanouté|FW|Mali|wiki=Frédéric Kanouté
+13|Javi Varas|GK|Spain|wiki=Javi Varas
+14|Julien Escudé|DF|France|wiki=Julien Escudé
+15|Aquivaldo Mosquera|DF|Colombia|wiki=Aquivaldo Mosquera
+16|David Prieto|DF|Spain|wiki=David Prieto
+17|Diego Capel|MF|Spain|wiki=Diego Capel
+18|Fernando Navarro|DF|Spain|wiki=Fernando Navarro (Spanish footballer)
+19|Ernesto Chevantón|FW|Uruguay|wiki=Javier Chevantón
+20|Tom De Mul|MF|Belgium|wiki=Tom De Mul
+21|Lautaro Acosta|FW|Argentina|wiki=Lautaro Acosta
+22|Koffi Ndri Romaric|MF|Ivory Coast|wiki=Romaric (footballer)
+23|Federico Fazio|DF|Argentina|wiki=Federico Fazio
+24|Abdoulay Konko|MF|France|wiki=Abdoulay Konko
+26|José Ángel Crespo|DF|Spain|wiki=José Ángel Crespo

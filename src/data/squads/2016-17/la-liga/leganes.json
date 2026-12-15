@@ -1,0 +1,138 @@
+{
+  "season": "2016-17",
+  "competition": "la-liga",
+  "team": "leganes",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_CD_Legan%C3%A9s_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "9weybd",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 3,
+      "player": "t2b6vc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5z3qew",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 5,
+      "player": "cfx69m",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tmad62",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rnxqtr",
+      "status": "squad",
+      "otherClub": "Granada",
+      "otherTeam": "granada"
+    },
+    {
+      "number": 8,
+      "player": "tmzcwx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zvdjxr",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wyc4q7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6ztyj6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "79g7pc",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "qezq7z",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "czh4tz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "nqw7p6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "wbz7db",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 17,
+      "player": "va9kvs",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "jhcp2n",
+      "status": "squad",
+      "otherClub": "Deportivo La Coruña"
+    },
+    {
+      "number": 19,
+      "player": "9af4a4",
+      "status": "squad",
+      "otherClub": "Athletic Bilbao",
+      "otherTeam": "athletic-bilbao"
+    },
+    {
+      "number": 20,
+      "player": "kad42j",
+      "status": "squad",
+      "otherClub": "Corinthians"
+    },
+    {
+      "number": 21,
+      "player": "a8cmj5",
+      "status": "squad",
+      "otherClub": "Granada",
+      "otherTeam": "granada"
+    },
+    {
+      "number": 22,
+      "player": "93hnv4",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "q53bpn",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "snft8m",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "season": "1999-00",
+  "competition": "bundesliga",
+  "team": "kaiserslautern",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_1._FC_Kaiserslautern_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "j3f6zc",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "wsgb22",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "j7eett",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "j45bs7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "kneenh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8mr2gm",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "h7jpxm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "jfd2as",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "be3wvs",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "9dzjpa",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "4hdy6e",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "r69sfn",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jabfp9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "k8m8sq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "vbfjp6",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "vwytxr",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "4jhnh6",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "w9ptdm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9aact5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "aqbga4",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "azpejx",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5da7r4",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "9fqdmq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "exbxg5",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "36hsk6",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "kyw4ma",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "s4hyf8",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "jxfrdc",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "fmsx53",
+      "status": "left",
+      "otherClub": "Wolfsburg"
+    },
+    {
+      "number": 20,
+      "player": "5mheme",
+      "status": "left"
+    },
+    {
+      "number": 20,
+      "player": "cnk7za",
+      "status": "left",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 25,
+      "player": "9xe987",
+      "status": "left",
+      "otherClub": "Ferencváros"
+    }
+  ]
+}

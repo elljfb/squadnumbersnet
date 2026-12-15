@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Bologna_Football_Club_1909_2008-2009
+# verified: false
+# captain: Marcello Castellini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Francesco Antonioli|GK|Italy|wiki=Francesco Antonioli
+2|Davide Marchini|MF|Italy|wiki=Davide Marchini
+3|César|MF|Brazil|wiki=César (footballer, born 1974)
+4|Christian Amoroso|MF|Italy|wiki=Christian Amoroso
+5|Sergio Volpi|MF|Italy|wiki=Sergio Volpi
+6|Miguel Britos|DF|Uruguay|wiki=Miguel Britos
+7|Francesco Valiani|MF|Italy|wiki=Francesco Valiani
+8|Nicola Mingazzini|MF|Italy|wiki=Nicola Mingazzini
+9|Marco Di Vaio|FW|Italy|wiki=Marco Di Vaio
+10|Davide Bombardini|MF|Italy|wiki=Davide Bombardini
+11|Marco Bernacci|FW|Italy|wiki=Marco Bernacci
+12|Gianmarco Campironi|GK|Italy
+14|Marcello Castellini|DF|Italy|wiki=Marcello Castellini
+15|Roberto Colombo|GK|Italy|wiki=Roberto Colombo (footballer)
+17|Diego Rodríguez|MF|Uruguay|wiki=Diego Rodríguez (footballer, born 1986)
+18|Vaggelīs Moras|DF|Greece|wiki=Vangelis Moras
+19|Claudio Terzi|DF|Italy|wiki=Claudio Terzi
+20|Adaílton|FW|Brazil|wiki=Adaílton (footballer, born 1977)
+21|Cristian Zenoni|DF|Italy|wiki=Cristian Zenoni
+22|Gabriele Paonessa|FW|Italy|wiki=Gabriele Paonessa
+23|Salvatore Lanna|DF|Italy|wiki=Salvatore Lanna
+25|Massimo Mutarelli|MF|Italy|wiki=Massimo Mutarelli
+26|Gaby Mudingayi|MF|Belgium|wiki=Gaby Mudingayi
+32|Federico Casarini|MF|Italy|wiki=Federico Casarini
+34|Simone Confalone|MF|Italy|wiki=Simone Confalone
+41|Massimo Marazzina|FW|Italy|wiki=Massimo Marazzina
+74|Luigi Lavecchia|MF|Italy|wiki=Luigi Lavecchia
+77|Coelho|DF|Brazil|wiki=Dyego Coelho
+84|Manuel Belleri|DF|Italy|wiki=Manuel Belleri
+99|Daniel Osvaldo|FW|Italy|wiki=Dani Osvaldo
+[left]
+16|Davide Carrus|MF|Italy|wiki=Davide Carrus
+88|Massimo Coda|FW|Italy|wiki=Massimo Coda

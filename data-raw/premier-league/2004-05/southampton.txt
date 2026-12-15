@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Southampton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Antti Niemi|GK|Finland|wiki=Antti Niemi (footballer)
+2|Jason Dodd|DF|England|wiki=Jason Dodd
+3|Graeme Le Saux|DF|England|wiki=Graeme Le Saux
+4|Jelle Van Damme|DF|Belgium|wiki=Jelle Van Damme
+5|Claus Lundekvam|DF|Norway|wiki=Claus Lundekvam
+6|Andreas Jakobsson|DF|Sweden|wiki=Andreas Jakobsson
+7|Kevin Phillips|FW|England|wiki=Kevin Phillips (footballer)
+8|Matt Oakley|MF|England|wiki=Matt Oakley
+10|Neil McCann|MF|Scotland|wiki=Neil McCann
+12|Anders Svensson|MF|Sweden|wiki=Anders Svensson (footballer, born 1976)
+13|Paul Smith|GK|England|wiki=Paul Smith (footballer born 1979)
+14|Peter Crouch|FW|England|wiki=Peter Crouch
+16|Martin Cranie|DF|England|wiki=Martin Cranie
+18|Rory Delap|MF|Republic of Ireland|wiki=Rory Delap
+19|Danny Higginbotham|DF|Gibraltar|wiki=Danny Higginbotham
+20|David Prutton|MF|England|wiki=David Prutton
+22|Darren Kenton|DF|England|wiki=Darren Kenton
+23|Olivier Bernard|DF|France|wiki=Olivier Bernard
+24|Dexter Blackstock|FW|England|wiki=Dexter Blackstock
+26|Matthew Mills|DF|England|wiki=Matthew Mills
+27|Leon Best|FW|England|wiki=Leon Best
+28|Alan Blayney|GK|Northern Ireland|wiki=Alan Blayney
+29|Fabrice Fernandes|MF|France|wiki=Fabrice Fernandes
+30|Léandre Griffit|MF|France|wiki=Léandre Griffit
+31|Yoann Folly|MF|France|wiki=Yoann Folly
+33|Paul Telfer|DF|Scotland|wiki=Paul Telfer (footballer)
+34|Kenwyne Jones|FW|Trinidad and Tobago|wiki=Kenwyne Jones
+35|Mikael Nilsson|MF|Sweden|wiki=Mikael Nilsson (footballer born 1978)
+36|Brett Ormerod|FW|England|wiki=Brett Ormerod
+37|Henri Camara|FW|Senegal|wiki=Henri Camara|club=Wolverhampton Wanderers
+38|Jamie Redknapp|MF|England|wiki=Jamie Redknapp
+39|Calum Davenport|DF|England|wiki=Calum Davenport|club=Tottenham Hotspur
+40|Nigel Quashie|MF|Scotland|wiki=Nigel Quashie
+[left]
+9|James Beattie|FW|England|wiki=James Beattie (footballer)|club=Everton
+23|Arron Davies|MF|Wales|wiki=Arron Davies|club=Yeovil Town
+37|Kasey Keller|GK|United States|wiki=Kasey Keller|club=Tottenham Hotspur
+-|Mike Williamson|DF|England|wiki=Mike Williamson (footballer)|club=Wycombe Wanderers

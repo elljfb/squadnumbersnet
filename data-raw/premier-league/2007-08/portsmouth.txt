@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Portsmouth_F.C._season
+# verified: false
+# captain: Sol Campbell
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David James|GK|England|wiki=David James (footballer, born 1970)
+3|Lucien Aubey|DF|France|wiki=Lucien Aubey|club=Lens
+4|Lauren|DF|Cameroon|wiki=Lauren (Cameroonian footballer)
+5|Glen Johnson|DF|England|wiki=Glen Johnson
+6|Djimi Traoré|DF|Mali|wiki=Djimi Traoré
+6|Lassana Diarra|MF|France|wiki=Lassana Diarra
+7|Hermann Hreiðarsson|DF|Iceland|wiki=Hermann Hreiðarsson
+8|Papa Bouba Diop|MF|Senegal|wiki=Papa Bouba Diop
+9|Milan Baroš|FW|Czech Republic|wiki=Milan Baroš|club=Lyon
+10|David Nugent|FW|England|wiki=David Nugent
+11|Sulley Muntari|MF|Ghana|wiki=Sulley Muntari
+14|Jermain Defoe|FW|England|wiki=Jermain Defoe
+14|Matthew Taylor|MF|England|wiki=Matthew Taylor (footballer, born 1981)
+15|Sylvain Distin|DF|France|wiki=Sylvain Distin
+16|Noé Pamarot|DF|France|wiki=Noé Pamarot
+17|John Utaka|FW|Nigeria|wiki=John Utaka
+18|Arnold Mvuemba|MF|DR Congo|wiki=Arnold Mvuemba
+19|Niko Kranjčar|MF|Croatia|wiki=Niko Kranjčar
+20|Martin Cranie|DF|England|wiki=Martin Cranie
+21|Jamie Ashdown|GK|England|wiki=Jamie Ashdown
+22|Richard Hughes|MF|Scotland|wiki=Richard Hughes (footballer)
+23|Sol Campbell|DF|England|wiki=Sol Campbell
+25|Benjani|FW|Zimbabwe|wiki=Benjani
+26|Gary O'Neil|MF|England|wiki=Gary O'Neil
+27|Nwankwo Kanu|FW|Nigeria|wiki=Nwankwo Kanu
+28|Sean Davis|MF|England|wiki=Sean Davis (footballer, born 1979)
+30|Pedro Mendes|MF|Portugal|wiki=Pedro Mendes (footballer, born 1979)
+31|Asmir Begović|GK|Canada|wiki=Asmir Begović
+34|Franck Songo'o|MF|France|wiki=Franck Songo'o
+34|Frank Songo'o|MF|France|wiki=Frank Songo'o
+[left]
+3|Dejan Stefanović|DF|Serbia|wiki=Dejan Stefanović|club=Fulham
+25|Benjani Mwaruwari|FW|Zimbabwe|wiki=Benjani Mwaruwari|club=Manchester City
+32|Lomana LuaLua|FW|DR Congo|wiki=Lomana LuaLua|club=Olympiacos
+33|Andy O'Brien|DF|Republic of Ireland|wiki=Andy O'Brien (footballer)|club=Bolton Wanderers

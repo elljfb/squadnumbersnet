@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_2011-2012
+# verified: false
+# captain: Marco Rossi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Sébastien Frey|GK|France|wiki=Sébastien Frey
+3|Roger de Carvalho|DF|Brazil|wiki=Roger Carvalho
+4|Miguel Veloso|MF|Portugal|wiki=Miguel Veloso
+5|Andreas Granqvist|DF|Sweden|wiki=Andreas Granqvist
+7|Marco Rossi|MF|Italy|wiki=Marco Rossi (footballer, born 1978)
+8|Rodrigo Palacio|FW|Argentina|wiki=Rodrigo Palacio
+9|Zé Eduardo|FW|Brazil|wiki=Zé Eduardo (footballer, born 1987)
+10|Valter Birsa|MF|Slovenia|wiki=Valter Birsa
+11|Boško Janković|MF|Serbia|wiki=Boško Janković
+13|K'akhaber K'aladze|DF|Georgia|wiki=Kakha Kaladze
+19|Cristóbal Jorquera|MF|Chile|wiki=Cristóbal Jorquera
+20|Giandomenico Mesto|MF|Italy|wiki=Giandomenico Mesto
+21|Cesare Bovo|DF|Italy|wiki=Cesare Bovo
+22|Cristiano Lupatelli|GK|Italy|wiki=Cristiano Lupatelli
+23|Luca Antonelli|DF|Italy|wiki=Luca Antonelli
+24|Emiliano Moretti|DF|Italy|wiki=Emiliano Moretti
+25|Fernando Belluschi|MF|Argentina|wiki=Fernando Belluschi
+27|Kévin Constant|MF|Guinea|wiki=Kévin Constant
+31|Mario Sampirisi|DF|Italy|wiki=Mario Sampirisi
+32|Alberto Marchiori|DF|Italy
+33|Juraj Kucka|MF|Slovakia|wiki=Juraj Kucka
+73|Alessio Scarpi|GK|Italy|wiki=Alessio Scarpi
+81|Giuseppe Sculli|FW|Italy|wiki=Giuseppe Sculli
+82|Alberto Gilardino|FW|Italy|wiki=Alberto Gilardino
+88|Davide Biondini|MF|Italy|wiki=Davide Biondini
+93|Stefano Sturaro|MF|Italy|wiki=Stefano Sturaro
+[left]
+2|Lucas Pratto|FW|Argentina|wiki=Lucas Pratto
+3|Dario Dainelli|DF|Italy|wiki=Dario Dainelli
+14|Felipe Seymour|MF|Chile|wiki=Felipe Seymour
+39|Sebastián Ribas|FW|Uruguay|wiki=Sebastián Ribas
+52|Alexander Merkel|MF|Germany|wiki=Aleksandr Merkel
+99|Andrea Caracciolo|FW|Italy|wiki=Andrea Caracciolo

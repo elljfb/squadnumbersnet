@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_1._FC_K%C3%B6ln_season
+# verified: false
+# captain: Youssef Mohamad
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Faryd Mondragón|GK|Colombia|wiki=Faryd Mondragón
+2|Mišo Brečko|DF|Slovenia|wiki=Mišo Brečko
+3|Youssef Mohamad|DF|Lebanon|wiki=Youssef Mohamad (footballer, born 1980)
+6|Pierre Womé|DF|Cameroon|wiki=Pierre Womé
+7|Sebastian Freis|FW|Germany|wiki=Sebastian Freis
+8|Petit|MF|Portugal|wiki=Petit (Portuguese footballer)
+9|Manasseh Ishiaku|FW|Nigeria|wiki=Manasseh Ishiaku
+10|Lukas Podolski|FW|Germany|wiki=Lukas Podolski
+11|Milivoje Novaković|FW|Slovenia|wiki=Milivoje Novaković
+12|Maniche|MF|Portugal|wiki=Maniche
+13|Daniel Brosinski|DF|Germany|wiki=Daniel Brosinski
+14|Zoran Tošić|MF|Serbia|wiki=Zoran Tošić|club=Manchester United
+15|Simon Terodde|FW|Germany|wiki=Simon Terodde
+16|Christopher Schorch|DF|Germany|wiki=Christopher Schorch
+17|Kevin Pezzoni|DF|Germany|wiki=Kevin Pezzoni
+18|Thomas Kessler|GK|Germany|wiki=Thomas Kessler (footballer)
+19|Taner Yalçın|MF|Germany|wiki=Taner Yalçın
+20|Adil Chihi|MF|Morocco|wiki=Adil Chihi
+21|Pedro Geromel|DF|Brazil|wiki=Pedro Geromel
+22|Fabrice Ehret|MF|France|wiki=Fabrice Ehret
+23|Kevin McKenna|DF|Canada|wiki=Kevin McKenna (soccer)
+24|José Pierre Vunguidica|FW|Angola|wiki=José Pierre Vunguidica
+25|Adam Matuszczyk|MF|Poland|wiki=Adam Matuszczyk
+27|Christian Clemens|MF|Germany|wiki=Christian Clemens
+28|Carsten Cullmann|DF|Germany|wiki=Carsten Cullmann
+29|Sebastian Zielinsky|MF|Germany|wiki=Sebastian Zielinsky
+32|Stephan Salger|DF|Germany|wiki=Stephan Salger
+33|Michael Niedrig|MF|Germany|wiki=Michael Niedrig
+34|Miro Varvodić|GK|Croatia|wiki=Miro Varvodić|club=Hajduk Split
+35|Alexander Vaaßen|DF|Germany|wiki=Alexander Vaaßen
+37|Reinhold Yabo|MF|Germany|wiki=Reinhold Yabo
+39|Andreas Dick|DF|Germany|wiki=Andreas Dick
+[left]
+4|Marvin Matip|DF|Germany|wiki=Marvin Matip|club=Karlsruhe
+14|Wilfried Sanou|FW|Burkina Faso|wiki=Wilfried Sanou|club=Urawa Red Diamonds
+26|Lukas Nottbeck|MF|Germany|wiki=Lukas Nottbeck|club=Borussia Dortmund II
+30|Michael Gardawski|MF|Germany|wiki=Michael Gardawski|club=Carl Zeiss Jena

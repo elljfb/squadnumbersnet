@@ -1,0 +1,173 @@
+{
+  "season": "1993-94",
+  "competition": "premier-league",
+  "team": "oldham-athletic",
+  "source": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Oldham_Athletic_A.F.C._season",
+  "verified": false,
+  "captain": "v7gbk2",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ap73bq",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "atzmen",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "nb8nng",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "nd8axb",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ad4f5g",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2pbmbn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "c4pyh6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gvkgp5",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "4xbjcg",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "v7gbk2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "e9maxw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "54ngw5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ykv252",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "mrhrj7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zp3en9",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "4am3am",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "vnwrgb",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ja2esj",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "2bw6f7",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "mhtypj",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "tzmgx2",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "y8vgnk",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "spehac",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "5wargg",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "h2nk7s",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "m7695s",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "zxnt4s",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "q58frp",
+      "status": "left",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    },
+    {
+      "number": 21,
+      "player": "pc8pfj",
+      "status": "left",
+      "otherClub": "Bradford City",
+      "otherTeam": "bradford-city"
+    },
+    {
+      "number": 26,
+      "player": "keh5pd",
+      "status": "left",
+      "otherClub": "Sheffield Wednesday",
+      "otherTeam": "sheffield-wednesday"
+    },
+    {
+      "number": 30,
+      "player": "p26kr3",
+      "status": "left",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "season": "2022-23",
+  "competition": "serie-a",
+  "team": "bologna",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Bologna_FC_1909_season",
+  "verified": false,
+  "captain": "h8nm4f",
+  "entries": [
+    {
+      "number": 1,
+      "player": "g3dzzw",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "etg5kf",
+      "status": "squad",
+      "otherClub": "Hoffenheim"
+    },
+    {
+      "number": 4,
+      "player": "n9dxjz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "34gcpq",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6vy6ps",
+      "status": "squad",
+      "otherClub": "Dynamo Moscow"
+    },
+    {
+      "number": 7,
+      "player": "5m2gtf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "czdfrb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wkzdpk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "hcsnak",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "b47qmn",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "wsf2yf",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qgjs6s",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wfpeaa",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ch3rxe",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "373a53",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5wmg8s",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "h8nm4f",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4r2pc5",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6ksv9j",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "szzznk",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xnrawg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "f39afg",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "m7apbb",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "dcnhvf",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "9b2ww7",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "3vpbq9",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "5dqxss",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "xvx9tc",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "ch8r5p",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 55,
+      "player": "z3vc9y",
+      "status": "squad"
+    },
+    {
+      "number": 66,
+      "player": "cny6d2",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "j4r3br",
+      "status": "squad",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": 82,
+      "player": "xqz2h6",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "8nkpa8",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "75fda6",
+      "status": "loaned-out",
+      "otherClub": "NEC Nijmegen"
+    },
+    {
+      "number": null,
+      "player": "kqvec8",
+      "status": "loaned-out",
+      "otherClub": "Turris"
+    },
+    {
+      "number": null,
+      "player": "fkcf42",
+      "status": "loaned-out",
+      "otherClub": "Imolese"
+    },
+    {
+      "number": null,
+      "player": "nmgtb6",
+      "status": "loaned-out",
+      "otherClub": "Fortuna Sittard"
+    },
+    {
+      "number": null,
+      "player": "dyntnm",
+      "status": "loaned-out",
+      "otherClub": "SV Ried"
+    },
+    {
+      "number": null,
+      "player": "napmyp",
+      "status": "loaned-out",
+      "otherClub": "Como",
+      "otherTeam": "como"
+    },
+    {
+      "number": null,
+      "player": "9wqb8q",
+      "status": "loaned-out",
+      "otherClub": "Renate"
+    },
+    {
+      "number": null,
+      "player": "4t2xeq",
+      "status": "loaned-out",
+      "otherClub": "OB"
+    },
+    {
+      "number": null,
+      "player": "ngptcz",
+      "status": "loaned-out",
+      "otherClub": "Carrarese"
+    },
+    {
+      "number": null,
+      "player": "c5zk3n",
+      "status": "loaned-out",
+      "otherClub": "Heerenveen"
+    }
+  ]
+}

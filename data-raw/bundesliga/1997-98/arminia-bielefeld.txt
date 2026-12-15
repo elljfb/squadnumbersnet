@@ -1,0 +1,31 @@
+# source: https://it.wikipedia.org/wiki/Deutscher_Sportclub_Arminia_Bielefeld_1997-1998
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Zdenko Miletić|GK|Croatia|wiki=Zdenko Miletić
+2|Sonny Silooy|DF|Netherlands|wiki=Sonny Silooy
+3|Günther Schäfer|DF|Germany|wiki=Günther Schäfer
+4|Karim Bagheri|MF|Iran|wiki=Karim Bagheri
+5|Thomas Stratos|DF|Germany
+6|Rob Maas|MF|Netherlands|wiki=Rob Maas
+7|Silvio Meißner|MF|Germany|wiki=Silvio Meißner
+8|Jörg Reeb|MF|Germany
+9|Ali Daei|FW|Iran|wiki=Ali Daei
+10|Matthias Breitkreutz|MF|Germany
+11|Stefan Kuntz|FW|Germany|wiki=Stefan Kuntz
+12|Ronald Maul|MF|Germany|wiki=Ronald Maul
+13|Giuseppe Reina (calciatore)|FW|Italy|wiki=Giuseppe Reina
+14|Heiko Gerber|MF|Germany|wiki=Heiko Gerber
+15|Jörg Bode|MF|Germany|wiki=Jörg Bode (footballer)
+17|Hayden Foxe|DF|Australia|wiki=Hayden Foxe
+18|Michael Sternkopf|MF|Germany|wiki=Michael Sternkopf
+19|Adalbert Zafirov|DF|Bulgaria|wiki=Adalbert Zafirov
+20|Thomas von Heesen|MF|Germany|wiki=Thomas von Heesen
+23|Christian Alder|DF|Germany
+28|Uwe Fuchs|FW|Germany|wiki=Uwe Fuchs
+30|René Rydlewicz|MF|Germany
+31|Frederik Gößling|GK|Germany
+35|Karsten Bremke|DF|Germany
+36|Georg Koch|GK|Germany|wiki=Georg Koch
+-|Johann Stenzel|DF|Germany

@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import LeagueHeader from '../../../components/LeagueHeader.astro';
+import WearersTable from '../../../components/WearersTable.astro';
+import { allCompetitions, numbersInUse, wearersOf, url, type Competition } from '../../../lib/data';
+
+export async function getStaticPaths() {
+  const comps = await allCompetitions();
+  const paths = await Promise.all(comps.map(async (competition) =>
+    (await numbersInUse({ competition: competition.id })).map((n) => ({
+      params: { league: competition.id, number: String(n) },
+      props: { competition, n },
+    }))));
+  return paths.flat();
+}
+
+const { competition: c, n } = Astro.props as { competition: Competition; n: number };
+const wearers = await wearersOf(n, { competition: c.id });
+const bySeason = new Map<string, typeof wearers>();
+for (const a of wearers) bySeason.set(a.season.label, [...(bySeason.get(a.season.label) ?? []), a]);
+const used = await numbersInUse({ competition: c.id });
+const i = used.indexOf(n);
+const prev = used[i - 1];
+const next = used[i + 1];
+---
+<BaseLayout
+  title={`Who wears number ${n} in the ${c.name}?`}
+  description={`Every ${c.name} player in the number ${n} shirt: ${wearers.slice(0, 5).map((a) => `${a.player.name} (${a.team.shortName})`).join(', ')}${wearers.length > 5 ? ' and more' : ''}.`}
+>
+  <div class="wrap">
+    <LeagueHeader
+      competition={c}
+      active="numbers"
+      title={`Who wears number ${n} in the ${c.name}?`}
+      crumbs={[{ label: 'Numbers', href: url.leagueNumbers(c) }, { label: `#${n}` }]}
+    />
+
+    {[...bySeason.entries()].map(([label, list]) => (
+      <section>
+        <h2>{label}</h2>
+        <WearersTable rows={list} />
+      </section>
+    ))}
+
+    <p style="margin-top:2rem;display:flex;justify-content:space-between;gap:1rem">
+      {prev ? <a href={url.leagueNumber(c, prev)}>← #{prev}</a> : <span />}
+      <a href={url.number(n)}>#{n} in every league</a>
+      {next ? <a href={url.leagueNumber(c, next)}>#{next} →</a> : <span />}
+    </p>
+  </div>
+</BaseLayout>

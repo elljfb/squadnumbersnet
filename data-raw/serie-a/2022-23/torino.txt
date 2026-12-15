@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Torino_FC_season
+# verified: false
+# captain: Ricardo Rodriguez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Etrit Berisha|GK|Albania|wiki=Etrit Berisha
+2|Brian Bayeye|MF|France|wiki=Brian Bayeye
+3|Perr Schuurs|DF|Netherlands|wiki=Perr Schuurs
+4|Alessandro Buongiorno|DF|Italy|wiki=Alessandro Buongiorno
+5|Andreaw Gravillon|DF|Guadeloupe|wiki=Andreaw Gravillon|club=Reims
+6|David Zima|DF|Czech Republic|wiki=David Zima
+7|Yann Karamoh|FW|France|wiki=Yann Karamoh
+8|Ivan Ilić|MF|Serbia|wiki=Ivan Ilić (footballer, born 2001)|club=Hellas Verona
+9|Antonio Sanabria|FW|Paraguay|wiki=Antonio Sanabria
+11|Pietro Pellegri|FW|Italy|wiki=Pietro Pellegri
+13|Ricardo Rodriguez|DF|Switzerland|wiki=Ricardo Rodriguez (footballer)
+14|Ronaldo Vieira|MF|England|wiki=Ronaldo Vieira (footballer, born 1998)|club=Sampdoria
+16|Nikola Vlašić|MF|Croatia|wiki=Nikola Vlašić|club=West Ham United
+17|Wilfried Singo|DF|Ivory Coast|wiki=Wilfried Singo
+19|Valentino Lazaro|MF|Austria|wiki=Valentino Lazaro|club=Inter Milan
+21|Michel Ndary Adopo|MF|France|wiki=Michel Ndary Adopo
+23|Demba Seck|MF|Senegal|wiki=Demba Seck
+26|Koffi Djidji|DF|Ivory Coast|wiki=Koffi Djidji
+27|Mërgim Vojvoda|DF|Kosovo|wiki=Mërgim Vojvoda
+28|Samuele Ricci|MF|Italy|wiki=Samuele Ricci
+32|Vanja Milinković-Savić|GK|Serbia|wiki=Vanja Milinković-Savić
+33|Sebas Wade|DF|England|wiki=Sebastian John Wade Gardiner
+34|Ola Aina|DF|Nigeria|wiki=Ola Aina
+49|Nemanja Radonjić|FW|Serbia|wiki=Nemanja Radonjić|club=Marseille
+59|Aleksei Miranchuk|MF|Russia|wiki=Aleksei Miranchuk|club=Atalanta
+66|Gvidas Gineitis|MF|Lithuania|wiki=Gvidas Gineitis
+73|Matteo Fiorenza|GK|Italy|wiki=Matteo Fiorenza
+77|Karol Linetty|MF|Poland|wiki=Karol Linetty
+78|Andrei Anton|DF|Romania|wiki=Andrei Antonio Anton
+89|Luca Gemello|GK|Italy|wiki=Luca Gemello
+94|Ange Caumenan N'Guessan|DF|France|wiki=Ange Caumenan N'Guessan
+[loaned-out]
+-|Armando Izzo|DF|Italy|wiki=Armando Izzo|club=Monza
+-|Ben Lhassine Kone|MF|Ivory Coast|wiki=Ben Lhassine Kone|club=Frosinone
+-|Christian Celesia|DF|Italy|wiki=Christian Celesia|club=Messina
+-|Emirhan İlkhan|MF|Turkey|wiki=Emirhan İlkhan|club=Sampdoria
+-|Krisztofer Horváth|MF|Hungary|wiki=Krisztofer Horváth|club=Kecskemét
+-|Lado Akhalaia|FW|Moldova|wiki=Lado Akhalaia (footballer, born 2002)|club=Swift Hesperange
+-|Magnus Warming|MF|Denmark|wiki=Magnus Warming|club=Darmstadt 98
+-|Matthew Garbett|MF|New Zealand|wiki=Matthew Garbett|club=NAC Breda
+-|Nicola Rauti|FW|Italy|wiki=Nicola Rauti|club=SPAL
+-|Samuele Vianni|FW|Italy|wiki=Samuele Vianni|club=Piacenza
+-|Simone Verdi|MF|Italy|wiki=Simone Verdi|club=Hellas Verona
+-|Tommaso Di Marco|MF|Italy|wiki=Tommaso Di Marco|club=Virtus Francavilla

@@ -1,0 +1,37 @@
+# asOf: 2026-12-12
+# source: https://en.wikipedia.org/wiki/AFC_Bournemouth
+# verified: false
+# captain: Adam Smith
+[squad]
+1|Đorđe Petrović|GK|Serbia
+2|Julián Araujo|DF|Mexico
+3|Adrien Truffert|DF|France
+4|Lewis Cook|MF|England
+5|James Hill|DF|England
+6|Julio Soler|DF|Argentina
+7|David Brooks|MF|Wales
+8|Alex Scott|MF|England
+9|Evanilson|FW|Brazil
+10|Ryan Christie|MF|Scotland
+11|Ben Gannon-Doak|FW|Scotland
+12|Tyler Adams|MF|United States
+14|António Silva|DF|Portugal
+15|Adam Smith|DF|England
+16|Marcus Tavernier|MF|England
+17|Fraser Forster|GK|England
+18|Bafodé Diakité|DF|France
+19|Justin Kluivert|FW|Netherlands
+20|Michele Di Gregorio|GK|Italy
+21|Amine Adli|MF|Morocco
+22|Eli Junior Kroupi|FW|France
+24|Juanlu Sánchez|DF|Spain
+27|Alex Tóth|MF|Hungary
+28|Max Aarons|DF|England
+29|Daniel Jebbison|FW|Canada
+30|Álvaro Rodríguez|FW|Uruguay
+37|Rayan|FW|Brazil
+44|Veljko Milosavljević|DF|Serbia
+[loaned-out]
+-|Alex Paulsen|GK|New Zealand|loan=Motherwell
+-|Álex Jiménez|DF|Spain|loan=Fiorentina
+-|Romain Faivre|MF|France|loan=Auxerre

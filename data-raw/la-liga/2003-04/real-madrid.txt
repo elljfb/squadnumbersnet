@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Real_Madrid_CF_season
+# verified: false
+# captain: Raúl
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Iker Casillas|GK|Spain|wiki=Iker Casillas
+2|Míchel Salgado|DF|Spain|wiki=Míchel Salgado
+3|Roberto Carlos|DF|Brazil|wiki=Roberto Carlos
+4|Rubén|DF|Spain|wiki=Rubén González Rocha
+5|Zinedine Zidane|MF|France|wiki=Zinedine Zidane
+6|Iván Helguera|DF|Spain|wiki=Iván Helguera
+7|Raúl|FW|Spain|wiki=Raúl (footballer)
+8|Borja|MF|Spain|wiki=Borja Fernández (footballer, born 1981)
+9|Morientes|FW|Spain|wiki=Fernando Morientes
+9|Ronaldo|FW|Brazil|wiki=Ronaldo (Brazilian footballer)
+10|Luís Figo|MF|Portugal|wiki=Luís Figo
+11|Javier Portillo|FW|Spain|wiki=Javier Portillo (Spanish footballer)
+13|Carlos Sánchez|GK|Spain|wiki=Carlos Sánchez (footballer, born 1978)
+14|Guti|MF|Spain|wiki=Guti (Spanish footballer)
+15|Raúl Bravo|DF|Spain|wiki=Raúl Bravo
+16|Antonio Núñez|MF|Spain|wiki=Antonio Núñez Tena
+17|Oscar Miñambres|DF|Spain|wiki=Oscar Miñambres
+19|Esteban Cambiasso|MF|Argentina|wiki=Esteban Cambiasso
+21|Santiago Solari|MF|Argentina|wiki=Santiago Solari
+22|Francisco Pavón|DF|Spain|wiki=Francisco Pavón
+23|David Beckham|MF|England|wiki=David Beckham
+24|Makélélé|MF|France|wiki=Claude Makélélé
+25|César|GK|Spain|wiki=César Sánchez
+28|Olalla|DF|Spain|wiki=Juanjo Olalla
+29|Riki|DF|Spain
+31|Jordi López|MF|Spain|wiki=Jordi López (footballer)
+33|Álvaro Mejía|MF|Spain|wiki=Álvaro Mejía Pérez
+34|Juanfran|DF|Spain|wiki=Juanfran (footballer, born 1985)
+35|José Manuel Jurado|MF|Spain|wiki=José Manuel Jurado
+36|Soldado|MF|Spain|wiki=Roberto Soldado
+37|Álex Pérez|MF|Spain|wiki=Álex Pérez (footballer, born 1985)
+38|Enrique Corrales|DF|Spain|wiki=Enrique Corrales
+39|Álvaro Arbeloa|DF|Spain|wiki=Álvaro Arbeloa
+40|Miguel Palencia|DF|Spain|wiki=Miguel Palencia
+41|Javier Paredes|DF|Spain|wiki=Javier Paredes
+42|D. López|GK|Spain|wiki=Diego López (Spanish footballer, born 1981)
+42|Diego López|GK|Spain|wiki=Diego López Rodríguez

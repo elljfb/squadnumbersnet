@@ -1,0 +1,237 @@
+{
+  "season": "2020-21",
+  "competition": "bundesliga",
+  "team": "bayern-munich",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_FC_Bayern_Munich_season",
+  "verified": false,
+  "captain": "r9bejv",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r9bejv",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "t4demh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "m8qptv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "meexdn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qehs8h",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4b8y8d",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rbd9ny",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "d53x68",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "abjx7p",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 11,
+      "player": "yn63ya",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dgnt6p",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "b47qmn",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "edfyh7",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bse8f6",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ye8e9f",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8zfds4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xq9jp7",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "eex38b",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ahc7fq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "99d5zb",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "yqqn8r",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "egdp73",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "v2mk7w",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "z8e7xy",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7c9hn5",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 29,
+      "player": "nzdcxp",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "wzdp93",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "qkstpe",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "pxp4q5",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "d3a2e3",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "xrw5zk",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "dgd2pe",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "efag4t",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "3vw86w",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "qyfqpn",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "n98nag",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "qqc6ft",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "py4gh9",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "h4hs4h",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "tep524",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "3rx7qp",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "anankd",
+      "status": "loaned-out",
+      "otherClub": "SV Darmstadt"
+    },
+    {
+      "number": 34,
+      "player": "936qve",
+      "status": "loaned-out",
+      "otherClub": "SC Heerenveen"
+    },
+    {
+      "number": 36,
+      "player": "j4vtxt",
+      "status": "loaned-out",
+      "otherClub": "1. FC Nürnberg",
+      "otherTeam": "nurnberg"
+    }
+  ]
+}

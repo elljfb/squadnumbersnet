@@ -1,0 +1,188 @@
+{
+  "season": "2024-25",
+  "competition": "la-liga",
+  "team": "espanyol",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_RCD_Espanyol_season",
+  "verified": false,
+  "captain": "yvvctd",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mmytmh",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "cc3pmb",
+      "status": "squad",
+      "otherClub": "Braga"
+    },
+    {
+      "number": 3,
+      "player": "yvvctd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "v5y8ng",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 5,
+      "player": "nq72qz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bcz9yq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "h4d4ay",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "grtbew",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "78bw48",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 10,
+      "player": "8gb8hb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jshgdv",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "xh9je2",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "fb778z",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "97z4by",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9tkkt3",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "myvwxt",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 17,
+      "player": "p58pwv",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "wx8hbg",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "yqgqj2",
+      "status": "squad",
+      "otherClub": "Real Sociedad",
+      "otherTeam": "real-sociedad"
+    },
+    {
+      "number": 20,
+      "player": "7tsjxy",
+      "status": "squad",
+      "otherClub": "Union Berlin",
+      "otherTeam": "union-berlin"
+    },
+    {
+      "number": 22,
+      "player": "95a2xf",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 23,
+      "player": "cb65ck",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "gw2b5t",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "2v9773",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "m855zb",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "54yy2r",
+      "status": "loaned-out",
+      "otherClub": "Cartagena"
+    },
+    {
+      "number": null,
+      "player": "n2sa9b",
+      "status": "loaned-out",
+      "otherClub": "Murcia",
+      "otherTeam": "murcia"
+    },
+    {
+      "number": null,
+      "player": "ppvxby",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "4h8cgz",
+      "status": "loaned-out",
+      "otherClub": "Murcia",
+      "otherTeam": "murcia"
+    },
+    {
+      "number": null,
+      "player": "3qmhgr",
+      "status": "loaned-out",
+      "otherClub": "Lugo"
+    },
+    {
+      "number": null,
+      "player": "n8939g",
+      "status": "loaned-out",
+      "otherClub": "Granada",
+      "otherTeam": "granada"
+    }
+  ]
+}

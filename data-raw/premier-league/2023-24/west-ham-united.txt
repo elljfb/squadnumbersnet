@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_West_Ham_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Łukasz Fabiański|GK|Poland|wiki=Łukasz Fabiański
+2|Ben Johnson|DF|England|wiki=Ben Johnson (footballer, born 2000)
+3|Aaron Cresswell|DF|England|wiki=Aaron Cresswell
+4|Kurt Zouma|DF|France|wiki=Kurt Zouma
+5|Vladimír Coufal|DF|Czech Republic|wiki=Vladimír Coufal
+7|James Ward-Prowse|MF|England|wiki=James Ward-Prowse
+8|Pablo Fornals|MF|Spain|wiki=Pablo Fornals
+9|Michail Antonio|FW|Jamaica|wiki=Michail Antonio
+10|Lucas Paquetá|MF|Brazil|wiki=Lucas Paquetá
+11|Kalvin Phillips|MF|England|wiki=Kalvin Phillips
+14|Mohammed Kudus|MF|Ghana|wiki=Mohammed Kudus
+15|Konstantinos Mavropanos|DF|Greece|wiki=Konstantinos Mavropanos
+17|Maxwel Cornet|MF|Ivory Coast|wiki=Maxwel Cornet
+18|Danny Ings|FW|England|wiki=Danny Ings
+19|Edson Álvarez|MF|Mexico|wiki=Edson Álvarez
+20|Jarrod Bowen|FW|England|wiki=Jarrod Bowen
+21|Angelo Ogbonna|DF|Italy|wiki=Angelo Ogbonna
+22|Saïd Benrahma|FW|Algeria|wiki=Saïd Benrahma
+23|Alphonse Areola|GK|France|wiki=Alphonse Areola
+24|Thilo Kehrer|DF|Germany|wiki=Thilo Kehrer
+27|Nayef Aguerd|DF|Morocco|wiki=Nayef Aguerd
+28|Tomáš Souček|MF|Czech Republic|wiki=Tomáš Souček
+33|Emerson|DF|Italy|wiki=Emerson Palmieri
+40|George Earthy|MF|England|wiki=George Earthy
+42|Kaelan Casey|DF|England|wiki=Kaelan Casey
+45|Divin Mubama|FW|England|wiki=Divin Mubama
+50|Callum Marshall|FW|Northern Ireland|wiki=Callum Marshall

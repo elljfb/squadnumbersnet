@@ -1,0 +1,208 @@
+{
+  "season": "2020-21",
+  "competition": "ligue-1",
+  "team": "lorient",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_FC_Lorient_season",
+  "verified": false,
+  "captain": "thvm44",
+  "entries": [
+    {
+      "number": 1,
+      "player": "qqnzj3",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "s4jbjh",
+      "status": "squad",
+      "otherClub": "Inter"
+    },
+    {
+      "number": 4,
+      "player": "jm9der",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 5,
+      "player": "fpfydr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2qmgw5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rykbd7",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "rk8d3b",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 10,
+      "player": "d4vtxt",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "nqvwd6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "qr87sx",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "39q43w",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "vvj2r5",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wd84xe",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "7svxqx",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "9875md",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "thvm44",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "azfa2x",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xqm9s2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "qtajgf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "eet8sn",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7t46z7",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "pavgs4",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tfpehq",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "mmyw5q",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ym5z84",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "87pra4",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "7gpch5",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "arhp3n",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "9qsy4c",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "89qxac",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ejwn9d",
+      "status": "loaned-out",
+      "otherClub": "Rodez"
+    },
+    {
+      "number": null,
+      "player": "njzar8",
+      "status": "loaned-out",
+      "otherClub": "Saint-Priest"
+    },
+    {
+      "number": null,
+      "player": "2sdx72",
+      "status": "loaned-out",
+      "otherClub": "Saint-Brieuc"
+    },
+    {
+      "number": null,
+      "player": "kcmsdc",
+      "status": "loaned-out",
+      "otherClub": "Ajaccio",
+      "otherTeam": "ajaccio"
+    },
+    {
+      "number": null,
+      "player": "fty48m",
+      "status": "loaned-out",
+      "otherClub": "Avranches"
+    },
+    {
+      "number": null,
+      "player": "dw74pn",
+      "status": "loaned-out",
+      "otherClub": "Cholet"
+    },
+    {
+      "number": null,
+      "player": "ytdk7e",
+      "status": "loaned-out",
+      "otherClub": "Troyes",
+      "otherTeam": "troyes"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "season": "2006-07",
+  "competition": "premier-league",
+  "team": "chelsea",
+  "source": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Chelsea_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "23kp29",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hxamdc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rhnhtz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2wt26n",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ngwh4r",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "kttnex",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "mgt7eg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rveesn",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "9wyb7j",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ba56gj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ryw7b8",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "gbb2dv",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6mj5wc",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "73e68y",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "n8p9rz",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ed6rwv",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "d99k28",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "r6peak",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dq94cj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "nmtqe4",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "5edn4h",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "jw6mss",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "4s44n8",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "cpmj9e",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "729566",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "4zvrcd",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "j85vtt",
+      "status": "squad"
+    },
+    {
+      "number": 51,
+      "player": "2xmbqm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "wndp5t",
+      "status": "left",
+      "otherClub": "Portsmouth",
+      "otherTeam": "portsmouth"
+    },
+    {
+      "number": 13,
+      "player": "ma2mgj",
+      "status": "left",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 29,
+      "player": "yeehr9",
+      "status": "left",
+      "otherClub": "Middlesbrough",
+      "otherTeam": "middlesbrough"
+    },
+    {
+      "number": 30,
+      "player": "prqjtk",
+      "status": "left",
+      "otherClub": "Wycombe Wanderers"
+    },
+    {
+      "number": 44,
+      "player": "wrqtmw",
+      "status": "left",
+      "otherClub": "Queens Park Rangers",
+      "otherTeam": "queens-park-rangers"
+    },
+    {
+      "number": 46,
+      "player": "9adp22",
+      "status": "left",
+      "otherClub": "Queens Park Rangers",
+      "otherTeam": "queens-park-rangers"
+    },
+    {
+      "number": null,
+      "player": "gdsyas",
+      "status": "left",
+      "otherClub": "Wycombe Wanderers"
+    },
+    {
+      "number": null,
+      "player": "r2rk7j",
+      "status": "left",
+      "otherClub": "Doncaster Rovers"
+    },
+    {
+      "number": null,
+      "player": "cm7nax",
+      "status": "left",
+      "otherClub": "AFC Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": null,
+      "player": "wtrbnh",
+      "status": "left",
+      "otherClub": "Cardiff City",
+      "otherTeam": "cardiff-city"
+    }
+  ]
+}

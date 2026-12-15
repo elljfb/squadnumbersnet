@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Levante_UD_season
+# verified: false
+# captain: José Luis Morales
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Aitor Fernández|GK|Spain|wiki=Aitor Fernández (footballer, born 1991)
+2|Son|DF|Spain|wiki=Son (Spanish footballer)
+3|Enric Franquesa|DF|Spain|wiki=Enric Franquesa
+4|Róber Pier|DF|Spain|wiki=Róber Pier
+5|Nemanja Radoja|MF|Serbia|wiki=Nemanja Radoja
+6|Óscar Duarte|DF|Costa Rica|wiki=Óscar Duarte (footballer, born 1989)
+7|Martín Cáceres|DF|Uruguay|wiki=Martín Cáceres
+8|Pepelu|MF|Spain|wiki=Pepelu
+9|Roger|FW|Spain|wiki=Roger Martí
+10|Enis Bardhi|MF|North Macedonia|wiki=Enis Bardhi
+11|José Luis Morales|FW|Spain|wiki=José Luis Morales (footballer, born 1987)
+12|Mickaël Malsa|MF|Martinique|wiki=Mickaël Malsa
+13|Shkodran Mustafi|DF|Germany|wiki=Shkodran Mustafi
+14|Rúben Vezo|DF|Portugal|wiki=Rúben Vezo
+15|Sergio Postigo|DF|Spain|wiki=Sergio Postigo
+16|Roberto Soldado|FW|Spain|wiki=Roberto Soldado
+17|Nikola Vukčević|MF|Montenegro|wiki=Nikola Vukčević (footballer, born 1991)
+18|Jorge de Frutos|FW|Spain|wiki=Jorge de Frutos
+19|Carlos Clerc|DF|Spain|wiki=Carlos Clerc
+20|Jorge Miramón|DF|Spain|wiki=Jorge Miramón
+21|Dani Gómez|FW|Spain|wiki=Dani Gómez (footballer, born 1998)
+22|Gonzalo Melero|MF|Spain|wiki=Gonzalo Melero
+23|Coke|DF|Spain|wiki=Coke (footballer)
+24|José Campaña|MF|Spain|wiki=José Campaña
+25|Marcelo Saracchi|DF|Uruguay|wiki=Marcelo Saracchi
+29|Álex Cantero|FW|Spain|wiki=Alejandro Cantero
+34|Dani Cárdenas|GK|Spain|wiki=Daniel Cárdenas
+[loaned-out]
+-|Álex Blesa|MF|Spain|wiki=Álex Blesa|club=Castellón
+-|Brugui|FW|Spain|wiki=Roger Brugué|club=Mirandés
+-|Pablo Martínez|MF|Spain|wiki=Pablo Martínez (Spanish footballer)|club=Huesca

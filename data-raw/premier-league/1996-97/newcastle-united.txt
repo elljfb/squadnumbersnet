@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Newcastle_United_F.C._season
+# verified: false
+# captain: Rob Lee
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Pavel Srníček|GK|Czech Republic|wiki=Pavel Srníček
+2|Warren Barton|DF|England|wiki=Warren Barton
+3|John Beresford|DF|England|wiki=John Beresford (footballer)
+4|David Batty|MF|England|wiki=David Batty
+5|Darren Peacock|DF|England|wiki=Darren Peacock
+6|Steve Howey|DF|England|wiki=Steve Howey (footballer)
+7|Rob Lee|MF|England|wiki=Rob Lee
+8|Peter Beardsley|MF|England|wiki=Peter Beardsley
+9|Alan Shearer|FW|England|wiki=Alan Shearer
+10|Les Ferdinand|FW|England|wiki=Les Ferdinand
+11|Faustino Asprilla|FW|Colombia|wiki=Faustino Asprilla
+14|David Ginola|MF|France|wiki=David Ginola
+15|Shaka Hislop|GK|Trinidad and Tobago|wiki=Shaka Hislop
+17|Jimmy Crawford|MF|Republic of Ireland|wiki=Jim Crawford (footballer)
+18|Keith Gillespie|MF|Northern Ireland|wiki=Keith Gillespie
+19|Steve Watson|DF|England|wiki=Steve Watson
+20|Lee Clark|MF|England|wiki=Lee Clark (footballer)
+22|Des Hamilton|MF|England|wiki=Des Hamilton
+25|Paul Brayson|FW|England|wiki=Paul Brayson
+26|Robbie Elliott|DF|England|wiki=Robbie Elliott
+27|Philippe Albert|DF|Belgium|wiki=Philippe Albert
+29|Steve Harper|GK|England|wiki=Steve Harper
+30|Aaron Hughes|DF|Northern Ireland|wiki=Aaron Hughes
+31|Paul Barrett|MF|England|wiki=Paul Barrett (footballer)
+33|Stuart Elliott|MF|England|wiki=Stuart Elliott (footballer, born 1977)
+-|Bjarni Guðjónsson|MF|Iceland|wiki=Bjarni Guðjónsson
+-|Olof Mellberg|DF|Sweden|wiki=Olof Mellberg
+-|Rodney Jack|FW|Saint Vincent and the Grenadines|wiki=Rodney Jack
+-|Thomas Kokkinis|GK|France|wiki=Thomas Kokkinis
+[left]
+16|Darren Huckerby|FW|England|wiki=Darren Huckerby|club=Coventry City
+23|Chris Holland|MF|England|wiki=Chris Holland|club=Birmingham City
+28|Paul Kitson|FW|England|wiki=Paul Kitson|club=West Ham United

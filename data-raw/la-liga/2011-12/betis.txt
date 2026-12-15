@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Real_Betis_season
+# verified: false
+# captain: Iriney
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Iñaki Goitia|GK|Spain|wiki=Iñaki Goitia
+2|Isidoro|DF|Spain|wiki=José Isidoro
+3|Mario|DF|Spain|wiki=Pedro Mario Álvarez
+4|Antonio Amaya|DF|Spain|wiki=Antonio Amaya
+5|José Dorado|DF|Spain|wiki=José Antonio Dorado
+6|Duško Tošić|DF|Serbia|wiki=Duško Tošić|club=Red Star Belgrade
+7|Juanma|MF|Spain|wiki=Juanma (footballer, born 1981)
+8|Javier Matilla|MF|Spain|wiki=Javier Matilla
+9|Jonathan Pereira|FW|Spain|wiki=Jonathan Pereira Rodríguez
+10|Beñat|MF|Spain|wiki=Beñat Etxebarria
+11|Momo|MF|Spain|wiki=Momo (Spanish footballer)
+13|Casto|GK|Spain|wiki=Casto (footballer)
+14|Salva Sevilla|MF|Spain|wiki=Salva Sevilla
+15|Ustaritz|DF|Spain|wiki=Ustaritz Aldekoaotalora|club=Athletic Bilbao
+16|Roque Santa Cruz|FW|Paraguay|wiki=Roque Santa Cruz|club=Manchester City
+17|Javier Chica|DF|Spain|wiki=Javier Chica
+18|Iriney|MF|Brazil|wiki=Iriney
+19|Jorge Molina|FW|Spain|wiki=Jorge Molina Vidal
+20|Jefferson Montero|MF|Ecuador|wiki=Jefferson Montero|club=Villarreal
+21|José Cañas|MF|Spain|wiki=José Cañas
+22|Nélson|DF|Portugal|wiki=Nélson Marcos
+23|Nacho|DF|Spain|wiki=Nacho (footballer, born June 1980)
+24|Rubén Castro|FW|Spain|wiki=Rubén Castro
+25|Fabricio|GK|Spain|wiki=Fabricio Agosto Ramírez
+26|Miki Roqué|DF|Spain|wiki=Miki Roqué
+27|Álvaro Vadillo|MF|Spain|wiki=Álvaro Vadillo
+28|Ezequiel|MF|Spain|wiki=Ezequiel Calvente
+29|Juanito|DF|Spain|wiki=Juanito (footballer, born 1988)
+35|Alejandro Pozuelo|MF|Spain|wiki=Alejandro Pozuelo
+36|Álex Martínez|DF|Spain|wiki=Álex Martínez (footballer, born 1990)
+39|Sergio|MF|Spain|wiki=Sergio Rodríguez Hurtado

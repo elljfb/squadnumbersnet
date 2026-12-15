@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Genoa_CFC_season
+# verified: false
+# captain: Nicolás Burdisso
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mattia Perin|GK|Italy|wiki=Mattia Perin
+2|Edenílson|MF|Brazil|wiki=Edenílson|club=Udinese
+3|Santiago Gentiletti|DF|Argentina|wiki=Santiago Gentiletti
+4|Isaac Cofie|MF|Ghana|wiki=Isaac Cofie
+5|Armando Izzo|DF|Italy|wiki=Armando Izzo
+8|Nicolás Burdisso|DF|Argentina|wiki=Nicolás Burdisso
+9|Giovanni Simeone|FW|Argentina|wiki=Giovanni Simeone
+10|Olivier Ntcham|MF|France|wiki=Olivier Ntcham|club=Manchester City
+11|Lucas Ocampos|FW|Argentina|wiki=Lucas Ocampos
+11|Raffaele Palladino|FW|Italy|wiki=Raffaele Palladino
+13|Serge Gakpé|FW|Togo|wiki=Serge Gakpé
+14|Davide Biraschi|DF|Italy|wiki=Davide Biraschi
+15|Giovanni Marchese|DF|Italy|wiki=Giovanni Marchese (footballer)
+15|Oscar Hiljemark|MF|Sweden|wiki=Oscar Hiljemark|club=Palermo
+16|Andrea Beghetto|MF|Italy|wiki=Andrea Beghetto
+17|Adel Taarabt|MF|Morocco|wiki=Adel Taarabt|club=Benfica
+19|Leonardo Pavoletti|FW|Italy|wiki=Leonardo Pavoletti
+21|Lucas Orbán|DF|Argentina|wiki=Lucas Orbán
+22|Darko Lazović|FW|Serbia|wiki=Darko Lazović
+23|Eugenio Lamanna|GK|Italy|wiki=Eugenio Lamanna
+24|Ezequiel Muñoz|DF|Argentina|wiki=Ezequiel Muñoz
+27|Goran Pandev|FW|North Macedonia|wiki=Goran Pandev
+28|Davide Brivio|DF|Italy|wiki=Davide Brivio
+29|Riccardo Fiamozzi|MF|Italy|wiki=Riccardo Fiamozzi
+30|Luca Rigoni|MF|Italy|wiki=Luca Rigoni
+32|Leonardo Morosini|MF|Italy|wiki=Leonardo Morosini
+38|Lukáš Zima|GK|Czech Republic|wiki=Lukáš Zima
+44|Miguel Veloso|MF|Portugal|wiki=Miguel Veloso
+51|Mauricio Pinilla|FW|Chile|wiki=Mauricio Pinilla
+58|Diego Faccioli|GK|Italy
+64|Pietro Pellegri|FW|Italy|wiki=Pietro Pellegri
+83|Rubinho|GK|Brazil|wiki=Rubinho (footballer)
+88|Tomás Rincón|MF|Venezuela|wiki=Tomás Rincón
+93|Diego Laxalt|MF|Uruguay|wiki=Diego Laxalt
+94|Danilo Cataldi|MF|Italy|wiki=Danilo Cataldi|club=Lazio
+99|Nikola Ninković|MF|Serbia|wiki=Nikola Ninković

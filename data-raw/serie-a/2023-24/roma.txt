@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_AS_Roma_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rui Patrício|GK|Portugal|wiki=Rui Patrício
+2|Rick Karsdorp|DF|Netherlands|wiki=Rick Karsdorp
+3|Dean Huijsen|DF|Spain|wiki=Dean Huijsen
+4|Bryan Cristante|MF|Italy|wiki=Bryan Cristante
+5|Evan Ndicka|DF|Ivory Coast|wiki=Evan Ndicka
+6|Chris Smalling|DF|England|wiki=Chris Smalling
+7|Lorenzo Pellegrini|MF|Italy|wiki=Lorenzo Pellegrini
+9|Tammy Abraham|FW|England|wiki=Tammy Abraham
+11|Andrea Belotti|FW|Italy|wiki=Andrea Belotti
+14|Diego Llorente|DF|Spain|wiki=Diego Llorente
+16|Leandro Paredes|MF|Argentina|wiki=Leandro Paredes
+17|Sardar Azmoun|FW|Iran|wiki=Sardar Azmoun
+19|Zeki Çelik|DF|Turkey|wiki=Zeki Çelik
+20|Renato Sanches|MF|Portugal|wiki=Renato Sanches
+21|Paulo Dybala|FW|Argentina|wiki=Paulo Dybala
+22|Houssem Aouar|MF|Algeria|wiki=Houssem Aouar
+23|Gianluca Mancini|DF|Italy|wiki=Gianluca Mancini
+24|Marash Kumbulla|DF|Albania|wiki=Marash Kumbulla
+35|Tommaso Baldanzi|MF|Italy|wiki=Tommaso Baldanzi
+37|Leonardo Spinazzola|DF|Italy|wiki=Leonardo Spinazzola
+43|Rasmus Kristensen|DF|Denmark|wiki=Rasmus Kristensen
+52|Edoardo Bove|MF|Italy|wiki=Edoardo Bove
+59|Nicola Zalewski|MF|Poland|wiki=Nicola Zalewski
+60|Riccardo Pagano|MF|Italy|wiki=Riccardo Pagano
+61|Niccolò Pisilli|MF|Italy|wiki=Niccolò Pisilli
+63|Pietro Boer|GK|Italy|wiki=Pietro Boer
+64|Luigi Cherubini|FW|Italy|wiki=Luigi Cherubini (footballer)
+66|Mattia Mannini|MF|Italy|wiki=Mattia Mannini
+67|João Costa|FW|Portugal|wiki=João Costa (footballer, born 28 March 2005)
+68|Francesco D'Alessio|MF|Italy|wiki=Francesco D'Alessio
+69|Angeliño|DF|Spain|wiki=Angeliño
+90|Romelu Lukaku|FW|Belgium|wiki=Romelu Lukaku
+92|Stephan El Shaarawy|FW|Italy|wiki=Stephan El Shaarawy
+99|Mile Svilar|GK|Serbia|wiki=Mile Svilar
+[loaned-out]
+-|Davide Mastrantonio|GK|Italy|wiki=Davide Mastrantonio|club=Pro Vercelli
+-|Ebrima Darboe|MF|Gambia|wiki=Ebrima Darboe|club=LASK
+-|Eldor Shomurodov|FW|Uzbekistan|wiki=Eldor Shomurodov|club=Cagliari
+-|Matteo Pellegrini|DF|Italy|club=Matera
+-|Ola Solbakken|FW|Norway|wiki=Ola Solbakken|club=Urawa Red Diamonds

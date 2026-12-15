@@ -1,0 +1,213 @@
+{
+  "season": "2017-18",
+  "competition": "ligue-1",
+  "team": "lille",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Lille_OSC_season",
+  "verified": false,
+  "captain": "xqqfmf",
+  "entries": [
+    {
+      "number": 1,
+      "player": "24mvnb",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "7ny8sp",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "4x3373",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "34gcpq",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "xqqfmf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "b3qt4d",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c795dk",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "sg699g",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 10,
+      "player": "9bkgj4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7twsyr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3xtfqn",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "pdtdfj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "xbvyw7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zm8hzw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "zxfyzr",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "v868wy",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xe9y2k",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qp4k34",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "zebaqc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "97cgkc",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "vq8gbg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "35eegp",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jnr633",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "424qxt",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "6kbdap",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "vrgg9s",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "4afd4c",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "yn7vjp",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rkmr43",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "r2qbsb",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "z857wf",
+      "status": "loaned-out",
+      "otherClub": "Gazélec Ajaccio",
+      "otherTeam": "gazelec-ajaccio"
+    },
+    {
+      "number": null,
+      "player": "kjwtk2",
+      "status": "loaned-out",
+      "otherClub": "Lokomotiv Moscow"
+    },
+    {
+      "number": null,
+      "player": "bwygyb",
+      "status": "loaned-out",
+      "otherClub": "GNK Dinamo Zagreb"
+    },
+    {
+      "number": null,
+      "player": "37z67t",
+      "status": "loaned-out",
+      "otherClub": "Royal Excel Mouscron"
+    },
+    {
+      "number": null,
+      "player": "xdampp",
+      "status": "loaned-out",
+      "otherClub": "Dijon",
+      "otherTeam": "dijon"
+    },
+    {
+      "number": null,
+      "player": "tep6a2",
+      "status": "loaned-out",
+      "otherClub": "Arsenal Tula"
+    },
+    {
+      "number": null,
+      "player": "sm5pjd",
+      "status": "loaned-out",
+      "otherClub": "Les Herbiers"
+    },
+    {
+      "number": null,
+      "player": "ttzrap",
+      "status": "loaned-out",
+      "otherClub": "Reims",
+      "otherTeam": "reims"
+    }
+  ]
+}

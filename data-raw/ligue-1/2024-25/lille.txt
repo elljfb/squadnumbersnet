@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Lille_OSC_season
+# verified: false
+# captain: Bafodé Diakité
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Vito Mannone|GK|Italy|wiki=Vito Mannone
+2|Aïssa Mandi|DF|Algeria|wiki=Aïssa Mandi
+4|Alexsandro|DF|Brazil|wiki=Alexsandro (footballer, born 1999)
+5|Gabriel Gudmundsson|DF|Sweden|wiki=Gabriel Gudmundsson
+6|Nabil Bentaleb|MF|Algeria|wiki=Nabil Bentaleb
+7|Hákon Arnar Haraldsson|MF|Iceland|wiki=Hákon Arnar Haraldsson
+8|Angel Gomes|MF|England|wiki=Angel Gomes
+9|Jonathan David|FW|Canada|wiki=Jonathan David
+10|Rémy Cabella|MF|France|wiki=Rémy Cabella
+11|Osame Sahraoui|FW|Morocco|wiki=Osame Sahraoui
+12|Thomas Meunier|DF|Belgium|wiki=Thomas Meunier
+14|Samuel Umtiti|DF|France|wiki=Samuel Umtiti
+16|Marc-Aurèle Caillard|GK|France|wiki=Marc-Aurèle Caillard
+17|Ngal'ayel Mukau|MF|DR Congo|wiki=Ngal'ayel Mukau
+18|Bafodé Diakité|DF|France|wiki=Bafodé Diakité
+19|Matias Fernandez-Pardo|FW|Spain|wiki=Matias Fernandez-Pardo
+20|Mitchel Bakker|DF|Netherlands|wiki=Mitchel Bakker|club=Atalanta
+21|Benjamin André|MF|France|wiki=Benjamin André
+22|Tiago Santos|DF|Portugal|wiki=Tiago Santos
+23|Edon Zhegrova|MF|Kosovo|wiki=Edon Zhegrova
+24|Andrej Ilić|FW|Serbia|wiki=Andrej Ilić
+24|Chuba Akpom|FW|England|wiki=Chuba Akpom|club=Ajax
+26|André Gomes|MF|Portugal|wiki=André Gomes
+27|Mohamed Bayo|FW|Guinea|wiki=Mohamed Bayo
+29|Ethan Mbappé|FW|France|wiki=Ethan Mbappé
+30|Lucas Chevalier|GK|France|wiki=Lucas Chevalier
+31|Ismaily|DF|Brazil|wiki=Ismaily (footballer)
+32|Ayyoub Bouaddi|MF|France|wiki=Ayyoub Bouaddi
+33|Younes Lachaab|FW|France|wiki=Younes Lachaab
+34|Aaron Malouda|MF|France|wiki=Aaron Malouda
+35|Adame Faïz|MF|France|wiki=Adame Faïz
+36|Ousmane Touré|DF|France|wiki=Ousmane Touré (footballer)
+[loaned-out]
+-|Alan Virginius|FW|France|wiki=Alan Virginius|club=Young Boys
+-|Ignacio Miramón|MF|Argentina|wiki=Ignacio Miramón|club=Boca Juniors
+-|Rafael Fernandes|DF|Portugal|wiki=Rafael Fernandes (footballer)|club=Rangers
+-|Tiago Morais|FW|Portugal|wiki=Tiago Morais|club=Rio Ave

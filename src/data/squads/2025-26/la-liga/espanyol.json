@@ -1,0 +1,182 @@
+{
+  "season": "2025-26",
+  "competition": "la-liga",
+  "team": "espanyol",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_RCD_Espanyol_season",
+  "verified": false,
+  "captain": "bcz9yq",
+  "entries": [
+    {
+      "number": 1,
+      "player": "m855zb",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "n8939g",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "yqgqj2",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nq72qz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bcz9yq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "h4d4ay",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "grtbew",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "cc3pmb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8gb8hb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jshgdv",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "w7ga4w",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "mne9rp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "nkd5xc",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 15,
+      "player": "dns94e",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "aw75bk",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 17,
+      "player": "p58pwv",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "sg2y4v",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "dqrkgp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "2v9773",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "95a2xf",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 23,
+      "player": "cb65ck",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "z9tr5g",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "mfpw4e",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "n3p758",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "9tkkt3",
+      "status": "loaned-out",
+      "otherClub": "Deportivo La Coruña"
+    },
+    {
+      "number": null,
+      "player": "mxah5v",
+      "status": "loaned-out",
+      "otherClub": "Sporting Gijón",
+      "otherTeam": "sporting-gijon"
+    },
+    {
+      "number": null,
+      "player": "2wz8vg",
+      "status": "loaned-out",
+      "otherClub": "Ceuta"
+    },
+    {
+      "number": null,
+      "player": "fqjsf4",
+      "status": "loaned-out",
+      "otherClub": "Pau"
+    },
+    {
+      "number": null,
+      "player": "gw2b5t",
+      "status": "loaned-out",
+      "otherClub": "Racing Santander",
+      "otherTeam": "racing-santander"
+    },
+    {
+      "number": null,
+      "player": "j63t5z",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "c43ke3",
+      "status": "loaned-out",
+      "otherClub": "Cultural Leonesa"
+    }
+  ]
+}

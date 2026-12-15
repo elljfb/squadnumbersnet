@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Udinese_Calcio_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Orestis Karnezis|GK|Greece|wiki=Orestis Karnezis
+2|Molla Wagué|DF|Mali|wiki=Molla Wagué
+3|Samir|DF|Brazil|wiki=Samir Santos
+4|Gabriele Angella|DF|Italy|wiki=Gabriele Angella
+5|Danilo|DF|Brazil|wiki=Danilo Larangeira
+6|Seko Fofana|MF|Ivory Coast|wiki=Seko Fofana
+7|Assane Gnoukouri|MF|Ivory Coast|wiki=Assane Gnoukouri|club=Internazionale
+7|Pablo Armero|DF|Colombia|wiki=Pablo Armero
+8|Emmanuel Agyemang-Badu|MF|Ghana|wiki=Emmanuel Agyemang-Badu
+9|Duván Zapata|FW|Colombia|wiki=Duván Zapata|club=Napoli
+10|Rodrigo De Paul|FW|Argentina|wiki=Rodrigo De Paul
+11|Adalberto Peñaranda|FW|Venezuela|wiki=Adalberto Peñaranda
+14|Jakub Jankto|MF|Czech Republic|wiki=Jakub Jankto
+18|Stipe Perica|FW|Croatia|wiki=Stipe Perica
+19|Ryder Matos|FW|Brazil|wiki=Ryder Matos
+20|Francesco Lodi|MF|Italy|wiki=Francesco Lodi
+22|Simone Scuffet|GK|Italy|wiki=Simone Scuffet
+23|Emil Hallfreðsson|MF|Iceland|wiki=Emil Hallfreðsson
+25|Samuele Perisan|GK|Italy|wiki=Samuele Perisan
+26|Sven Kums|MF|Belgium|wiki=Sven Kums|club=Gent
+27|Silvan Widmer|DF|Switzerland|wiki=Silvan Widmer
+30|Felipe|DF|Brazil|wiki=Felipe dal Belo
+33|Panagiotis Kone|MF|Greece|wiki=Panagiotis Kone
+34|Gabriel Silva|DF|Brazil|wiki=Gabriel Silva (footballer, born 1991)
+37|Davide Faraoni|DF|Italy|wiki=Davide Faraoni
+53|Ali Adnan Kadhim|DF|Iraq|wiki=Ali Adnan Kadhim
+75|Thomas Heurtaux|DF|France|wiki=Thomas Heurtaux
+77|Cyril Théréau|FW|France|wiki=Cyril Théréau
+95|Lucas Evangelista|MF|Brazil|wiki=Lucas Evangelista
+96|Ewandro|FW|Brazil|wiki=Ewandro
+98|Panos Armenakas|MF|Australia|wiki=Panos Armenakas
+99|Andrija Balić|MF|Croatia|wiki=Andrija Balić

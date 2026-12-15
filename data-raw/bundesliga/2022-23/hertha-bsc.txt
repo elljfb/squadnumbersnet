@@ -1,0 +1,51 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Hertha_BSC_season
+# verified: false
+# captain: Peter Pekarík
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oliver Christensen|GK|Denmark|wiki=Oliver Christensen
+2|Peter Pekarík|DF|Slovakia|wiki=Peter Pekarík
+3|Agustín Rogel|DF|Uruguay|wiki=Agustín Rogel
+3|Fredrik André Bjørkan|DF|Norway|wiki=Fredrik André Bjørkan
+4|Dedryck Boyata|DF|Belgium|wiki=Dedryck Boyata
+5|Filip Uremović|DF|Croatia|wiki=Filip Uremović
+6|Tolga Ciğerci|MF|Turkey|wiki=Tolga Ciğerci
+6|Vladimír Darida|MF|Czech Republic|wiki=Vladimír Darida
+7|Davie Selke|FW|Germany|wiki=Davie Selke
+7|Florian Niederlechner|FW|Germany|wiki=Florian Niederlechner
+8|Suat Serdar|MF|Germany|wiki=Suat Serdar
+9|Krzysztof Piątek|FW|Poland|wiki=Krzysztof Piątek
+10|Jean-Paul Boëtius|MF|Netherlands|wiki=Jean-Paul Boëtius
+10|Jurgen Ekkelenkamp|MF|Netherlands|wiki=Jurgen Ekkelenkamp
+11|Myziane Maolida|FW|France|wiki=Myziane Maolida
+12|Tjark Ernst|GK|Germany|wiki=Tjark Ernst
+14|Dodi Lukebakio|FW|Belgium|wiki=Dodi Lukebakio
+16|Jonjoe Kenny|DF|England|wiki=Jonjoe Kenny
+17|Maximilian Mittelstädt|DF|Germany|wiki=Maximilian Mittelstädt
+18|Wilfried Kanga|FW|Ivory Coast|wiki=Wilfried Kanga
+19|Stevan Jovetić|FW|Montenegro|wiki=Stevan Jovetić
+20|Marc-Oliver Kempf|DF|Germany|wiki=Marc-Oliver Kempf
+21|Marvin Plattenhardt|DF|Germany|wiki=Marvin Plattenhardt
+22|Rune Jarstein|GK|Norway|wiki=Rune Jarstein
+23|Marco Richter|FW|Germany|wiki=Marco Richter
+24|Jessic Ngankam|FW|Germany|wiki=Jessic Ngankam
+24|Luca Wollschläger|FW|Germany|wiki=Luca Wollschläger
+27|Kevin-Prince Boateng|MF|Ghana|wiki=Kevin-Prince Boateng
+28|Kélian Nsona|FW|France|wiki=Kélian Nsona
+29|Lucas Tousart|MF|France|wiki=Lucas Tousart
+30|brahim Maza|FW|Germany|wiki=brahim Maza
+30|Dong-jun Lee|FW|South Korea|wiki=Lee Dong-jun (footballer)
+31|Márton Dárdai|DF|Germany|wiki=Márton Dárdai
+34|Ivan Šunjić|MF|Croatia|wiki=Ivan Šunjić|club=Birmingham City
+35|Veit Stange|DF|Germany|wiki=Veit Stange
+36|Deyovaisio Zeefuik|DF|Netherlands|wiki=Deyovaisio Zeefuik
+39|Derry Scherhant|FW|Germany|wiki=Derry Scherhant
+40|Chidera Ejuke|FW|Nigeria|wiki=Chidera Ejuke|club=CSKA Moscow
+41|Pascal Klemens|DF|Germany|wiki=Pascal Klemens
+42|Julian Eitschberger|DF|Germany|wiki=Julian Eitschberger
+44|Linus Gechter|DF|Germany|wiki=Linus Gechter
+44|Tony Rölke|FW|Germany|wiki=Tony Rölke
+-|Omar Alderete|DF|Paraguay|wiki=Omar Alderete
+[left]
+-|Alexander Schwolow|GK|Germany|wiki=Alexander Schwolow|club=Schalke 04
+-|Santiago Ascacíbar|MF|Argentina|wiki=Santiago Ascacíbar|club=Estudiantes

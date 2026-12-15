@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Andreas Isaksson|GK|Sweden|wiki=Andreas Isaksson
+2|Micah Richards|DF|England|wiki=Micah Richards
+3|Michael Ball|DF|England|wiki=Michael Ball (footballer)
+4|Nedum Onuoha|DF|England|wiki=Nedum Onuoha
+6|Michael Johnson|MF|England|wiki=Michael Johnson (footballer, born 1988)
+7|Stephen Ireland|MF|Republic of Ireland|wiki=Stephen Ireland
+8|Geovanni|MF|Brazil|wiki=Geovanni Deiberson Maurício
+9|Émile Mpenza|FW|Belgium|wiki=Émile Mpenza
+10|Rolando Bianchi|FW|Italy|wiki=Rolando Bianchi
+11|Elano|MF|Brazil|wiki=Elano
+12|Darius Vassell|FW|England|wiki=Darius Vassell
+14|Paul Dickov|FW|Scotland|wiki=Paul Dickov
+15|Martin Petrov|MF|Bulgaria|wiki=Martin Petrov
+16|Vedran Ćorluka|DF|Croatia|wiki=Vedran Ćorluka
+17|Sun Jihai|DF|China|wiki=Sun Jihai
+19|Kasper Schmeichel|GK|Denmark|wiki=Kasper Schmeichel
+20|Felipe Caicedo|FW|Ecuador|wiki=Felipe Caicedo
+20|Georgios Samaras|FW|Greece|wiki=Georgios Samaras
+21|Dietmar Hamann|MF|Germany|wiki=Dietmar Hamann
+22|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne
+24|Javier Garrido|DF|Spain|wiki=Javier Garrido
+25|Joe Hart|GK|England|wiki=Joe Hart
+27|Benjani|FW|Zimbabwe|wiki=Benjani Mwaruwari
+28|Gélson Fernandes|MF|Switzerland|wiki=Gélson Fernandes
+29|Valeri Bojinov|FW|Bulgaria|wiki=Valeri Bojinov
+30|Nery Castillo|MF|Mexico|wiki=Nery Castillo
+33|Ched Evans|FW|Wales|wiki=Ched Evans
+34|Sam Williamson|DF|England|wiki=Sam Williamson
+36|Daniel Sturridge|FW|England|wiki=Daniel Sturridge
+37|Kelvin Etuhu|MF|Nigeria|wiki=Kelvin Etuhu
+38|Shaleum Logan|DF|England|wiki=Shaleum Logan
+-|Ousmane Dabo|MF|France|wiki=Ousmane Dabo

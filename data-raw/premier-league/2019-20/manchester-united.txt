@@ -1,0 +1,51 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David de Gea|GK|Spain|wiki=David de Gea
+2|Victor Lindelöf|DF|Sweden|wiki=Victor Lindelöf
+3|Eric Bailly|DF|Ivory Coast|wiki=Eric Bailly
+4|Phil Jones|DF|England|wiki=Phil Jones (footballer, born 1992)
+5|Harry Maguire|DF|England|wiki=Harry Maguire
+6|Paul Pogba|MF|France|wiki=Paul Pogba
+7|Alexis Sánchez|FW|Chile|wiki=Alexis Sánchez
+8|Juan Mata|MF|Spain|wiki=Juan Mata
+9|Anthony Martial|FW|France|wiki=Anthony Martial
+10|Marcus Rashford|FW|England|wiki=Marcus Rashford
+12|Chris Smalling|DF|England|wiki=Chris Smalling
+13|Lee Grant|GK|England|wiki=Lee Grant (footballer, born 1983)
+14|Jesse Lingard|MF|England|wiki=Jesse Lingard
+15|Andreas Pereira|MF|Brazil|wiki=Andreas Pereira
+16|Marcos Rojo|DF|Argentina|wiki=Marcos Rojo
+17|Fred|MF|Brazil|wiki=Fred (footballer, born 1993)
+18|Ashley Young|DF|England|wiki=Ashley Young
+18|Bruno Fernandes|MF|Portugal|wiki=Bruno Fernandes
+20|Diogo Dalot|DF|Portugal|wiki=Diogo Dalot
+21|Daniel James|MF|Wales|wiki=Daniel James (footballer)
+22|Sergio Romero|GK|Argentina|wiki=Sergio Romero
+23|Luke Shaw|DF|England|wiki=Luke Shaw
+24|Timothy Fosu-Mensah|DF|Netherlands|wiki=Timothy Fosu-Mensah
+25|Odion Ighalo|FW|Nigeria|wiki=Odion Ighalo
+26|Mason Greenwood|FW|England|wiki=Mason Greenwood
+28|Angel Gomes|MF|England|wiki=Angel Gomes
+29|Aaron Wan-Bissaka|DF|England|wiki=Aaron Wan-Bissaka
+30|Nathan Bishop|GK|England|wiki=Nathan Bishop
+31|Nemanja Matić|MF|Serbia|wiki=Nemanja Matić
+35|Demetri Mitchell|DF|England|wiki=Demetri Mitchell
+36|Matteo Darmian|DF|Italy|wiki=Matteo Darmian
+37|James Garner|MF|England|wiki=James Garner (footballer, born 2001)
+38|Axel Tuanzebe|DF|England|wiki=Axel Tuanzebe
+39|Scott McTominay|MF|Scotland|wiki=Scott McTominay
+40|Joel Castro Pereira|GK|Portugal|wiki=Joel Castro Pereira
+41|Ethan Laird|DF|England|wiki=Ethan Laird
+44|Tahith Chong|FW|Netherlands|wiki=Tahith Chong
+47|Arnau Puigmal|MF|Spain|wiki=Arnau Puigmal
+49|D'Mani Mellor|FW|England|wiki=D'Mani Mellor
+51|Matěj Kovář|GK|Czech Republic
+52|Max Taylor|DF|England|wiki=Max Taylor (footballer)
+53|Brandon Williams|DF|England|wiki=Brandon Williams (footballer)
+54|Ethan Galbraith|MF|Northern Ireland|wiki=Ethan Galbraith
+58|Di'Shon Bernard|DF|England|wiki=Di'Shon Bernard
+59|Largie Ramazani|FW|Belgium|wiki=Largie Ramazani
+63|Dylan Levitt|MF|Wales|wiki=Dylan Levitt
+71|Teden Mengi|DF|England|wiki=Teden Mengi

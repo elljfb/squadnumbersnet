@@ -1,0 +1,181 @@
+{
+  "season": "2024-25",
+  "competition": "ligue-1",
+  "team": "brest",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Stade_Brestois_29_season",
+  "verified": false,
+  "captain": "zwk8hr",
+  "entries": [
+    {
+      "number": 2,
+      "player": "6kd3z4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "atjvy6",
+      "status": "squad",
+      "otherClub": "Troyes",
+      "otherTeam": "troyes"
+    },
+    {
+      "number": 5,
+      "player": "zwk8hr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "927kxg",
+      "status": "squad",
+      "otherClub": "Mainz 05",
+      "otherTeam": "mainz"
+    },
+    {
+      "number": 7,
+      "player": "c9hpcf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4etmqz",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "scy5t8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "j2rby6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "h74dzw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3z4wap",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2vmbmc",
+      "status": "squad",
+      "otherClub": "Brighton & Hove Albion",
+      "otherTeam": "brighton"
+    },
+    {
+      "number": 18,
+      "player": "mz7txq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kkkgtf",
+      "status": "squad",
+      "otherClub": "Mainz 05",
+      "otherTeam": "mainz"
+    },
+    {
+      "number": 20,
+      "player": "bjyvje",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ykc6ph",
+      "status": "squad",
+      "otherClub": "Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": 22,
+      "player": "c4gbnt",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "bka264",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "khpytd",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "zaz242",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "myp7ft",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "93wea8",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "wbgg6k",
+      "status": "squad",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    },
+    {
+      "number": 40,
+      "player": "hhbwx9",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "xwvyzp",
+      "status": "squad",
+      "otherClub": "Borussia Dortmund",
+      "otherTeam": "borussia-dortmund"
+    },
+    {
+      "number": 45,
+      "player": "5deeew",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "vnh3qg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "g5f7by",
+      "status": "loaned-out",
+      "otherClub": "Valenciennes",
+      "otherTeam": "valenciennes"
+    },
+    {
+      "number": null,
+      "player": "e32ff3",
+      "status": "loaned-out",
+      "otherClub": "Red Star"
+    },
+    {
+      "number": null,
+      "player": "3bsd3y",
+      "status": "loaned-out",
+      "otherClub": "Queens Park Rangers",
+      "otherTeam": "queens-park-rangers"
+    },
+    {
+      "number": null,
+      "player": "tswh28",
+      "status": "loaned-out",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    }
+  ]
+}

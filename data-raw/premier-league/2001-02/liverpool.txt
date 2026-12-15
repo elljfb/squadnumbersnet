@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Liverpool_F.C._season
+# verified: false
+# captain: Jamie Redknapp
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Sander Westerveld|GK|Netherlands|wiki=Sander Westerveld
+2|Stéphane Henchoz|DF|Switzerland|wiki=Stéphane Henchoz
+3|Abel Xavier|DF|Portugal|wiki=Abel Xavier
+4|Sami Hyypiä|DF|Finland|wiki=Sami Hyypiä
+5|Milan Baroš|FW|Czech Republic|wiki=Milan Baroš
+6|Markus Babbel|DF|Germany|wiki=Markus Babbel
+7|Vladimír Šmicer|MF|Czech Republic|wiki=Vladimír Šmicer
+8|Emile Heskey|FW|England|wiki=Emile Heskey
+9|Nicolas Anelka|FW|France|wiki=Nicolas Anelka
+9|Robbie Fowler|FW|England|wiki=Robbie Fowler
+10|Michael Owen|FW|England|wiki=Michael Owen
+11|Jamie Redknapp|MF|England|wiki=Jamie Redknapp
+12|Jerzy Dudek|GK|Poland|wiki=Jerzy Dudek
+13|Danny Murphy|MF|England|wiki=Danny Murphy (footballer, born 1977)
+15|Patrik Berger|MF|Czech Republic|wiki=Patrik Berger
+16|Dietmar Hamann|MF|Germany|wiki=Dietmar Hamann
+17|Steven Gerrard|MF|England|wiki=Steven Gerrard
+18|John Arne Riise|DF|Norway|wiki=John Arne Riise
+19|Pegguy Arphexad|GK|France|wiki=Pegguy Arphexad
+20|Nick Barmby|MF|England|wiki=Nick Barmby
+21|Gary McAllister|MF|Scotland|wiki=Gary McAllister
+22|Chris Kirkland|GK|England|wiki=Chris Kirkland
+23|Jamie Carragher|DF|England|wiki=Jamie Carragher
+24|Bernard Diomède|MF|France|wiki=Bernard Diomède
+25|Igor Bišćan|DF|Croatia|wiki=Igor Bišćan
+27|Gregory Vignal|DF|France|wiki=Gregory Vignal
+27|Grégory Vignal|DF|France|wiki=Grégory Vignal
+29|Stephen Wright|DF|England|wiki=Stephen Wright (English footballer)
+30|Djimi Traoré|DF|France|wiki=Djimi Traoré
+31|Frode Kippe|DF|Norway|wiki=Frode Kippe
+34|Daniel Sjölund|FW|Finland|wiki=Daniel Sjölund
+37|Jari Litmanen|FW|Finland|wiki=Jari Litmanen
+[left]
+32|John Miles|FW|England|wiki=John Miles (footballer)|club=Stoke City
+33|Alan Navarro|MF|England|wiki=Alan Navarro|club=Tranmere Rovers

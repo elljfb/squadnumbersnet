@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_SS_Lazio_season
+# verified: false
+# captain: Stefano Mauri
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Albano Bizzarri|GK|Argentina|wiki=Albano Bizzarri
+2|Michaël Ciani|DF|France|wiki=Michaël Ciani
+3|André Dias|DF|Brazil|wiki=André Dias
+5|Lionel Scaloni|DF|Argentina|wiki=Lionel Scaloni
+6|Stefano Mauri|MF|Italy|wiki=Stefano Mauri
+7|Ederson|MF|Brazil|wiki=Ederson Honorato Campos
+8|Hernanes|MF|Brazil|wiki=Hernanes
+9|Tommaso Rocchi|FW|Italy|wiki=Tommaso Rocchi
+10|Mauro Zárate|FW|Argentina|wiki=Mauro Zárate
+11|Miroslav Klose|FW|Germany|wiki=Miroslav Klose
+15|Álvaro González|MF|Uruguay|wiki=Álvaro Rafael González
+17|Bruno Pereirinha|MF|Portugal|wiki=Bruno Pereirinha
+18|Libor Kozák|FW|Czech Republic|wiki=Libor Kozák
+19|Senad Lulić|MF|Bosnia and Herzegovina|wiki=Senad Lulić
+20|Giuseppe Biava|DF|Italy|wiki=Giuseppe Biava
+21|Modibo Diakité|DF|France|wiki=Modibo Diakité
+22|Federico Marchetti|GK|Italy|wiki=Federico Marchetti
+23|Ogenyi Onazi|MF|Nigeria|wiki=Ogenyi Onazi
+24|Cristian Ledesma|MF|Italy|wiki=Cristian Daniel Ledesma
+25|Antonio Rozzi|FW|Italy|wiki=Antonio Rozzi
+26|Ștefan Radu|DF|Romania|wiki=Ștefan Radu
+27|Lorik Cana|MF|Albania|wiki=Lorik Cana
+28|Louis Saha|FW|France|wiki=Louis Saha
+29|Abdoulay Konko|DF|France|wiki=Abdoulay Konko
+32|Cristian Brocchi|MF|Italy|wiki=Cristian Brocchi
+33|Marius Stankevicius|DF|Lithuania|wiki=Marius Stankevicius
+33|Marius Stankevičius|DF|Lithuania|wiki=Marius Stankevičius
+39|Luis Pedro Cavanda|DF|Belgium|wiki=Luis Pedro Cavanda
+44|Tiziano Scarfagna|GK|Italy
+55|Guido Guerrieri|GK|Italy|wiki=Guido Guerrieri
+84|Juan Pablo Carrizo|GK|Argentina|wiki=Juan Pablo Carrizo
+87|Antonio Candreva|MF|Italy|wiki=Antonio Candreva|club=Udinese
+95|Thomas Strakosha|GK|Albania|wiki=Thomas Strakosha
+99|Sergio Floccari|FW|Italy|wiki=Sergio Floccari
+-|Gonzalo Barreto|FW|Uruguay|wiki=Gonzalo Barreto
+-|Pasquale Foggia|MF|Italy|wiki=Pasquale Foggia

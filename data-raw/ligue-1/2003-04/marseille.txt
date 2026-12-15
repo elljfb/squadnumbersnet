@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Olympique_de_Marseille_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Vedran Runje|GK|Croatia|wiki=Vedran Runje
+3|Manuel dos Santos|DF|France|wiki=Manuel dos Santos Fernandes
+4|Mathieu Flamini|MF|France|wiki=Mathieu Flamini
+5|Philippe Christanval|DF|France|wiki=Philippe Christanval
+6|Brahim Hemdani|MF|Algeria|wiki=Brahim Hemdani
+7|Sylvain N'Diaye|MF|Senegal|wiki=Sylvain N'Diaye
+8|Sébastien Pérez|MF|France|wiki=Sébastien Pérez
+9|Mido|FW|Egypt|wiki=Mido (footballer)
+10|Koke|FW|Spain|wiki=Koke (footballer, born 1983)
+11|Didier Drogba|FW|Ivory Coast|wiki=Didier Drogba
+12|Abdoulaye Méïté|DF|Ivory Coast|wiki=Abdoulaye Méïté
+14|Štěpán Vachoušek|MF|Czech Republic|wiki=Štěpán Vachoušek
+15|Pascal Johansen|MF|France|wiki=Pascal Johansen
+16|Fabien Barthez|GK|France|wiki=Fabien Barthez|club=Manchester United
+18|Camel Meriem|MF|France|wiki=Camel Meriem|club=Bordeaux
+19|Rudi Skácel|MF|Czech Republic|wiki=Rudolf Skácel
+20|Steve Marlet|FW|France|wiki=Steve Marlet|club=Fulham
+21|Johnny Ecker|DF|France|wiki=Johnny Ecker
+23|Habib Beye|DF|Senegal|wiki=Habib Beye
+24|Karim Dahou|FW|France|wiki=Karim Dahou
+25|Demetrius Ferreira|DF|Brazil|wiki=Demetrius Ferreira|club=Bastia
+26|Laurent Batlles|MF|France|wiki=Laurent Batlles
+27|Camille Borios|DF|France
+28|David Sommeil|DF|France|wiki=David Sommeil|club=Manchester City
+29|Fabio Celestini|DF|Switzerland|wiki=Fabio Celestini
+30|Jérémy Gavanon|GK|France|wiki=Jérémy Gavanon
+32|Laurent Merlin|MF|France|wiki=Laurent Merlin
+36|Rahmane Barry|FW|Senegal|wiki=Rahmane Barry
+-|Cédric Carrasso|GK|France|wiki=Cédric Carrasso
+-|Delfim|MF|Portugal|wiki=Delfim Teixeira
+-|Nicolas Cicut|FW|France|wiki=Nicolas Cicut
+[left]
+4|Daniel Van Buyten|DF|Belgium|wiki=Daniel Van Buyten|club=Manchester City
+7|Piotr Świerczewski|MF|Poland|wiki=Piotr Świerczewski|club=Lech Poznań
+10|Fernandão|FW|Brazil|wiki=Fernandão (footballer, born 1978)|club=Toulouse
+13|Lamine Sakho|FW|Senegal|wiki=Lamine Sakho|club=Leeds United
+19|Ibrahima Bakayoko|FW|Ivory Coast|wiki=Ibrahima Bakayoko|club=Osasuna
+20|Salomon Olembe|MF|Cameroon|wiki=Salomon Olembe|club=Leeds United
+22|Dmitri Sytchev|FW|Russia|wiki=Dmitri Sytchev|club=Lokomotiv Moscow
+25|Fabien Laurenti|DF|France|wiki=Fabien Laurenti|club=Ajaccio

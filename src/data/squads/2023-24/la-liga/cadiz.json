@@ -1,0 +1,225 @@
+{
+  "season": "2023-24",
+  "competition": "la-liga",
+  "team": "cadiz",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_C%C3%A1diz_CF_season",
+  "verified": false,
+  "captain": "zd5w57",
+  "entries": [
+    {
+      "number": 1,
+      "player": "zd5w57",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "2eed5c",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "mpw75a",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "3g52bj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "v5gvr4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "m3y48f",
+      "status": "squad",
+      "otherClub": "TSG Hoffenheim",
+      "otherTeam": "hoffenheim"
+    },
+    {
+      "number": 7,
+      "player": "sx9mpa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "yd2brx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "fe5247",
+      "status": "squad",
+      "otherClub": "Real Betis",
+      "otherTeam": "betis"
+    },
+    {
+      "number": 10,
+      "player": "xnz2c4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "rac5dc",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "vrgg9s",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "446wr5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wm72sa",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8r6ppk",
+      "status": "squad",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": 16,
+      "player": "9ayt8j",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pwnt65",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "rnxqtr",
+      "status": "squad",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": 19,
+      "player": "8hta7a",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "4zgaj7",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "mrp5h3",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rbzjkp",
+      "status": "squad",
+      "otherClub": "América"
+    },
+    {
+      "number": 23,
+      "player": "mmy73v",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "pc926h",
+      "status": "squad",
+      "otherClub": "Slavia Prague"
+    },
+    {
+      "number": 25,
+      "player": "yzryrw",
+      "status": "squad",
+      "otherClub": "Trabzonspor"
+    },
+    {
+      "number": 27,
+      "player": "fbgfd9",
+      "status": "squad",
+      "otherClub": "Real Sociedad",
+      "otherTeam": "real-sociedad"
+    },
+    {
+      "number": 33,
+      "player": "6fkkmc",
+      "status": "squad",
+      "otherClub": "Santos"
+    },
+    {
+      "number": null,
+      "player": "mqxc2p",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "bj63me",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "pnwmdh",
+      "status": "loaned-out",
+      "otherClub": "Atlético Sanluqueño"
+    },
+    {
+      "number": null,
+      "player": "g7pdwe",
+      "status": "loaned-out",
+      "otherClub": "Tenerife",
+      "otherTeam": "tenerife"
+    },
+    {
+      "number": null,
+      "player": "bcvchg",
+      "status": "loaned-out",
+      "otherClub": "Córdoba",
+      "otherTeam": "cordoba"
+    },
+    {
+      "number": null,
+      "player": "j24etx",
+      "status": "loaned-out",
+      "otherClub": "Atlético Sanluqueño"
+    },
+    {
+      "number": null,
+      "player": "ctkdaf",
+      "status": "loaned-out",
+      "otherClub": "Atlético Sanluqueño"
+    },
+    {
+      "number": null,
+      "player": "4yfyd7",
+      "status": "loaned-out",
+      "otherClub": "Real Unión"
+    },
+    {
+      "number": null,
+      "player": "rt3w65",
+      "status": "loaned-out",
+      "otherClub": "Linares"
+    },
+    {
+      "number": null,
+      "player": "fsjxyk",
+      "status": "loaned-out",
+      "otherClub": "Cerro Porteño"
+    },
+    {
+      "number": null,
+      "player": "n962hr",
+      "status": "loaned-out",
+      "otherClub": "Cartagena"
+    }
+  ]
+}

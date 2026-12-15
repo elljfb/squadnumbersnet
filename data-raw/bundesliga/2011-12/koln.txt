@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/1._Fu%C3%9Fball-Club_K%C3%B6ln_01%2F07_2011-2012
+# verified: false
+# captain: Pedro Geromel
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Michael Rensing|GK|Germany|wiki=Michael Rensing
+2|Mišo Brečko|DF|Slovenia|wiki=Mišo Brečko
+3|Ammar Jemal|DF|Tunisia|wiki=Ammar Jemal
+4|Christian Eichner|DF|Germany|wiki=Christian Eichner
+5|Sascha Riether|DF|Germany|wiki=Sascha Riether
+6|Kevin Pezzoni|MF|Germany|wiki=Kevin Pezzoni
+7|Sebastian Freis|FW|Germany|wiki=Sebastian Freis
+8|Petit|MF|Portugal|wiki=Petit (Portuguese footballer)
+10|Lukas Podolski|FW|Germany|wiki=Lukas Podolski
+11|Milivoje Novakovič|FW|Slovenia|wiki=Milivoje Novaković
+12|Andrézinho|DF|Brazil|wiki=Andrezinho (footballer, born 1981)
+13|Martin Lanig|MF|Germany|wiki=Martin Lanig
+14|Alexandru Ioniță|FW|Romania|wiki=Alexandru Ioniță (footballer, born 1989)
+15|Sławomir Peszko|MF|Poland|wiki=Sławomir Peszko
+16|Christopher Schorch|DF|Germany|wiki=Christopher Schorch
+17|Sereno|MF|Portugal|wiki=Henrique Sereno
+18|Tomoaki Makino|DF|Japan|wiki=Tomoaki Makino
+19|Mato Jajalo|MF|Croatia|wiki=Mato Jajalo
+20|Adil Chihi|FW|Morocco|wiki=Adil Chihi
+21|Pedro Geromel|DF|Brazil|wiki=Pedro Geromel
+22|Miro Varvodić|GK|Croatia|wiki=Miro Varvodić
+23|Kevin McKenna|DF|Canada|wiki=Kevin McKenna (soccer)
+24|Daniel Schwabke|GK|Germany
+25|Adam Matuszczyk|MF|Poland|wiki=Adam Matuszczyk
+26|Timo Horn|GK|Germany
+27|Christian Clemens|MF|Germany|wiki=Christian Clemens
+28|Odise Roshi|MF|Albania|wiki=Odise Roshi
+29|Christopher Buchtmann|MF|Germany
+30|Wilfried Sanou|MF|Burkina Faso|wiki=Wilfried Sanou
+31|Mark Uth|FW|Germany
+38|Thiemo-Jerome Kialka|FW|Germany
+-|Mikael Ishak|FW|Syria|wiki=Mikael Ishak

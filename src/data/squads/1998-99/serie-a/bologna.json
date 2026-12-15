@@ -1,0 +1,173 @@
+{
+  "season": "1998-99",
+  "competition": "serie-a",
+  "team": "bologna",
+  "source": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Bologna_FC_1909_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "m6wsba",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "6c8ajg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "bbyytm",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "x6gk9g",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "rx453y",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6cctva",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6z9ysg",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "e36rap",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "fxfs46",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4wjvbq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "pz2ggw",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "efhneq",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "jf5zha",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "dgp5qq",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "rcv536",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9x8vfk",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "4mn9am",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "zkw972",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wkvr6b",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6xrer7",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "b8pdta",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "zcv7m6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6awyp7",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "sn8jq6",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "s3z2f8",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "e3jx44",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "2raa9p",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 27,
+      "player": "8wtejh",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "mdzxpz",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kasc4f",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "y682gy",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "2eyepd",
+      "status": "left",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    }
+  ]
+}

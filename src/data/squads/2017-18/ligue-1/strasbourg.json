@@ -1,0 +1,164 @@
+{
+  "season": "2017-18",
+  "competition": "ligue-1",
+  "team": "strasbourg",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_RC_Strasbourg_Alsace_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "2h5xnj",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ey2m5q",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 3,
+      "player": "a5wvb2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "eptv4t",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "yxdwws",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bcxwrk",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "s69xyd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "msc6hz",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2sw9yr",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "sfxvbk",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "je9ssf",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hq997x",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "jmkvvs",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "vp33sd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pf5h6a",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "tp5bea",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ybky73",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 21,
+      "player": "brywj6",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "84my73",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "s8vms3",
+      "status": "squad",
+      "otherClub": "Malaga"
+    },
+    {
+      "number": 27,
+      "player": "c9hpcf",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "myp7ft",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "xc7zja",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "epv2vj",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "37c9a6",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "9m98f5",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "px9b2y",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "p82hnd",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "yndw95",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qrvzr9",
+      "status": "squad"
+    }
+  ]
+}

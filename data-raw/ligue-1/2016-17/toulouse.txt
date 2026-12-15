@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Toulouse_FC_season
+# verified: false
+# captain: Martin Braithwaite
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mauro Goicoechea|GK|Uruguay|wiki=Mauro Goicoechea
+4|Tongo Doumbia|MF|Mali|wiki=Tongo Doumbia
+5|Issa Diop|DF|France|wiki=Issa Diop (footballer)
+6|Christopher Jullien|DF|France|wiki=Christopher Jullien
+7|Jean-Daniel Akpa Akpro|MF|Ivory Coast|wiki=Jean-Daniel Akpa Akpro
+8|Aleksandar Pešić|FW|Serbia|wiki=Aleksandar Pešić
+9|Martin Braithwaite|FW|Denmark|wiki=Martin Braithwaite
+10|Óscar Trejo|MF|Argentina|wiki=Óscar Trejo
+11|Ola Toivonen|FW|Sweden|wiki=Ola Toivonen
+12|Issiaga Sylla|DF|Guinea|wiki=Issiaga Sylla
+14|Pantxi Sirieix|MF|France|wiki=Pantxi Sirieix
+15|Uroš Spajić|DF|Serbia|wiki=Uroš Spajić
+16|Marc Vidal|GK|France|wiki=Marc Vidal (footballer, born 1991)
+17|Ibrahim Sangaré|MF|Ivory Coast|wiki=Ibrahim Sangaré (footballer, born 1997)
+18|Odsonne Edouard|FW|France|wiki=Odsonne Edouard
+19|Somália|MF|Brazil|wiki=Wergiton do Rosario Calmon
+20|Steeve Yago|DF|Burkina Faso|wiki=Steeve Yago
+21|Jimmy Durmaz|MF|Sweden|wiki=Jimmy Durmaz
+22|Dušan Veškovac|DF|Serbia|wiki=Dušan Veškovac
+23|Yann Bodiger|MF|France|wiki=Yann Bodiger
+24|Pavle Ninkov|DF|Serbia|wiki=Pavle Ninkov
+25|Jessy Pi|FW|France|wiki=Jessy Pi
+27|Alexis Blin|MF|France|wiki=Alexis Blin
+29|François Moubandje|DF|Switzerland|wiki=François Moubandje
+40|Alban Lafont|GK|France|wiki=Alban Lafont
+[loaned-out]
+-|Dominik Furman|MF|Poland|wiki=Dominik Furman|club=Płock
+-|William Matheus|DF|Brazil|wiki=William Matheus|club=Fluminense
+-|Zinédine Machach|MF|France|wiki=Zinédine Machach|club=Marseille

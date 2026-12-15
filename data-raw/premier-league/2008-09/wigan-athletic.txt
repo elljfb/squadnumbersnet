@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Wigan_Athletic_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Chris Kirkland|GK|England|wiki=Chris Kirkland
+2|Ryan Taylor|DF|England|wiki=Ryan Taylor (footballer, born 1984)
+3|Erik Edman|DF|Sweden|wiki=Erik Edman
+4|Lee Cattermole|MF|England|wiki=Lee Cattermole
+5|Cho Won-hee|MF|South Korea|wiki=Cho Won-hee
+5|Wilson Palacios|MF|Honduras|wiki=Wilson Palacios
+6|Antoine Sibierski|MF|France|wiki=Antoine Sibierski
+7|Paul Scharner|DF|Austria|wiki=Paul Scharner
+8|Ben Watson|MF|England|wiki=Ben Watson (footballer, born July 1985)
+8|Kevin Kilbane|MF|Republic of Ireland|wiki=Kevin Kilbane
+9|Emile Heskey|FW|England|wiki=Emile Heskey
+9|Mido|FW|Egypt|wiki=Mido (footballer)
+10|Jason Koumas|MF|Wales|wiki=Jason Koumas
+11|Michael Brown|MF|England|wiki=Michael Brown (footballer, born 1977)
+12|Mike Pollitt|GK|England|wiki=Mike Pollitt
+13|Amr Zaki|FW|Egypt|wiki=Amr Zaki
+14|Charles N'Zogbia|MF|France|wiki=Charles N'Zogbia
+16|Antonio Valencia|MF|Ecuador|wiki=Antonio Valencia
+17|Emmerson Boyce|DF|Barbados|wiki=Emmerson Boyce
+18|Daniël de Ridder|MF|Netherlands|wiki=Daniël de Ridder
+19|Titus Bramble|DF|England|wiki=Titus Bramble
+20|Hugo Rodallega|FW|Colombia|wiki=Hugo Rodallega
+21|Tomasz Cywka|MF|Poland|wiki=Tomasz Cywka
+22|Richard Kingson|GK|Ghana|wiki=Richard Kingson
+23|Olivier Kapo|MF|France|wiki=Olivier Kapo
+24|Carlo Nash|GK|England|wiki=Carlo Nash
+25|Mario Melchiot|DF|Netherlands|wiki=Mario Melchiot
+26|Rachid Bouaouzan|MF|Netherlands|wiki=Rachid Bouaouzan
+27|Henri Camara|FW|Senegal|wiki=Henri Camara
+28|Tomasz Kupisz|MF|Poland|wiki=Tomasz Kupisz
+29|Lewis Montrose|MF|England|wiki=Lewis Montrose
+31|Maynor Figueroa|DF|Honduras|wiki=Maynor Figueroa
+38|Jon Routledge|MF|England|wiki=Jon Routledge
+43|Callum McManaman|MF|England|wiki=Callum McManaman

@@ -1,0 +1,157 @@
+{
+  "season": "2013-14",
+  "competition": "bundesliga",
+  "team": "stuttgart",
+  "source": "https://en.wikipedia.org/wiki/2013%E2%80%9314_VfB_Stuttgart_season",
+  "verified": false,
+  "captain": "cvg92a",
+  "entries": [
+    {
+      "number": 1,
+      "player": "v2mk7w",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "wqytmm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "f8fz7n",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "c8raxh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "63dkh7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bfnvmw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jfcztd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "beps23",
+      "status": "squad",
+      "otherClub": "Borussia Dortmund",
+      "otherTeam": "borussia-dortmund"
+    },
+    {
+      "number": 9,
+      "player": "3j2pa2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "prmg5q",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "dfdd4t",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "3ygvmv",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "4f3c2m",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "w4f2vj",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "8ymzwb",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "rvv6gf",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "724nz5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bzq5pw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "cvg92a",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "3xengn",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "xkdy89",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "92n9yv",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "bpdszj",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "cfmed3",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "f4vsnf",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "dnyj9e",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "d8jh76",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "5e4qtj",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "zmj6ks",
+      "status": "squad"
+    }
+  ]
+}

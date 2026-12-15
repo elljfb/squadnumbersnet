@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Everton_F.C._season
+# verified: false
+# captain: Phil Jagielka
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Joel Robles|GK|Spain|wiki=Joel Robles
+2|Tony Hibbert|DF|England|wiki=Tony Hibbert
+3|Leighton Baines|DF|England|wiki=Leighton Baines
+4|Darron Gibson|MF|Republic of Ireland|wiki=Darron Gibson
+5|John Heitinga|DF|Netherlands|wiki=John Heitinga
+6|Phil Jagielka|DF|England|wiki=Phil Jagielka
+7|Aiden McGeady|MF|Republic of Ireland|wiki=Aiden McGeady
+7|Nikica Jelavić|FW|Croatia|wiki=Nikica Jelavić
+8|Bryan Oviedo|MF|Costa Rica|wiki=Bryan Oviedo
+9|Arouna Koné|FW|Ivory Coast|wiki=Arouna Koné
+10|Gerard Deulofeu|FW|Spain|wiki=Gerard Deulofeu|club=Barcelona
+11|Kevin Mirallas|FW|Belgium|wiki=Kevin Mirallas
+14|Steven Naismith|FW|Scotland|wiki=Steven Naismith
+15|Sylvain Distin|DF|France|wiki=Sylvain Distin
+16|James McCarthy|MF|Republic of Ireland|wiki=James McCarthy (footballer)
+17|Romelu Lukaku|FW|Belgium|wiki=Romelu Lukaku|club=Chelsea
+18|Gareth Barry|MF|England|wiki=Gareth Barry|club=Manchester City
+19|Magaye Gueye|MF|Senegal|wiki=Magaye Gueye
+20|Ross Barkley|MF|England|wiki=Ross Barkley
+21|Leon Osman|MF|England|wiki=Leon Osman
+22|Steven Pienaar|MF|South Africa|wiki=Steven Pienaar
+23|Séamus Coleman|DF|Republic of Ireland|wiki=Séamus Coleman
+24|Tim Howard|GK|United States|wiki=Tim Howard
+25|Marouane Fellaini|MF|Belgium|wiki=Marouane Fellaini
+26|John Stones|DF|England|wiki=John Stones
+27|Apostolos Vellios|FW|Greece|wiki=Apostolos Vellios
+28|Lacina Traoré|FW|Ivory Coast|wiki=Lacina Traoré|club=Monaco
+28|Victor Anichebe|FW|Nigeria|wiki=Victor Anichebe
+29|Luke Garbutt|DF|England|wiki=Luke Garbutt
+30|Francisco Júnior|MF|Portugal|wiki=Francisco Júnior
+31|Matthew Kennedy|MF|Scotland|wiki=Matthew Kennedy (Scottish footballer)
+32|Antolín Alcaraz|DF|Paraguay|wiki=Antolín Alcaraz
+33|John Lundstram|MF|England|wiki=John Lundstram
+34|Shane Duffy|DF|Republic of Ireland|wiki=Shane Duffy
+35|Conor McAleny|FW|England|wiki=Conor McAleny
+36|Tyias Browning|DF|England|wiki=Tyias Browning
+37|Hallam Hope|FW|England|wiki=Hallam Hope
+38|Matthew Pennington|DF|England|wiki=Matthew Pennington
+39|Conor Grant|MF|England|wiki=Conor Grant (footballer, born 1995)
+39|Conor Grant|MF|England
+40|Ibou Touray|DF|England|wiki=Ibou Touray
+41|Chris Long|FW|England|wiki=Chris Long (footballer)
+42|Mason Springthorpe|GK|England|wiki=Mason Springthorpe
+45|Jindřich Staněk|GK|Czech Republic|wiki=Jindřich Staněk

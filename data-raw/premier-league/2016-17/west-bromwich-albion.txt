@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_West_Bromwich_Albion_F.C._season
+# verified: false
+# captain: Darren Fletcher
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ben Foster|GK|England|wiki=Ben Foster (footballer)
+2|Allan Nyom|DF|Cameroon|wiki=Allan Nyom
+3|Jonas Olsson|DF|Sweden|wiki=Jonas Olsson (footballer, born 1983)
+4|Hal Robson-Kanu|FW|Wales|wiki=Hal Robson-Kanu
+5|Claudio Yacob|MF|Argentina|wiki=Claudio Yacob
+6|Jonny Evans|DF|Northern Ireland|wiki=Jonny Evans
+7|James Morrison|MF|Scotland|wiki=James Morrison (footballer)
+8|Craig Gardner|MF|England|wiki=Craig Gardner
+8|Jake Livermore|MF|England|wiki=Jake Livermore
+9|Salomón Rondón|FW|Venezuela|wiki=Salomón Rondón
+10|Matt Phillips|MF|Scotland|wiki=Matt Phillips
+11|Chris Brunt|MF|Northern Ireland|wiki=Chris Brunt
+12|Marc Wilson|DF|Republic of Ireland|wiki=Marc Wilson (Irish footballer)|club=Bournemouth
+13|Boaz Myhill|GK|Wales|wiki=Boaz Myhill
+14|James McClean|MF|Republic of Ireland|wiki=James McClean
+17|Rickie Lambert|FW|England|wiki=Rickie Lambert
+18|Saido Berahino|FW|England|wiki=Saido Berahino
+20|Brendan Galloway|DF|England|wiki=Brendan Galloway|club=Everton
+20|Brendon Galloway|DF|England|wiki=Brendon Galloway
+22|Nacer Chadli|MF|Belgium|wiki=Nacer Chadli
+23|Gareth McAuley|DF|Northern Ireland|wiki=Gareth McAuley
+24|Darren Fletcher|MF|Scotland|wiki=Darren Fletcher
+25|Craig Dawson|DF|England|wiki=Craig Dawson
+45|Jonathan Leko|FW|England|wiki=Jonathan Leko
+47|Sam Field|MF|England|wiki=Sam Field (footballer)
+47|Sam Field|MF|England|wiki=Sam Field (footballer, born 1998)
+49|Kane Wilson|DF|England|wiki=Kane Wilson
+[left]
+15|Sébastien Pocognoli|DF|Belgium|wiki=Sébastien Pocognoli|club=Brighton & Hove Albion
+16|Cristian Gamboa|DF|Costa Rica|wiki=Cristian Gamboa|club=Celtic
+19|Callum McManaman|MF|England|wiki=Callum McManaman|club=Sheffield Wednesday
+41|Joe Ward|MF|England|wiki=Joe Ward (footballer, born 1996)|club=Carlisle United
+44|Tyler Roberts|FW|Wales|wiki=Tyler Roberts|club=Shrewsbury Town

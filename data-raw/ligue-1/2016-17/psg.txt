@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Thiago Silva
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kevin Trapp|GK|Germany|wiki=Kevin Trapp
+2|Thiago Silva|DF|Brazil|wiki=Thiago Silva
+3|Presnel Kimpembe|DF|France|wiki=Presnel Kimpembe
+4|Grzegorz Krychowiak|MF|Poland|wiki=Grzegorz Krychowiak
+5|Marquinhos|DF|Brazil|wiki=Marquinhos
+6|Marco Verratti|MF|Italy|wiki=Marco Verratti
+7|Lucas Moura|MF|Brazil|wiki=Lucas Moura
+8|Thiago Motta|MF|Italy|wiki=Thiago Motta
+9|Edinson Cavani|FW|Uruguay|wiki=Edinson Cavani
+10|Javier Pastore|MF|Argentina|wiki=Javier Pastore
+11|Ángel Di María|MF|Argentina|wiki=Ángel Di María
+12|Thomas Meunier|DF|Belgium|wiki=Thomas Meunier
+14|Blaise Matuidi|MF|France|wiki=Blaise Matuidi
+15|Gonçalo Guedes|FW|Portugal|wiki=Gonçalo Guedes
+16|Alphonse Areola|GK|France|wiki=Alphonse Areola
+17|Maxwell|DF|Brazil|wiki=Maxwell (footballer, born 1981)
+18|Giovani Lo Celso|MF|Argentina|wiki=Giovani Lo Celso
+19|Serge Aurier|DF|Ivory Coast|wiki=Serge Aurier
+20|Layvin Kurzawa|DF|France|wiki=Layvin Kurzawa
+21|Hatem Ben Arfa|MF|France|wiki=Hatem Ben Arfa
+22|Jesé|FW|Spain|wiki=Jesé
+23|Julian Draxler|MF|Germany|wiki=Julian Draxler
+24|Christopher Nkunku|MF|France|wiki=Christopher Nkunku
+25|Adrien Rabiot|MF|France|wiki=Adrien Rabiot
+29|Jean-Kévin Augustin|FW|France|wiki=Jean-Kévin Augustin
+31|Alec Georgen|DF|France|wiki=Alec Georgen
+34|Lorenzo Callegari|MF|France|wiki=Lorenzo Callegari
+35|Hervin Ongenda|FW|France|wiki=Hervin Ongenda
+36|Jonathan Ikoné|MF|France|wiki=Jonathan Ikoné
+40|Rémy Descamps|GK|France|wiki=Rémy Descamps
+-|Benjamin Stambouli|MF|France|wiki=Benjamin Stambouli
+-|David Luiz|DF|Brazil|wiki=David Luiz

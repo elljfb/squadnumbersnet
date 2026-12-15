@@ -1,0 +1,215 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "hoffenheim",
+  "source": "https://en.wikipedia.org/wiki/TSG_1899_Hoffenheim",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "22ky9c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "y3v2pz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kypkk7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "chkz9b",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ck4cfx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "j3frsd",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "v345bd",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "dhzw4v",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "esbv6r",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "cpxz9f",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qhm2eh",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "bgppv5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "tkfa57",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "sjgvwk",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cs2ssx",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wzgs6m",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "r4xzfh",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "m6cd3r",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "kxa778",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "hh2eaa",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "h8k66r",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "wdp6pj",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "z5jeef",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "at7sbv",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "6z4xg2",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "wqswvs",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "8dwy94",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cw5nb9",
+      "status": "left",
+      "otherClub": "1. FC Heidenheim",
+      "otherTeam": "heidenheim"
+    },
+    {
+      "number": null,
+      "player": "pz9j22",
+      "status": "left",
+      "otherClub": "Botafogo"
+    },
+    {
+      "number": null,
+      "player": "efrj3q",
+      "status": "left",
+      "otherClub": "SC Paderborn",
+      "otherTeam": "paderborn"
+    },
+    {
+      "number": null,
+      "player": "5bjv7q",
+      "status": "left",
+      "otherClub": "Austria Lustenau"
+    },
+    {
+      "number": null,
+      "player": "knkv8v",
+      "status": "left",
+      "otherClub": "1. FC Kaiserslautern",
+      "otherTeam": "kaiserslautern"
+    },
+    {
+      "number": null,
+      "player": "8sz8cm",
+      "status": "left",
+      "otherClub": "Amedspor"
+    },
+    {
+      "number": null,
+      "player": "pfre3t",
+      "status": "left",
+      "otherClub": "1. FC Kaiserslautern",
+      "otherTeam": "kaiserslautern"
+    },
+    {
+      "number": null,
+      "player": "nywx8r",
+      "status": "left",
+      "otherClub": "SC Paderborn",
+      "otherTeam": "paderborn"
+    },
+    {
+      "number": null,
+      "player": "s3gmkn",
+      "status": "left",
+      "otherClub": "Austria Lustenau"
+    },
+    {
+      "number": null,
+      "player": "f4acyk",
+      "status": "left",
+      "otherClub": "Red Bull Salzburg"
+    },
+    {
+      "number": null,
+      "player": "ahdjcj",
+      "status": "left",
+      "otherClub": "ADO Den Haag"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_West_Bromwich_Albion_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Sam Johnstone|GK|England|wiki=Sam Johnstone
+2|Darnell Furlong|DF|England|wiki=Darnell Furlong
+3|Kieran Gibbs|DF|England|wiki=Kieran Gibbs
+4|Hal Robson-Kanu|FW|Wales|wiki=Hal Robson-Kanu
+5|Kyle Bartley|DF|England|wiki=Kyle Bartley
+6|Semi Ajayi|DF|Nigeria|wiki=Semi Ajayi
+7|Callum Robinson|FW|Republic of Ireland|wiki=Callum Robinson
+8|Jake Livermore|MF|England|wiki=Jake Livermore
+10|Matt Phillips|MF|Scotland|wiki=Matt Phillips
+11|Grady Diangana|MF|England|wiki=Grady Diangana
+12|Matheus Pereira|FW|Brazil|wiki=Matheus Fellipe Costa Pereira
+13|Kamil Grosicki|MF|Poland|wiki=Kamil Grosicki
+14|Conor Townsend|DF|England|wiki=Conor Townsend
+15|Charlie Austin|FW|England|wiki=Charlie Austin
+16|Rekeem Harper|MF|England|wiki=Rekeem Harper
+17|Filip Krovinović|MF|Croatia|wiki=Filip Krovinović
+17|Mbaye Diagne|FW|Senegal|wiki=Mbaye Diagne (footballer)
+18|Conor Gallagher|MF|England|wiki=Conor Gallagher
+19|Romaine Sawyers|MF|Saint Kitts and Nevis|wiki=Romaine Sawyers
+20|Branislav Ivanović|DF|Serbia|wiki=Branislav Ivanović
+21|Kyle Edwards|MF|England|wiki=Kyle Edwards (footballer, born 1998)
+22|Lee Peltier|DF|England|wiki=Lee Peltier
+23|Robert Snodgrass|MF|Scotland|wiki=Robert Snodgrass
+24|Cédric Kipré|DF|Ivory Coast|wiki=Cédric Kipré
+25|David Button|GK|England|wiki=David Button
+26|Ahmed Hegazi|DF|Egypt|wiki=Ahmed Hegazi (footballer)
+27|Dara O'Shea|DF|Republic of Ireland|wiki=Dara O'Shea
+28|Sam Field|MF|England|wiki=Sam Field (footballer)
+29|Karlan Grant|FW|England|wiki=Karlan Grant
+30|Ainsley Maitland-Niles|MF|England|wiki=Ainsley Maitland-Niles
+35|Okay Yokuşlu|MF|Turkey|wiki=Okay Yokuşlu

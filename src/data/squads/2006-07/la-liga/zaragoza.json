@@ -1,0 +1,174 @@
+{
+  "season": "2006-07",
+  "competition": "la-liga",
+  "team": "zaragoza",
+  "source": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Real_Zaragoza_season",
+  "verified": false,
+  "captain": "n5xfkp",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ekdt2r",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "h7tazz",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 3,
+      "player": "te6s7d",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5tqzyq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "reah4q",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "n5xfkp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "27xke4",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "nvd3nx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wr92fb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3dt6xm",
+      "status": "squad",
+      "otherClub": "Wolfsburg"
+    },
+    {
+      "number": 11,
+      "player": "7prms8",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "gettdr",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "5zyew9",
+      "status": "squad",
+      "otherClub": "Corinthians"
+    },
+    {
+      "number": 15,
+      "player": "jxdwmf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bj3znx",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6pzym7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6rgz2v",
+      "status": "squad",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    },
+    {
+      "number": 20,
+      "player": "dqk8gz",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2b97fk",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wzr622",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 23,
+      "player": "5czm2n",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "pad2nv",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "hqghx9",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "fnxfs5",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "xe8r69",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "dzaa52",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "enbz7t",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "mn77vf",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "nbyy95",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "a95jeb",
+      "status": "left",
+      "otherClub": "River Plate"
+    },
+    {
+      "number": 19,
+      "player": "8mgbz5",
+      "status": "left"
+    }
+  ]
+}

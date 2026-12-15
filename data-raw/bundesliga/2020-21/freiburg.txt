@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_SC_Freiburg_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Benjamin Uphoff|GK|Germany|wiki=Benjamin Uphoff
+3|Philipp Lienhart|DF|Austria|wiki=Philipp Lienhart
+5|Manuel Gulde|DF|Germany|wiki=Manuel Gulde
+6|Amir Abrashi|MF|Albania|wiki=Amir Abrashi
+7|Jonathan Schmid|MF|France|wiki=Jonathan Schmid
+8|Baptiste Santamaria|MF|France|wiki=Baptiste Santamaria
+9|Lucas Höler|FW|Germany|wiki=Lucas Höler
+11|Ermedin Demirović|FW|Bosnia and Herzegovina|wiki=Ermedin Demirović
+13|Marco Terrazzino|FW|Germany|wiki=Marco Terrazzino
+14|Guus Til|MF|Netherlands|wiki=Guus Til|club=Spartak Moscow
+17|Lukas Kübler|DF|Germany|wiki=Lukas Kübler
+18|Nils Petersen|FW|Germany|wiki=Nils Petersen
+19|Janik Haberer|MF|Germany|wiki=Janik Haberer
+20|Mohamed Dräger|DF|Tunisia|wiki=Mohamed Dräger
+21|Florian Müller|GK|Germany|wiki=Florian Müller (footballer, born 1997)|club=Mainz 05
+22|Roland Sallai|MF|Hungary|wiki=Roland Sallai
+23|Dominique Heintz|DF|Germany|wiki=Dominique Heintz
+24|Gian-Luca Itter|DF|Germany|wiki=Gian-Luca Itter
+26|Mark Flekken|GK|Netherlands|wiki=Mark Flekken
+27|Nicolas Höfler|MF|Germany|wiki=Nicolas Höfler
+28|Kwon Chang-hoon|MF|South Korea|wiki=Kwon Chang-hoon
+29|Jeong Woo-yeong|MF|South Korea|wiki=Jeong Woo-yeong
+30|Christian Günter|DF|Germany|wiki=Christian Günter
+31|Keven Schlotterbeck|DF|Germany|wiki=Keven Schlotterbeck
+32|Vincenzo Grifo|MF|Italy|wiki=Vincenzo Grifo
+34|Lino Tempelmann|MF|Germany|wiki=Lino Tempelmann
+36|Yannik Keitel|MF|Germany|wiki=Yannik Keitel
+38|Florian Kath|MF|Germany|wiki=Florian Kath
+39|Carlo Boukhalfa|MF|Germany|wiki=Carlo Boukhalfa
+40|Niclas Thiede|GK|Germany|wiki=Niclas Thiede
+45|Nishan Burkart|FW|Switzerland|wiki=Nishan Burkart
+46|Constantin Frommann|GK|Germany|wiki=Constantin Frommann
+[left]
+-|Brandon Borrello|MF|Australia|wiki=Brandon Borrello|club=Fortuna Düsseldorf
+-|Chima Okoroji|DF|England|wiki=Chima Okoroji|club=SC Paderborn 07
+-|Nico Schlotterbeck|DF|Germany|wiki=Nico Schlotterbeck|club=Union Berlin
+-|Patrick Kammerbauer|MF|Germany|wiki=Patrick Kammerbauer|club=Eintracht Braunschweig

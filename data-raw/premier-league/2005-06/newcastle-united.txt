@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Newcastle_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+2|Stephen Carr|DF|Republic of Ireland|wiki=Stephen Carr
+3|Robbie Elliott|DF|England|wiki=Robbie Elliott
+4|Nolberto Solano|MF|Peru|wiki=Nolberto Solano
+5|Emre Belözoğlu|MF|Turkey|wiki=Emre Belözoğlu
+6|Jean-Alain Boumsong|DF|France|wiki=Jean-Alain Boumsong
+7|Jermaine Jenas|MF|England|wiki=Jermaine Jenas
+8|Kieron Dyer|MF|England|wiki=Kieron Dyer
+9|Alan Shearer|FW|England|wiki=Alan Shearer
+10|Michael Owen|FW|England|wiki=Michael Owen
+11|Lee Bowyer|MF|England|wiki=Lee Bowyer
+12|Steve Harper|GK|England|wiki=Steve Harper (footballer)
+12|Steve Harper|GK|England|wiki=Steve Harper
+14|Charles N'Zogbia|MF|France|wiki=Charles N'Zogbia
+15|Amdy Faye|MF|Senegal|wiki=Amdy Faye
+16|James Milner|MF|England|wiki=James Milner
+17|Scott Parker|MF|England|wiki=Scott Parker
+18|Craig Moore|DF|Australia|wiki=Craig Moore
+19|Titus Bramble|DF|England|wiki=Titus Bramble
+20|Albert Luque|MF|Spain|wiki=Albert Luque
+21|Lee Clark|MF|England|wiki=Lee Clark (footballer)
+23|Shola Ameobi|FW|England|wiki=Shola Ameobi
+26|Peter Ramage|DF|England|wiki=Peter Ramage
+27|Steven Taylor|DF|England|wiki=Steven Taylor (footballer)
+28|Michael Chopra|FW|England|wiki=Michael Chopra
+33|Celestine Babayaro|DF|Nigeria|wiki=Celestine Babayaro
+35|Matty Pattison|MF|South Africa|wiki=Matty Pattison
+37|Alan O'Brien|MF|Republic of Ireland|wiki=Alan O'Brien
+39|Martin Brittain|MF|England|wiki=Martin Brittain
+-|Fabian Pritchard|FW|England|wiki=Fabian Pritchard
+-|Francesco Coco|DF|Italy|wiki=Francesco Coco
+-|Frank Wiblishauser|DF|Germany|wiki=Frank Wiblishauser
+-|Jean-Hugues Ateba|DF|Cameroon|wiki=Jean-Hugues Ateba
+-|Nicki Bille Nielsen|FW|Denmark|wiki=Nicki Bille Nielsen
+-|Nicky Butt|MF|England|wiki=Nicky Butt
+-|Yohan Lachor|DF|France|wiki=Yohan Lachor
+[left]
+20|Hugo Viana|MF|Portugal|wiki=Hugo Viana|club=Valencia
+40|Ben Smith|GK|England|wiki=Ben Smith (goalkeeper)|club=Stockport County
+-|Laurent Robert|MF|France|wiki=Laurent Robert|club=Benfica

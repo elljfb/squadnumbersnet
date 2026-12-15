@@ -1,0 +1,204 @@
+{
+  "season": "1995-96",
+  "competition": "premier-league",
+  "team": "west-ham-united",
+  "source": "https://en.wikipedia.org/wiki/1995%E2%80%9396_West_Ham_United_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "w9dnn2",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "e3ew7d",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "bh3m3h",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vqwsc5",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qajhj6",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "n79hab",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "74fsyj",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "zx6znf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "fezgy8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "2zzfk2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2xmmd4",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "nq3z8z",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "kqk8bw",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "tavp4a",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "v7b8xh",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 16,
+      "player": "gsb7dw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "m7dyqs",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kvnh5s",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3n7s4j",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "b79mnc",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ap3csv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "6rymka",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "hjbkka",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "whtcpb",
+      "status": "squad",
+      "otherClub": "RC Strasbourg"
+    },
+    {
+      "number": 25,
+      "player": "xe3dsc",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "gav5bt",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "mgt7eg",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "a6v7f2",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "wwn558",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ctxk3y",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "mh2q82",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "n7ch8e",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "vdsbpc",
+      "status": "left",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    },
+    {
+      "number": 18,
+      "player": "gypdd6",
+      "status": "left"
+    },
+    {
+      "number": 21,
+      "player": "bzm38z",
+      "status": "left",
+      "otherClub": "Luton Town",
+      "otherTeam": "luton-town"
+    },
+    {
+      "number": 24,
+      "player": "3wkn5j",
+      "status": "left",
+      "otherClub": "Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": 27,
+      "player": "r8btcm",
+      "status": "left",
+      "otherClub": "Birmingham City",
+      "otherTeam": "birmingham-city"
+    }
+  ]
+}

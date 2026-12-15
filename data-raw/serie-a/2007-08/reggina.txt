@@ -1,0 +1,42 @@
+# source: https://it.wikipedia.org/wiki/Reggina_Calcio_2007-2008
+# verified: false
+# captain: Francesco Cozza
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+3|Andrea Costa|DF|Italy|wiki=Andrea Costa (footballer)
+4|Emmanuel Cascione|MF|Italy|wiki=Emmanuel Cascione
+5|Bruno Cirillo|DF|Italy|wiki=Bruno Cirillo
+6|Salvatore Aronica|DF|Italy|wiki=Salvatore Aronica
+7|Luca Vigiani|MF|Italy|wiki=Luca Vigiani
+8|Édgar Barreto|MF|Paraguay|wiki=Édgar Barreto
+9|Cristhian Stuani|FW|Uruguay|wiki=Cristhian Stuani
+10|Francesco Cozza|MF|Italy|wiki=Francesco Cozza (footballer)
+11|Joelson|FW|Brazil|wiki=Joelson (footballer, born 1983)
+14|Luca Tognozzi|MF|Italy|wiki=Luca Tognozzi
+16|Carlos Valdez|DF|Uruguay|wiki=Carlos Valdez (footballer, born 1983)
+17|Nicola Amoruso|FW|Italy|wiki=Nicola Amoruso
+18|Emil Hallfreðsson|MF|Iceland|wiki=Emil Hallfreðsson
+19|Stephen Makinwa|FW|Nigeria|wiki=Stephen Makinwa
+20|Pablo Álvarez|DF|Uruguay|wiki=Pablo Álvarez (Uruguayan footballer)
+21|Fabio Ceravolo|FW|Italy|wiki=Fabio Ceravolo
+22|Nenad Novaković|GK|Serbia|wiki=Nenad Novaković
+23|Francesco Modesto|DF|Italy|wiki=Francesco Modesto
+24|Mike Tullberg|FW|Denmark|wiki=Mike Tullberg
+25|José Montiel|MF|Paraguay|wiki=José Montiel (footballer)
+26|Tommaso Squillace|DF|Italy
+27|Antonio Lamenza|FW|Italy
+28|Vincenzo Camilleri|DF|Italy
+30|Andrea Campagnolo|GK|Italy|wiki=Andrea Campagnolo
+31|Vincenzo Barbera|DF|Italy
+32|Leonardo Pettinari|MF|Italy|wiki=Leonardo Pettinari (footballer)
+34|Simone Missiroli|MF|Italy|wiki=Simone Missiroli
+35|Nicolas Viola|MF|Italy|wiki=Nicolas Viola
+55|Maurizio Lanzaro|DF|Italy|wiki=Maurizio Lanzaro
+81|Franco Brienza|FW|Italy|wiki=Franco Brienza
+82|Giuseppe Saraò|GK|Italy
+[left]
+3|Nicolò Cherubin|DF|Italy|wiki=Nicolò Cherubin
+13|Kris Stadsgaard|DF|Denmark|wiki=Kris Stadsgaard
+15|Miguel Garcia|DF|Portugal|wiki=Miguel Garcia (Portuguese footballer)
+38|Lóránd Szatmári|MF|Hungary|wiki=Lóránd Szatmári

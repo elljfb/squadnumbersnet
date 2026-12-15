@@ -1,0 +1,210 @@
+{
+  "season": "1997-98",
+  "competition": "premier-league",
+  "team": "everton",
+  "source": "https://en.wikipedia.org/wiki/1997%E2%80%9398_Everton_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "dbnt33",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "xvm5zt",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "x5m8yd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "b79mnc",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "64mkr4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bf6taz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "q7kayb",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "wc3pq8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qvy3se",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6mb9gy",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "gsb7dw",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mfsfm7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ng5sf6",
+      "status": "squad",
+      "otherClub": "QPR"
+    },
+    {
+      "number": 12,
+      "player": "5ncd7q",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ap73bq",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "e3zx77",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "s8dt2d",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "edj37x",
+      "status": "squad",
+      "otherClub": "Bradford City",
+      "otherTeam": "bradford-city"
+    },
+    {
+      "number": 16,
+      "player": "hy8wzd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "vq8rsz",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5vsdgq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "jwmjdf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "9tws9m",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "s7vtpy",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "95b5c8",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "gk27qt",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "cwd6ez",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "zskb9y",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "y6fx4m",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "p3cmjy",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "a6v7f2",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "sfjaeb",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "qzzjsp",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "42cpap",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "rp35bj",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "kre9pk",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "jqppns",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "jgndwb",
+      "status": "left",
+      "otherClub": "Hereford United"
+    },
+    {
+      "number": 35,
+      "player": "sapfgs",
+      "status": "left",
+      "otherClub": "Blackpool",
+      "otherTeam": "blackpool"
+    }
+  ]
+}

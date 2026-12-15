@@ -1,0 +1,203 @@
+{
+  "season": "2014-15",
+  "competition": "bundesliga",
+  "team": "mainz",
+  "source": "https://en.wikipedia.org/wiki/2014%E2%80%9315_1._FSV_Mainz_05_season",
+  "verified": false,
+  "captain": "f2jsr7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "zhmqys",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "pnzyve",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "r83gtt",
+      "status": "squad",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": 4,
+      "player": "f2jsr7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fa2hjj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "qrea8j",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "r9z9n3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ak5s4v",
+      "status": "squad",
+      "otherClub": "Hertha BSC",
+      "otherTeam": "hertha-bsc"
+    },
+    {
+      "number": 10,
+      "player": "p679s3",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 11,
+      "player": "44es6s",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "g3atrv",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "f95dwb",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "32npcy",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mw9dff",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "q8pex8",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "keec35",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "z2zgza",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "jejbdb",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "44fezk",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "p27jkt",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qvr2qq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "8pzjse",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "8weghr",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "pgm4xd",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "jx86ja",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kc36h3",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "r7kbc3",
+      "status": "squad",
+      "otherClub": "Borussia Dortmund",
+      "otherTeam": "borussia-dortmund"
+    },
+    {
+      "number": 32,
+      "player": "4xmjze",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "gtsek7",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "r5c7qe",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "8sf86e",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "nfwxf7",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "y7pz46",
+      "status": "loaned-out",
+      "otherClub": "Anorthosis Famagusta"
+    },
+    {
+      "number": null,
+      "player": "n4ntw7",
+      "status": "loaned-out",
+      "otherClub": "SC Freiburg",
+      "otherTeam": "freiburg"
+    },
+    {
+      "number": null,
+      "player": "4pcv24",
+      "status": "loaned-out",
+      "otherClub": "Ajax"
+    },
+    {
+      "number": null,
+      "player": "h5x5fs",
+      "status": "loaned-out",
+      "otherClub": "Union Berlin",
+      "otherTeam": "union-berlin"
+    }
+  ]
+}

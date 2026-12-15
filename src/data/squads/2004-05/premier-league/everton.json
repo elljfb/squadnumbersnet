@@ -1,0 +1,151 @@
+{
+  "season": "2004-05",
+  "competition": "premier-league",
+  "team": "everton",
+  "source": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Everton_F.C._season",
+  "verified": false,
+  "captain": "r4eg2m",
+  "entries": [
+    {
+      "number": 1,
+      "player": "4j34bg",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jhxb3z",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "n35c9w",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tm8g43",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "r4eg2m",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tyn9eq",
+      "status": "squad",
+      "otherClub": "Real Sociedad",
+      "otherTeam": "real-sociedad"
+    },
+    {
+      "number": 7,
+      "player": "8qnss9",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ppb33m",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2ht9m9",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6mb9gy",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "c22fjc",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "j2xnm3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8pqpz3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "q6grsg",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "s2czhr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ephygk",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xtbm55",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "r3dhvp",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "57p83x",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ea4s54",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "tbwwvs",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "x6sn5r",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "fx3ma9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "43z3cd",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "kkw3je",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "3zswha",
+      "status": "left",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    },
+    {
+      "number": 27,
+      "player": "w4t73b",
+      "status": "left",
+      "otherClub": "Blackpool",
+      "otherTeam": "blackpool"
+    }
+  ]
+}

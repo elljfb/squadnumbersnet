@@ -1,0 +1,41 @@
+# source: https://it.wikipedia.org/wiki/Empoli_Football_Club_2003-2004
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Luca Bucci|GK|Italy|wiki=Luca Bucci
+2|Andrea Cupi|DF|Italy|wiki=Andrea Cupi
+3|Emílson Cribari|DF|Brazil|wiki=Emílson Cribari
+4|Paolo Zanetti|MF|Italy|wiki=Paolo Zanetti
+5|Francesco Pratali|DF|Italy|wiki=Francesco Pratali
+7|Manuel Belleri|DF|Italy|wiki=Manuel Belleri
+8|Ibrahim Abdul Razak|FW|Ghana|wiki=Ibrahim Abdul Razak
+9|Antonio Di Natale|FW|Italy|wiki=Antonio Di Natale
+10|Francesco Tavano|FW|Italy|wiki=Francesco Tavano
+11|Mirco Gasparetto|FW|Italy|wiki=Mirco Gasparetto
+12|Mario Cassano|GK|Italy|wiki=Mario Cassano
+13|Vincenzo Grella|MF|Australia|wiki=Vince Grella
+14|Frank Lagana|MF|Australia
+15|Riccardo Mengoni|GK|Italy
+16|Vincenzo Pellecchia|FW|Italy
+17|Pasquale Foggia|MF|Italy|wiki=Pasquale Foggia
+19|Andrea Coda|DF|Italy|wiki=Andrea Coda
+20|Flavio Giampieretti|MF|Italy
+21|Riccardo Bonetto|DF|Italy|wiki=Riccardo Bonetto
+22|Tommaso Rocchi|FW|Italy|wiki=Tommaso Rocchi
+23|Daniele Balli|GK|Italy|wiki=Daniele Balli
+24|Damiano Mitra|MF|Italy
+25|Stefano Lucchini|DF|Italy|wiki=Stefano Lucchini
+27|Fabrizio Ficini|MF|Italy|wiki=Fabrizio Ficini
+28|Maurizio Lanzaro|DF|Italy|wiki=Maurizio Lanzaro
+30|Vincenzo Melillo|GK|Italy
+31|Jorge Vargas|DF|Chile|wiki=Jorge Vargas (footballer, born 1976)
+35|Antonio Buscè|MF|Italy|wiki=Antonio Buscè
+36|Federico Vettori|DF|Italy
+77|Ighli Vannucchi|MF|Italy|wiki=Ighli Vannucchi
+81|Massimiliano Cappellini|FW|Italy|wiki=Massimiliano Cappellini
+[left]
+6|Alessandro Agostini|DF|Italy|wiki=Alessandro Agostini
+18|Francesco Lodi|MF|Italy|wiki=Francesco Lodi
+29|Marco Carparelli|FW|Italy|wiki=Marco Carparelli
+-|Roberto Mirri|DF|Italy|wiki=Roberto Mirri

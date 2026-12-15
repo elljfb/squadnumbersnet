@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Everton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Carlo Nash|GK|England|wiki=Carlo Nash
+2|Tony Hibbert|DF|England|wiki=Tony Hibbert
+3|Leighton Baines|DF|England|wiki=Leighton Baines
+4|Joseph Yobo|DF|Nigeria|wiki=Joseph Yobo
+5|Joleon Lescott|DF|England|wiki=Joleon Lescott
+6|Phil Jagielka|DF|England|wiki=Phil Jagielka
+7|Andy van der Meyde|MF|Netherlands|wiki=Andy van der Meyde
+8|Segundo Castillo|MF|Ecuador|wiki=Segundo Castillo (footballer, born 1982)
+9|Louis Saha|FW|France|wiki=Louis Saha
+10|Mikel Arteta|MF|Spain|wiki=Mikel Arteta
+11|Jô|FW|Brazil|wiki=Jô
+12|Iain Turner|GK|Scotland|wiki=Iain Turner
+14|James Vaughan|FW|England|wiki=James Vaughan (footballer, born 1988)
+15|Lars Jacobsen|DF|Denmark|wiki=Lars Jacobsen
+17|Tim Cahill|MF|Australia|wiki=Tim Cahill
+18|Phil Neville|DF|England|wiki=Phil Neville
+19|Nuno Valente|DF|Portugal|wiki=Nuno Valente
+20|Steven Pienaar|MF|South Africa|wiki=Steven Pienaar
+21|Leon Osman|MF|England|wiki=Leon Osman
+22|Yakubu|FW|Nigeria|wiki=Yakubu (footballer)
+24|Tim Howard|GK|United States|wiki=Tim Howard
+25|Marouane Fellaini|MF|Belgium|wiki=Marouane Fellaini
+26|Jack Rodwell|DF|England|wiki=Jack Rodwell
+27|Lukas Jutkiewicz|FW|Poland|wiki=Lukas Jutkiewicz
+28|Victor Anichebe|FW|Nigeria|wiki=Victor Anichebe
+30|John Ruddy|GK|England|wiki=John Ruddy
+32|Dan Gosling|MF|England|wiki=Dan Gosling
+34|John Irving|DF|England|wiki=John Irving (footballer, born 1989)
+35|Kieran Agard|FW|England|wiki=Kieran Agard
+36|John Paul Kissock|MF|England|wiki=John Paul Kissock
+37|Jose Baxter|FW|England|wiki=Jose Baxter
+38|James Wallace|MF|England|wiki=James Wallace (footballer, born 1991)

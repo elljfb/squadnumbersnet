@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Hellas_Verona_Football_Club_1996-1997
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Attilio Gregori|GK|Italy|wiki=Attilio Gregori
+2|Diego Caverzan|DF|Italy
+3|Paolo Vanoli|DF|Italy|wiki=Paolo Vanoli
+4|Salvatore Giunta|MF|Italy|wiki=Salvatore Giunta (footballer)
+5|Eugenio Corini|MF|Italy|wiki=Eugenio Corini
+6|Stefano Fattori|DF|Italy|wiki=Stefano Fattori
+7|Pierluigi Orlandini|MF|Italy|wiki=Pierluigi Orlandini
+8|Massimo Ficcadenti|MF|Italy|wiki=Massimo Ficcadenti
+9|Antonio De Vitis|FW|Italy|wiki=Antonio De Vitis
+10|Reinaldo|FW|Brazil|wiki=Reinaldo (footballer, born 1976)
+11|Fabrizio Cammarata|FW|Italy|wiki=Fabrizio Cammarata
+12|Matteo Guardalben|GK|Italy|wiki=Matteo Guardalben
+14|Stefano Menchini|FW|Italy
+15|Roberto Bacci|MF|Italy
+16|Marco Baroni|DF|Italy|wiki=Marco Baroni
+17|Alessandro Manetti|MF|Italy|wiki=Alessandro Manetti (footballer)
+19|Jonatan Binotto|MF|Italy|wiki=Jonatan Binotto
+20|Leonardo Colucci|MF|Italy|wiki=Leonardo Colucci
+21|Antonio Paganin|DF|Italy|wiki=Antonio Paganin
+22|Claudio Ferrarese|MF|Italy|wiki=Claudio Ferrarese
+24|Sebastiano Siviglia|DF|Italy|wiki=Sebastiano Siviglia
+25|Vincenzo Italiano|MF|Italy|wiki=Vincenzo Italiano
+26|Davide Zomer|GK|Italy
+27|Filippo Maniero|FW|Italy|wiki=Filippo Maniero
+28|Nicola Zanini|MF|Italy|wiki=Nicola Zanini
+29|Manuel Spinale|MF|Italy
+30|Raffaele Ametrano|MF|Italy|wiki=Raffaele Ametrano
+31|Marco Landucci|GK|Italy|wiki=Marco Landucci
+32|Elvis Brajković|DF|Croatia|wiki=Elvis Brajković
+-|Nicola Dalla Chiara|DF|Italy

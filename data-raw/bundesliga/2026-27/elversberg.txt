@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/SV_Elversberg
+# verified: false
+# captain: Lukas Pinckert
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Frank Lehmann|GK|Germany|wiki=Frank Lehmann
+2|Nicholas Mickelson|DF|Thailand|wiki=Nicholas Mickelson
+3|Florian Le Joncour|DF|France|wiki=Florian Le Joncour
+4|Luis Seifert|DF|Germany|wiki=Luis Seifert
+6|Amara Condé|MF|Guinea|wiki=Amara Condé
+7|Maurice Krattenmacher|MF|Germany|wiki=Maurice Krattenmacher
+8|Łukasz Poręba|MF|Poland|wiki=Łukasz Poręba
+9|Noel Futkeu|FW|Germany|wiki=Noel Futkeu|club=Eintracht Frankfurt
+10|Noah Darvich|MF|Germany|wiki=Noah Darvich|club=VfB Stuttgart
+12|Elias Etringer|GK|Germany|wiki=Elias Etringer
+15|Raif Adam|MF|Germany|wiki=Raif Adam
+16|Luca Pfeiffer|FW|Germany|wiki=Luca Pfeiffer
+17|Frederik Schmahl|MF|Germany|wiki=Frederik Schmahl
+19|Lukas Pinckert|DF|Germany|wiki=Lukas Pinckert
+20|Nicolas Kristof|GK|Austria|wiki=Nicolas Kristof
+21|Lasse Günther|DF|Germany|wiki=Lasse Günther
+24|Luca Schnellbacher|FW|Germany|wiki=Luca Schnellbacher
+25|Lukas Petkov|FW|Bulgaria|wiki=Lukas Petkov
+26|Luca Sirch|DF|Germany|wiki=Luca Sirch
+28|Tim Boss|GK|Germany|wiki=Tim Boss
+29|Tom Zimmerschied|MF|Germany|wiki=Tom Zimmerschied
+30|Jan Gyamerah|DF|Ghana|wiki=Jan Gyamerah
+31|Maximilian Rohr|DF|Germany|wiki=Maximilian Rohr
+39|Cole Campbell|MF|United States|wiki=Cole Campbell
+40|Francis Onyeka|MF|Germany|wiki=Francis Onyeka|club=Bayer Leverkusen
+42|David Mokwa|FW|France|wiki=David Mokwa
+43|Felix Keidel|DF|Germany|wiki=Felix Keidel
+[loaned-out]
+-|Jason Çeka|MF|Germany|wiki=Jason Ceka|club=Cambuur

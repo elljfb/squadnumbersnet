@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_AFC_Bournemouth_season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Artur Boruc|GK|Poland|wiki=Artur Boruc
+2|Simon Francis|DF|England|wiki=Simon Francis (footballer)
+3|Steve Cook|DF|England|wiki=Steve Cook (footballer)
+4|Dan Gosling|MF|England|wiki=Dan Gosling
+5|Tommy Elphick|DF|England|wiki=Tommy Elphick
+6|Andrew Surman|MF|England|wiki=Andrew Surman
+7|Marc Pugh|MF|England|wiki=Marc Pugh
+8|Harry Arter|MF|Republic of Ireland|wiki=Harry Arter
+9|Tokelo Rantie|FW|South Africa|wiki=Tokelo Rantie
+10|Max Gradel|MF|Ivory Coast|wiki=Max Gradel
+11|Charlie Daniels|DF|England|wiki=Charlie Daniels (footballer)
+12|Juan Iturbe|FW|Paraguay|wiki=Juan Iturbe
+13|Callum Wilson|FW|England|wiki=Callum Wilson (footballer, born 1992)
+14|Tyrone Mings|DF|England|wiki=Tyrone Mings
+15|Adam Smith|DF|England|wiki=Adam Smith (footballer, born 1991)
+16|Shaun MacDonald|MF|Wales|wiki=Shaun MacDonald (footballer, born 1988)
+17|Joshua King|FW|Norway|wiki=Joshua King (footballer, born 1992)
+18|Yann Kermorgant|FW|France|wiki=Yann Kermorgant
+19|Junior Stanislas|MF|England|wiki=Junior Stanislas
+20|Benik Afobe|FW|England|wiki=Benik Afobe
+21|Ryan Allsop|GK|England|wiki=Ryan Allsop
+23|Adam Federici|GK|Australia|wiki=Adam Federici
+24|Lee Tomlin|MF|England|wiki=Lee Tomlin
+25|Sylvain Distin|DF|France|wiki=Sylvain Distin
+27|Glenn Murray|FW|England|wiki=Glenn Murray
+28|Lewis Grabban|FW|England|wiki=Lewis Grabban
+30|Matt Ritchie|MF|Scotland|wiki=Matt Ritchie
+32|Eunan O'Kane|MF|Republic of Ireland|wiki=Eunan O'Kane
+36|Matt Butcher|DF|England
+38|Baily Cargill|DF|England|wiki=Baily Cargill
+47|Jordan Lee|DF|England

@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Valencia_CF_season
+# verified: false
+# captain: Enzo Pérez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Diego Alves|GK|Brazil|wiki=Diego Alves
+2|João Cancelo|DF|Portugal|wiki=João Cancelo
+3|Rúben Vezo|DF|Portugal|wiki=Rúben Vezo
+4|Aderlan Santos|DF|Brazil|wiki=Aderlan Santos
+5|Eliaquim Mangala|DF|France|wiki=Eliaquim Mangala|club=Manchester City
+5|Shkodran Mustafi|DF|Germany|wiki=Shkodran Mustafi
+6|Guilherme Siqueira|DF|Brazil|wiki=Guilherme Siqueira|club=Atlético Madrid
+7|Mario Suárez|MF|Spain|wiki=Mario Suárez (footballer)|club=Watford
+8|Enzo Pérez|MF|Argentina|wiki=Enzo Pérez
+9|Munir|FW|Spain|wiki=Munir El Haddadi|club=Barcelona
+9|Paco Alcácer|FW|Spain|wiki=Paco Alcácer
+10|Dani Parejo|MF|Spain|wiki=Dani Parejo
+11|Zakaria Bakkali|MF|Belgium|wiki=Zakaria Bakkali
+12|Simone Zaza|FW|Italy|wiki=Simone Zaza|club=Juventus
+13|Jaume Domènech|GK|Spain|wiki=Jaume Domènech
+14|José Luis Gayà|DF|Spain|wiki=José Luis Gayà
+15|Fabián Orellana|MF|Chile|wiki=Fabián Orellana|club=Celta Vigo
+16|Federico Cartabia|MF|Argentina|wiki=Federico Cartabia
+17|Nani|MF|Portugal|wiki=Nani (footballer)
+18|Carlos Soler|MF|Spain|wiki=Carlos Soler (footballer)
+18|Vinícius Araújo|FW|Brazil|wiki=Vinícius Araújo
+19|Rodrigo|FW|Spain|wiki=Rodrigo (footballer, born 1991)
+20|Álvaro Medrán|MF|Spain|wiki=Álvaro Medrán
+21|Martín Montoya|DF|Spain|wiki=Martín Montoya
+22|Santi Mina|FW|Spain|wiki=Santi Mina
+23|Aymen Abdennour|DF|Tunisia|wiki=Aymen Abdennour
+24|Ezequiel Garay|DF|Argentina|wiki=Ezequiel Garay
+25|Mathew Ryan|GK|Australia|wiki=Mathew Ryan
+26|Lato|DF|Spain|wiki=Antonio Latorre Grueso
+26|Lato|DF|Spain|wiki=Toni Lato
+27|Rafa Mir|FW|Spain|wiki=Rafa Mir
+33|Nacho Gil|MF|Spain|wiki=Nacho Gil
+34|Sito|MF|Spain|wiki=Sito (footballer, born 1996)
+40|Javier Jiménez|DF|Spain|wiki=Javier Jiménez García

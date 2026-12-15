@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Cagliari_Calcio_season
+# verified: false
+# captain: Daniele Conti
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marco Silvestri|GK|Italy|wiki=Marco Silvestri|club=Chievo
+3|Alessandro Bastrini|DF|Italy|wiki=Alessandro Bastrini
+4|Andrea Tabanelli|MF|Italy|wiki=Andrea Tabanelli (footballer)|club=Cesena
+4|Radja Nainggolan|MF|Belgium|wiki=Radja Nainggolan
+5|Daniele Conti|MF|Italy|wiki=Daniele Conti
+7|Andrea Cossu|MF|Italy|wiki=Andrea Cossu (footballer, born 1980)
+8|Danilo Avelar|DF|Brazil|wiki=Danilo Fernando Avelar
+9|Marco Sau|FW|Italy|wiki=Marco Sau
+10|Agim Ibraimi|MF|North Macedonia|wiki=Agim Ibraimi|club=Maribor
+13|Davide Astori|DF|Italy|wiki=Davide Astori
+14|Francesco Pisano|DF|Italy|wiki=Francesco Pisano
+15|Luca Rossettini|DF|Italy|wiki=Luca Rossettini
+16|Sebastian Eriksson|MF|Sweden|wiki=Sebastian Eriksson
+18|Nenê|FW|Brazil|wiki=Ânderson Miguel da Silva
+19|Marios Oikonomou|DF|Greece|wiki=Marios Oikonomou
+20|Albin Ekdal|MF|Sweden|wiki=Albin Ekdal
+21|Daniele Dessena|MF|Italy|wiki=Daniele Dessena
+22|Matías Cabrera|MF|Uruguay|wiki=Matías Cabrera
+23|Víctor Ibarbo|FW|Colombia|wiki=Víctor Ibarbo
+24|Gabriele Perico|DF|Italy|wiki=Gabriele Perico
+25|Vlada Avramov|GK|Serbia|wiki=Vlada Avramov
+26|Antonio Adán|GK|Spain|wiki=Antonio Adán
+27|Matías Vecino|MF|Uruguay|wiki=Matías Vecino|club=Fiorentina
+28|Werther Carboni|GK|Italy
+29|Nicola Murru|DF|Italy|wiki=Nicola Murru
+32|Adryan|MF|Brazil|wiki=Adryan
+34|Dario Del Fabro|DF|Italy|wiki=Dario Del Fabro
+36|Andrea Demontis|MF|Italy
+38|Simone Solinas|FW|Italy
+51|Mauricio Pinilla|FW|Chile|wiki=Mauricio Pinilla

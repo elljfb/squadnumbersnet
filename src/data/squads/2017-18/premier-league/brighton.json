@@ -1,0 +1,209 @@
+{
+  "season": "2017-18",
+  "competition": "premier-league",
+  "team": "brighton",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Brighton_%26_Hove_Albion_F.C._season",
+  "verified": false,
+  "captain": "jtkzv4",
+  "entries": [
+    {
+      "number": 1,
+      "player": "tertf8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jtkzv4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wd6m8k",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "r2khfg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "vr5czk",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "n5b2kh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sz6582",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ttvhhx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "fm25e4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "28tcdn",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "asae9k",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "zkgrnm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2kwd5s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "s4yhw6",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "yyvgrh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "5gkp6y",
+      "status": "squad",
+      "otherClub": "Leicester City",
+      "otherTeam": "leicester-city"
+    },
+    {
+      "number": 17,
+      "player": "kj5yea",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "p5whgy",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7z3jee",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "sa93gd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "znjafr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9jf862",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rfmgnc",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "g4rzgb",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "qx7se4",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "xgpeyv",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "pyrrjs",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "5gm723",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "k2d485",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "tdp46g",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "kcm22f",
+      "status": "squad"
+    },
+    {
+      "number": 66,
+      "player": "af5mmj",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "r82skb",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "qawqqc",
+      "status": "loaned-out",
+      "otherClub": "Wigan Athletic",
+      "otherTeam": "wigan-athletic"
+    },
+    {
+      "number": 34,
+      "player": "p56y68",
+      "status": "loaned-out",
+      "otherClub": "Bury"
+    },
+    {
+      "number": 36,
+      "player": "zrytw8",
+      "status": "loaned-out",
+      "otherClub": "Rotherham United"
+    },
+    {
+      "number": null,
+      "player": "xcppjk",
+      "status": "loaned-out",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    },
+    {
+      "number": null,
+      "player": "ywemwd",
+      "status": "loaned-out",
+      "otherClub": "Sparta Rotterdam"
+    }
+  ]
+}

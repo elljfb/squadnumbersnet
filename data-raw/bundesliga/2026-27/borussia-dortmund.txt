@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/Borussia_Dortmund
+# verified: false
+# captain: Emre Can
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Gregor Kobel|GK|Switzerland|wiki=Gregor Kobel
+3|Waldemar Anton|DF|Germany|wiki=Waldemar Anton
+4|Nico Schlotterbeck|DF|Germany|wiki=Nico Schlotterbeck
+5|Ramy Bensebaini|DF|Algeria|wiki=Ramy Bensebaini
+7|Jobe Bellingham|MF|England|wiki=Jobe Bellingham
+8|Felix Nmecha|MF|Germany|wiki=Felix Nmecha
+9|Serhou Guirassy|FW|Guinea|wiki=Serhou Guirassy
+14|Maximilian Beier|MF|Germany|wiki=Maximilian Beier
+17|Carney Chukwuemeka|MF|Austria|wiki=Carney Chukwuemeka
+18|Ethan Nwaneri|MF|England|wiki=Ethan Nwaneri|club=Arsenal
+19|Konstantinos Karetsas|MF|Greece|wiki=Konstantinos Karetsas
+20|Marcel Sabitzer|MF|Austria|wiki=Marcel Sabitzer
+21|Fábio Silva|FW|Portugal|wiki=Fábio Silva (footballer, born 2002)
+22|Joane Gadou|DF|France|wiki=Joane Gadou
+23|Emre Can|MF|Germany|wiki=Emre Can
+24|Daniel Svensson|DF|Sweden|wiki=Daniel Svensson (footballer, born 2002)
+25|Joey Veerman|MF|Netherlands|wiki=Joey Veerman
+26|Julian Ryerson|DF|Norway|wiki=Julian Ryerson
+28|Justin Lerma|MF|Ecuador|wiki=Justin Lerma
+30|Patrick Drewes|GK|Germany|wiki=Patrick Drewes
+33|Alexander Meyer|GK|Germany|wiki=Alexander Meyer (footballer, born 1991)
+36|Kauã Prates|DF|Brazil|wiki=Kauã Prates
+39|Filippo Mane|DF|Italy|wiki=Filippo Mane
+40|Samuele Inácio|FW|Italy|wiki=Samuele Inácio
+41|Mathis Albert|FW|United States|wiki=Mathis Albert
+42|Jan-Luca Riedl|DF|Germany|wiki=Jan-Luca Riedl
+44|Enzo dos Santos|MF|Luxembourg|wiki=Enzo dos Santos
+45|Giannis Konstantelias|MF|Greece|wiki=Giannis Konstantelias
+48|Mussa Kaba|MF|Germany|wiki=Mussa Kaba
+49|Luca Reggiani|DF|Italy|wiki=Luca Reggiani
+[loaned-out]
+2|Yan Couto|DF|Brazil|wiki=Yan Couto|club=Como
+32|Diant Ramaj|GK|Germany|wiki=Diant Ramaj|club=Copenhagen
+42|Almugera Kabar|DF|Germany|wiki=Almugera Kabar|club=NEC
+47|Elias Benkara|DF|Algeria|wiki=Elias Benkara|club=Greuther Fürth

@@ -1,0 +1,179 @@
+{
+  "season": "2004-05",
+  "competition": "serie-a",
+  "team": "livorno",
+  "source": "https://en.wikipedia.org/wiki/2004%E2%80%9305_AS_Livorno_Calcio_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "36wvg2",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pbfyex",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "hvnjr4",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "5snamg",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "k3bwp3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "mth8vd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "j5z78c",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "bpeaa2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3sh9zt",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6pxpsn",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "5njtyj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "aqfky7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "cxhcb4",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dssrpa",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "j4qs8m",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mg39zc",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8szfr4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "f8x44x",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nvkr7v",
+      "status": "squad",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": 28,
+      "player": "ktzdz5",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "var69k",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "s8yhz7",
+      "status": "squad",
+      "otherClub": "Baník Ostrava"
+    },
+    {
+      "number": 67,
+      "player": "y3v7ns",
+      "status": "squad"
+    },
+    {
+      "number": 69,
+      "player": "rs92te",
+      "status": "squad"
+    },
+    {
+      "number": 79,
+      "player": "d6ykrf",
+      "status": "squad"
+    },
+    {
+      "number": 84,
+      "player": "tpmnnr",
+      "status": "squad"
+    },
+    {
+      "number": 86,
+      "player": "m34p6x",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "c956pq",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "thjn9r",
+      "status": "squad"
+    },
+    {
+      "number": 98,
+      "player": "58r3w9",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "wha3v8",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "b6wh4d",
+      "status": "left"
+    },
+    {
+      "number": 21,
+      "player": "bd63w9",
+      "status": "left",
+      "otherClub": "Ascoli",
+      "otherTeam": "ascoli"
+    }
+  ]
+}

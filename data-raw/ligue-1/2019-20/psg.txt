@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Thiago Silva
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Keylor Navas|GK|Costa Rica|wiki=Keylor Navas
+2|Thiago Silva|DF|Brazil|wiki=Thiago Silva
+3|Presnel Kimpembe|DF|France|wiki=Presnel Kimpembe
+4|Thilo Kehrer|DF|Germany|wiki=Thilo Kehrer
+5|Marquinhos|DF|Brazil|wiki=Marquinhos
+6|Marco Verratti|MF|Italy|wiki=Marco Verratti
+7|Kylian Mbappé|FW|France|wiki=Kylian Mbappé
+8|Leandro Paredes|MF|Argentina|wiki=Leandro Paredes
+9|Edinson Cavani|FW|Uruguay|wiki=Edinson Cavani
+10|Neymar|FW|Brazil|wiki=Neymar
+11|Ángel Di María|MF|Argentina|wiki=Ángel Di María
+12|Thomas Meunier|DF|Belgium|wiki=Thomas Meunier
+14|Juan Bernat|DF|Spain|wiki=Juan Bernat
+16|Alphonse Areola|GK|France|wiki=Alphonse Areola
+16|Sergio Rico|GK|Spain|wiki=Sergio Rico|club=Sevilla
+17|Eric Maxim Choupo-Moting|FW|Cameroon|wiki=Eric Maxim Choupo-Moting
+18|Mauro Icardi|FW|Argentina|wiki=Mauro Icardi
+19|Pablo Sarabia|MF|Spain|wiki=Pablo Sarabia
+20|Layvin Kurzawa|DF|France|wiki=Layvin Kurzawa
+21|Ander Herrera|MF|Spain|wiki=Ander Herrera
+22|Abdou Diallo|DF|Senegal|wiki=Abdou Diallo
+23|Julian Draxler|MF|Germany|wiki=Julian Draxler
+25|Mitchel Bakker|DF|Netherlands|wiki=Mitchel Bakker
+27|Idrissa Gueye|MF|Senegal|wiki=Idrissa Gueye
+29|Jesé|FW|Spain|wiki=Jesé
+30|Marcin Bułka|GK|Poland|wiki=Marcin Bułka
+31|Colin Dagba|DF|France|wiki=Colin Dagba
+35|Tanguy Kouassi|DF|France|wiki=Tanguy Kouassi
+36|Loïc Mbe Soh|DF|France|wiki=Loïc Mbe Soh
+37|Arthur Zagre|DF|France|wiki=Arthur Zagre
+38|Adil Aouchiche|MF|France|wiki=Adil Aouchiche
+40|Garissone Innocent|GK|France|wiki=Garissone Innocent

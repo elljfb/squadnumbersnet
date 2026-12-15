@@ -1,0 +1,160 @@
+{
+  "season": "2025-26",
+  "competition": "ligue-1",
+  "team": "lorient",
+  "source": "https://fr.wikipedia.org/wiki/Saison_2025-2026_du_FC_Lorient",
+  "verified": false,
+  "captain": "2qmgw5",
+  "entries": [
+    {
+      "number": 1,
+      "player": "dbf8a3",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "xhj84w",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "rwxawp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zkd572",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2qmgw5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "7h4wzq",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8k4w8k",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "c2k6fa",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wnqnve",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "9rpks6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "a6wyb7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "73tgms",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "tce8y9",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2k6a7z",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "epv2vj",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4sd58z",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "fgaq37",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "xkb9bt",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "yynccr",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "dh4rqk",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "j5av89",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "czhhzp",
+      "status": "squad"
+    },
+    {
+      "number": 62,
+      "player": "zxhev3",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "swvags",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "ct5pzf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rb7fgy",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "vkhyy7",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "spdjxc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "8hckcf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "xtrnfa",
+      "status": "squad"
+    }
+  ]
+}

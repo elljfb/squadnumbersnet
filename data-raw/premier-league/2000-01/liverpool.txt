@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Sander Westerveld|GK|Netherlands|wiki=Sander Westerveld
+2|Stéphane Henchoz|DF|Switzerland|wiki=Stéphane Henchoz
+3|Christian Ziege|DF|Germany|wiki=Christian Ziege
+4|Rigobert Song|DF|Cameroon|wiki=Rigobert Song
+5|Steve Staunton|DF|Republic of Ireland|wiki=Steve Staunton
+6|Markus Babbel|DF|Germany|wiki=Markus Babbel
+7|Vladimír Šmicer|MF|Czech Republic|wiki=Vladimír Šmicer
+8|Emile Heskey|FW|England|wiki=Emile Heskey
+9|Robbie Fowler|FW|England|wiki=Robbie Fowler
+10|Michael Owen|FW|England|wiki=Michael Owen
+12|Sami Hyypiä|DF|Finland|wiki=Sami Hyypiä
+13|Danny Murphy|MF|England|wiki=Danny Murphy (footballer, born 1977)
+14|Vegard Heggem|DF|Norway|wiki=Vegard Heggem
+15|Patrik Berger|MF|Czech Republic|wiki=Patrik Berger
+16|Dietmar Hamann|MF|Germany|wiki=Dietmar Hamann
+17|Steven Gerrard|MF|England|wiki=Steven Gerrard
+18|Erik Meijer|FW|Netherlands|wiki=Erik Meijer (footballer)
+19|Pegguy Arphexad|GK|France|wiki=Pegguy Arphexad
+20|Nick Barmby|MF|England|wiki=Nick Barmby
+21|Gary McAllister|MF|Scotland|wiki=Gary McAllister
+23|Jamie Carragher|DF|England|wiki=Jamie Carragher
+24|Bernard Diomède|MF|France|wiki=Bernard Diomède
+25|Igor Bišćan|MF|Croatia|wiki=Igor Bišćan
+26|Richie Partridge|MF|Republic of Ireland|wiki=Richie Partridge
+27|Grégory Vignal|DF|France|wiki=Grégory Vignal
+29|Stephen Wright|DF|England|wiki=Stephen Wright (English footballer)
+30|Djimi Traoré|DF|France|wiki=Djimi Traoré
+37|Jari Litmanen|MF|Finland|wiki=Jari Litmanen

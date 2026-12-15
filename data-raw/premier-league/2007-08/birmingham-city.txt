@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Birmingham_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Maik Taylor|GK|Northern Ireland|wiki=Maik Taylor
+2|Stephen Kelly|DF|Republic of Ireland|wiki=Stephen Kelly (Irish footballer)
+3|Mat Sadler|DF|England|wiki=Mat Sadler
+4|Martin Taylor|DF|England|wiki=Martin Taylor (footballer, born 1979)
+5|Rafael Schmitz|DF|Brazil|wiki=Rafael Schmitz
+6|Liam Ridgewell|DF|England|wiki=Liam Ridgewell
+7|Sebastian Larsson|MF|Sweden|wiki=Sebastian Larsson
+8|Garry O'Connor|FW|Scotland|wiki=Garry O'Connor
+9|Mikael Forssell|FW|Finland|wiki=Mikael Forssell
+10|Cameron Jerome|FW|England|wiki=Cameron Jerome
+11|Gary McSheffrey|MF|England|wiki=Gary McSheffrey
+12|Mehdi Nafti|MF|Tunisia|wiki=Mehdi Nafti
+13|Colin Doyle|GK|Republic of Ireland|wiki=Colin Doyle (footballer)
+14|David Murphy|DF|England|wiki=David Murphy (footballer, born 1984)
+15|Franck Queudrue|DF|France|wiki=Franck Queudrue
+16|James McFadden|FW|Scotland|wiki=James McFadden
+16|Johan Djourou|DF|Switzerland|wiki=Johan Djourou
+17|Neil Danns|MF|England|wiki=Neil Danns
+18|Richard Kingson|GK|Ghana|wiki=Richard Kingson
+19|Mauro Zárate|FW|Argentina|wiki=Mauro Zárate
+19|Rowan Vine|FW|England|wiki=Rowan Vine
+20|Daniël de Ridder|MF|Netherlands|wiki=Daniël de Ridder
+21|Stuart Parnaby|DF|England|wiki=Stuart Parnaby
+22|Damien Johnson|MF|Northern Ireland|wiki=Damien Johnson
+23|Olivier Kapo|FW|France|wiki=Olivier Kapo
+24|Radhi Jaïdi|DF|Tunisia|wiki=Radhi Jaïdi
+25|Sone Aluko|MF|England|wiki=Sone Aluko
+26|Fabrice Muamba|MF|England|wiki=Fabrice Muamba
+28|Wilson Palacios|MF|Honduras|wiki=Wilson Palacios
+29|Borja Oubiña|MF|Spain|wiki=Borja Oubiña
+30|Krystian Pearce|DF|England|wiki=Krystian Pearce
+31|Jordon Mutch|MF|England|wiki=Jordon Mutch
+-|David Howland|MF|Northern Ireland|wiki=David Howland

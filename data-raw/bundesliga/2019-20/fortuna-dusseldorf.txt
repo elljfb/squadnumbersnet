@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Fortuna_D%C3%BCsseldorf_season
+# verified: false
+# captain: Oliver Fink
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Michael Rensing|GK|Germany|wiki=Michael Rensing
+3|André Hoffmann|DF|Germany|wiki=André Hoffmann (footballer)
+4|Kasim Nuhu|DF|Ghana|wiki=Kasim Nuhu|club=1899 Hoffenheim
+5|Kaan Ayhan|DF|Turkey|wiki=Kaan Ayhan
+6|Alfredo Morales|MF|United States|wiki=Alfredo Morales
+7|Oliver Fink|MF|Germany|wiki=Oliver Fink
+8|Aymen Barkok|MF|Germany|wiki=Aymen Barkok|club=Eintracht Frankfurt
+9|Dawid Kownacki|FW|Poland|wiki=Dawid Kownacki
+10|Valon Berisha|MF|Kosovo|wiki=Valon Berisha|club=Lazio
+11|Kenan Karaman|MF|Turkey|wiki=Kenan Karaman
+12|Jannick Theißen|GK|Germany
+13|Adam Bodzek|DF|Poland|wiki=Adam Bodzek
+14|Kelvin Ofori|MF|Ghana
+15|Erik Thommy|MF|Germany|wiki=Erik Thommy|club=VfB Stuttgart
+18|Thomas Pledl|MF|Germany|wiki=Thomas Pledl
+19|Davor Lovren|MF|Croatia|wiki=Davor Lovren
+19|Mathias Jørgensen|DF|Denmark|wiki=Mathias Jørgensen|club=Fenerbahçe
+20|Steven Skrzybski|FW|Germany|wiki=Steven Skrzybski|club=Schalke 04
+22|Kevin Stöger|MF|Austria|wiki=Kevin Stöger
+23|Niko Gießelmann|DF|Germany|wiki=Niko Gießelmann
+24|Zack Steffen|GK|United States|wiki=Zack Steffen|club=Manchester City
+25|Matthias Zimmermann|DF|Germany|wiki=Matthias Zimmermann (footballer, born 1992)
+26|Diego Contento|DF|Germany|wiki=Diego Contento
+27|Opoku Ampomah|FW|Ghana|wiki=Opoku Ampomah
+28|Rouwen Hennings|FW|Germany|wiki=Rouwen Hennings
+29|Markus Suttner|DF|Austria|wiki=Markus Suttner
+30|Raphael Wolf|GK|Germany|wiki=Raphael Wolf
+31|Marcel Sobottka|MF|Germany|wiki=Marcel Sobottka
+32|Robin Bormuth|DF|Germany|wiki=Robin Bormuth
+33|Florian Kastenmeier|GK|Germany|wiki=Florian Kastenmeier
+34|Lewis Baker|MF|England|wiki=Lewis Baker (footballer)
+37|Bernard Tekpetey|FW|Ghana|wiki=Bernard Tekpetey|club=Schalke 04
+38|Tim Wiesner|GK|Germany|wiki=Tim Wiesner
+39|Jean Zimmer|DF|Germany|wiki=Jean Zimmer
+40|Johannes Bühler|DF|Germany|wiki=Johannes Bühler
+-|Georgios Siadas|DF|Germany
+[loaned-out]
+-|Emmanuel Iyoha|FW|Germany|wiki=Emmanuel Iyoha|club=Holstein Kiel
+-|Gökhan Gül|DF|Germany|wiki=Gökhan Gül|club=Wehen Wiesbaden

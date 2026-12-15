@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_AC_Ajaccio_season
+# verified: false
+# captain: Mathieu Coutadeur
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Benjamin Leroy|GK|France|wiki=Benjamin Leroy
+2|Mickaël Alphonse|DF|Guadeloupe|wiki=Mickaël Alphonse
+3|Ismaël Diallo|DF|Ivory Coast|wiki=Ismaël Diallo
+4|Mickaël Barreto|MF|France|wiki=Mickaël Barreto
+5|Riad Nouri|MF|France|wiki=Riad Nouri
+6|Mathieu Coutadeur|MF|France|wiki=Mathieu Coutadeur
+7|Mounaïm El Idrissy|FW|France|wiki=Mounaïm El Idrissy
+8|Vincent Marchetti|MF|France|wiki=Vincent Marchetti
+9|Yoann Touzghar|FW|Tunisia|wiki=Yoann Touzghar
+10|Youcef Belaïli|FW|Algeria|wiki=Youcef Belaïli
+14|Cyrille Bayala|FW|Burkina Faso|wiki=Cyrille Bayala
+15|Clément Vidal|DF|France|wiki=Clément Vidal
+16|François-Joseph Sollacaro|GK|France|wiki=François-Joseph Sollacaro
+17|Romain Hamouma|FW|France|wiki=Romain Hamouma
+18|Kouamé Botué|FW|Burkina Faso|wiki=Kouamé Botué
+19|Alassane N'Diaye|MF|France|wiki=Alassane N'Diaye (footballer, born 1991)
+20|Mohamed Youssouf|MF|Comoros|wiki=Mohamed Youssouf
+21|Cédric Avinel|DF|Guadeloupe|wiki=Cédric Avinel
+22|Yanis Cimignani|MF|France|wiki=Yanis Cimignani
+23|Thomas Mangani|MF|France|wiki=Thomas Mangani
+24|Ruan Levine|FW|Brazil|wiki=Ruan Levine
+25|Oumar Gonzalez|DF|Cameroon|wiki=Oumar Gonzalez
+27|Kevin Spadanuda|MF|Switzerland|wiki=Kevin Spadanuda
+28|Moussa Djitté|FW|Senegal|wiki=Moussa Djitté|club=Austin FC
+29|Florian Chabrolle|FW|France|wiki=Florian Chabrolle
+30|Ghjuvanni Quilichini|GK|France|wiki=Ghjuvanni Quilichini
+34|Moussa Soumano|FW|France|wiki=Moussa Soumano
+44|Chaker Alhadhur|DF|Comoros|wiki=Chaker Alhadhur
+77|Fernand Mayembo|DF|Congo|wiki=Fernand Mayembo
+99|Youssouf Koné|DF|Mali|wiki=Youssouf Koné (footballer, born 1995)|club=Lyon
+[loaned-out]
+-|Sidney Obissa|DF|Gabon|wiki=Sidney Obissa|club=Villefranche

@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Ledley King
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Stephen Carr|DF|Republic of Ireland|wiki=Stephen Carr
+3|Mauricio Taricco|DF|Argentina|wiki=Mauricio Taricco
+5|Goran Bunjevčević|DF|Serbia and Montenegro|wiki=Goran Bunjevčević
+6|Michael Brown|MF|England|wiki=Michael Brown (footballer, born 1977)
+7|Darren Anderton|MF|England|wiki=Darren Anderton
+8|Hélder Postiga|FW|Portugal|wiki=Hélder Postiga
+9|Frédéric Kanouté|FW|Mali|wiki=Frédéric Kanouté
+10|Robbie Keane|FW|Republic of Ireland|wiki=Robbie Keane
+11|Stéphane Dalmat|MF|France|wiki=Stéphane Dalmat
+12|Gary Doherty|DF|Republic of Ireland|wiki=Gary Doherty
+13|Kasey Keller|GK|United States|wiki=Kasey Keller
+14|Gus Poyet|MF|Uruguay|wiki=Gus Poyet
+14|Gustavo Poyet|MF|Uruguay|wiki=Gustavo Poyet
+15|Jamie Redknapp|MF|England|wiki=Jamie Redknapp
+16|Paul Konchesky|DF|England|wiki=Paul Konchesky
+18|Jermain Defoe|FW|England|wiki=Jermain Defoe
+20|Jonathan Blondel|MF|Belgium|wiki=Jonathan Blondel
+21|Mbulelo Mabizela|DF|South Africa|wiki=Mbulelo Mabizela
+22|Lee Barnard|FW|England|wiki=Lee Barnard
+23|Christian Ziege|MF|Germany|wiki=Christian Ziege
+24|Rob Burch|GK|England|wiki=Rob Burch (footballer)
+25|Bobby Zamora|FW|England|wiki=Bobby Zamora
+26|Ledley King|DF|England|wiki=Ledley King
+27|Rohan Ricketts|MF|England|wiki=Rohan Ricketts
+28|Mark Yeates|MF|Republic of Ireland|wiki=Mark Yeates
+29|Simon Davies|MF|Wales|wiki=Simon Davies (footballer born 1979)
+29|Simon Davies|MF|Wales|wiki=Simon Davies (footballer, born 1979)
+30|Anthony Gardner|DF|England|wiki=Anthony Gardner (footballer)
+31|Dean Marney|MF|England|wiki=Dean Marney (footballer)
+32|Johnnie Jackson|MF|England|wiki=Johnnie Jackson
+33|Lars Hirschfeld|GK|Canada|wiki=Lars Hirschfeld
+34|Stephen Kelly|DF|Republic of Ireland|wiki=Stephen Kelly (Irish footballer)
+35|Jamie Slabber|FW|England|wiki=Jamie Slabber
+36|Dean Richards|DF|England|wiki=Dean Richards (footballer)

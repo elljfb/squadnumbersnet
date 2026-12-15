@@ -1,0 +1,59 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Delfino_Pescara_1936_season
+# verified: false
+# captain: Emmanuel Cascione
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Damiano Zanon|DF|Italy|wiki=Damiano Zanon
+3|Alessandro Crescenzi|DF|Italy|wiki=Alessandro Crescenzi|club=Roma
+3|Per Krøldrup|DF|Denmark|wiki=Per Krøldrup
+4|Emmanuel Cascione|MF|Italy|wiki=Emmanuel Cascione
+5|Marco Capuano|DF|Italy|wiki=Marco Capuano
+6|Luciano Zauri|DF|Italy|wiki=Luciano Zauri
+6|Simone Romagnoli|DF|Italy|wiki=Simone Romagnoli
+7|Danilo Soddimo|FW|Italy|wiki=Danilo Soddimo
+7|Giuseppe Sculli|FW|Italy|wiki=Giuseppe Sculli
+8|Birkir Bjarnason|MF|Iceland|wiki=Birkir Bjarnason|club=Standard Liège
+9|Elvis Abbruscato|FW|Italy|wiki=Elvis Abbruscato
+10|Mervan Çelik|FW|Sweden|wiki=Mervan Çelik
+11|Francesco Modesto|MF|Italy|wiki=Francesco Modesto|club=Parma
+14|Antonio Balzano|DF|Italy|wiki=Antonio Balzano
+15|Antonio Bocchetti|DF|Italy|wiki=Antonio Bocchetti (footballer born 1980)
+15|Antonio Bocchetti|DF|Italy|wiki=Antonio Bocchetti (footballer, born 1980)
+16|Gastón Brugman|MF|Uruguay|wiki=Gastón Brugman|club=Empoli
+17|Vladimír Weiss|MF|Slovakia|wiki=Vladimír Weiss (footballer, born 1989)
+18|Giuseppe Colucci|MF|Italy|wiki=Giuseppe Colucci (footballer)
+18|Giuseppe Rizzo|MF|Italy|wiki=Giuseppe Rizzo
+19|Lucas Chiaretti|FW|Brazil|wiki=Lucas Chiaretti Cossenzo
+20|Matti Lund Nielsen|MF|Denmark|wiki=Matti Lund Nielsen
+21|Eugênio Rômulo Togni|MF|Brazil|wiki=Eugênio Rômulo Togni
+22|Ante Vukušić|FW|Croatia|wiki=Ante Vukušić
+23|Marko Jemuović|FW|Serbia|wiki=Marko Jemuović|club=CSKA Moscow
+23|Uroš Ćosić|DF|Serbia|wiki=Uroš Ćosić
+24|Luca Lulli|MF|Italy|wiki=Luca Lulli
+25|David Mbodj Mbaye|DF|Senegal|wiki=David Mbodj Mbaye
+26|Manuele Blasi|MF|Italy|wiki=Manuele Blasi
+32|Ivan Pelizzoli|GK|Italy|wiki=Ivan Pelizzoli
+32|Salvatore Falso|GK|Italy|wiki=Salvatore Falso
+33|Ferdinando Sforzini|FW|Italy|wiki=Ferdinando Sforzini
+55|Luca Berardocco|MF|Italy|wiki=Luca Berardocco
+60|Milton Caraglio|FW|Argentina|wiki=Milton Caraglio
+70|Gaetano D'Agostino|MF|Italy|wiki=Gaetano D'Agostino
+77|Mattia Perin|GK|Italy|wiki=Mattia Perin|club=Genoa
+80|Jonathas|FW|Brazil|wiki=Jonathas de Jesus
+88|Christian Terlizzi|DF|Italy|wiki=Christian Terlizzi
+93|Juan Quintero|MF|Colombia|wiki=Juan Fernando Quintero|club=Atlético Nacional
+94|Marco Perrotta|DF|Italy|wiki=Marco Perrotta
+95|Luca Savelloni|GK|Italy
+99|Gianluca Caprari|FW|Italy|wiki=Gianluca Caprari
+-|Nicolás Bianchi Arce|DF|Argentina|wiki=Nicolás Bianchi Arce
+[loaned-out]
+-|Antonino Ragusa|FW|Italy|wiki=Antonino Ragusa|club=Ternana
+-|Daniele Sciarra|FW|Italy|wiki=Daniele Sciarra|club=Campobasso
+-|Emanuele Saladino|DF|Italy|club=Aprilia
+-|Eugenio Calvarese|DF|Italy|wiki=Eugenio Calvarese|club=Paganese
+-|Francesco Cattenari|GK|Italy|wiki=Francesco Cattenari|club=Campobasso
+-|Loris Bacchetti|DF|Italy|wiki=Loris Bacchetti|club=Lanciano
+-|Massimiliano Barbone|DF|Italy|wiki=Massimiliano Barbone|club=Chieti
+-|Riccardo Brosco|DF|Italy|wiki=Riccardo Brosco|club=Ternana
+-|Riccardo Maniero|FW|Italy|wiki=Riccardo Maniero|club=Ternana
+-|Riccardo Ragni|GK|Italy|wiki=Riccardo Ragni|club=Nocerina

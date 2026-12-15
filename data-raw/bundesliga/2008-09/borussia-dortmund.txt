@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Borussia_Dortmund_season
+# verified: false
+# captain: Sebastian Kehl
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Roman Weidenfeller|GK|Germany|wiki=Roman Weidenfeller
+3|Lee Young-pyo|DF|South Korea|wiki=Lee Young-pyo
+4|Neven Subotić|DF|Serbia|wiki=Neven Subotić
+5|Sebastian Kehl|MF|Germany|wiki=Sebastian Kehl
+6|Florian Kringe|MF|Germany|wiki=Florian Kringe
+7|Tinga|MF|Brazil|wiki=Tinga (footballer, born 1978)
+9|Nelson Valdez|FW|Paraguay|wiki=Nelson Valdez
+10|Mohamed Zidan|FW|Egypt|wiki=Mohamed Zidan
+13|Alexander Frei|FW|Switzerland|wiki=Alexander Frei
+15|Mats Hummels|DF|Germany|wiki=Mats Hummels|club=Bayern Munich
+16|Jakub Błaszczykowski|MF|Poland|wiki=Jakub Błaszczykowski
+17|Dedê|DF|Brazil|wiki=Dedé (footballer, born 1978)
+20|Marc Ziegler|GK|Germany|wiki=Marc Ziegler
+22|Kevin-Prince Boateng|MF|Germany|wiki=Kevin-Prince Boateng|club=Tottenham Hotspur
+23|Nuri Şahin|MF|Turkey|wiki=Nuri Şahin
+24|Daniel Gordon|DF|Germany|wiki=Daniel Gordon (footballer)
+25|Patrick Owomoyela|DF|Germany|wiki=Patrick Owomoyela
+27|Felipe Santana|DF|Brazil|wiki=Felipe Santana
+29|Marcel Schmelzer|DF|Germany|wiki=Marcel Schmelzer
+30|Tamás Hajnal|MF|Hungary|wiki=Tamás Hajnal
+32|Uwe Hünemeier|DF|Germany|wiki=Uwe Hünemeier
+34|Bajram Sadrijaj|FW|Germany|wiki=Bajram Sadrijaj
+36|Yasin Öztekin|MF|Germany|wiki=Yasin Öztekin
+39|Christopher Kullmann|FW|Germany|wiki=Christopher Kullmann
+42|Damir Vrančić|MF|Bosnia and Herzegovina|wiki=Damir Vrančić
+[left]
+8|Giovanni Federico|MF|Germany|wiki=Giovanni Federico|club=Karlsruhe
+10|Mladen Petrić|FW|Croatia|wiki=Mladen Petrić|club=Hamburg
+11|Delron Buckley|MF|South Africa|wiki=Delron Buckley|club=Mainz
+14|Antonio Rukavina|DF|Serbia|wiki=Antonio Rukavina|club=1860 Munich
+19|Diego Klimowicz|FW|Argentina|wiki=Diego Klimowicz|club=VfL Bochum
+21|Robert Kovač|DF|Croatia|wiki=Robert Kovač|club=Dinamo Zagreb
+22|Marc-André Kruska|MF|Germany|wiki=Marc-André Kruska|club=Club Brugge
+31|Lukas Kruse|GK|Germany|wiki=Lukas Kruse|club=Augsburg

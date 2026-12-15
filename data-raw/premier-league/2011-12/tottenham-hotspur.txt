@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Ledley King
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Heurelho Gomes|GK|Brazil|wiki=Heurelho Gomes
+3|Gareth Bale|MF|Wales|wiki=Gareth Bale
+4|Younès Kaboul|DF|France|wiki=Younès Kaboul
+6|Tom Huddlestone|MF|England|wiki=Tom Huddlestone
+7|Aaron Lennon|MF|England|wiki=Aaron Lennon
+8|Scott Parker|MF|England|wiki=Scott Parker
+10|Emmanuel Adebayor|FW|Togo|wiki=Emmanuel Adebayor|club=Manchester City
+11|Rafael van der Vaart|MF|Netherlands|wiki=Rafael van der Vaart
+13|William Gallas|DF|France|wiki=William Gallas
+14|Luka Modrić|MF|Croatia|wiki=Luka Modrić
+15|Louis Saha|FW|France|wiki=Louis Saha
+17|Giovani dos Santos|FW|Mexico|wiki=Giovani dos Santos
+18|Jermain Defoe|FW|England|wiki=Jermain Defoe
+20|Michael Dawson|DF|England|wiki=Michael Dawson (footballer)
+21|Niko Kranjčar|MF|Croatia|wiki=Niko Kranjčar
+23|Carlo Cudicini|GK|Italy|wiki=Carlo Cudicini
+24|Brad Friedel|GK|United States|wiki=Brad Friedel
+25|Danny Rose|MF|England|wiki=Danny Rose (footballer, born 1990)
+26|Ledley King|DF|England|wiki=Ledley King
+28|Kyle Walker|DF|England|wiki=Kyle Walker
+29|Jake Livermore|MF|England|wiki=Jake Livermore
+30|Sandro|MF|Brazil|wiki=Sandro (footballer, born 1989)
+32|Benoît Assou-Ekotto|DF|Cameroon|wiki=Benoît Assou-Ekotto
+33|Ryan Nelsen|DF|New Zealand|wiki=Ryan Nelsen
+36|Bongani Khumalo|DF|South Africa|wiki=Bongani Khumalo
+38|David Bentley|MF|England|wiki=David Bentley

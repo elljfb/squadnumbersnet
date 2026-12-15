@@ -1,0 +1,227 @@
+{
+  "season": "2007-08",
+  "competition": "premier-league",
+  "team": "reading",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Reading_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "te83ct",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nx8ye7",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kyngzp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "hwfr4k",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2dtk3b",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "z4vppz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "9b2gwd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "v5y5cz",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ze2zd7",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "273drg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jwmjdf",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "x2mhzz",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "e778fj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2748gt",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "vpeb74",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wf4ynj",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "d9dexx",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "rfmgnc",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8x2jf6",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "pfj6be",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "edpngk",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "hea56m",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "y53dmk",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "745ehx",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "vk7b58",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "tcy48c",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "2dsaja",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "4yws3b",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "h8ywd6",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "m83jqx",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "hy9vhb",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2f949z",
+      "status": "loaned-out",
+      "otherClub": "Wolverhampton Wanderers",
+      "otherTeam": "wolverhampton-wanderers"
+    },
+    {
+      "number": 25,
+      "player": "v2ctr8",
+      "status": "loaned-out",
+      "otherClub": "Brentford",
+      "otherTeam": "brentford"
+    },
+    {
+      "number": 26,
+      "player": "5h6pge",
+      "status": "loaned-out",
+      "otherClub": "Rushden & Diamonds"
+    },
+    {
+      "number": 27,
+      "player": "vskpm8",
+      "status": "loaned-out",
+      "otherClub": "Walsall"
+    },
+    {
+      "number": 37,
+      "player": "e3kc5f",
+      "status": "loaned-out",
+      "otherClub": "Southend United"
+    },
+    {
+      "number": 39,
+      "player": "b5s5h2",
+      "status": "loaned-out",
+      "otherClub": "Yeovil Town"
+    },
+    {
+      "number": 40,
+      "player": "tca43n",
+      "status": "loaned-out",
+      "otherClub": "Millwall"
+    },
+    {
+      "number": 41,
+      "player": "fvdc4f",
+      "status": "loaned-out",
+      "otherClub": "Brentford",
+      "otherTeam": "brentford"
+    },
+    {
+      "number": 44,
+      "player": "ebs8zk",
+      "status": "loaned-out",
+      "otherClub": "Aldershot Town"
+    },
+    {
+      "number": 47,
+      "player": "er9gwa",
+      "status": "left",
+      "otherClub": "Debrecen"
+    }
+  ]
+}

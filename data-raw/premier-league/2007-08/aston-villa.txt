@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Aston_Villa_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+3|Wilfred Bouma|DF|Netherlands|wiki=Wilfred Bouma
+4|Olof Mellberg|DF|Sweden|wiki=Olof Mellberg
+5|Martin Laursen|DF|Denmark|wiki=Martin Laursen
+6|Gareth Barry|MF|England|wiki=Gareth Barry
+7|Ashley Young|MF|England|wiki=Ashley Young
+8|Luke Moore|FW|England|wiki=Luke Moore
+9|Marlon Harewood|FW|England|wiki=Marlon Harewood
+10|John Carew|FW|Norway|wiki=John Carew
+11|Gabriel Agbonlahor|FW|England|wiki=Gabriel Agbonlahor
+13|Stuart Taylor|GK|England|wiki=Stuart Taylor (footballer, born 1980)
+15|Curtis Davies|DF|England|wiki=Curtis Davies|club=West Bromwich Albion
+16|Zat Knight|DF|England|wiki=Zat Knight
+17|Moustapha Salifou|MF|Togo|wiki=Moustapha Salifou
+18|Wayne Routledge|MF|England|wiki=Wayne Routledge
+19|Stilian Petrov|MF|Bulgaria|wiki=Stilian Petrov
+19|Stilyan Petrov|MF|Bulgaria|wiki=Stilyan Petrov
+20|Nigel Reo-Coker|MF|England|wiki=Nigel Reo-Coker
+21|Gary Cahill|DF|England|wiki=Gary Cahill
+22|Scott Carson|GK|England|wiki=Scott Carson|club=Liverpool
+23|Patrik Berger|MF|Czech Republic|wiki=Patrik Berger
+26|Craig Gardner|MF|England|wiki=Craig Gardner
+27|Isaiah Osbourne|MF|England|wiki=Isaiah Osbourne
+28|Shaun Maloney|MF|Scotland|wiki=Shaun Maloney
+-|Adam McGurk|FW|Northern Ireland|wiki=Adam McGurk
+-|András Stieber|MF|Hungary|wiki=András Stieber
+-|Arsène Menessou|DF|Ivory Coast|wiki=Arsène Menessou
+-|Ben Love|DF|England|wiki=Ben Love (footballer)
+-|Charlie Ward|MF|England|wiki=Charlie Ward (footballer)
+-|Deale Chamberlain|GK|England|wiki=Deale Chamberlain
+-|Ethan Moore|FW|England
+-|Gary Gardner|MF|England|wiki=Gary Gardner
+-|Jack Dyer|MF|England|wiki=Jack Dyer (footballer, born 1991)
+-|James Clifton|DF|England|wiki=James Clifton
+-|Jordan Collins|DF|England|wiki=Jordan Collins
+-|Lee Boyle|GK|Republic of Ireland
+-|Mark Power|DF|Republic of Ireland|wiki=Mark Power (footballer)
+-|Richard Blythe|MF|England|wiki=Richard Blythe
+-|Scott Bridges|DF|England|wiki=Scott Bridges
+-|Steve Mandanda|GK|France|wiki=Steve Mandanda
+-|Tomos Roberts|DF|Wales

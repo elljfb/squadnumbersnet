@@ -1,0 +1,213 @@
+{
+  "season": "2025-26",
+  "competition": "la-liga",
+  "team": "betis",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Real_Betis_season",
+  "verified": false,
+  "captain": "x4hsnt",
+  "entries": [
+    {
+      "number": 1,
+      "player": "dvnyar",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "x4hsnt",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pzhbhp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4mrz38",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "26qq63",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mrgngv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "tc7yps",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "k73d7y",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2ysk6v",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fqkvye",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "n4ady9",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "5pzxgw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "d35k4k",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "be7gvv",
+      "status": "squad",
+      "otherClub": "Fenerbahçe"
+    },
+    {
+      "number": 15,
+      "player": "s2pg8f",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "yg3md3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pxfg9h",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "vp7x6z",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "t35bnf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "n9v9da",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ahc7fq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "3na7tg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3bmdnd",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "46fk52",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ddpmka",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "kwpjqz",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "j8m727",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "gpbt96",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "5gfqjb",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "6ct5cn",
+      "status": "squad"
+    },
+    {
+      "number": 52,
+      "player": "tzr4hn",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "g7c2sq",
+      "status": "loaned-out",
+      "otherClub": "Granada",
+      "otherTeam": "granada"
+    },
+    {
+      "number": null,
+      "player": "923vhg",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": null,
+      "player": "phg37c",
+      "status": "loaned-out",
+      "otherClub": "Levante",
+      "otherTeam": "levante"
+    },
+    {
+      "number": null,
+      "player": "t2xmzx",
+      "status": "loaned-out",
+      "otherClub": "Ourense"
+    },
+    {
+      "number": null,
+      "player": "b4k4aj",
+      "status": "loaned-out",
+      "otherClub": "Arouca"
+    },
+    {
+      "number": null,
+      "player": "nbgm4j",
+      "status": "loaned-out",
+      "otherClub": "Rayo Vallecano",
+      "otherTeam": "rayo-vallecano"
+    },
+    {
+      "number": null,
+      "player": "pqzkv5",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    }
+  ]
+}

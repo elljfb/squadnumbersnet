@@ -1,0 +1,33 @@
+# source: https://it.wikipedia.org/wiki/Montpellier_H%C3%A9rault_Sport_Club_2013-2014
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Laurent Pionnier|GK|France|wiki=Laurent Pionnier
+2|Garry Bocaly|DF|France|wiki=Garry Bocaly
+3|Daniel Congré|DF|France|wiki=Daniel Congré
+4|Hilton|DF|Brazil|wiki=Vitorino Hilton
+5|Siaka Tiéné|DF|Ivory Coast|wiki=Siaka Tiéné
+6|Joris Marveaux|MF|France|wiki=Joris Marveaux
+7|Anthony Mounier|FW|France|wiki=Anthony Mounier
+8|Jonas Martin|MF|France|wiki=Jonas Martin
+9|M'Baye Niang|FW|France|wiki=M'Baye Niang
+10|Rémy Cabella|MF|France|wiki=Rémy Cabella
+12|Vincent Di Stefano|DF|France
+14|Bryan Dabo|MF|France|wiki=Bryan Dabo
+15|Jonathan Tinhan|MF|France|wiki=Jonathan Tinhan
+16|Geoffrey Jourdren|GK|France|wiki=Geoffrey Jourdren
+17|Teddy Mézague|DF|France|wiki=Teddy Mézague
+18|Karim Aït-Fana|FW|Morocco|wiki=Karim Aït-Fana
+19|Souleymane Camara|FW|Senegal|wiki=Souleymane Camara
+20|Morgan Sanson|MF|France|wiki=Morgan Sanson
+21|Abdelhamid El Kaoutari|DF|Morocco|wiki=Abdelhamid El Kaoutari
+22|Benjamin Stambouli|DF|France|wiki=Benjamin Stambouli
+23|Jamel Saihi|MF|Tunisia|wiki=Jamel Saihi
+24|Jean Deza|FW|Peru|wiki=Jean Deza
+25|Mathieu Deplagne|DF|France|wiki=Mathieu Deplagne
+26|Yassine Jebbour|DF|Morocco|wiki=Yassine Jebbour
+27|Jeffrey Assoumin|MF|France
+28|Djamel Bakar|FW|France|wiki=Djamel Bakar
+29|Víctor Montaño|FW|Colombia|wiki=Víctor Montaño
+30|Jonathan Ligali|GK|France|wiki=Jonathan Ligali

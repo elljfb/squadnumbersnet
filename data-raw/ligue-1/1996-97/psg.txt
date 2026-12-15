@@ -1,0 +1,27 @@
+# source: https://it.wikipedia.org/wiki/Paris_Saint-Germain_Football_Club_1996-1997
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Bernard Lama|GK|France|wiki=Bernard Lama
+2|Daniel Kennedy|DF|Guinea-Bissau
+3|Didier Domi|DF|France|wiki=Didier Domi
+4|Bruno N'Gotty|DF|France|wiki=Bruno Ngotty
+5|Alain Roche|DF|France|wiki=Alain Roche (footballer)
+6|Paul Le Guen|DF|France|wiki=Paul Le Guen
+7|Leonardo|MF|Brazil|wiki=Leonardo Araújo
+8|Vincent Guérin|MF|France|wiki=Vincent Guérin
+9|Julio César Dely Valdés|FW|Panama|wiki=Julio Dely Valdés
+10|Raí|FW|Brazil|wiki=Raí
+11|Patrice Loko|FW|France|wiki=Patrice Loko
+12|Bernard Allou|MF|Ivory Coast|wiki=Bernard Allou
+13|Laurent Fournier|MF|France|wiki=Laurent Fournier
+14|Patrick M'boma|FW|Cameroon|wiki=Patrick Mboma
+15|Benoît Cauet|MF|France|wiki=Benoît Cauet
+16|Vincent Fernandez|GK|France|wiki=Vincent Fernandez
+17|Jimmy Algerino|DF|France|wiki=Jimmy Algerino
+18|Roméo Calenda|DF|France|wiki=Roméo Calenda
+19|Jérôme Leroy|MF|France|wiki=Jérôme Leroy (footballer)
+20|Cyrille Pouget|FW|France|wiki=Cyrille Pouget
+25|Bruno Miriel|GK|France
+30|Franck Mantaux|GK|France

@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Everton_F.C._season
+# verified: false
+# captain: Dave Watson
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Neville Southall|GK|Wales|wiki=Neville Southall
+2|Earl Barrett|DF|England|wiki=Earl Barrett
+3|Andy Hinchcliffe|DF|England|wiki=Andy Hinchcliffe
+4|David Unsworth|DF|England|wiki=David Unsworth
+5|Dave Watson|DF|England|wiki=Dave Watson
+6|Terry Phelan|DF|Republic of Ireland|wiki=Terry Phelan
+7|Graham Stuart|MF|England|wiki=Graham Stuart (footballer)
+8|Paul Rideout|FW|England|wiki=Paul Rideout
+9|Duncan Ferguson|FW|Scotland|wiki=Duncan Ferguson
+10|Gary Speed|MF|Wales|wiki=Gary Speed
+11|Anders Limpar|MF|Sweden|wiki=Anders Limpar
+12|Nick Barmby|MF|England|wiki=Nick Barmby
+13|Paul Gerrard|GK|England|wiki=Paul Gerrard
+14|John Ebbrell|MF|England|wiki=John Ebbrell
+15|Claus Thomsen|DF|Denmark|wiki=Claus Thomsen
+17|Adam Eaton|DF|England|wiki=Adam Eaton (footballer)
+17|Andrei Kanchelskis|MF|Russia|wiki=Andrei Kanchelskis
+18|Joe Parkinson|MF|England|wiki=Joe Parkinson
+19|Marc Hottiger|DF|Switzerland|wiki=Marc Hottiger
+20|Tony Grant|MF|England|wiki=Tony Grant (English footballer)
+21|Craig Short|DF|England|wiki=Craig Short
+22|Gavin McCann|MF|England|wiki=Gavin McCann
+23|Michael Branch|FW|England|wiki=Michael Branch (footballer)
+24|Jon O'Connor|DF|England|wiki=Jon O'Connor
+25|Michael Ball|DF|England|wiki=Michael Ball (footballer)
+26|Graham Allen|DF|England|wiki=Graham Allen (footballer)
+27|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne
+28|Danny Cadamarteri|FW|England|wiki=Danny Cadamarteri
+30|Richard Townsend|MF|England
+32|Robert Tynan|MF|England
+34|Edward Hussin|DF|England
+35|John Hills|DF|England|wiki=John Hills (footballer)
+[left]
+15|Matt Jackson|DF|England|wiki=Matt Jackson (footballer)|club=Norwich City
+16|Vinny Samways|MF|England|wiki=Vinny Samways|club=UD Las Palmas
+22|Peter Holcroft|MF|England|club=Swindon Town
+25|Neil Moore|DF|England|wiki=Neil Moore (footballer)|club=Norwich City
+27|Mark Grugel|MF|England
+28|Chris Price|MF|England|wiki=Chris Price (footballer)
+33|James Speare|GK|England|club=Darlington

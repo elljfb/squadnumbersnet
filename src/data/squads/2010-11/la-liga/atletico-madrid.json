@@ -1,0 +1,157 @@
+{
+  "season": "2010-11",
+  "competition": "la-liga",
+  "team": "atletico-madrid",
+  "source": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Atl%C3%A9tico_Madrid_season",
+  "verified": false,
+  "captain": "8r2fhw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "kj83h8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "pe94dy",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8r2fhw",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8gkkba",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2rb74g",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 6,
+      "player": "h8rdzj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qjgn8s",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gjavr8",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "dfet8r",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "yvsmky",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "g47d56",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ttgcjb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "kj6289",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2ybtch",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "x2b5vv",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "e27tpx",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "82md6s",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "34w74e",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "y8bjvh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5cd4hr",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5ggkc4",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "e9t2kq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "q6pbaz",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9es5js",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "m24qwh",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "qmtb2a",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "4e67aq",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "dr25hd",
+      "status": "squad"
+    },
+    {
+      "number": 51,
+      "player": "546bhd",
+      "status": "squad"
+    }
+  ]
+}

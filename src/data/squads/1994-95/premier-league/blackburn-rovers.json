@@ -1,0 +1,164 @@
+{
+  "season": "1994-95",
+  "competition": "premier-league",
+  "team": "blackburn-rovers",
+  "source": "https://en.wikipedia.org/wiki/1994%E2%80%9395_Blackburn_Rovers_F.C._season",
+  "verified": false,
+  "captain": "qtsfqp",
+  "entries": [
+    {
+      "number": 1,
+      "player": "bc5z6j",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "xdrwbq",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "gw9862",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qtsfqp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "sqvqvm",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ky2wkf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fdc7dy",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jp6hsd",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "kdy6d6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "b2erf8",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "p823pz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "pz5rej",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "8msm5k",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "d29g4a",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "3n52gk",
+      "status": "squad",
+      "otherClub": "Bordeaux",
+      "otherTeam": "bordeaux"
+    },
+    {
+      "number": 16,
+      "player": "dwdrak",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "3n7s4j",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "z4598v",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "4vvecj",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "d9p48s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "agkqtd",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "8dr4ds",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "swfs3x",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "3p6jvf",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "fg7gfd",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "m9bwjx",
+      "status": "left",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 15,
+      "player": "sjextd",
+      "status": "left",
+      "otherClub": "Stockport County"
+    },
+    {
+      "number": 18,
+      "player": "azzqjg",
+      "status": "left",
+      "otherClub": "Blackpool",
+      "otherTeam": "blackpool"
+    },
+    {
+      "number": 19,
+      "player": "tj75g7",
+      "status": "left",
+      "otherClub": "Swindon Town",
+      "otherTeam": "swindon-town"
+    }
+  ]
+}

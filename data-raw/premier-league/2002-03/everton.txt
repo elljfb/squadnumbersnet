@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Everton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Richard Wright|GK|England|wiki=Richard Wright (footballer)
+2|Steve Watson|DF|England|wiki=Steve Watson
+3|Alessandro Pistone|DF|Italy|wiki=Alessandro Pistone
+4|Alan Stubbs|DF|England|wiki=Alan Stubbs
+5|David Weir|DF|Scotland|wiki=David Weir (Scottish footballer)
+6|David Unsworth|DF|England|wiki=David Unsworth
+7|Niclas Alexandersson|MF|Sweden|wiki=Niclas Alexandersson
+8|Tomasz Radzinski|FW|Canada|wiki=Tomasz Radzinski
+9|Kevin Campbell|FW|England|wiki=Kevin Campbell (footballer)
+10|Duncan Ferguson|FW|Scotland|wiki=Duncan Ferguson
+11|Mark Pembridge|MF|Wales|wiki=Mark Pembridge
+12|Li Tie|MF|China|wiki=Li Tie
+13|Steve Simonsen|GK|England|wiki=Steve Simonsen
+15|Gary Naysmith|DF|Scotland|wiki=Gary Naysmith
+16|Thomas Gravesen|MF|Denmark|wiki=Thomas Gravesen
+17|Scot Gemmill|MF|Scotland|wiki=Scot Gemmill
+18|Wayne Rooney|FW|England|wiki=Wayne Rooney
+19|Brian McBride|FW|United States|wiki=Brian McBride
+20|Joseph Yobo|DF|Nigeria|wiki=Joseph Yobo
+21|Li Weifeng|DF|China|wiki=Li Weifeng
+22|Tobias Linderoth|MF|Sweden|wiki=Tobias Linderoth
+23|Juliano Rodrigo|MF|Brazil|wiki=Rodrigo Juliano Lopes de Almeida|club=Botafogo
+23|Rodrigo Beckham|MF|Brazil|wiki=Rodrigo Beckham
+25|Espen Baardsen|GK|Norway|wiki=Espen Baardsen
+26|Lee Carsley|MF|Republic of Ireland|wiki=Lee Carsley
+27|Peter Clarke|DF|England|wiki=Peter Clarke (footballer)
+28|Tony Hibbert|DF|England|wiki=Tony Hibbert
+29|Kevin McLeod|MF|England|wiki=Kevin McLeod (footballer, born 1980)
+30|Nick Chadwick|FW|England|wiki=Nick Chadwick
+31|Leon Osman|MF|England|wiki=Leon Osman
+35|Paul Gerrard|GK|England|wiki=Paul Gerrard
+[left]
+14|Idan Tal|MF|Israel|wiki=Idan Tal|club=Rayo Vallecano
+19|Joe-Max Moore|FW|United States|wiki=Joe-Max Moore
+24|Ibrahim Said|DF|Egypt|wiki=Ibrahim Said (footballer, born 1979)|club=Al-Ahly
+32|Keith Southern|MF|England|wiki=Keith Southern|club=Blackpool
+-|Alex Nyarko|MF|Ghana|wiki=Alex Nyarko|club=Paris Saint-Germain

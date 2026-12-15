@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Everton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jordan Pickford|GK|England|wiki=Jordan Pickford
+2|Nathan Patterson|DF|Scotland|wiki=Nathan Patterson (footballer)
+4|Mason Holgate|DF|Jamaica|wiki=Mason Holgate
+5|Michael Keane|DF|England|wiki=Michael Keane (footballer, born 1993)
+6|James Tarkowski|DF|England|wiki=James Tarkowski
+7|Dwight McNeil|FW|England|wiki=Dwight McNeil
+8|Orel Mangala|MF|Belgium|wiki=Orel Mangala
+9|Dominic Calvert-Lewin|FW|England|wiki=Dominic Calvert-Lewin
+10|Iliman Ndiaye|MF|Senegal|wiki=Iliman Ndiaye
+11|Jack Harrison|FW|England|wiki=Jack Harrison (footballer, born 1996)
+12|João Virgínia|GK|Portugal|wiki=João Virgínia
+14|Beto|FW|Guinea-Bissau|wiki=Beto (footballer, born 1998)
+15|Jake O'Brien|DF|Republic of Ireland|wiki=Jake O'Brien (footballer)
+16|Abdoulaye Doucouré|MF|Mali|wiki=Abdoulaye Doucouré
+17|Youssef Chermiti|FW|Portugal|wiki=Youssef Chermiti
+18|Ashley Young|DF|England|wiki=Ashley Young
+19|Vitaliy Mykolenko|DF|Ukraine|wiki=Vitaliy Mykolenko
+22|Armando Broja|FW|Albania|wiki=Armando Broja
+23|Séamus Coleman|DF|Republic of Ireland|wiki=Séamus Coleman
+24|Carlos Alcaraz|MF|Argentina|wiki=Carlos Alcaraz (footballer)
+27|Idrissa Gueye|MF|Senegal|wiki=Idrissa Gueye
+29|Jesper Lindstrøm|FW|Denmark|wiki=Jesper Lindstrøm
+32|Jarrad Branthwaite|DF|England|wiki=Jarrad Branthwaite
+37|James Garner|MF|England|wiki=James Garner (footballer, born 2001)
+42|Tim Iroegbunam|MF|England|wiki=Tim Iroegbunam
+45|Harrison Armstrong|MF|England|wiki=Harrison Armstrong (footballer)
+75|Roman Dixon|DF|England|wiki=Roman Dixon

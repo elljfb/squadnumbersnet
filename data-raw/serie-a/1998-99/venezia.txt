@@ -1,0 +1,46 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Venezia_1998-1999
+# verified: false
+# captain: Gianluca Luppi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Massimo Taibi|GK|Italy|wiki=Massimo Taibi
+2|Daniele Carnasciali|DF|Italy|wiki=Daniele Carnasciali
+3|Fabiano Ballarin|DF|Italy
+4|Giuseppe Iachini|MF|Italy|wiki=Giuseppe Iachini
+5|Gianluca Luppi|DF|Italy|wiki=Gianluca Luppi
+6|Simone Pavan|DF|Italy|wiki=Simone Pavan
+7|Alessandro Dal Canto|DF|Italy|wiki=Alessandro Dal Canto
+8|Sergio Volpi|MF|Italy|wiki=Sergio Volpi
+9|Stefan Schwoch|FW|Italy|wiki=Stefan Schwoch
+10|Ivone De Franceschi|MF|Italy|wiki=Ivone De Franceschi
+11|Álvaro Recoba|FW|Uruguay|wiki=Álvaro Recoba
+11|Stefano Gioacchini|FW|Italy|wiki=Stefano Gioacchini
+12|Alessio Bandieri|GK|Italy|wiki=Alessio Bandieri
+13|Andrea De Cecco|MF|Italy
+13|Luigi Giandomenico|MF|Italy
+14|Nicola Marangon|DF|Italy
+15|Kenneth Zeigbo|FW|Nigeria|wiki=Kenneth Zeigbo
+16|Marco Fabris|DF|Italy
+17|Salvatore Miceli|MF|Italy|wiki=Salvatore Miceli (footballer)
+18|Fábio Bilica|DF|Brazil|wiki=Fábio Bilica
+19|Alessandro Pistone|DF|Italy|wiki=Alessandro Pistone
+20|Filippo Maniero|FW|Italy|wiki=Filippo Maniero
+21|Nicola Riato|GK|Italy
+23|Emanuele Brioschi|DF|Italy|wiki=Emanuele Brioschi
+24|Fabian Natale Valtolina|MF|Italy|wiki=Fabian Valtolina
+25|Maurizio Coletto|DF|Italy
+26|Francesco Pedone|MF|Italy|wiki=Francesco Pedone
+29|Tuta|FW|Brazil|wiki=Tuta (footballer, born 1974)
+30|Gerhard Poschner|MF|Germany|wiki=Gerhard Poschner
+31|Augustine Ahinful|FW|Ghana|wiki=Augustine Ahinful
+-|Alberto Faloppa|DF|Italy
+-|Andrea Soncin|FW|Italy|wiki=Andrea Soncin
+-|Francesco Benussi|GK|Italy|wiki=Francesco Benussi
+-|Jerry Basso|MF|Italy
+-|Michele Cossato|FW|Italy|wiki=Michele Cossato
+[left]
+19|Mauro Zironelli|MF|Italy|wiki=Mauro Zironelli
+22|Tácio|MF|Brazil|wiki=Tácio
+27|Pierpaolo Bresciani|FW|Italy
+28|Enrico Buonocore|MF|Italy

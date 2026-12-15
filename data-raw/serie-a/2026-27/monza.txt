@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/AC_Monza
+# verified: false
+# captain: Matteo Pessina
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Noel Törnqvist|GK|Sweden|wiki=Noel Törnqvist|club=Como
+2|Saba Goglichidze|DF|Georgia|wiki=Saba Goglichidze|club=Udinese
+3|Lorenzo Lucchesi|DF|Italy|wiki=Lorenzo Lucchesi
+4|Jan Ziółkowski|DF|Poland|wiki=Jan Ziółkowski|club=Roma
+5|Yvan Maye|DF|France|wiki=Yvan Maye|club=Inter Milan
+6|Valentin Antov|DF|Bulgaria|wiki=Valentin Antov
+7|Ricardo Mangas|DF|Portugal|wiki=Ricardo Mangas|club=Sporting CP
+8|Manga Foe Ondoa|MF|France|wiki=Manga Foe Ondoa
+9|Gustavo Varela|FW|Portugal|wiki=Gustavo Varela (footballer, born 2005)
+10|Patrick Cutrone|FW|Italy|wiki=Patrick Cutrone
+11|Omari Forson|MF|England|wiki=Omari Forson
+14|Ebenezer Akinsanmiro|MF|Nigeria|wiki=Ebenezer Akinsanmiro|club=Inter Milan
+16|Cyril Ngonge|FW|Belgium|wiki=Cyril Ngonge|club=Napoli
+17|Keita Baldé|FW|Senegal|wiki=Keita Baldé
+19|Samuele Birindelli|DF|Italy|wiki=Samuele Birindelli
+20|Demba Thiam|GK|Senegal|wiki=Demba Thiam (footballer, born 1998)
+21|Leonardo Colombo|MF|Italy|wiki=Leonardo Colombo
+22|Exequiel Zeballos|FW|Argentina|wiki=Exequiel Zeballos
+24|Adam Bakoune|DF|Morocco|wiki=Adam Bakoune
+26|Patrick Ciurria|FW|Italy|wiki=Patrick Ciurria
+27|Idrissa Touré|MF|Germany|wiki=Idrissa Touré
+28|Andrea Colpani|FW|Italy|wiki=Andrea Colpani
+32|Matteo Pessina|MF|Italy|wiki=Matteo Pessina
+43|Aljaž Strajnar|GK|Slovenia|wiki=Aljaž Strajnar
+44|Andrea Carboni|DF|Italy|wiki=Andrea Carboni
+46|Jay Robinson|MF|England|wiki=Jay Robinson (footballer)|club=Southampton
+47|Dany Mota|FW|Portugal|wiki=Dany Mota
+60|Eddy Kouadio|DF|Italy|wiki=Eddy Kouadio|club=Fiorentina
+70|Kevin Martins|FW|Italy|wiki=Kevin Martins
+80|Mathis Mout|MF|Italy|wiki=Mathis Mout
+90|Michael Folorunsho|MF|Italy|wiki=Michael Folorunsho|club=Napoli
+[loaned-out]
+-|Alessandro Berretta|MF|Italy|wiki=Alessandro Berretta|club=Pergolettese
+-|Andrea Vailati|GK|Italy|wiki=Andrea Vailati|club=Audace Cerignola
+-|Filippo Delli Carri|DF|Italy|wiki=Filippo Delli Carri|club=Sampdoria
+-|Nicolas Galazzi|MF|Italy|wiki=Nicolas Galazzi|club=Padova
+-|Samuele Capolupo|DF|Italy|wiki=Samuele Capolupo|club=Spezia
+-|Semuel Pizzignacco|GK|Italy|wiki=Semuel Pizzignacco|club=Carrarese
+-|Solomon Loubao|FW|France|wiki=Solomon Loubao|club=Catanzaro

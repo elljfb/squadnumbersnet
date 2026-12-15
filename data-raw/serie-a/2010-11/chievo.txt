@@ -1,0 +1,45 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_ChievoVerona_2010-2011
+# verified: false
+# captain: Davide Mandelli
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Marco Silvestri|GK|Italy|wiki=Marco Silvestri
+2|Santiago Morero|DF|Argentina|wiki=Santiago Morero
+3|Marco Andreolli|DF|Italy|wiki=Marco Andreolli
+4|Andrea Mantovani|DF|Italy|wiki=Andrea Mantovani
+5|Davide Mandelli|DF|Italy|wiki=Davide Mandelli
+6|Gelson Fernandes|MF|Switzerland|wiki=Gelson Fernandes
+7|Michele Marcolini|MF|Italy|wiki=Michele Marcolini
+8|Miloš Dimitrijević|MF|Serbia|wiki=Miloš Dimitrijević
+9|Amadou Samb|FW|Senegal
+10|Luciano|MF|Brazil|wiki=Luciano (footballer, born 1975)
+11|Pablo Granoche|FW|Uruguay|wiki=Pablo Granoche
+12|Boštjan Cesar|DF|Slovenia|wiki=Boštjan Cesar
+13|Bojan Jokić|DF|Slovenia|wiki=Bojan Jokić
+14|Roberto Guana|MF|Italy|wiki=Roberto Guana
+16|Luca Rigoni|MF|Italy|wiki=Luca Rigoni
+18|Lorenzo Squizzi|GK|Italy|wiki=Lorenzo Squizzi
+20|Gennaro Sardo|DF|Italy|wiki=Gennaro Sardo
+21|Nicolas Frey|DF|France|wiki=Nicolas Frey
+23|Kévin Constant|MF|Guinea|wiki=Kévin Constant
+26|Mariano Bogliacino|MF|Uruguay|wiki=Mariano Bogliacino
+28|Stefano Sorrentino|GK|Italy|wiki=Stefano Sorrentino
+31|Sergio Pellissier|FW|Italy|wiki=Sergio Pellissier
+40|César Pinares|MF|Chile|wiki=César Pinares
+77|Cyril Théréau|FW|France|wiki=Cyril Théréau
+80|Davide Moscardelli|FW|Italy|wiki=Davide Moscardelli
+84|Nico Pulzetti|MF|Italy|wiki=Nico Pulzetti
+90|Fernando Uribe|FW|Colombia|wiki=Fernando Uribe
+91|Nestor Djengoue|DF|Cameroon
+99|Radoslav Kirilov|FW|Bulgaria|wiki=Radoslav Kirilov
+[left]
+8|Mirco Gasparetto|FW|Italy|wiki=Mirco Gasparetto
+9|Simone Bentivoglio|MF|Italy|wiki=Simone Bentivoglio
+19|Francesco Dettori|MF|Italy|wiki=Francesco Dettori
+39|Domenico Girardi|FW|Italy
+49|Gadji Tallo|FW|Ivory Coast|wiki=Junior Tallo
+83|Marcos Ariel De Paula|FW|Brazil|wiki=Marcos de Paula
+86|Ledian Memushaj|MF|Albania|wiki=Ledian Memushaj
+89|Rincón|DF|Brazil|wiki=Rincón (footballer, born 1987)
+90|Diego Farias|FW|Brazil|wiki=Diego Farias

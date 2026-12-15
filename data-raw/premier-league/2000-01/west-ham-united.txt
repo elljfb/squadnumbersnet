@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_West_Ham_United_F.C._season
+# verified: false
+# captain: Steve Lomas
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shaka Hislop|GK|Trinidad and Tobago|wiki=Shaka Hislop
+2|Gary Charles|DF|England|wiki=Gary Charles
+3|Stuart Pearce|DF|England|wiki=Stuart Pearce
+4|Steve Potts|DF|England|wiki=Steve Potts (footballer)
+5|Igor Štimac|DF|Croatia|wiki=Igor Štimac
+6|Hayden Foxe|DF|Australia|wiki=Hayden Foxe
+7|Christian Dailly|DF|Scotland|wiki=Christian Dailly
+8|Trevor Sinclair|MF|England|wiki=Trevor Sinclair
+9|Davor Šuker|FW|Croatia|wiki=Davor Šuker
+10|Paolo Di Canio|FW|Italy|wiki=Paolo Di Canio
+11|Steve Lomas|MF|Northern Ireland|wiki=Steve Lomas
+12|Paul Kitson|FW|England|wiki=Paul Kitson
+14|Frédéric Kanouté|FW|France|wiki=Frédéric Kanouté
+15|Rigobert Song|DF|Cameroon|wiki=Rigobert Song
+16|John Moncur|MF|England|wiki=John Moncur
+17|Nigel Winterburn|DF|England|wiki=Nigel Winterburn
+18|Frank Lampard|MF|England|wiki=Frank Lampard
+19|Ian Pearce|DF|England|wiki=Ian Pearce (footballer)
+20|Scott Minto|DF|England|wiki=Scott Minto
+21|Michael Carrick|MF|England|wiki=Michael Carrick
+22|Craig Forrest|GK|Canada|wiki=Craig Forrest
+24|Christian Bassila|MF|France|wiki=Christian Bassila|club=Rennes
+25|Kaba Diawara|FW|Guinea|wiki=Kaba Diawara|club=Paris Saint-Germain
+26|Joe Cole|MF|England|wiki=Joe Cole
+29|Titi Camara|FW|Guinea|wiki=Titi Camara
+30|Sébastien Schemmel|DF|France|wiki=Sébastien Schemmel|club=Metz
+32|Stephen Bywater|GK|England|wiki=Stephen Bywater
+35|Jermain Defoe|FW|England|wiki=Jermain Defoe
+36|Ragnvald Soma|DF|Norway|wiki=Ragnvald Soma
+37|Svetoslav Todorov|FW|Bulgaria|wiki=Svetoslav Todorov
+45|Grant McCann|MF|Northern Ireland|wiki=Grant McCann
+[left]
+7|Marc Keller|MF|France|wiki=Marc Keller|club=Blackburn Rovers
+15|Rio Ferdinand|DF|England|wiki=Rio Ferdinand|club=Leeds United
+28|Darren Peacock|DF|England|wiki=Darren Peacock|club=Blackburn Rovers
+28|Hannu Tihinen|DF|Finland|wiki=Hannu Tihinen|club=Viking
+30|Javier Margas|DF|Chile|wiki=Javier Margas
+43|Alex O'Reilly|GK|Republic of Ireland|wiki=Alex O'Reilly|club=Bristol Rovers
+-|Daniel Sjölund|MF|Finland|wiki=Daniel Sjölund|club=Liverpool

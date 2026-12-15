@@ -1,0 +1,211 @@
+{
+  "season": "2011-12",
+  "competition": "premier-league",
+  "team": "aston-villa",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Aston_Villa_F.C._season",
+  "verified": false,
+  "captain": "2gqft3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "fg7gfd",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "h4c9eh",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "24xpn6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "p3cmjy",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bnckm7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "2vw56y",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "7wx7wp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "7argdk",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2gqft3",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "87rr6f",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gw5p89",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "68xbp3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "h2wjjz",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "83n68n",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7a42a8",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dazbkh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "j3kc5s",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "dyqn89",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "fdh54m",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "p5x4ca",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "37ctnw",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "tjfgz3",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "nc4mzh",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "js892p",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "4wzaq6",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "hjdtyf",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "hzqasq",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "2yqxnk",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "fnr9w5",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "2ad2xh",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "4vxa8f",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "w2gy65",
+      "status": "left",
+      "otherClub": "Queens Park Rangers",
+      "otherTeam": "queens-park-rangers"
+    },
+    {
+      "number": 8,
+      "player": "w6fp3w",
+      "status": "left",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 20,
+      "player": "qqjvx6",
+      "status": "left",
+      "otherClub": "Los Angeles Galaxy"
+    },
+    {
+      "number": 23,
+      "player": "5ccndc",
+      "status": "left",
+      "otherClub": "Doncaster Rovers"
+    },
+    {
+      "number": 28,
+      "player": "9qrwyf",
+      "status": "left",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 34,
+      "player": "8b4ann",
+      "status": "left",
+      "otherClub": "Millwall"
+    },
+    {
+      "number": 43,
+      "player": "ja9vkf",
+      "status": "left",
+      "otherClub": "Cardiff City",
+      "otherTeam": "cardiff-city"
+    }
+  ]
+}

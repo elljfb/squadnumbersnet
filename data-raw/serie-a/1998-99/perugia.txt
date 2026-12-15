@@ -1,0 +1,60 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Perugia_1998-1999
+# verified: false
+# captain: Salvatore Matrecano
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Angelo Pagotto|GK|Italy|wiki=Angelo Pagotto
+3|Gianluca Colonnello|DF|Italy|wiki=Gianluca Colonnello
+4|Renato Olive|MF|Italy|wiki=Renato Olive
+5|Gabriele Grossi|DF|Italy|wiki=Gabriele Grossi
+6|Alessandro Calori|DF|Italy|wiki=Alessandro Calori
+7|Hidetoshi Nakata|MF|Japan|wiki=Hidetoshi Nakata
+11|Milan Rapaić|FW|Croatia|wiki=Milan Rapaić
+12|Juan Carlos Docabo|GK|Argentina|wiki=Juan Carlos Docabo
+13|Roberto Ripa|DF|Italy
+14|Salvatore Matrecano|DF|Italy|wiki=Salvatore Matrecano
+15|Martín Rivas|DF|Uruguay|wiki=Martín Rivas (footballer, born 1977)
+17|Alessandro Melli|FW|Italy|wiki=Alessandro Melli
+20|Pietro Strada|MF|Italy|wiki=Pietro Strada
+21|Sergio Campolo|MF|Italy|wiki=Sergio Campolo
+22|Aleksandar Kocić|GK|Yugoslavia|wiki=Aleksandar Kocić
+24|Sean Sogliano|DF|Italy|wiki=Sean Sogliano
+25|Gianluca Petrachi|MF|Italy|wiki=Gianluca Petrachi
+27|Salvatore Monaco|DF|Italy
+28|Marco Roccati|GK|Italy|wiki=Marco Roccati
+29|Cristian Bucchi|FW|Italy|wiki=Cristian Bucchi
+30|Diego Pellegrini|DF|Italy
+31|Giovanni Tedesco|MF|Italy|wiki=Giovanni Tedesco
+33|Iván Kaviedes|FW|Ecuador|wiki=Iván Kaviedes
+34|Luca Mezzano|DF|Italy|wiki=Luca Mezzano
+35|Andrea Mazzantini|GK|Italy|wiki=Andrea Mazzantini
+36|Davide Tentoni|MF|Italy
+38|Simone Montanari|GK|Italy
+39|Hilário Leal|DF|Portugal|wiki=Hilário Leal
+40|Mika Lehkosuo|MF|Finland|wiki=Mika Lehkosuo
+41|Paulo da Silva Barrios|DF|Paraguay|wiki=Paulo da Silva
+42|Armando Pantanelli|GK|Italy|wiki=Armando Pantanelli
+-|Alessandro Paroli|GK|Italy
+-|Gianluca Ricci|DF|Italy
+-|Mirko Ventura|FW|Italy
+[left]
+2|Zé Maria|DF|Brazil|wiki=Zé Maria (footballer, born 1973)
+6|Massimiliano Tangorra|DF|Italy
+8|Alessandro Cucciari|MF|Italy|wiki=Alessandro Cucciari
+9|Sandro Tovalieri|FW|Italy|wiki=Sandro Tovalieri
+10|Antonino Bernardini|MF|Italy|wiki=Antonino Bernardini
+16|Riccardo Maspero|DF|Italy|wiki=Riccardo Maspero
+18|Antonio Manicone|MF|Italy|wiki=Antonio Manicone
+19|Tomislav Erceg|MF|Croatia|wiki=Tomislav Erceg
+23|Pasquale Rocco|MF|Italy|wiki=Pasquale Rocco
+26|Andrea Sussi|DF|Italy|wiki=Andrea Sussi
+27|Davide Baiocco|MF|Italy|wiki=Davide Baiocco
+31|Emerson Pereira da Silva|MF|Brazil|wiki=Emerson (footballer, born August 1973)
+-|Daniele Pellegrini|DF|Italy
+-|David Giubilato|DF|Italy|wiki=David Giubilato
+-|Fabio Amoruso|FW|Italy
+-|Gianluca Esposito|DF|Italy
+-|Massimo Lombardo|MF|Switzerland|wiki=Massimo Lombardo
+-|Renzo Tasso|MF|Italy
+-|Silvano Cernicchi|DF|Italy

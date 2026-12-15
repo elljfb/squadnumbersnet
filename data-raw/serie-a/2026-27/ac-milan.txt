@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/AC_Milan
+# verified: false
+# captain: Mike Maignan
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Pietro Terracciano|GK|Italy|wiki=Pietro Terracciano
+2|Pervis Estupiñán|DF|Ecuador|wiki=Pervis Estupiñán
+5|Koni De Winter|DF|Belgium|wiki=Koni De Winter
+8|Ruben Loftus-Cheek|MF|England|wiki=Ruben Loftus-Cheek
+9|Gonçalo Ramos|FW|Portugal|wiki=Gonçalo Ramos
+11|Christian Pulisic|MF|United States|wiki=Christian Pulisic
+12|Adrien Rabiot|MF|France|wiki=Adrien Rabiot
+13|Sankhoun Diawara|DF|France|wiki=Sankhoun Diawara
+14|Luka Modrić|MF|Croatia|wiki=Luka Modrić
+16|Mike Maignan|GK|France|wiki=Mike Maignan
+20|Omari Hutchinson|MF|England|wiki=Omari Hutchinson|club=Nottingham Forest
+21|Samuel Chukwueze|MF|Nigeria|wiki=Samuel Chukwueze
+22|Diego Moreira|FW|Belgium|wiki=Diego Moreira
+23|Fikayo Tomori|DF|England|wiki=Fikayo Tomori
+28|Christian Comotto|MF|Italy|wiki=Christian Comotto
+30|Ardon Jashari|MF|Switzerland|wiki=Ardon Jashari
+31|Strahinja Pavlović|DF|Serbia|wiki=Strahinja Pavlović
+33|Davide Bartesaghi|DF|Italy|wiki=Davide Bartesaghi
+34|Mario Gila|DF|Spain|wiki=Mario Gila
+35|Valeri Vladimirov|DF|Bulgaria|wiki=Valeri Vladimirov
+42|Filippo Terracciano|DF|Italy|wiki=Filippo Terracciano
+46|Matteo Gabbia|DF|Italy|wiki=Matteo Gabbia
+56|Alexis Saelemaekers|MF|Belgium|wiki=Alexis Saelemaekers
+70|Alphadjo Cisse|MF|Italy|wiki=Alphadjo Cisse
+73|Francesco Camarda|FW|Italy|wiki=Francesco Camarda
+80|Yunus Musah|MF|United States|wiki=Yunus Musah
+96|Lorenzo Torriani|GK|Italy|wiki=Lorenzo Torriani
+[loaned-out]
+-|Andrej Kostić|FW|Montenegro|wiki=Andrej Kostić|club=Sparta Rotterdam
+-|Christopher Nkunku|FW|France|wiki=Christopher Nkunku|club=RB Leipzig
+-|David Odogu|DF|Germany|wiki=David Odogu|club=Toulouse
+-|Jacopo Sardo|MF|Italy|wiki=Jacopo Sardo|club=Pescara
+-|Kevin Zeroli|MF|Italy|wiki=Kevin Zeroli|club=Südtirol
+-|Samuele Ricci|MF|Italy|wiki=Samuele Ricci|club=Como
+-|Santiago Giménez|FW|Mexico|wiki=Santiago Giménez|club=Porto
+-|Youssouf Fofana|MF|France|wiki=Youssouf Fofana (footballer, born 1999)|club=Sevilla
+-|Zachary Athekame|DF|Switzerland|wiki=Zachary Athekame|club=Lyon

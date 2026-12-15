@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/Olympique_de_Marseille
+# verified: false
+# captain: Timothy Weah
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Jeffrey de Lange|GK|Netherlands|wiki=Jeffrey de Lange
+4|CJ Egan-Riley|DF|England|wiki=CJ Egan-Riley
+6|Tochukwu Nnadi|MF|Nigeria|wiki=Tochukwu Nnadi
+7|Angel Gomes|MF|England|wiki=Angel Gomes
+8|Himad Abdelli|MF|Algeria|wiki=Himad Abdelli
+9|Amine Gouiri|FW|Algeria|wiki=Amine Gouiri
+11|Neal Maupay|FW|France|wiki=Neal Maupay
+13|Derek Cornelius|DF|Canada|wiki=Derek Cornelius
+14|Igor Paixão|FW|Brazil|wiki=Igor Paixão
+18|Bamo Meïté|DF|Ivory Coast|wiki=Bamo Meïté
+19|Geoffrey Kondogbia|MF|Central African Republic|wiki=Geoffrey Kondogbia
+21|Nayef Aguerd|DF|Morocco|wiki=Nayef Aguerd
+22|Timothy Weah|FW|United States|wiki=Timothy Weah
+23|Pierre-Emile Højbjerg|MF|Denmark|wiki=Pierre-Emile Højbjerg
+25|Ulisses Garcia|DF|Switzerland|wiki=Ulisses Garcia
+29|Faris Moumbagna|FW|Cameroon|wiki=Faris Moumbagna
+33|Emerson Palmieri|DF|Italy|wiki=Emerson Palmieri
+40|Jelle Van Neck|GK|Belgium|wiki=Jelle Van Neck
+43|Tadjidine Mmadi|MF|France|wiki=Tadjidine Mmadi
+48|Keyliane Abdallah|MF|France|wiki=Keyliane Abdallah
+71|Nouhoum Kamissoko|MF|Mali|wiki=Nouhoum Kamissoko
+74|Kelyann Bezahaf|DF|Algeria|wiki=Kelyann Bezahaf
+77|Amine Harit|MF|Morocco|wiki=Amine Harit
+92|Théo Vermot|GK|France|wiki=Théo Vermot
+[loaned-out]
+-|Hamed Traorè|MF|Ivory Coast|wiki=Hamed Traorè|club=Genoa
+-|Leonardo Balerdi|DF|Argentina|wiki=Leonardo Balerdi|club=Roma

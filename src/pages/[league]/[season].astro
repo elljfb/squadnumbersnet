@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LeagueHeader from '../../components/LeagueHeader.astro';
+import SquadCards from '../../components/SquadCards.astro';
+import { allCompetitions, seasonsOfLeague, squadsFor, url, type LeagueSeason } from '../../lib/data';
+
+export async function getStaticPaths() {
+  const comps = await allCompetitions();
+  const lists = await Promise.all(comps.map((c) => seasonsOfLeague(c.id)));
+  return lists.flat().map((ls) => ({ params: { league: ls.competition.id, season: ls.season.id }, props: { ls } }));
+}
+
+const { ls } = Astro.props as { ls: LeagueSeason };
+const { competition: c, season } = ls;
+const squads = await squadsFor({ competition: c.id, season: season.id });
+const all = await seasonsOfLeague(c.id);
+---
+<BaseLayout
+  title={`${c.name} squad numbers ${season.label}`}
+  description={`Every ${c.name} squad number for ${season.label}: all ${ls.teams.length} clubs, club by club, from number 1 upward.`}
+>
+  <div class="wrap">
+    <LeagueHeader
+      competition={c}
+      active="season"
+      title={`${c.name} squad numbers ${season.label}`}
+      lede={ls.notes}
+      crumbs={[{ label: season.label }]}
+    />
+    {all.length > 1 && (
+      <p class="muted">Other seasons: {all.filter((o) => o.season.id !== season.id).map((o, i) => <>{i > 0 && ', '}<a href={url.leagueSeason(c, o.season)}>{o.season.label}</a></>)}</p>
+    )}
+    <SquadCards squads={squads} promoted={ls.promoted.map((t) => t.id)} />
+  </div>
+</BaseLayout>

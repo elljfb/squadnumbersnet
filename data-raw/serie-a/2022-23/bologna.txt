@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Bologna_FC_1909_season
+# verified: false
+# captain: Roberto Soriano
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Francesco Bardi|GK|Italy|wiki=Francesco Bardi
+3|Stefan Posch|DF|Austria|wiki=Stefan Posch|club=Hoffenheim
+4|Joaquín Sosa|DF|Uruguay|wiki=Joaquín Sosa
+5|Adama Soumaoro|DF|France|wiki=Adama Soumaoro
+6|Nikola Moro|MF|Croatia|wiki=Nikola Moro|club=Dynamo Moscow
+7|Riccardo Orsolini|FW|Italy|wiki=Riccardo Orsolini
+8|Nicolás Domínguez|MF|Argentina|wiki=Nicolás Domínguez
+9|Marko Arnautović|FW|Austria|wiki=Marko Arnautović
+10|Nicola Sansone|FW|Italy|wiki=Nicola Sansone
+11|Joshua Zirkzee|FW|Netherlands|wiki=Joshua Zirkzee
+12|Francesco Raffaelli|GK|Italy|wiki=Francesco Raffaelli
+14|Kevin Bonifazi|DF|Italy|wiki=Kevin Bonifazi
+17|Gary Medel|MF|Chile|wiki=Gary Medel
+18|Antonio Raimondo|FW|Italy|wiki=Antonio Raimondo
+19|Lewis Ferguson|MF|Scotland|wiki=Lewis Ferguson
+20|Michel Aebischer|MF|Switzerland|wiki=Michel Aebischer
+21|Roberto Soriano|MF|Italy|wiki=Roberto Soriano
+22|Charalampos Lykogiannis|DF|Greece|wiki=Charalampos Lykogiannis
+23|Nicola Bagnolini|GK|Italy|wiki=Nicola Bagnolini
+24|Riccardo Stivanello|DF|Italy|wiki=Riccardo Stivanello
+25|Niklas Pyyhtiä|MF|Finland|wiki=Niklas Pyyhtiä
+26|Jhon Lucumí|DF|Colombia|wiki=Jhon Lucumí
+28|Łukasz Skorupski|GK|Poland|wiki=Łukasz Skorupski
+29|Lorenzo De Silvestri|DF|Italy|wiki=Lorenzo De Silvestri
+30|Jerdy Schouten|MF|Netherlands|wiki=Jerdy Schouten
+33|Denso Kasius|DF|Netherlands|wiki=Denso Kasius
+34|Federico Ravaglia|GK|Italy|wiki=Federico Ravaglia
+39|Mattia Motolese|DF|Italy|wiki=Mattia Motolese
+50|Andrea Cambiaso|DF|Italy|wiki=Andrea Cambiaso|club=Juventus
+55|Emanuel Vignato|FW|Italy|wiki=Emanuel Vignato
+66|Wisdom Amey|DF|Italy|wiki=Wisdom Amey
+77|Giorgos Kyriakopoulos|DF|Greece|wiki=Giorgos Kyriakopoulos|club=Sassuolo
+82|Kacper Urbański|MF|Poland|wiki=Kacper Urbański
+99|Musa Barrow|FW|Gambia|wiki=Musa Barrow
+[loaned-out]
+-|Andri Baldursson|MF|Iceland|wiki=Andri Baldursson|club=NEC Nijmegen
+-|Dion Ruffo Luci|MF|Italy|wiki=Dion Ruffo Luci|club=Turris
+-|Ebenezer Annan|DF|Ghana|wiki=Ebenezer Annan|club=Imolese
+-|Gianmarco Cangiano|FW|Italy|wiki=Gianmarco Cangiano|club=Fortuna Sittard
+-|Kingsley Michael|MF|Nigeria|wiki=Kingsley Michael|club=SV Ried
+-|Luis Binks|DF|England|wiki=Luis Binks|club=Como
+-|Matteo Angeli|DF|Italy|wiki=Matteo Angeli|club=Renate
+-|Musa Juwara|FW|Gambia|wiki=Musa Juwara|club=OB
+-|Sebastian Breza|GK|Canada|wiki=Sebastian Breza|club=Carrarese
+-|Sydney van Hooijdonk|FW|Netherlands|wiki=Sydney van Hooijdonk|club=Heerenveen

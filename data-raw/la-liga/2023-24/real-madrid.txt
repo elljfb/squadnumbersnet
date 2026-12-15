@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Real_Madrid_CF_season
+# verified: false
+# captain: Nacho Fernández
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Thibaut Courtois|GK|Belgium|wiki=Thibaut Courtois
+2|Dani Carvajal|DF|Spain|wiki=Dani Carvajal
+3|Éder Militão|DF|Brazil|wiki=Éder Militão
+4|David Alaba|DF|Austria|wiki=David Alaba
+5|Jude Bellingham|MF|England|wiki=Jude Bellingham
+6|Nacho Fernández|DF|Spain|wiki=Nacho (footballer, born 1990)
+7|Vinícius Júnior|FW|Brazil|wiki=Vinícius Júnior
+8|Toni Kroos|MF|Germany|wiki=Toni Kroos
+10|Luka Modrić|MF|Croatia|wiki=Luka Modrić
+11|Rodrygo|FW|Brazil|wiki=Rodrygo
+12|Eduardo Camavinga|MF|France|wiki=Eduardo Camavinga
+13|Andriy Lunin|GK|Ukraine|wiki=Andriy Lunin
+14|Joselu|FW|Spain|wiki=Joselu|club=Espanyol
+15|Federico Valverde|MF|Uruguay|wiki=Federico Valverde
+16|Álvaro Odriozola|DF|Spain|wiki=Álvaro Odriozola
+17|Lucas Vázquez|DF|Spain|wiki=Lucas Vázquez
+18|Aurélien Tchouaméni|MF|France|wiki=Aurélien Tchouaméni
+19|Dani Ceballos|MF|Spain|wiki=Dani Ceballos
+20|Fran García|DF|Spain|wiki=Fran García (footballer, born 1999)
+21|Brahim Díaz|FW|Morocco|wiki=Brahim Díaz
+22|Antonio Rüdiger|DF|Germany|wiki=Antonio Rüdiger
+23|Ferland Mendy|DF|France|wiki=Ferland Mendy
+24|Arda Güler|MF|Turkey|wiki=Arda Güler
+25|Kepa Arrizabalaga|GK|Spain|wiki=Kepa Arrizabalaga|club=Chelsea
+28|Mario Martín|MF|Spain|wiki=Mario Martín
+29|Álvaro Rodríguez|FW|Uruguay|wiki=Álvaro Rodríguez (footballer, born 2004)
+32|Nico Paz|MF|Argentina|wiki=Nico Paz
+33|Gonzalo García|FW|Spain|wiki=Gonzalo García (footballer, born 2004)
+34|Álvaro Carrillo|DF|Spain|wiki=Álvaro Carrillo (footballer)
+36|Vinicius Tobias|DF|Brazil|wiki=Vinicius Tobias

@@ -1,0 +1,31 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2011-2012_des_Girondins_de_Bordeaux
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Abdoulaye Keita|GK|France
+2|Michaël Ciani|DF|France|wiki=Michaël Ciani
+3|Henrique|DF|Brazil|wiki=Henrique (footballer, born 1983)
+4|Ludovic Obraniak|MF|Poland|wiki=Ludovic Obraniak
+6|Ludovic Sané|DF|Senegal|wiki=Lamine Sané
+7|Landry N'Guémo|MF|Cameroon|wiki=Landry Nguémo
+8|Fahid Ben Khalfallah|MF|Tunisia|wiki=Fahid Ben Khalfallah
+9|Yoan Gouffran|FW|France|wiki=Yoan Gouffran
+10|Jussiê|FW|Brazil|wiki=Jussiê
+11|David Bellion|FW|France|wiki=David Bellion
+14|Cheick Diabaté|FW|Mali|wiki=Cheick Diabaté (footballer, born 1988)
+16|Cédric Carrasso|GK|France|wiki=Cédric Carrasso
+18|Jaroslav Plašil|MF|Czech Republic|wiki=Jaroslav Plašil
+19|Nicolas Maurice-Belay|MF|France|wiki=Nicolas Maurice-Belay
+20|Henri Saivet|FW|France|wiki=Henri Saivet
+21|Matthieu Chalmé|DF|France|wiki=Matthieu Chalmé
+22|Anthony Modeste|FW|France|wiki=Anthony Modeste (French footballer)
+23|Florian Marange|DF|France|wiki=Florian Marange
+24|Abdou Traoré|MF|Mali|wiki=Abdou Traoré (footballer, born 1988)
+25|Mariano|DF|Brazil|wiki=Mariano (footballer, born 1986)
+26|Grégory Sertic|MF|France|wiki=Grégory Sertic
+27|Marc Planus|DF|France|wiki=Marc Planus
+28|Benoît Trémoulinas|DF|France|wiki=Benoît Trémoulinas
+30|Kevin Olimpa|GK|France|wiki=Kévin Olimpa
+32|Emiliano Sala|FW|Argentina|wiki=Emiliano Sala
+40|Jug Azbe|GK|Slovenia

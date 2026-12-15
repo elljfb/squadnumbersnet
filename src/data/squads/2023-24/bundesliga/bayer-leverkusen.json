@@ -1,0 +1,187 @@
+{
+  "season": "2023-24",
+  "competition": "bundesliga",
+  "team": "bayer-leverkusen",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bayer_04_Leverkusen_season",
+  "verified": false,
+  "captain": "dxa23w",
+  "entries": [
+    {
+      "number": 1,
+      "player": "dxa23w",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "py4gh9",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 3,
+      "player": "pvg4hj",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tq5p3e",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tjd4sc",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "r7kbc3",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "e5kgnb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "jp6vn9",
+      "status": "squad",
+      "otherClub": "Real Betis",
+      "otherTeam": "betis"
+    },
+    {
+      "number": 9,
+      "player": "wyv5rt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5rqcf7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6h243k",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3ajqvp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "5na95v",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ptbzvp",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "587ebd",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "nd22bg",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "g395gp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "sdat3x",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "fyr4nr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fxd4pq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dhzw4v",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "npx4fw",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "kxhcen",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "5hm7pd",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "h576gn",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "weg6nb",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "5jepq4",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "hbwjma",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "mgxqp8",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "dxa8jx",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "ycbmwr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "pdb9vj",
+      "status": "left",
+      "otherClub": "Real Madrid Castilla"
+    },
+    {
+      "number": null,
+      "player": "2cha5a",
+      "status": "left",
+      "otherClub": "De Graafschap"
+    },
+    {
+      "number": null,
+      "player": "k6b69c",
+      "status": "left",
+      "otherClub": "Fortuna Sittard"
+    }
+  ]
+}

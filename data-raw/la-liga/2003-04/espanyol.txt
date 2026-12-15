@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_RCD_Espanyol_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Toni Jiménez|GK|Spain|wiki=Toni Jiménez
+2|Pierre Womé|DF|Cameroon|wiki=Pierre Womé
+3|David García|DF|Spain|wiki=David García (footballer, born 1981)
+4|Alberto Lopo|DF|Spain|wiki=Alberto Lopo
+5|Toni Soldevilla|MF|Spain|wiki=Antonio Soldevilla
+6|Óscar García|MF|Spain|wiki=Óscar García (footballer, born 1973)
+7|Toni Velamazán|MF|Spain|wiki=Toni Velamazán
+8|Ángel Morales|MF|Spain|wiki=Ángel Morales (Spanish footballer)
+9|Iván de la Peña|MF|Spain|wiki=Iván de la Peña
+10|Maxi Rodríguez|MF|Argentina|wiki=Maxi Rodríguez
+12|Moreno Torricelli|MF|Italy|wiki=Moreno Torricelli
+13|Erwin Lemmens|GK|Belgium|wiki=Erwin Lemmens
+14|Jordi Cruyff|MF|Netherlands|wiki=Jordi Cruyff
+15|Fredson|MF|Brazil|wiki=Fredson (footballer, born 1981)
+16|Claudiu Răducanu|FW|Romania|wiki=Claudiu Răducanu
+17|Cyril Domoraud|DF|Ivory Coast|wiki=Cyril Domoraud|club=Milan
+18|Kevin Bobson|MF|Netherlands|wiki=Kevin Bobson
+19|Grégory Vignal|DF|France|wiki=Grégory Vignal|club=Liverpool
+21|Tayfun Korkut|MF|Turkey|wiki=Tayfun Korkut
+22|Àlex Fernández|MF|Spain|wiki=Àlex Fernández Sánchez
+23|Raúl Tamudo|FW|Spain|wiki=Raúl Tamudo
+24|Mauricio Pochettino|DF|Argentina|wiki=Mauricio Pochettino
+25|Mustapha Hadji|MF|Morocco|wiki=Mustapha Hadji
+26|Gorka Iraizoz|GK|Spain|wiki=Gorka Iraizoz
+26|Marc Bertrán|MF|Spain|wiki=Marc Bertrán
+28|Moisés Hurtado|MF|Spain|wiki=Moisés Hurtado
+29|Juan Ceballos|DF|Spain|wiki=Juan Ceballos
+30|Héctor Simón|MF|Spain|wiki=Héctor Simón
+31|Carlos García|DF|Spain|wiki=Carlos García (footballer, born 1984)
+31|Jonathan Soriano|FW|Spain|wiki=Jonathan Soriano
+32|Daniel Jarque|DF|Spain|wiki=Daniel Jarque
+33|Coro|FW|Spain|wiki=Coro (footballer)
+34|Luismi|FW|Spain|wiki=Luismi (footballer, born 1983)
+[left]
+-|Adrián Bastía|MF|Argentina|wiki=Adrián Bastía
+-|Raúl Molina|FW|Spain|wiki=Raúl Molina (footballer)|club=Recreativo

@@ -1,0 +1,140 @@
+{
+  "season": "1996-97",
+  "competition": "ligue-1",
+  "team": "lens",
+  "source": "https://fr.wikipedia.org/wiki/Saison_1996-1997_du_Racing_Club_de_Lens",
+  "verified": false,
+  "captain": "p23nyg",
+  "entries": [
+    {
+      "number": 1,
+      "player": "3ekpp8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "x5n83n",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zpcpgj",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kzptee",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "j8m5c2",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mv925z",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "bbjarg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "nkner5",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "zbsy63",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "xjxxgz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "yw3bwb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6mmjn6",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "p23nyg",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wkdjn7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "vzntzr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "9jqt4n",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "jawfnj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "r94zma",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6yt9py",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "cyctby",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "sfkrm8",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "r5wgpg",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "e8hpbe",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "pf8stb",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "pzj9s3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "hpygt6",
+      "status": "squad"
+    }
+  ]
+}

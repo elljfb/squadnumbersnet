@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_West_Ham_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Łukasz Fabiański|GK|Poland|wiki=Łukasz Fabiański
+3|Aaron Cresswell|DF|England|wiki=Aaron Cresswell
+4|Carlos Soler|MF|Spain|wiki=Carlos Soler
+5|Vladimír Coufal|DF|Czech Republic|wiki=Vladimír Coufal
+7|Crysencio Summerville|FW|Netherlands|wiki=Crysencio Summerville
+8|James Ward-Prowse|MF|England|wiki=James Ward-Prowse
+9|Michail Antonio|FW|Jamaica|wiki=Michail Antonio
+10|Lucas Paquetá|MF|Brazil|wiki=Lucas Paquetá
+11|Niclas Füllkrug|FW|Germany|wiki=Niclas Füllkrug
+14|Mohammed Kudus|MF|Ghana|wiki=Mohammed Kudus
+15|Konstantinos Mavropanos|DF|Greece|wiki=Konstantinos Mavropanos
+17|Luis Guilherme|FW|Brazil|wiki=Luis Guilherme
+18|Danny Ings|FW|England|wiki=Danny Ings
+19|Edson Álvarez|MF|Mexico|wiki=Edson Álvarez
+20|Jarrod Bowen|FW|England|wiki=Jarrod Bowen
+23|Alphonse Areola|GK|France|wiki=Alphonse Areola
+24|Guido Rodríguez|MF|Argentina|wiki=Guido Rodríguez
+25|Jean-Clair Todibo|DF|France|wiki=Jean-Clair Todibo
+26|Maximilian Kilman|DF|England|wiki=Maximilian Kilman
+28|Tomáš Souček|MF|Czech Republic|wiki=Tomáš Souček
+29|Aaron Wan-Bissaka|DF|England|wiki=Aaron Wan-Bissaka
+33|Emerson Palmieri|DF|Italy|wiki=Emerson Palmieri
+34|Evan Ferguson|FW|Republic of Ireland|wiki=Evan Ferguson
+39|Andy Irving|MF|Scotland|wiki=Andy Irving
+42|Kaelan Casey|DF|England|wiki=Kaelan Casey
+57|Oliver Scarles|DF|England|wiki=Oliver Scarles
+61|Lewis Orford|MF|England|wiki=Lewis Orford (footballer)

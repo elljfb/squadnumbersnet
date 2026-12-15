@@ -1,0 +1,32 @@
+# source: https://fr.wikipedia.org/wiki/Saison_1998-1999_du_Montpellier_H%C3%A9rault_Sport_Club
+# verified: false
+# captain: Jean-Christophe Rouvière
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Bruno Martini|GK|France|wiki=Bruno Martini
+2|Pascal Baills|DF|France|wiki=Pascal Baills
+3|Manuel Dos Santos|DF|France|wiki=Manuel dos Santos (footballer)
+4|Franck Silvestre|DF|France|wiki=Franck Silvestre
+6|Jean-Christophe Rouvière|MF|France|wiki=Jean-Christophe Rouvière
+7|Cyril Serredszum|MF|France|wiki=Cyril Serredszum
+8|Philippe Delaye|MF|France|wiki=Philippe Delaye
+9|Didier Thimothée|FW|France|wiki=Didier Thimothée
+11|Laurent Robert|MF|France|wiki=Laurent Robert
+13|Frédéric Garny|MF|France|wiki=Frédéric Garny
+14|Cédric Barbosa|MF|France|wiki=Cédric Barbosa
+15|Michel Rodriguez|DF|France|wiki=Michel Rodriguez
+16|Philippe Flucklinger|GK|France
+18|Geoffrey Doumeng|MF|France|wiki=Geoffrey Doumeng
+19|Marcel Mahouvé|MF|Cameroon|wiki=Marcel Mahouvé
+20|Sébastien Bertrand|DF|France
+21|Didier Agathe|FW|France|wiki=Didier Agathe
+22|Stéphane Cassard|GK|France|wiki=Stéphane Cassard
+23|Pascal Fugier|DF|France|wiki=Pascal Fugier
+24|Gérald Martin|MF|France
+25|Toifilou Maoulida|FW|France|wiki=Toifilou Maoulida
+26|Marc-Éric Gueï|FW|Ivory Coast|wiki=Marc-Éric Gueï
+27|Nenad Džodić|DF|Yugoslavia|wiki=Nenad Džodić
+29|Nicolas Ouédec|FW|France|wiki=Nicolas Ouédec
+30|Rémy Vercoutre|GK|France|wiki=Rémy Vercoutre
+31|Ahmed Madouni|DF|Algeria|wiki=Ahmed Madouni

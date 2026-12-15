@@ -1,0 +1,15 @@
+---
+import { contrastText, type Team } from '../lib/data';
+
+interface Props {
+  number: number | null;
+  team: Team;
+  size?: 'sm' | 'md' | 'lg';
+}
+const { number, team, size = 'sm' } = Astro.props;
+const bg = team.colors.primary;
+const fg = contrastText(bg);
+---
+{number === null
+  ? <span class={`shirt ${size} none`} title="No squad number">–</span>
+  : <span class={`shirt ${size}`} style={`background:${bg};color:${fg}`} title={`${team.shortName} #${number}`}>{number}</span>}

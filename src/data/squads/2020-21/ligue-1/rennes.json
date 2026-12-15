@@ -1,0 +1,227 @@
+{
+  "season": "2020-21",
+  "competition": "ligue-1",
+  "team": "rennes",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Stade_Rennais_FC_season",
+  "verified": false,
+  "captain": "bvcw3y",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ccyjjj",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vnmvm8",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "bvcw3y",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "jnyz7c",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "w62vn7",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 6,
+      "player": "bswnxf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ybky73",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5cqakb",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gzz2qg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "w6b5ft",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "b74ff8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ptdyx4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "27ke2e",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "7kpdan",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zgrfdz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "7wbdpn",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 16,
+      "player": "6tmn5e",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "brnxxf",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "yp2y7g",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dhgaf2",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "27wrjg",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wd8f48",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "j2rby6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zjwx8d",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xgheh9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "tswh28",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ym5z84",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "afj9j2",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "7f8p7k",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "myp7ft",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "f6a9vd",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "v5sb7r",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "anfveg",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "tgt6df",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "vg75gy",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "f26dvf",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "88vzfb",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "6v7anc",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "2bjf54",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "8bks28",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "whkjm4",
+      "status": "loaned-out",
+      "otherClub": "Valenciennes",
+      "otherTeam": "valenciennes"
+    },
+    {
+      "number": null,
+      "player": "rqpexs",
+      "status": "loaned-out",
+      "otherClub": "Marítimo"
+    }
+  ]
+}

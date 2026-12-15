@@ -1,0 +1,181 @@
+{
+  "season": "2021-22",
+  "competition": "ligue-1",
+  "team": "lille",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Lille_OSC_season",
+  "verified": false,
+  "captain": "5mayx9",
+  "entries": [
+    {
+      "number": 1,
+      "player": "akgavr",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 2,
+      "player": "hhr8ga",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "td6cb9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "h9kaf6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3aasv2",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5mayx9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ey9pqw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c795dk",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zjh8f3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "k8b2dy",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wb97z6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "48trmt",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "yvbva7",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "fpy3sm",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "24mvnb",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6nnegg",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "84tttb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "b7fdfj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dy2mzv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dedzve",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "s7p9wz",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "cy9j5w",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "5cm84b",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "x2x2rf",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "dbwtrd",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "prrw44",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "af9ygf",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "3nf4zf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7p28rf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "aq6wgm",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "s33nvy",
+      "status": "loaned-out",
+      "otherClub": "Trofense"
+    },
+    {
+      "number": null,
+      "player": "29bzrz",
+      "status": "loaned-out",
+      "otherClub": "Avranches"
+    },
+    {
+      "number": null,
+      "player": "ykdf4r",
+      "status": "loaned-out",
+      "otherClub": "Valenciennes",
+      "otherTeam": "valenciennes"
+    }
+  ]
+}

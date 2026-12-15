@@ -1,0 +1,185 @@
+{
+  "season": "2007-08",
+  "competition": "bundesliga",
+  "team": "hamburger-sv",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Hamburger_SV_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "kxa7s4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "erts4n",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "4njp2d",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rs7t42",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "b83wrt",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "228wrc",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6wfwj3",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "cqac7q",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "tkqj3y",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jpczp9",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6gdvr6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "pfdn4b",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "k84etx",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "mah3zy",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "c6yk6g",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ers87d",
+      "status": "squad",
+      "otherClub": "Dinamo Minsk"
+    },
+    {
+      "number": 17,
+      "player": "phna4w",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "rfc3gn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bse8f6",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "fjreat",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dgnt6p",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nq756a",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "c83ra8",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "cya5bs",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "eths7v",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "x6nyxm",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "cj4b3k",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "a9hen2",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "e2yhcr",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "faqekf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "cmmtjd",
+      "status": "left",
+      "otherClub": "Sion"
+    },
+    {
+      "number": 16,
+      "player": "evs3nv",
+      "status": "left",
+      "otherClub": "1860 Munich",
+      "otherTeam": "1860-munich"
+    },
+    {
+      "number": 21,
+      "player": "47vjzz",
+      "status": "left",
+      "otherClub": "Karlsruhe"
+    },
+    {
+      "number": 25,
+      "player": "47mnw6",
+      "status": "left",
+      "otherClub": "Carl Zeiss Jena"
+    }
+  ]
+}

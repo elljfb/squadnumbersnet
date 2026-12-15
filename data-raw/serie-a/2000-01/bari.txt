@@ -1,0 +1,48 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Sportiva_Bari_2000-2001
+# verified: false
+# captain: Daniel Andersson
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+3|Alessandro Del Grosso|DF|Italy|wiki=Alessandro Del Grosso
+4|Gaetano De Rosa|DF|Italy|wiki=Gaetano De Rosa
+5|Michael Madsen|MF|Denmark|wiki=Michael Madsen (footballer)
+6|Lorenzo Sibilano|DF|Italy|wiki=Lorenzo Sibilano
+7|Attilio Gregori|GK|Italy|wiki=Attilio Gregori
+8|Daniel Andersson|MF|Sweden|wiki=Daniel Andersson (footballer, born 1977)
+9|Yksel Osmanovski|FW|Sweden|wiki=Yksel Osmanovski
+10|Michele Marcolini|MF|Italy|wiki=Michele Marcolini
+11|Phil Masinga|FW|South Africa|wiki=Phil Masinga
+12|Antonio Narciso|GK|Italy|wiki=Antonio Narciso
+13|Duccio Innocenti|DF|Italy|wiki=Duccio Innocenti
+14|Pascual De Gregorio|FW|Chile|wiki=Pascual de Gregorio
+15|Antonio Bellavista|MF|Italy|wiki=Antonio Bellavista
+16|Antonio La Fortezza|MF|Italy
+17|Simone Perrotta|MF|Italy|wiki=Simone Perrotta
+18|Antonio Cassano|FW|Italy|wiki=Antonio Cassano
+20|Jaime Valdés|MF|Chile|wiki=Jaime Valdés
+21|Gabriele Davanzante|MF|Italy
+22|Diego Markic|MF|Argentina|wiki=Diego Markic
+23|Jaime González|FW|Chile|wiki=Jaime González (Chilean footballer)
+24|Gionatha Spinesi|FW|Italy|wiki=Gionatha Spinesi
+25|Mattia Collauto|MF|Italy
+26|Hugo Enyinnaya|FW|Nigeria|wiki=Hugo Enyinnaya
+27|Luigi Anaclerio|FW|Italy|wiki=Luigi Anaclerio
+28|Rachid Neqrouz|DF|Morocco|wiki=Rachid Neqrouz
+29|Nicola Fumai|DF|Italy
+30|Óscar Ayala|DF|Paraguay
+31|Jean-François Gillet|GK|Belgium|wiki=Jean-François Gillet
+32|Hany Said|MF|Egypt|wiki=Hany Said (footballer, born 1980)
+34|Giuseppe Mazzarelli|DF|Switzerland|wiki=Giuseppe Mazzarelli
+35|Vitangelo Spadavecchia|GK|Italy|wiki=Vitangelo Spadavecchia
+36|Giuseppe Ingrosso|DF|Italy
+37|Michele Anaclerio|DF|Italy|wiki=Michele Anaclerio
+38|Salvatore Novembrino|FW|Italy
+41|Pasquale Berardi|MF|Italy
+71|Paolo Poggi|FW|Italy|wiki=Paolo Poggi
+-|Sebastian Calleja|MF|Argentina
+[left]
+1|Francesco Mancini|GK|Italy|wiki=Francesco Mancini (footballer, born 1968)
+2|Luigi Garzya|DF|Italy|wiki=Luigi Garzya
+19|Rodolfo Giorgetti|MF|Italy|wiki=Rodolfo Giorgetti
+33|Generoso Rossi|GK|Italy|wiki=Generoso Rossi

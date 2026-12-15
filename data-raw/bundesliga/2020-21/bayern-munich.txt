@@ -1,0 +1,51 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_FC_Bayern_Munich_season
+# verified: false
+# captain: Manuel Neuer
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manuel Neuer|GK|Germany|wiki=Manuel Neuer
+4|Niklas Süle|DF|Germany|wiki=Niklas Süle
+5|Benjamin Pavard|DF|France|wiki=Benjamin Pavard
+6|Joshua Kimmich|MF|Germany|wiki=Joshua Kimmich
+7|Serge Gnabry|MF|Germany|wiki=Serge Gnabry
+8|Javi Martínez|DF|Spain|wiki=Javi Martínez
+9|Robert Lewandowski|FW|Poland|wiki=Robert Lewandowski
+10|Leroy Sané|MF|Germany|wiki=Leroy Sané
+11|Douglas Costa|MF|Brazil|wiki=Douglas Costa|club=Juventus
+11|Mickaël Cuisance|MF|France|wiki=Mickaël Cuisance
+13|Eric Maxim Choupo-Moting|FW|Cameroon|wiki=Eric Maxim Choupo-Moting
+14|Joshua Zirkzee|FW|Netherlands|wiki=Joshua Zirkzee
+15|Jann-Fiete Arp|FW|Germany|wiki=Jann-Fiete Arp
+17|Jérôme Boateng|DF|Germany|wiki=Jérôme Boateng
+18|Leon Goretzka|MF|Germany|wiki=Leon Goretzka
+19|Alphonso Davies|MF|Canada|wiki=Alphonso Davies
+20|Bouna Sarr|DF|France|wiki=Bouna Sarr
+21|Lucas Hernandez|DF|France|wiki=Lucas Hernandez
+22|Marc Roca|MF|Spain|wiki=Marc Roca (footballer)
+23|Tanguy Nianzou|DF|France|wiki=Tanguy Nianzou
+24|Corentin Tolisso|MF|France|wiki=Corentin Tolisso
+25|Thomas Müller|FW|Germany|wiki=Thomas Müller
+26|Sven Ulreich|GK|Germany|wiki=Sven Ulreich
+27|David Alaba|DF|Austria|wiki=David Alaba
+28|Tiago Dantas|MF|Portugal|wiki=Tiago Dantas|club=Benfica
+29|Kingsley Coman|MF|France|wiki=Kingsley Coman
+30|Adrian Fein|MF|Germany|wiki=Adrian Fein
+32|Christopher Scott|MF|Germany|wiki=Christopher Scott (footballer, born 2002)
+35|Alexander Nübel|GK|Germany|wiki=Alexander Nübel
+36|Angelo Stiller|MF|Germany|wiki=Angelo Stiller
+37|Kilian Senkbeil|DF|Germany|wiki=Kilian Senkbeil
+38|Daniels Ontužāns|MF|Latvia|wiki=Daniels Ontužāns
+39|Ron-Thorben Hoffmann|GK|Germany|wiki=Ron-Thorben Hoffmann
+40|Malik Tillman|MF|Germany|wiki=Malik Tillman
+41|Chris Richards|DF|United States|wiki=Chris Richards (soccer)
+42|Jamal Musiala|MF|Germany|wiki=Jamal Musiala
+43|Bright Arrey-Mbi|DF|Germany|wiki=Bright Arrey-Mbi
+44|Josip Stanišić|DF|Germany|wiki=Josip Stanišić
+45|Leon Dajaku|MF|Germany|wiki=Leon Dajaku
+47|Armindo Sieb|FW|Germany|wiki=Armindo Sieb
+48|Alexander Lungwitz|DF|Germany|wiki=Alexander Lungwitz
+[loaned-out]
+33|Lars Lukas Mai|DF|Germany|wiki=Lars Lukas Mai|club=SV Darmstadt
+34|Oliver Batista Meier|FW|Germany|wiki=Oliver Batista Meier|club=SC Heerenveen
+36|Christian Früchtl|GK|Germany|wiki=Christian Früchtl|club=1. FC Nürnberg
+-|Michaël Cuisance|MF|France|wiki=Michaël Cuisance|club=Marseille

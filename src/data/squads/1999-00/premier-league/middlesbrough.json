@@ -1,0 +1,189 @@
+{
+  "season": "1999-00",
+  "competition": "premier-league",
+  "team": "middlesbrough",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Middlesbrough_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "74kkqt",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "xe5xdm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "74qhda",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "mb9qkd",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ddge2k",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "dn4am9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qr9pwp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "53pgzh",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "857fsa",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "swyjet",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "637m7w",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "wsgmvc",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "xjnjpc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6y82zf",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "h6fe7t",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "tcbg6s",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6qa7rn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bncz9h",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "8cg5fe",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hfd93h",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "63pa3s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "a5cpx8",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 24,
+      "player": "gp37q9",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "dapw9a",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "2p39gc",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "qj2sbm",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "y5czzb",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "v7pf33",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "rsf25y",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "af3rz4",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "ezscx3",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "s5snwx",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "ca7464",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "kr7ax6",
+      "status": "left",
+      "otherClub": "West Bromwich Albion",
+      "otherTeam": "west-bromwich-albion"
+    },
+    {
+      "number": 30,
+      "player": "88bfpd",
+      "status": "left",
+      "otherClub": "Port Vale"
+    }
+  ]
+}

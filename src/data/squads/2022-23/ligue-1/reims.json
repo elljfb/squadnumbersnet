@@ -1,0 +1,130 @@
+{
+  "season": "2022-23",
+  "competition": "ligue-1",
+  "team": "reims",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Stade_de_Reims_season",
+  "verified": false,
+  "captain": "nmzr3c",
+  "entries": [
+    {
+      "number": 3,
+      "player": "scy5t8",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "k394he",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nmzr3c",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rppex3",
+      "status": "squad",
+      "otherClub": "Rosenborg"
+    },
+    {
+      "number": 8,
+      "player": "ks9sg3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "y9qpfr",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "z4fm83",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "pywgxa",
+      "status": "squad",
+      "otherClub": "Hertha BSC",
+      "otherTeam": "hertha-bsc"
+    },
+    {
+      "number": 15,
+      "player": "s48zqt",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xkstz6",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "zwa6ey",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "dw28mv",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "n792fs",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "vjd9mz",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "4paav2",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 30,
+      "player": "vy85yx",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "7as59p",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "ynzek8",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "qfnrw4",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "m99tqj",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "vwgd4w",
+      "status": "squad"
+    },
+    {
+      "number": 94,
+      "player": "hxsqpx",
+      "status": "squad"
+    },
+    {
+      "number": 96,
+      "player": "m2qrrr",
+      "status": "squad"
+    }
+  ]
+}

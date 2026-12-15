@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Ledley King
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Paul Robinson|GK|England|wiki=Paul Robinson (footballer born 1979)
+1|Paul Robinson|GK|England|wiki=Paul Robinson (footballer, born 1979)
+2|Noureddine Naybet|DF|Morocco|wiki=Noureddine Naybet
+3|Stephen Kelly|DF|Republic of Ireland|wiki=Stephen Kelly (Irish footballer)
+4|Sean Davis|MF|England|wiki=Sean Davis (footballer, born 1979)
+5|Edgar Davids|MF|Netherlands|wiki=Edgar Davids
+6|Teemu Tainio|MF|Finland|wiki=Teemu Tainio
+7|Paul Stalteri|DF|Canada|wiki=Paul Stalteri
+8|Danny Murphy|MF|England|wiki=Danny Murphy (footballer born 1977)
+8|Danny Murphy|MF|England|wiki=Danny Murphy (footballer, born 1977)
+8|Pedro Mendes|MF|Portugal|wiki=Pedro Mendes (footballer, born 1979)
+9|Frédéric Kanouté|FW|Mali|wiki=Frédéric Kanouté
+9|Grzegorz Rasiak|FW|Poland|wiki=Grzegorz Rasiak
+10|Robbie Keane|FW|Republic of Ireland|wiki=Robbie Keane
+11|Michael Brown|MF|England|wiki=Michael Brown (footballer, born 1977)
+12|Radek Černý|GK|Czech Republic|wiki=Radek Černý|club=Slavia Prague
+14|Erik Edman|DF|Sweden|wiki=Erik Edman
+15|Mido|FW|Egypt|wiki=Mido (footballer)|club=Roma
+16|Lee Young-Pyo|DF|South Korea|wiki=Lee Young-Pyo
+17|Noé Pamarot|DF|France|wiki=Noé Pamarot
+18|Jermain Defoe|FW|England|wiki=Jermain Defoe
+19|Andy Reid|MF|Republic of Ireland|wiki=Andy Reid (Irish footballer)
+20|Michael Dawson|DF|England|wiki=Michael Dawson (footballer)
+21|Wayne Routledge|MF|England|wiki=Wayne Routledge
+22|Tom Huddlestone|MF|England|wiki=Tom Huddlestone
+23|Michael Carrick|MF|England|wiki=Michael Carrick
+25|Aaron Lennon|MF|England|wiki=Aaron Lennon
+26|Ledley King|DF|England|wiki=Ledley King
+27|Calum Davenport|DF|England|wiki=Calum Davenport
+28|Jermaine Jenas|MF|England|wiki=Jermaine Jenas
+30|Anthony Gardner|DF|England|wiki=Anthony Gardner (footballer)
+32|Johnnie Jackson|MF|England|wiki=Johnnie Jackson
+37|Lee Barnard|FW|England|wiki=Lee Barnard
+[left]
+8|Pedro Mendes|MF|Portugal|wiki=Pedro Miguel da Silva Mendes|club=Portsmouth
+13|Márton Fülöp|GK|Hungary|wiki=Márton Fülöp|club=Coventry City
+16|Reto Ziegler|DF|Switzerland|wiki=Reto Ziegler|club=Wigan Athletic
+29|Philip Ifil|DF|England|wiki=Philip Ifil|club=Millwall
+36|Mounir El Hamdaoui|FW|Morocco|wiki=Mounir El Hamdaoui|club=Derby County
+-|Emil Hallfreðsson|MF|Iceland|wiki=Emil Hallfreðsson|club=Malmö
+-|Rodrigo Defendi|DF|Brazil|wiki=Rodrigo Defendi|club=Udinese

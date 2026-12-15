@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_1._FSV_Mainz_05_season
+# verified: false
+# captain: Nikolče Noveski
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Stefanos Kapino|GK|Greece|wiki=Stefanos Kapino
+2|Gonzalo Jara|DF|Chile|wiki=Gonzalo Jara (footballer, born 1985)
+3|Philipp Wollscheid|DF|Germany|wiki=Philipp Wollscheid|club=Bayer Leverkusen
+4|Nikolče Noveski|DF|North Macedonia|wiki=Nikolče Noveski
+5|Benedikt Saller|DF|Germany|wiki=Benedikt Saller
+6|Johannes Geis|MF|Germany|wiki=Johannes Geis
+8|Christoph Moritz|MF|Germany|wiki=Christoph Moritz
+9|Sami Allagui|FW|Tunisia|wiki=Sami Allagui|club=Hertha BSC
+10|Filip Đuričić|MF|Serbia|wiki=Filip Đuričić|club=Benfica
+11|Yunus Mallı|MF|Germany|wiki=Yunus Mallı
+13|Koo Ja-cheol|MF|South Korea|wiki=Koo Ja-cheol
+14|Julian Baumgartlinger|MF|Austria|wiki=Julian Baumgartlinger
+15|Pablo de Blasis|FW|Argentina|wiki=Pablo de Blasis
+16|Stefan Bell|DF|Germany|wiki=Stefan Bell
+17|Jairo|MF|Spain|wiki=Jairo Samperio
+18|Daniel Brosinski|MF|Germany|wiki=Daniel Brosinski
+19|Elkin Soto|MF|Colombia|wiki=Elkin Soto
+20|Júnior Díaz|DF|Costa Rica|wiki=Júnior Díaz
+21|Loris Karius|GK|Germany|wiki=Loris Karius
+22|Julian Koch|DF|Germany|wiki=Julian Koch
+23|Shinji Okazaki|FW|Japan|wiki=Shinji Okazaki
+24|Park Joo-ho|DF|South Korea|wiki=Park Joo-ho
+26|Niko Bungert|DF|Germany|wiki=Niko Bungert
+28|Todor Nedelev|MF|Bulgaria|wiki=Todor Nedelev
+29|Devante Parker|FW|Germany|wiki=Devante Parker
+30|Patrick Pflücke|MF|Germany|wiki=Patrick Pflücke
+31|Jonas Hofmann|MF|Germany|wiki=Jonas Hofmann|club=Borussia Dortmund
+32|Damian Roßbach|DF|Germany|wiki=Damian Roßbach
+34|Tobias Schilk|DF|Germany|wiki=Tobias Schilk
+35|Petar Slišković|FW|Croatia|wiki=Petar Slišković
+36|Nikita Rukavytsya|FW|Australia|wiki=Nikita Rukavytsya
+38|Robin Zentner|GK|Germany|wiki=Robin Zentner
+[loaned-out]
+-|Chinedu Ede|MF|Germany|wiki=Chinedu Ede|club=Anorthosis Famagusta
+-|Dani Schahin|FW|Germany|wiki=Dani Schahin|club=SC Freiburg
+-|Niki Zimling|MF|Denmark|wiki=Niki Zimling|club=Ajax
+-|Sebastian Polter|FW|Germany|wiki=Sebastian Polter|club=Union Berlin

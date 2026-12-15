@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Stade_Brestois_29_season
+# verified: false
+# captain: Pierre Lees-Melou
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Joaquín Blázquez|GK|Argentina|wiki=Joaquín Blázquez|club=Talleres
+2|Jean-Kévin Duverne|DF|France|wiki=Jean-Kévin Duverne
+3|Lilian Brassier|DF|France|wiki=Lilian Brassier
+4|Achraf Dari|DF|Morocco|wiki=Achraf Dari
+5|Brendan Chardonnet|DF|France|wiki=Brendan Chardonnet
+7|Haris Belkebla|MF|Algeria|wiki=Haris Belkebla
+8|Hugo Magnetti|MF|France|wiki=Hugo Magnetti
+9|Franck Honorat|FW|France|wiki=Franck Honorat
+10|Romain Del Castillo|FW|France|wiki=Romain Del Castillo
+11|Axel Camblan|FW|France|wiki=Axel Camblan
+13|Islam Slimani|FW|Algeria|wiki=Islam Slimani
+14|Irvin Cardona|FW|France|wiki=Irvin Cardona
+15|Steve Mounié|FW|Benin|wiki=Steve Mounié
+17|Alberth Elis|FW|Honduras|wiki=Alberth Elis|club=Bordeaux
+18|Karamoko Dembélé|FW|England|wiki=Karamoko Dembélé
+19|Rafiki Saïd|FW|Comoros|wiki=Rafiki Saïd
+20|Pierre Lees-Melou|MF|France|wiki=Pierre Lees-Melou
+21|Jere Uronen|DF|Finland|wiki=Jere Uronen
+22|Jérémy Le Douaron|FW|France|wiki=Jérémy Le Douaron
+23|Christophe Hérelle|DF|France|wiki=Christophe Hérelle
+27|Kenny Lala|DF|France|wiki=Kenny Lala
+28|Hiang'a Mbock|MF|France|wiki=Hiang'a Mbock
+29|Mathias Pereira Lage|MF|Portugal|wiki=Mathias Pereira Lage
+30|Grégoire Coudert|GK|France|wiki=Grégoire Coudert
+31|Youcef Belaïli|FW|Algeria|wiki=Youcef Belaïli
+37|Félix Lemaréchal|MF|France|wiki=Félix Lemaréchal|club=Monaco
+40|Marco Bizot|GK|Netherlands|wiki=Marco Bizot
+45|Mahdi Camara|MF|France|wiki=Mahdi Camara|club=Saint-Étienne
+97|Taïryk Arconte|FW|France|wiki=Taïryk Arconte
+99|Noah Fadiga|DF|Belgium|wiki=Noah Fadiga
+-|Bradley Locko|DF|France|wiki=Bradley Locko|club=Reims

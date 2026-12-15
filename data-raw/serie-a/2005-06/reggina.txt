@@ -1,0 +1,44 @@
+# source: https://it.wikipedia.org/wiki/Reggina_Calcio_2005-2006
+# verified: false
+# captain: Francesco Cozza
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Ivan Pelizzoli|GK|Italy|wiki=Ivan Pelizzoli
+2|Juriy Cannarsa|DF|Italy|wiki=Juriy Cannarsa
+4|Antonio Giosa|DF|Italy|wiki=Antonio Giosa
+5|Carlos Humberto Paredes|MF|Paraguay|wiki=Carlos Paredes (footballer)
+8|Davide Biondini|MF|Italy|wiki=Davide Biondini
+9|Rolando Bianchi|FW|Italy|wiki=Rolando Bianchi
+10|Francesco Cozza|MF|Italy|wiki=Francesco Cozza (footballer)
+11|Luca Vigiani|MF|Italy|wiki=Luca Vigiani
+12|Antonino Saviano|GK|Italy
+13|Alessandro Lucarelli|DF|Italy|wiki=Alessandro Lucarelli
+14|Ivan Franceschini|DF|Italy|wiki=Ivan Franceschini
+16|Lampros Choutos|FW|Greece|wiki=Lampros Choutos
+17|Nicola Amoruso|FW|Italy|wiki=Nicola Amoruso
+19|Giacomo Tedesco|MF|Italy|wiki=Giacomo Tedesco
+20|Giandomenico Mesto|MF|Italy|wiki=Giandomenico Mesto
+22|Filippo Carobbio|MF|Italy|wiki=Filippo Carobbio
+23|Francesco Modesto|DF|Italy|wiki=Francesco Modesto
+29|Gaetano De Rosa|DF|Italy|wiki=Gaetano De Rosa
+30|Antonino Barillà|MF|Italy|wiki=Antonino Barillà
+31|Ivan Castiglia|MF|Italy|wiki=Ivan Castiglia
+32|Fabio Ceravolo|FW|Italy|wiki=Fabio Ceravolo
+33|Demetrio Cutrupi|DF|Italy
+34|Simone Missiroli|MF|Italy|wiki=Simone Missiroli
+35|Gaetano Ungaro|DF|Italy
+40|Murilo Maccari|DF|Brazil
+53|Maurizio Lauro|DF|Italy|wiki=Maurizio Lauro
+55|Maurizio Lanzaro|DF|Italy|wiki=Maurizio Lanzaro
+99|Nicola Pavarini|GK|Italy|wiki=Nicola Pavarini
+[left]
+3|Jacopo Balestri|DF|Italy|wiki=Iacopo Balestri
+4|Alessandro Zoppetti|DF|Italy|wiki=Alessandro Zoppetti
+7|Bruno Lança|MF|Brazil|wiki=Bruno Lança
+9|Emiliano Bonazzoli|FW|Italy|wiki=Emiliano Bonazzoli
+10|Mozart|MF|Brazil|wiki=Mozart (footballer)
+15|Ilyas Zeytulaev|FW|Uzbekistan|wiki=Ilyos Zeytulayev
+21|Luca Rigoni|MF|Italy|wiki=Luca Rigoni
+28|Simone Cavalli|FW|Italy|wiki=Simone Cavalli
+37|Salvatore Vicari|MF|Italy|wiki=Salvatore Vicari

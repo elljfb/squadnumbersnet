@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Olympique_de_Marseille_season
+# verified: false
+# captain: Franck Leboeuf
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Vedran Runje|GK|Croatia|wiki=Vedran Runje
+2|Jérôme Perez|DF|France|wiki=Jérôme Perez
+3|Manuel dos Santos|DF|France|wiki=Manuel dos Santos (footballer)
+4|Daniel Van Buyten|DF|Belgium|wiki=Daniel Van Buyten
+5|Eduardo Tuzzio|DF|Algeria|wiki=Eduardo Tuzzio
+6|Brahim Hemdani|MF|Algeria|wiki=Brahim Hemdani
+8|Sébastien Pérez|DF|France|wiki=Sébastien Pérez
+9|Fernandão|FW|Brazil|wiki=Fernandão (footballer, born 1978)
+10|Ibrahima Bakayoko|FW|Ivory Coast|wiki=Ibrahima Bakayoko
+11|Cyril Chapuis|FW|France|wiki=Cyril Chapuis
+12|Abdoulaye Méïté|DF|Ivory Coast|wiki=Abdoulaye Méïté
+13|Lamine Sakho|FW|Senegal|wiki=Lamine Sakho
+14|Karim Dahou|FW|France|wiki=Karim Dahou
+15|Pascal Johansen|MF|France|wiki=Pascal Johansen
+16|Cédric Carrasso|GK|France|wiki=Cédric Carrasso
+17|Delfim|MF|Portugal|wiki=Delfim Teixeira
+18|Franck Leboeuf|DF|France|wiki=Franck Leboeuf
+20|Salomon Olembé|MF|Cameroon|wiki=Salomon Olembé
+21|Johnny Ecker|DF|France|wiki=Johnny Ecker
+22|Dmitri Sytchev|FW|Russia|wiki=Dmitri Sytchev
+25|Fabien Laurenti|DF|France|wiki=Fabien Laurenti
+27|Michel Gafour|MF|France|wiki=Michel Gafour
+28|Loris Reina|DF|France|wiki=Loris Reina
+29|Fabio Celestini|MF|Switzerland|wiki=Fabio Celestini
+33|Laurent Merlin|FW|France|wiki=Laurent Merlin
+-|Fabien Camus|MF|Tunisia|wiki=Fabien Camus
+[left]
+7|Piotr Świerczewski|MF|Poland|wiki=Piotr Świerczewski|club=Birmingham City
+19|Djamel Belmadi|MF|Algeria|wiki=Djamel Belmadi|club=Manchester City
+23|Sébastien Grégori|MF|France|wiki=Sébastien Grégori|club=Créteil
+24|Mickaël Marsiglia|MF|France|wiki=Mickaël Marsiglia|club=Racing Ferrol
+26|Benjamin Gavanon|MF|France|wiki=Benjamin Gavanon|club=Nottingham Forest

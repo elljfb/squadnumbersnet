@@ -1,0 +1,160 @@
+{
+  "season": "1997-98",
+  "competition": "la-liga",
+  "team": "barcelona",
+  "source": "https://en.wikipedia.org/wiki/1997%E2%80%9398_FC_Barcelona_season",
+  "verified": false,
+  "captain": "bccsap",
+  "entries": [
+    {
+      "number": 1,
+      "player": "bpaet8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "w3hqpy",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "gy3kpn",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "bccsap",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "t8d859",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "74ctaq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6gve5z",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qgy267",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5phw5s",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "bw44qm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "dcseyj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "pp5hpe",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "m8k6sw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "pe6m9e",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "p79z9d",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "b75egj",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pserb8",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2543cc",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "db66ed",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5m5e5n",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "7dw7mb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "xx2pbj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "bb2jyz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xq9hjx",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "bj3znx",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bp2ndv",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "p92rwf",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "48vwpg",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "3rz44w",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "2ymhae",
+      "status": "squad"
+    }
+  ]
+}

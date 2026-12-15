@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Empoli_Football_Club_1997-1998
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+2|Pietro Fusco|DF|Italy|wiki=Pietro Fusco
+3|Miodrag Vukotić|DF|Yugoslavia|wiki=Miodrag Vukotić
+4|Alessandro Pane|MF|Italy|wiki=Alessandro Pane
+5|Daniele Baldini|DF|Italy|wiki=Daniele Baldini
+6|Stefano Bianconi|DF|Italy|wiki=Stefano Bianconi
+8|Stefano Bettella|DF|Italy
+9|Fabio Artico|FW|Italy|wiki=Fabio Artico
+10|Giovanni Martusciello|MF|Italy|wiki=Giovanni Martusciello
+11|Carmine Esposito|FW|Italy|wiki=Carmine Esposito
+12|Marco Roccati|GK|Italy|wiki=Marco Roccati
+13|Fábio Eduardo Cribari|DF|Brazil|wiki=Binho (footballer, born 1975)
+14|Marco Pecorari|DF|Italy|wiki=Marco Pecorari
+15|Max Tonetto|DF|Italy|wiki=Max Tonetto
+18|Massimiliano Cappellini|FW|Italy|wiki=Massimiliano Cappellini
+20|Luca Bonfanti|MF|Italy
+23|Antonio Arcadio|FW|Italy
+27|Fabrizio Ficini|MF|Italy|wiki=Fabrizio Ficini
+28|Francesco D'Aniello|MF|Italy
+29|Andrea Mussi|FW|Italy
+30|Salvatore Mastronunzio|FW|Italy|wiki=Salvatore Mastronunzio
+31|Raffaele Ametrano|DF|Italy|wiki=Raffaele Ametrano
+32|Matjaž Florijančič|FW|Slovenia|wiki=Matjaž Florjančič
+33|Pierpaolo Bisoli|MF|Italy|wiki=Pierpaolo Bisoli
+34|Aleksandar Kocić|GK|Yugoslavia|wiki=Aleksandar Kocić
+35|Giacomo Mazzi|GK|Italy
+36|Michele Luzi|MF|Italy
+37|Claudio Bonomi|MF|Italy|wiki=Claudio Bonomi
+39|Vincenzo Langone|MF|Italy
+40|Marco Gori|MF|Italy|wiki=Marco Gori
+[left]
+1|Angelo Pagotto|GK|Italy|wiki=Angelo Pagotto
+14|Emanuele Masini|DF|Italy
+17|Vittorio Pusceddu|DF|Italy|wiki=Vittorio Pusceddu
+26|Tonino Martino|DF|Italy|wiki=Tonino Martino

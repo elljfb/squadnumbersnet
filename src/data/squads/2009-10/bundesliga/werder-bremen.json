@@ -1,0 +1,209 @@
+{
+  "season": "2009-10",
+  "competition": "bundesliga",
+  "team": "werder-bremen",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_SV_Werder_Bremen_season",
+  "verified": false,
+  "captain": "wse7kp",
+  "entries": [
+    {
+      "number": 1,
+      "player": "cwhef5",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "egtt52",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "9jwsy9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vcgj2m",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "er7f3j",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kcjag5",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ym533v",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8ytkxe",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "xscdnj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "49a6qz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9bdq9g",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "pnxbqr",
+      "status": "squad",
+      "otherClub": "Étoile du Sahel"
+    },
+    {
+      "number": 17,
+      "player": "h3w66d",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "4yk85a",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "9dnxkh",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "6jryq7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wse7kp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "c7zmfp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xakdvm",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "x2xt9t",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "m5rfks",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "7fbyh7",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "emdwwc",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "6r5syf",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "87tmdw",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "w3wdfr",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "sjyfa9",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "d38cvh",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "emyd27",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "z9x39w",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "ezvadj",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "9zywzw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xy62vf",
+      "status": "left"
+    },
+    {
+      "number": 7,
+      "player": "4nvhcq",
+      "status": "left",
+      "otherClub": "Gençlerbirliği"
+    },
+    {
+      "number": 18,
+      "player": "najys6",
+      "status": "left",
+      "otherClub": "Saint-Étienne",
+      "otherTeam": "saint-etienne"
+    },
+    {
+      "number": 34,
+      "player": "jfcztd",
+      "status": "left",
+      "otherClub": "Fortuna Düsseldorf",
+      "otherTeam": "fortuna-dusseldorf"
+    },
+    {
+      "number": 39,
+      "player": "cmk3p4",
+      "status": "left",
+      "otherClub": "Shakhtar Donetsk"
+    },
+    {
+      "number": 47,
+      "player": "evknct",
+      "status": "left",
+      "otherClub": "Fortuna Düsseldorf",
+      "otherTeam": "fortuna-dusseldorf"
+    }
+  ]
+}

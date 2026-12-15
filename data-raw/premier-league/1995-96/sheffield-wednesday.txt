@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Sheffield_Wednesday_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Chris Woods|GK|England|wiki=Chris Woods
+2|Peter Atherton|DF|England|wiki=Peter Atherton (footballer)
+3|Ian Nolan|DF|Northern Ireland|wiki=Ian Nolan
+4|Mark Pembridge|MF|Wales|wiki=Mark Pembridge
+5|Steve Nicol|DF|Scotland|wiki=Steve Nicol
+6|Brian Linighan|DF|England|wiki=Brian Linighan
+7|Adem Poric|MF|Australia|wiki=Adem Poric
+8|Chris Waddle|MF|England|wiki=Chris Waddle
+9|David Hirst|FW|England|wiki=David Hirst (footballer)
+10|Mark Bright|FW|England|wiki=Mark Bright
+11|John Sheridan|MF|Republic of Ireland|wiki=John Sheridan (footballer)
+12|Dejan Stefanović|DF|FR Yugoslavia|wiki=Dejan Stefanović
+13|Kevin Pressman|GK|England|wiki=Kevin Pressman
+14|Marc Degryse|FW|Belgium|wiki=Marc Degryse
+15|Regi Blinker|MF|Netherlands|wiki=Regi Blinker
+16|Graham Hyde|MF|England|wiki=Graham Hyde
+17|Des Walker|DF|England|wiki=Des Walker
+18|Darko Kovačević|FW|FR Yugoslavia|wiki=Darko Kovačević
+19|Guy Whittingham|FW|England|wiki=Guy Whittingham
+20|Jon Newsome|DF|England|wiki=Jon Newsome
+21|Ryan Jones|MF|Wales|wiki=Ryan Jones (footballer, born 1973)
+22|Simon Stewart|DF|England|wiki=Simon Stewart (footballer)
+23|Lance Key|GK|England|wiki=Lance Key
+25|Mike Williams|FW|England|wiki=Mike Williams (footballer, born 1969)
+26|Richard Barker|FW|England|wiki=Richie Barker (footballer, born 1975)
+27|O'Neill Donaldson|FW|England|wiki=O'Neill Donaldson
+29|Lee Briscoe|MF|England|wiki=Lee Briscoe
+30|Ritchie Humphreys|FW|England|wiki=Ritchie Humphreys
+31|Mark Platts|MF|England|wiki=Mark Platts (footballer)
+[left]
+5|Dan Petrescu|DF|Romania|wiki=Dan Petrescu|club=Chelsea
+12|Andy Pearce|DF|England|wiki=Andy Pearce|club=Wimbledon
+15|Andy Sinton|MF|England|wiki=Andy Sinton|club=Tottenham Hotspur
+18|Klas Ingesson|MF|Sweden|wiki=Klas Ingesson|club=Bari
+24|Julian Watts|DF|England|wiki=Julian Watts|club=Leicester City
+30|Matthew Hardwick|MF|England|wiki=Matthew Hardwick|club=Alfreton Town

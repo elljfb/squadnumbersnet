@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Rayo_Vallecano_season
+# verified: false
+# captain: Mario Suárez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Stole Dimitrievski|GK|North Macedonia|wiki=Stole Dimitrievski
+2|Mario Hernández|DF|Spain|wiki=Mario Hernández (footballer, born 1999)
+3|Fran García|DF|Spain|wiki=Fran García (footballer, born 1999)
+4|Mario Suárez|MF|Spain|wiki=Mario Suárez (footballer)
+5|Alejandro Catena|DF|Spain|wiki=Alejandro Catena
+6|Santi Comesaña|MF|Spain|wiki=Santi Comesaña
+7|Isi Palazón|FW|Spain|wiki=Isi Palazón
+8|Óscar Trejo|FW|Argentina|wiki=Óscar Trejo
+9|Radamel Falcao|FW|Colombia|wiki=Radamel Falcao
+10|Bebé|FW|Cape Verde|wiki=Bebé
+11|Randy Nteka|MF|France|wiki=Randy Nteka
+12|Andrés Martín|FW|Spain|wiki=Andrés Martín (footballer)
+13|Diego López|GK|Spain|wiki=Diego López (Spanish footballer, born 1981)
+14|Salvi Sánchez|MF|Spain|wiki=Salvi (footballer)
+15|Pep Chavarría|DF|Spain|wiki=Pep Chavarría
+16|Abdul Mumin|DF|Ghana|wiki=Abdul Mumin
+17|Unai López|MF|Spain|wiki=Unai López
+18|Álvaro García|MF|Spain|wiki=Álvaro García (footballer, born 1992)
+19|Florian Lejeune|DF|France|wiki=Florian Lejeune|club=Alavés
+20|Iván Balliu|DF|Albania|wiki=Iván Balliu
+21|Pathé Ciss|MF|Senegal|wiki=Pathé Ciss
+22|José Ángel Pozo|MF|Spain|wiki=José Ángel Pozo
+23|Óscar Valentín|MF|Spain|wiki=Óscar Valentín
+24|Esteban Saveljich|DF|Montenegro|wiki=Esteban Saveljich
+25|Raúl de Tomás|FW|Spain|wiki=Raúl de Tomás
+28|Pablo Muñoz|MF|Spain|wiki=Pablo Muñoz (footballer)
+29|Diego Méndez|MF|Spain|wiki=Diego Méndez
+30|Miguel Morro|GK|Spain|wiki=Miguel Morro
+34|Sergio Camello|FW|Spain|wiki=Sergio Camello|club=Atlético Madrid
+[loaned-out]
+-|Joni Montiel|MF|Spain|wiki=Joni Montiel|club=Levante
+-|Jorge Moreno|DF|Spain|wiki=Jorge Moreno San Vidal|club=Córdoba
+-|Martín Pascual|DF|Spain|wiki=Martín Pascual|club=Ibiza
+-|Sergio Moreno|FW|Spain|wiki=Sergio Moreno (footballer, born 1999)|club=Osasuna B

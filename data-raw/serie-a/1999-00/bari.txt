@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Sportiva_Bari_1999-2000
+# verified: false
+# captain: Luigi Garzya
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Francesco Mancini|GK|Italy|wiki=Francesco Mancini (footballer, born 1968)
+2|Luigi Garzya|DF|Italy|wiki=Luigi Garzya
+3|Alessandro Del Grosso|DF|Italy|wiki=Alessandro Del Grosso
+4|Gaetano De Rosa|DF|Italy|wiki=Gaetano De Rosa
+5|Michael Madsen|MF|Denmark|wiki=Michael Madsen (footballer)
+6|Matteo Ferrari|DF|Italy|wiki=Matteo Ferrari
+7|Grégory Campi|MF|MCO|wiki=Grégory Campi
+8|Daniel Andersson|MF|Sweden|wiki=Daniel Andersson (footballer, born 1977)
+9|Yksel Osmanovski|FW|Sweden|wiki=Yksel Osmanovski
+10|Michele Marcolini|MF|Italy|wiki=Michele Marcolini
+11|Phil Masinga|FW|South Africa|wiki=Phil Masinga
+13|Duccio Innocenti|DF|Italy|wiki=Duccio Innocenti
+14|Davide Olivares|MF|Italy|wiki=Davide Olivares
+15|Antonio Bellavista|MF|Italy|wiki=Antonio Bellavista
+16|Antonio La Fortezza|MF|Italy
+17|Simone Perrotta|MF|Italy|wiki=Simone Perrotta
+18|Antonio Cassano|FW|Italy|wiki=Antonio Cassano
+19|Raphael Chukwu|FW|Nigeria|wiki=Raphael Chukwu
+20|Jaime Valdés|MF|Chile|wiki=Jaime Valdés
+21|Rodolfo Giorgetti|MF|Italy|wiki=Rodolfo Giorgetti
+22|Diego Markic|MF|Argentina|wiki=Diego Markic
+23|Pascual De Gregorio|FW|Chile|wiki=Pascual de Gregorio
+24|Gionatha Spinesi|FW|Italy|wiki=Gionatha Spinesi
+25|Mattia Collauto|MF|Italy
+26|Hugo Enyinnaya|FW|Nigeria|wiki=Hugo Enyinnaya
+27|Lorenzo Sibilano|DF|Italy|wiki=Lorenzo Sibilano
+28|Rachid Neqrouz|DF|Morocco|wiki=Rachid Neqrouz
+30|Attilio Gregori|GK|Italy|wiki=Attilio Gregori
+[left]
+12|Giovanni Indiveri|GK|Italy|wiki=Giovanni Indiveri
+20|Hany Said|MF|Egypt|wiki=Hany Said (footballer, born 1980)
+23|G. Roberto Nacci|DF|Italy
+29|Carlo Cardascio|MF|Italy

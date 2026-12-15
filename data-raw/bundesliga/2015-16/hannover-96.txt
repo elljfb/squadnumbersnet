@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Hannover_96_season
+# verified: false
+# captain: Christian Schulz
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ron-Robert Zieler|GK|Germany|wiki=Ron-Robert Zieler
+2|Leon Andreasen|MF|Denmark|wiki=Leon Andreasen
+3|Miiko Albornoz|DF|Chile|wiki=Miiko Albornoz
+4|Hiroki Sakai|DF|Japan|wiki=Hiroki Sakai
+5|Salif Sané|DF|Senegal|wiki=Salif Sané
+6|Ceyhun Gülselam|MF|Turkey|wiki=Ceyhun Gülselam
+7|Edgar Prib|MF|Germany|wiki=Edgar Prib
+8|Manuel Schmiedebach|MF|Germany|wiki=Manuel Schmiedebach
+9|Artur Sobiech|FW|Poland|wiki=Artur Sobiech
+10|Hiroshi Kiyotake|MF|Japan|wiki=Hiroshi Kiyotake
+11|Felix Klaus|MF|Germany|wiki=Felix Klaus
+13|Philipp Tschauner|GK|Germany|wiki=Philipp Tschauner
+14|Allan Saint-Maximin|MF|France|wiki=Allan Saint-Maximin|club=Monaco
+15|André Hoffmann|MF|Germany|wiki=André Hoffmann (footballer)
+16|Hotaru Yamaguchi|MF|Japan|wiki=Hotaru Yamaguchi
+17|Uffe Bech|FW|Denmark|wiki=Uffe Bech
+18|Iver Fossum|MF|Norway|wiki=Iver Fossum
+19|Christian Schulz|DF|Germany|wiki=Christian Schulz
+20|Felipe|DF|Brazil|wiki=Felipe Trevizan Martins
+21|Marius Wolf|FW|Germany|wiki=Marius Wolf
+22|Hugo Almeida|FW|Portugal|wiki=Hugo Almeida
+24|Alexander Milošević|DF|Sweden|wiki=Alexander Milošević|club=Beşiktaş
+26|Kenan Karaman|FW|Turkey|wiki=Kenan Karaman
+27|Vladimir Ranković|DF|Germany|wiki=Vladimir Ranković
+28|Ádám Szalai|FW|Hungary|wiki=Ádám Szalai|club=TSG Hoffenheim
+29|Oliver Sorg|DF|Germany|wiki=Oliver Sorg
+30|Samuel Radlinger|GK|Austria|wiki=Samuel Radlinger
+31|Waldemar Anton|DF|Germany|wiki=Waldemar Anton
+34|Tim Dierßen|MF|Germany|wiki=Tim Dierßen
+35|Charlison Benschop|FW|Netherlands|wiki=Charlison Benschop
+37|Noah Sarenren Bazee|FW|Germany|wiki=Noah Sarenren Bazee
+38|Valmir Sulejmani|FW|Kosovo|wiki=Valmir Sulejmani
+40|Timo Königsmann|GK|Germany|wiki=Timo Königsmann
+[left]
+23|Maurice Hirsch|MF|Germany|wiki=Maurice Hirsch (footballer)|club=SpVgg Greuther Fürth
+25|Marcelo|DF|Brazil|wiki=Marcelo Antônio Guedes Filho|club=Beşiktaş
+33|Mike-Steven Bähre|MF|Germany|wiki=Mike-Steven Bähre|club=Hallescher FC
+37|Niklas Teichgräber|DF|Germany|wiki=Niklas Teichgräber|club=VfV Borussia 06 Hildesheim
+39|Mevlüt Erdinç|FW|Turkey|wiki=Mevlüt Erdinç|club=Guingamp

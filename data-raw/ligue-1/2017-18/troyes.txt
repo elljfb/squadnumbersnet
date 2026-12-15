@@ -1,0 +1,36 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2017-2018_de_l'ESTAC_Troyes
+# verified: false
+# captain: Benjamin Nivet
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Erwin Zelazny|GK|France
+2|Jérémy Cordoval|DF|France|wiki=Jérémy Cordoval
+3|Gabriel|DF|Brazil
+4|Oswaldo Vizcarrondo|DF|Venezuela|wiki=Oswaldo Vizcarrondo
+6|Karim Azamoum|MF|France|wiki=Karim Azamoum
+7|Rémi Walter|MF|France|wiki=Rémi Walter
+8|Stéphane Darbion|MF|France|wiki=Stéphane Darbion
+9|Hyun-jun Suk|FW|South Korea|wiki=Suk Hyun-jun
+10|Benjamin Nivet|MF|France|wiki=Benjamin Nivet
+11|Raphaël Caceres|FW|France|wiki=Raphaël Cacérès
+12|Bryan Pelé|MF|France|wiki=Bryan Pelé
+13|Saîf-Eddine Khaoui|MF|Tunisia|wiki=Saîf-Eddine Khaoui
+14|François Bellugou|MF|France|wiki=François Bellugou
+15|Mathieu Deplagne|DF|France|wiki=Mathieu Deplagne
+17|Johann Obiang|DF|Gabon|wiki=Johann Obiang
+18|Chaouki Ben Saada|MF|Tunisia|wiki=Chaouki Ben Saada
+19|Tristan Dingomé|MF|France|wiki=Tristan Dingomé
+21|Mory Koné|DF|France|wiki=Mory Koné
+22|Christophe Hérelle|DF|France|wiki=Christophe Hérelle
+23|Charles Traoré|DF|Mali|wiki=Charles Traoré
+24|Jimmy Giraudon|DF|France|wiki=Jimmy Giraudon
+25|Mamadou Sissako|FW|France
+26|Adama Niane|FW|Mali|wiki=Adama Niane (footballer)
+27|Aloïs Confais|MF|France|wiki=Alois Confais
+28|Jonathan Tinhan|FW|France|wiki=Jonathan Tinhan
+29|Samuel Grandsir|FW|France|wiki=Samuel Grandsir
+30|Mamadou Samassa|GK|Mali|wiki=Mamadou Samassa (footballer, born 1990)
+40|Yehvann Diouf|GK|France
+-|Jan Kaye|FW|France
+-|Randi Goteni|MF|Congo

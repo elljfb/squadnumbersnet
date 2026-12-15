@@ -1,0 +1,209 @@
+{
+  "season": "2002-03",
+  "competition": "serie-a",
+  "team": "como",
+  "source": "https://it.wikipedia.org/wiki/Como_Calcio_2002-2003",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "myp57q",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "2a2v2t",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "jkp5gj",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "85sw2a",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "yr4p36",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8svmn8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "z2dxjm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "3d5w82",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "e2fjbv",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "b56epv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "zwvvc8",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "8g6mg9",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6ezrv3",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6cctva",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "mjzmqz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "b8pdta",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "jwssmp",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "bea7pe",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "3krrcj",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "zcv7m6",
+      "status": "squad"
+    },
+    {
+      "number": 51,
+      "player": "ra9qqc",
+      "status": "squad"
+    },
+    {
+      "number": 81,
+      "player": "4p6dgd",
+      "status": "squad"
+    },
+    {
+      "number": 82,
+      "player": "2dbmcj",
+      "status": "squad"
+    },
+    {
+      "number": 83,
+      "player": "bq5a2w",
+      "status": "squad"
+    },
+    {
+      "number": 84,
+      "player": "9s3gws",
+      "status": "squad"
+    },
+    {
+      "number": 85,
+      "player": "gbkhvd",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "9twmdd",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "46wac6",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "5d55rm",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "axxh9n",
+      "status": "left"
+    },
+    {
+      "number": 7,
+      "player": "86bmcc",
+      "status": "left"
+    },
+    {
+      "number": 9,
+      "player": "j6pv4z",
+      "status": "left"
+    },
+    {
+      "number": 11,
+      "player": "q4g5nb",
+      "status": "left"
+    },
+    {
+      "number": 14,
+      "player": "286a3t",
+      "status": "left"
+    },
+    {
+      "number": 21,
+      "player": "vgrkky",
+      "status": "left"
+    },
+    {
+      "number": 27,
+      "player": "4baeg3",
+      "status": "left"
+    },
+    {
+      "number": 32,
+      "player": "zn3zd4",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "aem35h",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "r822tw",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "ycpwws",
+      "status": "left"
+    }
+  ]
+}

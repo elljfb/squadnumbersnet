@@ -1,0 +1,232 @@
+{
+  "season": "2003-04",
+  "competition": "premier-league",
+  "team": "portsmouth",
+  "source": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Portsmouth_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "xan4be",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nsjzcx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "vt23b4",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "485hps",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mdk6sq",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "rdrb5t",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "xy79wp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qtsfqp",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "g4rxyc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wf5gmg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fm2dpm",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "x4zjm6",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "24ywc5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "beh72m",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wcy6ck",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "qzszph",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "hkszdg",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "p8n8fj",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bjv8kb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zqwqgg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "pvcffm",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "2tby62",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "7me4jq",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "xsjtbb",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "qj7nyz",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "yazpq9",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "h2karv",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "tv4wy7",
+      "status": "squad",
+      "otherClub": "Newcastle United",
+      "otherTeam": "newcastle-united"
+    },
+    {
+      "number": 33,
+      "player": "3hj7p5",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "9jwsy9",
+      "status": "squad",
+      "otherClub": "Ajax Amsterdam"
+    },
+    {
+      "number": 37,
+      "player": "zjqyyr",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "n787zw",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "gegc86",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "q5wdqr",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6drma9",
+      "status": "left",
+      "otherClub": "Walsall"
+    },
+    {
+      "number": 24,
+      "player": "92rk9v",
+      "status": "left",
+      "otherClub": "FC Nordsjælland"
+    },
+    {
+      "number": 36,
+      "player": "4x2n5s",
+      "status": "left",
+      "otherClub": "Oxford United"
+    },
+    {
+      "number": null,
+      "player": "8edsx8",
+      "status": "left",
+      "otherClub": "Southend United"
+    },
+    {
+      "number": null,
+      "player": "nr376n",
+      "status": "left",
+      "otherClub": "Derby County",
+      "otherTeam": "derby-county"
+    },
+    {
+      "number": null,
+      "player": "afr8es",
+      "status": "left",
+      "otherClub": "AFC Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": null,
+      "player": "5v7jej",
+      "status": "left",
+      "otherClub": "Dundee"
+    },
+    {
+      "number": null,
+      "player": "m4qcjg",
+      "status": "left",
+      "otherClub": "Colchester United"
+    }
+  ]
+}

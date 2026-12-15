@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Brighton_%26_Hove_Albion_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Bart Verbruggen|GK|Netherlands|wiki=Bart Verbruggen
+2|Tariq Lamptey|DF|Ghana|wiki=Tariq Lamptey
+3|Igor Julio|DF|Brazil|wiki=Igor Julio
+4|Adam Webster|DF|England|wiki=Adam Webster (footballer, born 1995)
+5|Lewis Dunk|DF|England|wiki=Lewis Dunk
+6|James Milner|MF|England|wiki=James Milner
+7|Solly March|MF|England|wiki=Solly March
+8|Mahmoud Dahoud|MF|Germany|wiki=Mahmoud Dahoud
+9|João Pedro|FW|Brazil|wiki=João Pedro (footballer, born 2001)
+10|Julio Enciso|FW|Paraguay|wiki=Julio Enciso (footballer, born 2004)
+11|Billy Gilmour|MF|Scotland|wiki=Billy Gilmour
+13|Pascal Groß|MF|Germany|wiki=Pascal Groß
+14|Adam Lallana|MF|England|wiki=Adam Lallana
+15|Jakub Moder|MF|Poland|wiki=Jakub Moder
+18|Danny Welbeck|FW|England|wiki=Danny Welbeck
+19|Valentín Barco|DF|Argentina|wiki=Valentín Barco
+20|Carlos Baleba|MF|Cameroon|wiki=Carlos Baleba
+22|Kaoru Mitoma|MF|Japan|wiki=Kaoru Mitoma
+23|Jason Steele|GK|England|wiki=Jason Steele (footballer)
+24|Simon Adingra|MF|Ivory Coast|wiki=Simon Adingra
+28|Evan Ferguson|FW|Republic of Ireland|wiki=Evan Ferguson
+29|Jan Paul van Hecke|DF|Netherlands|wiki=Jan Paul van Hecke
+30|Pervis Estupiñán|DF|Ecuador|wiki=Pervis Estupiñán
+31|Ansu Fati|MF|Spain|wiki=Ansu Fati
+34|Joël Veltman|DF|Netherlands|wiki=Joël Veltman
+38|Tom McGill|GK|Canada|wiki=Tom McGill
+40|Facundo Buonanotte|MF|Argentina|wiki=Facundo Buonanotte
+41|Jack Hinshelwood|MF|England|wiki=Jack Hinshelwood
+42|Odeluga Offiah|DF|England|wiki=Odeluga Offiah
+44|Cameron Peupion|MF|Australia|wiki=Cameron Peupion
+45|Jack Hinchy|MF|England|wiki=Jack Hinchy
+47|Benicio Baker-Boaitey|MF|England|wiki=Benicio Baker-Boaitey
+48|Samy Chouchane|MF|Tunisia
+50|Ben Jackson|DF|England
+52|Leigh Kavanagh|DF|Republic of Ireland|wiki=Leigh Kavanagh
+53|Luca Barrington|MF|England|wiki=Luca Barrington
+55|Mark O'Mahony|FW|Republic of Ireland|wiki=Mark O'Mahony
+56|Joshua Duffus|FW|England|wiki=Joshua Duffus
+65|Noël Atom|DF|Germany|wiki=Noël Atom

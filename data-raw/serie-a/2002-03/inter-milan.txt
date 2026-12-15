@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Inter_Milan_season
+# verified: false
+# captain: Javier Zanetti
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Francesco Toldo|GK|Italy|wiki=Francesco Toldo
+2|Iván Córdoba|DF|Colombia|wiki=Iván Córdoba
+3|Mohamed Kallon|FW|Sierra Leone|wiki=Mohamed Kallon
+4|Javier Zanetti|DF|Argentina|wiki=Javier Zanetti
+5|Emre Belözoğlu|MF|Turkey|wiki=Emre Belözoğlu
+6|Cristiano Zanetti|MF|Italy|wiki=Cristiano Zanetti
+7|Sérgio Conçeicão|MF|Portugal|wiki=Sérgio Conçeicão
+8|Farinos|MF|Spain|wiki=Javier Farinós
+9|Hernán Crespo|FW|Argentina|wiki=Hernán Crespo
+10|Domenico Morfeo|MF|Italy|wiki=Domenico Morfeo
+11|Guly|MF|Argentina|wiki=Andrés Guglielminpietro
+12|Alberto Fontana|GK|Italy|wiki=Alberto Fontana (footballer, born 1967)
+13|Fabio Cannavaro|DF|Italy|wiki=Fabio Cannavaro
+14|Luigi Di Biagio|MF|Italy|wiki=Luigi Di Biagio
+15|Daniele Adani|DF|Italy|wiki=Daniele Adani
+16|Gonzalo Sorondo|DF|Uruguay|wiki=Gonzalo Sorondo
+17|Michele Serena|DF|Italy|wiki=Michele Serena
+18|Stéphane Dalmat|MF|France|wiki=Stéphane Dalmat
+19|Corradi|FW|Italy|wiki=Bernardo Corradi
+19|Gabriel Batistuta|FW|Argentina|wiki=Gabriel Batistuta
+20|Álvaro Recoba|FW|Uruguay|wiki=Álvaro Recoba
+21|Nicola Beati|MF|Italy|wiki=Nicola Beati
+22|Okan Buruk|MF|Turkey|wiki=Okan Buruk
+23|Marco Materazzi|DF|Italy|wiki=Marco Materazzi
+24|Carlos Gamarra|DF|Paraguay|wiki=Carlos Gamarra
+25|Matias Almeyda|MF|Argentina|wiki=Matias Almeyda
+26|Giovanni Pasquale|DF|Italy|wiki=Giovanni Pasquale
+27|Mathieu Moreau|GK|France|wiki=Mathieu Moreau
+30|Obafemi Martins|FW|Nigeria|wiki=Obafemi Martins
+31|Nelson Vivas|DF|Argentina|wiki=Nelson Vivas
+32|Christian Vieri|FW|Italy|wiki=Christian Vieri
+34|Mattia Altobelli|FW|Italy|wiki=Mattia Altobelli (footballer, born 1983)
+40|Luca Franchini|DF|Italy|wiki=Luca Franchini
+41|Nicola Napolitano|MF|Italy|wiki=Nicola Napolitano (footballer)
+43|Alessandro Potenza|DF|Italy|wiki=Alessandro Potenza
+44|Mario Rebecchi|MF|Italy|wiki=Mario Rebecchi
+45|Wellington|FW|Brazil|wiki=Wellington Pinto Fraga
+65|Enrico Rossi Chauvenet|GK|Italy|wiki=Enrico Rossi Chauvenet
+65|Rossi|GK|Italy
+77|Francesco Coco|DF|Italy|wiki=Francesco Coco
+78|Nicola Ventola|FW|Italy|wiki=Nicola Ventola
+[left]
+39|Salvatore Ferraro|DF|Italy|wiki=Salvatore Ferraro|club=Prato

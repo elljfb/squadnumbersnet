@@ -1,0 +1,35 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2000-2001_du_Racing_Club_de_Lens
+# verified: false
+# captain: Éric Sikora
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Guillaume Warmuz|GK|France|wiki=Guillaume Warmuz
+2|Éric Sikora|DF|France|wiki=Éric Sikora
+4|Franck Dumas|DF|France|wiki=Franck Dumas
+5|Jocelyn Blanchard|MF|France|wiki=Jocelyn Blanchard
+6|Cyril Rool|MF|France|wiki=Cyril Rool
+7|Mickaël Debève|MF|France|wiki=Mickaël Debève
+8|Nenad Grozdić|MF|Serbia|wiki=Nenad Grozdić
+9|Mathieu Bucher|FW|France
+10|Daniel Moreira|FW|France|wiki=Daniel Moreira
+11|El-Hadji Diouf|FW|Senegal|wiki=El Hadji Diouf
+12|Esteban Fuertes|FW|Argentina|wiki=Esteban Fuertes
+14|Ferdinand Coly|DF|Senegal|wiki=Ferdinand Coly
+15|Radek Bejbl|MF|Czech Republic|wiki=Radek Bejbl
+16|Sébastien Hamel|GK|France|wiki=Sébastien Hamel
+17|Franck Chaussidière|MF|France|wiki=Franck Chaussidière
+18|Philippe Brunel|MF|France|wiki=Philippe Brunel
+19|Patrick Barul|DF|France|wiki=Patrick Barul
+20|Lamine Sakho|FW|France|wiki=Lamine Sakho
+21|Antoine Sibierski|MF|France|wiki=Antoine Sibierski
+24|José-Karl Pierre-Fanfan|DF|France|wiki=José-Karl Pierre-Fanfan
+27|Charles-Édouard Coridon|MF|France|wiki=Charles-Édouard Coridon
+28|Franck Queudrue|DF|France|wiki=Franck Queudrue
+29|Guillaume Bouisset|DF|France|wiki=Guillaume Bouisset
+30|Cédric Berthelin|GK|France|wiki=Cédric Berthelin
+33|Tahina Randria|MF|Madagascar
+-|Adama Coulibaly|DF|Mali|wiki=Adama Coulibaly (footballer, born 1980)
+-|Daouda Jabi|DF|Guinea|wiki=Daouda Jabi
+-|Rudy Zeitoun|FW|France
+-|Yazid Kaïssi|MF|Morocco|wiki=Yazid Kaïssi

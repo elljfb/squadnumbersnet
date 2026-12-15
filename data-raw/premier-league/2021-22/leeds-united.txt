@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Leeds_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Illan Meslier|GK|France|wiki=Illan Meslier
+2|Luke Ayling|DF|England|wiki=Luke Ayling
+3|Junior Firpo|DF|Spain|wiki=Junior Firpo
+4|Adam Forshaw|MF|England|wiki=Adam Forshaw
+5|Robin Koch|DF|Germany|wiki=Robin Koch
+6|Liam Cooper|DF|Scotland|wiki=Liam Cooper
+9|Patrick Bamford|FW|England|wiki=Patrick Bamford
+10|Raphinha|MF|Brazil|wiki=Raphinha (footballer, born 1996)
+11|Tyler Roberts|FW|Wales|wiki=Tyler Roberts
+13|Kristoffer Klaesson|GK|Norway|wiki=Kristoffer Klaesson
+14|Diego Llorente|DF|Spain|wiki=Diego Llorente
+15|Stuart Dallas|DF|Northern Ireland|wiki=Stuart Dallas
+17|Hélder Costa|FW|Angola|wiki=Hélder Costa (footballer)
+19|Rodrigo|FW|Spain|wiki=Rodrigo (footballer, born 1991)
+20|Daniel James|MF|Wales|wiki=Daniel James (footballer)
+21|Pascal Struijk|DF|Netherlands|wiki=Pascal Struijk
+22|Jack Harrison|MF|England|wiki=Jack Harrison (footballer, born 1996)
+23|Kalvin Phillips|MF|England|wiki=Kalvin Phillips
+26|Lewis Bate|MF|England|wiki=Lewis Bate
+30|Joe Gelhardt|FW|England|wiki=Joe Gelhardt
+33|Leo Hjelde|DF|Norway|wiki=Leo Hjelde
+35|Charlie Cresswell|DF|England|wiki=Charlie Cresswell
+37|Cody Drameh|DF|England|wiki=Cody Drameh
+38|Crysencio Summerville|MF|Netherlands|wiki=Crysencio Summerville
+39|Stuart McKinstry|MF|Scotland|wiki=Stuart McKinstry
+42|Sam Greenwood|FW|England|wiki=Sam Greenwood (footballer)
+43|Mateusz Klich|MF|Poland|wiki=Mateusz Klich
+45|Liam McCarron|MF|Scotland|wiki=Liam McCarron
+46|Jamie Shackleton|MF|England|wiki=Jamie Shackleton

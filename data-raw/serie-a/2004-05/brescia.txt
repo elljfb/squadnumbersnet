@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Brescia_Calcio_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Luca Castellazzi|GK|Italy|wiki=Luca Castellazzi
+2|Gilberto Martínez|DF|Costa Rica|wiki=Gilberto Martínez
+3|Marius Stankevičius|MF|Lithuania|wiki=Marius Stankevičius
+4|Roberto Guana|MF|Italy|wiki=Roberto Guana
+5|Daniele Adani|DF|Italy|wiki=Daniele Adani
+6|Davide Zoboli|DF|Italy|wiki=Davide Zoboli
+7|Omar Milanetto|MF|Italy|wiki=Omar Milanetto
+8|Marco Delvecchio|FW|Italy|wiki=Marco Delvecchio
+9|Giuseppe Sculli|FW|Italy|wiki=Giuseppe Sculli|club=Chievo
+11|Simone Del Nero|MF|Italy|wiki=Simone Del Nero
+14|Marek Hamšík|MF|Slovakia|wiki=Marek Hamšík
+15|Marco Zambelli|DF|Italy|wiki=Marco Zambelli
+16|Víctor Hugo Mareco|DF|Paraguay|wiki=Víctor Hugo Mareco
+17|Johan Vonlanthen|MF|Switzerland|wiki=Johan Vonlanthen|club=PSV Eindhoven
+18|Markus Schopp|MF|Austria|wiki=Markus Schopp
+19|Luigi Di Pasquale|FW|Italy|wiki=Luigi Di Pasquale (footballer born 1980)
+20|Maurizio Domizzi|DF|Italy|wiki=Maurizio Domizzi|club=Sampdoria
+21|Fabrizio Zambrella|MF|Switzerland|wiki=Fabrizio Zambrella
+22|Federico Agliardi|GK|Italy|wiki=Federico Agliardi
+23|Simone Dallamano|DF|Italy|wiki=Simone Dallamano
+24|Daniele Berretta|MF|Italy|wiki=Daniele Berretta
+26|Jonathan Bachini|MF|Italy|wiki=Jonathan Bachini
+27|Abderrazzak Jadid|MF|Morocco|wiki=Abderrazzak Jadid
+28|Giordano Paganotto|DF|Italy|wiki=Giordano Paganotto
+29|Andrea Caracciolo|FW|Italy|wiki=Andrea Caracciolo
+31|Mark Nygaard|FW|Denmark|wiki=Mark Nygaard
+32|Luigi Di Biagio|MF|Italy|wiki=Luigi Di Biagio
+33|Pierre Womé|DF|Cameroon|wiki=Pierre Womé
+40|Daniele Mannini|MF|Italy|wiki=Daniele Mannini
+[left]
+24|Francesco Marfia|MF|Italy|wiki=Francesco Marfia|club=Udinese
+25|Matías Almeyda|MF|Argentina|wiki=Matías Almeyda|club=Quilmes

@@ -1,0 +1,163 @@
+{
+  "season": "2016-17",
+  "competition": "ligue-1",
+  "team": "guingamp",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_En_Avant_de_Guingamp_season",
+  "verified": false,
+  "captain": "x5zhyn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "4jg4kh",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ky3jkp",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zjb3yw",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 4,
+      "player": "mrd9ad",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "85j8a7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vm2ewk",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "95p7aj",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dyxe82",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "k85hvs",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "z8nvra",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "cfavr3",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "wvza97",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "543skw",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "grtp4q",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "8dha2p",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "j8kzmc",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fpnxmj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "z5jesb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "g9k4ba",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "x5zhyn",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ne3ge2",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jjvvxc",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "p46t3z",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "cfdgra",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ccyjjj",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "pqf3br",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "q4njwn",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "whfn88",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3nvyk3",
+      "status": "squad",
+      "otherClub": "Les Herbiers"
+    },
+    {
+      "number": null,
+      "player": "7heedq",
+      "status": "squad",
+      "otherClub": "Quevilly-Rouen"
+    }
+  ]
+}

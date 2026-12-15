@@ -1,0 +1,188 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "borussia-dortmund",
+  "source": "https://en.wikipedia.org/wiki/Borussia_Dortmund",
+  "verified": false,
+  "captain": "4wyejt",
+  "entries": [
+    {
+      "number": 1,
+      "player": "z7pra9",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hr9zs5",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "nkd53z",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ed7gsg",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jtxqrc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "h3fcdp",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "w6b5ft",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "c6ddz8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "c9ynjr",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "effy3s",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 19,
+      "player": "bk63sm",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "tqpws9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "tdfv43",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ke5kev",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4wyejt",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "va7584",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "sadwyp",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "9an725",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "3bp9at",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "heqy3m",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "3yhcph",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "dgkfpz",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "mpd2rg",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "8cyncy",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "r4mp37",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "vfh7qm",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "yjzkwz",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "d89q6j",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "fhdae8",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "2etkqx",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "fgay73",
+      "status": "loaned-out",
+      "otherClub": "Como",
+      "otherTeam": "como"
+    },
+    {
+      "number": 32,
+      "player": "s3cfp4",
+      "status": "loaned-out",
+      "otherClub": "Copenhagen"
+    },
+    {
+      "number": 42,
+      "player": "g23akc",
+      "status": "loaned-out",
+      "otherClub": "NEC"
+    },
+    {
+      "number": 47,
+      "player": "qn4v2x",
+      "status": "loaned-out",
+      "otherClub": "Greuther Fürth",
+      "otherTeam": "greuther-furth"
+    }
+  ]
+}

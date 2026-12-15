@@ -1,0 +1,54 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Cagliari_Calcio_season
+# verified: false
+# captain: João Pedro
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Simone Aresti|GK|Italy|wiki=Simone Aresti
+2|Diego Godín|DF|Uruguay|wiki=Diego Godín
+3|Edoardo Goldaniga|DF|Italy|wiki=Edoardo Goldaniga
+4|Daniele Baselli|MF|Italy|wiki=Daniele Baselli
+4|Martín Cáceres|DF|Uruguay|wiki=Martín Cáceres
+6|Marko Rog|MF|Croatia|wiki=Marko Rog
+8|Răzvan Marin|MF|Romania|wiki=Răzvan Marin
+9|Giovanni Simeone|FW|Argentina|wiki=Giovanni Simeone
+9|Keita Baldé|FW|Senegal|wiki=Keita Baldé
+10|João Pedro|MF|Italy|wiki=João Pedro (footballer, born 1992)
+12|Raoul Bellanova|DF|Italy|wiki=Raoul Bellanova|club=Bordeaux
+14|Alessandro Deiola|MF|Italy|wiki=Alessandro Deiola
+15|Giorgio Altare|DF|Italy|wiki=Giorgio Altare
+16|Kevin Strootman|MF|Netherlands|wiki=Kevin Strootman|club=Marseille
+17|Diego Farias|FW|Brazil|wiki=Diego Farias
+18|Nahitan Nández|MF|Uruguay|wiki=Nahitan Nández
+19|Luca Gagliano|FW|Italy|wiki=Luca Gagliano
+20|Gastón Pereiro|MF|Uruguay|wiki=Gastón Pereiro
+21|Christian Oliva|MF|Uruguay|wiki=Christian Oliva
+22|Charalampos Lykogiannis|DF|Greece|wiki=Charalampos Lykogiannis
+23|Luca Ceppitelli|DF|Italy|wiki=Luca Ceppitelli
+25|Gabriele Zappa|DF|Italy|wiki=Gabriele Zappa
+26|Nicolò Cavuoti|MF|Italy|wiki=Nicolò Cavuoti
+27|Alberto Cerri|FW|Italy|wiki=Alberto Cerri
+27|Alberto Grassi|MF|Italy|wiki=Alberto Grassi|club=Parma
+28|Alessio Cragno|GK|Italy|wiki=Alessio Cragno
+29|Dalbert Henrique|DF|Brazil|wiki=Dalbert (footballer)|club=Inter Milan
+29|Dalbert Henrique|DF|Brazil|wiki=Dalbert Henrique
+30|Leonardo Pavoletti|FW|Italy|wiki=Leonardo Pavoletti
+31|Boris Radunović|GK|Serbia|wiki=Boris Radunović
+32|Damir Ceter|FW|Colombia|wiki=Damir Ceter
+33|Adam Obert|DF|Slovakia|wiki=Adam Obert
+38|Jacopo Desogus|FW|Italy|wiki=Jacopo Desogus
+39|Christos Kourfalidis|MF|Greece|wiki=Christos Kourfalidis
+40|Sebastian Walukiewicz|DF|Poland|wiki=Sebastian Walukiewicz
+44|Andrea Carboni|DF|Italy|wiki=Andrea Carboni
+66|Matteo Lovato|DF|Italy|wiki=Matteo Lovato|club=Atalanta
+[loaned-out]
+-|Alessandro Tripaldelli|DF|Italy|wiki=Alessandro Tripaldelli|club=SPAL
+-|Federico Marigosu|MF|Italy|wiki=Federico Marigosu|club=Grosseto
+-|Gianluca Contini|FW|Italy|wiki=Gianluca Contini|club=Legnago
+-|Guglielmo Vicario|GK|Italy|wiki=Guglielmo Vicario|club=Empoli
+-|Massimiliano Manca|FW|Italy|wiki=Massimiliano Manca|club=Olbia
+-|Mattéo Tramoni|MF|France|wiki=Mattéo Tramoni|club=Brescia
+-|Paolo Cusumano|DF|Italy|wiki=Francesco Paolo Cusumano|club=Vis Pesaro
+-|Paolo Faragò|DF|Italy|wiki=Paolo Faragò|club=Lecce
+-|Riccardo Ladinetti|MF|Italy|wiki=Riccardo Ladinetti|club=Olbia
+-|Roberto Biancu|MF|Italy|wiki=Roberto Biancu|club=Olbia
+-|Senna Miangué|DF|Congo|wiki=Senna Miangué|club=Cercle Brugge

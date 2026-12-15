@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_RC_Strasbourg_Alsace_season
+# verified: false
+# captain: Stefan Mitrović
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Matz Sels|GK|Belgium|wiki=Matz Sels
+2|Mohamed Simakan|DF|France|wiki=Mohamed Simakan
+3|Abdallah N'Dour|DF|Senegal|wiki=Abdallah N'Dour
+3|Abdallah Ndour|DF|Senegal|wiki=Abdallah Ndour
+5|Lamine Koné|DF|Ivory Coast|wiki=Lamine Koné
+6|Jérémy Grimm|MF|France|wiki=Jérémy Grimm
+7|Moataz Zemzemi|MF|Tunisia|wiki=Moataz Zemzemi
+8|Abdul Majeed Waris|FW|Ghana|wiki=Abdul Majeed Waris
+8|Jonas Martin|MF|France|wiki=Jonas Martin
+10|Benjamin Corgnet|MF|France|wiki=Benjamin Corgnet
+11|Dimitri Liénard|MF|France|wiki=Dimitri Liénard
+12|Lebo Mothiba|FW|South Africa|wiki=Lebo Mothiba
+13|Stefan Mitrović|DF|Serbia|wiki=Stefan Mitrović (footballer, born 1990)
+14|Sanjin Prcić|MF|Bosnia and Herzegovina|wiki=Sanjin Prcić
+16|Eiji Kawashima|GK|Japan|wiki=Eiji Kawashima
+17|Jean-Ricner Bellegarde|MF|Haiti|wiki=Jean-Ricner Bellegarde
+18|Ibrahima Sissoko|MF|France|wiki=Ibrahima Sissoko
+19|Anthony Caci|MF|France|wiki=Anthony Caci
+20|Kévin Lucien Zohi|FW|Mali|wiki=Kévin Lucien Zohi
+22|Youssouf Fofana|MF|France|wiki=Youssouf Fofana (footballer, born 1999)
+23|Lionel Carole|DF|France|wiki=Lionel Carole
+24|Alexander Djiku|DF|France|wiki=Alexander Djiku
+25|Ludovic Ajorque|FW|France|wiki=Ludovic Ajorque
+26|Adrien Thomasson|MF|France|wiki=Adrien Thomasson
+27|Kenny Lala|DF|France|wiki=Kenny Lala
+29|Nuno da Costa|FW|Cape Verde|wiki=Nuno da Costa
+30|Bingourou Kamara|GK|France|wiki=Bingourou Kamara
+32|Duplexe Tchamba|DF|Cameroon|wiki=Duplexe Tchamba
+33|Ismaël Aaneba|DF|France|wiki=Ismaël Aaneba
+34|Adrien Lebeau|MF|France|wiki=Adrien Lebeau
+35|Mamoudou Karamoko|FW|France|wiki=Mamoudou Karamoko
+40|Louis Pelletier|GK|France
+[loaned-out]
+-|Diogo Branco|DF|Portugal|club=Montijo
+-|Idriss Saadi|FW|Algeria|wiki=Idriss Saadi|club=Cercle Brugge

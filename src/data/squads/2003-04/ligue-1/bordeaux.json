@@ -1,0 +1,161 @@
+{
+  "season": "2003-04",
+  "competition": "ligue-1",
+  "team": "bordeaux",
+  "source": "https://en.wikipedia.org/wiki/2003%E2%80%9304_FC_Girondins_de_Bordeaux_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "y6k7a4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "b6qwtz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cv65aa",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "csffwy",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "c46wdx",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "n4pgqg",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bj3znx",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 9,
+      "player": "zr9xpc",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "d5rprv",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "77kkmh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "8f9k4z",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "3ykzdg",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "nz7z2h",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "r9wznz",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 21,
+      "player": "93vt8n",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "235mrp",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "8ex89w",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "3qvp98",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ks2pjc",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "5zk4wq",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ww9qpj",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "gyjbt7",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "6v3c54",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3fxxkz",
+      "status": "left",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": 8,
+      "player": "qj7nyz",
+      "status": "left",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 10,
+      "player": "jcm547",
+      "status": "left",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": 17,
+      "player": "kmcf9t",
+      "status": "left",
+      "otherClub": "Almería",
+      "otherTeam": "almeria"
+    },
+    {
+      "number": 26,
+      "player": "8mcvqw",
+      "status": "left",
+      "otherClub": "Alania Vladikavkaz"
+    }
+  ]
+}

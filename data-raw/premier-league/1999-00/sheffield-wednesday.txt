@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_Sheffield_Wednesday_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kevin Pressman|GK|England|wiki=Kevin Pressman
+2|Peter Atherton|DF|England|wiki=Peter Atherton (footballer)
+3|Andy Hinchcliffe|DF|England|wiki=Andy Hinchcliffe
+4|Wim Jonk|MF|Netherlands|wiki=Wim Jonk
+5|Emerson Thome|DF|Brazil|wiki=Emerson Thome
+6|Des Walker|DF|England|wiki=Des Walker
+7|Danny Sonner|MF|Northern Ireland|wiki=Danny Sonner
+8|Benito Carbone|FW|Italy|wiki=Benito Carbone
+9|Gerald Sibon|FW|Netherlands|wiki=Gerald Sibon
+10|Andy Booth|FW|England|wiki=Andy Booth
+11|Phil O'Donnell|MF|Scotland|wiki=Phil O'Donnell (footballer)
+12|Richard Cresswell|FW|England|wiki=Richard Cresswell
+13|Barry Richardson|GK|England|wiki=Barry Richardson (English footballer)|club=Lincoln City
+14|Petter Rudi|MF|Norway|wiki=Petter Rudi
+15|Philip Scott|MF|Scotland|wiki=Philip Scott
+16|Niclas Alexandersson|MF|Sweden|wiki=Niclas Alexandersson
+17|Ian Nolan|DF|Northern Ireland|wiki=Ian Nolan
+18|Simon Donnelly|MF|Scotland|wiki=Simon Donnelly
+19|Jon Newsome|DF|England|wiki=Jon Newsome
+20|Ritchie Humphreys|FW|England|wiki=Ritchie Humphreys
+21|Lee Briscoe|MF|England|wiki=Lee Briscoe
+22|Steve Haslam|DF|England|wiki=Steve Haslam
+23|Gilles De Bilde|FW|Belgium|wiki=Gilles De Bilde
+24|Mark McKeever|MF|Republic of Ireland|wiki=Mark McKeever
+25|Scott Oakes|MF|England|wiki=Scott Oakes
+26|Barry Horne|MF|Wales|wiki=Barry Horne (footballer)
+27|Earl Barrett|DF|England|wiki=Earl Barrett
+28|Pavel Srníček|GK|Czech Republic|wiki=Pavel Srníček
+29|Matt Hamshaw|MF|England|wiki=Matt Hamshaw
+30|Derek Geary|DF|Republic of Ireland|wiki=Derek Geary
+32|Owen Morrison|FW|Northern Ireland|wiki=Owen Morrison
+33|Alan Quinn|MF|Republic of Ireland|wiki=Alan Quinn
+34|Alex Higgins|MF|England|wiki=Alex Higgins (footballer, born 1981)
+35|Peter Holmes|MF|England|wiki=Peter Holmes (footballer)
+36|Tony Crane|MF|England|wiki=Tony Crane (footballer)
+37|Tom Staniforth|DF|England|wiki=Tom Staniforth (footballer, born 1980)
+38|Kevin Nicholson|DF|England|wiki=Kevin Nicholson (footballer)
+[left]
+31|Junior Agogo|FW|Ghana|wiki=Junior Agogo

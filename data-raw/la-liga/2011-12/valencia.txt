@@ -1,0 +1,65 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Valencia_CF_season
+# verified: false
+# captain: David Albelda
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Diego Alves|GK|Brazil|wiki=Diego Alves
+1|Mª J. Casamayor|GK|Spain
+2|Bruno|DF|Spain|wiki=Bruno (footballer, born 1980)
+2|Estela Ríos|DF|Spain|wiki=Estela Ríos
+3|Hedwiges Maduro|DF|Netherlands|wiki=Hedwiges Maduro
+3|Nuria Masià|DF|Spain|wiki=Nuria Masià
+4|Adil Rami|DF|France|wiki=Adil Rami
+4|Montserrat Soler|FW|Spain|wiki=Montserrat Soler
+5|Ivana Andrés|DF|Spain|wiki=Ivana Andrés
+5|Mehmet Topal|MF|Turkey|wiki=Mehmet Topal
+6|David Albelda|MF|Spain|wiki=David Albelda
+6|Gema Gili|MF|Spain|wiki=Gema Gili
+7|Jonas|FW|Brazil|wiki=Jonas (footballer, born 1984)
+7|María Martí|MF|Spain|wiki=María Martí
+8|Paula Arnal|MF|Spain|wiki=Paula Arnal
+8|Sofiane Feghouli|MF|Algeria|wiki=Sofiane Feghouli
+9|Jessica Massip|FW|Spain|wiki=Jessica Massip
+9|Roberto Soldado|FW|Spain|wiki=Roberto Soldado
+10|Éver Banega|MF|Argentina|wiki=Éver Banega
+10|Marina Gassent|MF|Spain|wiki=Marina Gassent
+11|Arantxa Lozano|FW|Spain|wiki=Arantxa Lozano
+11|Aritz Aduriz|FW|Spain|wiki=Aritz Aduriz
+12|Antonio Barragán|DF|Spain|wiki=Antonio Barragán
+12|Salomé Navalón|MF|Spain|wiki=Salomé Navalón
+13|Gema Rueda|GK|Spain|wiki=Gema Rueda
+13|Vicente Guaita|GK|Spain|wiki=Vicente Guaita
+14|Carme Ferrer|MF|Spain|wiki=Carme Ferrer
+14|Pablo Piatti|MF|Argentina|wiki=Pablo Piatti
+15|Ángel Dealbert|DF|Spain|wiki=Ángel Dealbert
+15|Sara Vicente|DF|Spain|wiki=Sara Vicente
+16|Sergio Canales|MF|Spain|wiki=Sergio Canales|club=Real Madrid
+16|Sharon Márquez|DF|Spain|wiki=Sharon Márquez
+17|Ana Amo|FW|Spain|wiki=Ana Amo
+17|Jordi Alba|DF|Spain|wiki=Jordi Alba
+18|Marta Mateos|FW|Spain|wiki=Marta Mateos
+18|Víctor Ruiz|DF|Spain|wiki=Víctor Ruiz (Spanish footballer)
+19|Pablo Hernández|MF|Spain|wiki=Pablo Hernández (footballer, born 1985)
+19|Raquel Martínez|MF|Spain|wiki=Raquel Martínez (footballer)
+20|Ricardo Costa|DF|Portugal|wiki=Ricardo Costa (footballer, born 1981)
+21|Dani Parejo|MF|Spain|wiki=Dani Parejo
+21|María José Llavata|FW|Spain|wiki=María José Llavata
+22|Jérémy Mathieu|DF|France|wiki=Jérémy Mathieu
+22|Marta Peña|DF|Spain|wiki=Marta Peña
+23|Ana Torrentí|MF|Spain|wiki=Ana Torrentí
+23|Miguel|DF|Portugal|wiki=Miguel Monteiro
+24|Naiara Ves|MF|Spain
+24|Tino Costa|MF|Argentina|wiki=Tino Costa
+25|Nuria Sánchez|DF|Spain|wiki=Nuria Sánchez
+27|Paco Alcácer|FW|Spain|wiki=Paco Alcácer
+28|Juan Bernat|MF|Spain|wiki=Juan Bernat
+32|Portu|MF|Spain|wiki=Portu
+43|Cristiano|GK|Portugal|wiki=Cristiano Pereira Figueiredo|club=Braga
+-|Claudia Barea|MF|Spain
+-|Conchi Ricarte|DF|Spain|wiki=Conchi Ricarte
+-|Raquel Pinel|FW|Spain|wiki=Raquel Pinel
+[loaned-out]
+-|Alejandro Domínguez|MF|Argentina|wiki=Alejandro Domínguez (footballer, born 1981)|club=River Plate
+-|Anthony Lozano|MF|Honduras|wiki=Anthony Lozano|club=Alcoyano
+-|Míchel|MF|Spain|wiki=Miguel Alfonso Herrero|club=Hércules
+-|Miguel Ángel Moyà|GK|Spain|wiki=Miguel Ángel Moyà|club=Getafe

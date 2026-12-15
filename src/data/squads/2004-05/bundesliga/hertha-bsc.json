@@ -1,0 +1,172 @@
+{
+  "season": "2004-05",
+  "competition": "bundesliga",
+  "team": "hertha-bsc",
+  "source": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Hertha_BSC_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "5rwcky",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "a9fspf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kherww",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xk9s6t",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "96rw9d",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bj8zsr",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "r2y22v",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8vjrqh",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ypwdq9",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "a98thz",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "shpb4h",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "myejsd",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "72gmdm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8nwatm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2jhne3",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ttmvg8",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6qamjg",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "yed6be",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ekwfa2",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "c4wpej",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "csd9hj",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "2c83ny",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "cp7b64",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "y5tzt5",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "m5p3gz",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rsxxbw",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "vk6m32",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "bd2qv6",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "dmsh7t",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "r84n8f",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2wjae7",
+      "status": "left",
+      "otherClub": "Hansa Rostock",
+      "otherTeam": "hansa-rostock"
+    },
+    {
+      "number": 27,
+      "player": "bw7m6y",
+      "status": "left",
+      "otherClub": "Karlsruhe"
+    }
+  ]
+}

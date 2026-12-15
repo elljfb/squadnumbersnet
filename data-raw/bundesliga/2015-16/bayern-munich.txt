@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_FC_Bayern_Munich_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manuel Neuer|GK|Germany|wiki=Manuel Neuer
+4|Dante|DF|Brazil|wiki=Dante (footballer)
+4|Serdar Tasci|DF|Germany|wiki=Serdar Tasci
+5|Medhi Benatia|DF|Morocco|wiki=Medhi Benatia
+6|Thiago|MF|Spain|wiki=Thiago Alcântara
+7|Franck Ribéry|MF|France|wiki=Franck Ribéry
+8|Javi Martínez|DF|Spain|wiki=Javi Martínez
+9|Robert Lewandowski|FW|Poland|wiki=Robert Lewandowski
+10|Arjen Robben|MF|Netherlands|wiki=Arjen Robben
+11|Douglas Costa|MF|Brazil|wiki=Douglas Costa
+13|Rafinha|DF|Brazil|wiki=Rafinha (footballer, born 1985)
+14|Xabi Alonso|MF|Spain|wiki=Xabi Alonso
+15|Jan Kirchhoff|DF|Germany|wiki=Jan Kirchhoff
+16|Gianluca Gaudino|MF|Germany|wiki=Gianluca Gaudino
+17|Jérôme Boateng|DF|Germany|wiki=Jérôme Boateng
+18|Juan Bernat|DF|Spain|wiki=Juan Bernat
+19|Mario Götze|MF|Germany|wiki=Mario Götze
+20|Sebastian Rode|MF|Germany|wiki=Sebastian Rode
+21|Philipp Lahm|MF|Germany|wiki=Philipp Lahm
+22|Tom Starke|GK|Germany|wiki=Tom Starke
+23|Arturo Vidal|MF|Chile|wiki=Arturo Vidal
+24|Sinan Kurt|FW|Germany|wiki=Sinan Kurt (footballer, born 1996)
+25|Thomas Müller|MF|Germany|wiki=Thomas Müller
+26|Sven Ulreich|GK|Germany|wiki=Sven Ulreich
+27|David Alaba|DF|Austria|wiki=David Alaba
+28|Holger Badstuber|DF|Germany|wiki=Holger Badstuber
+29|Kingsley Coman|MF|France|wiki=Kingsley Coman
+32|Joshua Kimmich|MF|Germany|wiki=Joshua Kimmich
+33|Ivan Lučić|GK|Austria|wiki=Ivan Lučić (footballer, born 1995)
+34|Pierre-Emile Højbjerg|MF|Denmark|wiki=Pierre-Emile Højbjerg
+37|Julian Green|MF|United States|wiki=Julian Green
+39|Phillipp Steinhart|DF|Germany|wiki=Phillipp Steinhart
+40|Fabian Benko|MF|Germany
+41|Miloš Pantović|FW|Serbia|wiki=Miloš Pantović

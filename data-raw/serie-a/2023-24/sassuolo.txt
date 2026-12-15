@@ -1,0 +1,58 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_US_Sassuolo_Calcio_season
+# verified: false
+# captain: Martin Erlić
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Filippo Missori|DF|Italy|wiki=Filippo Missori
+3|Marcus Pedersen|DF|Norway|wiki=Marcus Holmgren Pedersen|club=Feyenoord
+5|Martin Erlić|DF|Croatia|wiki=Martin Erlić
+6|Uroš Račić|MF|Serbia|wiki=Uroš Račić
+7|Matheus Henrique|MF|Brazil|wiki=Matheus Henrique
+8|Samuele Mulattieri|FW|Italy|wiki=Samuele Mulattieri
+9|Andrea Pinamonti|FW|Italy|wiki=Andrea Pinamonti
+10|Domenico Berardi|FW|Italy|wiki=Domenico Berardi
+11|Nedim Bajrami|MF|Albania|wiki=Nedim Bajrami
+13|Gian Marco Ferrari|DF|Italy|wiki=Gian Marco Ferrari
+14|Pedro Obiang|MF|Equatorial Guinea|wiki=Pedro Obiang
+15|Emil Konradsen Ceide|FW|Norway|wiki=Emil Konradsen Ceide
+19|Marash Kumbulla|DF|Albania|wiki=Marash Kumbulla|club=Roma
+20|Samu Castillejo|FW|Spain|wiki=Samu Castillejo|club=Valencia
+21|Mattia Viti|DF|Italy|wiki=Mattia Viti|club=Nice
+22|Jeremy Toljan|DF|Germany|wiki=Jeremy Toljan
+23|Cristian Volpato|FW|Australia|wiki=Cristian Volpato
+24|Daniel Boloca|MF|Italy|wiki=Daniel Boloca
+25|Gianluca Pegolo|GK|Italy|wiki=Gianluca Pegolo
+28|Alessio Cragno|GK|Italy|wiki=Alessio Cragno|club=Monza
+35|Luca Lipani|MF|Italy|wiki=Luca Lipani
+42|Kristian Thorstvedt|MF|Norway|wiki=Kristian Thorstvedt
+43|Josh Doig|DF|Scotland|wiki=Josh Doig
+44|Ruan Tressoldi|DF|Brazil|wiki=Ruan Tressoldi
+45|Armand Laurienté|FW|France|wiki=Armand Laurienté
+47|Andrea Consigli|GK|Italy|wiki=Andrea Consigli
+92|Grégoire Defrel|FW|France|wiki=Grégoire Defrel
+[loaned-out]
+-|Agustín Álvarez|FW|Uruguay|wiki=Agustín Álvarez (footballer, born May 2001)|club=Sampdoria
+-|Alessandro Mercati|MF|Italy|wiki=Alessandro Mercati|club=Gubbio
+-|Alessandro Russo|GK|Italy|wiki=Alessandro Russo (footballer, born 2001)|club=Trento
+-|Andrea Ghion|MF|Italy|wiki=Andrea Ghion|club=Catanzaro
+-|Andrei Mărginean|MF|Romania|wiki=Andrei Mărginean|club=Novara
+-|Davide Frattesi|MF|Italy|wiki=Davide Frattesi|club=Inter
+-|Edoardo Pieragnolo|DF|Italy|wiki=Edoardo Pieragnolo|club=Reggiana
+-|Filippo Romagna|DF|Italy|wiki=Filippo Romagna|club=Reggiana
+-|Giacomo Manzari|FW|Italy|wiki=Giacomo Manzari|club=Feralpisalò
+-|Giacomo Satalino|GK|Italy|wiki=Giacomo Satalino|club=Reggiana
+-|Gioele Zacchi|GK|Italy|wiki=Gioele Zacchi|club=Giana Erminio
+-|Giorgos Kyriakopoulos|DF|Greece|wiki=Giorgos Kyriakopoulos|club=Monza
+-|Jacopo Pellegrini|FW|Italy|wiki=Jacopo Pellegrini|club=Vicenza
+-|Janis Antiste|FW|France|wiki=Janis Antiste|club=Reggiana
+-|Kevin Miranda|DF|Italy|club=Catanzaro
+-|Luca D'Andrea|FW|Italy|wiki=Luca D'Andrea|club=Catanzaro
+-|Luca Moro|FW|Italy|wiki=Luca Moro (footballer)|club=Spezia
+-|Luigi Samele|FW|Italy|wiki=Luigi Samele (footballer)|club=Alessandria
+-|Matteo Saccani|MF|Italy|club=Turris
+-|Maxime Lopez|MF|France|wiki=Maxime Lopez|club=Fiorentina
+-|Riccardo Ciervo|FW|Italy|wiki=Riccardo Ciervo|club=Südtirol
+-|Ryan Flamingo|DF|Netherlands|wiki=Ryan Flamingo|club=Utrecht
+-|Stefano Piccinini|DF|Italy|wiki=Stefano Piccinini|club=Pergolettese
+-|Stefano Turati|GK|Italy|wiki=Stefano Turati|club=Frosinone
+-|Yeferson Paz|MF|Colombia|wiki=Yeferson Paz|club=Perugia

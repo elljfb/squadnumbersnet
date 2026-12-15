@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Villarreal_CF_season
+# verified: false
+# captain: Raúl Albiol
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Pepe Reina|GK|Spain|wiki=Pepe Reina
+2|Matteo Gabbia|DF|Italy|wiki=Matteo Gabbia
+2|Yerson Mosquera|DF|Colombia|wiki=Yerson Mosquera|club=Wolverhampton Wanderers
+3|Raúl Albiol|DF|Spain|wiki=Raúl Albiol
+4|Santi Comesaña|MF|Spain|wiki=Santi Comesaña
+5|Jorge Cuenca|DF|Spain|wiki=Jorge Cuenca
+6|Étienne Capoue|MF|France|wiki=Étienne Capoue
+7|Gerard Moreno|FW|Spain|wiki=Gerard Moreno
+8|Juan Foyth|DF|Argentina|wiki=Juan Foyth
+9|Ben Brereton Díaz|FW|Chile|wiki=Ben Brereton Díaz
+9|Gonçalo Guedes|FW|Portugal|wiki=Gonçalo Guedes|club=Wolverhampton Wanderers
+10|Dani Parejo|MF|Spain|wiki=Dani Parejo
+11|Alexander Sørloth|FW|Norway|wiki=Alexander Sørloth
+12|Eric Bailly|DF|Ivory Coast|wiki=Eric Bailly
+13|Filip Jörgensen|GK|Denmark|wiki=Filip Jörgensen
+14|Manu Trigueros|MF|Spain|wiki=Manu Trigueros
+15|José Luis Morales|FW|Spain|wiki=José Luis Morales (footballer, born 1987)
+16|Álex Baena|MF|Spain|wiki=Álex Baena
+17|Kiko Femenía|DF|Spain|wiki=Kiko Femenía
+18|Alberto Moreno|DF|Spain|wiki=Alberto Moreno
+19|Francis Coquelin|MF|France|wiki=Francis Coquelin
+20|Ramon Terrats|MF|Spain|wiki=Ramon Terrats
+21|Yeremy Pino|FW|Spain|wiki=Yeremy Pino
+22|Denis Suárez|MF|Spain|wiki=Denis Suárez
+23|Aïssa Mandi|DF|Algeria|wiki=Aïssa Mandi
+24|Alfonso Pedraza|DF|Spain|wiki=Alfonso Pedraza
+25|Bertrand Traoré|FW|Burkina Faso|wiki=Bertrand Traoré
+26|Adrià Altimira|DF|Spain|wiki=Adrià Altimira
+27|Ilias Akhomach|FW|Morocco|wiki=Ilias Akhomach
+30|Jorge Pascual|FW|Spain|wiki=Jorge Pascual
+37|Carlos Romero|DF|Spain|wiki=Carlos Romero (footballer, born 2001)
+42|Stefan Leković|DF|Serbia|wiki=Stefan Leković
+43|Diego Collado|FW|Spain|wiki=Diego Collado (footballer)
+[loaned-out]
+-|Arnaut Danjuma|FW|Netherlands|wiki=Arnaut Danjuma|club=Everton
+-|Haissem Hassan|FW|France|wiki=Haissem Hassan|club=Sporting Gijón
+-|Johan Mojica|DF|Colombia|wiki=Johan Mojica|club=Osasuna
+-|Thiago Ojeda|FW|Argentina|wiki=Thiago Ojeda|club=Lugo

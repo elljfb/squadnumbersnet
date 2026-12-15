@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Wigan_Athletic_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|John Filan|GK|Australia|wiki=John Filan
+2|Pascal Chimbonda|DF|France|wiki=Pascal Chimbonda
+3|Stephen McMillan|DF|Scotland|wiki=Steve McMillan (footballer)
+4|Matt Jackson|DF|England|wiki=Matt Jackson (footballer)
+5|Emerson Thome|DF|Brazil|wiki=Emerson Thome
+6|Stéphane Henchoz|DF|Switzerland|wiki=Stéphane Henchoz
+7|Henri Camara|FW|Senegal|wiki=Henri Camara
+8|Andreas Johansson|MF|Sweden|wiki=Andreas Johansson (footballer, born 1978)
+10|Lee McCulloch|MF|Scotland|wiki=Lee McCulloch
+11|Graham Kavanagh|MF|Republic of Ireland|wiki=Graham Kavanagh
+12|Mike Pollitt|GK|England|wiki=Mike Pollitt
+13|Gary Walsh|GK|England|wiki=Gary Walsh
+14|Alan Mahon|MF|Republic of Ireland|wiki=Alan Mahon
+15|David Wright|DF|England|wiki=David Wright (English footballer)
+16|Arjan de Zeeuw|DF|Netherlands|wiki=Arjan de Zeeuw
+17|Damien Francis|MF|Jamaica|wiki=Damien Francis
+18|Paul Scharner|DF|Austria|wiki=Paul Scharner
+19|Ryan Taylor|DF|England|wiki=Ryan Taylor (footballer, born 1984)
+20|Gary Teale|MF|Scotland|wiki=Gary Teale
+21|Jimmy Bullard|MF|England|wiki=Jimmy Bullard
+22|David Connolly|FW|Republic of Ireland|wiki=David Connolly
+23|Reto Ziegler|MF|Switzerland|wiki=Reto Ziegler
+24|Josip Skoko|MF|Australia|wiki=Josip Skoko
+26|Leighton Baines|DF|England|wiki=Leighton Baines
+27|David Thompson|MF|England|wiki=David Thompson (footballer, born 1977)
+30|Jason Roberts|FW|Grenada|wiki=Jason Roberts (footballer)
+32|Luke Joyce|MF|England|wiki=Luke Joyce
+33|Neil Mellor|FW|England|wiki=Neil Mellor
+36|Joey Waterhouse|DF|England

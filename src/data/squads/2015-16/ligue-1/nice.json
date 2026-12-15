@@ -1,0 +1,179 @@
+{
+  "season": "2015-16",
+  "competition": "ligue-1",
+  "team": "nice",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_OGC_Nice_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "e3hxd6",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "mhewfz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "hza6he",
+      "status": "squad",
+      "otherClub": "Saint-Étienne",
+      "otherTeam": "saint-etienne"
+    },
+    {
+      "number": 5,
+      "player": "cmqmpy",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "e3h4qv",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "zrewe4",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "48trmt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cggp8c",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "chb2vg",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ghtsds",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "9yv2ds",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "k85hvs",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "wynxqx",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tq8dyp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "pmdwac",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 20,
+      "player": "2bafjb",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ahag64",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "2chqbj",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 24,
+      "player": "3h5ynm",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ppj46t",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "qbz76f",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "kfarye",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 29,
+      "player": "5cm84b",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "4djjh5",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "2dh742",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "5pqwv8",
+      "status": "loaned-out",
+      "otherClub": "Tours"
+    },
+    {
+      "number": null,
+      "player": "6fyrcc",
+      "status": "loaned-out",
+      "otherClub": "Fréjus Saint-Raphaël"
+    },
+    {
+      "number": null,
+      "player": "xzfnjh",
+      "status": "loaned-out",
+      "otherClub": "Westerlo"
+    },
+    {
+      "number": null,
+      "player": "76yrev",
+      "status": "loaned-out",
+      "otherClub": "Boulogne",
+      "otherTeam": "boulogne"
+    },
+    {
+      "number": null,
+      "player": "2wrbjh",
+      "status": "loaned-out",
+      "otherClub": "Angers",
+      "otherTeam": "angers"
+    },
+    {
+      "number": null,
+      "player": "jhbps4",
+      "status": "loaned-out",
+      "otherClub": "Saint-Étienne",
+      "otherTeam": "saint-etienne"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "season": "2007-08",
+  "competition": "bundesliga",
+  "team": "schalke-04",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_FC_Schalke_04_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "r9bejv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "468wf6",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "p4r6dr",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "fhkhwh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "eye2nz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "gyfkye",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "zcd65k",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "wbk9vt",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5ftczx",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "amkmb2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "tc6spq",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "vjmjgy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "38zh69",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "atsg7d",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "zs6pe7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bjhmsy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mnkkxn",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "kba3j7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dd3kgs",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "cf763r",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "skawns",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rk2m3e",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "d78622",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "5vszth",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "s3jzt8",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "svr4zq",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "a2b57m",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "g6gpxb",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "52ah6r",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ezcrr5",
+      "status": "left",
+      "otherClub": "Peñarol"
+    },
+    {
+      "number": 17,
+      "player": "xscdnj",
+      "status": "left",
+      "otherClub": "Werder Bremen",
+      "otherTeam": "werder-bremen"
+    },
+    {
+      "number": 26,
+      "player": "aeaaed",
+      "status": "left",
+      "otherClub": "VfL Bochum",
+      "otherTeam": "bochum"
+    },
+    {
+      "number": 31,
+      "player": "egtt52",
+      "status": "left",
+      "otherClub": "Werder Bremen",
+      "otherTeam": "werder-bremen"
+    }
+  ]
+}

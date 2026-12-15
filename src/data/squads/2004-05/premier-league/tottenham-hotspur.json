@@ -1,0 +1,240 @@
+{
+  "season": "2004-05",
+  "competition": "premier-league",
+  "team": "tottenham-hotspur",
+  "source": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Tottenham_Hotspur_F.C._season",
+  "verified": false,
+  "captain": "756rvp",
+  "entries": [
+    {
+      "number": 1,
+      "player": "xrdfnj",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "yna7fg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "3hrfe9",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mz3drx",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "4xvnh5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "tkhxvr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hfe3c9",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qqjvx6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mm4v3c",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "9kcg4v",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "emntej",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "hnvcna",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wkntqk",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "gqe9gm",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wye6er",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 16,
+      "player": "zyjtj2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "t2npqk",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "53s7cs",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "rjgeg4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kcgm9z",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "23mqhd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vhqs74",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "s6c7zb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "y3rcag",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "2z7qqe",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "4njp2d",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "yqrp5a",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "756rvp",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "av8jkm",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "zgqay2",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "2ad6gp",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "fcqb9m",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "nf7gvk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "d8ttpq",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "drrqpt",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "z5fd8r",
+      "status": "squad",
+      "otherClub": "Viktoria Plzeň"
+    },
+    {
+      "number": 36,
+      "player": "mx97zv",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "235qps",
+      "status": "squad",
+      "otherClub": "Slavia Prague"
+    },
+    {
+      "number": 48,
+      "player": "jnt8jq",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "5bf4kn",
+      "status": "left",
+      "otherClub": "West Ham United",
+      "otherTeam": "west-ham-united"
+    },
+    {
+      "number": 6,
+      "player": "947w79",
+      "status": "left"
+    },
+    {
+      "number": 20,
+      "player": "qcktw9",
+      "status": "left",
+      "otherClub": "ADO Den Haag"
+    },
+    {
+      "number": 33,
+      "player": "t876d7",
+      "status": "left",
+      "otherClub": "Oldham Athletic",
+      "otherTeam": "oldham-athletic"
+    },
+    {
+      "number": 40,
+      "player": "pq4m37",
+      "status": "left",
+      "otherClub": "Aldershot Town"
+    }
+  ]
+}

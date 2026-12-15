@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/SSC_Napoli
+# verified: false
+# captain: Giovanni Di Lorenzo
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Alex Meret|GK|Italy|wiki=Alex Meret
+2|Costantino Favasuli|DF|Italy|wiki=Costantino Favasuli|club=Catanzaro
+4|Alessandro Buongiorno|DF|Italy|wiki=Alessandro Buongiorno
+5|Benoît Badiashile|DF|France|wiki=Benoît Badiashile|club=Chelsea
+6|Billy Gilmour|MF|Scotland|wiki=Billy Gilmour
+7|David Neres|FW|Brazil|wiki=David Neres
+8|Scott McTominay|MF|Scotland|wiki=Scott McTominay
+11|Kevin De Bruyne|MF|Belgium|wiki=Kevin De Bruyne
+12|Claudio Pugliese|GK|Italy|wiki=Claudio Pugliese
+13|Amir Rrahmani|DF|Kosovo|wiki=Amir Rrahmani
+14|Nikita Contini|GK|Ukraine|wiki=Nikita Contini
+16|Rafa Marín|DF|Spain|wiki=Rafa Marín
+17|Mathías Olivera|DF|Uruguay|wiki=Mathías Olivera
+19|Rasmus Højlund|FW|Denmark|wiki=Rasmus Højlund
+20|Lorenzo Lucca|FW|Italy|wiki=Lorenzo Lucca
+21|Matteo Politano|FW|Italy|wiki=Matteo Politano
+22|Giovanni Di Lorenzo|DF|Italy|wiki=Giovanni Di Lorenzo
+23|Giovane|FW|Brazil|wiki=Giovane (footballer, born 2003)
+26|Antonio Vergara|MF|Italy|wiki=Antonio Vergara
+27|Alisson Santos|FW|Brazil|wiki=Alisson Santos
+31|Sam Beukema|DF|Netherlands|wiki=Sam Beukema
+32|Vanja Milinković-Savić|GK|Serbia|wiki=Vanja Milinković-Savić
+35|Luca Marianucci|DF|Italy|wiki=Luca Marianucci
+37|Leonardo Spinazzola|DF|Italy|wiki=Leonardo Spinazzola
+68|Stanislav Lobotka|MF|Slovakia|wiki=Stanislav Lobotka
+70|Noa Lang|FW|Netherlands|wiki=Noa Lang
+99|Frank Anguissa|MF|Cameroon|wiki=Frank Anguissa
+[loaned-out]
+-|Christian Garofalo|DF|Italy|wiki=Christian Garofalo|club=Dolomiti Bellunesi
+-|Claudio Turi|GK|Italy|wiki=Claudio Turi|club=Pineto
+-|Cyril Ngonge|FW|Belgium|wiki=Cyril Ngonge|club=Monza
+-|Dinis Rodrigues|FW|Portugal|wiki=Dinis Rodrigues|club=Eldense
+-|Emanuele Rao|FW|Italy|wiki=Emanuele Rao|club=Pisa
+-|Gianluca Vigliotti|FW|Italy|wiki=Gianluca Vigliotti|club=Pineto
+-|Giuseppe Ambrosino|FW|Italy|wiki=Giuseppe Ambrosino|club=Modena
+-|Jens Cajuste|MF|Sweden|wiki=Jens Cajuste|club=Málaga
+-|Jesper Lindstrøm|FW|Denmark|wiki=Jesper Lindstrøm|club=Red Bull Salzburg
+-|Lorenzo Russo|MF|Italy|wiki=Lorenzo Russo|club=Crotone
+-|Lorenzo Sgarbi|FW|Italy|wiki=Lorenzo Sgarbi|club=Sambenedettese
+-|Luigi D'Avino|DF|Italy|wiki=Luigi D'Avino|club=Giugliano
+-|Mathias Ferrante|GK|Italy|wiki=Mathias Ferrante|club=Ospitaletto
+-|Mattia Esposito|FW|Italy|wiki=Mattia Esposito|club=Bari
+-|Michael Folorunsho|MF|Italy|wiki=Michael Folorunsho|club=Monza
+-|Nosa Edward Obaretin|DF|Italy|wiki=Nosa Edward Obaretin|club=Lorient
+-|Pasquale Mazzocchi|DF|Italy|wiki=Pasquale Mazzocchi|club=Venezia

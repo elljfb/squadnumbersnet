@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Brighton_%26_Hove_Albion_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mathew Ryan|GK|Australia|wiki=Mathew Ryan
+2|Tariq Lamptey|DF|England|wiki=Tariq Lamptey
+3|Gaëtan Bong|DF|Cameroon|wiki=Gaëtan Bong
+4|Shane Duffy|DF|Republic of Ireland|wiki=Shane Duffy
+5|Lewis Dunk|DF|England|wiki=Lewis Dunk
+6|Dale Stephens|MF|England|wiki=Dale Stephens (footballer)
+7|Neal Maupay|FW|France|wiki=Neal Maupay
+8|Yves Bissouma|MF|Mali|wiki=Yves Bissouma
+9|Jürgen Locadia|FW|Netherlands|wiki=Jürgen Locadia
+10|Alexis Mac Allister|MF|Argentina|wiki=Alexis Mac Allister
+10|Florin Andone|FW|Romania|wiki=Florin Andone
+11|Leandro Trossard|MF|Belgium|wiki=Leandro Trossard
+13|Pascal Groß|MF|Germany|wiki=Pascal Groß
+14|Leon Balogun|DF|Nigeria|wiki=Leon Balogun
+15|Adam Webster|DF|England|wiki=Adam Webster (footballer, born 1995)
+16|Alireza Jahanbakhsh|FW|Iran|wiki=Alireza Jahanbakhsh
+17|Glenn Murray|FW|England|wiki=Glenn Murray
+18|Aaron Mooy|MF|Australia|wiki=Aaron Mooy
+19|José Izquierdo|FW|Colombia|wiki=José Izquierdo (footballer, born 1992)
+20|Solly March|MF|England|wiki=Solly March
+21|Ezequiel Schelotto|DF|Italy|wiki=Ezequiel Schelotto
+22|Martín Montoya|DF|Spain|wiki=Martín Montoya
+23|Jason Steele|GK|England|wiki=Jason Steele (footballer)
+24|Davy Pröpper|MF|Netherlands|wiki=Davy Pröpper
+25|Beram Kayal|MF|Israel|wiki=Beram Kayal
+27|David Button|GK|England|wiki=David Button
+28|Tudor Băluță|MF|Romania|wiki=Tudor Băluță
+30|Bernardo|DF|Brazil|wiki=Bernardo Fernandes da Silva Junior
+33|Dan Burn|DF|England|wiki=Dan Burn
+44|Aaron Connolly|FW|Republic of Ireland|wiki=Aaron Connolly (footballer, born 2000)
+45|Taylor Richards|MF|England|wiki=Taylor Richards
+46|Steven Alzate|MF|Colombia|wiki=Steven Alzate
+49|Romaric Yapi|DF|France|wiki=Romaric Yapi
+50|Alex Cochrane|MF|England|wiki=Alex Cochrane (footballer)
+51|Archie Davies|DF|England|wiki=Archie Davies
+55|Peter Gwargis|MF|Sweden|wiki=Peter Gwargis
+58|Haydon Roberts|DF|England|wiki=Haydon Roberts
+60|Ryan Longman|MF|England|wiki=Ryan Longman
+71|Jack Spong|MF|England|wiki=Jack Spong (footballer)
+72|Teddy Jenks|MF|England|wiki=Teddy Jenks
+[loaned-out]
+-|Anthony Knockaert|MF|France|wiki=Anthony Knockaert|club=Fulham
+-|Christian Walton|GK|England|wiki=Christian Walton|club=Blackburn Rovers
+-|Matt Clarke|DF|England|wiki=Matthew Clarke (footballer, born 1996)|club=Derby County
+-|Percy Tau|FW|South Africa|wiki=Percy Tau|club=Club Brugge

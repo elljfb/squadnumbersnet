@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Wimbledon_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Hans Segers|GK|Netherlands|wiki=Hans Segers
+2|Kenny Cunningham|DF|Republic of Ireland|wiki=Kenny Cunningham
+3|Alan Kimble|DF|England|wiki=Alan Kimble
+4|Vinnie Jones|MF|Wales|wiki=Vinnie Jones
+5|Dean Blackwell|DF|England|wiki=Dean Blackwell
+6|Scott Fitzgerald|DF|Republic of Ireland|wiki=Scott Fitzgerald (footballer, born 1969)
+7|Øyvind Leonhardsen|MF|Norway|wiki=Øyvind Leonhardsen
+8|Robbie Earle|MF|England|wiki=Robbie Earle
+9|Efan Ekoku|FW|Nigeria|wiki=Efan Ekoku
+10|Dean Holdsworth|FW|England|wiki=Dean Holdsworth
+11|Marcus Gayle|FW|England|wiki=Marcus Gayle
+12|Gary Elkins|DF|England|wiki=Gary Elkins (footballer)
+13|Paul Heald|GK|England|wiki=Paul Heald
+14|Jon Goodman|FW|England|wiki=Jon Goodman
+15|Alan Reeves|DF|England|wiki=Alan Reeves (footballer)
+16|Andy Thorn|DF|England|wiki=Andy Thorn (footballer)
+17|Brian McAllister|DF|Scotland|wiki=Brian McAllister
+18|Neal Ardley|MF|England|wiki=Neal Ardley
+19|Stewart Castledine|MF|England|wiki=Stewart Castledine
+20|Mick Harford|FW|England|wiki=Mick Harford
+21|Chris Perry|DF|England|wiki=Chris Perry (English footballer)
+22|Andy Clarke|FW|England|wiki=Andy Clarke (footballer)
+23|Neil Sullivan|GK|England|wiki=Neil Sullivan
+24|Peter Fear|MF|England|wiki=Peter Fear
+25|Gary Blissett|FW|England|wiki=Gary Blissett
+26|Aidan Newhouse|MF|England|wiki=Aidan Newhouse
+27|Grant Payne|FW|England
+28|Steve Talboys|MF|England|wiki=Steve Talboys
+29|Gerald Dobbs|DF|England|wiki=Gerald Dobbs
+30|Roger Joseph|DF|England|wiki=Roger Joseph
+31|Mark Thomas|MF|England
+32|Justin Skinner|DF|England|wiki=Justin Skinner (footballer, born 1972)
+33|Brendan Murphy|GK|Republic of Ireland|wiki=Brendan Murphy (Meath footballer)
+34|Jason Euell|MF|England|wiki=Jason Euell
+35|Andy Pearce|DF|England|wiki=Andy Pearce
+[left]
+35|Simon Tracey|GK|England|wiki=Simon Tracey|club=Sheffield United

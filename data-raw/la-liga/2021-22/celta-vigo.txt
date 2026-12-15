@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_RC_Celta_de_Vigo_season
+# verified: false
+# captain: Hugo Mallo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Matías Dituro|GK|Argentina|wiki=Matías Dituro|club=Universidad Católica
+2|Hugo Mallo|DF|Spain|wiki=Hugo Mallo
+4|Néstor Araujo|DF|Mexico|wiki=Néstor Araujo
+5|Okay Yokuşlu|MF|Turkey|wiki=Okay Yokuşlu
+6|Denis Suárez|MF|Spain|wiki=Denis Suárez
+7|Thiago Galhardo|FW|Brazil|wiki=Thiago Galhardo|club=Internacional
+8|Fran Beltrán|MF|Spain|wiki=Fran Beltrán
+9|Nolito|FW|Spain|wiki=Nolito
+10|Iago Aspas|FW|Spain|wiki=Iago Aspas
+11|Franco Cervi|MF|Argentina|wiki=Franco Cervi
+13|Rubén Blanco|GK|Spain|wiki=Rubén Blanco
+14|Renato Tapia|MF|Peru|wiki=Renato Tapia
+15|Joseph Aidoo|DF|Ghana|wiki=Joseph Aidoo (Ghanaian footballer)
+16|Miguel Baeza|MF|Spain|wiki=Miguel Baeza (footballer)
+17|David Juncà|DF|Spain|wiki=David Juncà
+17|Javi Galán|DF|Spain|wiki=Javi Galán
+18|Orbelín Pineda|MF|Mexico|wiki=Orbelín Pineda
+19|José Fontán|DF|Spain|wiki=José Fontán
+20|Kevin|DF|Spain|wiki=Kevin Vázquez
+20|Kevin Vázquez|DF|Spain|wiki=Kevin Vázquez Comesaña
+21|Augusto Solari|MF|Argentina|wiki=Augusto Solari
+22|Santi Mina|FW|Spain|wiki=Santi Mina
+23|Brais Méndez|MF|Spain|wiki=Brais Méndez
+24|Jeison Murillo|DF|Colombia|wiki=Jeison Murillo|club=Sampdoria
+28|Carlos Domínguez|DF|Spain|wiki=Carlos Domínguez (Spanish footballer)
+29|Gabri Veiga|MF|Spain|wiki=Gabri Veiga
+33|Hugo Sotelo|MF|Spain|wiki=Hugo Sotelo
+35|Hugo Álvarez|MF|Spain|wiki=Hugo Álvarez (footballer, born 2003)
+36|Alfon|FW|Spain|wiki=Alfon (footballer)
+[loaned-out]
+-|Emre Mor|FW|Turkey|wiki=Emre Mor|club=Fatih Karagümrük
+-|Gabriel Fernández|FW|Uruguay|wiki=Gabriel Fernández (footballer, born 1994)|club=Juárez
+-|Iván Villar|GK|Spain|wiki=Iván Villar|club=Leganés
+-|Sergio Carreira|DF|Spain|wiki=Sergio Carreira|club=Mirandés

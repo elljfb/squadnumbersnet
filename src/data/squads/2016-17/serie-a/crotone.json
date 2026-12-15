@@ -1,0 +1,197 @@
+{
+  "season": "2016-17",
+  "competition": "serie-a",
+  "team": "crotone",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_FC_Crotone_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "fvzmr5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hxdwtg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "bgg6bp",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vsaeaj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "abhbfx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "j4397e",
+      "status": "squad",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": 9,
+      "player": "28qvyg",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "r4mc65",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "h4sqtd",
+      "status": "squad",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": 11,
+      "player": "pgr8ga",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ebzrmf",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6qg6xm",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "eppdac",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 17,
+      "player": "sf8e8r",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "mcj454",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "hpjae2",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "2b8fpd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "epannq",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hdaya9",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7rseb9",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "q3sg9c",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "fx7fcy",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xjsakk",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "p38tzc",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "qfwhtg",
+      "status": "squad",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": 30,
+      "player": "z2tcv2",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "q7hmp3",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "3xqcmd",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "whpbed",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "rmgzn6",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "e5ae5c",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "32thfh",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "x6gzh7",
+      "status": "squad"
+    },
+    {
+      "number": 93,
+      "player": "2pg4bq",
+      "status": "squad"
+    },
+    {
+      "number": 98,
+      "player": "99p3g7",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "4mv6zv",
+      "status": "squad"
+    }
+  ]
+}

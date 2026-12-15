@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Sevilla_FC_season
+# verified: false
+# captain: Fernando Navarro
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mariano Barbosa|GK|Argentina|wiki=Mariano Barbosa
+2|Benoît Trémoulinas|DF|France|wiki=Benoît Trémoulinas
+2|Federico Fazio|DF|Argentina|wiki=Federico Fazio
+3|Fernando Navarro|DF|Spain|wiki=Fernando Navarro (Spanish footballer)
+4|Grzegorz Krychowiak|MF|Poland|wiki=Grzegorz Krychowiak
+5|Diogo Figueiras|DF|Portugal|wiki=Diogo Figueiras
+6|Daniel Carriço|DF|Portugal|wiki=Daniel Carriço
+7|Kevin Gameiro|FW|France|wiki=Kevin Gameiro
+8|Sebastián Cristóforo|MF|Uruguay|wiki=Sebastián Cristóforo
+9|Carlos Bacca|FW|Colombia|wiki=Carlos Bacca
+10|José Antonio Reyes|MF|Spain|wiki=José Antonio Reyes
+11|Cicinho|DF|Brazil|wiki=Cicinho (footballer, born 1986)
+12|Vicente Iborra|MF|Spain|wiki=Vicente Iborra
+13|Beto|GK|Portugal|wiki=Beto (footballer, born 1982)
+14|Iago Aspas|FW|Spain|wiki=Iago Aspas|club=Liverpool
+15|Timothée Kolodziejczak|DF|France|wiki=Timothée Kolodziejczak
+17|Denis Suárez|MF|Spain|wiki=Denis Suárez|club=Barcelona
+18|Gerard Deulofeu|FW|Spain|wiki=Gerard Deulofeu|club=Barcelona
+19|Éver Banega|MF|Argentina|wiki=Éver Banega
+20|Vitolo|MF|Spain|wiki=Vitolo (footballer, born 1989)
+21|Nicolás Pareja|DF|Argentina|wiki=Nicolás Pareja
+22|Aleix Vidal|MF|Spain|wiki=Aleix Vidal
+23|Coke|DF|Spain|wiki=Coke (footballer)
+24|Alejandro Arribas|DF|Spain|wiki=Alejandro Arribas
+25|Stéphane Mbia|MF|Cameroon|wiki=Stéphane Mbia
+26|Luismi|MF|Spain|wiki=Luismi (footballer, born 1992)
+27|Antonio Cotán|MF|Spain|wiki=Antonio Cotán
+29|Sergio Rico|GK|Spain|wiki=Sergio Rico
+30|Juan Muñoz|FW|Spain|wiki=Juan Muñoz Muñoz
+31|Francisco Tena|MF|Spain|wiki=Francisco Tena (footballer, born 1993)
+33|Carlos Fernández|FW|Spain|wiki=Carlos Fernández Luna

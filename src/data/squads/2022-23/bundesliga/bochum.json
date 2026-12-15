@@ -1,0 +1,191 @@
+{
+  "season": "2022-23",
+  "competition": "bundesliga",
+  "team": "bochum",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_VfL_Bochum_season",
+  "verified": false,
+  "captain": "bdwfsx",
+  "entries": [
+    {
+      "number": 1,
+      "player": "75nq7z",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gxfhff",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "r4gk9n",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "b5ndax",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "q55bg5",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "w8sw2m",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "g2abwb",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bdwfsx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "e6ekbx",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "yhnnwf",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "pptr4g",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "4ywdc5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "2shj8k",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "87tvs6",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kzyt9m",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "k62gt3",
+      "status": "squad",
+      "otherClub": "Dynamo Moscow"
+    },
+    {
+      "number": 21,
+      "player": "qxeb24",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "yaz5a8",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "z9he6w",
+      "status": "squad",
+      "otherClub": "Real Valladolid"
+    },
+    {
+      "number": 24,
+      "player": "6jsteb",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3h55xx",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "djrr5b",
+      "status": "squad",
+      "otherClub": "Hamburger SV",
+      "otherTeam": "hamburger-sv"
+    },
+    {
+      "number": 28,
+      "player": "w8nqat",
+      "status": "squad",
+      "otherClub": "Olympiacos"
+    },
+    {
+      "number": 29,
+      "player": "s5vykv",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xafznq",
+      "status": "squad",
+      "otherClub": "Union Berlin",
+      "otherTeam": "union-berlin"
+    },
+    {
+      "number": 31,
+      "player": "aydhm7",
+      "status": "squad",
+      "otherClub": "SC Freiburg",
+      "otherTeam": "freiburg"
+    },
+    {
+      "number": 32,
+      "player": "4zs4gy",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "nmqgeb",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "wkd5vw",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "3bk9dw",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "fdjge8",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "eczz62",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tmpevv",
+      "status": "loaned-out",
+      "otherClub": "St. Pölten"
+    },
+    {
+      "number": null,
+      "player": "kr2f7e",
+      "status": "loaned-out",
+      "otherClub": "RW Essen"
+    }
+  ]
+}

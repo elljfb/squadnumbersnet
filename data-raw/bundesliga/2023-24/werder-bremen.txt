@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_SV_Werder_Bremen_season
+# verified: false
+# captain: Niklas Stark
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jiří Pavlenka|GK|Czech Republic|wiki=Jiří Pavlenka
+2|Olivier Deman|MF|Belgium|wiki=Olivier Deman
+3|Anthony Jung|DF|Germany|wiki=Anthony Jung
+4|Niklas Stark|DF|Germany|wiki=Niklas Stark
+5|Amos Pieper|DF|Germany|wiki=Amos Pieper
+6|Jens Stage|MF|Denmark|wiki=Jens Stage
+7|Marvin Ducksch|FW|Germany|wiki=Marvin Ducksch
+8|Mitchell Weiser|DF|Germany|wiki=Mitchell Weiser
+9|Dawid Kownacki|FW|Poland|wiki=Dawid Kownacki
+10|Leonardo Bittencourt|MF|Germany|wiki=Leonardo Bittencourt
+11|Niclas Füllkrug|FW|Germany|wiki=Niclas Füllkrug
+13|Miloš Veljković|DF|Serbia|wiki=Miloš Veljković
+14|Senne Lynen|MF|Belgium|wiki=Senne Lynen
+17|Justin Njinmah|FW|Germany|wiki=Justin Njinmah
+18|Naby Keïta|MF|Guinea|wiki=Naby Keïta
+19|Rafael Santos Borré|FW|Colombia|wiki=Rafael Santos Borré
+20|Romano Schmid|MF|Austria|wiki=Romano Schmid
+21|Isak Hansen-Aarøen|MF|Norway|wiki=Isak Hansen-Aarøen
+22|Julián Malatini|DF|Argentina|wiki=Julián Malatini
+23|Nicolai Rapp|MF|Germany|wiki=Nicolai Rapp
+24|Oliver Burke|FW|Scotland|wiki=Oliver Burke
+26|Joel Imasuen|FW|United States|wiki=Joel Imasuen
+27|Felix Agu|DF|Germany|wiki=Felix Agu
+28|Ilia Gruev|MF|Bulgaria|wiki=Ilia Gruev (footballer, born 2000)
+28|Skelly Alvero|MF|France|wiki=Skelly Alvero|club=Lyon
+29|Nick Woltemade|FW|Germany|wiki=Nick Woltemade
+30|Michael Zetterer|GK|Germany|wiki=Michael Zetterer
+32|Marco Friedl|DF|Austria|wiki=Marco Friedl
+35|Leon Opitz|MF|Germany|wiki=Leon Opitz
+36|Christian Groß|MF|Germany|wiki=Christian Groß
+38|Dudu|GK|Germany|wiki=Dudu (German footballer)
+[left]
+-|Abdenego Nankishi|FW|Germany|wiki=Abdenego Nankishi|club=Heracles Almelo
+-|Dikeni Salifou|MF|Togo|wiki=Dikeni Salifou|club=Juventus Next Gen
+-|Eren Dinkçi|FW|Germany|wiki=Eren Dinkçi|club=1. FC Heidenheim
+-|Mio Backhaus|GK|Germany|wiki=Mio Backhaus|club=FC Volendam

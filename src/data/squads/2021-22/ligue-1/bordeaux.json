@@ -1,0 +1,208 @@
+{
+  "season": "2021-22",
+  "competition": "ligue-1",
+  "team": "bordeaux",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_FC_Girondins_de_Bordeaux_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "tqgmef",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ytbede",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zxj9ty",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "awgkhh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "9yvxfy",
+      "status": "squad",
+      "otherClub": "Malmö"
+    },
+    {
+      "number": 6,
+      "player": "6ayehp",
+      "status": "squad",
+      "otherClub": "Shakhtar Donetsk"
+    },
+    {
+      "number": 7,
+      "player": "x5zhyn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "aacjz7",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "27ke2e",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "krtyrg",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "esdgzg",
+      "status": "squad",
+      "otherClub": "Boavista"
+    },
+    {
+      "number": 13,
+      "player": "k98aqs",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8q95vh",
+      "status": "squad",
+      "otherClub": "Red Bull Salzburg"
+    },
+    {
+      "number": 15,
+      "player": "mzep9m",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "yer6t6",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xk6aeq",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "fpwwjv",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5xzx3r",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 20,
+      "player": "hmrnvc",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "bysg97",
+      "status": "squad",
+      "otherClub": "Hertha BSC",
+      "otherTeam": "hertha-bsc"
+    },
+    {
+      "number": 22,
+      "player": "d7tbbq",
+      "status": "squad",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 23,
+      "player": "hq23wr",
+      "status": "squad",
+      "otherClub": "VfL Wolfsburg",
+      "otherTeam": "wolfsburg"
+    },
+    {
+      "number": 24,
+      "player": "hza6he",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "7546mx",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "3rjyf9",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "rrv3ak",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "za2fqp",
+      "status": "squad",
+      "otherClub": "Boavista"
+    },
+    {
+      "number": 30,
+      "player": "s4ns9n",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "vkmm3d",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "7af5cx",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "z67wpx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "y8q7mn",
+      "status": "loaned-out",
+      "otherClub": "Mouscron"
+    },
+    {
+      "number": null,
+      "player": "hwsy4f",
+      "status": "loaned-out",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": null,
+      "player": "wq7azb",
+      "status": "loaned-out",
+      "otherClub": "Villefranche"
+    },
+    {
+      "number": null,
+      "player": "5mgme3",
+      "status": "loaned-out",
+      "otherClub": "Atlético Mineiro"
+    },
+    {
+      "number": null,
+      "player": "996bd8",
+      "status": "loaned-out",
+      "otherClub": "Cagliari",
+      "otherTeam": "cagliari"
+    }
+  ]
+}

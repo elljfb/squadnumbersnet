@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Fu%C3%9Fball-Club_Gelsenkirchen-Schalke_04_2003-2004
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Frank Rost|GK|Germany|wiki=Frank Rost
+2|Nico Van Kerckhoven|DF|Belgium|wiki=Nico Van Kerckhoven
+3|Aníbal Matellán|DF|Argentina|wiki=Aníbal Matellán
+4|Darío Rodríguez|DF|Uruguay|wiki=Darío Rodríguez (Uruguayan footballer)
+5|Sven Kmetsch|MF|Germany|wiki=Sven Kmetsch
+6|Tomasz Hajto|DF|Poland|wiki=Tomasz Hajto
+7|Levan K'obiashvili|MF|Georgia|wiki=Levan Kobiashvili
+8|Jörg Böhme|MF|Germany|wiki=Jörg Böhme
+9|Hamit Altıntop|MF|Turkey|wiki=Hamit Altıntop
+10|Gustavo Varela|MF|Uruguay|wiki=Gustavo Varela (footballer, born 1978)
+11|Ebbe Sand|FW|Denmark|wiki=Ebbe Sand
+14|Gerald Asamoah|FW|Ghana|wiki=Gerald Asamoah
+15|Tomasz Wałdoch|DF|Poland|wiki=Tomasz Wałdoch
+16|Kristijan Đorđević|MF|Serbia and Montenegro|wiki=Kristijan Đorđević
+17|Sven Vermant|MF|Belgium|wiki=Sven Vermant
+18|Niels Oude Kamphuis|MF|Netherlands|wiki=Niels Oude Kamphuis
+19|Eduard Glieder|FW|Austria|wiki=Eduard Glieder
+20|Christian Poulsen|MF|Denmark|wiki=Christian Poulsen
+22|Victor Agali|FW|Nigeria|wiki=Victor Agali
+23|Jochen Seitz|MF|Germany|wiki=Jochen Seitz
+26|Mike Hanke|FW|Germany|wiki=Mike Hanke
+27|Oliver Reck|GK|Germany|wiki=Oliver Reck
+28|Fabian Lamotte|DF|Germany|wiki=Fabian Lamotte
+29|Volkan Ünlü|GK|Turkey
+31|Sérgio Pinto|MF|Portugal|wiki=Sérgio Pinto (footballer, born 1980)
+33|Christofer Heimeroth|GK|Germany|wiki=Christofer Heimeroth
+34|Michael Delura|FW|Germany|wiki=Michael Delura
+35|Filip Trojan|FW|Czech Republic|wiki=Filip Trojan
+37|Christian Pander|DF|Germany|wiki=Christian Pander
+39|Thomas Kläsener|DF|Germany

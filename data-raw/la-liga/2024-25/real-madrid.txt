@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Real_Madrid_CF_season
+# verified: false
+# captain: Luka Modrić
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Thibaut Courtois|GK|Belgium|wiki=Thibaut Courtois
+2|Dani Carvajal|DF|Spain|wiki=Dani Carvajal
+3|Éder Militão|DF|Brazil|wiki=Éder Militão
+4|David Alaba|DF|Austria|wiki=David Alaba
+5|Jude Bellingham|MF|England|wiki=Jude Bellingham
+6|Eduardo Camavinga|MF|France|wiki=Eduardo Camavinga
+7|Vinícius Júnior|FW|Brazil|wiki=Vinícius Júnior
+8|Federico Valverde|MF|Uruguay|wiki=Federico Valverde
+9|Kylian Mbappé|FW|France|wiki=Kylian Mbappé
+10|Luka Modrić|MF|Croatia|wiki=Luka Modrić
+11|Rodrygo|FW|Brazil|wiki=Rodrygo
+12|Trent Alexander-Arnold|DF|England|wiki=Trent Alexander-Arnold
+13|Andriy Lunin|GK|Ukraine|wiki=Andriy Lunin
+14|Aurélien Tchouaméni|MF|France|wiki=Aurélien Tchouaméni
+15|Arda Güler|MF|Turkey|wiki=Arda Güler
+16|Endrick|FW|Brazil|wiki=Endrick
+17|Lucas Vázquez|DF|Spain|wiki=Lucas Vázquez
+18|Jesús Vallejo|DF|Spain|wiki=Jesús Vallejo
+19|Dani Ceballos|MF|Spain|wiki=Dani Ceballos
+20|Fran García|DF|Spain|wiki=Fran García (footballer, born 1999)
+21|Brahim Díaz|FW|Morocco|wiki=Brahim Díaz
+22|Antonio Rüdiger|DF|Germany|wiki=Antonio Rüdiger
+23|Ferland Mendy|DF|France|wiki=Ferland Mendy
+24|Dean Huijsen|DF|Spain|wiki=Dean Huijsen
+26|Fran González|GK|Spain|wiki=Fran González (footballer, born 2005)
+30|Gonzalo García|FW|Spain|wiki=Gonzalo García (footballer, born 2004)
+31|Jacobo Ramón|DF|Spain|wiki=Jacobo Ramón
+35|Raúl Asencio|DF|Spain|wiki=Raúl Asencio (footballer, born 2003)
+36|Chema Andrés|MF|Spain|wiki=Chema Andrés
+39|Lorenzo Aguado|DF|Spain|wiki=Lorenzo Aguado
+42|Daniel Yáñez|FW|Spain|wiki=Daniel Yáñez
+43|Diego Aguado|DF|Spain|wiki=Diego Aguado
+44|Víctor Muñoz|FW|Spain|wiki=Víctor Muñoz (footballer, born 2003)

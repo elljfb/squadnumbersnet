@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_FC_Schalke_04_season
+# verified: false
+# captain: Heiko Westermann
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manuel Neuer|GK|Germany|wiki=Manuel Neuer
+2|Heiko Westermann|DF|Germany|wiki=Heiko Westermann
+3|Tore Reginiussen|DF|Norway|wiki=Tore Reginiussen
+4|Benedikt Höwedes|DF|Germany|wiki=Benedikt Höwedes
+5|Marcelo Bordon|DF|Brazil|wiki=Marcelo Bordon
+6|Albert Streit|MF|Germany|wiki=Albert Streit
+7|Hao Junmin|MF|China|wiki=Hao Junmin
+8|Mineiro|MF|Brazil|wiki=Mineiro (footballer, born 1975)
+9|Edu|FW|Brazil|wiki=Edu (footballer, born 1981)
+10|Ivan Rakitić|MF|Croatia|wiki=Ivan Rakitić
+11|Alexander Baumjohann|MF|Germany|wiki=Alexander Baumjohann
+12|Peer Kluge|MF|Germany|wiki=Peer Kluge
+13|Jermaine Jones|MF|Germany|wiki=Jermaine Jones
+14|Gerald Asamoah|FW|Germany|wiki=Gerald Asamoah
+15|Zé Roberto|MF|Brazil|wiki=José Roberto de Oliveira
+16|Jan Morávek|MF|Czech Republic|wiki=Jan Morávek
+17|Jefferson Farfán|FW|Peru|wiki=Jefferson Farfán
+18|Rafinha|DF|Brazil|wiki=Rafinha (footballer, born 1985)
+19|Mario Gavranović|FW|Switzerland|wiki=Mario Gavranović
+20|Vasilios Pliatsikas|MF|Greece|wiki=Vasilios Pliatsikas
+21|Lukas Schmitz|MF|Germany|wiki=Lukas Schmitz
+22|Kevin Kurányi|FW|Germany|wiki=Kevin Kurányi
+23|Emin Yalın|MF|Turkey|wiki=Emin Yalın
+24|Christian Pander|DF|Germany|wiki=Christian Pander
+25|Carlos Zambrano|DF|Peru|wiki=Carlos Zambrano (footballer)
+26|Danny Latza|MF|Germany|wiki=Danny Latza
+27|Vicente Sánchez|FW|Uruguay|wiki=Vicente Sánchez
+28|Christoph Moritz|MF|Germany|wiki=Christoph Moritz
+29|Bogdan Müller|FW|Germany|wiki=Bogdan Müller
+30|Levan Kenia|MF|Georgia|wiki=Levan Kenia
+31|David Loheider|FW|Germany|wiki=David Loheider
+32|Joël Matip|DF|Cameroon|wiki=Joël Matip
+33|Mathias Schober|GK|Germany|wiki=Mathias Schober
+34|Besart Ibraimi|FW|North Macedonia|wiki=Besart Ibraimi
+35|Mohamed Amsif|GK|Germany|wiki=Mohamed Amsif
+39|Marvin Pachan|DF|Germany|wiki=Marvin Pachan
+40|Predrag Stevanović|MF|Serbia|wiki=Predrag Stevanović
+[left]
+3|Levan Kobiashvili|DF|Georgia|wiki=Levan Kobiashvili|club=Hertha BSC
+7|Lewis Holtby|FW|Germany|wiki=Lewis Holtby|club=Bochum
+19|Halil Altıntop|MF|Turkey|wiki=Halil Altıntop|club=Eintracht Frankfurt
+21|Carlos Grossmüller|MF|Uruguay|wiki=Carlos Grossmüller|club=Danubio
+29|Ľuboš Hanzel|DF|Slovakia|wiki=Ľuboš Hanzel|club=Spartak Trnava

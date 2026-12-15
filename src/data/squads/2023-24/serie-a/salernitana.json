@@ -1,0 +1,258 @@
+{
+  "season": "2023-24",
+  "competition": "serie-a",
+  "team": "salernitana",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_US_Salernitana_1919_season",
+  "verified": false,
+  "captain": "fehahn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jwnkdy",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "prrw44",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zfw2by",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "bse8f6",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "pahd3s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fhrymt",
+      "status": "squad",
+      "otherClub": "San Lorenzo"
+    },
+    {
+      "number": 9,
+      "player": "4mv6zv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "rqzds4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ynf9kr",
+      "status": "squad",
+      "otherClub": "Kasımpaşa"
+    },
+    {
+      "number": 13,
+      "player": "9qt7qz",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "w2erdq",
+      "status": "squad",
+      "otherClub": "Granada",
+      "otherTeam": "granada"
+    },
+    {
+      "number": 17,
+      "player": "fehahn",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2mj5m8",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gv5pkh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "j6c4zz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mh33by",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "anm8aw",
+      "status": "squad",
+      "otherClub": "AC Milan",
+      "otherTeam": "ac-milan"
+    },
+    {
+      "number": 25,
+      "player": "8epdmw",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "zzn9es",
+      "status": "squad",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 27,
+      "player": "977jzd",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 33,
+      "player": "txtwzj",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "jj88g5",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "xnwqna",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "z3vc9y",
+      "status": "squad",
+      "otherClub": "Pisa",
+      "otherTeam": "pisa"
+    },
+    {
+      "number": 56,
+      "player": "tqgmef",
+      "status": "squad"
+    },
+    {
+      "number": 59,
+      "player": "vh6y3b",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 62,
+      "player": "62bbtw",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "ar8npd",
+      "status": "squad"
+    },
+    {
+      "number": 98,
+      "player": "93q4zb",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "xehp7d",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "gbt4yc",
+      "status": "left",
+      "otherClub": "Fossombrone"
+    },
+    {
+      "number": null,
+      "player": "tykjqz",
+      "status": "left",
+      "otherClub": "Legnago Salus"
+    },
+    {
+      "number": null,
+      "player": "hkaxcz",
+      "status": "left",
+      "otherClub": "Vis Pesaro"
+    },
+    {
+      "number": null,
+      "player": "b8wb7n",
+      "status": "left",
+      "otherClub": "Atromitos"
+    },
+    {
+      "number": null,
+      "player": "ve4t98",
+      "status": "left",
+      "otherClub": "Servette"
+    },
+    {
+      "number": null,
+      "player": "3mx3ep",
+      "status": "left",
+      "otherClub": "Perugia",
+      "otherTeam": "perugia"
+    },
+    {
+      "number": null,
+      "player": "3ad4hc",
+      "status": "left",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": null,
+      "player": "pp962e",
+      "status": "left",
+      "otherClub": "Hellas Verona",
+      "otherTeam": "hellas-verona"
+    },
+    {
+      "number": null,
+      "player": "3csqyr",
+      "status": "left",
+      "otherClub": "Red Bull Salzburg"
+    },
+    {
+      "number": null,
+      "player": "ca92cn",
+      "status": "left",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": null,
+      "player": "99bt3w",
+      "status": "left",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": null,
+      "player": "aq5qtt",
+      "status": "left",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": null,
+      "player": "vbxntz",
+      "status": "left",
+      "otherClub": "Javor-Matis"
+    }
+  ]
+}

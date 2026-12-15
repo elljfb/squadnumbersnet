@@ -1,0 +1,40 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_ChievoVerona_2003-2004
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Luca Marchegiani|GK|Italy|wiki=Luca Marchegiani
+3|Giuseppe Sculli|FW|Italy|wiki=Giuseppe Sculli
+4|Stefano Morrone|MF|Italy|wiki=Stefano Morrone
+5|Luciano|MF|Brazil|wiki=Luciano (footballer, born 1975)
+6|Maurizio D'Angelo|DF|Italy|wiki=Maurizio D'Angelo
+7|Franco Semioli|MF|Italy|wiki=Franco Semioli
+8|Roberto Baronio|MF|Italy|wiki=Roberto Baronio
+10|Lorenzo D'Anna|DF|Italy|wiki=Lorenzo D'Anna
+11|Amauri|FW|Brazil|wiki=Amauri
+12|Guido Lippi|GK|Italy
+14|Luigi Sala|DF|Italy|wiki=Luigi Sala
+18|Andrea D'Agostino|DF|Italy
+20|Simone Perrotta|MF|Italy|wiki=Simone Perrotta
+22|Alfredo Cariello|MF|Italy|wiki=Alfredo Cariello
+23|Salvatore Lanna|DF|Italy|wiki=Salvatore Lanna
+24|Federico Cossato|FW|Italy|wiki=Federico Cossato
+25|César|DF|Brazil|wiki=César (footballer, born May 1979)
+26|Andrea Zanchetta|MF|Italy|wiki=Andrea Zanchetta
+27|Fabio Moro|DF|Italy|wiki=Fabio Moro
+28|Silva Reis|FW|Brazil
+31|Sergio Pellissier|FW|Italy|wiki=Sergio Pellissier
+33|Marco Malagò|DF|Italy|wiki=Marco Malagò
+40|Higo|MF|Brazil
+43|Andrea Barzagli|DF|Italy|wiki=Andrea Barzagli
+76|Giorgio Frezzolini|GK|Italy|wiki=Giorgio Frezzolini
+77|Enrico Alfonso|GK|Italy|wiki=Enrico Alfonso
+80|Simone Bonomi|DF|Italy|wiki=Simone Bonomi
+81|Mario Santana|MF|Argentina|wiki=Mario Santana
+[left]
+2|John Mensah|DF|Ghana|wiki=John Mensah
+13|Daniele Gastaldello|DF|Italy|wiki=Daniele Gastaldello
+15|Mauricio Pinilla|FW|Chile|wiki=Mauricio Pinilla
+16|Ivone De Franceschi|MF|Italy|wiki=Ivone De Franceschi
+19|Daniele Franceschini|MF|Italy|wiki=Daniele Franceschini
+25|Matteo Paro|FW|Italy|wiki=Matteo Paro

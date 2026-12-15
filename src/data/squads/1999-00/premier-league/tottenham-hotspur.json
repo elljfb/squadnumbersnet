@@ -1,0 +1,174 @@
+{
+  "season": "1999-00",
+  "competition": "premier-league",
+  "team": "tottenham-hotspur",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Tottenham_Hotspur_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "mxn852",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "dd52gq",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "5bf4kn",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4hxbwj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3fbr7c",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "hcavd3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "3c5nbe",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qtsfqp",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "8k4yan",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wdybkx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jmtkwr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "9kcg4v",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "2rwjzm",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "y4q7ra",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "eg82wt",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "45jmer",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "zw7z8d",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "rf2a3j",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "cwtnj2",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xppffb",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "w2gy65",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "8gt775",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ga8xhe",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "e9dmqk",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "756rvp",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7bvhkj",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "4xvnh5",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "dxvst2",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "hezkp8",
+      "status": "left",
+      "otherClub": "Pistoiese"
+    },
+    {
+      "number": 31,
+      "player": "kysa8s",
+      "status": "left",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    },
+    {
+      "number": 33,
+      "player": "6zamb5",
+      "status": "left",
+      "otherClub": "Al Nassr"
+    },
+    {
+      "number": 34,
+      "player": "dhwa5t",
+      "status": "left",
+      "otherClub": "Leyton Orient"
+    }
+  ]
+}

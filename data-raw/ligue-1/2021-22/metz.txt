@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_FC_Metz_season
+# verified: false
+# captain: Dylan Bronn
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|David Oberhauser|GK|France|wiki=David Oberhauser
+2|Dylan Bronn|DF|Tunisia|wiki=Dylan Bronn
+3|Matthieu Udol|DF|France|wiki=Matthieu Udol
+4|Sikou Niakaté|DF|France|wiki=Sikou Niakaté|club=Guingamp
+5|Jemerson|DF|Brazil|wiki=Jemerson
+6|Kévin N'Doram|MF|France|wiki=Kévin N'Doram
+7|Ibrahima Niane|FW|Senegal|wiki=Ibrahima Niane
+8|Boubacar Traoré|MF|Mali|wiki=Boubacar Traoré (footballer, born 2001)
+9|Nicolas de Préville|FW|France|wiki=Nicolas de Préville
+10|Farid Boulaya|MF|Algeria|wiki=Farid Boulaya
+11|Opa Nguette|MF|Senegal|wiki=Opa Nguette
+13|Fali Candé|DF|Guinea-Bissau|wiki=Fali Candé
+14|Vincent Pajot|MF|France|wiki=Vincent Pajot
+15|Pape Matar Sarr|MF|Senegal|wiki=Pape Matar Sarr|club=Tottenham Hotspur
+16|Alexandre Oukidja|GK|Algeria|wiki=Alexandre Oukidja
+17|Thomas Delaine|DF|France|wiki=Thomas Delaine
+18|Fabien Centonze|DF|France|wiki=Fabien Centonze
+19|Habib Maïga|MF|Ivory Coast|wiki=Habib Maïga
+23|Boubakar Kouyaté|DF|Mali|wiki=Boubakar Kouyaté
+24|Lenny Joseph|FW|France|wiki=Lenny Joseph
+26|Pape Ndiaga Yade|FW|Mauritania|wiki=Pape Ndiaga Yade
+27|Jean-Armel Kana-Biyik|DF|Cameroon|wiki=Jean-Armel Kana-Biyik
+28|Manuel Cabit|DF|Martinique|wiki=Manuel Cabit
+29|Lenny Lacroix|DF|France|wiki=Lenny Lacroix
+30|Marc-Aurèle Caillard|GK|France|wiki=Marc-Aurèle Caillard
+32|Ibrahim Amadou|MF|France|wiki=Ibrahim Amadou
+34|Louis Mafouta|FW|Central African Republic|wiki=Louis Mafouta|club=Neuchâtel Xamax
+40|Ousmane Ba|GK|Senegal|wiki=Ousmane Ba
+[loaned-out]
+-|Ababacar Lô|DF|Senegal|wiki=Ababacar Lô|club=Cholet
+-|Ablie Jallow|MF|Gambia|wiki=Ablie Jallow|club=Seraing
+-|Amadou Dia N'Diaye|FW|Senegal|wiki=Amadou Dia N'Diaye|club=Le Mans FC
+-|Amine Bassi|MF|Morocco|wiki=Amine Bassi|club=Barnsley
+-|Cheikh Sabaly|MF|Senegal|wiki=Cheikh Sabaly|club=Quevilly-Rouen
+-|Georges Mikautadze|FW|Georgia|wiki=Georges Mikautadze|club=Seraing
+-|Guillaume Dietsch|GK|France|wiki=Guillaume Dietsch|club=Seraing
+-|Lamine Gueye|FW|Senegal|wiki=Lamine Gueye (footballer)|club=Paris FC
+-|Maïdine Douane|MF|France|wiki=Maïdine Douane|club=Seraing
+-|Mathieu Cachbach|MF|Belgium|wiki=Mathieu Cachbach|club=Seraing
+-|Rayan Djedje|DF|France|wiki=Rayan Djedje|club=Seraing
+-|Sami Lahssaini|MF|Belgium|wiki=Sami Lahssaini|club=Seraing
+-|Sofiane Alakouch|DF|Morocco|wiki=Sofiane Alakouch|club=Lausanne-Sport
+-|Vagner Gonçalves|FW|Cape Verde|wiki=Vagner Gonçalves (Cape Verdean footballer)|club=FC Sion
+-|Warren Tchimbembé|MF|Congo|wiki=Warren Tchimbembé|club=CD Mirandés
+-|Youssef Maziz|MF|France|wiki=Youssef Maziz|club=Seraing

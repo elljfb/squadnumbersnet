@@ -1,0 +1,165 @@
+{
+  "season": "2003-04",
+  "competition": "bundesliga",
+  "team": "bayer-leverkusen",
+  "source": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Bayer_04_Leverkusen_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "pdwacb",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hn3xfj",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qjwky7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zjfaw8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "y682gy",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rvgf4b",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vjmjgy",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "8r4rnx",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "96rw9d",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "88a6z8",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ft2m4m",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "xsjdpb",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "5j7ewn",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kcjag5",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ymmbxa",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "c8kcfx",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "2eq379",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "jr2mzj",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "hpvb4m",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "n8pawz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "45kd85",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "2z8pyn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "37chqa",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "98gsdr",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "j57r3z",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "efs6zd",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "5gfsvx",
+      "status": "left",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 15,
+      "player": "yx62yq",
+      "status": "left",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 24,
+      "player": "kgh5bn",
+      "status": "left",
+      "otherClub": "LR Ahlen"
+    },
+    {
+      "number": 31,
+      "player": "rm8dmp",
+      "status": "left",
+      "otherClub": "Hamburg"
+    }
+  ]
+}

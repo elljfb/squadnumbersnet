@@ -1,0 +1,227 @@
+{
+  "season": "2024-25",
+  "competition": "bundesliga",
+  "team": "stuttgart",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_VfB_Stuttgart_season",
+  "verified": false,
+  "captain": "d3a2e3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "rwht3c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "98vjv7",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hjefra",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4zgf8g",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3phvsh",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "d3a2e3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8f5w4y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "pespwa",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5hhfrt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "25hs2g",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 11,
+      "player": "23zf6m",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2v24ge",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "sqnry2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "hy3py2",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "28yyyq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "esf26c",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ajga6z",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "e926d6",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "zdf29p",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "yckbwq",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "j7bhnr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "qzgckw",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ssxngh",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "etsep7",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xt2tbg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "db5mse",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "yr5jda",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8gf285",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "rw77jq",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "sqv5cs",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "5g293m",
+      "status": "squad",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    },
+    {
+      "number": 33,
+      "player": "pxp4q5",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 36,
+      "player": "29wdaf",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "eftadp",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "8ecrgv",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "y8qz3r",
+      "status": "squad"
+    },
+    {
+      "number": 53,
+      "player": "4p2662",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "5fhsf9",
+      "status": "loaned-out",
+      "otherClub": "Union Berlin",
+      "otherTeam": "union-berlin"
+    },
+    {
+      "number": null,
+      "player": "3y26vm",
+      "status": "loaned-out",
+      "otherClub": "Partizan"
+    },
+    {
+      "number": null,
+      "player": "yg8dkk",
+      "status": "loaned-out",
+      "otherClub": "Zürich"
+    },
+    {
+      "number": null,
+      "player": "p5kbbb",
+      "status": "loaned-out",
+      "otherClub": "Karlsruher SC",
+      "otherTeam": "karlsruher"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Rayo_Vallecano_season
+# verified: false
+# captain: David Cobeño
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|David Cobeño|GK|Spain|wiki=David Cobeño
+2|Tito|DF|Spain|wiki=Roberto Román Triguero
+3|Nacho|DF|Spain|wiki=Nacho (footballer, born 1989)
+4|Antonio Amaya|DF|Spain|wiki=Antonio Amaya
+5|José Dorado|DF|Spain|wiki=José Antonio Dorado
+6|Ousseynou Cissé|MF|Mali|wiki=Ousseynou Cissé
+7|Miku|FW|Venezuela|wiki=Miku (footballer)
+8|Raúl Baena|MF|Spain|wiki=Raúl Baena
+9|Manucho|FW|Angola|wiki=Manucho
+10|Roberto Trashorras|MF|Spain|wiki=Roberto Trashorras
+11|Adri Embarba|MF|Spain|wiki=Adri Embarba
+12|Luis Fariña|MF|Argentina|wiki=Luis Fariña|club=Benfica
+13|Juan Carlos|GK|Spain|wiki=Juan Carlos Martín Corral
+14|Pablo Hernández|MF|Spain|wiki=Pablo Hernández (footballer, born 1985)|club=Al-Arabi
+15|Răzvan Raț|DF|Romania|wiki=Răzvan Raț
+16|Zhang Chengdong|MF|China|wiki=Zhang Chengdong|club=Beijing Guoan
+17|Quini|DF|Spain|wiki=Quini (footballer, born 1989)
+18|Zé Castro|DF|Portugal|wiki=Zé Castro
+19|Lass Bangoura|MF|Guinea|wiki=Lass Bangoura
+20|Patrick Ebert|MF|Germany|wiki=Patrick Ebert
+21|Jozabed|MF|Spain|wiki=Jozabed
+23|Bebé|FW|Portugal|wiki=Bebé|club=Benfica
+24|Javi Guerra|FW|Spain|wiki=Javi Guerra (footballer, born 1982)
+25|Toño|GK|Spain|wiki=Antonio Rodríguez Martínez
+27|Diego Llorente|DF|Spain|wiki=Diego Llorente|club=Real Madrid
+[loaned-out]
+-|Álex Moreno|MF|Spain|wiki=Alexandre Moreno Lopera|club=Elche
+-|Diego Aguirre|MF|Spain|wiki=Diego Aguirre Parra|club=Oviedo
+-|Johan Mojica|DF|Colombia|wiki=Johan Mojica|club=Valladolid

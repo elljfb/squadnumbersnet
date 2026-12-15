@@ -1,0 +1,251 @@
+{
+  "season": "2010-11",
+  "competition": "ligue-1",
+  "team": "monaco",
+  "source": "https://en.wikipedia.org/wiki/2010%E2%80%9311_AS_Monaco_FC_season",
+  "verified": false,
+  "captain": "fzfgrd",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9axzsp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "adkk8a",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "dmbbpx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vk8fkx",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "gmd7xj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "yw42jm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "hsdbd9",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c8wzve",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "4n93wz",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "pm8mxw",
+      "status": "squad",
+      "otherClub": "Motagua"
+    },
+    {
+      "number": 10,
+      "player": "d9zfyh",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "73t72v",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "9jh9bp",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "w3pe9f",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "45ewpc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "77kkmh",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ds3wqe",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8aak5e",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fzfgrd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dxar7e",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "c6t88s",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "565623",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "kxq4rm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "pjssbe",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ty6p3t",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pdvsmp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "m8ky87",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4p3ngg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "7ny8sp",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ppf59n",
+      "status": "squad",
+      "otherClub": "Montpellier",
+      "otherTeam": "montpellier"
+    },
+    {
+      "number": 28,
+      "player": "z2kkbp",
+      "status": "squad",
+      "otherClub": "Zenit"
+    },
+    {
+      "number": 29,
+      "player": "pqy8em",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "e6aeg5",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "z7c9mn",
+      "status": "squad",
+      "otherClub": "CSKA Moscow"
+    },
+    {
+      "number": 32,
+      "player": "9kvfd4",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "944raw",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "kfarye",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "bwg4c6",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "brnded",
+      "status": "loaned-out",
+      "otherClub": "Nantes",
+      "otherTeam": "nantes"
+    },
+    {
+      "number": null,
+      "player": "pdd3c7",
+      "status": "loaned-out",
+      "otherClub": "Laval"
+    },
+    {
+      "number": null,
+      "player": "n4pgqg",
+      "status": "loaned-out",
+      "otherClub": "Vasco da Gama"
+    },
+    {
+      "number": null,
+      "player": "3vn7ht",
+      "status": "loaned-out",
+      "otherClub": "Metz",
+      "otherTeam": "metz"
+    },
+    {
+      "number": null,
+      "player": "amqx2k",
+      "status": "loaned-out",
+      "otherClub": "Caen",
+      "otherTeam": "caen"
+    },
+    {
+      "number": null,
+      "player": "x5pm27",
+      "status": "loaned-out",
+      "otherClub": "Tours"
+    },
+    {
+      "number": null,
+      "player": "zpeagk",
+      "status": "loaned-out",
+      "otherClub": "Clermont",
+      "otherTeam": "clermont"
+    }
+  ]
+}

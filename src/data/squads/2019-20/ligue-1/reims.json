@@ -1,0 +1,183 @@
+{
+  "season": "2019-20",
+  "competition": "ligue-1",
+  "team": "reims",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Stade_de_Reims_season",
+  "verified": false,
+  "captain": "vp3pcx",
+  "entries": [
+    {
+      "number": 1,
+      "player": "eqwpkm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yhpp8a",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vp3pcx",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nmzr3c",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "76z9m3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "4gst78",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4tyenh",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "87j52f",
+      "status": "squad",
+      "otherClub": "VfB Stuttgart",
+      "otherTeam": "stuttgart"
+    },
+    {
+      "number": 10,
+      "player": "y9qpfr",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cer2qq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "rqzds4",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "e27t4e",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "xncmtd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "s48zqt",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fwjarj",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "z4fm83",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "rrv3ak",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mys48h",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ejard3",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "gfhyxq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jqx8pk",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "w95v88",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "bms3vv",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9skmwt",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "rvqjcq",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "hxsqpx",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "7as59p",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "5hw9xw",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "25hs2g",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rxmkvz",
+      "status": "loaned-out",
+      "otherClub": "Bastia-Borgo"
+    },
+    {
+      "number": null,
+      "player": "xd62z9",
+      "status": "loaned-out",
+      "otherClub": "Gazélec Ajaccio",
+      "otherTeam": "gazelec-ajaccio"
+    },
+    {
+      "number": null,
+      "player": "4wz55v",
+      "status": "loaned-out",
+      "otherClub": "Oostende"
+    },
+    {
+      "number": null,
+      "player": "2mh5zz",
+      "status": "loaned-out",
+      "otherClub": "Boulogne",
+      "otherTeam": "boulogne"
+    }
+  ]
+}

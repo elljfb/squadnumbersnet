@@ -1,0 +1,26 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Tottenham_Hotspur_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Hugo Lloris|GK|France|wiki=Hugo Lloris
+3|Danny Rose|DF|England|wiki=Danny Rose (footballer, born 1990)
+4|Toby Alderweireld|DF|Belgium|wiki=Toby Alderweireld
+5|Jan Vertonghen|DF|Belgium|wiki=Jan Vertonghen
+6|Davinson Sánchez|DF|Colombia|wiki=Davinson Sánchez
+7|Son Heung-min|FW|South Korea|wiki=Son Heung-min
+8|Harry Winks|MF|England|wiki=Harry Winks
+10|Harry Kane|FW|England|wiki=Harry Kane
+11|Erik Lamela|FW|Argentina|wiki=Erik Lamela
+15|Eric Dier|MF|England|wiki=Eric Dier
+17|Moussa Sissoko|MF|France|wiki=Moussa Sissoko
+18|Giovani Lo Celso|MF|Argentina|wiki=Giovani Lo Celso
+19|Ryan Sessegnon|FW|England|wiki=Ryan Sessegnon
+20|Dele Alli|MF|England|wiki=Dele Alli
+21|Juan Foyth|DF|Argentina|wiki=Juan Foyth
+22|Paulo Gazzaniga|GK|Argentina|wiki=Paulo Gazzaniga
+23|Steven Bergwijn|FW|Netherlands|wiki=Steven Bergwijn
+24|Serge Aurier|DF|Ivory Coast|wiki=Serge Aurier
+27|Lucas Moura|FW|Brazil|wiki=Lucas Moura
+28|Tanguy Ndombele|MF|France|wiki=Tanguy Ndombele
+30|Gedson Fernandes|MF|Portugal|wiki=Gedson Fernandes
+33|Ben Davies|DF|Wales|wiki=Ben Davies (footballer, born 1993)

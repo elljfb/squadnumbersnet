@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Sport-Club_Freiburg_2025-2026
+# verified: false
+# captain: Christian Günter
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Noah Atubolu|GK|Germany|wiki=Noah Atubolu
+3|Philipp Lienhart|DF|Austria|wiki=Philipp Lienhart
+5|Anthony Jung|DF|Germany|wiki=Anthony Jung
+6|Patrick Osterhage|DF|Germany|wiki=Patrick Osterhage
+7|Derry Scherhant|FW|Germany|wiki=Derry Scherhant
+8|Maximilian Eggestein|MF|Germany|wiki=Maximilian Eggestein
+9|Lucas Höler|FW|Germany|wiki=Lucas Höler
+11|Daniel-Kofi Kyereh|MF|Ghana|wiki=Daniel-Kofi Kyereh
+14|Yuito Suzuki|MF|Japan|wiki=Yuito Suzuki
+17|Lukas Kübler|DF|Germany|wiki=Lukas Kübler
+18|Eren Dinkçi|FW|Turkey|wiki=Eren Dinkçi
+19|Jan-Niklas Beste|FW|Germany|wiki=Jan-Niklas Beste
+20|Junior Adamu|FW|Austria|wiki=Junior Adamu
+21|Florian Müller|GK|Germany|wiki=Florian Müller (footballer, born 1997)
+22|Cyriaque Irié|FW|Burkina Faso|wiki=Cyriaque Irié
+23|Florent Muslija|MF|Kosovo|wiki=Florent Muslija
+24|Jannik Huth|GK|Germany|wiki=Jannik Huth
+26|Maximilian Philipp|FW|Germany|wiki=Maximilian Philipp
+27|Nicolas Höfler|MF|Germany|wiki=Nicolas Höfler
+28|Matthias Ginter|DF|Germany|wiki=Matthias Ginter
+29|Philipp Treu|DF|Germany|wiki=Philipp Treu
+30|Christian Günter|DF|Germany|wiki=Christian Günter
+31|Igor Matanović|FW|Croatia|wiki=Igor Matanović
+32|Vincenzo Grifo|MF|Italy|wiki=Vincenzo Grifo
+33|Jordy Makengo|DF|France|wiki=Jordy Makengo
+37|Max Rosenfelder|DF|Germany|wiki=Max Rosenfelder
+38|Michael Gregoritsch|FW|Austria|wiki=Michael Gregoritsch
+42|Ritsu Dōan|MF|Japan|wiki=Ritsu Dōan
+43|Bruno Ogbus|DF|Switzerland
+44|Johan Manzambi|MF|Switzerland|wiki=Johan Manzambi
+[left]
+34|Merlin Röhl|MF|Germany|wiki=Merlin Röhl

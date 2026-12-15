@@ -1,0 +1,46 @@
+# source: https://it.wikipedia.org/wiki/Empoli_Football_Club_1998-1999
+# verified: false
+# captain: Daniele Baldini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Matteo Sereni|GK|Italy|wiki=Matteo Sereni
+2|Pietro Fusco|DF|Italy|wiki=Pietro Fusco
+3|Raffaele Cerbone|FW|Italy
+4|Alessandro Pane|MF|Italy|wiki=Alessandro Pane
+5|Daniele Baldini|DF|Italy|wiki=Daniele Baldini
+6|Fábio Eduardo Cribari|DF|Brazil|wiki=Binho (footballer, born 1975)
+7|Giorgio Lucenti|MF|Italy|wiki=Giorgio Lucenti
+8|Stefano Morrone|MF|Italy|wiki=Stefano Morrone
+9|Marco Carparelli|FW|Italy|wiki=Marco Carparelli
+10|Giovanni Martusciello|MF|Italy|wiki=Giovanni Martusciello
+11|Arturo Di Napoli|FW|Italy|wiki=Arturo Di Napoli
+12|Giacomo Mazzi|GK|Italy
+14|Pierpaolo Bisoli|MF|Italy|wiki=Pierpaolo Bisoli
+15|Max Tonetto|DF|Italy|wiki=Max Tonetto
+16|Michele Fusi|MF|Italy
+17|Stefano Simoncelli|DF|Italy
+18|Massimiliano Cappellini|FW|Italy|wiki=Massimiliano Cappellini
+19|Roberto Chiappara|MF|Italy
+20|Claudio Bonomi|MF|Italy|wiki=Claudio Bonomi
+21|Stefano Bianconi|DF|Italy|wiki=Stefano Bianconi
+22|Davide Quironi|GK|Italy
+23|Tommaso Dei|DF|Italy
+24|Davor Tancik|MF|Serbia and Montenegro
+25|Vincenzo Grella|MF|Australia|wiki=Vince Grella
+26|Andrea Cupi|DF|Italy|wiki=Andrea Cupi
+27|Zoumana Camara|DF|France|wiki=Zoumana Camara
+28|Francesco D'Aniello|MF|Italy
+29|Marcelo Zalayeta|FW|Uruguay|wiki=Marcelo Zalayeta
+31|Ibrahiman Scandroglio|MF|Italy
+32|Marco Marchionni|MF|Italy|wiki=Marco Marchionni
+33|Simone Del Nero|MF|Italy|wiki=Simone Del Nero
+-|Emílson Sánchez Cribari|DF|Brazil|wiki=Emílson Cribari
+[left]
+3|Riccardo Allegretti|MF|Italy|wiki=Riccardo Allegretti
+8|Fabio Artico|FW|Italy|wiki=Fabio Artico
+11|Vincenzo Palumbo|FW|Italy|wiki=Vincenzo Palumbo
+16|Gianluca Porro|MF|Italy
+25|Siniša Janković|MF|Serbia and Montenegro|wiki=Siniša Janković
+27|Paco Soares|FW|Brazil
+30|David D'Antoni|MF|Italy|wiki=David D'Antoni

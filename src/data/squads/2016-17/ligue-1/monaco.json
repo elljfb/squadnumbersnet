@@ -1,0 +1,279 @@
+{
+  "season": "2016-17",
+  "competition": "ligue-1",
+  "team": "monaco",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_AS_Monaco_FC_season",
+  "verified": false,
+  "captain": "jbcchk",
+  "entries": [
+    {
+      "number": 1,
+      "player": "rf9mvx",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "q8txa6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "5a8jda",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mrd9rm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ezaq4r",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "h92xnw",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "jbcchk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "m6rh7t",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "kxm4gq",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "84fg6e",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "98f4fa",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2e93jt",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kfarye",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "de9vnn",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6hycx5",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "85bz3e",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2rmk78",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rm6jk9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "aetqja",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "2dfe4t",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "2szrmy",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "4hyrdc",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "wbg8zz",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "vmvxcx",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "arayqt",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "9pxbsz",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "cecc2h",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "8pfdat",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "44efx8",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "kyscqx",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "95t9h6",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "97cgkc",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "rntheh",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "g9r3cx",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "eahh8w",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cefwpw",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "6fqd88",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7tnxan",
+      "status": "loaned-out",
+      "otherClub": "Bastia",
+      "otherTeam": "bastia"
+    },
+    {
+      "number": null,
+      "player": "h9ncfn",
+      "status": "loaned-out",
+      "otherClub": "Sporting Gijón",
+      "otherTeam": "sporting-gijon"
+    },
+    {
+      "number": null,
+      "player": "nx576k",
+      "status": "loaned-out",
+      "otherClub": "Rio Ave"
+    },
+    {
+      "number": null,
+      "player": "t3yeq4",
+      "status": "loaned-out",
+      "otherClub": "Ajaccio",
+      "otherTeam": "ajaccio"
+    },
+    {
+      "number": null,
+      "player": "k9cwj6",
+      "status": "loaned-out",
+      "otherClub": "Red Star"
+    },
+    {
+      "number": null,
+      "player": "eq5ky2",
+      "status": "loaned-out",
+      "otherClub": "Sporting Gijón",
+      "otherTeam": "sporting-gijon"
+    },
+    {
+      "number": null,
+      "player": "wggrdt",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "7gpch5",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "5m2x35",
+      "status": "loaned-out",
+      "otherClub": "Union Saint-Gilloise"
+    },
+    {
+      "number": null,
+      "player": "hvwzcd",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "ywtqsp",
+      "status": "loaned-out",
+      "otherClub": "Lille",
+      "otherTeam": "lille"
+    },
+    {
+      "number": null,
+      "player": "dew6pj",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "jhf4pg",
+      "status": "loaned-out",
+      "otherClub": "Nancy",
+      "otherTeam": "nancy"
+    }
+  ]
+}

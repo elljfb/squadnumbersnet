@@ -1,0 +1,321 @@
+{
+  "season": "2026-27",
+  "competition": "serie-a",
+  "team": "fiorentina",
+  "source": "https://en.wikipedia.org/wiki/ACF_Fiorentina",
+  "verified": false,
+  "captain": "kj6289",
+  "entries": [
+    {
+      "number": 2,
+      "player": "qe88f9",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "tez3mh",
+      "status": "squad",
+      "otherClub": "Tottenham"
+    },
+    {
+      "number": 4,
+      "player": "kp26rk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qke6xd",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "qr6zpk",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wta7vk",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "5qakse",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 19,
+      "player": "5wfmf6",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "x6nzqz",
+      "status": "squad",
+      "otherClub": "Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": 21,
+      "player": "7szygf",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "y7hvs5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jebw2a",
+      "status": "squad",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": 27,
+      "player": "bjgdmk",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "66mna5",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 29,
+      "player": "vdcn92",
+      "status": "squad",
+      "otherClub": "Leeds United",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": 30,
+      "player": "y2xcr7",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 32,
+      "player": "2jn2bt",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "mf6wv2",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "cpnepq",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "kj6289",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "ckmrwg",
+      "status": "squad"
+    },
+    {
+      "number": 53,
+      "player": "cewb37",
+      "status": "squad"
+    },
+    {
+      "number": 65,
+      "player": "8h6zsf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "fdfqwf",
+      "status": "loaned-out",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": null,
+      "player": "556bd4",
+      "status": "loaned-out",
+      "otherClub": "Le Havre",
+      "otherTeam": "le-havre"
+    },
+    {
+      "number": null,
+      "player": "nbapph",
+      "status": "loaned-out",
+      "otherClub": "Pergolettese"
+    },
+    {
+      "number": null,
+      "player": "twge7d",
+      "status": "loaned-out",
+      "otherClub": "Monza",
+      "otherTeam": "monza"
+    },
+    {
+      "number": null,
+      "player": "f69s3x",
+      "status": "loaned-out",
+      "otherClub": "Alcione Milano"
+    },
+    {
+      "number": null,
+      "player": "3m34sa",
+      "status": "loaned-out",
+      "otherClub": "Mantova"
+    },
+    {
+      "number": null,
+      "player": "8gw57c",
+      "status": "loaned-out",
+      "otherClub": "Argentinos Juniors"
+    },
+    {
+      "number": null,
+      "player": "hgjeag",
+      "status": "loaned-out",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": null,
+      "player": "2gzmdn",
+      "status": "loaned-out",
+      "otherClub": "Juve Stabia"
+    },
+    {
+      "number": null,
+      "player": "tadje7",
+      "status": "loaned-out",
+      "otherClub": "Cagliari",
+      "otherTeam": "cagliari"
+    },
+    {
+      "number": null,
+      "player": "z85f8d",
+      "status": "loaned-out",
+      "otherClub": "Empoli",
+      "otherTeam": "empoli"
+    },
+    {
+      "number": null,
+      "player": "n3gfy4",
+      "status": "loaned-out",
+      "otherClub": "Carrarese"
+    },
+    {
+      "number": null,
+      "player": "2rs96r",
+      "status": "loaned-out",
+      "otherClub": "Dolomiti Bellunesi"
+    },
+    {
+      "number": null,
+      "player": "chyvgw",
+      "status": "loaned-out",
+      "otherClub": "River Plate"
+    },
+    {
+      "number": null,
+      "player": "nba3vz",
+      "status": "loaned-out",
+      "otherClub": "Cesena",
+      "otherTeam": "cesena"
+    },
+    {
+      "number": null,
+      "player": "gs8qhb",
+      "status": "loaned-out",
+      "otherClub": "Venezia",
+      "otherTeam": "venezia"
+    },
+    {
+      "number": null,
+      "player": "dbmdjz",
+      "status": "loaned-out",
+      "otherClub": "Bari",
+      "otherTeam": "bari"
+    },
+    {
+      "number": null,
+      "player": "6aax4m",
+      "status": "loaned-out",
+      "otherClub": "Como",
+      "otherTeam": "como"
+    },
+    {
+      "number": null,
+      "player": "3thjqy",
+      "status": "loaned-out",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": null,
+      "player": "nj42xv",
+      "status": "loaned-out",
+      "otherClub": "Alcione Milano"
+    },
+    {
+      "number": null,
+      "player": "s2fbj6",
+      "status": "loaned-out",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": null,
+      "player": "wgcw9j",
+      "status": "loaned-out",
+      "otherClub": "Treviso",
+      "otherTeam": "treviso"
+    },
+    {
+      "number": null,
+      "player": "f4f59d",
+      "status": "loaned-out",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": null,
+      "player": "9rp4fm",
+      "status": "loaned-out",
+      "otherClub": "Schalke 04",
+      "otherTeam": "schalke-04"
+    },
+    {
+      "number": null,
+      "player": "3z6a2n",
+      "status": "loaned-out",
+      "otherClub": "Venezia",
+      "otherTeam": "venezia"
+    },
+    {
+      "number": null,
+      "player": "fkkd42",
+      "status": "loaned-out",
+      "otherClub": "Avellino"
+    },
+    {
+      "number": null,
+      "player": "d9p45s",
+      "status": "loaned-out",
+      "otherClub": "Carrarese"
+    },
+    {
+      "number": null,
+      "player": "g43yvt",
+      "status": "loaned-out",
+      "otherClub": "Arzignano Valchiampo"
+    }
+  ]
+}

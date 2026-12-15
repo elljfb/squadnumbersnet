@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Villarreal_CF_season
+# verified: false
+# captain: Santi Cazorla
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Asenjo|GK|Spain|wiki=Sergio Asenjo
+2|Mario Gaspar|DF|Spain|wiki=Mario Gaspar Pérez
+3|Raúl Albiol|DF|Spain|wiki=Raúl Albiol
+4|Pau Torres|DF|Spain|wiki=Pau Torres (footballer, born 1997)
+5|Santiago Cáseres|MF|Argentina|wiki=Santiago Cáseres
+6|Ramiro Funes Mori|DF|Argentina|wiki=Ramiro Funes Mori
+7|Gerard|FW|Spain|wiki=Gerard Moreno
+8|Santi Cazorla|MF|Spain|wiki=Santi Cazorla
+9|Carlos Bacca|FW|Colombia|wiki=Carlos Bacca
+10|Vicente Iborra|MF|Spain|wiki=Vicente Iborra
+11|Samuel Chukwueze|MF|Nigeria|wiki=Samuel Chukwueze
+13|Andrés Fernández|GK|Spain|wiki=Andrés Fernández (footballer, born December 1986)
+14|Manu Trigueros|MF|Spain|wiki=Manu Trigueros
+15|Manu Morlanes|MF|Spain|wiki=Manu Morlanes
+16|Xavi Quintillà|DF|Spain|wiki=Xavi Quintillà
+17|Karl Toko Ekambi|FW|Cameroon|wiki=Karl Toko Ekambi
+17|Paco Alcácer|FW|Spain|wiki=Paco Alcácer
+18|Alberto Moreno|DF|Spain|wiki=Alberto Moreno
+19|André-Frank Zambo Anguissa|MF|Cameroon|wiki=André-Frank Zambo Anguissa|club=Fulham
+20|Rubén Peña|DF|Spain|wiki=Rubén Peña
+21|Bruno|MF|Spain|wiki=Bruno Soriano
+22|Leo Suárez|MF|Argentina|wiki=Leonardo Suárez
+22|Sofian Chakla|DF|Morocco|wiki=Sofian Chakla
+23|Moi Gómez|MF|Spain|wiki=Moi Gómez
+24|Javi Ontiveros|MF|Spain|wiki=Javier Ontiveros
+25|Mariano Barbosa|GK|Argentina|wiki=Mariano Barbosa
+28|Sergio Lozano|MF|Spain|wiki=Sergio Lozano (footballer)
+32|Álex Baena|MF|Spain|wiki=Álex Baena
+34|Fernando Niño|FW|Spain|wiki=Fernando Niño (footballer, born 2000)
+36|Migue Leal|DF|Spain|wiki=Migue Leal
+[loaned-out]
+-|Akram Afif|FW|Qatar|wiki=Akram Afif|club=Al-Sadd
+-|Alfonso Pedraza|MF|Spain|wiki=Alfonso Pedraza|club=Real Betis
+-|Álvaro González|DF|Spain|wiki=Álvaro González (footballer, born 1990)|club=Marseille
+-|Dani Raba|FW|Spain|wiki=Dani Raba|club=Huesca
+-|Enes Ünal|FW|Turkey|wiki=Enes Ünal|club=Valladolid
+-|Enric Franquesa|DF|Spain|wiki=Enric Franquesa|club=Mirandés
+-|Jaume Costa|DF|Spain|wiki=Jaume Costa|club=Valencia
+-|Miguelón|DF|Spain|wiki=Miguelón (footballer)|club=Huesca

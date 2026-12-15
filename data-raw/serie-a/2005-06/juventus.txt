@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Juventus_FC_season
+# verified: false
+# captain: Alessandro Del Piero
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gianluigi Buffon|GK|Italy|wiki=Gianluigi Buffon
+2|Alessandro Birindelli|DF|Italy|wiki=Alessandro Birindelli
+3|Giorgio Chiellini|DF|Italy|wiki=Giorgio Chiellini
+4|Patrick Vieira|MF|France|wiki=Patrick Vieira
+6|Robert Kovač|DF|Croatia|wiki=Robert Kovač
+7|Gianluca Pessotto|DF|Italy|wiki=Gianluca Pessotto
+8|Emerson|MF|Brazil|wiki=Emerson Ferreira da Rosa
+8|Emerson|MF|Brazil|wiki=Emerson (footballer, born 1976)
+9|Zlatan Ibrahimović|FW|Sweden|wiki=Zlatan Ibrahimović
+10|Alessandro Del Piero|FW|Italy|wiki=Alessandro Del Piero
+11|Pavel Nedvěd|MF|Czech Republic|wiki=Pavel Nedvěd
+12|Chimenti|GK|Italy|wiki=Antonio Chimenti
+14|Federico Balzaretti|DF|Italy|wiki=Federico Balzaretti
+15|Domenico Criscito|DF|Italy|wiki=Domenico Criscito
+16|Mauro Camoranesi|MF|Italy|wiki=Mauro Camoranesi
+17|David Trezeguet|FW|France|wiki=David Trezeguet
+18|Adrian Mutu|FW|Romania|wiki=Adrian Mutu
+19|Gianluca Zambrotta|MF|Italy|wiki=Gianluca Zambrotta
+20|Manuele Blasi|MF|Italy|wiki=Manuele Blasi
+21|Lilian Thuram|DF|France|wiki=Lilian Thuram
+22|Landry Bonnefoi|GK|France|wiki=Landry Bonnefoi
+23|Giuliano Giannichedda|MF|Italy|wiki=Giuliano Giannichedda
+24|Rubén Olivera|MF|Uruguay|wiki=Rubén Olivera
+25|Marcelo Zalayeta|FW|Uruguay|wiki=Marcelo Zalayeta
+26|Gladstone|DF|Brazil|wiki=Gladstone (footballer)
+27|Jonathan Zebina|DF|France|wiki=Jonathan Zebina
+28|Fabio Cannavaro|DF|Italy|wiki=Fabio Cannavaro
+32|Christian Abbiati|GK|Italy|wiki=Christian Abbiati|club=AC Milan
+43|Claudio Scarzanella|GK|Italy|wiki=Claudio Scarzanella
+44|Michele Paolucci|FW|Italy|wiki=Michele Paolucci
+50|Samon Reider Rodríguez|MF|Cuba|wiki=Samon Reider Rodríguez
+60|Claudio Marchisio|MF|Italy|wiki=Claudio Marchisio

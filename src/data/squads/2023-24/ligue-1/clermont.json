@@ -1,0 +1,196 @@
+{
+  "season": "2023-24",
+  "competition": "ligue-1",
+  "team": "clermont",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Clermont_Foot_season",
+  "verified": false,
+  "captain": "b5453s",
+  "entries": [
+    {
+      "number": 1,
+      "player": "kx7qmt",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "zg9scz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3jgrrn",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vxtxra",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 5,
+      "player": "tm6rhv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "hqtayq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "4cckrx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "nfmac2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zeenxq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ytc4wf",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "bk6zgf",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "tdh8hj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6c4dhd",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "42374y",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ewa728",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ehxsye",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "b5453s",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "re89pz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6jsde8",
+      "status": "squad",
+      "otherClub": "Spartak Moscow"
+    },
+    {
+      "number": 25,
+      "player": "fycgxp",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "w264rn",
+      "status": "squad",
+      "otherClub": "Lille",
+      "otherTeam": "lille"
+    },
+    {
+      "number": 91,
+      "player": "bvw49b",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "pzq83a",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "79e4dk",
+      "status": "squad",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    },
+    {
+      "number": 99,
+      "player": "sxr766",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "f72qz3",
+      "status": "loaned-out",
+      "otherClub": "Biel-Bienne"
+    },
+    {
+      "number": null,
+      "player": "dsavkp",
+      "status": "loaned-out",
+      "otherClub": "Trélissac"
+    },
+    {
+      "number": null,
+      "player": "yaxtpw",
+      "status": "loaned-out",
+      "otherClub": "Dunkerque"
+    },
+    {
+      "number": null,
+      "player": "bnr92y",
+      "status": "loaned-out",
+      "otherClub": "Austria Lustenau"
+    },
+    {
+      "number": null,
+      "player": "cta24a",
+      "status": "loaned-out",
+      "otherClub": "Chamalières"
+    },
+    {
+      "number": null,
+      "player": "3trgnt",
+      "status": "loaned-out",
+      "otherClub": "Biel-Bienne"
+    },
+    {
+      "number": null,
+      "player": "yhywpf",
+      "status": "loaned-out",
+      "otherClub": "Francs Borains"
+    },
+    {
+      "number": null,
+      "player": "d9jemm",
+      "status": "loaned-out",
+      "otherClub": "Biel-Bienne"
+    },
+    {
+      "number": null,
+      "player": "zmpcxf",
+      "status": "loaned-out",
+      "otherClub": "Austria Lustenau"
+    }
+  ]
+}

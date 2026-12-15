@@ -1,0 +1,156 @@
+{
+  "season": "2024-25",
+  "competition": "bundesliga",
+  "team": "heidenheim",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_1._FC_Heidenheim_season",
+  "verified": false,
+  "captain": "nk6e23",
+  "entries": [
+    {
+      "number": 1,
+      "player": "5e4qtj",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nk6e23",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "adqyww",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6mbpan",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3adwjc",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "rvaaqy",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dtz2nr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2fb9p4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "kedc96",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 12,
+      "player": "a7gk6h",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2v24ge",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 14,
+      "player": "me3pb9",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fpchky",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "5ynkhw",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9fnz29",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8hfa5t",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "74wtct",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ae94rf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wndvjn",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zvg6ne",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "77r3ht",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "86dbdn",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "gj8n3n",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "bdc4ab",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "ha9q7z",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "cvred2",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "84t5af",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "g22ktp",
+      "status": "loaned-out",
+      "otherClub": "Karlsruher SC",
+      "otherTeam": "karlsruher"
+    }
+  ]
+}

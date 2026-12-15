@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Newcastle_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Martin Dúbravka|GK|Slovakia|wiki=Martin Dúbravka
+2|Ciaran Clark|DF|Republic of Ireland|wiki=Ciaran Clark
+3|Paul Dummett|DF|Wales|wiki=Paul Dummett
+5|Fabian Schär|DF|Switzerland|wiki=Fabian Schär
+6|Jamaal Lascelles|DF|England|wiki=Jamaal Lascelles
+7|Joelinton|MF|Brazil|wiki=Joelinton
+8|Jonjo Shelvey|MF|England|wiki=Jonjo Shelvey
+9|Callum Wilson|FW|England|wiki=Callum Wilson (footballer, born 1992)
+10|Allan Saint-Maximin|MF|France|wiki=Allan Saint-Maximin
+11|Matt Ritchie|DF|Scotland|wiki=Matt Ritchie
+12|Jamal Lewis|DF|Northern Ireland|wiki=Jamal Lewis (footballer)
+13|Matt Targett|DF|England|wiki=Matt Targett
+14|Isaac Hayden|MF|England|wiki=Isaac Hayden
+15|Kieran Trippier|DF|England|wiki=Kieran Trippier
+16|Jeff Hendrick|MF|Republic of Ireland|wiki=Jeff Hendrick
+17|Emil Krafth|DF|Sweden|wiki=Emil Krafth
+18|Federico Fernández|DF|Argentina|wiki=Federico Fernández (footballer)
+19|Javier Manquillo|DF|Spain|wiki=Javier Manquillo
+20|Chris Wood|FW|New Zealand|wiki=Chris Wood (footballer, born 1991)
+21|Ryan Fraser|MF|Scotland|wiki=Ryan Fraser
+23|Jacob Murphy|MF|England|wiki=Jacob Murphy
+24|Miguel Almirón|MF|Paraguay|wiki=Miguel Almirón
+26|Karl Darlow|GK|England|wiki=Karl Darlow
+27|Freddie Woodman|GK|England|wiki=Freddie Woodman
+28|Joe Willock|MF|England|wiki=Joe Willock
+33|Dan Burn|DF|England|wiki=Dan Burn
+34|Dwight Gayle|FW|England|wiki=Dwight Gayle
+36|Sean Longstaff|MF|England|wiki=Sean Longstaff
+39|Bruno Guimarães|MF|Brazil|wiki=Bruno Guimarães

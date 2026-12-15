@@ -1,0 +1,217 @@
+{
+  "season": "2018-19",
+  "competition": "ligue-1",
+  "team": "nantes",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_FC_Nantes_season",
+  "verified": false,
+  "captain": "9cf5np",
+  "entries": [
+    {
+      "number": 1,
+      "player": "6twfhk",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "d6nkqc",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "anhw8r",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "v4zzdg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xbvyw7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "jd8gq8",
+      "status": "squad",
+      "otherClub": "Anderlecht"
+    },
+    {
+      "number": 5,
+      "player": "ghz588",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "j2dxdb",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fxchcx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "fe4z8g",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "vjeakv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "c2f9a2",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 11,
+      "player": "mh5sxz",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jhbps4",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "aetqja",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 13,
+      "player": "wbbqxn",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 14,
+      "player": "nwtj7a",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "dn34dp",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "m2qrrr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "yxzeck",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "xd9cgk",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xx9b8c",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "sk4jag",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hawaee",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "398dnz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mhb67m",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "96h7ha",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "7546mx",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "dwebj3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "6kgbn9",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "6ym53a",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "9cf5np",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "svcnsv",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "g4vbmy",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "w32p4g",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "apm8ks",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "yyrf82",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "sz52da",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "9amg7a",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "34yvhw",
+      "status": "loaned-out",
+      "otherClub": "Al-Raed"
+    }
+  ]
+}

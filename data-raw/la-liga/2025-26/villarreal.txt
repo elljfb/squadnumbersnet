@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Villarreal_CF_season
+# verified: false
+# captain: Juan Foyth
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Luiz Júnior|GK|Brazil|wiki=Luiz Júnior (footballer, born 2001)
+2|Logan Costa|DF|Cape Verde|wiki=Logan Costa
+3|Adrià Altimira|DF|Spain|wiki=Adrià Altimira
+3|Alex Freeman|DF|United States|wiki=Alex Freeman
+4|Rafa Marín|DF|Spain|wiki=Rafa Marín|club=Napoli
+5|Willy Kambwala|DF|DR Congo|wiki=Willy Kambwala
+6|Manor Solomon|FW|Israel|wiki=Manor Solomon
+7|Gerard Moreno|FW|Spain|wiki=Gerard Moreno
+8|Juan Foyth|DF|Argentina|wiki=Juan Foyth
+9|Georges Mikautadze|FW|Georgia|wiki=Georges Mikautadze
+10|Dani Parejo|MF|Spain|wiki=Dani Parejo
+11|Alfon González|FW|Spain|wiki=Alfon (footballer)|club=Sevilla
+11|Ilias Akhomach|FW|Morocco|wiki=Ilias Akhomach
+12|Renato Veiga|DF|Portugal|wiki=Renato Veiga
+13|Diego Conde|GK|Spain|wiki=Diego Conde
+14|Santi Comesaña|MF|Spain|wiki=Santi Comesaña
+15|Santiago Mouriño|DF|Uruguay|wiki=Santiago Mouriño
+16|Thomas Partey|MF|Ghana|wiki=Thomas Partey
+17|Tajon Buchanan|MF|Canada|wiki=Tajon Buchanan
+18|Pape Gueye|MF|Senegal|wiki=Pape Gueye
+19|Nicolas Pépé|FW|Ivory Coast|wiki=Nicolas Pépé
+20|Alberto Moleiro|MF|Spain|wiki=Alberto Moleiro
+21|Tani Oluwaseyi|FW|Canada|wiki=Tani Oluwaseyi
+21|Yéremy Pino|FW|Spain|wiki=Yéremy Pino
+22|Ayoze Pérez|FW|Spain|wiki=Ayoze Pérez
+23|Sergi Cardona|DF|Spain|wiki=Sergi Cardona
+24|Alfonso Pedraza|DF|Spain|wiki=Alfonso Pedraza
+25|Arnau Tenas|GK|Spain|wiki=Arnau Tenas
+26|Pau Navarro|DF|Spain|wiki=Pau Navarro (footballer)
+29|Karl Etta Eyong|FW|Cameroon|wiki=Karl Etta Eyong
+32|Hugo López|FW|Spain|wiki=Hugo López (footballer, born 2007)
+33|Dani Budesca|DF|Spain|wiki=Dani Budesca
+33|Pau Cabanes|FW|Spain|wiki=Pau Cabanes
+37|Carlos Maciá|MF|Spain|wiki=Carlos Maciá
+38|Alassane Diatta|MF|Senegal|wiki=Alassane Diatta
+[loaned-out]
+-|Álex Forés|FW|Spain|wiki=Álex Forés|club=Oviedo
+-|Carlos Romero|DF|Spain|wiki=Carlos Romero (footballer, born 2001)|club=Espanyol
+-|Dani Requena|MF|Spain|wiki=Dani Requena|club=Córdoba
+-|Ramon Terrats|MF|Spain|wiki=Ramon Terrats|club=Espanyol
+-|Thiago Fernández|MF|Argentina|wiki=Thiago Fernández|club=Oviedo
+-|Thiago Ojeda|MF|Argentina|wiki=Thiago Ojeda|club=Cultural Leonesa
+-|Toni Tamarit|FW|Spain|wiki=Toni Tamarit|club=Mirandés

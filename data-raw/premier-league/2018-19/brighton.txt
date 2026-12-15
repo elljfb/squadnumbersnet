@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Brighton_%26_Hove_Albion_F.C._season
+# verified: false
+# captain: Bruno
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mathew Ryan|GK|Australia|wiki=Mathew Ryan
+2|Bruno|DF|Spain|wiki=Bruno (footballer, born 1980)
+3|Gaëtan Bong|DF|Cameroon|wiki=Gaëtan Bong
+4|Shane Duffy|DF|Republic of Ireland|wiki=Shane Duffy
+5|Lewis Dunk|DF|England|wiki=Lewis Dunk
+6|Dale Stephens|MF|England|wiki=Dale Stephens (footballer)
+7|Beram Kayal|MF|Israel|wiki=Beram Kayal
+8|Yves Bissouma|MF|Mali|wiki=Yves Bissouma
+9|Jürgen Locadia|FW|Netherlands|wiki=Jürgen Locadia
+10|Florin Andone|FW|Romania|wiki=Florin Andone
+11|Anthony Knockaert|MF|France|wiki=Anthony Knockaert
+13|Pascal Groß|MF|Germany|wiki=Pascal Groß
+14|Leon Balogun|DF|Nigeria|wiki=Leon Balogun
+16|Alireza Jahanbakhsh|FW|Iran|wiki=Alireza Jahanbakhsh
+17|Glenn Murray|FW|England|wiki=Glenn Murray
+19|José Izquierdo|FW|Colombia|wiki=José Izquierdo (footballer, born 1992)
+20|Solly March|MF|England|wiki=Solly March
+21|Ezequiel Schelotto|DF|Italy|wiki=Ezequiel Schelotto
+22|Martín Montoya|DF|Spain|wiki=Martín Montoya
+23|Jason Steele|GK|England|wiki=Jason Steele (footballer)
+24|Davy Pröpper|MF|Netherlands|wiki=Davy Pröpper
+27|David Button|GK|England|wiki=David Button
+29|Markus Suttner|DF|Austria|wiki=Markus Suttner
+30|Bernardo|DF|Brazil|wiki=Bernardo Fernandes da Silva Junior
+30|Bernardo|DF|Brazil|wiki=Bernardo (footballer, born 1995)
+33|Dan Burn|DF|England|wiki=Dan Burn
+35|Ben Barclay|DF|England|wiki=Ben Barclay
+42|Viktor Gyökeres|FW|Sweden|wiki=Viktor Gyökeres
+44|Aaron Connolly|FW|Republic of Ireland|wiki=Aaron Connolly (footballer, born 2000)
+58|Will Collar|MF|England|wiki=Will Collar
+[loaned-out]
+25|Tomer Hemed|FW|Israel|wiki=Tomer Hemed|club=Queens Park Rangers
+26|Percy Tau|FW|South Africa|wiki=Percy Tau|club=Saint-Gilloise
+31|Christian Walton|GK|England|wiki=Christian Walton|club=Wigan Athletic
+36|Richie Towell|FW|Republic of Ireland|wiki=Richie Towell|club=Rotherham United
+-|Alexis Mac Allister|MF|Argentina|wiki=Alexis Mac Allister|club=Argentinos Juniors

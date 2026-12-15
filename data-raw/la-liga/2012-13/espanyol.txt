@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_RCD_Espanyol_season
+# verified: false
+# captain: Cristian Álvarez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Cristian Álvarez|GK|Argentina|wiki=Cristian Darío Álvarez
+2|Felipe Mattioni|DF|Brazil|wiki=Felipe Mattioni
+3|Raúl Rodríguez|DF|Spain|wiki=Raúl Rodríguez (footballer)
+4|Víctor Sánchez|MF|Spain|wiki=Víctor Sánchez Mata
+5|Sergio Tejera|MF|Spain|wiki=Sergio Tejera
+6|Juan Forlín|DF|Argentina|wiki=Juan Forlín
+7|Raúl Baena|MF|Spain|wiki=Raúl Baena
+8|Christian Stuani|FW|Uruguay|wiki=Christian Stuani
+9|Sergio García|FW|Spain|wiki=Sergio García de la Fuente
+10|Joan Verdú|MF|Spain|wiki=Joan Verdú (footballer)
+12|Samuele Longo|FW|Italy|wiki=Samuele Longo|club=Inter Milan
+13|Kiko Casilla|GK|Spain|wiki=Kiko Casilla
+15|Héctor Moreno|DF|Mexico|wiki=Héctor Moreno (footballer)
+16|Javi López|DF|Spain|wiki=Javi López (footballer, born 1986)
+17|Martin Petrov|MF|Bulgaria|wiki=Martin Petrov
+18|Joan Capdevila|DF|Spain|wiki=Joan Capdevila
+19|Diego Colotto|DF|Argentina|wiki=Diego Colotto
+20|Simão Sabrosa|MF|Portugal|wiki=Simão Sabrosa
+22|Mubarak Wakaso|MF|Ghana|wiki=Mubarak Wakaso
+23|Cristian Gómez|MF|Spain|wiki=Cristian Gómez García
+24|Christian Alfonso|MF|Spain|wiki=Christian Alfonso López
+27|Víctor Álvarez|DF|Spain|wiki=Víctor Álvarez Delgado
+[loaned-out]
+-|Adrián Luna|MF|Uruguay|wiki=Adrián Luna|club=Nacional
+-|Isaías|MF|Spain|wiki=Isaías Sánchez|club=Ponferradina
+-|Jordi Amat|DF|Spain|wiki=Jordi Amat (footballer)|club=Rayo Vallecano
+-|Juan Albín|MF|Uruguay|wiki=Juan Ángel Albín|club=Nacional
+-|Thievy Bifouma|FW|France|wiki=Thievy Bifouma|club=Las Palmas

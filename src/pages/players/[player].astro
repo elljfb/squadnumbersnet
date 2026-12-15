@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ShirtNumber from '../../components/ShirtNumber.astro';
+import TeamMark from '../../components/TeamMark.astro';
+import { playersWithPages, playerHistory, playerParam, url, POSITION_LABEL, type Player } from '../../lib/data';
+
+export async function getStaticPaths() {
+  const players = await playersWithPages();
+  return players.map((player) => ({ params: { player: playerParam(player) }, props: { player } }));
+}
+
+const { player } = Astro.props as { player: Player };
+const history = await playerHistory(player.id);
+const current = history.find((a) => a.status === 'squad' && a.season.current) ?? history[0];
+const parent = history.find((a) => a.status === 'loaned-out' && a.season.id === current?.season.id);
+
+const nowPlaying = current?.season.current && current.status === 'squad';
+const numberText = (n: number | null) => (n !== null ? `number ${n}` : 'no squad number');
+const summary = !current
+  ? `${player.name} squad number history.`
+  : nowPlaying
+    ? `${player.name} wears ${numberText(current.number)} for ${current.team.name} in ${current.season.label}.`
+    : `${player.name} last wore ${numberText(current.number)} for ${current.team.name}, in ${current.season.label}.`;
+const clubs = new Set(history.map((a) => a.team.id)).size;
+const numbersWorn = new Set(history.filter((a) => a.number !== null && a.status !== 'loaned-out').map((a) => a.number)).size;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: player.name,
+  nationality: player.nationality,
+  ...(current && current.status === 'squad' ? { memberOf: { '@type': 'SportsTeam', name: current.team.name } } : {}),
+  url: new URL(url.player(player), Astro.site).href,
+};
+---
+<BaseLayout title={`${player.name} squad number`} description={`${summary} Full squad number history: ${numbersWorn} ${numbersWorn === 1 ? 'number' : 'numbers'} at ${clubs} ${clubs === 1 ? 'club' : 'clubs'}.`}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <div class="wrap">
+    <header class="page-head">
+      <Breadcrumbs items={current
+        ? [{ label: current.competition.name, href: url.league(current.competition) }, { label: 'Players', href: url.leaguePlayers(current.competition) }, { label: player.name }]
+        : [{ label: 'Players', href: url.players() }, { label: player.name }]} />
+      <div style="display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap">
+        {current && <ShirtNumber number={current.number} team={current.team} size="lg" />}
+        <div>
+          <h1 style="margin:0 0 .35rem">{player.name}</h1>
+          <ul class="meta">
+            <li><strong>{POSITION_LABEL[player.position]}</strong></li>
+            <li>{player.nationality}</li>
+            {current && <li><a href={url.team(current.team)}>{current.team.name}</a>{current.isCaptain && <> · <span class="tag captain">Captain</span></>}</li>}
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <p class="lede">
+      {summary}
+      {current?.status === 'squad' && current.otherClub && (
+        <> {player.name} is on loan from {current.otherTeam ? <a href={url.team(current.otherTeam)}>{current.otherClub}</a> : current.otherClub}{parent && parent.number !== null ? `, where the registered number is #${parent.number}` : ''}.</>
+      )}
+      {current?.status === 'loaned-out' && current.otherClub && (
+        <> {player.name} is currently out on loan at {current.otherTeam ? <a href={url.team(current.otherTeam)}>{current.otherClub}</a> : current.otherClub}.</>
+      )}
+    </p>
+
+    <h2>Squad number history</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Season</th><th>No.</th><th>Club</th><th>Competition</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+          {history.map((a) => (
+            <tr>
+              <td><a href={url.teamSeason(a.team, a.season)}>{a.season.label}</a></td>
+              <td class="num">
+                {a.number !== null
+                  ? <a href={url.number(a.number)} title={`Everyone wearing #${a.number}`}><ShirtNumber number={a.number} team={a.team} /></a>
+                  : <ShirtNumber number={null} team={a.team} />}
+              </td>
+              <td><span style="display:inline-flex;align-items:center;gap:.5rem"><TeamMark team={a.team} size="sm" /><a href={url.team(a.team)}>{a.team.name}</a></span></td>
+              <td class="muted">{a.competition.name}</td>
+              <td>
+                {a.status === 'squad'
+                  ? (a.otherClub ? <span class="tag loan">On loan</span> : <span class="muted">First team</span>)
+                  : a.status === 'left'
+                    ? <span class="muted">Left during season{a.otherClub ? ` (to ${a.otherClub})` : ''}</span>
+                    : <span class="muted">Out on loan{a.otherClub ? ` to ${a.otherClub}` : ''}</span>}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</BaseLayout>

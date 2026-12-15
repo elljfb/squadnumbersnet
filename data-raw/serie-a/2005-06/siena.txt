@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Siena_2005-2006
+# verified: false
+# captain: Enrico Chiesa
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+2|Paolo Negro|DF|Italy|wiki=Paolo Negro
+3|Gianluca Falsini|DF|Italy|wiki=Gianluca Falsini
+5|Francesco Colonnese|DF|Italy|wiki=Francesco Colonnese
+6|Simone Vergassola|MF|Italy|wiki=Simone Vergassola
+7|Igor Tudor|DF|Croatia|wiki=Igor Tudor
+10|Enrico Chiesa|FW|Italy|wiki=Enrico Chiesa
+11|Rey Volpato|FW|Italy|wiki=Rej Volpato
+12|Davide Zomer|GK|Italy
+14|Marco Fortin|GK|Italy|wiki=Marco Fortin
+16|Tomás Guzmán|FW|Paraguay|wiki=Tomás Guzmán
+17|Douglas Ricardo Packer|MF|Brazil|wiki=Douglas Packer
+18|Pasquale Iadaresta|FW|Italy
+19|Matteo Paro|MF|Italy|wiki=Matteo Paro
+20|Tomas Locatelli|MF|Italy|wiki=Tomas Locatelli
+23|Roberto D'Aversa|MF|Italy|wiki=Roberto D'Aversa
+30|Cristian Molinaro|DF|Italy|wiki=Cristian Molinaro
+31|Paolo Foglio|DF|Italy|wiki=Paolo Foglio
+35|Francesco Cozza|MF|Italy|wiki=Francesco Cozza (footballer)
+46|Daniele Gastaldello|DF|Italy|wiki=Daniele Gastaldello
+66|Nicola Legrottaglie|DF|Italy|wiki=Nicola Legrottaglie
+75|Alberto|MF|Brazil|wiki=Alberto Valentim
+77|Luca Antonini|MF|Italy|wiki=Luca Antonini
+81|Anssi Jaakkola|GK|Finland|wiki=Anssi Jaakkola
+81|Erjon Bogdani|FW|Albania|wiki=Erjon Bogdani
+83|Antonio Mirante|GK|Italy|wiki=Antonio Mirante
+90|Daniele Portanova|DF|Italy|wiki=Daniele Portanova
+[left]
+4|Michele Mignani|DF|Italy|wiki=Michele Mignani
+9|Roberto Nanni|FW|Argentina|wiki=Roberto Nanni
+21|Massimo Marazzina|FW|Italy|wiki=Massimo Marazzina
+26|Jonathan Bachini|MF|Italy|wiki=Jonathan Bachini

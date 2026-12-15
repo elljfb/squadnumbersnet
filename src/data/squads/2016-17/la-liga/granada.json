@@ -1,0 +1,289 @@
+{
+  "season": "2016-17",
+  "competition": "la-liga",
+  "team": "granada",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Granada_CF_season",
+  "verified": false,
+  "captain": "tgwtwq",
+  "entries": [
+    {
+      "number": 1,
+      "player": "cm7pvc",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "fdyrhp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vp67jc",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "9kf4a9",
+      "status": "squad",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": 4,
+      "player": "32gx6h",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 5,
+      "player": "59wdq9",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 6,
+      "player": "tgwtwq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "yxfwm3",
+      "status": "squad",
+      "otherClub": "Borussia Dortmund",
+      "otherTeam": "borussia-dortmund"
+    },
+    {
+      "number": 7,
+      "player": "v6v2te",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "cyjxtr",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bvk6x6",
+      "status": "squad",
+      "otherClub": "Panathinaikos"
+    },
+    {
+      "number": 9,
+      "player": "sg699g",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 10,
+      "player": "6zajaa",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 11,
+      "player": "j25yft",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "63nrcx",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 12,
+      "player": "t4pxj8",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "9qt7qz",
+      "status": "squad",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    },
+    {
+      "number": 14,
+      "player": "zyc7ah",
+      "status": "squad",
+      "otherClub": "Swansea City",
+      "otherTeam": "swansea-city"
+    },
+    {
+      "number": 15,
+      "player": "9e67tq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zcqqww",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "w67hz7",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 18,
+      "player": "tgfp68",
+      "status": "squad",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    },
+    {
+      "number": 19,
+      "player": "vf4faf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xqm9s2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hawaee",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ey2m5q",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mqb23z",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "v3nsrs",
+      "status": "squad",
+      "otherClub": "Real Sociedad",
+      "otherTeam": "real-sociedad"
+    },
+    {
+      "number": 24,
+      "player": "5vh2bb",
+      "status": "squad",
+      "otherClub": "Dynamo Kyiv"
+    },
+    {
+      "number": 25,
+      "player": "vams7v",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "t6mgz8",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 29,
+      "player": "kgcwn8",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6bbrng",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "w8metz",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 35,
+      "player": "fpfxcd",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": null,
+      "player": "97z4by",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    },
+    {
+      "number": null,
+      "player": "rnxqtr",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": null,
+      "player": "7h2r9c",
+      "status": "loaned-out",
+      "otherClub": "Racing Club"
+    },
+    {
+      "number": null,
+      "player": "8avntw",
+      "status": "loaned-out",
+      "otherClub": "Eibar",
+      "otherTeam": "eibar"
+    },
+    {
+      "number": null,
+      "player": "rzf6rj",
+      "status": "loaned-out",
+      "otherClub": "CSKA Sofia"
+    },
+    {
+      "number": null,
+      "player": "4y4zwv",
+      "status": "loaned-out",
+      "otherClub": "Marítimo"
+    },
+    {
+      "number": null,
+      "player": "v64p97",
+      "status": "loaned-out",
+      "otherClub": "Atibaia"
+    },
+    {
+      "number": null,
+      "player": "txxder",
+      "status": "loaned-out",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": null,
+      "player": "a8cmj5",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": null,
+      "player": "8hta7a",
+      "status": "loaned-out",
+      "otherClub": "Murcia",
+      "otherTeam": "murcia"
+    },
+    {
+      "number": null,
+      "player": "hesxjc",
+      "status": "loaned-out",
+      "otherClub": "Huachipato"
+    }
+  ]
+}

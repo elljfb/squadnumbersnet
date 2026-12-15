@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_West_Ham_United_F.C._season
+# verified: false
+# captain: Matthew Upson
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Robert Green|GK|England|wiki=Robert Green
+3|Herita Ilunga|DF|DR Congo|wiki=Herita Ilunga
+4|Daniel Gabbidon|DF|Wales|wiki=Daniel Gabbidon
+4|Danny Gabbidon|DF|Wales|wiki=Danny Gabbidon
+7|Kieron Dyer|MF|England|wiki=Kieron Dyer
+8|Scott Parker|MF|England|wiki=Scott Parker (footballer)
+8|Scott Parker|MF|England|wiki=Scott Parker
+9|Ilan|FW|Brazil|wiki=Ilan Araujo Dall'Igna
+10|Guillermo Franco|FW|Mexico|wiki=Guillermo Franco
+11|Mido|FW|Egypt|wiki=Mido (footballer)|club=Middlesbrough
+12|Carlton Cole|FW|England|wiki=Carlton Cole
+13|Luis Boa Morte|MF|Portugal|wiki=Luis Boa Morte
+13|Luís Boa Morte|MF|Portugal|wiki=Luís Boa Morte
+14|Radoslav Kovac|MF|Czech Republic|wiki=Radoslav Kovac
+14|Radoslav Kováč|MF|Czech Republic|wiki=Radoslav Kováč
+15|Matthew Upson|DF|England|wiki=Matthew Upson
+16|Mark Noble|MF|England|wiki=Mark Noble
+17|Benni McCarthy|FW|South Africa|wiki=Benni McCarthy
+18|Jonathan Spector|DF|United States|wiki=Jonathan Spector
+19|Freddie Sears|FW|England|wiki=Freddie Sears
+19|James Collins|DF|Wales|wiki=James Collins (footballer, born 1983)
+20|Julien Faubert|MF|France|wiki=Julien Faubert
+21|Valon Behrami|MF|Switzerland|wiki=Valon Behrami
+22|Manuel da Costa|DF|Portugal|wiki=Manuel da Costa (footballer, born 1986)
+23|Hérita Ilunga|DF|DR Congo|wiki=Hérita Ilunga
+24|Frank Nouble|FW|England|wiki=Frank Nouble
+28|Kyel Reid|MF|England|wiki=Kyel Reid
+28|Péter Kurucz|GK|Hungary|wiki=Péter Kurucz
+29|Marek Štěch|GK|Czech Republic|wiki=Marek Štěch
+30|James Tomkins|DF|England|wiki=James Tomkins (footballer)
+31|Jack Collison|MF|Wales|wiki=Jack Collison
+32|Alessandro Diamanti|MF|Italy|wiki=Alessandro Diamanti
+33|Fabio Daprela|DF|Switzerland|wiki=Fabio Daprela
+33|Fabio Daprelà|DF|Switzerland|wiki=Fabio Daprelà
+35|Josh Payne|MF|England|wiki=Josh Payne
+36|Anthony Edgar|MF|England|wiki=Anthony Edgar
+41|Zavon Hines|FW|England|wiki=Zavon Hines
+44|Bondz N'Gala|DF|England|wiki=Bondz N'Gala
+45|Jordan Spence|DF|England|wiki=Jordan Spence
+46|Junior Stanislas|MF|England|wiki=Junior Stanislas
+-|Luis Jimenez|MF|Chile|wiki=Luis Antonio Jiménez|club=Inter
+[loaned-out]
+44|Bondz Ngala|DF|England|wiki=Bondz Ngala|club=Plymouth Argyle
+-|Hólmar Örn Eyjólfsson|DF|Iceland|wiki=Hólmar Örn Eyjólfsson|club=Roeselare
+-|Matt Fry|DF|England|wiki=Matt Fry|club=Charlton Athletic

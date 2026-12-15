@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_SV_Werder_Bremen_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Andreas Reinke|GK|Germany|wiki=Andreas Reinke
+3|Petri Pasanen|DF|Finland|wiki=Petri Pasanen
+4|Naldo|DF|Brazil|wiki=Naldo (footballer, born 1982)
+5|Pierre Womé|DF|Cameroon|wiki=Pierre Womé
+6|Frank Baumann|MF|Germany|wiki=Frank Baumann (footballer)
+7|Jurica Vranješ|MF|Croatia|wiki=Jurica Vranješ
+8|Clemens Fritz|MF|Germany|wiki=Clemens Fritz
+9|Markus Rosenberg|FW|Sweden|wiki=Markus Rosenberg
+10|Diego|MF|Brazil|wiki=Diego (footballer, born 1985)
+11|Miroslav Klose|FW|Germany|wiki=Miroslav Klose
+14|Aaron Hunt|MF|Germany|wiki=Aaron Hunt
+15|Patrick Owomoyela|DF|Germany|wiki=Patrick Owomoyela
+17|Ivan Klasnić|FW|Croatia|wiki=Ivan Klasnić
+18|Tim Wiese|GK|Germany|wiki=Tim Wiese
+19|Jérome Polenz|DF|Germany|wiki=Jérome Polenz
+20|Daniel Jensen|MF|Denmark|wiki=Daniel Jensen
+22|Torsten Frings|MF|Germany|wiki=Torsten Frings
+23|Hugo Almeida|FW|Portugal|wiki=Hugo Almeida|club=Porto
+24|Tim Borowski|MF|Germany|wiki=Tim Borowski
+25|Peter Niemeyer|MF|Germany|wiki=Peter Niemeyer
+26|Florian Mohr|DF|Germany|wiki=Florian Mohr
+27|Christian Schulz|DF|Germany|wiki=Christian Schulz
+28|Kevin Schindler|FW|Germany|wiki=Kevin Schindler
+29|Per Mertesacker|DF|Germany|wiki=Per Mertesacker
+30|Kasper Jensen|GK|Denmark|wiki=Kasper Jensen
+31|Kevin Artmann|MF|Germany|wiki=Kevin Artmann
+32|Sebastian Schachten|DF|Germany|wiki=Sebastian Schachten
+33|Christian Vander|GK|Germany|wiki=Christian Vander (footballer)
+34|Martin Harnik|FW|Austria|wiki=Martin Harnik
+37|Thiago Rockenbach|MF|Brazil|wiki=Thiago Rockenbach
+38|Amaury Bischoff|MF|Portugal|wiki=Amaury Bischoff
+[left]
+9|Mohamed Zidan|FW|Egypt|wiki=Mohamed Zidan|club=Mainz
+16|Leon Andreasen|DF|Denmark|wiki=Leon Andreasen|club=Mainz

@@ -1,0 +1,207 @@
+{
+  "season": "2007-08",
+  "competition": "premier-league",
+  "team": "newcastle-united",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Newcastle_United_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "fg7gfd",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "dd52gq",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pzg4kd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "shrv8e",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "6tbasg",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mkmxqr",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "bq6x5b",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "64wgdd",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qqz2kx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "hkzb6p",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "bff7qk",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "7argdk",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "pe2h2k",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "rv5qgq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "6jk9gk",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6jderg",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6mj5wc",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "5ccndc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "znpvpt",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "cqy7nm",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "fsv7fj",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "gt6rk6",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "hxd2cp",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ybm3jh",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "g82etm",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "w6vzqn",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "28jdcb",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "nmpm6q",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "g9wvy9",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7rj2cp",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "gmj97q",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "t6ky97",
+      "status": "left",
+      "otherClub": "West Ham United",
+      "otherTeam": "west-ham-united"
+    },
+    {
+      "number": 19,
+      "player": "q7cy5c",
+      "status": "left",
+      "otherClub": "Ajax"
+    },
+    {
+      "number": 32,
+      "player": "r6nhft",
+      "status": "left",
+      "otherClub": "Leeds United",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": 33,
+      "player": "kzrga4",
+      "status": "left"
+    },
+    {
+      "number": 35,
+      "player": "jx9nrq",
+      "status": "left",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    },
+    {
+      "number": 37,
+      "player": "fx6zhy",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "atkc9j",
+      "status": "left",
+      "otherClub": "Eckerd Tritons"
+    }
+  ]
+}

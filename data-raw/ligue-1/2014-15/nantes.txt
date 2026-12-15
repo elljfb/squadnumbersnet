@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_FC_Nantes_season
+# verified: false
+# captain: Olivier Veigneau
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rémy Riou|GK|France|wiki=Rémy Riou
+2|Kian Hansen|DF|Denmark|wiki=Kian Hansen
+3|Papy Mison Djilobodji|DF|Senegal|wiki=Papy Mison Djilobodji
+4|Oswaldo Vizcarrondo|DF|Venezuela|wiki=Oswaldo Vizcarrondo
+5|Olivier Veigneau|DF|France|wiki=Olivier Veigneau
+6|Rémi Gomis|MF|Senegal|wiki=Rémi Gomis
+7|Alejandro Bedoya|MF|United States|wiki=Alejandro Bedoya
+8|Vincent Bessat|MF|France|wiki=Vincent Bessat
+11|Ismaël Bangoura|FW|Guinea|wiki=Ismaël Bangoura
+13|Serge Gakpé|FW|Togo|wiki=Serge Gakpé
+14|Georges-Kévin Nkoudou|MF|France|wiki=Georges-Kévin Nkoudou
+15|Léo Dubois|DF|France
+16|Erwin Zelazny|GK|France|wiki=Erwin Zelazny
+18|Lucas Deaux|MF|France|wiki=Lucas Deaux
+21|Johan Audel|FW|France|wiki=Johan Audel
+22|Issa Cissokho|DF|Senegal|wiki=Issa Cissokho (footballer)
+23|Yacine Bammou|FW|France|wiki=Yacine Bammou
+24|Chaker Alhadhur|DF|Comoros|wiki=Chaker Alhadhur
+25|Jordan Veretout|MF|France|wiki=Jordan Veretout
+26|Koffi Djidji|DF|Ivory Coast|wiki=Koffi Djidji
+28|Valentin Rongier|MF|France|wiki=Valentin Rongier
+30|Maxime Dupé|GK|France|wiki=Maxime Dupé
+40|Nassim Badri|GK|France
+[loaned-out]
+10|Fernando Aristeguieta|FW|Venezuela|wiki=Fernando Aristeguieta|club=Philadelphia Union
+-|Abdoulaye Toure|MF|France|wiki=Abdoulaye Touré (footballer, born 1994)|club=Le Poiré-sur-Vie
+-|Amine Oudrhiri|MF|France|club=Arles-Avignon
+-|Birama Touré|MF|Mali|wiki=Birama Touré|club=Brest

@@ -1,0 +1,221 @@
+{
+  "season": "2003-04",
+  "competition": "serie-a",
+  "team": "parma",
+  "source": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Parma_AC_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "em94b8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "6gcw55",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "9my96v",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "gra6c7",
+      "status": "squad",
+      "otherClub": "Hellas Verona",
+      "otherTeam": "hellas-verona"
+    },
+    {
+      "number": 5,
+      "player": "3fd43s",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "hf2yy2",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "k99zgr",
+      "status": "squad",
+      "otherClub": "Dinamo București"
+    },
+    {
+      "number": 8,
+      "player": "d52bqb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "geba5h",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "xdf3f4",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "48cq4s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "nw5c7f",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "mqcpmf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "gb5dkv",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "z2dxjm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ktfk7k",
+      "status": "squad",
+      "otherClub": "Internazionale"
+    },
+    {
+      "number": 20,
+      "player": "pc5q9f",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "jx9vwr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4pra5y",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6tpa4h",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wrb2sj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "sqbr38",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4tk43e",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "pypyp8",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "m6jh2j",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "epd6hn",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 31,
+      "player": "hvhyse",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "2nhsxf",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ww2sxa",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "36wvg2",
+      "status": "squad",
+      "otherClub": "Lecce",
+      "otherTeam": "lecce"
+    },
+    {
+      "number": 36,
+      "player": "2q29g5",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "n426pc",
+      "status": "squad",
+      "otherClub": "Ancona",
+      "otherTeam": "ancona"
+    },
+    {
+      "number": 38,
+      "player": "kczmkp",
+      "status": "squad",
+      "otherClub": "Cagliari",
+      "otherTeam": "cagliari"
+    },
+    {
+      "number": null,
+      "player": "x7revm",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qnty7y",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "e2gges",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9an9t6",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "kyw4ma",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "a6ne72",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "n27r8t",
+      "status": "squad"
+    }
+  ]
+}

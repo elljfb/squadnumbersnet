@@ -1,0 +1,48 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Venezia_1999-2000
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Michael Konsel|GK|Austria|wiki=Michael Konsel
+2|Daniele Carnasciali|DF|Italy|wiki=Daniele Carnasciali
+4|Giuseppe Iachini|MF|Italy|wiki=Giuseppe Iachini
+5|Gianluca Luppi|DF|Italy|wiki=Gianluca Luppi
+6|Simone Pavan|DF|Italy|wiki=Simone Pavan
+7|Hiroshi Nanami|MF|Japan|wiki=Hiroshi Nanami
+8|Sergio Volpi|MF|Italy|wiki=Sergio Volpi
+9|Filippo Maniero|FW|Italy|wiki=Filippo Maniero
+10|Maurizio Ganz|FW|Italy|wiki=Maurizio Ganz
+11|Fabian Valtolina|MF|Italy|wiki=Fabian Valtolina
+12|Francesco Benussi|GK|Italy|wiki=Francesco Benussi
+13|Tomislav Rukavina|MF|Croatia|wiki=Tomislav Rukavina
+14|Nicola Marangon|DF|Italy
+15|Ciro Ginestra|FW|Italy|wiki=Ciro Ginestra
+16|Mauro Bianchi|DF|Italy
+18|Fábio Bilica|DF|Brazil|wiki=Fábio Bilica
+19|Igor Budan|FW|Croatia|wiki=Igor Budan
+20|Pierluigi Orlandini|MF|Italy|wiki=Pierluigi Orlandini
+21|Runar Berg|MF|Norway|wiki=Runar Berg
+22|Fabrizio Casazza|GK|Italy|wiki=Fabrizio Casazza
+23|Emanuele Brioschi|DF|Italy|wiki=Emanuele Brioschi
+24|Giuseppe Cardone|DF|Italy|wiki=Giuseppe Cardone
+25|Robert Ibertsberger|DF|Austria|wiki=Robert Ibertsberger
+26|Francesco Pedone|MF|Italy|wiki=Francesco Pedone
+27|Stefano Bettarini|DF|Italy|wiki=Stefano Bettarini
+28|Bruno N'Gotty|DF|France|wiki=Bruno Ngotty
+29|Rubén Maldonado|DF|Paraguay|wiki=Rubén Maldonado
+30|Francesco Bison|GK|Italy
+-|Andrea Soncin|FW|Italy|wiki=Andrea Soncin
+-|Maurizio Coletto|DF|Italy
+-|Nicola Artusi|DF|Italy
+-|Nicola Riato|GK|Italy
+-|Patrizio Balleello|DF|Italy
+[left]
+1|Massimo Taibi|GK|Italy|wiki=Massimo Taibi
+3|Alessandro Dal Canto|DF|Italy|wiki=Alessandro Dal Canto
+10|Dejan Petković|MF|Serbia and Montenegro|wiki=Dejan Petković
+15|Massimo Borgobello|FW|Italy|wiki=Massimo Borgobello
+17|Salvatore Miceli|MF|Italy|wiki=Salvatore Miceli (footballer)
+20|Gerhard Poschner|MF|Germany|wiki=Gerhard Poschner
+25|Francesco Ciullo|FW|Italy
+-|Marco Cento|MF|Italy
+-|Marco Malagò|DF|Italy|wiki=Marco Malagò

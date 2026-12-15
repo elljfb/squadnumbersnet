@@ -1,0 +1,57 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Fulham_F.C._season
+# verified: false
+# captain: Brian McBride
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kasey Keller|GK|United States|wiki=Kasey Keller
+2|Moritz Volz|DF|Germany|wiki=Moritz Volz
+3|Carlos Bocanegra|DF|United States|wiki=Carlos Bocanegra
+4|Paul Konchesky|DF|England|wiki=Paul Konchesky
+5|Philippe Christanval|DF|France|wiki=Philippe Christanval
+6|Dejan Stefanović|DF|Serbia|wiki=Dejan Stefanović
+7|Seol Ki-hyeon|MF|South Korea|wiki=Seol Ki-hyeon
+8|Alexey Smertin|MF|Russia|wiki=Alexey Smertin
+9|David Healy|FW|Northern Ireland|wiki=David Healy (footballer)
+10|Jari Litmanen|FW|Finland|wiki=Jari Litmanen
+11|Diomansy Kamara|FW|Senegal|wiki=Diomansy Kamara
+12|Tony Warner|GK|Trinidad and Tobago|wiki=Tony Warner
+13|Ricardo Batista|GK|Portugal|wiki=Ricardo Batista (footballer)
+14|Eddie Johnson|FW|United States|wiki=Eddie Johnson (American soccer)
+15|Erik Nevland|FW|Norway|wiki=Erik Nevland
+16|Michael Timlin|MF|Republic of Ireland|wiki=Michael Timlin
+17|Paul Stalteri|DF|Canada|wiki=Paul Stalteri|club=Tottenham Hotspur
+18|Aaron Hughes|DF|Northern Ireland|wiki=Aaron Hughes
+20|Brian McBride|FW|United States|wiki=Brian McBride
+21|Jimmy Bullard|MF|England|wiki=Jimmy Bullard
+22|Elliot Omozusi|DF|England|wiki=Elliot Omozusi
+23|Clint Dempsey|MF|United States|wiki=Clint Dempsey
+24|Hamer Bouazza|FW|Algeria|wiki=Hamer Bouazza
+25|Simon Davies|MF|Wales|wiki=Simon Davies (footballer, born 1979)
+26|Leon Andreasen|MF|Denmark|wiki=Leon Andreasen
+27|Danny Murphy|MF|England|wiki=Danny Murphy (footballer, born 1977)
+28|Robert Milsom|MF|England|wiki=Robert Milsom
+29|Antti Niemi|GK|Finland|wiki=Antti Niemi (footballer)
+31|Adam Watts|DF|England|wiki=Adam Watts (footballer)
+32|Brede Hangeland|DF|Norway|wiki=Brede Hangeland
+33|Toni Kallio|DF|Finland|wiki=Toni Kallio
+34|Chris Baird|DF|Northern Ireland|wiki=Chris Baird
+35|Simon Elliott|MF|New Zealand|wiki=Simon Elliott
+37|Adrian Leijer|DF|Australia|wiki=Adrian Leijer
+38|Nathan Ashton|DF|England|wiki=Nathan Ashton
+[loaned-out]
+19|Ian Pearce|DF|England|wiki=Ian Pearce (footballer)|club=Southampton
+30|Wayne Brown|MF|England|wiki=Wayne Brown (footballer, born 1988)|club=Brentford
+-|Björn Runström|FW|Sweden|wiki=Björn Runström|club=1. FC Kaiserslautern
+-|Gabriel Zakuani|DF|DR Congo|wiki=Gabriel Zakuani|club=Stoke City
+-|Ismael Ehui|FW|France|wiki=Ismael Ehui|club=Carshalton Athletic
+-|Lee Cook|MF|England|wiki=Lee Cook|club=Charlton Athletic
+-|Steven Davis|MF|Northern Ireland|wiki=Steven Davis|club=Rangers
+-|TJ Moncur|DF|England|wiki=TJ Moncur|club=Bradford City
+[left]
+6|Zat Knight|DF|England|wiki=Zat Knight|club=Aston Villa
+7|Liam Rosenior|DF|England|wiki=Liam Rosenior|club=Reading
+10|Steven Davis|MF|Northern Ireland|wiki=Steven Davis|club=Rangers
+14|Papa Bouba Diop|MF|Senegal|wiki=Papa Bouba Diop|club=Portsmouth
+14|Shefki Kuqi|FW|Finland|wiki=Shefki Kuqi|club=Crystal Palace
+15|Collins John|FW|Netherlands|wiki=Collins John|club=Watford
+17|Lee Cook|MF|England|wiki=Lee Cook|club=Charlton Athletic

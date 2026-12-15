@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Liverpool_F.C._season
+# verified: false
+# captain: Steven Gerrard
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jerzy Dudek|GK|Poland|wiki=Jerzy Dudek
+2|Álvaro Arbeloa|DF|Spain|wiki=Álvaro Arbeloa
+2|Jan Kromkamp|DF|Netherlands|wiki=Jan Kromkamp
+3|Steve Finnan|DF|Republic of Ireland|wiki=Steve Finnan
+4|Sami Hyypiä|DF|Finland|wiki=Sami Hyypiä
+5|Daniel Agger|DF|Denmark|wiki=Daniel Agger
+6|John Arne Riise|DF|Norway|wiki=John Arne Riise
+7|Harry Kewell|MF|Australia|wiki=Harry Kewell
+8|Steven Gerrard|MF|England|wiki=Steven Gerrard
+9|Robbie Fowler|FW|England|wiki=Robbie Fowler
+10|Luis García|MF|Spain|wiki=Luis García Sanz
+10|Luis García|FW|Spain|wiki=Luis García (footballer, born 1978)
+11|Mark González|MF|Chile|wiki=Mark González
+12|Fábio Aurélio|DF|Brazil|wiki=Fábio Aurélio
+14|Xabi Alonso|MF|Spain|wiki=Xabi Alonso
+15|Peter Crouch|FW|England|wiki=Peter Crouch
+16|Jermaine Pennant|MF|England|wiki=Jermaine Pennant
+17|Craig Bellamy|FW|Wales|wiki=Craig Bellamy
+18|Dirk Kuyt|FW|Netherlands|wiki=Dirk Kuyt
+20|Javier Mascherano|MF|Argentina|wiki=Javier Mascherano
+22|Mohamed Sissoko|MF|Mali|wiki=Mohamed Sissoko
+23|Jamie Carragher|DF|England|wiki=Jamie Carragher
+24|Florent Sinama Pongolle|FW|France|wiki=Florent Sinama Pongolle
+25|Pepe Reina|GK|Spain|wiki=Pepe Reina
+26|Paul Anderson|MF|England|wiki=Paul Anderson (footballer)
+28|Stephen Warnock|DF|England|wiki=Stephen Warnock
+29|Gabriel Paletta|DF|Argentina|wiki=Gabriel Paletta
+30|Daniele Padelli|GK|Italy|wiki=Daniele Padelli|club=Sampdoria
+32|Boudewijn Zenden|MF|Netherlands|wiki=Boudewijn Zenden
+34|Miki Roqué|DF|Spain|wiki=Miki Roqué
+35|Danny Guthrie|MF|England|wiki=Danny Guthrie
+37|Lee Peltier|MF|England|wiki=Lee Peltier
+42|Nabil El Zhar|FW|Morocco|wiki=Nabil El Zhar
+45|James Smith|DF|England|wiki=James Smith (footballer born 1985)
+45|James Smith|DF|England|wiki=James Smith (footballer, born 1985)
+48|Emiliano Insúa|DF|Argentina|wiki=Emiliano Insúa

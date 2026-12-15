@@ -1,0 +1,57 @@
+# source: https://en.wikipedia.org/wiki/ACF_Fiorentina
+# verified: false
+# captain: David de Gea
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+2|Dodô|DF|Brazil|wiki=Dodô (footballer, born 1998)
+3|Radu Drăgușin|DF|Romania|wiki=Radu Drăgușin|club=Tottenham
+4|Marco Brescianini|MF|Italy|wiki=Marco Brescianini
+5|Marin Pongračić|DF|Croatia|wiki=Marin Pongračić
+6|Luca Ranieri|DF|Italy|wiki=Luca Ranieri
+14|Arthur Atta|MF|France|wiki=Arthur Atta
+17|João Mário|DF|Portugal|wiki=João Mário (footballer, born 2000)|club=Juventus
+19|Luca Lezzerini|GK|Italy|wiki=Luca Lezzerini
+20|Álex Jiménez|DF|Spain|wiki=Álex Jiménez (footballer, born 2005)|club=Bournemouth
+21|Víctor Valdepeñas|DF|Spain|wiki=Víctor Valdepeñas
+23|Beto|FW|Guinea-Bissau|wiki=Beto (footballer, born 1998)
+25|Alieu Njie|FW|Sweden|wiki=Alieu Njie (footballer, born 2005)|club=Torino
+27|Cher Ndour|MF|Italy|wiki=Cher Ndour
+28|Pedro Gonçalves|FW|Portugal|wiki=Pedro Gonçalves|club=Sporting CP
+29|Wilfried Gnonto|FW|Italy|wiki=Wilfried Gnonto|club=Leeds United
+30|Franco Mastantuono|FW|Argentina|wiki=Franco Mastantuono|club=Real Madrid
+32|Mateo Pellegrino|FW|Argentina|wiki=Mateo Pellegrino
+33|Viery|DF|Brazil|wiki=Viery
+42|Christ Inao Oulaï|MF|Ivory Coast|wiki=Christ Inao Oulaï
+43|David de Gea|GK|Spain|wiki=David de Gea
+44|Nicolò Fagioli|MF|Italy|wiki=Nicolò Fagioli
+53|Oliver Christensen|GK|Denmark|wiki=Oliver Christensen
+65|Fabiano Parisi|DF|Italy|wiki=Fabiano Parisi
+[loaned-out]
+-|Albert Guðmundsson|FW|Iceland|wiki=Albert Guðmundsson (footballer, born 1997)|club=Lazio
+-|Amir Richardson|MF|Morocco|wiki=Amir Richardson|club=Le Havre
+-|Carlo Evangelista|FW|Italy|wiki=Carlo Evangelista|club=Pergolettese
+-|Eddy Kouadio|DF|Italy|wiki=Eddy Kouadio|club=Monza
+-|Edoardo Sadotti|DF|Italy|wiki=Edoardo Sadotti|club=Alcione Milano
+-|Eman Košpo|DF|Bosnia and Herzegovina|wiki=Eman Košpo|club=Mantova
+-|Gino Infantino|MF|Argentina|wiki=Gino Infantino|club=Argentinos Juniors
+-|Giovanni Fabbian|MF|Italy|wiki=Giovanni Fabbian|club=Parma
+-|Giulio Scuderi|DF|Italy|wiki=Giulio Scuderi|club=Juve Stabia
+-|Jacopo Fazzini|MF|Italy|wiki=Jacopo Fazzini|club=Cagliari
+-|Lapo Deli|MF|Italy|wiki=Lapo Deli|club=Empoli
+-|Lorenzo Romani|DF|Italy|wiki=Lorenzo Romani|club=Carrarese
+-|Luca Montenegro|MF|Italy|wiki=Luca Montenegro|club=Dolomiti Bellunesi
+-|Lucas Beltrán|FW|Argentina|wiki=Lucas Beltrán|club=River Plate
+-|Maat Daniel Caprini|FW|Italy|wiki=Maat Daniel Caprini|club=Cesena
+-|Matías Moreno|DF|Argentina|wiki=Matías Moreno (footballer)|club=Venezia
+-|Mirko Elia|DF|Italy|wiki=Mirko Elia|club=Bari
+-|Moise Kean|FW|Italy|wiki=Moise Kean|club=Como
+-|Niccolò Fortini|DF|Italy|wiki=Niccolò Fortini|club=Torino
+-|Niccolò Trapani|DF|Italy|wiki=Niccolò Trapani|club=Alcione Milano
+-|Pietro Comuzzo|DF|Italy|wiki=Pietro Comuzzo|club=Torino
+-|Pietro Leonardelli|GK|Italy|wiki=Pietro Leonardelli|club=Treviso
+-|Roberto Piccoli|FW|Italy|wiki=Roberto Piccoli|club=Bologna
+-|Robin Gosens|DF|Germany|wiki=Robin Gosens|club=Schalke 04
+-|Simon Sohm|MF|Switzerland|wiki=Simon Sohm|club=Venezia
+-|Tommaso Martinelli|GK|Italy|wiki=Tommaso Martinelli (footballer)|club=Avellino
+-|Tommaso Rubino|FW|Italy|wiki=Tommaso Rubino|club=Carrarese
+-|Tommaso Vannucchi|GK|Italy|wiki=Tommaso Vannucchi|club=Arzignano Valchiampo

@@ -1,0 +1,30 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|James Trafford|GK|England|wiki=James Trafford
+3|Rúben Dias|DF|Portugal|wiki=Rúben Dias
+4|Tijjani Reijnders|MF|Netherlands|wiki=Tijjani Reijnders
+5|John Stones|DF|England|wiki=John Stones
+6|Nathan Aké|DF|Netherlands|wiki=Nathan Aké
+7|Omar Marmoush|FW|Egypt|wiki=Omar Marmoush
+8|Mateo Kovačić|MF|Croatia|wiki=Mateo Kovačić
+9|Erling Haaland|FW|Norway|wiki=Erling Haaland
+10|Rayan Cherki|MF|France|wiki=Rayan Cherki
+11|Jérémy Doku|FW|Belgium|wiki=Jérémy Doku
+13|Marcus Bettinelli|GK|England|wiki=Marcus Bettinelli
+14|Nico González|MF|Spain|wiki=Nico González (footballer, born 2002)
+15|Marc Guéhi|DF|England|wiki=Marc Guéhi
+16|Rodri|MF|Spain|wiki=Rodri (footballer, born 1996)
+20|Bernardo Silva|MF|Portugal|wiki=Bernardo Silva
+21|Rayan Aït-Nouri|DF|Algeria|wiki=Rayan Aït-Nouri
+24|Joško Gvardiol|DF|Croatia|wiki=Joško Gvardiol
+25|Gianluigi Donnarumma|GK|Italy|wiki=Gianluigi Donnarumma
+26|Savinho|FW|Brazil|wiki=Savinho
+27|Matheus Nunes|MF|Portugal|wiki=Matheus Nunes
+33|Nico O'Reilly|MF|England|wiki=Nico O'Reilly
+41|Sverre Nypan|MF|Norway|wiki=Sverre Nypan
+42|Antoine Semenyo|FW|Ghana|wiki=Antoine Semenyo
+45|Abdukodir Khusanov|DF|Uzbekistan|wiki=Abdukodir Khusanov
+47|Phil Foden|MF|England|wiki=Phil Foden
+82|Rico Lewis|DF|England|wiki=Rico Lewis

@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/Stade_Rennais_FC
+# verified: false
+# captain: Valentin Rongier
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+4|Charlie Cresswell|DF|England|wiki=Charlie Cresswell|club=Toulouse
+5|Gonçalo Oliveira|DF|Portugal|wiki=Gonçalo Oliveira (footballer)
+6|Djaoui Cissé|MF|France|wiki=Djaoui Cissé
+9|Esteban Lepaul|FW|France|wiki=Esteban Lepaul
+10|Ludovic Blas|MF|Martinique|wiki=Ludovic Blas
+11|Musa Al-Taamari|FW|Jordan|wiki=Musa Al-Taamari
+12|Eliezer Mayenda|FW|Spain|wiki=Eliezer Mayenda
+14|Bryan Reynolds|DF|United States|wiki=Bryan Reynolds (soccer)
+16|Nicolas Lemaître|GK|France|wiki=Nicolas Lemaître
+17|Sebastian Szymański|MF|Poland|wiki=Sebastian Szymański
+18|Aboubakar Nagida|DF|Cameroon|wiki=Aboubakar Nagida
+21|Valentin Rongier|MF|France|wiki=Valentin Rongier
+22|Boulaye Dia|FW|Senegal|wiki=Boulaye Dia|club=Lazio
+24|Anthony Rouault|DF|France|wiki=Anthony Rouault
+26|Quentin Merlin|DF|France|wiki=Quentin Merlin
+28|Adrien Thomasson|MF|France|wiki=Adrien Thomasson
+30|Brice Samba|GK|France|wiki=Brice Samba
+35|Elías Legendre|FW|Ecuador|wiki=Elías Legendre
+45|Mahdi Camara|MF|France|wiki=Mahdi Camara
+48|Abdelhamid Aït Boudlal|DF|Morocco|wiki=Abdelhamid Aït Boudlal
+60|Kilian Belazzoug|GK|Algeria
+65|Henrick Do Marcolino|MF|Gabon|wiki=Henrick Do Marcolino
+70|Arnaud Nordin|FW|France|wiki=Arnaud Nordin
+90|Issa Soumaré|FW|Senegal|wiki=Issa Soumaré
+95|Przemysław Frankowski|MF|Poland|wiki=Przemysław Frankowski|club=Galatasaray
+-|Ayanda Sishuba|MF|Belgium|wiki=Ayanda Sishuba
+[loaned-out]
+-|Alidu Seidu|DF|Ghana|wiki=Alidu Seidu|club=Nice
+-|Glen Kamara|MF|Finland|wiki=Glen Kamara|club=Queens Park Rangers
+-|Jordan James|MF|Wales|wiki=Jordan James (footballer, born 2004)|club=Wolverhampton Wanderers
+-|Lucas Rosier|FW|France|wiki=Lucas Rosier|club=Concarneau
+-|Mathys Silistrie|GK|France|wiki=Mathys Silistrie|club=Quevilly-Rouen
+-|Mikayil Faye|DF|Senegal|wiki=Mikayil Faye|club=1. FC Nürnberg
+-|Nordan Mukiele|FW|France|wiki=Nordan Mukiele|club=Montpellier
+-|Paolo Limon|MF|France|club=Villefranche
+-|Rayan Bamba|DF|France|wiki=Rayan Bamba|club=Le Mans
+-|Seko Fofana|MF|Ivory Coast|wiki=Seko Fofana|club=Porto
+-|Yassir Zabiri|FW|Morocco|wiki=Yassir Zabiri|club=Racing Santander

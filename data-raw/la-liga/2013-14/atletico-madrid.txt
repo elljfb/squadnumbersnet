@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Atl%C3%A9tico_Madrid_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Daniel Aranzubia|GK|Spain|wiki=Daniel Aranzubia
+2|Diego Godín|DF|Uruguay|wiki=Diego Godín
+3|Filipe Luis|DF|Brazil|wiki=Filipe Luis
+4|Mario Suárez|MF|Spain|wiki=Mario Suárez (footballer)
+5|Tiago|MF|Portugal|wiki=Tiago Mendes
+6|Koke|MF|Spain|wiki=Koke (footballer, born 1992)
+7|Adrián López|FW|Spain|wiki=Adrián López
+8|Raúl García|MF|Spain|wiki=Raúl García (footballer, born 1986)
+9|David Villa|FW|Spain|wiki=David Villa
+10|Arda Turan|MF|Turkey|wiki=Arda Turan
+11|Cristian Rodríguez|MF|Uruguay|wiki=Cristian Rodríguez
+12|Toby Alderweireld|DF|Belgium|wiki=Toby Alderweireld
+13|Thibaut Courtois|GK|Belgium|wiki=Thibaut Courtois
+14|Gabi|MF|Spain|wiki=Gabi (footballer, born 1983)
+15|Josuha Guilavogui|MF|France|wiki=Josuha Guilavogui
+16|Óliver Torres|MF|Spain|wiki=Óliver Torres
+18|José Giménez|DF|Uruguay|wiki=José Giménez
+19|Diego Costa|FW|Spain|wiki=Diego Costa
+20|Juanfran|DF|Spain|wiki=Juanfran (footballer, born 1985)
+21|Diego Ribas|MF|Brazil|wiki=Diego (footballer, born 1985)
+21|Léo Baptistão|FW|Brazil|wiki=Léo Baptistão
+22|Emiliano Insúa|DF|Argentina|wiki=Emiliano Insúa
+23|Miranda|DF|Brazil|wiki=Miranda (footballer, born 1984)
+24|José Sosa|MF|Argentina|wiki=José Sosa
+24|Martín Demichelis|DF|Argentina|wiki=Martín Demichelis
+26|Carlos Ramos|MF|Spain
+26|Javier Manquillo|DF|Spain|wiki=Javier Manquillo
+37|Héctor Hernández|FW|Spain|wiki=Héctor Hernández Marrero

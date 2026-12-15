@@ -1,0 +1,209 @@
+{
+  "season": "2025-26",
+  "competition": "ligue-1",
+  "team": "strasbourg",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_RC_Strasbourg_Alsace_season",
+  "verified": false,
+  "captain": "f4bra8",
+  "entries": [
+    {
+      "number": 1,
+      "player": "4jg4kh",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "zj5g5f",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3dbxyr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "rbfyea",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 6,
+      "player": "qxcns6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rxrz6s",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "hts6pq",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hha42y",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "f4bra8",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fvv3j9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "99ppv2",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 17,
+      "player": "kvhprp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "zr4532",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "52e5sf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "hztf7y",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "4vf9ar",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "s4gnn7",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "7vbm69",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "eyfxde",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "pcb6nk",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 42,
+      "player": "k74arr",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "eqzzzh",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "savbx3",
+      "status": "squad"
+    },
+    {
+      "number": 83,
+      "player": "rkba7d",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": null,
+      "player": "6mrjd7",
+      "status": "loaned-out",
+      "otherClub": "Nantes",
+      "otherTeam": "nantes"
+    },
+    {
+      "number": null,
+      "player": "msya34",
+      "status": "loaned-out",
+      "otherClub": "Preston North End"
+    },
+    {
+      "number": null,
+      "player": "n83yzd",
+      "status": "loaned-out",
+      "otherClub": "AVS"
+    },
+    {
+      "number": null,
+      "player": "jrdghz",
+      "status": "loaned-out",
+      "otherClub": "Toulouse",
+      "otherTeam": "toulouse"
+    },
+    {
+      "number": null,
+      "player": "46f6yb",
+      "status": "loaned-out",
+      "otherClub": "Dunkerque"
+    },
+    {
+      "number": null,
+      "player": "nnzzf6",
+      "status": "loaned-out",
+      "otherClub": "1. FC Nürnberg",
+      "otherTeam": "nurnberg"
+    },
+    {
+      "number": null,
+      "player": "pkep7v",
+      "status": "loaned-out",
+      "otherClub": "Neom"
+    },
+    {
+      "number": null,
+      "player": "ey8nqb",
+      "status": "loaned-out",
+      "otherClub": "Clermont",
+      "otherTeam": "clermont"
+    },
+    {
+      "number": null,
+      "player": "krtyrg",
+      "status": "loaned-out",
+      "otherClub": "Auxerre",
+      "otherTeam": "auxerre"
+    },
+    {
+      "number": null,
+      "player": "xwvyzp",
+      "status": "loaned-out",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    },
+    {
+      "number": null,
+      "player": "yrnn39",
+      "status": "loaned-out",
+      "otherClub": "Beveren"
+    }
+  ]
+}

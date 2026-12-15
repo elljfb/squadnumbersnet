@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_UD_Almer%C3%ADa_season
+# verified: false
+# captain: César de la Hoz
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Diego Mariño|GK|Spain|wiki=Diego Mariño
+2|Kaiky|DF|Brazil|wiki=Kaiky
+3|Gonzalo Melero|MF|Spain|wiki=Gonzalo Melero
+4|Íñigo Eguaras|MF|Spain|wiki=Íñigo Eguaras
+5|Lucas Robertone|MF|Argentina|wiki=Lucas Robertone
+6|César de la Hoz|MF|Spain|wiki=César de la Hoz
+7|Largie Ramazani|MF|Belgium|wiki=Largie Ramazani
+8|Francisco Portillo|MF|Spain|wiki=Francisco Portillo (footballer, born 1990)
+9|El Bilal Touré|FW|Mali|wiki=El Bilal Touré
+10|Adri Embarba|MF|Spain|wiki=Adri Embarba
+11|Dyego Sousa|FW|Portugal|wiki=Dyego Sousa
+12|Léo Baptistão|FW|Brazil|wiki=Léo Baptistão
+13|Fernando Martínez|GK|Spain|wiki=Fernando Martínez (Spanish footballer)
+14|Lázaro|MF|Brazil|wiki=Lázaro (footballer, born 2002)
+15|Sergio Akieme|DF|Spain|wiki=Sergio Akieme
+16|Luis Suárez|FW|Colombia|wiki=Luis Suárez (footballer, born 1997)|club=Marseille
+17|Alejandro Pozo|MF|Spain|wiki=Alejandro Pozo
+18|Arnau Puigmal|MF|Spain|wiki=Arnau Puigmal
+19|Rodrigo Ely|DF|Brazil|wiki=Rodrigo Ely
+20|Álex Centelles|DF|Spain|wiki=Álex Centelles
+21|Chumi|DF|Spain|wiki=Chumi
+22|Srđan Babić|DF|Serbia|wiki=Srđan Babić
+23|Samú Costa|MF|Portugal|wiki=Samuel Costa (footballer)
+24|Houboulang Mendes|DF|Guinea-Bissau|wiki=Houboulang Mendes
+25|Diego Fuoli|GK|Spain|wiki=Diego Fuoli
+[loaned-out]
+-|Arnau Solà|DF|Spain|wiki=Arnau Solà Mateu|club=Murcia
+-|Arvin Appiah|FW|England|wiki=Arvin Appiah|club=Málaga
+-|Cristian Olivera|FW|Uruguay|wiki=Cristian Olivera|club=Boston River
+-|Dani Albiar|MF|Spain|wiki=Dani Albiar|club=Cartagena B
+-|Iván Martos|DF|Spain|wiki=Iván Martos|club=Cartagena
+-|Javi Robles|MF|Spain|wiki=Javi Robles|club=Fuenlabrada
+-|Jordi Escobar|FW|Spain|wiki=Jordi Escobar Fernández|club=Betis Deportivo
+-|Juan Manuel Gutiérrez|FW|Uruguay|wiki=Juan Manuel Gutiérrez|club=Nacional
+-|Nikola Maraš|DF|Serbia|wiki=Nikola Maraš|club=Alavés

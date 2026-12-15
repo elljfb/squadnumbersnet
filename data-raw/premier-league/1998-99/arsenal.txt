@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_Arsenal_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David Seaman|GK|England|wiki=David Seaman
+2|Lee Dixon|DF|England|wiki=Lee Dixon
+3|Nigel Winterburn|DF|England|wiki=Nigel Winterburn
+4|Patrick Vieira|MF|France|wiki=Patrick Vieira
+5|Steve Bould|DF|England|wiki=Steve Bould
+6|Tony Adams|DF|England|wiki=Tony Adams
+7|Nelson Vivas|DF|Argentina|wiki=Nelson Vivas
+8|Freddie Ljungberg|MF|Sweden|wiki=Freddie Ljungberg
+9|Nicolas Anelka|FW|France|wiki=Nicolas Anelka
+10|Dennis Bergkamp|FW|Netherlands|wiki=Dennis Bergkamp
+11|Marc Overmars|MF|Netherlands|wiki=Marc Overmars
+12|Christopher Wreh|FW|Liberia|wiki=Christopher Wreh
+13|Alex Manninger|GK|Austria|wiki=Alex Manninger
+14|Martin Keown|DF|England|wiki=Martin Keown
+15|Ray Parlour|MF|England|wiki=Ray Parlour
+16|Stephen Hughes|MF|England|wiki=Stephen Hughes (footballer, born 1976)
+17|Emmanuel Petit|MF|France|wiki=Emmanuel Petit
+18|Gilles Grimandi|DF|France|wiki=Gilles Grimandi
+19|Rémi Garde|MF|France|wiki=Rémi Garde
+20|Matthew Upson|DF|England|wiki=Matthew Upson
+21|Luís Boa Morte|MF|Portugal|wiki=Luís Boa Morte
+22|David Grondin|DF|France|wiki=David Grondin
+23|Alberto Méndez|MF|Germany|wiki=Alberto Méndez (footballer)
+25|Nwankwo Kanu|FW|Nigeria|wiki=Nwankwo Kanu
+26|Fabián Caballero|FW|Argentina|wiki=Fabián Caballero
+27|Kaba Diawara|FW|France|wiki=Kaba Diawara
+28|Michael Black|MF|England|wiki=Michael Black (footballer)
+29|Jason Crowe|DF|England|wiki=Jason Crowe
+30|Paolo Vernazza|MF|England|wiki=Paolo Vernazza
+32|Omer Riza|FW|England|wiki=Omer Riza

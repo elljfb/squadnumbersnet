@@ -1,0 +1,216 @@
+{
+  "season": "2021-22",
+  "competition": "bundesliga",
+  "team": "mainz",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_1._FSV_Mainz_05_season",
+  "verified": false,
+  "captain": "6kav72",
+  "entries": [
+    {
+      "number": 1,
+      "player": "sqq239",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "87agme",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kg2ze2",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "vxkkz8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "3qg5z8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "wjwe29",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "k7wq4e",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "e35y3r",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7hegbh",
+      "status": "squad",
+      "otherClub": "Union Berlin",
+      "otherTeam": "union-berlin"
+    },
+    {
+      "number": 16,
+      "player": "mw9dff",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "keec35",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6kav72",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "g2abwb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zqxk83",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "vweemg",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wkf9ec",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "cr9qw8",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "nfwxf7",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "x9jcaz",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6fkh65",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "52ra5x",
+      "status": "squad",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 32,
+      "player": "jt8qyv",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "xwx4f2",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "psmazt",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "rnf6et",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "wbmvaq",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "mmm7q5",
+      "status": "squad",
+      "otherClub": "Heracles Almelo"
+    },
+    {
+      "number": 38,
+      "player": "pbkw5v",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "ph3x9v",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "v6txs3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "sknda3",
+      "status": "loaned-out",
+      "otherClub": "Rijeka"
+    },
+    {
+      "number": null,
+      "player": "kzagjp",
+      "status": "loaned-out",
+      "otherClub": "Sint-Truiden"
+    },
+    {
+      "number": null,
+      "player": "927kxg",
+      "status": "loaned-out",
+      "otherClub": "Young Boys"
+    },
+    {
+      "number": null,
+      "player": "rbjsav",
+      "status": "loaned-out",
+      "otherClub": "Crystal Palace",
+      "otherTeam": "crystal-palace"
+    },
+    {
+      "number": null,
+      "player": "h3kcyv",
+      "status": "loaned-out",
+      "otherClub": "Hansa Rostock",
+      "otherTeam": "hansa-rostock"
+    },
+    {
+      "number": null,
+      "player": "664nv4",
+      "status": "loaned-out",
+      "otherClub": "FC Köln"
+    },
+    {
+      "number": null,
+      "player": "28hc8z",
+      "status": "loaned-out",
+      "otherClub": "Admira Wacker"
+    },
+    {
+      "number": null,
+      "player": "f5rnw7",
+      "status": "loaned-out",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    }
+  ]
+}

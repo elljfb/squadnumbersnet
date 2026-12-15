@@ -1,0 +1,32 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2008-2009_du_Valenciennes_FC
+# verified: false
+# captain: Rafael
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Nicolas Penneteau|GK|France|wiki=Nicolas Penneteau
+2|David Ducourtioux|DF|France|wiki=David Ducourtioux
+3|Jacques Abardonado|DF|France|wiki=Jacques Abardonado
+4|David Sommeil|DF|France|wiki=David Sommeil
+5|Rafael|DF|Brazil|wiki=Rafael Schmitz
+6|Milan Biševac|DF|Serbia|wiki=Milan Biševac
+7|Johan Audel|FW|France|wiki=Johan Audel
+8|Gaël Danic|MF|France|wiki=Gaël Danic
+9|Filip Šebo|FW|Slovakia|wiki=Filip Šebo
+10|Djamel Belmadi|MF|Algeria|wiki=Djamel Belmadi
+11|Jeovânio|MF|Brazil|wiki=Jeovânio
+13|Mody Traoré|DF|France|wiki=Mody Traoré
+14|Luigi Pieroni|FW|Belgium|wiki=Luigi Pieroni
+15|Siaka Tiéné|DF|Ivory Coast|wiki=Siaka Tiéné
+16|Willy Grondin|GK|France|wiki=Willy Grondin
+17|Carlos Sánchez|MF|Colombia|wiki=Carlos Sánchez (footballer, born 1986)
+18|Amara Bangoura|MF|Guinea|wiki=Amara Karba Bangoura
+19|Yacine Bezzaz|MF|Algeria|wiki=Yacine Bezzaz
+20|Dame Traoré|DF|France|wiki=Dame Traoré
+21|Jean-Claude Darcheville|FW|France|wiki=Jean-Claude Darcheville
+22|Jonathan Lacourt|MF|France|wiki=Jonathan Lacourt
+23|José Saez|MF|France|wiki=José Saez
+25|Rudy Mater|DF|France|wiki=Rudy Mater
+28|Grégory Pujol|FW|France|wiki=Grégory Pujol
+29|Seïd Khiter|MF|France|wiki=Seïd Khiter
+30|Jean-Louis Leca|GK|France|wiki=Jean-Louis Leca

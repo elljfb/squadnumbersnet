@@ -1,0 +1,181 @@
+{
+  "season": "1999-00",
+  "competition": "premier-league",
+  "team": "leicester-city",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Leicester_City_F.C._season",
+  "verified": false,
+  "captain": "ensyng",
+  "entries": [
+    {
+      "number": 1,
+      "player": "bc5z6j",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "7v68gc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "sby76n",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ezy6f3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "dw5wyt",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "zvnyxn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "s4j53z",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wgf7es",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "85qez6",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ck6qdt",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "y5m42y",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4mywp5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "y3sfqs",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ensyng",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "a4g7kb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6mmaew",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "m286s2",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "3ycyyw",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "6mj2aj",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "64d3cb",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "fezgy8",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ggxt9n",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "2tqd8z",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "pdnfmg",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "neyj6h",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "7yne65",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "c95zps",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "966cap",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "cfanqs",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "jdp9w8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "trmwc6",
+      "status": "left",
+      "otherClub": "Wolverhampton Wanderers",
+      "otherTeam": "wolverhampton-wanderers"
+    },
+    {
+      "number": 9,
+      "player": "83n68n",
+      "status": "left",
+      "otherClub": "Liverpool",
+      "otherTeam": "liverpool"
+    },
+    {
+      "number": 34,
+      "player": "jt266s",
+      "status": "left",
+      "otherClub": "Blackburn Rovers",
+      "otherTeam": "blackburn-rovers"
+    }
+  ]
+}

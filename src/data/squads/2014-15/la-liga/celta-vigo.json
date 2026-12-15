@@ -1,0 +1,167 @@
+{
+  "season": "2014-15",
+  "competition": "la-liga",
+  "team": "celta-vigo",
+  "source": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Celta_de_Vigo_season",
+  "verified": false,
+  "captain": "8rxype",
+  "entries": [
+    {
+      "number": 1,
+      "player": "7kag4s",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ghytsw",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "7fsfsf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8rxype",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "dw5j37",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "k9ag3d",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "cwwwr8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "s2qy7h",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "eeps79",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "a9f8tq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "spt9xg",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "z8k8rq",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ecfr3r",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "nhbncy",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "taexbe",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "a45gbb",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "q45rjk",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "yvvctd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "a9n8nr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "enh5qa",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "bgktms",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "vw58ac",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "qsjnns",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "am2x5w",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "jp6vn9",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "hqa393",
+      "status": "squad",
+      "otherClub": "PAOK"
+    },
+    {
+      "number": null,
+      "player": "ajxh9c",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "axzaxj",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": null,
+      "player": "qfh3fa",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": null,
+      "player": "cfgqtx",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    }
+  ]
+}

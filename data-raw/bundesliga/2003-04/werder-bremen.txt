@@ -1,0 +1,30 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_SV_Werder_Bremen_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Andreas Reinke|GK|Germany|wiki=Andreas Reinke
+4|Fabian Ernst|DF|Germany|wiki=Fabian Ernst
+5|Ümit Davala|DF|Turkey|wiki=Ümit Davala|club=Inter Milan
+6|Frank Baumann|MF|Germany|wiki=Frank Baumann (footballer)
+7|Paul Stalteri|DF|Canada|wiki=Paul Stalteri
+8|Krisztián Lisztes|MF|Hungary|wiki=Krisztián Lisztes (footballer, born 1976)
+9|Angelos Charisteas|FW|Greece|wiki=Angelos Charisteas
+10|Johan Micoud|MF|France|wiki=Johan Micoud
+11|Ivica Banović|MF|Croatia|wiki=Ivica Banović
+15|Pekka Lagerblom|MF|Finland|wiki=Pekka Lagerblom
+16|Pascal Borel|GK|Germany|wiki=Pascal Borel
+17|Ivan Klasnić|FW|Croatia|wiki=Ivan Klasnić
+18|Markus Daun|FW|Germany|wiki=Markus Daun
+19|Viktor Skrypnyk|DF|Ukraine|wiki=Viktor Skrypnyk
+20|Mladen Krstajić|DF|Serbia and Montenegro|wiki=Mladen Krstajić
+21|Holger Wehlage|MF|Germany|wiki=Holger Wehlage
+23|Ludovic Magnin|DF|Switzerland|wiki=Ludovic Magnin
+24|Tim Borowski|MF|Germany|wiki=Tim Borowski
+25|Valérien Ismaël|DF|France|wiki=Valérien Ismaël
+27|Christian Schulz|DF|Germany|wiki=Christian Schulz
+32|Ailton|FW|Brazil|wiki=Aílton (footballer, born 1973)
+38|Nelson Valdez|FW|Paraguay|wiki=Nelson Valdez
+[left]
+22|Marco Reich|MF|Germany|wiki=Marco Reich|club=Derby County
+34|Manuel Friedrich|DF|Germany|wiki=Manuel Friedrich|club=Mainz 05
+37|Christian Lenze|MF|Germany|wiki=Christian Lenze|club=VfL Osnabrück

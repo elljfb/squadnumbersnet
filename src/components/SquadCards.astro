@@ -1,0 +1,35 @@
+---
+// Every squad in a league season as compact cards: number, name, position.
+import PlayerLink from './PlayerLink.astro';
+import TeamMark from './TeamMark.astro';
+import ShirtNumber from './ShirtNumber.astro';
+import { url, type Squad } from '../lib/data';
+
+interface Props {
+  squads: Squad[];
+  promoted?: string[];
+}
+const { squads, promoted = [] } = Astro.props;
+---
+<div class="grid cards">
+  {squads.map((s) => (
+    <div class="card">
+      <h3 style="display:flex;align-items:center;gap:.6rem">
+        <TeamMark team={s.team} size="sm" />
+        <a href={url.teamSeason(s.team, s.season)}>{s.team.name}</a>
+        {promoted.includes(s.team.id) && <span class="tag new">Promoted</span>}
+      </h3>
+      <table>
+        <tbody>
+          {s.squad.map((a) => (
+            <tr>
+              <td class="num" style="padding:.2rem .5rem .2rem 0"><ShirtNumber number={a.number} team={s.team} /></td>
+              <td style="padding:.2rem 0"><PlayerLink player={a.player} /> {a.isCaptain && <span class="tag captain" title="Captain">C</span>}</td>
+              <td class="muted" style="padding:.2rem 0;text-align:right">{a.player.position}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  ))}
+</div>

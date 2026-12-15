@@ -1,0 +1,205 @@
+{
+  "season": "2024-25",
+  "competition": "la-liga",
+  "team": "sevilla",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Sevilla_FC_season",
+  "verified": false,
+  "captain": "q6brjv",
+  "entries": [
+    {
+      "number": 1,
+      "player": "gwjjzg",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "sbqjq9",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8fe747",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "q5xh8d",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tkbqwt",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "d7nn3c",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "q6brjv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "dsydcz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "f2mcmd",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "93vkaf",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5kgb2x",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8cy9se",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "jdqsfr",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 13,
+      "player": "eyrzs9",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "67jwq7",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "te2e9d",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "rg66b8",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ccwdkr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bmppsq",
+      "status": "squad",
+      "otherClub": "3rd captain"
+    },
+    {
+      "number": 18,
+      "player": "bwqknm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "eyfxde",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "h4vh7z",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "q24a8n",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "hbg3dv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7dhx77",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "99d5zb",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "sbtvqm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "khdjdr",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ey3gb5",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "f62g96",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "dfsx5k",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "h5spms",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "mmn32h",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "c3mk2g",
+      "status": "loaned-out",
+      "otherClub": "Las Palmas",
+      "otherTeam": "las-palmas"
+    },
+    {
+      "number": null,
+      "player": "3ctfpx",
+      "status": "loaned-out",
+      "otherClub": "River Plate"
+    },
+    {
+      "number": null,
+      "player": "954hc7",
+      "status": "loaned-out",
+      "otherClub": "Alavés",
+      "otherTeam": "alaves"
+    },
+    {
+      "number": null,
+      "player": "2aztgg",
+      "status": "loaned-out",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    }
+  ]
+}

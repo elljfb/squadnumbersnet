@@ -1,0 +1,43 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Sportiva_Bari_2010-2011
+# verified: false
+# captain: Jean François Gillet
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Jean François Gillet|GK|Belgium|wiki=Jean-François Gillet
+3|Paul Codrea|MF|Romania|wiki=Paul Codrea
+4|Sergio Bernardo Almirón|MF|Argentina|wiki=Sergio Almirón (footballer, born 1980)
+5|Andrea Masiello|DF|Italy|wiki=Andrea Masiello
+6|Michele Rinaldi|DF|Italy|wiki=Michele Rinaldi (footballer, born 1987)
+7|Emanuel Benito Rivas|MF|Argentina|wiki=Emanuel Rivas
+8|Massimo Donati|MF|Italy|wiki=Massimo Donati
+9|José Ignacio Castillo|FW|Argentina|wiki=José Ignacio Castillo
+10|Paulo Vitor Barreto|FW|Brazil|wiki=Barreto (footballer, born 1985)
+11|Abdelkader Ghezzal|FW|Algeria|wiki=Abdelkader Ghezzal
+14|Alessandro Gazzi|MF|Italy|wiki=Alessandro Gazzi
+15|Nicola Belmonte|DF|Italy|wiki=Nicola Belmonte
+17|Salvatore Masiello|DF|Italy|wiki=Salvatore Masiello
+20|Vitali Kutuzov|FW|Belarus|wiki=Vitali Kutuzov
+21|Alessandro Parisi|DF|Italy|wiki=Alessandro Parisi (footballer, born 1977)
+22|Erik Huseklepp|FW|Norway|wiki=Erik Huseklepp
+23|Antonio Langella|FW|Italy|wiki=Antonio Langella
+24|Kamil Kopúnek|MF|Slovakia|wiki=Kamil Kopúnek
+25|Daniele Padelli|GK|Italy|wiki=Daniele Padelli
+27|Simone Bentivoglio|MF|Italy|wiki=Simone Bentivoglio
+28|Gianluca Galasso|MF|Italy|wiki=Gianluca Galasso
+29|Nicola Strambelli|MF|Italy
+32|Jaime Romero Gómez|MF|Spain|wiki=Jaime Romero
+33|Marco Rossi|DF|Italy|wiki=Marco Rossi (footballer, born 1987)
+39|Francesco Grandolfo|FW|Italy|wiki=Francesco Grandolfo
+52|Kamil Glik|DF|Poland|wiki=Kamil Glik
+71|Gergely Rudolf|FW|Hungary|wiki=Gergely Rudolf
+78|Mauro Boerchio|GK|Italy|wiki=Mauro Boerchio
+84|Andrea Raggi|DF|Italy|wiki=Andrea Raggi
+89|Stefano Okaka|FW|Italy|wiki=Stefano Okaka
+90|Edgar Álvarez|MF|Honduras|wiki=Édgar Álvarez
+[left]
+13|Nico Pulzetti|MF|Italy|wiki=Nico Pulzetti
+18|Francesco Caputo|FW|Italy|wiki=Francesco Caputo
+19|Marco Crimi|MF|Italy|wiki=Marco Crimi
+30|Luigi Rana|FW|Italy
+91|Marco D'Alessandro|FW|Italy|wiki=Marco D'Alessandro

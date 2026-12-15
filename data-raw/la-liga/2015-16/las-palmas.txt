@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_UD_Las_Palmas_season
+# verified: false
+# captain: David García
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Raúl Lizoain|GK|Spain|wiki=Raúl Lizoain
+2|David Simón|DF|Spain|wiki=David Simón Rodríguez Santana
+3|Antolín Alcaraz|DF|Paraguay|wiki=Antolín Alcaraz
+4|Vicente Gómez|MF|Spain|wiki=Vicente Gómez Umpiérrez
+5|David García|DF|Spain|wiki=David García (footballer, born 1982)
+6|Ángel|DF|Spain|wiki=Ángel López (footballer, born 1981)
+7|Nauzet|MF|Spain|wiki=Nauzet Alemán
+8|Willian José|FW|Brazil|wiki=Willian José
+9|Asdrúbal Hernández|MF|Spain|wiki=Asdrúbal Hernández
+10|Sergio Araujo|FW|Argentina|wiki=Sergio Araujo
+11|Momo|MF|Spain|wiki=Momo (Spanish footballer)
+12|Mubarak Wakaso|MF|Ghana|wiki=Mubarak Wakaso|club=Rubin Kazan
+13|Javi Varas|GK|Spain|wiki=Javi Varas
+14|Hernán|MF|Spain|wiki=Hernán Santana
+15|Roque Mesa|MF|Spain|wiki=Roque Mesa
+16|Aythami|DF|Spain|wiki=Aythami Artiles
+17|Pedro Bigas|DF|Spain|wiki=Pedro Bigas
+18|Javi Castellano|MF|Spain|wiki=Javi Castellano
+19|Emmanuel Culio|MF|Argentina|wiki=Emmanuel Culio
+20|Jonathan Viera|MF|Spain|wiki=Jonathan Viera
+21|Juan Carlos Valerón|MF|Spain|wiki=Juan Carlos Valerón
+22|Javier Garrido|DF|Spain|wiki=Javier Garrido
+23|Dani Castellano|DF|Spain|wiki=Dani Castellano
+24|Tana|MF|Spain|wiki=Tana (footballer)
+25|Nabil El Zhar|MF|Morocco|wiki=Nabil El Zhar
+-|Carlos Gutiérrez|DF|Spain|wiki=Carlos Gutiérrez González
+[loaned-out]
+-|Alfredo Ortuño|FW|Spain|wiki=Alfredo Ortuño|club=Zaragoza
+-|Artiles|FW|Spain|wiki=José Manuel Artiles|club=Racing Santander
+-|Christian Fernández|DF|Spain|wiki=Christian Fernández Salas|club=Huesca
+-|Héctor Figueroa|FW|Spain|wiki=Héctor Figueroa|club=Huesca
+-|Jesús Valentín|DF|Spain|wiki=Jesús Valentín|club=Huesca
+-|Leo|MF|Spain|wiki=Leonardo del Cristo Ramírez Rodríguez|club=Cacereño
+-|Tyronne del Pino|FW|Spain|wiki=Tyronne del Pino|club=Huesca

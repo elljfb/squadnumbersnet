@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_SV_Werder_Bremen_season
+# verified: false
+# captain: Niklas Stark
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Michael Zetterer|GK|Germany|wiki=Michael Zetterer
+2|Olivier Deman|MF|Belgium|wiki=Olivier Deman
+3|Anthony Jung|DF|Germany|wiki=Anthony Jung
+4|Niklas Stark|DF|Germany|wiki=Niklas Stark
+5|Amos Pieper|DF|Germany|wiki=Amos Pieper
+6|Jens Stage|MF|Denmark|wiki=Jens Stage
+7|Marvin Ducksch|FW|Germany|wiki=Marvin Ducksch
+8|Mitchell Weiser|DF|Germany|wiki=Mitchell Weiser
+9|André Silva|FW|Portugal|wiki=André Silva (footballer, born 1995)|club=RB Leipzig
+10|Leonardo Bittencourt|MF|Germany|wiki=Leonardo Bittencourt
+11|Justin Njinmah|FW|Germany|wiki=Justin Njinmah
+13|Miloš Veljković|DF|Serbia|wiki=Miloš Veljković
+14|Senne Lynen|MF|Belgium|wiki=Senne Lynen
+15|Oliver Burke|FW|Scotland|wiki=Oliver Burke
+17|Marco Grüll|FW|Austria|wiki=Marco Grüll
+19|Derrick Köhn|DF|Germany|wiki=Derrick Köhn|club=Galatasaray
+20|Romano Schmid|MF|Austria|wiki=Romano Schmid
+22|Julián Malatini|DF|Argentina|wiki=Julián Malatini
+25|Markus Kolke|GK|Germany|wiki=Markus Kolke
+26|Joel Imasuen|FW|United States|wiki=Joel Imasuen
+27|Felix Agu|DF|Nigeria|wiki=Felix Agu
+28|Skelly Alvero|MF|France|wiki=Skelly Alvero
+29|Issa Kaboré|DF|Burkina Faso|wiki=Issa Kaboré|club=Manchester City
+30|Mio Backhaus|GK|Germany|wiki=Mio Backhaus
+32|Marco Friedl|DF|Austria|wiki=Marco Friedl
+33|Abdenego Nankishi|FW|Germany|wiki=Abdenego Nankishi
+35|Leon Opitz|MF|Germany|wiki=Leon Opitz
+42|Keke Topp|FW|Germany|wiki=Keke Topp
+[left]
+-|Dawid Kownacki|FW|Poland|wiki=Dawid Kownacki|club=Fortuna Düsseldorf
+-|Dikeni Salifou|MF|Togo|wiki=Dikeni Salifou|club=Austria Klagenfurt
+-|Isak Hansen-Aarøen|FW|Norway|wiki=Isak Hansen-Aarøen|club=AaB
+-|Naby Keïta|MF|Guinea|wiki=Naby Keïta|club=Ferencváros

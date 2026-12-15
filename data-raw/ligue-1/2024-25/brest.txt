@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Stade_Brestois_29_season
+# verified: false
+# captain: Brendan Chardonnet
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Bradley Locko|DF|France|wiki=Bradley Locko
+3|Abdoulaye Ndiaye|DF|Senegal|wiki=Abdoulaye Ndiaye (footballer)|club=Troyes
+5|Brendan Chardonnet|DF|France|wiki=Brendan Chardonnet
+6|Edimilson Fernandes|DF|Switzerland|wiki=Edimilson Fernandes|club=Mainz 05
+7|Kenny Lala|DF|France|wiki=Kenny Lala
+8|Hugo Magnetti|MF|France|wiki=Hugo Magnetti
+9|Kamory Doumbia|MF|Mali|wiki=Kamory Doumbia
+10|Romain Del Castillo|MF|France|wiki=Romain Del Castillo
+12|Luck Zogbé|DF|Ivory Coast|wiki=Luck Zogbé
+14|Mama Baldé|FW|Guinea-Bissau|wiki=Mama Baldé
+17|Abdallah Sima|FW|Senegal|wiki=Abdallah Sima|club=Brighton & Hove Albion
+18|Justin Bourgault|DF|France|wiki=Justin Bourgault
+19|Ludovic Ajorque|FW|France|wiki=Ludovic Ajorque|club=Mainz 05
+20|Pierre Lees-Melou|MF|France|wiki=Pierre Lees-Melou
+21|Romain Faivre|MF|France|wiki=Romain Faivre|club=Bournemouth
+22|Massadio Haïdara|DF|Mali|wiki=Massadio Haïdara
+23|Jordan Amavi|DF|France|wiki=Jordan Amavi
+25|Julien Le Cardinal|DF|France|wiki=Julien Le Cardinal
+26|Mathias Pereira Lage|MF|Portugal|wiki=Mathias Pereira Lage
+28|Jonas Martin|MF|France|wiki=Jonas Martin
+30|Grégoire Coudert|GK|France|wiki=Grégoire Coudert
+34|Ibrahim Salah|FW|Morocco|wiki=Ibrahim Salah (footballer, born 2001)|club=Rennes
+40|Marco Bizot|GK|Netherlands|wiki=Marco Bizot
+44|Soumaïla Coulibaly|DF|France|wiki=Soumaïla Coulibaly (footballer, born 2003)|club=Borussia Dortmund
+45|Mahdi Camara|MF|France|wiki=Mahdi Camara
+50|Noah Jauny|GK|Republic of Ireland|wiki=Noah Jauny
+[loaned-out]
+-|Axel Camblan|FW|France|wiki=Axel Camblan|club=Valenciennes
+-|Hianga'a Mbock|MF|France|wiki=Hianga'a Mbock|club=Red Star
+-|Karamoko Dembélé|MF|England|wiki=Karamoko Dembélé|club=Queens Park Rangers
+-|Lilian Brassier|DF|France|wiki=Lilian Brassier|club=Rennes

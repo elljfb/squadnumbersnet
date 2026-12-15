@@ -1,0 +1,43 @@
+# source: https://it.wikipedia.org/wiki/Calcio_Catania_2008-2009
+# verified: false
+# captain: Davide Baiocco
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Albano Bizzarri|GK|Argentina|wiki=Albano Bizzarri
+2|Alessandro Potenza|DF|Italy|wiki=Alessandro Potenza
+3|Gerardo Strumbo|DF|Italy
+4|Matías Silvestre|DF|Argentina|wiki=Matías Silvestre
+5|Ezequiel Alejo Carboni|MF|Argentina|wiki=Ezequiel Carboni
+6|Lorenzo Stovini|DF|Italy|wiki=Lorenzo Stovini
+7|Giuseppe Mascara|FW|Italy|wiki=Giuseppe Mascara
+8|Pablo Ledesma|MF|Argentina|wiki=Pablo Ledesma
+9|Michele Paolucci|FW|Italy|wiki=Michele Paolucci
+10|Nicolae Dică|FW|Romania|wiki=Nicolae Dică
+11|Cristian Llama|MF|Argentina|wiki=Cristian Llama
+12|Tomáš Košický|GK|Slovakia|wiki=Tomáš Košický
+13|Mariano Julio Izco|MF|Argentina|wiki=Mariano Izco
+14|Vito Falconieri|FW|Italy|wiki=Vito Falconieri
+15|Takayuki Morimoto|FW|Japan|wiki=Takayuki Morimoto
+17|Davide Baiocco|MF|Italy|wiki=Davide Baiocco
+18|Andrea D'Amico|MF|Italy
+19|Giacomo Tedesco|MF|Italy|wiki=Giacomo Tedesco
+20|Paolo Acerbis|GK|Italy|wiki=Paolo Acerbis
+21|Cristian Silvestri|DF|Italy|wiki=Cristian Silvestri
+22|Francesco Millesi|MF|Italy|wiki=Francesco Millesi
+23|Christian Terlizzi|DF|Italy|wiki=Christian Terlizzi
+24|Gionatha Spinesi|FW|Italy|wiki=Gionatha Spinesi
+25|Jorge Andrés Martínez|FW|Uruguay|wiki=Jorge Martínez (footballer, born April 1983)
+26|Fabio Sciacca|FW|Italy|wiki=Fabio Sciacca
+27|Marco Biagianti|MF|Italy|wiki=Marco Biagianti
+33|Ciro Capuano|DF|Italy|wiki=Ciro Capuano
+[left]
+2|Gennaro Sardo|DF|Italy|wiki=Gennaro Sardo
+3|Rocco Sabato|DF|Italy|wiki=Rocco Sabato
+14|Pablo Sebastián Álvarez|DF|Argentina|wiki=Pablo Álvarez (Argentine footballer)
+16|Gianvito Plasmati|FW|Italy|wiki=Gianvito Plasmati
+18|Andrea Catellani|FW|Italy|wiki=Andrea Catellani
+20|Mirco Antenucci|FW|Italy|wiki=Mirco Antenucci
+26|Mark Edusei|MF|Ghana|wiki=Mark Edusei
+28|Giuseppe Colucci|MF|Italy|wiki=Giuseppe Colucci (footballer)
+29|Ciro Polito|GK|Italy|wiki=Ciro Polito

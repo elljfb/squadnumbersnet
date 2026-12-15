@@ -1,0 +1,180 @@
+{
+  "season": "2024-25",
+  "competition": "bundesliga",
+  "team": "werder-bremen",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_SV_Werder_Bremen_season",
+  "verified": false,
+  "captain": "b29s67",
+  "entries": [
+    {
+      "number": 1,
+      "player": "c6hcc9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "6kbj94",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "rkdntf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "b29s67",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "eczp5m",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "fytjzp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "svggbn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5k3ndr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "8e88rw",
+      "status": "squad",
+      "otherClub": "RB Leipzig",
+      "otherTeam": "rb-leipzig"
+    },
+    {
+      "number": 10,
+      "player": "6mdkjj",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ebffrm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "v9g5cm",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "a5b365",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ccptrw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pav44a",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "medzf9",
+      "status": "squad",
+      "otherClub": "Galatasaray"
+    },
+    {
+      "number": 20,
+      "player": "jyxpy5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "3jwgwk",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "gktbbt",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "72bw4c",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "52qdrq",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "9h3wsh",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "d8zbhp",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 30,
+      "player": "yhmyb3",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ts93tv",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "j9msyy",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "anbmv9",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "ye8f75",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "83s8hq",
+      "status": "left",
+      "otherClub": "Fortuna Düsseldorf",
+      "otherTeam": "fortuna-dusseldorf"
+    },
+    {
+      "number": null,
+      "player": "46q9hf",
+      "status": "left",
+      "otherClub": "Austria Klagenfurt"
+    },
+    {
+      "number": null,
+      "player": "zkz34z",
+      "status": "left",
+      "otherClub": "AaB"
+    },
+    {
+      "number": null,
+      "player": "2vggc2",
+      "status": "left",
+      "otherClub": "Ferencváros"
+    }
+  ]
+}

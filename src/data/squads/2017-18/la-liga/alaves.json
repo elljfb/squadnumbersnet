@@ -1,0 +1,214 @@
+{
+  "season": "2017-18",
+  "competition": "la-liga",
+  "team": "alaves",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Deportivo_Alav%C3%A9s_season",
+  "verified": false,
+  "captain": "wg2dh7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "fb778z",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hcexvg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yxmaph",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vc29hk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7m5579",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "avknwp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sx9mpa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "y7s3hr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "gstggk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4s54gq",
+      "status": "squad",
+      "otherClub": "Celta Vigo",
+      "otherTeam": "celta-vigo"
+    },
+    {
+      "number": 10,
+      "player": "b9cpzr",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "s7b948",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "m5mhxh",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "kcxgvj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "3m3bbw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "5x54bx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "5feh25",
+      "status": "squad",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 16,
+      "player": "weywrh",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "96q9qm",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 18,
+      "player": "39vk7k",
+      "status": "squad",
+      "otherClub": "Club Brugge"
+    },
+    {
+      "number": 19,
+      "player": "wg2dh7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "v3nsrs",
+      "status": "squad",
+      "otherClub": "Real Sociedad",
+      "otherTeam": "real-sociedad"
+    },
+    {
+      "number": 21,
+      "player": "m89f4b",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "tfn5kh",
+      "status": "squad",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": 22,
+      "player": "bvk6x6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4d7y8e",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 23,
+      "player": "p7yqce",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jky3hm",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 26,
+      "player": "jsdnsr",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "gaetkj",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "a4qead",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "5hhfrt",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "263nvw",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4bdh99",
+      "status": "loaned-out",
+      "otherClub": "Rudeš"
+    },
+    {
+      "number": null,
+      "player": "fqdjr7",
+      "status": "loaned-out",
+      "otherClub": "Rudeš"
+    },
+    {
+      "number": null,
+      "player": "6bbrng",
+      "status": "loaned-out",
+      "otherClub": "Rudeš"
+    },
+    {
+      "number": null,
+      "player": "bs82kc",
+      "status": "loaned-out",
+      "otherClub": "Lorca"
+    }
+  ]
+}

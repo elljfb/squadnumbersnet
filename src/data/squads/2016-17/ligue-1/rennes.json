@@ -1,0 +1,198 @@
+{
+  "season": "2016-17",
+  "competition": "ligue-1",
+  "team": "rennes",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Stade_Rennais_FC_season",
+  "verified": false,
+  "captain": "m3283y",
+  "entries": [
+    {
+      "number": 1,
+      "player": "tqgmef",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "zg9scz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "awgkhh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "m3283y",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vbxpsv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8aqrgq",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "2379tk",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "d9njxj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "kfptdm",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "x3cz75",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 15,
+      "player": "ed7gsg",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "apxnbz",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "55n2jh",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6cfx4c",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "w2e2kd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dy2mzv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "x6zmvt",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zjwx8d",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jxwdtb",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3mnzst",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "gy64py",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ywzp76",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "cakz44",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "r7dmxy",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "wf8p8h",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "5h27hw",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "7kpdan",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "3bmz4a",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "dgp67p",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "w6mw8g",
+      "status": "loaned-out",
+      "otherClub": "Çaykur Rizespor"
+    },
+    {
+      "number": null,
+      "player": "azk3ee",
+      "status": "loaned-out",
+      "otherClub": "Paris FC",
+      "otherTeam": "paris-fc"
+    },
+    {
+      "number": null,
+      "player": "ddya4x",
+      "status": "loaned-out",
+      "otherClub": "Lens",
+      "otherTeam": "lens"
+    },
+    {
+      "number": null,
+      "player": "f9qd4y",
+      "status": "loaned-out",
+      "otherClub": "Le Havre",
+      "otherTeam": "le-havre"
+    },
+    {
+      "number": null,
+      "player": "e5qs3p",
+      "status": "loaned-out",
+      "otherClub": "Sedan",
+      "otherTeam": "sedan"
+    },
+    {
+      "number": null,
+      "player": "htetk2",
+      "status": "loaned-out",
+      "otherClub": "Montpellier",
+      "otherTeam": "montpellier"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_SC_Freiburg_season
+# verified: false
+# captain: Julian Schuster
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alexander Schwolow|GK|Germany|wiki=Alexander Schwolow
+2|Aleksandar Ignjovski|DF|Serbia|wiki=Aleksandar Ignjovski
+2|Vegar Eggen Hedenstad|DF|Norway|wiki=Vegar Eggen Hedenstad
+3|Marc Torrejón|DF|Spain|wiki=Marc Torrejón
+4|Çağlar Söyüncü|DF|Turkey|wiki=Çağlar Söyüncü
+4|Immanuel Höhn|DF|Germany|wiki=Immanuel Höhn
+5|Manuel Gulde|DF|Germany|wiki=Manuel Gulde
+6|Amir Abrashi|MF|Albania|wiki=Amir Abrashi
+7|Florian Niederlechner|FW|Germany|wiki=Florian Niederlechner|club=Mainz 05
+8|Mike Frantz|MF|Germany|wiki=Mike Frantz
+9|Tim Kleindienst|FW|Germany|wiki=Tim Kleindienst|club=1. FC Heidenheim
+11|Joshua Mees|FW|Germany|wiki=Joshua Mees|club=1899 Hoffenheim
+11|Onur Bulut|MF|Turkey|wiki=Onur Bulut (footballer, born 1994)
+14|Håvard Nielsen|FW|Norway|wiki=Håvard Nielsen
+15|Pascal Stenzel|DF|Germany|wiki=Pascal Stenzel|club=Borussia Dortmund
+16|Mats Møller Dæhli|MF|Norway|wiki=Mats Møller Dæhli
+17|Lukas Kübler|DF|Germany|wiki=Lukas Kübler
+18|Nils Petersen|FW|Germany|wiki=Nils Petersen
+19|Florian Kath|MF|Germany|wiki=Florian Kath
+19|Janik Haberer|MF|Germany|wiki=Janik Haberer
+20|Marc-Oliver Kempf|DF|Germany|wiki=Marc-Oliver Kempf
+21|Patric Klandt|GK|Germany|wiki=Patric Klandt
+23|Julian Schuster|MF|Germany|wiki=Julian Schuster
+24|Georg Niedermeier|DF|Germany|wiki=Georg Niedermeier
+25|Jonas Föhrenbach|DF|Germany|wiki=Jonas Föhrenbach
+26|Maximilian Philipp|MF|Germany|wiki=Maximilian Philipp
+27|Nicolas Höfler|MF|Germany|wiki=Nicolas Höfler
+28|Marco Hingerl|MF|Germany|wiki=Marco Hingerl
+29|Konstantin Fuhry|GK|Germany
+30|Christian Günter|DF|Germany|wiki=Christian Günter
+31|Karim Guédé|MF|Slovakia|wiki=Karim Guédé
+32|Vincenzo Grifo|MF|Italy|wiki=Vincenzo Grifo
+34|Amir Falahen|FW|Palestine|wiki=Amir Falahen
+35|Lucas Hufnagel|MF|Georgia|wiki=Lucas Hufnagel
+44|Fabian Schleusener|MF|Germany|wiki=Fabian Schleusener|club=FSV Frankfurt
+44|Rafal Gikiewicz|GK|Poland|wiki=Rafal Gikiewicz
+44|Rafał Gikiewicz|GK|Poland|wiki=Rafał Gikiewicz
+-|Charles-Elie Laprévotte|MF|France|wiki=Charles-Elie Laprévotte|club=Preußen Münster
+-|Christopher Jullien|DF|France|wiki=Christopher Jullien|club=Toulouse
+-|Jonas Meffert|MF|Germany|wiki=Jonas Meffert
+-|Philipp Zulechner|FW|Austria|wiki=Philipp Zulechner|club=Young Boys
+-|Sebastian Kerk|MF|Germany|wiki=Sebastian Kerk|club=1. FC Nürnberg
+-|Stefan Mitrović|DF|Serbia|wiki=Stefan Mitrović (footballer, born 1990)|club=Gent
+-|Vincent Sierro|MF|Switzerland|wiki=Vincent Sierro

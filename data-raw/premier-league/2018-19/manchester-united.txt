@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David de Gea|GK|Spain|wiki=David de Gea
+2|Victor Lindelöf|DF|Sweden|wiki=Victor Lindelöf
+3|Eric Bailly|DF|Ivory Coast|wiki=Eric Bailly
+4|Phil Jones|DF|England|wiki=Phil Jones (footballer, born 1992)
+6|Paul Pogba|MF|France|wiki=Paul Pogba
+7|Alexis Sánchez|FW|Chile|wiki=Alexis Sánchez
+8|Juan Mata|MF|Spain|wiki=Juan Mata
+9|Romelu Lukaku|FW|Belgium|wiki=Romelu Lukaku
+10|Marcus Rashford|FW|England|wiki=Marcus Rashford
+11|Anthony Martial|FW|France|wiki=Anthony Martial
+12|Chris Smalling|DF|England|wiki=Chris Smalling
+13|Lee Grant|GK|England|wiki=Lee Grant (footballer, born 1983)
+14|Jesse Lingard|MF|England|wiki=Jesse Lingard
+15|Andreas Pereira|MF|Brazil|wiki=Andreas Pereira
+16|Marcos Rojo|DF|Argentina|wiki=Marcos Rojo
+17|Fred|MF|Brazil|wiki=Fred (footballer, born 1993)
+18|Ashley Young|DF|England|wiki=Ashley Young
+20|Diogo Dalot|DF|Portugal|wiki=Diogo Dalot
+21|Ander Herrera|MF|Spain|wiki=Ander Herrera
+22|Sergio Romero|GK|Argentina|wiki=Sergio Romero
+23|Luke Shaw|DF|England|wiki=Luke Shaw
+24|Timothy Fosu-Mensah|DF|Netherlands|wiki=Timothy Fosu-Mensah
+25|Antonio Valencia|DF|Ecuador|wiki=Antonio Valencia
+27|Marouane Fellaini|MF|Belgium|wiki=Marouane Fellaini
+31|Nemanja Matić|MF|Serbia|wiki=Nemanja Matić
+36|Matteo Darmian|DF|Italy|wiki=Matteo Darmian
+37|James Garner|MF|England|wiki=James Garner (footballer, born 2001)
+38|Axel Tuanzebe|DF|England|wiki=Axel Tuanzebe
+39|Scott McTominay|MF|Scotland|wiki=Scott McTominay
+40|Joel Castro Pereira|GK|Portugal|wiki=Joel Castro Pereira
+44|Tahith Chong|FW|Netherlands|wiki=Tahith Chong
+45|Kieran O'Hara|GK|Republic of Ireland|wiki=Kieran O'Hara
+46|Joshua Bohui|FW|England|wiki=Joshua Bohui
+47|Angel Gomes|MF|England|wiki=Angel Gomes
+48|Ethan Hamilton|MF|Scotland|wiki=Ethan Hamilton
+51|Matěj Kovář|GK|Czech Republic|wiki=Matěj Kovář
+53|Brandon Williams|DF|England|wiki=Brandon Williams (footballer)
+54|Mason Greenwood|FW|England|wiki=Mason Greenwood
+59|Lee O'Connor|DF|Republic of Ireland|wiki=Lee O'Connor (footballer)

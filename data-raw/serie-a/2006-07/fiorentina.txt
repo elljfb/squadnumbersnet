@@ -1,0 +1,45 @@
+# source: https://it.wikipedia.org/wiki/ACF_Fiorentina_2006-2007
+# verified: false
+# captain: Dario Dainelli
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Sébastien Frey|GK|France|wiki=Sébastien Frey
+2|Per Krøldrup|DF|Denmark|wiki=Per Krøldrup
+3|Dario Dainelli|DF|Italy|wiki=Dario Dainelli
+4|Marco Donadel|MF|Italy|wiki=Marco Donadel
+5|Alessandro Gamberini|DF|Italy|wiki=Alessandro Gamberini
+6|Alessandro Potenza|DF|Italy|wiki=Alessandro Potenza
+8|Michele Pazienza|MF|Italy|wiki=Michele Pazienza
+10|Adrian Mutu|FW|Romania|wiki=Adrian Mutu
+11|Fabio Liverani|MF|Italy|wiki=Fabio Liverani
+13|David Enrique Mateo|DF|Brazil
+15|Andrea Paolucci|MF|Italy|wiki=Andrea Paolucci
+17|Manuele Blasi|MF|Italy|wiki=Manuele Blasi
+18|Riccardo Montolivo|MF|Italy|wiki=Riccardo Montolivo
+19|Massimo Gobbi|MF|Italy|wiki=Massimo Gobbi
+20|Martin Jørgensen|MF|Denmark|wiki=Martin Jørgensen
+21|Tomáš Ujfaluši|DF|Czech Republic|wiki=Tomáš Ujfaluši
+22|Zdravko Kuzmanović|MF|Serbia|wiki=Zdravko Kuzmanović
+23|Manuel Pasqual|DF|Italy|wiki=Manuel Pasqual
+24|Massimiliano Tagliani|DF|Italy
+25|Danilo D'Ambrosio|MF|Italy|wiki=Danilo D'Ambrosio
+26|Filipe|MF|Brazil|wiki=Filipe (footballer, born 1987)
+27|Samuel Di Carmine|FW|Italy|wiki=Samuel Di Carmine
+28|Cristiano Lupatelli|GK|Italy|wiki=Cristiano Lupatelli
+29|Giampaolo Pazzini|FW|Italy|wiki=Giampaolo Pazzini
+30|Luca Toni|FW|Italy|wiki=Luca Toni
+32|Davide Brivio|DF|Italy|wiki=Davide Brivio
+33|Nicolò Manfredini|GK|Italy|wiki=Nicolò Manfredini
+34|Matthias Lepiller|FW|France|wiki=Matthias Lepiller
+35|Edoardo Pazzagli|GK|Italy
+81|Mario Santana|MF|Argentina|wiki=Mario Santana
+83|Reginaldo|FW|Brazil|wiki=Reginaldo (footballer, born 1983)
+-|Andrea Pierro|DF|Italy
+-|Riccardo Lattanzio|FW|Italy
+[left]
+7|Do Prado|MF|Brazil|wiki=Guly do Prado
+9|Christian Riganò|FW|Italy|wiki=Christian Riganò
+14|Alex|DF|Brazil|wiki=Alex (footballer, born 1989)
+14|Bogdan Lobonț|GK|Romania|wiki=Bogdan Lobonț
+25|Vlada Avramov|GK|Serbia|wiki=Vlada Avramov

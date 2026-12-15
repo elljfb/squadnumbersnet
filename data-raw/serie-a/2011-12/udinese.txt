@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Udinese_Calcio_season
+# verified: false
+# captain: Antonio Di Natale
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Samir Handanović|GK|Slovenia|wiki=Samir Handanović
+3|Mauricio Isla|MF|Chile|wiki=Mauricio Isla
+4|Michele Pazienza|MF|Italy|wiki=Michele Pazienza
+5|Danilo|DF|Brazil|wiki=Danilo Larangeira
+5|Danilo|DF|Brazil|wiki=Danilo Larangera
+6|Emanuele Belardi|GK|Italy|wiki=Emanuele Belardi
+7|Emmanuel Agyemang-Badu|MF|Ghana|wiki=Emmanuel Agyemang-Badu
+8|Dušan Basta|MF|Serbia|wiki=Dušan Basta
+9|Barreto|FW|Brazil|wiki=Paulo Vitor Barreto
+10|Antonio Di Natale|FW|Italy|wiki=Antonio Di Natale
+11|Maurizio Domizzi|DF|Italy|wiki=Maurizio Domizzi
+13|Neuton|DF|Brazil|wiki=Neuton
+14|Daniel Bello|DF|Italy
+16|Andrea Coda|DF|Italy|wiki=Andrea Coda
+17|Medhi Benatia|DF|Morocco|wiki=Medhi Benatia
+19|Germán Denis|FW|Argentina|wiki=Germán Denis
+20|Kwadwo Asamoah|MF|Ghana|wiki=Kwadwo Asamoah
+21|Daniele Padelli|GK|Italy|wiki=Daniele Padelli|club=Sampdoria
+22|Abdoul Sissoko|MF|France|wiki=Abdoul Sissoko
+23|Almen Abdi|MF|Switzerland|wiki=Almen Abdi
+24|Joel Ekstrand|DF|Sweden|wiki=Joel Ekstrand
+25|Gabriel Torje|MF|Romania|wiki=Gabriel Torje
+26|Giovanni Pasquale|DF|Italy|wiki=Giovanni Pasquale
+27|Pablo Armero|DF|Colombia|wiki=Pablo Armero
+28|Rafael Romo|GK|Venezuela|wiki=Rafael Romo
+30|Thierry Doubai|MF|Ivory Coast|wiki=Thierry Doubai
+31|Diego Fabbrini|FW|Italy|wiki=Diego Fabbrini
+32|Damiano Ferronetti|DF|Italy|wiki=Damiano Ferronetti
+37|Roberto Pereyra|MF|Argentina|wiki=Roberto Pereyra
+41|Simone Sbardella|DF|Italy
+42|Mattia Bedin|MF|Italy
+43|Davide Marsura|FW|Italy|wiki=Davide Marsura
+66|Giampiero Pinzi|MF|Italy|wiki=Giampiero Pinzi
+83|Antonio Floro Flores|FW|Italy|wiki=Antonio Floro Flores
+92|Matěj Vydra|FW|Czech Republic|wiki=Matěj Vydra

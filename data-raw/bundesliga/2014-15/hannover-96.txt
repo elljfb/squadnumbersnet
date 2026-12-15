@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Hannover_96_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ron-Robert Zieler|GK|Germany|wiki=Ron-Robert Zieler
+2|Leon Andreasen|DF|Denmark|wiki=Leon Andreasen
+3|Miiko Albornoz|DF|Chile|wiki=Miiko Albornoz
+4|Hiroki Sakai|DF|Japan|wiki=Hiroki Sakai
+5|Salif Sané|DF|Senegal|wiki=Salif Sané
+6|Ceyhun Gülselam|MF|Turkey|wiki=Ceyhun Gülselam
+7|Edgar Prib|MF|Germany|wiki=Edgar Prib
+8|Manuel Schmiedebach|MF|Germany|wiki=Manuel Schmiedebach
+9|Artur Sobiech|FW|Poland|wiki=Artur Sobiech
+10|Lars Stindl|MF|Germany|wiki=Lars Stindl
+11|Joselu|FW|Spain|wiki=Joselu
+13|Jan Schlaudraff|FW|Germany|wiki=Jan Schlaudraff
+14|Markus Miller|GK|Germany|wiki=Markus Miller
+15|André Hoffmann|MF|Germany|wiki=André Hoffmann (footballer)
+17|Stefan Thesker|DF|Germany|wiki=Stefan Thesker
+18|Marius Stankevičius|DF|Lithuania|wiki=Marius Stankevičius
+19|Christian Schulz|DF|Germany|wiki=Christian Schulz
+20|Felipe|DF|Brazil|wiki=Felipe Trevizan Martins
+21|Jimmy Briand|FW|France|wiki=Jimmy Briand
+24|Christian Pander|DF|Germany|wiki=Christian Pander
+25|Marcelo|DF|Brazil|wiki=Marcelo (footballer, born May 1987)
+26|Kenan Karaman|FW|Turkey|wiki=Kenan Karaman
+27|Vladimir Ranković|DF|Germany|wiki=Vladimir Ranković
+28|Hiroshi Kiyotake|MF|Japan|wiki=Hiroshi Kiyotake
+30|Florian Ballas|DF|Germany|wiki=Florian Ballas
+32|Leonardo Bittencourt|MF|Germany|wiki=Leonardo Bittencourt
+33|Yannik Schulze|DF|Germany|wiki=Yannik Schulze
+34|Tim Dierßen|MF|Germany|wiki=Tim Dierßen
+36|Sebastian Ernst|MF|Germany|wiki=Sebastian Ernst (footballer)
+37|Niklas Teichgräber|MF|Germany|wiki=Niklas Teichgräber
+38|Valmir Sulejmani|FW|Kosovo|wiki=Valmir Sulejmani
+39|Robert Almer|GK|Austria|wiki=Robert Almer
+[left]
+-|Adrian Nikçi|MF|Switzerland|wiki=Adrian Nikçi|club=Young Boys
+-|França|MF|Brazil|wiki=França (footballer, born 1991)|club=Figueirense

@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_FC_Bayern_Munich_season
+# verified: false
+# captain: Manuel Neuer
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manuel Neuer|GK|Germany|wiki=Manuel Neuer
+2|Dayot Upamecano|DF|France|wiki=Dayot Upamecano
+3|Kim Min-jae|DF|South Korea|wiki=Kim Min-jae (footballer)
+4|Jonathan Tah|DF|Germany|wiki=Jonathan Tah
+6|Joshua Kimmich|MF|Germany|wiki=Joshua Kimmich
+7|Serge Gnabry|FW|Germany|wiki=Serge Gnabry
+8|Leon Goretzka|MF|Germany|wiki=Leon Goretzka
+9|Harry Kane|FW|England|wiki=Harry Kane
+10|Jamal Musiala|MF|Germany|wiki=Jamal Musiala
+11|Nicolas Jackson|FW|Senegal|wiki=Nicolas Jackson|club=Chelsea
+14|Luis Díaz|FW|Colombia|wiki=Luis Díaz (footballer, born 1997)
+17|Michael Olise|FW|France|wiki=Michael Olise
+19|Alphonso Davies|DF|Canada|wiki=Alphonso Davies
+20|Tom Bischof|MF|Germany|wiki=Tom Bischof
+21|Hiroki Itō|DF|Japan|wiki=Hiroki Itō (footballer, born 1999)
+22|Raphaël Guerreiro|DF|Portugal|wiki=Raphaël Guerreiro
+23|Sacha Boey|DF|France|wiki=Sacha Boey
+26|Sven Ulreich|GK|Germany|wiki=Sven Ulreich
+27|Konrad Laimer|MF|Austria|wiki=Konrad Laimer
+30|Cassiano Kiala|DF|Germany|wiki=Cassiano Kiala
+31|Guido Della Rovere|MF|Italy|wiki=Guido Della Rovere
+33|Bastian Assomo|FW|Germany|wiki=Bastian Assomo
+34|Deniz Ofli|DF|Turkey|wiki=Deniz Ofli
+35|Jannis Bärtl|GK|Germany|wiki=Jannis Bärtl
+36|Wisdom Mike|FW|Germany|wiki=Wisdom Mike
+37|Leonard Prescott|GK|Germany|wiki=Leonard Prescott
+38|Erblin Osmani|MF|Germany|wiki=Erblin Osmani
+38|Felipe Chávez|MF|Peru|wiki=Felipe Chávez
+39|Bara Ndiaye|MF|Senegal|wiki=Bara Sapoko Ndiaye|club=Gambinos Stars Africa
+40|Jonas Urbig|GK|Germany|wiki=Jonas Urbig
+41|Jonah Kusi-Asare|FW|Sweden|wiki=Jonah Kusi-Asare
+41|Vincent Manuba|DF|Germany|wiki=Vincent Manuba
+42|Lennart Karl|MF|Germany|wiki=Lennart Karl
+43|Filip Pavić|DF|Croatia|wiki=Filip Pavić
+44|Josip Stanišić|DF|Croatia|wiki=Josip Stanišić
+45|Aleksandar Pavlović|MF|Germany|wiki=Aleksandar Pavlović (footballer)
+47|David Santos Daiber|MF|Portugal|wiki=David Santos Daiber
+48|Leon Klanac|GK|Germany|wiki=Leon Klanac
+49|Maycon Cardozo|FW|Brazil|wiki=Maycon Cardozo

@@ -1,0 +1,203 @@
+{
+  "season": "2005-06",
+  "competition": "premier-league",
+  "team": "fulham",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Fulham_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "cbck8a",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "849wfx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "xz8k8h",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "jk7874",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "s832t9",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5aahxv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "eakwhw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "mbkz29",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mm4v3c",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "n3xkj4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "hvbpmb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ec2g3v",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "bdg6bd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "fsxce5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "7z5amt",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "rfmgnc",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "j94jvy",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fv7bze",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qfmvzm",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "m52jem",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "vk3dxv",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "rx7vnq",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "htn5rh",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "cajsgm",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "8g29nz",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "n8p9rz",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 33,
+      "player": "8g4sgn",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "swfs3x",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "hzd2hr",
+      "status": "left",
+      "otherClub": "Leicester City",
+      "otherTeam": "leicester-city"
+    },
+    {
+      "number": 21,
+      "player": "q2exgn",
+      "status": "left",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    },
+    {
+      "number": 25,
+      "player": "ffyrv3",
+      "status": "left",
+      "otherClub": "ADO Den Haag"
+    },
+    {
+      "number": 26,
+      "player": "n9cggd",
+      "status": "left",
+      "otherClub": "Bristol City"
+    },
+    {
+      "number": 28,
+      "player": "qb6bn3",
+      "status": "left",
+      "otherClub": "Bristol City"
+    },
+    {
+      "number": 31,
+      "player": "jwvk23",
+      "status": "left",
+      "otherClub": "Brentford",
+      "otherTeam": "brentford"
+    },
+    {
+      "number": null,
+      "player": "kmc4x2",
+      "status": "left",
+      "otherClub": "Lorca"
+    },
+    {
+      "number": null,
+      "player": "2xndfw",
+      "status": "left",
+      "otherClub": "VfL Wolfsburg",
+      "otherTeam": "wolfsburg"
+    }
+  ]
+}

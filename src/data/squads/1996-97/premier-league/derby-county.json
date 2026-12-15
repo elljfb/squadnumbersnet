@@ -1,0 +1,179 @@
+{
+  "season": "1996-97",
+  "competition": "premier-league",
+  "team": "derby-county",
+  "source": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Derby_County_F.C._season",
+  "verified": false,
+  "captain": "n3e7jb",
+  "entries": [
+    {
+      "number": 1,
+      "player": "kfmye8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "smymem",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "d7hp8z",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "htwq2b",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7wmej7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "n3e7jb",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6knnb6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ntke3d",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zx5sq2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3wg3em",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4ptcr2",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "e6khdy",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "pfs536",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "5hzfn8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2rch8d",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9bjqj5",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "zc69hx",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "43z3cd",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "nmvqgb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rnrk26",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9tfrp4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ktnp83",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "a4khf4",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wkcjnh",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "w2k7dw",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "gkpgvf",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "y36kc7",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "gydvw9",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "sddmga",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "bpf2dy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hsgzmh",
+      "status": "left",
+      "otherClub": "Wycombe Wanderers"
+    },
+    {
+      "number": 21,
+      "player": "dtar5d",
+      "status": "left",
+      "otherClub": "Degerfors IF"
+    },
+    {
+      "number": 23,
+      "player": "tg29zk",
+      "status": "left",
+      "otherClub": "Sheffield United",
+      "otherTeam": "sheffield-united"
+    }
+  ]
+}

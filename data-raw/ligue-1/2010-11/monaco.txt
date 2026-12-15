@@ -1,0 +1,51 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_AS_Monaco_FC_season
+# verified: false
+# captain: Stéphane Ruffier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sébastien Chabbert|GK|France|wiki=Sébastien Chabbert
+2|Dennis Appiah|DF|France
+3|Nicolas N'Koulou|DF|Cameroon|wiki=Nicolas N'Koulou
+4|Cédric Mongongu|DF|DR Congo|wiki=Cédric Mongongu
+5|Laurent Bonnart|DF|France|wiki=Laurent Bonnart
+6|Mahamadou Diarra|MF|Mali|wiki=Mahamadou Diarra
+7|Chris Malonga|MF|Congo|wiki=Chris Malonga
+8|Alejandro Alonso|MF|Argentina|wiki=Alejandro Alonso (footballer)
+9|Dieumerci Mbokani|FW|DR Congo|wiki=Dieumerci Mbokani
+9|Georgie Welcome|FW|Honduras|wiki=Georgie Welcome|club=Motagua
+10|Park Chu-young|FW|South Korea|wiki=Park Chu-young
+11|Benjamin Moukandjo|FW|Cameroon|wiki=Benjamin Moukandjo
+11|Pierre-Emerick Aubameyang|FW|Gabon|wiki=Pierre-Emerick Aubameyang
+12|Adriano|DF|Brazil|wiki=Adriano Pereira da Silva
+13|Petter Hansson|DF|Sweden|wiki=Petter Hansson
+14|Pascal Feindouno|MF|Guinea|wiki=Pascal Feindouno
+14|Yannick Sagbo|FW|Ivory Coast|wiki=Yannick Sagbo
+15|Thomas Mangani|MF|France|wiki=Thomas Mangani
+16|Stéphane Ruffier|GK|France|wiki=Stéphane Ruffier
+17|Serge Gakpé|FW|Togo|wiki=Serge Gakpé
+18|Djimi Traoré|DF|Mali|wiki=Djimi Traoré
+19|Jean-Jacques Gosso|MF|Ivory Coast|wiki=Jean-Jacques Gosso
+20|Mathieu Coutadeur|MF|France|wiki=Mathieu Coutadeur
+21|Daniel Niculae|FW|Romania|wiki=Daniel Niculae
+22|Frédéric Bulot|MF|Gabon|wiki=Frédéric Bulot
+23|Vincent Muratori|DF|France|wiki=Vincent Muratori
+24|Nampalys Mendy|MF|France|wiki=Nampalys Mendy
+25|Lukman Haruna|MF|Nigeria|wiki=Lukman Haruna
+26|Kévin Malcuit|FW|France|wiki=Kévin Malcuit
+27|Grégory Lacombe|MF|France|wiki=Grégory Lacombe|club=Montpellier
+28|Sébastien Puygrenier|DF|France|wiki=Sébastien Puygrenier|club=Zenit
+29|Layvin Kurzawa|DF|France|wiki=Layvin Kurzawa
+30|Franck L'Hostis|GK|France|wiki=Franck L'Hostis
+31|Moussa Maâzou|FW|Niger|wiki=Moussa Maâzou|club=CSKA Moscow
+32|Igor Lolo|DF|Ivory Coast|wiki=Igor Lolo
+33|Terence Makengo|FW|France|wiki=Terence Makengo
+33|Valère Germain|FW|France|wiki=Valère Germain
+-|Loïc Dufau|MF|France|wiki=Loïc Dufau
+[loaned-out]
+27|Frédéric Nimani|MF|France|wiki=Frédéric Nimani|club=Nantes
+-|Distel Zola|MF|DR Congo|wiki=Distel Zola|club=Laval
+-|Eduardo Costa|MF|Brazil|wiki=Eduardo Costa|club=Vasco da Gama
+-|Kévin Diaz|MF|France|wiki=Kévin Diaz (footballer, born 1988)|club=Metz
+-|Yohan Mollo|MF|France|wiki=Yohan Mollo|club=Caen
+-|Yohann Thuram-Ulien|GK|France|wiki=Yohann Thuram-Ulien|club=Tours
+-|Yvan Erichot|DF|France|club=Clermont

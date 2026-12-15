@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LeagueHeader from '../../components/LeagueHeader.astro';
+import TeamGrid from '../../components/TeamGrid.astro';
+import { allCompetitions, latestLeagueSeason, teamsOfLeague, type Competition } from '../../lib/data';
+
+export async function getStaticPaths() {
+  const comps = await allCompetitions();
+  return comps.map((competition) => ({ params: { league: competition.id }, props: { competition } }));
+}
+
+const { competition: c } = Astro.props as { competition: Competition };
+const latest = await latestLeagueSeason(c.id);
+const { current, former } = await teamsOfLeague(c.id);
+---
+<BaseLayout title={`${c.name} teams`} description={`Squad numbers for every ${c.name} club${latest ? ` in ${latest.season.label}` : ''}, plus former clubs from past seasons.`}>
+  <div class="wrap">
+    <LeagueHeader competition={c} active="teams" title={`${c.name} teams`} />
+
+    <h2>{latest ? `${latest.season.label} clubs` : 'Clubs'}</h2>
+    <TeamGrid teams={current} promoted={latest?.promoted.map((t) => t.id)} />
+
+    {former.length > 0 && (
+      <>
+        <h2>Former clubs</h2>
+        <p class="muted">Clubs from earlier seasons we cover. Shows the last season each was in the {c.name}.</p>
+        <TeamGrid
+          teams={former.map((f) => f.team)}
+          sub={Object.fromEntries(former.map((f) => [f.team.id, `Last season: ${f.lastSeason.label}`]))}
+        />
+      </>
+    )}
+  </div>
+</BaseLayout>

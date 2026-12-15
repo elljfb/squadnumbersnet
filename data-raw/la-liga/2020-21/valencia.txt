@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Valencia_CF_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jaume Doménech|GK|Spain|wiki=Jaume Doménech
+2|Thierry Correia|DF|Portugal|wiki=Thierry Correia
+3|Toni Lato|DF|Spain|wiki=Toni Lato
+4|Eliaquim Mangala|DF|France|wiki=Eliaquim Mangala
+5|Gabriel|DF|Brazil|wiki=Gabriel Paulista
+6|Ferro|DF|Portugal|wiki=Ferro (footballer)
+6|Geoffrey Kondogbia|MF|Central African Republic|wiki=Geoffrey Kondogbia
+7|Gonçalo Guedes|FW|Portugal|wiki=Gonçalo Guedes
+8|Carlos Soler|MF|Spain|wiki=Carlos Soler (footballer)
+9|Kevin Gameiro|FW|France|wiki=Kevin Gameiro
+10|Christian Oliva|MF|Uruguay|wiki=Christian Oliva
+11|Patrick Cutrone|FW|Italy|wiki=Patrick Cutrone
+11|Rubén Sobrino|FW|Spain|wiki=Rubén Sobrino
+12|Mouctar Diakhaby|DF|France|wiki=Mouctar Diakhaby
+13|Jasper Cillessen|GK|Netherlands|wiki=Jasper Cillessen
+14|José Luis Gayà|DF|Spain|wiki=José Luis Gayà
+15|Hugo Guillamón|DF|Spain|wiki=Hugo Guillamón
+16|Álex Blanco|FW|Spain|wiki=Álex Blanco (footballer, born 1998)
+17|Denis Cheryshev|MF|Russia|wiki=Denis Cheryshev
+18|Daniel Wass|MF|Denmark|wiki=Daniel Wass
+19|Uroš Račić|MF|Serbia|wiki=Uroš Račić
+20|Lee Kang-in|MF|South Korea|wiki=Lee Kang-in
+21|Manu Vallejo|FW|Spain|wiki=Manu Vallejo
+22|Maxi Gómez|FW|Uruguay|wiki=Maxi Gómez
+23|Jason|MF|Spain|wiki=Jason (Spanish footballer)
+24|Cristiano Piccini|DF|Italy|wiki=Cristiano Piccini
+25|Cristian Rivero|GK|Spain|wiki=Cristian Rivero Sabater
+26|Vicente Esquerdo|MF|Spain|wiki=Vicente Esquerdo
+27|Koba Koindredi|MF|France|wiki=Koba Koindredi
+29|Kevin Sibille|DF|Argentina|wiki=Kevin Sibille
+30|Yunus Musah|MF|United States|wiki=Yunus Musah
+31|Guillem Molina|DF|Spain|wiki=Guillem Molina
+32|Jesús Vázquez|DF|Spain
+[loaned-out]
+32|Javi Jiménez|DF|Spain|wiki=Javier Jiménez García|club=Albacete
+-|Adrià Guerrero|DF|Spain|wiki=Adrià Guerrero|club=Lugano
+-|Jorge Sáenz|DF|Spain|wiki=Jorge Sáenz de Miera Colmeiro|club=Celta Vigo

@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Montpellier_HSC_season
+# verified: false
+# captain: Souleymane Camara
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gerónimo Rulli|GK|Argentina|wiki=Gerónimo Rulli|club=Real Sociedad
+2|Arnaud Souquet|DF|France|wiki=Arnaud Souquet
+3|Daniel Congré|DF|France|wiki=Daniel Congré
+4|Hilton|DF|Brazil|wiki=Vitorino Hilton
+5|Pedro Mendes|DF|Portugal|wiki=Pedro Mendes (footballer, born October 1990)
+6|Junior Sambia|MF|France|wiki=Junior Sambia
+8|Ambroise Oyongo|DF|Cameroon|wiki=Ambroise Oyongo
+9|Andy Delort|FW|Algeria|wiki=Andy Delort
+10|Gaëtan Laborde|FW|France|wiki=Gaëtan Laborde
+11|Téji Savanier|MF|France|wiki=Téji Savanier
+12|Jordan Ferri|MF|France|wiki=Jordan Ferri
+13|Joris Chotard|MF|France|wiki=Joris Chotard
+14|Damien Le Tallec|DF|France|wiki=Damien Le Tallec
+15|Bilal Boutobba|FW|Algeria|wiki=Bilal Boutobba
+16|Dimitry Bertaud|GK|France|wiki=Dimitry Bertaud
+19|Souleymane Camara|FW|Senegal|wiki=Souleymane Camara
+20|Keagan Dolly|MF|South Africa|wiki=Keagan Dolly
+21|Kylian Kaiboue|MF|France
+21|Kylian Kaïboué|MF|France
+24|Mathías Suárez|DF|Uruguay|wiki=Mathías Suárez
+24|Yun Il-lok|FW|South Korea|wiki=Yun Il-lok
+25|Florent Mollet|MF|France|wiki=Florent Mollet
+26|Mihailo Ristić|DF|Serbia|wiki=Mihailo Ristić (footballer)
+27|Clément Vidal|DF|France|wiki=Clément Vidal
+29|Amir Adouyev|MF|Russia|wiki=Amir Adouyev
+30|Mathis Carvalho|GK|France|wiki=Mathis Carvalho
+31|Nicolas Cozza|DF|France|wiki=Nicolas Cozza
+32|Petar Škuletić|FW|Serbia|wiki=Petar Škuletić
+[loaned-out]
+-|Bastian Badu|FW|France|wiki=Bastian Badu|club=FC Chambly
+-|Killian Sanson|MF|France|wiki=Killian Sanson|club=Quevilly-Rouen
+-|Yanis Ammour|FW|France|wiki=Yanis Ammour|club=Béziers

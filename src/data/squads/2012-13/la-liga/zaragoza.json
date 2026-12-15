@@ -1,0 +1,159 @@
+{
+  "season": "2012-13",
+  "competition": "la-liga",
+  "team": "zaragoza",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Real_Zaragoza_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "26bzsw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "27xke4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "sw29gt",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kdtzg5",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tzq6yz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "d5rwxd",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "tp592a",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kaxg65",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wk845h",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "gvph8y",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6nekt5",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "qn4gv6",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "4vpzvx",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8mp6ec",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "bj63me",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "hezvxf",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "qwm87x",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "pbk26m",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5z26xz",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "dqz9sm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ga66z6",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "579kqj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "c7jfj8",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5egveq",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "sg39nt",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "dsyzmq",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ddmpd8",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "9e26hv",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "4nt488",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "vkqqtf",
+      "status": "squad"
+    }
+  ]
+}

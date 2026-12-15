@@ -1,0 +1,205 @@
+{
+  "season": "2018-19",
+  "competition": "ligue-1",
+  "team": "rennes",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Stade_Rennais_FC_season",
+  "verified": false,
+  "captain": "dy2mzv",
+  "entries": [
+    {
+      "number": 1,
+      "player": "44efx8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "zg9scz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "bvcw3y",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "awgkhh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "q4thg4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2tv254",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "72j5pf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gzz2qg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "b74ff8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "rqpexs",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "27ke2e",
+      "status": "squad",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": 12,
+      "player": "7kpdan",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zgrfdz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ed7gsg",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "w6mw8g",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "48trmt",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ym5z84",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "jnyz7c",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dy2mzv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "j2rby6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zjwx8d",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jxwdtb",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "afj9j2",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "7f8p7k",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "3bmz4a",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "cakz44",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "r7dmxy",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "vnmvm8",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "dgp67p",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "2bjf54",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "ptdyx4",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "5ks5rc",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "yp2y7g",
+      "status": "loaned-out",
+      "otherClub": "Nîmes",
+      "otherTeam": "nimes"
+    },
+    {
+      "number": null,
+      "player": "kbxtz4",
+      "status": "loaned-out",
+      "otherClub": "Osasuna",
+      "otherTeam": "osasuna"
+    },
+    {
+      "number": null,
+      "player": "7bfgt4",
+      "status": "loaned-out",
+      "otherClub": "Bursaspor"
+    },
+    {
+      "number": null,
+      "player": "sjev97",
+      "status": "loaned-out",
+      "otherClub": "Orléans"
+    },
+    {
+      "number": null,
+      "player": "rykbd7",
+      "status": "loaned-out",
+      "otherClub": "Le Mans",
+      "otherTeam": "le-mans"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Fortuna_D%C3%BCsseldorf_season
+# verified: false
+# captain: Oliver Fink
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Michael Rensing|GK|Germany|wiki=Michael Rensing
+3|André Hoffmann|DF|Germany|wiki=André Hoffmann (footballer)
+5|Kaan Ayhan|DF|Turkey|wiki=Kaan Ayhan
+6|Alfredo Morales|MF|United States|wiki=Alfredo Morales
+7|Oliver Fink|MF|Germany|wiki=Oliver Fink
+8|Aymen Barkok|MF|Germany|wiki=Aymen Barkok|club=Eintracht Frankfurt
+9|Benito Raman|FW|Belgium|wiki=Benito Raman
+10|Marvin Ducksch|FW|Germany|wiki=Marvin Ducksch
+11|Kenan Karaman|MF|Turkey|wiki=Kenan Karaman
+12|Jannick Theißen|GK|Germany
+13|Adam Bodzek|DF|Poland|wiki=Adam Bodzek
+14|Markus Suttner|DF|Austria|wiki=Markus Suttner|club=Brighton and Hove Albion
+16|Håvard Nielsen|FW|Norway|wiki=Håvard Nielsen
+16|Jaroslav Drobný|GK|Czech Republic|wiki=Jaroslav Drobný (footballer)
+19|Davor Lovren|MF|Croatia|wiki=Davor Lovren
+20|Dodi Lukebakio|MF|Belgium|wiki=Dodi Lukebakio|club=Watford
+21|Emir Kujović|FW|Sweden|wiki=Emir Kujović
+22|Kevin Stöger|MF|Austria|wiki=Kevin Stöger
+23|Niko Gießelmann|DF|Germany|wiki=Niko Gießelmann
+24|Georgios Siadas|DF|Germany
+25|Matthias Zimmermann|DF|Germany|wiki=Matthias Zimmermann (footballer, born 1992)
+26|Diego Contento|DF|Germany|wiki=Diego Contento
+27|Dawid Kownacki|FW|Poland|wiki=Dawid Kownacki|club=Sampdoria
+28|Rouwen Hennings|FW|Germany|wiki=Rouwen Hennings
+30|Raphael Wolf|GK|Germany|wiki=Raphael Wolf
+31|Marcel Sobottka|MF|Germany|wiki=Marcel Sobottka
+32|Robin Bormuth|DF|Germany|wiki=Robin Bormuth
+33|Takashi Usami|MF|Japan|wiki=Takashi Usami|club=Augsburg
+35|Marcin Kamiński|DF|Poland|wiki=Marcin Kamiński|club=VfB Stuttgart
+38|Tim Wiesner|GK|Germany|wiki=Tim Wiesner
+39|Jean Zimmer|DF|Germany|wiki=Jean Zimmer
+40|Kianz Froese|MF|Canada|wiki=Kianz Froese
+[left]
+18|Gökhan Gül|DF|Germany|wiki=Gökhan Gül|club=Wehen Wiesbaden
+27|Taylan Duman|MF|Germany|wiki=Taylan Duman
+36|Anderson Lucoqui|DF|Germany|wiki=Anderson Lucoqui

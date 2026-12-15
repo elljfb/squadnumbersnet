@@ -1,0 +1,35 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2003-2004_du_LOSC_Lille_M%C3%A9tropole
+# verified: false
+# captain: Grégory Wimbée
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Grégory Wimbée|GK|France|wiki=Grégory Wimbée
+2|Mathieu Debuchy|DF|France|wiki=Mathieu Debuchy
+3|Marius Baciu|DF|Romania|wiki=Marius Baciu
+4|Efstáthios Tavlarídis|DF|Greece|wiki=Stathis Tavlaridis
+5|Rafael Schmitz|DF|Brazil|wiki=Rafael Schmitz
+6|Grégory Campi|MF|Monaco
+7|Vladimir Manchev|FW|Bulgaria|wiki=Vladimir Manchev
+8|Geoffrey Dernis|MF|France|wiki=Geoffrey Dernis
+9|Héctor Tapia|FW|Chile|wiki=Héctor Tapia
+10|Philippe Brunel|MF|France|wiki=Philippe Brunel
+11|Matt Moussilou|FW|Congo|wiki=Matt Moussilou
+12|Mathieu Bodmer|MF|France|wiki=Mathieu Bodmer
+13|Nicolas Fauvergue|FW|France|wiki=Nicolas Fauvergue
+14|Éric Abidal|DF|France|wiki=Eric Abidal
+15|Milenko Ačimovič|MF|Slovenia|wiki=Milenko Ačimovič
+16|Grégory Malicki|GK|France|wiki=Grégory Malicki
+17|Jean II Makoun|MF|Cameroon|wiki=Jean Makoun
+18|Stéphane Pichot|DF|France|wiki=Stéphane Pichot
+19|Mile Sterjovski|FW|Australia|wiki=Mile Sterjovski
+20|Grégory Tafforeau|DF|France|wiki=Grégory Tafforeau
+21|Matthieu Chalmé|DF|France|wiki=Matthieu Chalmé
+22|Benoît Cheyrou|MF|France|wiki=Benoît Cheyrou
+23|Matthieu Delpierre|DF|France|wiki=Matthieu Delpierre
+24|Christophe Landrin|MF|France|wiki=Christophe Landrin
+25|Nicolas Plestan|DF|France|wiki=Nicolas Plestan
+27|Ali Lukunku|FW|DR Congo|wiki=Ali Lukunku
+28|Youssef Sofiane|FW|France|wiki=Youssef Sofiane
+30|Laurent Pichon|GK|France
+31|Dante|DF|Brazil|wiki=Dante (footballer)

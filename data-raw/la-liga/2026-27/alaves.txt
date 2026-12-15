@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/Deportivo_Alav%C3%A9s
+# verified: false
+# captain: Antonio Sivera
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Antonio Sivera|GK|Spain|wiki=Antonio Sivera
+2|Nicolás Valentini|DF|Argentina|wiki=Nicolás Valentini
+3|Youssef Enríquez|DF|Morocco|wiki=Yusi (footballer)
+4|Denis Suárez|MF|Spain|wiki=Denis Suárez
+5|Facundo Garcés|DF|Argentina|wiki=Facundo Garcés
+6|Ander Guevara|MF|Spain|wiki=Ander Guevara
+7|Ángel Pérez|MF|Spain|wiki=Ángel Pérez (footballer, born 2002)
+8|Antonio Blanco|MF|Spain|wiki=Antonio Blanco (footballer)
+9|Mariano Díaz|FW|Dominican Republic|wiki=Mariano Díaz
+10|Carles Aleñá|MF|Spain|wiki=Carles Aleñá
+11|Toni Martínez|FW|Spain|wiki=Toni Martínez
+12|Hugo Novoa|DF|Spain|wiki=Hugo Novoa
+13|Adrián Rodríguez|GK|Argentina|wiki=Adrián Rodríguez (footballer, born 2000)
+14|Nahuel Tenaglia|DF|Argentina|wiki=Nahuel Tenaglia
+15|Lucas Boyé|FW|Argentina|wiki=Lucas Boyé
+16|Ville Koski|DF|Finland|wiki=Ville Koski
+17|Jonny Otto|DF|Spain|wiki=Jonny Otto
+18|Mikel Rodríguez|MF|Spain|wiki=Mikel Rodríguez
+19|Pablo Ibáñez|MF|Spain|wiki=Pablo Ibáñez (footballer, born 1998)
+20|Aitor Mañas|FW|Spain|wiki=Aitor Mañas
+21|Abde Rebbach|MF|Algeria|wiki=Abde Rebbach
+22|Miguel Rodríguez|MF|Spain|wiki=Miguel Rodríguez (footballer, born April 2003)
+23|Carlos Protesoni|MF|Uruguay|wiki=Carlos Protesoni
+24|Selu Diallo|MF|Guinea|wiki=Selu Diallo
+27|Xanet Olaiz|DF|Spain|wiki=Xanet Olaiz Ibarzabal
+29|Izei Hernández|MF|Spain|wiki=Izei Hernández Cañas
+31|Grégoire Świderski|GK|Canada|wiki=Grégoire Świderski
+[loaned-out]
+-|Adrián Pica|DF|Spain|wiki=Adrián Pica|club=Penafiel
+-|Álvaro García|DF|Spain|wiki=Álvaro García Blanes|club=Villarreal B
+-|Egoitz Muñoz|DF|Spain|wiki=Egoitz Muñoz Larrea|club=Córdoba
+-|Gustavo Albarracín|MF|Argentina|wiki=Gustavo Albarracín|club=Istra 1961
+-|Unai Ropero|FW|Spain|wiki=Unai Ropero|club=Racing Ferrol

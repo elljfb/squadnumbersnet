@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Nottingham_Forest_F.C._season
+# verified: false
+# captain: Stuart Pearce
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Crossley|GK|Wales|wiki=Mark Crossley
+2|Des Lyttle|DF|England|wiki=Des Lyttle
+3|Stuart Pearce|DF|England|wiki=Stuart Pearce
+4|Colin Cooper|DF|England|wiki=Colin Cooper
+5|Steve Chettle|DF|England|wiki=Steve Chettle
+7|David Phillips|MF|Wales|wiki=David Phillips (Welsh footballer)
+8|Scot Gemmill|MF|Scotland|wiki=Scot Gemmill
+10|Kevin Campbell|FW|England|wiki=Kevin Campbell (footballer)
+11|Steve Stone|MF|England|wiki=Steve Stone (footballer)
+12|Jason Lee|FW|England|wiki=Jason Lee (footballer)
+13|Alan Fettis|GK|Northern Ireland|wiki=Alan Fettis
+14|Ian Woan|MF|England|wiki=Ian Woan
+15|Andrea Silenzi|FW|Italy|wiki=Andrea Silenzi
+16|Neil Webb|MF|England|wiki=Neil Webb
+17|Kingsley Black|MF|England|wiki=Kingsley Black
+18|Alf-Inge Haaland|DF|Norway|wiki=Alf-Inge Haaland
+19|Bobby Howe|MF|England|wiki=Bobby Howe (footballer born 1973)
+20|Paul McGregor|FW|England|wiki=Paul McGregor (footballer)
+21|Chris Bart-Williams|DF|England|wiki=Chris Bart-Williams
+22|Bryan Roy|FW|Netherlands|wiki=Bryan Roy
+23|Tommy Wright|GK|Northern Ireland|wiki=Tommy Wright (Northern Ireland footballer)
+24|Richard Irving|FW|England|wiki=Richard Irving (footballer)
+25|Steve Blatherwick|DF|England|wiki=Steve Blatherwick
+26|Craig Armstrong|DF|England|wiki=Craig Armstrong (footballer)
+28|Steve Guinan|FW|England|wiki=Steve Guinan
+30|Richard Clark|GK|England
+[left]
+6|Carl Tiler|DF|England|wiki=Carl Tiler|club=Aston Villa
+9|Lars Bohinen|MF|Norway|wiki=Lars Bohinen|club=Blackburn Rovers
+24|Simon Tracey|GK|England|wiki=Simon Tracey|club=Sheffield United
+27|Chris Allen|MF|England|wiki=Chris Allen (footballer born 1972)|club=Oxford United

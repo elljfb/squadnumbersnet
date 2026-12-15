@@ -1,0 +1,200 @@
+{
+  "season": "2016-17",
+  "competition": "la-liga",
+  "team": "villarreal",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Villarreal_CF_season",
+  "verified": false,
+  "captain": "mas22v",
+  "entries": [
+    {
+      "number": 1,
+      "player": "kj83h8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "cbdqxg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "chqfhw",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 4,
+      "player": "pdrgwq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mas22v",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "9r5p6n",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gqzkm8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "2wp9yf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "z4r8t6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "nnfasr",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2hxshf",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "kdtzg5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7a9bna",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 14,
+      "player": "p7e85s",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6smjvb",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 16,
+      "player": "m2r3hq",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "n4ady9",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hcsnak",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ef4fr5",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "h8nm4f",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9e2d64",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "r6shjc",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3fd43s",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "phpcbt",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 25,
+      "player": "bx3drm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "7n5db2",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "77mts2",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "catfr5",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "et3jkt",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "5z3qew",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": null,
+      "player": "z56cjh",
+      "status": "loaned-out",
+      "otherClub": "Sporting de Gijón"
+    },
+    {
+      "number": null,
+      "player": "96q9qm",
+      "status": "loaned-out",
+      "otherClub": "Leeds United",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": null,
+      "player": "43j2mv",
+      "status": "loaned-out",
+      "otherClub": "Real Valladolid"
+    },
+    {
+      "number": null,
+      "player": "zy8649",
+      "status": "loaned-out",
+      "otherClub": "Real Betis",
+      "otherTeam": "betis"
+    },
+    {
+      "number": null,
+      "player": "da982t",
+      "status": "loaned-out",
+      "otherClub": "Rayo Vallecano",
+      "otherTeam": "rayo-vallecano"
+    }
+  ]
+}

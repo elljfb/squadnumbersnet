@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Borussia_Dortmund_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Roman Weidenfeller|GK|Germany|wiki=Roman Weidenfeller
+2|Evanílson|DF|Brazil|wiki=Evanílson Aparecido Ferreira|club=Parma
+4|Christian Wörns|DF|Germany|wiki=Christian Wörns
+5|Sebastian Kehl|MF|Germany|wiki=Sebastian Kehl
+6|Flávio Conceição|MF|Brazil|wiki=Flávio Conceição|club=Real Madrid
+7|Stefan Reuter|DF|Germany|wiki=Stefan Reuter
+8|Torsten Frings|MF|Germany|wiki=Torsten Frings
+9|Jan Koller|FW|Czech Republic|wiki=Jan Koller
+10|Tomáš Rosický|MF|Czech Republic|wiki=Tomáš Rosický
+11|Heiko Herrlich|FW|Germany|wiki=Heiko Herrlich
+12|Ewerthon|FW|Brazil|wiki=Ewerthon
+14|Guy Demel|DF|Ivory Coast|wiki=Guy Demel
+15|Niclas Jensen|DF|Denmark|wiki=Niclas Jensen
+16|Leandro|MF|Brazil|wiki=Leandro de Deus Santos|club=Atlético Mineiro
+17|Dedê|DF|Brazil|wiki=Dedê
+18|Lars Ricken|MF|Germany|wiki=Lars Ricken
+19|Otto Addo|MF|Ghana|wiki=Otto Addo
+20|Malte Metzelder|DF|Germany|wiki=Malte Metzelder
+21|Christoph Metzelder|DF|Germany|wiki=Christoph Metzelder
+23|Ahmed Reda Madouni|DF|Morocco|wiki=Ahmed Reda Madouni
+24|David Odonkor|MF|Germany|wiki=David Odonkor
+25|Sahr Senesie|FW|Germany|wiki=Sahr Senesie
+26|Guillaume Warmuz|GK|France|wiki=Guillaume Warmuz
+27|Deniz Şahin|DF|Germany|wiki=Deniz Şahin
+28|André Bergdølmo|DF|Norway|wiki=André Bergdølmo
+30|Thiago|FW|Brazil|wiki=Anderson Thiago de Souza
+31|Stefan Hoffmann|MF|Germany|wiki=Stefan Hoffmann
+33|Salvatore Gambino|MF|Germany|wiki=Salvatore Gambino
+34|Amos Sassi|MF|Israel|wiki=Amos Sassi
+35|Markus Brzenska|DF|Germany|wiki=Markus Brzenska
+39|Benjamin Knoche|DF|Germany|wiki=Benjamin Knoche
+[left]
+3|Juan Fernández|DF|Argentina|wiki=Juan Fernández (footballer, born 1980)|club=River Plate
+13|Giuseppe Reina|FW|Germany|wiki=Giuseppe Reina|club=Hertha BSC
+22|Márcio Amoroso|FW|Brazil|wiki=Márcio Amoroso

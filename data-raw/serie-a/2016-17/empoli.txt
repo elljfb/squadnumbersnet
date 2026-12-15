@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Empoli_FC_season
+# verified: false
+# captain: Massimo Maccarone
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Maurizio Pugliesi|GK|Italy|wiki=Maurizio Pugliesi
+2|Vincent Laurini|DF|France|wiki=Vincent Laurini
+3|Marco Zambelli|DF|Italy|wiki=Marco Zambelli
+4|Federico Dimarco|DF|Italy|wiki=Federico Dimarco|club=Inter
+5|Jose Mauri|MF|Italy|wiki=Jose Mauri|club=Milan
+5|José Mauri|MF|Italy|wiki=José Mauri
+6|Giuseppe Bellusci|DF|Italy|wiki=Giuseppe Bellusci|club=Leeds
+7|Massimo Maccarone|FW|Italy|wiki=Massimo Maccarone
+8|Assane Dioussé|MF|Senegal|wiki=Assane Dioussé
+9|Levan Mchedlidze|FW|Georgia|wiki=Levan Mchedlidze
+10|Omar El Kaddouri|MF|Morocco|wiki=Omar El Kaddouri
+10|Riccardo Saponara|MF|Italy|wiki=Riccardo Saponara
+11|Daniele Croce|MF|Italy|wiki=Daniele Croce
+13|Frédéric Veseli|DF|Albania|wiki=Frédéric Veseli
+15|Andrea Costa|DF|Italy|wiki=Andrea Costa (footballer)
+17|Miha Zajc|MF|Slovenia|wiki=Miha Zajc
+17|Raffaele Maiello|MF|Italy|wiki=Raffaele Maiello
+18|Alberto Gilardino|FW|Italy|wiki=Alberto Gilardino
+19|Federico Barba|DF|Italy|wiki=Federico Barba
+20|Manuel Pucciarelli|FW|Italy|wiki=Manuel Pucciarelli
+21|Manuel Pasqual|DF|Italy|wiki=Manuel Pasqual
+23|Alberto Pelagotti|GK|Italy|wiki=Alberto Pelagotti
+24|Uroš Ćosić|DF|Serbia|wiki=Uroš Ćosić
+25|Arnel Jakupovic|FW|Austria|wiki=Arnel Jakupovic
+27|Mame Baba Thiam|FW|Senegal|wiki=Mame Baba Thiam
+28|Łukasz Skorupski|GK|Poland|wiki=Łukasz Skorupski|club=Roma
+31|Matheus|MF|Brazil|wiki=Matheus Pereira da Silva
+33|Rade Krunić|MF|Bosnia and Herzegovina|wiki=Rade Krunić
+77|Marcel Büchel|MF|Liechtenstein|wiki=Marcel Büchel
+88|Andrés Tello|MF|Colombia|wiki=Andrés Tello|club=Juventus
+89|Guido Marilungo|FW|Italy|wiki=Guido Marilungo

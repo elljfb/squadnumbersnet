@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Toulouse_FC_season
+# verified: false
+# captain: Vincent Sierro
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Thomas Himeur|GK|France
+2|Rasmus Nicolaisen|DF|Denmark|wiki=Rasmus Nicolaisen
+3|Mikkel Desler|DF|Denmark|wiki=Mikkel Desler
+4|Stijn Spierings|MF|Netherlands|wiki=Stijn Spierings|club=Lens
+5|Denis Genreau|MF|Australia|wiki=Denis Genreau
+6|Logan Costa|DF|Cape Verde|wiki=Logan Costa
+7|Zakaria Aboukhlal|FW|Morocco|wiki=Zakaria Aboukhlal
+8|Vincent Sierro|MF|Switzerland|wiki=Vincent Sierro
+9|Thijs Dallinga|FW|Netherlands|wiki=Thijs Dallinga
+10|Ibrahim Cissoko|FW|Netherlands|wiki=Ibrahim Cissoko
+11|César Gelabert|MF|Spain|wiki=César Gelabert
+12|Warren Kamanzi|DF|Norway|wiki=Warren Kamanzi
+13|Christian Mawissa|DF|France|wiki=Christian Mawissa
+14|Yanis Begraoui|FW|Morocco|wiki=Yanis Begraoui
+15|Aron Dønnum|MF|Norway|wiki=Aron Dønnum
+17|Gabriel Suazo|DF|Chile|wiki=Gabriel Suazo
+18|Oliver Zandén|DF|Sweden|wiki=Oliver Zandén
+19|Frank Magri|FW|Cameroon|wiki=Frank Magri
+20|Niklas Schmidt|MF|Germany|wiki=Niklas Schmidt
+21|Mamady Bangré|MF|Burkina Faso|wiki=Mamady Bangré
+22|Naatan Skyttä|MF|Finland|wiki=Naatan Skyttä
+23|Moussa Diarra|DF|Mali|wiki=Moussa Diarra (footballer, born 2000)
+24|Cristian Cásseres Jr.|MF|Venezuela|wiki=Cristian Cásseres Jr.
+25|Kévin Keben|DF|Cameroon|wiki=Kévin Keben
+26|Ylies Aradj|DF|France
+30|Álex Domínguez|GK|Spain|wiki=Álex Domínguez
+33|Bonota Traoré|FW|France
+34|Noah Lahmadi|MF|France
+35|Noah Edjouma|FW|France
+37|Yann Gboho|MF|France|wiki=Yann Gboho
+40|Justin Lacombe|GK|France
+50|Guillaume Restes|GK|France|wiki=Guillaume Restes
+80|Shavy Babicka|FW|Gabon|wiki=Shavy Babicka
+[loaned-out]
+77|Junior Flemmings|FW|Jamaica|wiki=Junior Flemmings|club=Voždovac
+-|Kjetil Haug|GK|Norway|wiki=Kjetil Haug|club=Bodø/Glimt
+-|Kléri Serber|MF|France|wiki=Kléri Serber|club=Botev Vratsa
+-|Said Hamulić|FW|Bosnia and Herzegovina|wiki=Said Hamulić|club=Lokomotiv Moscow

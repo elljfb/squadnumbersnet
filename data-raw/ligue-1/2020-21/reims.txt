@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Stade_de_Reims_season
+# verified: false
+# captain: Yunis Abdelhamid
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Predrag Rajković|GK|Serbia|wiki=Predrag Rajković
+2|Wout Faes|DF|Belgium|wiki=Wout Faes
+3|Ghislain Konan|DF|Ivory Coast|wiki=Ghislain Konan
+5|Yunis Abdelhamid|DF|Morocco|wiki=Yunis Abdelhamid
+7|Xavier Chavalerin|MF|France|wiki=Xavier Chavalerin
+8|Dereck Kutesa|MF|Switzerland|wiki=Dereck Kutesa
+9|Kaj Sierhuis|FW|Netherlands|wiki=Kaj Sierhuis
+10|Arbër Zeneli|MF|Kosovo|wiki=Arbër Zeneli
+11|Boulaye Dia|FW|Senegal|wiki=Boulaye Dia
+14|Valon Berisha|MF|Kosovo|wiki=Valon Berisha
+15|Marshall Munetsi|MF|Zimbabwe|wiki=Marshall Munetsi
+16|Yehvann Diouf|GK|France|wiki=Yehvann Diouf
+21|Nathanaël Mbuku|FW|France|wiki=Nathanaël Mbuku
+23|Moreto Cassamá|MF|Guinea-Bissau|wiki=Moreto Cassamá
+24|Mathieu Cafaro|MF|France|wiki=Mathieu Cafaro
+25|Moussa Doumbia|MF|Mali|wiki=Moussa Doumbia (footballer, born 1994)
+27|El Bilal Touré|FW|Mali|wiki=El Bilal Touré
+28|Thibault De Smet|DF|Belgium|wiki=Thibault De Smet
+29|Dario Maresic|DF|Austria|wiki=Dario Maresic
+30|Dialy N'Diaye|GK|Senegal
+32|Thomas Foket|DF|Belgium|wiki=Thomas Foket
+[loaned-out]
+-|Billal Brahimi|FW|France|club=Le Mans
+-|Fraser Hornby|FW|Scotland|wiki=Fraser Hornby|club=Aberdeen
+-|Hugo Ekitike|FW|France|wiki=Hugo Ekitike|club=Vejle BK
+-|Ilan Kebbal|MF|France|wiki=Ilan Kebbal|club=Dunkerque
+-|Logan Costa|DF|France|wiki=Logan Costa|club=Le Mans
+-|Nicolas Lemaître|GK|France|wiki=Nicolas Lemaître|club=Quevilly-Rouen
+-|Sambou Sissoko|MF|France|wiki=Sambou Sissoko|club=Quevilly-Rouen
+-|Tasos Donis|FW|Greece|wiki=Anastasios Donis|club=VVV-Venlo
+-|Timothé Nkada|FW|France|wiki=Timothé Nkada|club=AaB

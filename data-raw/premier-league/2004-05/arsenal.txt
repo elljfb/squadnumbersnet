@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Arsenal_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jens Lehmann|GK|Germany|wiki=Jens Lehmann
+3|Ashley Cole|DF|England|wiki=Ashley Cole
+4|Patrick Vieira|MF|France|wiki=Patrick Vieira
+7|Robert Pires|MF|France|wiki=Robert Pires
+8|Freddie Ljungberg|MF|Sweden|wiki=Freddie Ljungberg
+9|José Antonio Reyes|FW|Spain|wiki=José Antonio Reyes
+10|Dennis Bergkamp|FW|Netherlands|wiki=Dennis Bergkamp
+11|Robin van Persie|FW|Netherlands|wiki=Robin van Persie
+12|Lauren|DF|Cameroon|wiki=Lauren (Cameroonian footballer)
+14|Thierry Henry|FW|France|wiki=Thierry Henry
+15|Cesc Fàbregas|MF|Spain|wiki=Cesc Fàbregas
+16|Mathieu Flamini|MF|France|wiki=Mathieu Flamini
+17|Edu|MF|Brazil|wiki=Edu (footballer, born 1978)
+18|Pascal Cygan|DF|France|wiki=Pascal Cygan
+19|Gilberto Silva|MF|Brazil|wiki=Gilberto Silva
+20|Philippe Senderos|DF|Switzerland|wiki=Philippe Senderos
+21|Jermaine Pennant|MF|England|wiki=Jermaine Pennant
+22|Gaël Clichy|DF|France|wiki=Gaël Clichy
+23|Sol Campbell|DF|England|wiki=Sol Campbell
+24|Manuel Almunia|GK|Spain|wiki=Manuel Almunia
+27|Emmanuel Eboué|DF|Ivory Coast|wiki=Emmanuel Eboué
+28|Kolo Touré|DF|Ivory Coast|wiki=Kolo Touré
+30|Jérémie Aliadière|FW|France|wiki=Jérémie Aliadière
+31|Justin Hoyte|DF|England|wiki=Justin Hoyte
+32|Sebastian Svärd|DF|Denmark|wiki=Sebastian Svärd
+34|Patrick Cregg|MF|Republic of Ireland|wiki=Patrick Cregg
+35|Johan Djourou|DF|Switzerland|wiki=Johan Djourou
+39|Sebastian Larsson|MF|Sweden|wiki=Sebastian Larsson
+40|Arturo Lupoli|FW|Italy|wiki=Arturo Lupoli
+42|Quincy Owusu-Abeyie|FW|Netherlands|wiki=Quincy Owusu-Abeyie
+46|Danny Karbassiyoon|DF|United States|wiki=Danny Karbassiyoon
+47|Ryan Smith|FW|England|wiki=Ryan Smith (footballer)

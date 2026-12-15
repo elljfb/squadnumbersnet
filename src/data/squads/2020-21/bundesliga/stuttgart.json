@@ -1,0 +1,196 @@
+{
+  "season": "2020-21",
+  "competition": "bundesliga",
+  "team": "stuttgart",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_VfB_Stuttgart_season",
+  "verified": false,
+  "captain": "d9rqhd",
+  "entries": [
+    {
+      "number": 1,
+      "player": "z7pra9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hr9zs5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "7a4wr2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "d9rqhd",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ej7ce8",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 6,
+      "player": "fgzzg2",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "hhcpy2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "fqnkap",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "76at38",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "prmg5q",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "rqh9mj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2tqkny",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "hy3py2",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "28yyyq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "esf26c",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pdnf7p",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "paks8v",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "qdevta",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "yhnnwf",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "qkz3j4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "5excs6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "k8ent3",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "j5ys59",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "29dzxb",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "nt4txg",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "qjzyza",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ks8grs",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "j4qdhn",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "hgryne",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 33,
+      "player": "rwht3c",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "eb6mne",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "dq2mem",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "vsdmbs",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "4p2662",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "8gf285",
+      "status": "loaned-out",
+      "otherClub": "SV Sandhausen"
+    },
+    {
+      "number": null,
+      "player": "2xawst",
+      "status": "loaned-out",
+      "otherClub": "SD Huesca"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "season": "2002-03",
+  "competition": "bundesliga",
+  "team": "arminia-bielefeld",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Arminia_Bielefeld_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "d976pg",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "5kmz4e",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "4xbpp2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rs7t42",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xkdg52",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bsvnkh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "p7jsdw",
+      "status": "squad",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": 8,
+      "player": "v4fchp",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "taxw6q",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "kjpmt7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "g6sfsv",
+      "status": "squad",
+      "otherClub": "Banfield"
+    },
+    {
+      "number": 12,
+      "player": "xfzcsg",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "k8vzfx",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3fbhzg",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "374jk4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ynvc7h",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "fcagmw",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2jhne3",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "sxfw4s",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "mmz97s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "8b6qp4",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2sj67g",
+      "status": "squad",
+      "otherClub": "Hamburger SV",
+      "otherTeam": "hamburger-sv"
+    },
+    {
+      "number": 25,
+      "player": "kabv4n",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "asqd4r",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "2g7apw",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "fdhe2q",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "wenbtg",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "3bbqap",
+      "status": "squad"
+    }
+  ]
+}

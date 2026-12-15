@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_1._FSV_Mainz_05_season
+# verified: false
+# captain: Julian Baumgartlinger
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Loris Karius|GK|Germany|wiki=Loris Karius
+2|Giulio Donati|DF|Italy|wiki=Giulio Donati
+3|Leon Balogun|DF|Nigeria|wiki=Leon Balogun
+5|Henrique Sereno|DF|Portugal|wiki=Henrique Sereno
+6|Danny Latza|MF|Germany|wiki=Danny Latza
+7|Pierre Bengtsson|DF|Sweden|wiki=Pierre Bengtsson
+8|Christoph Moritz|MF|Germany|wiki=Christoph Moritz
+9|Yoshinori Muto|FW|Japan|wiki=Yoshinori Muto
+10|Yunus Mallı|MF|Turkey|wiki=Yunus Mallı
+11|Emil Berggreen|FW|Denmark|wiki=Emil Berggreen
+14|Julian Baumgartlinger|MF|Austria|wiki=Julian Baumgartlinger
+15|Jhon Córdoba|FW|Colombia|wiki=Jhon Córdoba|club=Granada
+16|Stefan Bell|DF|Germany|wiki=Stefan Bell
+17|Jairo|MF|Spain|wiki=Jairo Samperio
+18|Daniel Brosinski|DF|Germany|wiki=Daniel Brosinski
+19|Elkin Soto|MF|Colombia|wiki=Elkin Soto
+20|Fabian Frei|MF|Switzerland|wiki=Fabian Frei
+21|Karim Onisiwo|FW|Austria|wiki=Karim Onisiwo
+23|Gianluca Curci|GK|Italy|wiki=Gianluca Curci
+24|Gaëtan Bussmann|DF|France|wiki=Gaëtan Bussmann
+26|Niko Bungert|DF|Germany|wiki=Niko Bungert
+27|Christian Clemens|MF|Germany|wiki=Christian Clemens|club=Schalke 04
+29|Devante Parker|FW|Germany|wiki=Devante Parker
+32|Pablo de Blasis|FW|Argentina|wiki=Pablo de Blasis
+33|Jannik Huth|GK|Germany|wiki=Jannik Huth
+42|Alexander Hack|DF|Germany|wiki=Alexander Hack
+45|Suat Serdar|MF|Germany|wiki=Suat Serdar
+47|Philipp Klement|MF|Germany|wiki=Philipp Klement
+[loaned-out]
+25|Niki Zimling|MF|Denmark|wiki=Niki Zimling|club=FSV Frankfurt
+28|Todor Nedelev|MF|Bulgaria|wiki=Todor Nedelev|club=Botev Plovdiv
+31|Florian Niederlechner|FW|Germany|wiki=Florian Niederlechner|club=SC Freiburg
+-|Besar Halimi|MF|Kosovo|wiki=Besar Halimi|club=FSV Frankfurt
+-|Maximilian Beister|MF|Germany|wiki=Maximilian Beister|club=1860 Munich
+-|Robin Zentner|GK|Germany|club=Holstein Kiel

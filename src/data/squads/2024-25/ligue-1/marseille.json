@@ -1,0 +1,218 @@
+{
+  "season": "2024-25",
+  "competition": "ligue-1",
+  "team": "marseille",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Olympique_de_Marseille_season",
+  "verified": false,
+  "captain": "tkmhrf",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r9ms5a",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "39sa28",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "g6p5rr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tkmhrf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "y4bvr5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "7h3ggq",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "3zhzbj",
+      "status": "squad",
+      "otherClub": "Everton",
+      "otherTeam": "everton"
+    },
+    {
+      "number": 9,
+      "player": "ezav4k",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "4z7nxd",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "znsg2z",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "grb88v",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "gdnpn3",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "bp9mk4",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wnhvra",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "s8vn4h",
+      "status": "squad",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    },
+    {
+      "number": 18,
+      "player": "zkd572",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "tgf5tw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "tswh28",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9cf5np",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ym2tgz",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "nwq9gz",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 23,
+      "player": "t7mkbz",
+      "status": "squad",
+      "otherClub": "vice-captain"
+    },
+    {
+      "number": 25,
+      "player": "hnfcvt",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "k9qbe7",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "85b4xx",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "4xkstt",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "z8k8rq",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "83srr8",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "7ew4b4",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "hxtc3j",
+      "status": "squad"
+    },
+    {
+      "number": 51,
+      "player": "bjc7ps",
+      "status": "squad"
+    },
+    {
+      "number": 62,
+      "player": "jf4hm6",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "gqd5cw",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "756rk3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "efedc8",
+      "status": "loaned-out",
+      "otherClub": "Panathinaikos"
+    },
+    {
+      "number": null,
+      "player": "ke7fbk",
+      "status": "loaned-out",
+      "otherClub": "Athens Kallithea"
+    },
+    {
+      "number": null,
+      "player": "ddpmka",
+      "status": "loaned-out",
+      "otherClub": "Toluca"
+    },
+    {
+      "number": null,
+      "player": "hc85mp",
+      "status": "loaned-out",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": null,
+      "player": "bd2cpg",
+      "status": "loaned-out",
+      "otherClub": "Nîmes",
+      "otherTeam": "nimes"
+    }
+  ]
+}

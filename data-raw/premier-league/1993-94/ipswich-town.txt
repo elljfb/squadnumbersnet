@@ -1,0 +1,28 @@
+# source: https://en.wikipedia.org/wiki/1993%E2%80%9394_Ipswich_Town_F.C._season
+# verified: false
+# captain: Steve Palmer
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Craig Forrest|GK|Canada|wiki=Craig Forrest
+2|Mick Stockwell|MF|England|wiki=Mick Stockwell
+3|Neil Thompson|DF|England|wiki=Neil Thompson
+4|Paul Mason|MF|England|wiki=Paul Mason (footballer)
+5|John Wark|DF|Scotland|wiki=John Wark
+6|David Linighan|DF|England|wiki=David Linighan
+7|Geraint Williams|MF|Wales|wiki=Geraint Williams
+8|Gavin Johnson|MF|England|wiki=Gavin Johnson (footballer)
+9|Boncho Genchev|MF|Bulgaria|wiki=Boncho Genchev
+10|Ian Marshall|FW|England|wiki=Ian Marshall (English footballer)
+11|Chris Kiwomya|FW|England|wiki=Chris Kiwomya
+12|Paul Goddard|FW|England|wiki=Paul Goddard (footballer)
+13|Clive Baker|GK|England|wiki=Clive Baker (footballer, born 1959)
+15|Phil Whelan|DF|England|wiki=Phil Whelan
+16|Eddie Youds|DF|England|wiki=Eddie Youds
+17|Simon Milton|MF|England|wiki=Simon Milton (footballer)
+18|Steve Palmer|DF|England|wiki=Steve Palmer (footballer)
+19|Frank Yallop|DF|Canada|wiki=Frank Yallop
+21|Stuart Slater|MF|England|wiki=Stuart Slater
+22|Lee Durrant|MF|England|wiki=Lee Durrant
+[left]
+14|Steve Whitton|FW|England|wiki=Steve Whitton|club=Colchester United
+26|Neil Gregory|FW|Zambia|wiki=Neil Gregory|club=Chesterfield

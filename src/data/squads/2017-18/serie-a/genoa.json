@@ -1,0 +1,213 @@
+{
+  "season": "2017-18",
+  "competition": "serie-a",
+  "team": "genoa",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Genoa_CFC_season",
+  "verified": false,
+  "captain": "me37zw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "me37zw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "sg8yn8",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "w45y3d",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tgk352",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "5ab2jk",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dhgenb",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 9,
+      "player": "6q3hmk",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6kcmmq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "dskmcz",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 11,
+      "player": "n2bbpr",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 13,
+      "player": "asac3g",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "wgqjq2",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4cc94e",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "3nwts6",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "abhbfx",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "rb49k5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3qn4vj",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7rseb9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "qp4qxm",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "nt293g",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "9bvyyq",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "hzx3cj",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "rtav7m",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "4x2tnm",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "mz6pqb",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "debff5",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "6ag54w",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "vqx3wd",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "ha2kse",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 49,
+      "player": "sk5hcy",
+      "status": "squad"
+    },
+    {
+      "number": 64,
+      "player": "k6b45m",
+      "status": "squad"
+    },
+    {
+      "number": 74,
+      "player": "se536x",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "bnfq7y",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 93,
+      "player": "3w6ynr",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "yfqnpr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "t4dspd",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "k7chzg",
+      "status": "squad",
+      "otherClub": "Verona"
+    },
+    {
+      "number": null,
+      "player": "q8xvxf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "sseqvh",
+      "status": "squad",
+      "otherClub": "Benfica"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "season": "2000-01",
+  "competition": "la-liga",
+  "team": "rayo-vallecano",
+  "source": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Rayo_Vallecano_season",
+  "verified": false,
+  "captain": "gvjw66",
+  "entries": [
+    {
+      "number": 1,
+      "player": "hnvcna",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "8kcvea",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kfqd39",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "k7jq4g",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4h9ny7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5pc6q3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "e5cm92",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gvjw66",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "t2agfa",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5az6we",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 11,
+      "player": "exx4h6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "kp7m7e",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "jxgqja",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "va58p9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6vch3y",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ck9w7p",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "b5ksv4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "66wx23",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "dpejkt",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "gmeafq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "n5te7w",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pf6ebf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "x5vjsb",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rh7xtm",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "3pk9v5",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "jdjetx",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "6z43t5",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "kr8bcp",
+      "status": "squad"
+    }
+  ]
+}

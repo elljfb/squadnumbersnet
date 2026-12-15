@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Sheffield_United_F.C._season
+# verified: false
+# captain: Chris Morgan
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Paddy Kenny|GK|Republic of Ireland|wiki=Paddy Kenny
+2|Leigh Bromby|DF|England|wiki=Leigh Bromby
+3|David Unsworth|DF|England|wiki=David Unsworth
+4|Claude Davis|DF|Jamaica|wiki=Claude Davis
+5|Chris Morgan|DF|England|wiki=Chris Morgan (footballer)
+6|Phil Jagielka|MF|England|wiki=Phil Jagielka
+7|Luton Shelton|FW|Jamaica|wiki=Luton Shelton
+7|Paul Ifill|MF|England|wiki=Paul Ifill
+8|Ade Akinbiyi|FW|Nigeria|wiki=Ade Akinbiyi
+8|Jon Stead|FW|England|wiki=Jon Stead
+9|Rob Hulse|FW|England|wiki=Rob Hulse
+10|Danny Webber|FW|England|wiki=Danny Webber
+11|Steve Kabba|FW|England|wiki=Steve Kabba
+12|Alan Quinn|MF|Republic of Ireland|wiki=Alan Quinn
+13|Ian Bennett|GK|England|wiki=Ian Bennett (footballer)
+14|David Sommeil|DF|Guadeloupe|wiki=David Sommeil
+15|Rob Kozluk|DF|England|wiki=Rob Kozluk
+16|Matthew Kilgallon|DF|England|wiki=Matthew Kilgallon
+17|Nick Montgomery|MF|Scotland|wiki=Nick Montgomery
+18|Michael Tonge|MF|England|wiki=Michael Tonge
+19|Keith Gillespie|MF|Northern Ireland|wiki=Keith Gillespie
+20|Chris Armstrong|DF|England|wiki=Chris Armstrong (footballer, born 1982)
+21|Mikele Leigertwood|MF|Antigua and Barbuda|wiki=Mikele Leigertwood
+22|Chris Lucketti|DF|England|wiki=Chris Lucketti
+23|Ahmed Fathy|MF|Egypt|wiki=Ahmed Fathy
+24|Craig Short|DF|England|wiki=Craig Short
+25|Alan Wright|DF|England|wiki=Alan Wright
+26|Derek Geary|DF|Republic of Ireland|wiki=Derek Geary
+27|Christian Nadé|FW|France|wiki=Christian Nadé
+28|Stephen Quinn|MF|Republic of Ireland|wiki=Stephen Quinn
+29|Paul Gerrard|GK|England|wiki=Paul Gerrard
+30|Li Tie|MF|China|wiki=Li Tie
+31|Nicky Law|MF|England|wiki=Nicky Law (footballer, born 1988)
+32|Colin Kazim-Richards|FW|Turkey|wiki=Colin Kazim-Richards
+33|Jamie Annerson|GK|England|wiki=Jamie Annerson
+34|James Ashmore|MF|England|wiki=James Ashmore (footballer)
+37|Colin Marrison|FW|England|wiki=Colin Marrison
+38|Kevan Hurst|MF|England|wiki=Kevan Hurst
+39|Mamadou Seck|DF|Senegal|wiki=Mamadou Seck (footballer)
+44|Sharu Naraji|MF|Iran|wiki=Sharu Naraji
+[left]
+23|Neil Shipperley|FW|England|wiki=Neil Shipperley|club=Brentford

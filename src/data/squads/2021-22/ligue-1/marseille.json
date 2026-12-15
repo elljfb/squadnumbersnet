@@ -1,0 +1,205 @@
+{
+  "season": "2021-22",
+  "competition": "ligue-1",
+  "team": "marseille",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Olympique_de_Marseille_season",
+  "verified": false,
+  "captain": "kdtzg5",
+  "entries": [
+    {
+      "number": 1,
+      "player": "bd2cpg",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "cw9xb3",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 3,
+      "player": "kdtzg5",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rejc7y",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tkmhrf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "kmdhm4",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 7,
+      "player": "grb88v",
+      "status": "squad",
+      "otherClub": "Schalke 04",
+      "otherTeam": "schalke-04"
+    },
+    {
+      "number": 7,
+      "player": "meravn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "y5cfpg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "g5yx2n",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 9,
+      "player": "g3wyzj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "samjag",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "83srr8",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "a6wyb7",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "n4ady9",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "y4kcmb",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "sa2we4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ddpmka",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 17,
+      "player": "yjsbf2",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 20,
+      "player": "k9fes4",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9cf5np",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "e4tffg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "bka264",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "n8k36r",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "brhkv7",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "85b4xx",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kmkgqv",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "s93b9b",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "3fd44k",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ddtnsz",
+      "status": "loaned-out",
+      "otherClub": "Sète"
+    },
+    {
+      "number": null,
+      "player": "mhqgky",
+      "status": "loaned-out",
+      "otherClub": "Cagliari",
+      "otherTeam": "cagliari"
+    },
+    {
+      "number": null,
+      "player": "v329zn",
+      "status": "loaned-out",
+      "otherClub": "Strasbourg",
+      "otherTeam": "strasbourg"
+    },
+    {
+      "number": null,
+      "player": "t8atwk",
+      "status": "loaned-out",
+      "otherClub": "Sète"
+    },
+    {
+      "number": null,
+      "player": "3mwnnc",
+      "status": "loaned-out",
+      "otherClub": "NEC"
+    },
+    {
+      "number": null,
+      "player": "2gerq9",
+      "status": "loaned-out",
+      "otherClub": "Créteil"
+    }
+  ]
+}

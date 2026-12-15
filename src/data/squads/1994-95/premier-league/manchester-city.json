@@ -1,0 +1,183 @@
+{
+  "season": "1994-95",
+  "competition": "premier-league",
+  "team": "manchester-city",
+  "source": "https://en.wikipedia.org/wiki/1994%E2%80%9395_Manchester_City_F.C._season",
+  "verified": false,
+  "captain": "w9dfqe",
+  "entries": [
+    {
+      "number": 1,
+      "player": "qp3ykm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nb5v4d",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "bf6taz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "435vy6",
+      "status": "squad",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 5,
+      "player": "w9dfqe",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "dnvsfd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c3pdvt",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wp8drn",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "552g9c",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "edj37x",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "fy9qpf",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "jjzrtd",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "rk84e3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "vfsdr3",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "gxst54",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "d2jkey",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "vbm9wp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ydzrpg",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "snqcsn",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "xcbbzb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5x66eh",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "dd6ax4",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "bxcbxh",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "rsc5zf",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "nmma4j",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "y4g6tj",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "4t7sc7",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "8yf529",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "k5kgr5",
+      "status": "squad",
+      "otherClub": "Sheffield United",
+      "otherTeam": "sheffield-united"
+    },
+    {
+      "number": 33,
+      "player": "wj7bc9",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "kbgx6t",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vmqqkh",
+      "status": "left",
+      "otherClub": "Swindon Town",
+      "otherTeam": "swindon-town"
+    },
+    {
+      "number": 26,
+      "player": "j43dd9",
+      "status": "left",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    }
+  ]
+}

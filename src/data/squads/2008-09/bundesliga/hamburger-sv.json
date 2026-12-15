@@ -1,0 +1,238 @@
+{
+  "season": "2008-09",
+  "competition": "bundesliga",
+  "team": "hamburger-sv",
+  "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Hamburger_SV_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "kxa7s4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "xc22bk",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "4njp2d",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rs7t42",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "b83wrt",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "pqm5nv",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gyfkye",
+      "status": "squad",
+      "otherClub": "FC Schalke 04"
+    },
+    {
+      "number": 9,
+      "player": "tkqj3y",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "hq7b4g",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6gdvr6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "pfdn4b",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "mah3zy",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "c6yk6g",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "n6ca9f",
+      "status": "squad",
+      "otherClub": "Nantes",
+      "otherTeam": "nantes"
+    },
+    {
+      "number": 17,
+      "player": "phna4w",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "rfc3gn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bse8f6",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "fjreat",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "x8z74b",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dgnt6p",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ypxa74",
+      "status": "squad",
+      "otherClub": "Borussia Mönchengladbach",
+      "otherTeam": "borussia-monchengladbach"
+    },
+    {
+      "number": 25,
+      "player": "36qxna",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "cya5bs",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "wsvvqt",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "x6nyxm",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "cj4b3k",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "a9hen2",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "4km6wg",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "stfcrf",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "rvv6gf",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "x5gkmk",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "8rw9n2",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "228wrc",
+      "status": "left",
+      "otherClub": "Club Brugge"
+    },
+    {
+      "number": 7,
+      "player": "6wfwj3",
+      "status": "left",
+      "otherClub": "Borussia Dortmund",
+      "otherTeam": "borussia-dortmund"
+    },
+    {
+      "number": 8,
+      "player": "cqac7q",
+      "status": "left",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 10,
+      "player": "jpczp9",
+      "status": "left",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 16,
+      "player": "ers87d",
+      "status": "left",
+      "otherClub": "Dinamo Minsk"
+    },
+    {
+      "number": 24,
+      "player": "j8h65c",
+      "status": "left",
+      "otherClub": "Kapfenberger SV"
+    },
+    {
+      "number": 27,
+      "player": "mcnewt",
+      "status": "left",
+      "otherClub": "Fluminense"
+    },
+    {
+      "number": 32,
+      "player": "e2yhcr",
+      "status": "left",
+      "otherClub": "MSV Duisburg",
+      "otherTeam": "msv-duisburg"
+    },
+    {
+      "number": 33,
+      "player": "vef6n4",
+      "status": "left",
+      "otherClub": "Kapfenberger SV"
+    },
+    {
+      "number": 34,
+      "player": "faqekf",
+      "status": "left",
+      "otherClub": "Kaiserslautern"
+    }
+  ]
+}

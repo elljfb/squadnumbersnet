@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Le_Havre_AC_season
+# verified: false
+# captain: Arouna Sangante
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mathieu Gorgelin|GK|France|wiki=Mathieu Gorgelin
+4|Gautier Lloris|DF|France|wiki=Gautier Lloris
+5|Oussama Targhalline|MF|Morocco|wiki=Oussama Targhalline
+6|Étienne Youte Kinkoue|DF|France|wiki=Étienne Youte Kinkoue
+7|Loïc Négo|DF|Hungary|wiki=Loïc Négo
+8|Yassine Kechta|MF|Morocco|wiki=Yassine Kechta
+9|Mohamed Bayo|FW|Guinea|wiki=Mohamed Bayo|club=Lille
+10|Nabil Alioui|FW|France|wiki=Nabil Alioui
+11|Emmanuel Sabbi|FW|United States|wiki=Emmanuel Sabbi
+12|Mathéo Bodmer|DF|France|wiki=Mathéo Bodmer
+13|Steve Ngoura|FW|France|wiki=Steve Ngoura
+14|Daler Kuzyayev|MF|Russia|wiki=Daler Kuzyayev
+15|Kandet Diawara|FW|France|wiki=Kandet Diawara
+16|Mohamed Koné|GK|Ivory Coast
+17|Oualid El Hajjam|DF|Morocco|wiki=Oualid El Hajjam
+19|Rassoul Ndiaye|MF|Senegal|wiki=Rassoul Ndiaye
+20|Élysée Logbo|FW|France|wiki=Élysée Logbo
+21|Antoine Joujou|FW|France|wiki=Antoine Joujou
+22|Yoann Salmier|DF|French Guiana|wiki=Yoann Salmier
+23|Josué Casimir|FW|Guadeloupe|wiki=Josué Casimir
+24|Cheick Doumbia|DF|France
+25|Alois Confais|MF|France|wiki=Alois Confais
+26|Simon Ebonog|MF|Cameroon|wiki=Simon Ebonog
+27|Christopher Opéri|DF|Ivory Coast|wiki=Christopher Opéri
+28|André Ayew|MF|Ghana|wiki=André Ayew
+29|Samuel Grandsir|FW|France|wiki=Samuel Grandsir
+30|Arthur Desmas|GK|France|wiki=Arthur Desmas
+35|Yoni Gomis|DF|France
+37|Mokrane Bentoumi|MF|France|wiki=Mokrane Bentoumi
+93|Arouna Sangante|DF|Senegal|wiki=Arouna Sangante
+94|Abdoulaye Touré|MF|Guinea|wiki=Abdoulaye Touré (footballer)
+[loaned-out]
+-|Djamal Moussadek|DF|France|club=Villefranche
+-|Issa Soumaré|FW|Senegal|wiki=Issa Soumaré|club=Auxerre
+-|Mohamed Koné|GK|Ivory Coast|wiki=Mohamed Koné (footballer, born 2002)|club=Dunkerque
+-|Nassim Chadli|FW|Morocco|wiki=Nassim Chadli|club=Concarneau
+-|Pape Ibnou Ba|FW|Mauritania|wiki=Pape Ibnou Ba|club=Concarneau
+-|Yann Kitala|FW|DR Congo|wiki=Yann Kitala|club=Almere City

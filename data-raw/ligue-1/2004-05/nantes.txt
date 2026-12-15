@@ -1,0 +1,38 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2004-2005_du_FC_Nantes_Atlantique
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Mickaël Landreau|GK|France|wiki=Mickaël Landreau
+2|Alexander Viveros|DF|Colombia|wiki=Alexander Viveros
+3|Shiva N'Zigou|FW|Gabon|wiki=Shiva N'Zigou
+4|Mauro Cetto|DF|Argentina|wiki=Mauro Cetto
+5|Julio César Cáceres|DF|Paraguay|wiki=Julio César Cáceres
+6|Émerse Faé|MF|Ivory Coast|wiki=Emerse Faé
+7|Grégory Pujol|FW|France|wiki=Grégory Pujol
+8|Frédéric Da Rocha|MF|France|wiki=Frédéric Da Rocha
+9|Florin Bratu|MF|Romania|wiki=Florin Bratu
+10|Gilles Yapi-Yapo|MF|Ivory Coast|wiki=Gilles Yapi Yapo
+11|Aurélien Capoue|MF|France|wiki=Aurélien Capoue
+12|Pascal Delhommeau|DF|France|wiki=Pascal Delhommeau
+13|Mamadou Diallo|MF|Mali|wiki=Mamadou Diallo (footballer, born 1982)
+14|Olivier Quint|MF|France|wiki=Olivier Quint
+15|Nicolas Savinaud|MF|France|wiki=Nicolas Savinaud
+16|Willy Grondin|GK|France|wiki=Willy Grondin
+17|Jérémy Toulalan|MF|France|wiki=Jérémy Toulalan
+18|Guillaume Norbert|DF|France|wiki=Guillaume Norbert
+18|Hassan Ahamada|MF|France|wiki=Hassan Ahamada
+19|Mamadou Bagayoko|MF|Mali|wiki=Mamadou Bagayoko
+21|Luigi Glombard|FW|France|wiki=Luigi Glombard
+23|Fodil Hadjadj|MF|Algeria|wiki=Fodil Hadjadj
+24|Loic Guillon|DF|France|wiki=Loïc Guillon
+25|Stéphen Drouin|DF|France|wiki=Stéphen Drouin
+26|Goran Rubil|MF|Croatia|wiki=Goran Rubil
+27|Loïc Paillères|MF|France
+28|Claudiu Keșerü|MF|Romania|wiki=Claudiu Keșerü
+29|Miloš Dimitrijević|MF|Serbia|wiki=Miloš Dimitrijević
+31|Denis Stinat|DF|France|wiki=Denis Stinat
+35|David Leray|DF|France|wiki=David Leray
+37|Alexis Thébaux|GK|France|wiki=Alexis Thébaux
+38|Bocundji Ca|MF|Guinea-Bissau|wiki=Bocundji Cá
+-|Fouad Bouguerra|MF|Algeria|wiki=Fouad Bouguerra

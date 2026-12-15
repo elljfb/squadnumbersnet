@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_N%C3%AEmes_Olympique_season
+# verified: false
+# captain: Anthony Briançon
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Kelyan Guessoum|DF|France|wiki=Kelyan Guessoum
+3|Birger Meling|DF|Norway|wiki=Birger Meling
+4|Pablo Martinez|DF|France|wiki=Pablo Martinez (French footballer)
+5|Loïck Landre|DF|France|wiki=Loïck Landre
+6|Sidy Sarr|MF|Senegal|wiki=Sidy Sarr
+7|Niclas Eliasson|MF|Sweden|wiki=Niclas Eliasson
+8|Lucas Deaux|MF|France|wiki=Lucas Deaux
+9|Clément Depres|FW|France|wiki=Clément Depres
+10|Zinedine Ferhat|MF|Algeria|wiki=Zinedine Ferhat
+11|Mattéo Ahlinvi|MF|Benin|wiki=Mattéo Ahlinvi
+12|Lamine Fomba|MF|France|wiki=Lamine Fomba
+13|Karim Aribi|FW|Algeria|wiki=Karim Aribi
+14|Antoine Valério|MF|France|wiki=Antoine Valério
+15|Gaëtan Paquiez|DF|France|wiki=Gaëtan Paquiez
+16|Lucas Dias|GK|France|wiki=Lucas Dias (footballer, born 1999)
+17|Haris Duljević|MF|Bosnia and Herzegovina|wiki=Haris Duljević
+18|Andrés Cubas|MF|Paraguay|wiki=Andrés Cubas
+19|Lucas Buadés|FW|France|wiki=Lucas Buadés
+20|Renaud Ripart|FW|France|wiki=Renaud Ripart
+21|Patrick Burner|DF|France|wiki=Patrick Burner
+22|Yassine Benrahou|MF|Morocco|wiki=Yassine Benrahou
+23|Anthony Briançon|DF|France|wiki=Anthony Briançon
+24|Sami Ben Amar|FW|Morocco|wiki=Sami Ben Amar
+25|Nolan Roux|FW|France|wiki=Nolan Roux
+26|Florian Miguel|DF|France|wiki=Florian Miguel
+27|Naomichi Ueda|DF|Japan|wiki=Naomichi Ueda|club=Cercle Brugge
+28|Moussa Koné|FW|Senegal|wiki=Moussa Koné (footballer, born 1996)
+29|Sofiane Alakouch|DF|France|wiki=Sofiane Alakouch
+30|Baptiste Reynet|GK|France|wiki=Baptiste Reynet
+[loaned-out]
+-|Théo Sainte-Luce|DF|France|wiki=Théo Sainte-Luce|club=Red Star
+-|Vlatko Stojanovski|FW|North Macedonia|wiki=Vlatko Stojanovski|club=Chambly

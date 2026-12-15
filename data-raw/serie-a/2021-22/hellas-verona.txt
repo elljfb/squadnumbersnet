@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Hellas_Verona_FC_season
+# verified: false
+# captain: Miguel Veloso
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ivor Pandur|GK|Croatia|wiki=Ivor Pandur
+4|Miguel Veloso|MF|Portugal|wiki=Miguel Veloso
+5|Davide Faraoni|DF|Italy|wiki=Davide Faraoni
+7|Antonín Barák|MF|Czech Republic|wiki=Antonín Barák
+8|Darko Lazović|MF|Serbia|wiki=Darko Lazović
+9|Nikola Kalinić|FW|Croatia|wiki=Nikola Kalinić (footballer)
+10|Gianluca Caprari|FW|Italy|wiki=Gianluca Caprari|club=Sampdoria
+10|Mattia Zaccagni|FW|Italy|wiki=Mattia Zaccagni
+11|Kevin Lasagna|FW|Italy|wiki=Kevin Lasagna|club=Udinese
+14|Ivan Ilić|MF|Serbia|wiki=Ivan Ilić (footballer, born 2001)
+15|Mert Cetin|DF|Turkey|wiki=Mert Cetin
+15|Mert Çetin|DF|Turkey|wiki=Mert Çetin|club=Roma
+16|Nicolò Casale|DF|Italy|wiki=Nicolò Casale
+17|Federico Ceccherini|DF|Italy|wiki=Federico Ceccherini
+18|Matteo Cancellieri|FW|Italy|wiki=Matteo Cancellieri|club=Roma
+20|Kevin Rüegg|MF|Switzerland|wiki=Kevin Rüegg
+21|Koray Günter|DF|Germany|wiki=Koray Günter
+22|Alessandro Berardi|GK|Italy|wiki=Alessandro Berardi
+23|Giangiacomo Magnani|DF|Italy|wiki=Giangiacomo Magnani
+24|Daniel Bessa|MF|Italy|wiki=Daniel Bessa
+27|Pawel Dawidowicz|DF|Poland|wiki=Pawel Dawidowicz
+27|Paweł Dawidowicz|DF|Poland|wiki=Paweł Dawidowicz
+29|Fabio Depaoli|DF|Italy|wiki=Fabio Depaoli|club=Sampdoria
+30|Gianluca Frabotta|DF|Italy|wiki=Gianluca Frabotta|club=Juventus
+31|Boško Šutalo|DF|Croatia|wiki=Boško Šutalo|club=Atalanta
+32|Antonino Ragusa|FW|Italy|wiki=Antonino Ragusa
+42|Diego Coppola|DF|Italy|wiki=Diego Coppola
+45|Philip Yeboah|FW|Ghana|wiki=Philip Yeboah
+61|Adrien Tameze|MF|Cameroon|wiki=Adrien Tameze
+71|Mattia Florio|FW|Italy|wiki=Mattia Florio
+78|Martin Hongla|MF|Cameroon|wiki=Martin Hongla|club=Royal Antwerp
+96|Lorenzo Montipò|GK|Italy|wiki=Lorenzo Montipò|club=Benevento
+97|Filippo Terracciano|MF|Italy|wiki=Filippo Terracciano
+99|Giovanni Simeone|FW|Argentina|wiki=Giovanni Simeone|club=Cagliari
+[loaned-out]
+-|Adama Sane|FW|Senegal|wiki=Adama Sane|club=Latina
+-|Bogdan Jočić|DF|Serbia|wiki=Bogdan Jočić|club=Metalac
+-|Bruno Amione|DF|Argentina|wiki=Bruno Amione|club=Reggina
+-|Destiny Udogie|DF|Italy|wiki=Destiny Udogie|club=Udinese
+-|Lorenzo Bertini|FW|Italy|wiki=Lorenzo Bertini (footballer)|club=Mantova
+-|Ľubomír Tupta|FW|Slovakia|wiki=Ľubomír Tupta|club=Slovan Liberec
+-|Marash Kumbulla|DF|Albania|wiki=Marash Kumbulla|club=Roma
+-|Mariusz Stępiński|FW|Poland|wiki=Mariusz Stępiński|club=Aris Limassol
+-|Nicola Borghetto|GK|Italy|wiki=Nicola Borghetto|club=Monterosi
+-|Nunzio Brandi|MF|Italy|wiki=Nunzio Brandi|club=Lucchese

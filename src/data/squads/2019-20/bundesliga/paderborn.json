@@ -1,0 +1,187 @@
+{
+  "season": "2019-20",
+  "competition": "bundesliga",
+  "team": "paderborn",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_SC_Paderborn_07_season",
+  "verified": false,
+  "captain": "nr89h7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "e5f8td",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "r2khfg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "wf2qhb",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nr89h7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "8kbyqb",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sqaxzv",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8rzewq",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "a678zk",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jt4ap5",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "2trm5x",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "27ajbe",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "twfjee",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "664nv4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "5s34ze",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jq6ztc",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "3ayxma",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mx9gvc",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "9bptvk",
+      "status": "squad",
+      "otherClub": "FC Metz"
+    },
+    {
+      "number": 21,
+      "player": "2mr4vg",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "yaz5a8",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "kdbva5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "r3zx2a",
+      "status": "squad",
+      "otherClub": "SC Freiburg",
+      "otherTeam": "freiburg"
+    },
+    {
+      "number": 27,
+      "player": "5z63kj",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "wq9mkj",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "4nf3jv",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "xd8fq2",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "5rjpma",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "29b3bq",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "87tvs6",
+      "status": "squad",
+      "otherClub": "Mainz"
+    },
+    {
+      "number": 39,
+      "player": "mgsvwj",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "aeaf2h",
+      "status": "left",
+      "otherClub": "Hallescher FC"
+    },
+    {
+      "number": null,
+      "player": "6cb335",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "ryxyep",
+      "status": "left",
+      "otherClub": "SC Verl"
+    },
+    {
+      "number": null,
+      "player": "hq4fff",
+      "status": "left",
+      "otherClub": "SV Lippstadt 08"
+    }
+  ]
+}

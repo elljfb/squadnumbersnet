@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_RCD_Espanyol_season
+# verified: false
+# captain: Víctor Álvarez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Roberto|GK|Spain|wiki=Roberto Jiménez Gago
+3|Rubén Duarte|DF|Spain|wiki=Rubén Duarte
+4|Víctor Sánchez|MF|Spain|wiki=Víctor Sánchez (footballer, born 1987)
+5|Víctor Álvarez|DF|Spain|wiki=Víctor Álvarez (footballer)
+6|Óscar Duarte|DF|Costa Rica|wiki=Óscar Duarte (Costa Rican footballer)
+7|Gerard|FW|Spain|wiki=Gerard Moreno (footballer)
+8|Salva Sevilla|MF|Spain|wiki=Salva Sevilla
+9|José Antonio Reyes|MF|Spain|wiki=José Antonio Reyes
+10|Felipe Caicedo|FW|Ecuador|wiki=Felipe Caicedo
+11|Léo Baptistão|FW|Brazil|wiki=Léo Baptistão
+12|Aarón Martín|DF|Spain|wiki=Aarón Martín (footballer, born 1997)
+13|Diego López|GK|Spain|wiki=Diego López Rodríguez|club=Milan
+14|José Manuel Jurado|MF|Spain|wiki=José Manuel Jurado
+15|David López|MF|Spain|wiki=David López (footballer, born 1989)
+16|Javi López|DF|Spain|wiki=Javi López (footballer, born 1986)
+17|Hernán Pérez|MF|Paraguay|wiki=Hernán Pérez (footballer, born 1989)
+18|Javi Fuego|MF|Spain|wiki=Javi Fuego
+19|Pablo Piatti|MF|Argentina|wiki=Pablo Piatti|club=Valencia
+20|Pape Diop|MF|Senegal|wiki=Papakouli Diop
+22|Álvaro Vázquez|FW|Spain|wiki=Álvaro Vázquez
+23|Diego Reyes|DF|Mexico|wiki=Diego Antonio Reyes|club=Porto
+28|Marc Roca|MF|Spain|wiki=Marc Roca (footballer)
+30|Óscar Melendo|MF|Spain|wiki=Óscar Melendo
+31|Marc Navarro|DF|Spain|wiki=Marc Navarro
+[loaned-out]
+-|Adrián Dalmau|FW|Spain|wiki=Adrián Dalmau|club=Mallorca
+-|Edgar González|DF|Spain|wiki=Edgar González Estrada|club=Cornellà
+-|Jairo Morillas|FW|Spain|wiki=Jairo Morillas|club=Numancia
+-|Joan Jordán|MF|Spain|wiki=Joan Jordán|club=Valladolid
+-|Mamadou Sylla|FW|Senegal|wiki=Mamadou Sylla Diallo|club=Eupen
+-|Paco Montañés|MF|Spain|wiki=Francisco Montañés|club=Levante
+-|Pau López|GK|Spain|wiki=Pau López|club=Tottenham Hotspur
+-|Rober Correa|DF|Spain|wiki=Rober Correa|club=Elche

@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_RCD_Mallorca_season
+# verified: false
+# captain: José Nunes
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Juan Calatayud|GK|Spain|wiki=Juan Calatayud
+2|Alan Hutton|DF|Scotland|wiki=Alan Hutton|club=Aston Villa
+3|João Victor|MF|Brazil|wiki=João Victor de Albuquerque Bruno
+4|Anderson Conceição|DF|Brazil|wiki=Anderson Conceição
+5|Tomás Pina|MF|Spain|wiki=Tomás Pina Isla
+6|Antonio López|DF|Spain|wiki=Antonio López Guerrero
+7|Michael Pereira|MF|France|wiki=Michael Pereira
+8|Emilio Nsue|FW|Equatorial Guinea|wiki=Emilio Nsue
+9|Giovani dos Santos|MF|Mexico|wiki=Giovani dos Santos
+10|Tomer Hemed|FW|Israel|wiki=Tomer Hemed
+11|Javi Márquez|MF|Spain|wiki=Javi Márquez
+12|Fernando Tissone|MF|Argentina|wiki=Fernando Tissone
+13|Dudu Aouate|GK|Israel|wiki=Dudu Aouate
+14|Pedro Geromel|DF|Brazil|wiki=Pedro Geromel|club=1. FC Köln
+16|José Nunes|DF|Portugal|wiki=José Nunes
+17|Pedro Bigas|DF|Spain|wiki=Pedro Bigas
+18|Víctor Casadesús|FW|Spain|wiki=Víctor Casadesús
+19|José Luis Martí|MF|Spain|wiki=José Luis Martí
+20|Antonio Luna|DF|Spain|wiki=Antonio Luna (footballer)|club=Sevilla
+21|Alejandro Alfaro|MF|Spain|wiki=Alejandro Alfaro
+22|Javier Arizmendi|FW|Spain|wiki=Ángel Javier Arizmendi
+23|Kevin García|DF|Spain|wiki=Kevin García Martínez
+24|Andreu Fontàs|DF|Spain|wiki=Andreu Fontàs|club=Barcelona
+25|Rubén Miño|GK|Spain|wiki=Rubén Miño
+27|Ximo Navarro|DF|Spain|wiki=Ximo Navarro
+30|Álvaro Giménez|FW|Spain|wiki=Álvaro Giménez
+[loaned-out]
+-|Akihiro Ienaga|MF|Japan|wiki=Akihiro Ienaga|club=Gamba Osaka
+-|Gianni Zuiverloon|DF|Netherlands|wiki=Gianni Zuiverloon|club=Heerenveen
+-|Marvin Ogunjimi|FW|Belgium|wiki=Marvin Ogunjimi|club=Standard Liège

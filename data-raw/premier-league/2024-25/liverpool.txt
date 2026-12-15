@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Alisson Becker|GK|Brazil|wiki=Alisson Becker
+2|Joe Gomez|DF|England|wiki=Joe Gomez
+3|Wataru Endo|MF|Japan|wiki=Wataru Endo
+4|Virgil van Dijk|DF|Netherlands|wiki=Virgil van Dijk
+5|Ibrahima Konaté|DF|France|wiki=Ibrahima Konaté
+7|Luis Díaz|FW|Colombia|wiki=Luis Díaz (footballer, born 1997)
+8|Dominik Szoboszlai|MF|Hungary|wiki=Dominik Szoboszlai
+9|Darwin Núñez|FW|Uruguay|wiki=Darwin Núñez
+10|Alexis Mac Allister|MF|Argentina|wiki=Alexis Mac Allister
+11|Mohamed Salah|FW|Egypt|wiki=Mohamed Salah
+14|Federico Chiesa|FW|Italy|wiki=Federico Chiesa
+17|Curtis Jones|MF|England|wiki=Curtis Jones (footballer, born 2001)
+18|Cody Gakpo|FW|Netherlands|wiki=Cody Gakpo
+19|Harvey Elliott|MF|England|wiki=Harvey Elliott
+20|Diogo Jota|FW|Portugal|wiki=Diogo Jota
+21|Kostas Tsimikas|DF|Greece|wiki=Kostas Tsimikas
+26|Andy Robertson|DF|Scotland|wiki=Andy Robertson
+38|Ryan Gravenberch|MF|Netherlands|wiki=Ryan Gravenberch
+51|Trent Koné-Doherty|FW|Republic of Ireland|wiki=Trent Koné-Doherty
+52|Isaac Mabaya|DF|Zimbabwe|wiki=Isaac Mabaya
+53|James McConnell|MF|England|wiki=James McConnell (footballer, born 2004)
+56|Vítězslav Jaroš|GK|Czech Republic|wiki=Vítězslav Jaroš
+62|Caoimhín Kelleher|GK|Republic of Ireland|wiki=Caoimhín Kelleher
+65|Amara Nallo|DF|England|wiki=Amara Nallo
+66|Trent Alexander-Arnold|DF|England|wiki=Trent Alexander-Arnold
+73|Rio Ngumoha|FW|England|wiki=Rio Ngumoha
+76|Jayden Danns|FW|England|wiki=Jayden Danns
+78|Jarell Quansah|DF|England|wiki=Jarell Quansah
+80|Tyler Morton|MF|England|wiki=Tyler Morton
+84|Conor Bradley|DF|Northern Ireland|wiki=Conor Bradley
+98|Trey Nyoni|MF|England|wiki=Trey Nyoni

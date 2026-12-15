@@ -1,0 +1,33 @@
+# source: https://fr.wikipedia.org/wiki/Saison_1996-1997_du_Montpellier_H%C3%A9rault_Sport_Club
+# verified: false
+# captain: Pascal Baills
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Bruno Martini|GK|France|wiki=Bruno Martini
+2|Pascal Baills|DF|France|wiki=Pascal Baills
+3|William Prunier|DF|France|wiki=William Prunier
+4|Michel Der Zakarian|DF|Armenia|wiki=Michel Der Zakarian
+5|Franck Sauzée|DF|France|wiki=Franck Sauzée
+6|Jean-Christophe Rouvière|MF|France|wiki=Jean-Christophe Rouvière
+7|Kader Ferhaoui|MF|Algeria|wiki=Abdelkader Ferhaoui
+10|Franck Rizzetto|MF|France|wiki=Franck Rizzetto
+11|Laurent Robert|MF|France|wiki=Laurent Robert
+12|Philippe Delaye|MF|France|wiki=Philippe Delaye
+14|Fabien Lefèvre|MF|France
+15|Jean-Philippe Javary|MF|France|wiki=Jean-Philippe Javary
+16|Philippe Flucklinger|GK|France
+17|Christophe Sanchez|FW|France|wiki=Christophe Sanchez
+18|Frédéric Martin|DF|France
+19|Thierry Laurey|MF|France|wiki=Thierry Laurey
+20|Jean-Manuel Thétis|DF|France|wiki=Jean-Manuel Thetis
+21|Roman Kosecki|FW|Poland|wiki=Roman Kosecki
+22|Serge Blanc|DF|France|wiki=Serge Blanc (footballer)
+23|Pascal Fugier|DF|France|wiki=Pascal Fugier
+24|Hervé Alicarte|DF|France|wiki=Hervé Alicarte
+25|Wilfried Bertrand|DF|France
+26|Michel Rodriguez|DF|France|wiki=Michel Rodriguez
+27|Grégory Barbezier|FW|France
+28|Ibrahima Bakayoko|FW|Ivory Coast|wiki=Ibrahima Bakayoko
+-|Fabrice Divert|FW|France|wiki=Fabrice Divert
+-|Toifilou Maoulida|FW|France|wiki=Toifilou Maoulida

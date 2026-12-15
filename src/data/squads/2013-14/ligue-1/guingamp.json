@@ -1,0 +1,159 @@
+{
+  "season": "2013-14",
+  "competition": "ligue-1",
+  "team": "guingamp",
+  "source": "https://it.wikipedia.org/wiki/En_Avant_de_Guingamp_2013-2014",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "a6s5t8",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "fn8p87",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vm2ewk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "85j8a7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "g9k4ba",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "95p7aj",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "hyvrqb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xjreqy",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "nawvqn",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zs7t7x",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2y7zsx",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "bdncb9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "grtp4q",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "trgafa",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "3mwgtk",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "a6gnjr",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "yh2nz9",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wfd7q5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "gpdqb5",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "469tt2",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jjvvxc",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "p46t3z",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "f3prar",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "tttv9c",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "cfdgra",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "wmg4f4",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "7heedq",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "7vteq7",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "dxdab7",
+      "status": "left"
+    },
+    {
+      "number": 21,
+      "player": "cae3mc",
+      "status": "left"
+    }
+  ]
+}

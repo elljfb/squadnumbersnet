@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_SS_Lazio_season
+# verified: false
+# captain: Senad Lulić
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Thomas Strakosha|GK|Albania|wiki=Thomas Strakosha
+3|Stefan de Vrij|DF|Netherlands|wiki=Stefan de Vrij
+4|Patric|DF|Spain|wiki=Patric (footballer, born 1993)
+5|Jordan Lukaku|DF|Belgium|wiki=Jordan Lukaku
+6|Lucas Leiva|MF|Brazil|wiki=Lucas Leiva
+7|Nani|MF|Portugal|wiki=Nani (footballer)|club=Valencia
+8|Dušan Basta|DF|Serbia|wiki=Dušan Basta
+9|Filip Đorđević|FW|Serbia|wiki=Filip Đorđević
+10|Felipe Anderson|MF|Brazil|wiki=Felipe Anderson
+11|Luca Crecco|MF|Italy|wiki=Luca Crecco
+13|Wallace|DF|Brazil|wiki=Wallace (footballer, born October 1994)
+15|Bastos|DF|Angola|wiki=Bastos (Angolan footballer)
+16|Marco Parolo|MF|Italy|wiki=Marco Parolo
+17|Ciro Immobile|FW|Italy|wiki=Ciro Immobile
+18|Luis Alberto|MF|Spain|wiki=Luis Alberto (footballer, born 1992)
+19|Senad Lulić|MF|Bosnia and Herzegovina|wiki=Senad Lulić
+20|Felipe Caicedo|FW|Ecuador|wiki=Felipe Caicedo
+21|Sergej Milinković-Savić|MF|Serbia|wiki=Sergej Milinković-Savić
+22|Martín Cáceres|DF|Uruguay|wiki=Martín Cáceres
+23|Guido Guerrieri|GK|Italy|wiki=Guido Guerrieri
+26|Ștefan Radu|DF|Romania|wiki=Ștefan Radu
+27|Luiz Felipe|DF|Brazil|wiki=Luiz Felipe (footballer, born March 1997)
+29|Simone Palombi|FW|Italy|wiki=Simone Palombi
+30|Pedro Neto|FW|Portugal|wiki=Pedro Neto|club=Braga
+32|Alessio Miceli|MF|Italy|wiki=Alessio Miceli
+33|Maurício|DF|Brazil|wiki=Maurício (footballer)
+34|Brayan Perea|FW|Colombia|wiki=Brayan Perea
+55|Ivan Vargić|GK|Croatia|wiki=Ivan Vargić
+66|Bruno Jordão|MF|Portugal|wiki=Bruno Jordão|club=Braga
+70|Chris Ikonomidis|MF|Australia|wiki=Chris Ikonomidis
+71|Mamadou Tounkara|FW|Senegal|wiki=Mamadou Tounkara (footballer, born 1996)
+77|Adam Marušić|DF|Montenegro|wiki=Adam Marušić
+88|Davide Di Gennaro|MF|Italy|wiki=Davide Di Gennaro
+96|Alessandro Murgia|MF|Italy|wiki=Alessandro Murgia
+99|Abukar Mohamed|MF|Finland
+-|Federico Marchetti|GK|Italy|wiki=Federico Marchetti

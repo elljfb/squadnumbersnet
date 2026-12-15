@@ -1,0 +1,194 @@
+{
+  "season": "2021-22",
+  "competition": "bundesliga",
+  "team": "augsburg",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_FC_Augsburg_season",
+  "verified": false,
+  "captain": "6f94ht",
+  "entries": [
+    {
+      "number": 1,
+      "player": "93wzgg",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "54xpgx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6ssss2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "wwxe43",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fpt7yn",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6f94ht",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nt5bxf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8yjn2b",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "keq7vk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "djh4g6",
+      "status": "squad",
+      "otherClub": "Hertha BSC",
+      "otherTeam": "hertha-bsc"
+    },
+    {
+      "number": 11,
+      "player": "qq7529",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3782ht",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "d7nn3c",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jjr8de",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "3dnrdx",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "vzksdv",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5d6hra",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "cdedrd",
+      "status": "squad",
+      "otherClub": "Brighton & Hove Albion",
+      "otherTeam": "brighton"
+    },
+    {
+      "number": 22,
+      "player": "xxqkx9",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "g5rstf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "yay4e5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wvgpth",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "wr6dwn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "fk7e6j",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "xnxbxz",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "3b95rc",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "84t5af",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "kcqbbg",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "3w9qpn",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "5ks5rc",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "dk3jzq",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ee73jr",
+      "status": "loaned-out",
+      "otherClub": "1. FC Magdeburg"
+    },
+    {
+      "number": null,
+      "player": "vp3t3t",
+      "status": "loaned-out",
+      "otherClub": "1. FC Kaiserslautern",
+      "otherTeam": "kaiserslautern"
+    },
+    {
+      "number": null,
+      "player": "f7mpkx",
+      "status": "loaned-out",
+      "otherClub": "Wehen Wiesbaden"
+    },
+    {
+      "number": null,
+      "player": "89knzp",
+      "status": "loaned-out",
+      "otherClub": "SC Verl"
+    }
+  ]
+}

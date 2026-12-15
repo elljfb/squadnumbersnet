@@ -1,0 +1,44 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Reggiana_1996-1997
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Ettore Gandini|GK|Italy
+2|Gianluca Sordo|MF|Italy|wiki=Gianluca Sordo
+3|Giordano Caini|DF|Italy|wiki=Giordano Caini
+4|Alessandro Mazzola|MF|Italy|wiki=Alessandro Mazzola (footballer, born 1969)
+5|Dietmar Beiersdorfer|DF|Germany|wiki=Dietmar Beiersdorfer
+6|Angelo Gregucci|DF|Italy|wiki=Angelo Gregucci
+9|Angelo Carbone|MF|Italy|wiki=Angelo Carbone
+11|Igor' Simutenkov|FW|Russia|wiki=Igor Simutenkov
+13|Georges Grün|DF|Belgium|wiki=Georges Grün
+14|Nicolò Sciacca|MF|Italy
+15|Gianluca Cherubini|DF|Italy|wiki=Gianluca Cherubini
+17|Max Tonetto|MF|Italy|wiki=Max Tonetto
+18|Adolfo Valencia|FW|Colombia|wiki=Adolfo Valencia
+19|Michael Hatz|DF|Austria|wiki=Michael Hatz
+20|Ioan Sabău|MF|Romania|wiki=Ioan Sabău
+22|Marco Ballotta|GK|Italy|wiki=Marco Ballotta
+23|Fernando De Napoli|MF|Italy|wiki=Fernando De Napoli
+25|António Pacheco|MF|Portugal|wiki=António Pacheco (footballer, born 1966)
+26|Franz Carr|MF|England|wiki=Franz Carr
+27|Filippo Galli|DF|Italy|wiki=Filippo Galli
+28|Pietro Parente|FW|Italy
+29|Massimo Minetti|FW|Italy|wiki=Massimo Minetti
+30|Fabio Faso|DF|Italy
+31|Gabriele Grossi|DF|Italy|wiki=Gabriele Grossi
+32|Davide Orlandini|DF|Italy
+33|Sebastiano Vecchiola|MF|Italy|wiki=Sebastiano Vecchiola
+34|Damiano Longhi|FW|Italy|wiki=Damiano Longhi
+35|Paolo Coppola|MF|Italy
+36|Luca Ariatti|MF|Italy|wiki=Luca Ariatti
+37|Christian Araboni|FW|Italy
+39|Fabio Caselli|DF|Italy
+40|Ivano Casanova|DF|Italy
+[left]
+7|Marco Schenardi|MF|Italy|wiki=Marco Schenardi
+8|Francesco Pedone|MF|Italy|wiki=Francesco Pedone
+10|Sandro Tovalieri|FW|Italy|wiki=Sandro Tovalieri
+16|Giovanni Orfei|DF|Italy|wiki=Giovanni Orfei
+21|Paolo Mozzini|DF|Italy
+24|Carmelo La Spada|DF|Italy

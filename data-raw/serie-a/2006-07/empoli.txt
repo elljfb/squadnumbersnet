@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Empoli_Football_Club_2006-2007
+# verified: false
+# captain: Ighli Vannucchi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Davide Bassi|GK|Italia|wiki=Davide Bassi
+2|Rincón|DF|Brazil|wiki=Rincón (footballer, born 1987)
+3|Stefano Lucchini|DF|Italia|wiki=Stefano Lucchini
+4|Sergio Bernardo Almirón|MF|Argentina|wiki=Sergio Almirón (footballer, born 1980)
+5|Davide Moro|MF|Italia|wiki=Davide Moro
+6|Vittorio Tosto|DF|Italia|wiki=Vittorio Tosto
+7|Davide Matteini|FW|Italia|wiki=Davide Matteini
+8|Francesco Marianini|MF|Italia|wiki=Francesco Marianini
+9|Nicola Pozzi|FW|Italia|wiki=Nicola Pozzi
+10|Ighli Vannucchi|MF|Italia|wiki=Ighli Vannucchi
+11|Luca Saudati|FW|Italia|wiki=Luca Saudati
+13|Pietro Arcidiacono|FW|Italia
+14|Daniele Adani|DF|Italia|wiki=Daniele Adani
+15|Richard Vanigli|DF|Italia|wiki=Richard Vanigli
+16|Lino Marzorati|DF|Italia|wiki=Lino Marzorati
+17|Éder|FW|Brazil|wiki=Éder (footballer, born 1986)
+18|Christian Cesaretti|FW|Italia|wiki=Cristian Cesaretti
+19|Simone Iacoponi|DF|Italia|wiki=Simone Iacoponi
+21|Ivano Baldanzeddu|DF|Italia|wiki=Ivano Baldanzeddu
+23|Daniele Balli|GK|Italia|wiki=Daniele Balli
+24|Antonio Buscè|MF|Italia|wiki=Antonio Buscè
+25|Samuele Pizza|MF|Italia
+27|Fabrizio Ficini|MF|Italia|wiki=Fabrizio Ficini
+28|Gianluca Musacci|MF|Italia|wiki=Gianluca Musacci
+30|Salvatore Caturano|FW|Italia
+32|Claudio Coralli|FW|Italia|wiki=Claudio Coralli
+33|Nicola Ascoli|DF|Italia|wiki=Nicola Ascoli
+46|Andrea Raggi|DF|Italia|wiki=Andrea Raggi
+50|Francesco Pratali|DF|Italia|wiki=Francesco Pratali
+89|Alberto Pelagotti|GK|Italia|wiki=Alberto Pelagotti
+[left]
+20|Daniele Buzzegoli|MF|Italia|wiki=Daniele Buzzegoli
+99|Mirco Gasparetto|FW|Italia|wiki=Mirco Gasparetto

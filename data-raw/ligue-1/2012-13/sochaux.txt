@@ -1,0 +1,37 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2012-2013_du_FC_Sochaux-Montb%C3%A9liard
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Pierrick Cros|GK|France|wiki=Pierrick Cros (footballer, born 1991)
+2|Sébastien Corchia|DF|France|wiki=Sébastien Corchia
+3|Yaya Banana|DF|Cameroon|wiki=Banana Yaya
+4|Thierry Doubaï|MF|Ivory Coast|wiki=Thierry Doubai
+5|Carlão|MF|Brazil|wiki=Carlão (footballer, born January 1986)
+6|Cédric Kanté|DF|Mali|wiki=Cédric Kanté
+7|Rafaël Dias|FW|Portugal|wiki=Rafaël Dias
+8|Joseph Romeric Lopy|MF|Senegal|wiki=Joseph Lopy
+9|Sloan Privat|FW|France|wiki=Sloan Privat
+10|Ryad Boudebouz|MF|Algeria|wiki=Ryad Boudebouz
+11|Yassin Mikari|DF|Tunisia|wiki=Yassin Mikari
+12|Roy Contout|FW|France|wiki=Roy Contout
+14|Jérôme Roussillon|DF|France|wiki=Jérôme Roussillon
+15|Ishmael Yartey|MF|Ghana|wiki=Ishmael Yartey
+16|Simon Pouplin|GK|France|wiki=Simon Pouplin
+17|Mathieu Peybernes|DF|France|wiki=Mathieu Peybernes
+18|Sébastien Roudet|MF|France|wiki=Sébastien Roudet
+19|Frédéric Duplus|DF|France|wiki=Frédéric Duplus
+20|Édouard Butin|FW|France|wiki=Édouard Butin
+21|Vincent Nogueira|MF|France|wiki=Vincent Nogueira
+22|Cédric Bakambu|FW|France|wiki=Cédric Bakambu
+23|David Sauget|DF|France|wiki=David Sauget
+24|Kalilou Traoré|MF|Mali|wiki=Kalilou Traoré
+25|Omar Daf|DF|Senegal|wiki=Omar Daf
+26|Sanjin Prcic|MF|Bosnia and Herzegovina|wiki=Sanjin Prcić
+27|Loïc Poujol|MF|France|wiki=Loïc Poujol
+28|King Osanga|FW|Nigeria|wiki=King Osanga
+29|Petrus Boumal|MF|France|wiki=Petrus Boumal
+30|Papa Demba Camara|GK|Senegal|wiki=Papa Demba Camara
+40|Didier Ovono Ebang|GK|Gabon|wiki=Didier Ovono
+-|Giovanni Sio|MF|France|wiki=Giovanni Sio
+-|Lionel Zouma|DF|France|wiki=Lionel Zouma

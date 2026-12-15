@@ -1,0 +1,165 @@
+{
+  "season": "2026-27",
+  "competition": "la-liga",
+  "team": "malaga",
+  "source": "https://en.wikipedia.org/wiki/M%C3%A1laga_CF",
+  "verified": false,
+  "captain": "btrpgb",
+  "entries": [
+    {
+      "number": 1,
+      "player": "xb2s3y",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ks9sg3",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 3,
+      "player": "bxw59f",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "gaetkj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fj9f6t",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "btrpgb",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "72vszx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "mz57zz",
+      "status": "squad",
+      "otherClub": "Celta"
+    },
+    {
+      "number": 9,
+      "player": "j67pdp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "x8ez96",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "p5t4ht",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "w7ga4w",
+      "status": "squad",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": 13,
+      "player": "j8tqkd",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "72brxx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "fak8xa",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "tewkrx",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "7ykdhm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "xhjaz9",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wekedz",
+      "status": "squad",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": 20,
+      "player": "nq72qz",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "axtbk4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "g83dnt",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "z5bj95",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "9wvvjy",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "drwzze",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "56a8h4",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "sefxvx",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "teks7z",
+      "status": "squad",
+      "otherClub": "Everton",
+      "otherTeam": "everton"
+    },
+    {
+      "number": null,
+      "player": "36t3qg",
+      "status": "loaned-out",
+      "otherClub": "Estepona"
+    }
+  ]
+}

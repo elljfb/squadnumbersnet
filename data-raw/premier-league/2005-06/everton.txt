@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Everton_F.C._season
+# verified: false
+# captain: David Weir
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Richard Wright|GK|England|wiki=Richard Wright (footballer)
+2|Per Krøldrup|DF|Denmark|wiki=Per Krøldrup
+3|Gary Naysmith|DF|Scotland|wiki=Gary Naysmith
+4|Joseph Yobo|DF|Nigeria|wiki=Joseph Yobo
+5|David Weir|DF|Scotland|wiki=David Weir (Scottish footballer)
+6|Mikel Arteta|MF|Spain|wiki=Mikel Arteta
+7|Marcus Bent|FW|England|wiki=Marcus Bent
+8|James Beattie|FW|England|wiki=James Beattie (footballer)
+9|Duncan Ferguson|FW|Scotland|wiki=Duncan Ferguson
+10|Simon Davies|MF|Wales|wiki=Simon Davies (footballer born 1979)
+10|Simon Davies|MF|Wales|wiki=Simon Davies (footballer, born 1979)
+11|James McFadden|FW|Scotland|wiki=James McFadden
+12|Li Tie|MF|China|wiki=Li Tie
+13|Iain Turner|GK|Scotland|wiki=Iain Turner
+14|Kevin Kilbane|MF|Republic of Ireland|wiki=Kevin Kilbane
+15|Alan Stubbs|DF|England|wiki=Alan Stubbs
+16|Lee Carsley|MF|Republic of Ireland|wiki=Lee Carsley
+17|Tim Cahill|MF|Australia|wiki=Tim Cahill
+18|Phil Neville|MF|England|wiki=Phil Neville
+19|Nuno Valente|DF|Portugal|wiki=Nuno Valente
+20|Matteo Ferrari|DF|Italy|wiki=Matteo Ferrari|club=Roma
+21|Leon Osman|MF|England|wiki=Leon Osman
+22|Tony Hibbert|DF|England|wiki=Tony Hibbert
+23|Alessandro Pistone|DF|Italy|wiki=Alessandro Pistone
+25|Nigel Martyn|GK|England|wiki=Nigel Martyn
+26|Sander Westerveld|GK|Netherlands|wiki=Sander Westerveld
+27|Andy van der Meyde|MF|Netherlands|wiki=Andy van der Meyde
+29|James Vaughan|FW|England|wiki=James Vaughan (footballer born 1988)
+29|James Vaughan|FW|England|wiki=James Vaughan (footballer, born 1988)
+30|John Ruddy|GK|England|wiki=John Ruddy
+31|Mark Hughes|DF|England|wiki=Mark Hughes (English footballer)
+32|Stephen Wynne|DF|England
+33|Christian Sergeant|MF|England
+34|Sean Wright|DF|England
+35|Paul Hopkins|FW|England|wiki=Paul Hopkins (footballer)
+36|Patrick Boyle|DF|Scotland|wiki=Patrick Boyle (footballer)
+37|Jay Harris|MF|England|wiki=Jay Harris (footballer born 1987)
+38|Victor Anichebe|FW|Nigeria|wiki=Victor Anichebe
+39|Laurence Wilson|MF|England|wiki=Laurence Wilson
+41|Bjarni Vidarsson|MF|Iceland|wiki=Bjarni Vidarsson
+[left]
+28|Anderson de Silva|MF|Brazil|wiki=Anderson Silva de França|club=Málaga

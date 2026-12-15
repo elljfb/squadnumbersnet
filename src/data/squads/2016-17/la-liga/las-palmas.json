@@ -1,0 +1,170 @@
+{
+  "season": "2016-17",
+  "competition": "la-liga",
+  "team": "las-palmas",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_UD_Las_Palmas_season",
+  "verified": false,
+  "captain": "55jndj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "xsp963",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kp4zqr",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "km384f",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cx6h82",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "55jndj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ak7gwy",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "y9qmva",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4j9vpy",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rhgcyk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8g9k8n",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fg6fhv",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "259pv3",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "83epa5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "s2qjpd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6vt5ee",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "se8sf6",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ma5b2r",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "gqxxn3",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "dzsbhn",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qkxdvp",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8kqqbf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "95qcy7",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "hjf5xj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2ktrnd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tc9pfc",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "crfyea",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9gvt8x",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "veeg3q",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    },
+    {
+      "number": null,
+      "player": "we4tge",
+      "status": "loaned-out",
+      "otherClub": "Ponferradina"
+    },
+    {
+      "number": null,
+      "player": "jys5mn",
+      "status": "loaned-out",
+      "otherClub": "Arandina"
+    },
+    {
+      "number": null,
+      "player": "3j3z9d",
+      "status": "loaned-out",
+      "otherClub": "Arandina"
+    }
+  ]
+}

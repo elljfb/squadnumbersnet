@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Fulham_F.C._season
+# verified: false
+# captain: Tom Cairney
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Alphonse Areola|GK|France|wiki=Alphonse Areola|club=Paris Saint-Germain
+2|Kenny Tete|DF|Netherlands|wiki=Kenny Tete
+3|Michael Hector|DF|Jamaica|wiki=Michael Hector
+4|Denis Odoi|DF|Belgium|wiki=Denis Odoi
+5|Joachim Andersen|DF|Denmark|wiki=Joachim Andersen (footballer)|club=Olympique Lyonnais
+6|Kevin McDonald|MF|Scotland|wiki=Kevin McDonald (footballer, born 1988)
+7|Neeskens Kebano|MF|DR Congo|wiki=Neeskens Kebano
+8|Stefan Johansen|MF|Norway|wiki=Stefan Johansen
+9|Aleksandar Mitrović|FW|Serbia|wiki=Aleksandar Mitrović
+10|Tom Cairney|MF|Scotland|wiki=Tom Cairney
+11|Anthony Knockaert|FW|France|wiki=Anthony Knockaert
+12|Marek Rodák|GK|Slovakia|wiki=Marek Rodák
+13|Tim Ream|DF|United States|wiki=Tim Ream
+14|Bobby Decordova-Reid|FW|Jamaica|wiki=Bobby Decordova-Reid
+15|Ruben Loftus-Cheek|MF|England|wiki=Ruben Loftus-Cheek|club=Chelsea
+16|Tosin Adarabioyo|DF|England|wiki=Tosin Adarabioyo
+17|Ivan Cavaleiro|FW|Portugal|wiki=Ivan Cavaleiro
+18|Mario Lemina|MF|Gabon|wiki=Mario Lemina|club=Southampton
+19|Ademola Lookman|MF|England|wiki=Ademola Lookman|club=RB Leipzig
+20|Maxime Le Marchand|DF|France|wiki=Maxime Le Marchand
+21|Harrison Reed|MF|England|wiki=Harrison Reed (footballer)
+22|Cyrus Christie|DF|Republic of Ireland|wiki=Cyrus Christie
+23|Joe Bryan|DF|England|wiki=Joe Bryan
+24|Jean Michaël Seri|MF|Ivory Coast|wiki=Jean Michaël Seri
+25|Josh Onomah|MF|England|wiki=Josh Onomah
+27|Josh Maja|FW|Nigeria|wiki=Josh Maja|club=Bordeaux
+29|André-Frank Zambo Anguissa|MF|Cameroon|wiki=André-Frank Zambo Anguissa
+30|Terence Kongolo|DF|Netherlands|wiki=Terence Kongolo
+31|Fabri|GK|Spain|wiki=Fabricio Agosto Ramírez
+31|Fabri|GK|Spain|wiki=Fabricio Agosto
+33|Antonee Robinson|DF|United States|wiki=Antonee Robinson
+34|Ola Aina|DF|Nigeria|wiki=Ola Aina|club=Torino
+35|Tyrese Francois|MF|Australia|wiki=Tyrese Francois
+47|Aboubakar Kamara|FW|Mauritania|wiki=Aboubakar Kamara
+48|Fábio Carvalho|MF|England|wiki=Fábio Carvalho (footballer, born 2002)
+58|Sylvester Jasper|MF|England|wiki=Sylvester Jasper

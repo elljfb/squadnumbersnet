@@ -1,0 +1,160 @@
+{
+  "season": "2026-27",
+  "competition": "ligue-1",
+  "team": "le-havre",
+  "source": "https://en.wikipedia.org/wiki/Le_Havre_AC",
+  "verified": false,
+  "entries": [
+    {
+      "number": 5,
+      "player": "9c7fc5",
+      "status": "squad",
+      "otherClub": "Panathinaikos"
+    },
+    {
+      "number": 6,
+      "player": "db57z6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "556bd4",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 9,
+      "player": "hwsy4f",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "faaczj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "btne48",
+      "status": "squad",
+      "otherClub": "Galatasaray"
+    },
+    {
+      "number": 14,
+      "player": "zewrzh",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "bn3y28",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "52545k",
+      "status": "squad",
+      "otherClub": "Lille",
+      "otherTeam": "lille"
+    },
+    {
+      "number": 17,
+      "player": "wbmvaq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "tmyxff",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "tyjsmy",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pqbt9c",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "z3dfk8",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "zmb6av",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "zrvwps",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "eg6b4x",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "t2scpf",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kgmfkv",
+      "status": "squad",
+      "otherClub": "Sanfrecce Hiroshima"
+    },
+    {
+      "number": 32,
+      "player": "d7tbbq",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "8ae28d",
+      "status": "squad",
+      "otherClub": "Lens",
+      "otherTeam": "lens"
+    },
+    {
+      "number": 44,
+      "player": "2wwnt8",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "bed4jq",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "df22mm",
+      "status": "squad"
+    },
+    {
+      "number": 78,
+      "player": "pr7r86",
+      "status": "squad"
+    },
+    {
+      "number": 93,
+      "player": "zqtryx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3yvd77",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "w69gkx",
+      "status": "loaned-out",
+      "otherClub": "Nancy",
+      "otherTeam": "nancy"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "season": "2017-18",
+  "competition": "premier-league",
+  "team": "everton",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Everton_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "v9dcts",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "p9ns97",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hppn3f",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tfyn4y",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "pnpr4c",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "advdsq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nfewdc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "n55nk6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "r5eset",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3zswha",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "btrj5x",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "w6ay7w",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "9m6853",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "k3gdfb",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "dd9whn",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "axyrh3",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "kw9erg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "53n6ne",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kt6njd",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "s9nxfx",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "w7wx5n",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "358wzg",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "52vrwh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ed5etd",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mz7s94",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "t5js87",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ancpy9",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "vvctx4",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "825qqh",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "pywdf7",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "dps49f",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "9es5js",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "5jb42n",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "y3xwqa",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "ky8rt4",
+      "status": "squad"
+    },
+    {
+      "number": 54,
+      "player": "c9qdsv",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "4dfxmb",
+      "status": "squad"
+    },
+    {
+      "number": 61,
+      "player": "devxpe",
+      "status": "squad"
+    },
+    {
+      "number": 67,
+      "player": "5whdcc",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "q7vd6g",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ej7m7z",
+      "status": "loaned-out",
+      "otherClub": "Nottingham Forest",
+      "otherTeam": "nottingham-forest"
+    },
+    {
+      "number": 35,
+      "player": "94htvm",
+      "status": "loaned-out",
+      "otherClub": "Ipswich Town",
+      "otherTeam": "ipswich-town"
+    },
+    {
+      "number": 46,
+      "player": "snrgdb",
+      "status": "loaned-out",
+      "otherClub": "Barnsley",
+      "otherTeam": "barnsley"
+    },
+    {
+      "number": null,
+      "player": "jvcg93",
+      "status": "loaned-out",
+      "otherClub": "Bolton Wanderers",
+      "otherTeam": "bolton-wanderers"
+    },
+    {
+      "number": null,
+      "player": "5pghyx",
+      "status": "loaned-out",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": null,
+      "player": "25ck3q",
+      "status": "loaned-out",
+      "otherClub": "Anderlecht"
+    },
+    {
+      "number": null,
+      "player": "3492af",
+      "status": "loaned-out",
+      "otherClub": "Leeds United",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": null,
+      "player": "2yek74",
+      "status": "loaned-out",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    }
+  ]
+}

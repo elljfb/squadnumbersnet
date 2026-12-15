@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Aston_Villa_F.C._season
+# verified: false
+# captain: Stiliyan Petrov
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Brad Friedel|GK|United States|wiki=Brad Friedel
+2|Luke Young|DF|England|wiki=Luke Young (footballer born 1979)
+3|Stephen Warnock|DF|England|wiki=Stephen Warnock
+5|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne
+6|Stewart Downing|MF|England|wiki=Stewart Downing
+7|Ashley Young|MF|England|wiki=Ashley Young
+8|Robert Pires|MF|France|wiki=Robert Pires
+9|Stephen Ireland|MF|Republic of Ireland|wiki=Stephen Ireland
+10|John Carew|FW|Norway|wiki=John Carew|club=Stoke City
+11|Gabriel Agbonlahor|FW|England|wiki=Gabriel Agbonlahor
+12|Marc Albrighton|MF|England|wiki=Marc Albrighton
+13|Michael Bradley|MF|United States|wiki=Michael Bradley (soccer)|club=Borussia Mönchengladbach
+14|Nathan Delfouneso|FW|England|wiki=Nathan Delfouneso
+16|Fabian Delph|MF|England|wiki=Fabian Delph
+17|Jean Makoun|MF|Cameroon|wiki=Jean Makoun
+18|Emile Heskey|FW|England|wiki=Emile Heskey
+19|Stiliyan Petrov|MF|Bulgaria|wiki=Stiliyan Petrov
+20|Nigel Reo-Coker|MF|England|wiki=Nigel Reo-Coker
+21|Ciaran Clark|DF|Republic of Ireland|wiki=Ciaran Clark
+22|Brad Guzan|GK|United States|wiki=Brad Guzan
+23|Habib Beye|DF|Senegal|wiki=Habib Beye
+24|Carlos Cuéllar|DF|Spain|wiki=Carlos Cuéllar
+25|Barry Bannan|MF|Scotland|wiki=Barry Bannan
+27|Isaiah Osbourne|MF|England|wiki=Isaiah Osbourne
+28|Jonathan Hogg|MF|England|wiki=Jonathan Hogg
+29|James Collins|DF|Wales|wiki=James Collins (footballer born 1983)
+30|Eric Lichaj|DF|United States|wiki=Eric Lichaj|club=Leeds United
+31|Chris Herd|MF|Australia|wiki=Chris Herd
+32|Nathan Baker|DF|England|wiki=Nathan Baker (footballer)
+33|Andy Marshall|GK|England|wiki=Andy Marshall
+34|Shane Lowry|DF|Australia|wiki=Shane Lowry (footballer)
+35|Daniel Johnson|MF|England|wiki=Daniel Johnson (footballer)
+36|Kyle Walker|DF|England|wiki=Kyle Walker|club=Tottenham Hotspur
+37|Moustapha Salifou|MF|Togo|wiki=Moustapha Salifou
+39|Darren Bent|FW|England|wiki=Darren Bent
+42|Andreas Weimann|FW|Austria|wiki=Andreas Weimann
+43|Elliot Parish|GK|England|wiki=Elliot Parish
+51|Durrell Berry|DF|England|wiki=Durrell Berry
+53|Ellis Deeney|DF|England
+54|Calum Flanagan|DF|England|club=Kettering Town
+55|Harry Forrester|FW|England|wiki=Harry Forrester (footballer)
+56|Gary Gardner|MF|England|wiki=Gary Gardner
+57|Jason Lampkin|MF|England
+58|András Stieber|MF|Hungary|wiki=András Stieber
+59|Benjamin Siegrist|GK|Switzerland|wiki=Benjamin Siegrist

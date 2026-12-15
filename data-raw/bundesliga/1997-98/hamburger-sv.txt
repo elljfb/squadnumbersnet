@@ -1,0 +1,33 @@
+# source: https://it.wikipedia.org/wiki/Hamburger_Sport-Verein_1997-1998
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Richard Golz|GK|Germany|wiki=Richard Golz
+2|Thomas Gravesen|MF|Denmark|wiki=Thomas Gravesen
+3|Thomas Vogel|DF|Germany
+4|Ingo Hertzsch|DF|Germany|wiki=Ingo Hertzsch
+5|Paweł Wojtala|DF|Poland|wiki=Paweł Wojtala
+6|Andreas Zeyer|MF|Germany|wiki=Andreas Zeyer
+7|Sven Kmetsch|MF|Germany|wiki=Sven Kmetsch
+8|Jacek Dembiński|FW|Poland
+9|Karsten Bäron|FW|Germany|wiki=Karsten Bäron
+11|Hasan Salihamidžić|MF|Bosnia and Herzegovina|wiki=Hasan Salihamidžić
+12|Andrej Panadić|DF|Croatia|wiki=Andrej Panadić
+13|Andreas Fischer|MF|Germany|wiki=Andreas Fischer (footballer)
+15|Stefan Böger|DF|Germany|wiki=Stefan Böger
+16|Michael Molata|DF|Germany
+17|Anthony Yeboah|FW|Ghana|wiki=Tony Yeboah
+20|Bernd Hollerbach|MF|Germany|wiki=Bernd Hollerbach
+21|Harald Spörl|MF|Germany
+22|Hans-Jörg Butt|GK|Germany|wiki=Hans-Jörg Butt
+24|Josip Šimunić|DF|Croatia|wiki=Josip Šimunić
+25|Stefan Schnoor|DF|Germany
+26|Allan Jepsen|DF|Denmark|wiki=Allan K. Jepsen
+27|Matthias Reincke|FW|Germany
+28|Saša Ilić|GK|North Macedonia
+30|Dirk Weetendorf|FW|Germany
+32|Marek Trejgis|FW|Poland
+33|Christof Babatz|MF|Germany
+36|Özkan Gümüş|MF|Turkey
+37|Robertas Poškus|FW|Lithuania|wiki=Robertas Poškus

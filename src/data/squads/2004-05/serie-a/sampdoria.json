@@ -1,0 +1,164 @@
+{
+  "season": "2004-05",
+  "competition": "serie-a",
+  "team": "sampdoria",
+  "source": "https://it.wikipedia.org/wiki/Unione_Calcio_Sampdoria_2004-2005",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "22wjz5",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "w8re23",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8zreat",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "6qr7rh",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "mwjqnz",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "727yjs",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "dj989f",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "nr8twp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6s7yq5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "nw5c7f",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "h6vxjh",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "r6fmw2",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "t9y7yc",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "x54fsp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xe8hh3",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "m6wsba",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fccm7s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "v7bg5b",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "55kgpq",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "mxhxbp",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "pnyyas",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "p6gjbe",
+      "status": "squad"
+    },
+    {
+      "number": 72,
+      "player": "e2psgj",
+      "status": "squad"
+    },
+    {
+      "number": 75,
+      "player": "6erctb",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "tnxs89",
+      "status": "squad"
+    },
+    {
+      "number": 81,
+      "player": "e5wxc4",
+      "status": "squad"
+    },
+    {
+      "number": 86,
+      "player": "twhjcp",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "2raa9p",
+      "status": "left"
+    },
+    {
+      "number": 7,
+      "player": "rsrq55",
+      "status": "left"
+    },
+    {
+      "number": 9,
+      "player": "bvbzmf",
+      "status": "left"
+    },
+    {
+      "number": 15,
+      "player": "mqcpmf",
+      "status": "left"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+# source: https://it.wikipedia.org/wiki/Unione_Sportiva_Lecce_2000-2001
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Antonio Chimenti|GK|Italy|wiki=Antonio Chimenti
+2|Juarez de Souza Teixeira|DF|Brazil|wiki=Juárez (footballer)
+3|Gianluca Colonnello|DF|Italy|wiki=Gianluca Colonnello
+4|Luigi Piangerelli|MF|Italy|wiki=Luigi Piangerelli
+5|Alberto Savino|DF|Italy|wiki=Alberto Savino
+6|Alberto Malusci|DF|Italy|wiki=Alberto Malusci
+7|Davor Vugrinec|FW|Croatia|wiki=Davor Vugrinec
+8|Alessandro Conticchio|MF|Italy|wiki=Alessandro Conticchio
+9|Cristiano Lucarelli|FW|Italy|wiki=Cristiano Lucarelli
+10|Gaetano Vasari|MF|Italy|wiki=Gaetano Vasari
+11|Aldo Osorio|FW|Argentina|wiki=Aldo Osorio
+12|Emanuele Manitta|GK|Italy|wiki=Emanuele Manitta
+13|Alessandro Pellicori|FW|Italy|wiki=Alessandro Pellicori
+14|Mirko Vučinić|FW|Yugoslavia|wiki=Mirko Vučinić
+15|Diego Mateo|MF|Argentina|wiki=Diego Mateo
+16|Claudio Bonomi|MF|Italy|wiki=Claudio Bonomi
+16|Riccardo Fissore|DF|Italy|wiki=Riccardo Fissore
+17|Axel Konan|FW|Ivory Coast|wiki=Axel Cédric Konan
+18|Dario Dainelli|DF|Italy|wiki=Dario Dainelli
+19|Alessandro Zinnari|MF|Italy
+20|Rodolfo Giorgetti|MF|Italy|wiki=Rodolfo Giorgetti
+21|Ferdinando De Martino|DF|Italy
+22|Stéphane Coqu|GK|France
+23|William Viali|DF|Italy|wiki=William Viali
+24|Max Tonetto|MF|Italy|wiki=Max Tonetto
+25|Marco Testa|MF|Italy
+26|Erminio Rullo|DF|Italy|wiki=Erminio Rullo
+27|Matteo Pivotto|DF|Italy|wiki=Matteo Pivotto
+28|Klas Ingesson|MF|Sweden|wiki=Klas Ingesson
+29|Giovanni De Toma|DF|Italy
+30|David Balleri|DF|Italy|wiki=David Balleri
+31|Massimo Lotti|GK|Italy|wiki=Massimo Lotti
+33|Mark Edusei|MF|Ghana|wiki=Mark Edusei
+34|Alessandro Doga|MF|Italy|wiki=Alessandro Doga
+[left]
+10|Maurizio Bedin|MF|Italy|wiki=Maurizio Bedin
+20|Antonio Leo|FW|Italy
+28|Davide Olivares|MF|Italy|wiki=Davide Olivares
+32|Martino Traversa|DF|Italy|wiki=Martino Traversa (footballer)
+35|Jorge Casanova|MF|Uruguay|wiki=Jorge Casanova (footballer, born 1976)

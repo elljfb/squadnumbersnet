@@ -1,0 +1,216 @@
+{
+  "season": "2025-26",
+  "competition": "bundesliga",
+  "team": "stuttgart",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_VfB_Stuttgart_season",
+  "verified": false,
+  "captain": "d3a2e3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "rwht3c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "98vjv7",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hjefra",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4zgf8g",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "d3a2e3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8f5w4y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "cbpx5g",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5hhfrt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "yr5jda",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2sh4xg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "23zf6m",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "sqnry2",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "28yyyq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "esf26c",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ajga6z",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "e926d6",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7ekpgv",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "yckbwq",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "j7bhnr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "z3m8kv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ssxngh",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "etsep7",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "exm6ns",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "db5mse",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "p2zv4j",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8gf285",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "sqv5cs",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xa3n83",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "pxp4q5",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "w8zhnp",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "fxndz5",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "6bvk2a",
+      "status": "squad"
+    },
+    {
+      "number": 56,
+      "player": "kmxrqq",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "8ecrgv",
+      "status": "loaned-out",
+      "otherClub": "SC Paderborn",
+      "otherTeam": "paderborn"
+    },
+    {
+      "number": null,
+      "player": "ta4nk4",
+      "status": "loaned-out",
+      "otherClub": "SV Elversberg",
+      "otherTeam": "elversberg"
+    },
+    {
+      "number": null,
+      "player": "3y26vm",
+      "status": "loaned-out",
+      "otherClub": "Werder Bremen",
+      "otherTeam": "werder-bremen"
+    },
+    {
+      "number": null,
+      "player": "29wdaf",
+      "status": "loaned-out",
+      "otherClub": "1. FC Magdeburg"
+    },
+    {
+      "number": null,
+      "player": "eftadp",
+      "status": "loaned-out",
+      "otherClub": "Fortuna Düsseldorf",
+      "otherTeam": "fortuna-dusseldorf"
+    },
+    {
+      "number": null,
+      "player": "3phvsh",
+      "status": "loaned-out",
+      "otherClub": "FC Augsburg",
+      "otherTeam": "augsburg"
+    }
+  ]
+}

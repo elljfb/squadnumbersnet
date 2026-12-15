@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_FC_Nantes_season
+# verified: false
+# captain: Rémy Riou
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rémy Riou|GK|France|wiki=Rémy Riou
+3|Diego Carlos|DF|Brazil|wiki=Diego Carlos Santos Silva
+4|Oswaldo Vizcarrondo|DF|Venezuela|wiki=Oswaldo Vizcarrondo
+6|Lucas Lima|DF|Brazil|wiki=Lucas Pedro Alves de Lima
+7|Jules Iloki|MF|France|wiki=Jules Iloki
+8|Adrien Thomasson|MF|France|wiki=Adrien Thomasson
+9|Emiliano Sala|FW|Argentina|wiki=Emiliano Sala
+10|Yacine Bammou|FW|Morocco|wiki=Yacine Bammou
+11|Alexander Kačaniklić|MF|Sweden|wiki=Alexander Kačaniklić
+13|Wilfried Moimbé|DF|France|wiki=Wilfried Moimbé
+14|Amine Harit|MF|France|wiki=Amine Harit
+15|Léo Dubois|DF|France|wiki=Léo Dubois
+16|Alexandre Olliero|GK|France
+17|Anthony Walongwa|DF|DR Congo|wiki=Anthony Walongwa
+18|Mariusz Stępiński|FW|Poland|wiki=Mariusz Stępiński
+19|Abdoulaye Touré|MF|France|wiki=Abdoulaye Touré (footballer)
+20|Felipe Pardo|FW|Colombia|wiki=Felipe Pardo|club=Olympiacos
+22|Préjuce Nakoulma|FW|Burkina Faso|wiki=Préjuce Nakoulma
+23|Sérgio Oliveira|MF|Portugal|wiki=Sérgio Oliveira|club=Porto
+24|Alexis Alégué|MF|Cameroon|wiki=Alexis Alégué
+25|Enock Kwateng|DF|France|wiki=Enock Kwateng
+26|Koffi Djidji|DF|Ivory Coast|wiki=Koffi Djidji
+27|Guillaume Gillet|MF|Belgium|wiki=Guillaume Gillet
+28|Valentin Rongier|MF|France|wiki=Valentin Rongier
+30|Maxime Dupé|GK|France|wiki=Maxime Dupé
+40|Quentin Braat|GK|France|wiki=Quentin Braat
+-|Kolbeinn Sigþórsson|FW|Iceland|wiki=Kolbeinn Sigþórsson

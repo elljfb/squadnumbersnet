@@ -1,0 +1,34 @@
+# source: https://it.wikipedia.org/wiki/Udinese_Calcio_2004-2005
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Morgan De Sanctis|GK|Italy|wiki=Morgan De Sanctis
+2|Per Krøldrup|DF|Denmark|wiki=Per Krøldrup
+3|Emílson Cribari|DF|Brazil|wiki=Emílson Cribari
+4|Valerio Bertotto|DF|Italy|wiki=Valerio Bertotto
+5|Gustavo|DF|Brazil|wiki=Gustavo Lazzaretti
+6|Marek Jankulovski|MF|Czech Republic|wiki=Marek Jankulovski
+7|Damiano Zenoni|MF|Italy|wiki=Damiano Zenoni
+8|David Pizarro|MF|Chile|wiki=David Pizarro
+9|Vincenzo Iaquinta|FW|Italy|wiki=Vincenzo Iaquinta
+10|Antonio Di Natale|FW|Italy|wiki=Antonio Di Natale
+11|Dino Fava Passaro|FW|Italy|wiki=Dino Fava
+13|Giampiero Pinzi|MF|Italy|wiki=Giampiero Pinzi
+16|Fernando Tissone|MF|Argentina|wiki=Fernando Tissone
+17|David Di Michele|FW|Italy|wiki=David Di Michele
+18|Sulley Muntari|MF|Ghana|wiki=Sulley Muntari
+19|Felipe|DF|Brazil|wiki=Felipe (footballer, born July 1984)
+20|Néstor Sensini|DF|Argentina|wiki=Roberto Sensini
+21|Michele Pazienza|MF|Italy|wiki=Michele Pazienza
+23|Stefano Mauri|MF|Italy|wiki=Stefano Mauri
+24|Samir Handanovič|GK|Slovenia|wiki=Samir Handanović
+26|Mirko Pieri|DF|Italy|wiki=Mirko Pieri
+33|Ivan Buonocunto|MF|Italy
+34|Michele Lestani|MF|Italy
+35|Emanuele Politti|DF|Italy
+67|Adriano Bonaiuti|GK|Italy|wiki=Adriano Bonaiuti
+77|Manuel Belleri|DF|Italy|wiki=Manuel Belleri
+84|Henok Goitom|FW|ERI|wiki=Henok Goitom
+[left]
+22|Alberto|DF|Brazil|wiki=Alberto Valentim

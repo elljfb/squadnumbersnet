@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { allSeasons, leagueSeasonsFor, url } from '../../lib/data';
+
+const seasons = await allSeasons();
+const rows = await Promise.all(seasons.map(async (s) => ({ season: s, leagues: await leagueSeasonsFor(s.id) })));
+---
+<BaseLayout title="Seasons" description="Squad numbers by season. Every club's squad list for every season we cover.">
+  <div class="wrap">
+    <header class="page-head">
+      <Breadcrumbs items={[{ label: 'Seasons' }]} />
+      <h1>Seasons</h1>
+      <p class="lede">Every season we cover, newest first.</p>
+    </header>
+    <div class="grid cards">
+      {rows.map(({ season, leagues }) => (
+        <a class="card" href={url.season(season)} style="color:inherit">
+          <h2 style="margin:0 0 .25rem">{season.label} {season.current && <span class="tag new">Current</span>}</h2>
+          {leagues.map((l) => <p class="muted" style="margin:0">{l.competition.name} · {l.teams.length} clubs</p>)}
+        </a>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

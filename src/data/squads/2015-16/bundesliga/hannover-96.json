@@ -1,0 +1,211 @@
+{
+  "season": "2015-16",
+  "competition": "bundesliga",
+  "team": "hannover-96",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Hannover_96_season",
+  "verified": false,
+  "captain": "bd26t7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "xratt2",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nyynrg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "z7b3n2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "xctjzf",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "8fz4qy",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bcc3hf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jad9t2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dwhtdg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "nf2dt2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5ekn27",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "j2rpah",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "p7hmbs",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "7tnxan",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 15,
+      "player": "skew9f",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "yfg3f7",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "5jqgvg",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "3h3kgf",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bd26t7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qkdem3",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "23hjdf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "c7zmfp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "tm58k4",
+      "status": "squad",
+      "otherClub": "Beşiktaş"
+    },
+    {
+      "number": 26,
+      "player": "eybhk6",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "y78bqm",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "s55tfd",
+      "status": "squad",
+      "otherClub": "TSG Hoffenheim",
+      "otherTeam": "hoffenheim"
+    },
+    {
+      "number": 29,
+      "player": "ewbgmw",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "zxsp3p",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "hr9zs5",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "5hty79",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "rkhdqs",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "jjr8de",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "yay4q5",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "jcegyf",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "536t2e",
+      "status": "left",
+      "otherClub": "SpVgg Greuther Fürth"
+    },
+    {
+      "number": 25,
+      "player": "mzep9m",
+      "status": "left",
+      "otherClub": "Beşiktaş"
+    },
+    {
+      "number": 33,
+      "player": "teb4mn",
+      "status": "left",
+      "otherClub": "Hallescher FC"
+    },
+    {
+      "number": 37,
+      "player": "y863vk",
+      "status": "left",
+      "otherClub": "VfV Borussia 06 Hildesheim"
+    },
+    {
+      "number": 39,
+      "player": "k83y4e",
+      "status": "left",
+      "otherClub": "Guingamp",
+      "otherTeam": "guingamp"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "season": "2020-21",
+  "competition": "ligue-1",
+  "team": "lens",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_RC_Lens_season",
+  "verified": false,
+  "captain": "r5rtqn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "nez3jb",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8vbftg",
+      "status": "squad",
+      "otherClub": "Toulouse",
+      "otherTeam": "toulouse"
+    },
+    {
+      "number": 4,
+      "player": "hbg3dv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "hz2agz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "akjjfd",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gxcb4y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "6mgk4x",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "7m672x",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "8w8y3y",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "hq4gmt",
+      "status": "squad",
+      "otherClub": "Amiens",
+      "otherTeam": "amiens"
+    },
+    {
+      "number": 11,
+      "player": "z3xadx",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "r3wwmc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3t9sy7",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2nwya3",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bgqm83",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "r5rtqn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "9wegf7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ws49a5",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7gbcsh",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "c4gbnt",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "cf5h43",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7yy935",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "kv6vbt",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "2szrmy",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "g8zckg",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "n2pfta",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "gvs8cj",
+      "status": "squad",
+      "otherClub": "PSG"
+    },
+    {
+      "number": 30,
+      "player": "awt9df",
+      "status": "squad",
+      "otherClub": "Millonarios"
+    },
+    {
+      "number": 31,
+      "player": "kgtw5q",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "djt7k6",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "fktqj9",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "m7nmqe",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9znbk4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "d4w33y",
+      "status": "loaned-out",
+      "otherClub": "CSKA Sofia"
+    },
+    {
+      "number": null,
+      "player": "p3tb6j",
+      "status": "loaned-out",
+      "otherClub": "Bastia",
+      "otherTeam": "bastia"
+    },
+    {
+      "number": null,
+      "player": "he7jnw",
+      "status": "loaned-out",
+      "otherClub": "Bastia",
+      "otherTeam": "bastia"
+    },
+    {
+      "number": null,
+      "player": "bdm8pf",
+      "status": "loaned-out",
+      "otherClub": "Laval"
+    }
+  ]
+}

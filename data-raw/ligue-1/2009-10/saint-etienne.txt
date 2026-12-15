@@ -1,0 +1,34 @@
+# source: https://it.wikipedia.org/wiki/Association_Sportive_de_Saint-%C3%89tienne_Loire_2009-2010
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Vincent Planté|GK|France|wiki=Vincent Planté
+2|Cédric Verrault|DF|France
+3|Pape Diakhaté|DF|Senegal|wiki=Pape Diakhaté
+4|Efstáthios Tavlarídis|DF|Greece
+5|Augusto Fernández|MF|Argentina|wiki=Augusto Fernández
+6|Sylvain Monsoreau|DF|France|wiki=Sylvain Monsoreau
+7|Dimitri Payet|MF|France|wiki=Dimitri Payet
+9|Gonzalo Bergessio|FW|Argentina|wiki=Gonzalo Bergessio
+10|Kevin Mirallas|FW|Belgium|wiki=Kevin Mirallas
+11|Bakary Sako|MF|France|wiki=Bakary Sako
+12|Blaise Matuidi|MF|France|wiki=Blaise Matuidi
+13|David Gigliotti|FW|France|wiki=David Gigliotti
+14|Boubacar Sanogo|FW|Ivory Coast|wiki=Boubacar Sanogo
+15|Yoann Andreu|DF|France|wiki=Yoann Andreu
+16|Jérémie Janot|GK|France|wiki=Jérémie Janot
+17|Yohan Hautcœur|MF|France|wiki=Yohan Hautcœur
+18|Guirane N'Daw|DF|Senegal|wiki=Guirane N'Daw
+19|Christophe Landrin|MF|France|wiki=Christophe Landrin
+20|Boubacar Mansaly|MF|Senegal|wiki=Boubacar Mansaly
+21|Mouhamadou Dabo|DF|France|wiki=Mouhamadou Dabo
+22|Gelson Fernandes|MF|Switzerland|wiki=Gelson Fernandes
+24|Loïc Perrin|MF|France|wiki=Loïc Perrin
+26|Moustapha Bayal Sall|DF|Senegal|wiki=Moustapha Bayal Sall
+27|Hélton Dos Reis|FW|France|wiki=Helton Dos Reis
+28|Yohan Benalouane|DF|France|wiki=Yohan Benalouane
+29|Emmanuel Rivière|FW|France|wiki=Emmanuel Rivière
+31|Maodomalick Faye|FW|Senegal|wiki=Maodomalick Faye
+32|Amine Linganzi|MF|France|wiki=Amine Linganzi
+40|Abdoulaye Coulibaly|GK|Senegal

@@ -1,0 +1,127 @@
+{
+  "season": "2016-17",
+  "competition": "bundesliga",
+  "team": "bayern-munich",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_FC_Bayern_Munich_season",
+  "verified": false,
+  "captain": "shamha",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r9bejv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fh6cev",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "7kx2a3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "cx2vvz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4b8y8d",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rbd9ny",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "73e68y",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "abjx7p",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zs6pe7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "w39mmn",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bse8f6",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "4jrkqw",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "shamha",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rm8dmp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pt53h8",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "egdp73",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "v2mk7w",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "z8e7xy",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "nzdcxp",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 30,
+      "player": "84t5af",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "meexdn",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "wb97z6",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "jgbfh3",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_SC_Freiburg_season
+# verified: false
+# captain: Christian Günter
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Benjamin Uphoff|GK|Germany|wiki=Benjamin Uphoff
+2|Hugo Siquet|DF|Belgium|wiki=Hugo Siquet
+3|Philipp Lienhart|DF|Austria|wiki=Philipp Lienhart
+4|Nico Schlotterbeck|DF|Germany|wiki=Nico Schlotterbeck
+5|Manuel Gulde|DF|Germany|wiki=Manuel Gulde
+7|Jonathan Schmid|DF|France|wiki=Jonathan Schmid
+8|Baptiste Santamaria|MF|France|wiki=Baptiste Santamaria
+8|Maximilian Eggestein|MF|Germany|wiki=Maximilian Eggestein
+9|Lucas Höler|FW|Germany|wiki=Lucas Höler
+11|Ermedin Demirović|FW|Bosnia and Herzegovina|wiki=Ermedin Demirović
+14|Yannik Keitel|MF|Germany|wiki=Yannik Keitel
+17|Lukas Kübler|DF|Germany|wiki=Lukas Kübler
+18|Nils Petersen|FW|Germany|wiki=Nils Petersen
+19|Janik Haberer|MF|Germany|wiki=Janik Haberer
+20|Kevin Schade|FW|Germany|wiki=Kevin Schade
+21|Noah Atubolu|GK|Germany|wiki=Noah Atubolu
+22|Roland Sallai|MF|Hungary|wiki=Roland Sallai
+23|Dominique Heintz|DF|Germany|wiki=Dominique Heintz
+24|Kimberly Ezekwem|DF|Germany|wiki=Kimberly Ezekwem
+25|Kiliann Sildillia|DF|France|wiki=Kiliann Sildillia
+26|Mark Flekken|GK|Netherlands|wiki=Mark Flekken
+27|Nicolas Höfler|MF|Germany|wiki=Nicolas Höfler
+29|Jeong Woo-yeong|FW|South Korea|wiki=Jeong Woo-yeong
+30|Christian Günter|DF|Germany|wiki=Christian Günter
+31|Keven Schlotterbeck|DF|Germany|wiki=Keven Schlotterbeck
+32|Vincenzo Grifo|MF|Italy|wiki=Vincenzo Grifo
+33|Noah Weisshaupt|MF|Germany|wiki=Noah Weisshaupt
+33|Noah Weißhaupt|MF|Germany|wiki=Noah Weißhaupt
+45|Nishan Burkart|FW|Switzerland|wiki=Nishan Burkart
+48|Vincent Vermeij|FW|Netherlands|wiki=Vincent Vermeij
+[loaned-out]
+-|Carlo Boukhalfa|MF|Germany|wiki=Carlo Boukhalfa|club=Jahn Regensburg
+-|Lino Tempelmann|MF|Germany|wiki=Lino Tempelmann|club=1. FC Nürnberg
+-|Luca Itter|DF|Germany|wiki=Gian-Luca Itter|club=Greuther Fürth
+-|Marvin Pieringer|FW|Germany|wiki=Marvin Pieringer|club=Schalke 04
+-|Niclas Thiede|GK|Germany|wiki=Niclas Thiede|club=SC Verl

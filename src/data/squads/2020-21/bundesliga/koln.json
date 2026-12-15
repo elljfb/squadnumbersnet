@@ -1,0 +1,239 @@
+{
+  "season": "2020-21",
+  "competition": "bundesliga",
+  "team": "koln",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_1._FC_K%C3%B6ln_season",
+  "verified": false,
+  "captain": "c4dfg4",
+  "entries": [
+    {
+      "number": 1,
+      "player": "74yyyy",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "sb9kcx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ekrhv2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "xfsgy6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tmeq83",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "h3346a",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "x4kbzh",
+      "status": "squad",
+      "otherClub": "Valmieras"
+    },
+    {
+      "number": 8,
+      "player": "5v7rvy",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wqrgpm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "nvaff5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "629p6b",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "c4dfg4",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "26za2t",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "aj6gnh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "xratt2",
+      "status": "squad",
+      "otherClub": "Hannover 96",
+      "otherTeam": "hannover-96"
+    },
+    {
+      "number": 17,
+      "player": "aqx7mr",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cmkwfs",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mdkv4m",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ns2fmf",
+      "status": "squad",
+      "otherClub": "VfL Wolfsburg",
+      "otherTeam": "wolfsburg"
+    },
+    {
+      "number": 21,
+      "player": "8ryqe6",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rbzjkp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "fdjge8",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "mfhs5e",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wzgs6m",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "42ez8g",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "84qkp3",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "j9ctjy",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "t93hm9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "yq25xh",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "23hjdf",
+      "status": "squad",
+      "otherClub": "Borussia Dortmund",
+      "otherTeam": "borussia-dortmund"
+    },
+    {
+      "number": 32,
+      "player": "jw8g6h",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "4skapn",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "xkexhf",
+      "status": "squad",
+      "otherClub": "Club Brugge"
+    },
+    {
+      "number": null,
+      "player": "9y7x98",
+      "status": "left",
+      "otherClub": "Royal Antwerp"
+    },
+    {
+      "number": null,
+      "player": "zbrjcb",
+      "status": "left",
+      "otherClub": "Hannover 96",
+      "otherTeam": "hannover-96"
+    },
+    {
+      "number": null,
+      "player": "edcska",
+      "status": "left",
+      "otherClub": "FC Zürich"
+    },
+    {
+      "number": null,
+      "player": "hac2j7",
+      "status": "left",
+      "otherClub": "FC Luzern"
+    },
+    {
+      "number": null,
+      "player": "j8z9cp",
+      "status": "left",
+      "otherClub": "Viktoria Köln"
+    },
+    {
+      "number": null,
+      "player": "d8g7dx",
+      "status": "left",
+      "otherClub": "Holstein Kiel",
+      "otherTeam": "holstein-kiel"
+    },
+    {
+      "number": null,
+      "player": "fjxq3p",
+      "status": "left",
+      "otherClub": "MFK Karvina"
+    },
+    {
+      "number": null,
+      "player": "qbz76f",
+      "status": "left",
+      "otherClub": "CD Nacional"
+    },
+    {
+      "number": null,
+      "player": "jxt9r4",
+      "status": "left",
+      "otherClub": "Vitória de Guimarães"
+    }
+  ]
+}

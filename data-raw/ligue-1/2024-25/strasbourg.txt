@@ -1,0 +1,45 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2024-2025_du_Racing_Club_de_Strasbourg_Alsace
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Đorđe Petrović|GK|Serbia|wiki=Đorđe Petrović (footballer)
+2|Andrew Omobamidele|DF|République d'Irlande|wiki=Andrew Omobamidele
+3|Thomas Delaine|DF|France|wiki=Thomas Delaine
+4|Saïdou Sow|DF|Guinea|wiki=Saïdou Sow
+5|Abakar Sylla|DF|Ivory Coast|wiki=Abakar Sylla
+6|Félix Lemaréchal|MF|France|wiki=Félix Lemaréchal
+7|Diego Moreira|FW|Portugal|wiki=Diego Moreira
+8|Andrey Santos|MF|Brazil|wiki=Andrey Santos
+9|Miloš Luković|FW|Serbia|wiki=Miloš Luković
+10|Emanuel Emegha|FW|Netherlands|wiki=Emmanuel Emegha
+11|Moïse Sahi Dion|FW|Ivory Coast|wiki=Moïse Sahi Dion
+14|Sékou Mara|FW|France|wiki=Sékou Mara
+15|Sebastian Nanasi|MF|Sweden|wiki=Sebastian Nanasi
+17|Pape Diong|MF|Senegal|wiki=Pape Diong
+18|Junior Mwanga|MF|France|wiki=Junior Mwanga
+19|Habib Diarra|MF|Senegal|wiki=Habib Diarra
+20|Óscar Perea|FW|Colombia|wiki=Óscar Perea
+22|Guéla Doué|DF|Ivory Coast|wiki=Guéla Doué
+23|Mamadou Sarr|DF|France|wiki=Mamadou Sarr
+25|Yoni Gomis|DF|France|wiki=Yoni Gomis
+26|Dilane Bakwa|FW|France|wiki=Dilane Bakwa
+27|Samuel Amo-Ameyaw|FW|England|wiki=Sam Amo-Ameyaw
+28|Marvin Senaya|DF|France|wiki=Marvin Senaya
+29|Ismaël Doukouré|DF|France|wiki=Ismaël Doukouré
+30|Karl-Johan Johnsson|GK|Sweden|wiki=Karl-Johan Johnsson
+32|Valentín Barco|DF|Argentina|wiki=Valentín Barco
+35|Tidiane Diallo|MF|France
+36|Alaa Bellaarouch|GK|Morocco|wiki=Alaa Bellaarouch
+40|Jérémy Sebas|FW|Unknown|wiki=Jérémy Sebas
+42|Abdoul Ouattara|MF|Ivory Coast|wiki=Abdoul Ouattara
+47|Rayane Messi|FW|France|wiki=Rayane Messi
+77|Eduard Sobol|DF|Ukraine|wiki=Eduard Sobol
+-|Aboubacar Ali Abdallah|FW|France
+-|Dany Jean|FW|Haiti|wiki=Dany Jean
+-|Jessy Deminguet|MF|France|wiki=Jessy Deminguet
+-|Patrick Ouotro|FW|Ivory Coast|wiki=Patrick Ouotro
+-|Rabby Nzingoula|MF|France|wiki=Rabby Nzingoula
+-|Robin Risser|GK|France|wiki=Robin Risser
+-|Ryan Tutu|GK|France
+-|Steven Baseya|DF|France

@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_1._FC_Heidenheim_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Marnon Busch|DF|Germany|wiki=Marnon Busch
+3|Jan Schöppner|MF|Germany|wiki=Jan Schöppner
+4|Tim Siersleben|DF|Germany|wiki=Tim Siersleben
+5|Benedikt Gimber|DF|Germany|wiki=Benedikt Gimber
+6|Patrick Mainka|DF|Germany|wiki=Patrick Mainka
+8|Eren Dinkçi|MF|Turkey|wiki=Eren Dinkçi|club=SC Freiburg
+9|Stefan Schimmer|FW|Germany|wiki=Stefan Schimmer
+10|Christian Conteh|MF|Germany|wiki=Christian Conteh
+11|Budu Zivzivadze|FW|Georgia|wiki=Budu Zivzivadze
+16|Julian Niehues|MF|Germany|wiki=Julian Niehues
+17|Mathias Honsak|MF|Austria|wiki=Mathias Honsak
+18|Marvin Pieringer|FW|Germany|wiki=Marvin Pieringer
+19|Jonas Föhrenbach|DF|Germany|wiki=Jonas Föhrenbach
+20|Luca Kerber|MF|Germany|wiki=Luca Kerber
+21|Adrian Beck|MF|Germany|wiki=Adrian Beck
+22|Arijon Ibrahimović|MF|Germany|wiki=Arijon Ibrahimović|club=Bayern Munich
+23|Omar Traoré|DF|Germany|wiki=Omar Haktab Traoré
+25|Leonidas Stergiou|DF|Switzerland|wiki=Leonidas Stergiou|club=VfB Stuttgart
+26|Hennes Behrens|DF|Germany|wiki=Hennes Behrens|club=TSG Hoffenheim
+28|Adam Kölle|DF|Germany|wiki=Adam Kölle
+29|Mikkel Kaufmann|FW|Denmark|wiki=Mikkel Kaufmann
+30|Niklas Dorsch|MF|Germany|wiki=Niklas Dorsch
+31|Sirlord Conteh|MF|Germany|wiki=Sirlord Conteh
+32|Leart Paqarada|DF|Kosovo|wiki=Leart Paqarada
+33|Nick Rothweiler|MF|Germany
+34|Paul Tschernuth|GK|Austria
+41|Diant Ramaj|GK|Germany|wiki=Diant Ramaj|club=Borussia Dortmund
+[loaned-out]
+-|Kevin Müller|GK|Germany|wiki=Kevin Müller (footballer)|club=Schalke 04
+-|Luka Janeš|MF|Germany|club=Sonnenhof Großaspach
+-|Maximilian Breunig|FW|Germany|wiki=Maximilian Breunig|club=1. FC Magdeburg
+-|Thomas Keller|DF|Germany|wiki=Thomas Keller (footballer)|club=Dynamo Dresden

@@ -1,0 +1,30 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Toulouse_FC_season
+# verified: false
+# captain: Jonathan Zebina
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marc Vidal|GK|France|wiki=Marc Vidal (footballer, born 1991)
+4|Jean-Daniel Akpa Akpro|DF|Ivory Coast|wiki=Jean-Daniel Akpa Akpro
+6|Adrien Rabiot|MF|France|wiki=Adrien Rabiot|club=Paris Saint-Germain
+7|Wissam Ben Yedder|FW|France|wiki=Wissam Ben Yedder
+8|Étienne Didot|MF|France|wiki=Étienne Didot
+9|Eden Ben Basat|FW|Israel|wiki=Eden Ben Basat
+10|Franck Tabanou|MF|France|wiki=Franck Tabanou
+11|Jonathan Zebina|DF|France|wiki=Jonathan Zebina
+12|Cheikh M'Bengue|DF|Senegal|wiki=Cheikh M'Bengue
+14|Pantxi Sirieix|MF|France|wiki=Pantxi Sirieix
+15|Mickaël Firmin|MF|France|wiki=Mickaël Firmin
+16|Olivier Blondel|GK|France|wiki=Olivier Blondel
+17|Adrien Regattin|MF|Morocco|wiki=Adrien Regattin
+18|Yannick Aguemon|FW|France|wiki=Yannick Aguemon
+19|Serge Aurier|DF|Ivory Coast|wiki=Serge Aurier
+22|Adil Hermach|MF|Morocco|wiki=Adil Hermach
+23|Aymen Abdennour|DF|Tunisia|wiki=Aymen Abdennour
+24|Pavle Ninkov|DF|Serbia|wiki=Pavle Ninkov
+25|Daniel Braaten|FW|Norway|wiki=Daniel Braaten
+27|Yannick Djaló|FW|Portugal|wiki=Yannick Djaló
+29|Étienne Capoue|MF|France|wiki=Étienne Capoue
+30|Ali Ahamada|GK|Comoros|wiki=Ali Ahamada
+[loaned-out]
+-|Amadou Soukouna|FW|France|wiki=Amadou Soukouna|club=Luzenac
+-|Umut Bulut|FW|Turkey|wiki=Umut Bulut|club=Galatasaray

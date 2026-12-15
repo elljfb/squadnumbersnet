@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Derby_County_F.C._season
+# verified: false
+# captain: Igor Štimac
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Russell Hoult|GK|England|wiki=Russell Hoult
+2|Gary Rowett|DF|England|wiki=Gary Rowett
+3|Chris Powell|DF|England|wiki=Chris Powell
+4|Darryl Powell|MF|England|wiki=Darryl Powell
+5|Dean Yates|DF|England|wiki=Dean Yates
+6|Igor Štimac|MF|Croatia|wiki=Igor Štimac
+7|Robin van der Laan|MF|Netherlands|wiki=Robin van der Laan
+8|Dean Sturridge|FW|England|wiki=Dean Sturridge
+9|Marco Gabbiadini|FW|England|wiki=Marco Gabbiadini
+10|Aljoša Asanović|MF|Croatia|wiki=Aljoša Asanović
+11|Ron Willems|FW|Netherlands|wiki=Ron Willems
+12|Ashley Ward|FW|England|wiki=Ashley Ward
+13|Martin Taylor|GK|England|wiki=Martin Taylor (footballer, born 1966)
+14|Paul Simpson|MF|England|wiki=Paul Simpson (footballer)
+15|Paul Trollope|MF|England|wiki=Paul Trollope
+16|Jacob Laursen|DF|Denmark|wiki=Jacob Laursen
+17|Matt Carbon|DF|England|wiki=Matt Carbon
+18|Lee Carsley|MF|Republic of Ireland|wiki=Lee Carsley
+19|Sean Flynn|MF|England|wiki=Sean Flynn (footballer)
+20|Darren Wassall|DF|England|wiki=Darren Wassall
+21|Mart Poom|GK|Estonia|wiki=Mart Poom
+22|Christian Dailly|DF|Scotland|wiki=Christian Dailly
+23|Mauricio Solís|DF|Costa Rica|wiki=Mauricio Solís
+24|Kevin Cooper|MF|England|wiki=Kevin Cooper (footballer)
+25|Rob Kozluk|DF|England|wiki=Rob Kozluk
+26|Paulo Wanchope|FW|Costa Rica|wiki=Paulo Wanchope
+27|Paul McGrath|DF|Republic of Ireland|wiki=Paul McGrath (footballer)
+28|Wayne Sutton|DF|England
+29|Nick Wright|MF|England|wiki=Nick Wright (footballer, born 1975)
+30|Andy Quy|GK|England|wiki=Andy Quy
+[left]
+21|Jason Kavanagh|DF|England|wiki=Jason Kavanagh|club=Wycombe Wanderers
+21|Marino Rahmberg|FW|Sweden|wiki=Marino Rahmberg|club=Degerfors IF
+23|Paul Parker|DF|England|wiki=Paul Parker (footballer)|club=Sheffield United

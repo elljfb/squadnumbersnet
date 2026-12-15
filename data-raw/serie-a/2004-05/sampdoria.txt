@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Unione_Calcio_Sampdoria_2004-2005
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Luigi Turci|GK|Italy|wiki=Luigi Turci
+2|Ivan Artipoli|DF|Italy
+4|Sergio Volpi|MF|Italy|wiki=Sergio Volpi
+5|Moris Carrozzieri|DF|Italy|wiki=Moris Carrozzieri
+8|Mark Edusei|MF|Ghana|wiki=Mark Edusei
+9|Simone Inzaghi|FW|Italy|wiki=Simone Inzaghi
+10|Francesco Flachi|FW|Italy|wiki=Francesco Flachi
+12|Daniele Padelli|GK|Italy|wiki=Daniele Padelli
+13|Vitalii Kutuzov|FW|Belarus|wiki=Vitali Kutuzov
+14|Marcello Castellini|DF|Italy|wiki=Marcello Castellini
+16|Danilo Soddimo|MF|Italy|wiki=Danilo Soddimo
+17|Angelo Palombo|MF|Italy|wiki=Angelo Palombo
+18|Sebastiano Zane|FW|Italy
+19|Giulio Falcone|DF|Italy|wiki=Giulio Falcone
+20|Fausto Rossini|FW|Italy|wiki=Fausto Rossini
+21|Francesco Antonioli|GK|Italy|wiki=Francesco Antonioli
+22|Max Tonetto|DF|Italy|wiki=Max Tonetto
+23|Aimo Diana|MF|Italy|wiki=Aimo Diana
+26|Marco Pisano|DF|Italy|wiki=Marco Pisano
+27|Cristiano Doni|MF|Italy|wiki=Cristiano Doni
+32|Simone Pavan|DF|Italy|wiki=Simone Pavan
+46|Emanuele Bianchi|GK|Italy
+72|Stefano Sacchetti|DF|Italy|wiki=Stefano Sacchetti
+75|Vincenzo Iacopino|MF|Italy|wiki=Vincenzo Iacopino
+77|Cristiano Zenoni|DF|Italy|wiki=Cristian Zenoni
+81|Andrea Gasbarroni|FW|Italy|wiki=Andrea Gasbarroni
+86|Mattia Roselli|FW|Italy
+[left]
+3|Stefano Bettarini|DF|Italy|wiki=Stefano Bettarini
+7|Biagio Pagano|FW|Italy|wiki=Biagio Pagano
+9|Fabio Bazzani|FW|Italy|wiki=Fabio Bazzani
+15|Marco Donadel|MF|Italy|wiki=Marco Donadel

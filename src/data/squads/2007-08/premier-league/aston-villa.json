@@ -1,0 +1,208 @@
+{
+  "season": "2007-08",
+  "competition": "premier-league",
+  "team": "aston-villa",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Aston_Villa_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 3,
+      "player": "d9qgve",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "va2b3w",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "crden8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "kt6njd",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gms82e",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "k67d9j",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "bdahb3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8vcwte",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2gqft3",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "g97c7s",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2wsm79",
+      "status": "squad",
+      "otherClub": "West Bromwich Albion",
+      "otherTeam": "west-bromwich-albion"
+    },
+    {
+      "number": 16,
+      "player": "5aahxv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "qsh66d",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "qwrva2",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7a42a8",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6wp2my",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "k7hwvh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "yjb34g",
+      "status": "squad",
+      "otherClub": "Liverpool",
+      "otherTeam": "liverpool"
+    },
+    {
+      "number": 23,
+      "player": "zqwqgg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "243ggm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9mc2wc",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "eq7pd3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3axemq",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "x9643s",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tsq4wp",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9st69v",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "esbk75",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "xa9bcb",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "mar6me",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "fnr9w5",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "5jpab6",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "s6q3be",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rjesnc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qrqxc8",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tg9xan",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "s3hvyf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "mfbgtx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "kmkgqv",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "xbfdp7",
+      "status": "squad"
+    }
+  ]
+}

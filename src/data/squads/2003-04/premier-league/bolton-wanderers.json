@@ -1,0 +1,189 @@
+{
+  "season": "2003-04",
+  "competition": "premier-league",
+  "team": "bolton-wanderers",
+  "source": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Bolton_Wanderers_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "4pvnp9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ctjj9w",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6r8kbw",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "j2bp66",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "t8zswn",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jabfp9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "x54t9b",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qxv74e",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "cbwp5c",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wcaydf",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "b3fn36",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "cfvrta",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wneeyd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ng2f7w",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "tegyzk",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "gbzpcv",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "yzw4g4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "4jfez6",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ppvp5r",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "q9tgq3",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "n2tnk3",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 26,
+      "player": "bjyprp",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "vn94k8",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "bkw88g",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "6rfccj",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "t3ag9w",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "2ry9j3",
+      "status": "left",
+      "otherClub": "Hull City",
+      "otherTeam": "hull-city"
+    },
+    {
+      "number": 19,
+      "player": "z7gj98",
+      "status": "left",
+      "otherClub": "West Bromwich Albion",
+      "otherTeam": "west-bromwich-albion"
+    },
+    {
+      "number": 19,
+      "player": "shs3m5",
+      "status": "left",
+      "otherClub": "Liverpool",
+      "otherTeam": "liverpool"
+    },
+    {
+      "number": 21,
+      "player": "vq8rsz",
+      "status": "left",
+      "otherClub": "Wigan Athletic",
+      "otherTeam": "wigan-athletic"
+    },
+    {
+      "number": 24,
+      "player": "yd7dgp",
+      "status": "left",
+      "otherClub": "Oldham Athletic",
+      "otherTeam": "oldham-athletic"
+    },
+    {
+      "number": 25,
+      "player": "9b2gwd",
+      "status": "left",
+      "otherClub": "Burnley",
+      "otherTeam": "burnley"
+    },
+    {
+      "number": 28,
+      "player": "d9ebfx",
+      "status": "left",
+      "otherClub": "Scunthorpe United"
+    }
+  ]
+}

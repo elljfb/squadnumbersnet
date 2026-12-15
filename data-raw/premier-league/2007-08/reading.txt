@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Reading_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Marcus Hahnemann|GK|United States|wiki=Marcus Hahnemann
+2|Graeme Murty|DF|Scotland|wiki=Graeme Murty
+3|Nicky Shorey|DF|England|wiki=Nicky Shorey
+4|Kalifa Cissé|MF|Mali|wiki=Kalifa Cissé
+5|Ibrahima Sonko|DF|Senegal|wiki=Ibrahima Sonko
+6|Brynjar Gunnarsson|MF|Iceland|wiki=Brynjar Gunnarsson
+7|Glen Little|MF|England|wiki=Glen Little
+8|Leroy Lita|FW|England|wiki=Leroy Lita
+9|Kevin Doyle|FW|Republic of Ireland|wiki=Kevin Doyle (footballer)
+10|Stephen Hunt|MF|Republic of Ireland|wiki=Stephen Hunt (footballer, born 1981)
+11|John Oster|MF|Wales|wiki=John Oster
+12|Dave Kitson|FW|England|wiki=Dave Kitson
+14|John Halls|DF|England|wiki=John Halls
+15|James Harper|MF|England|wiki=James Harper (footballer)
+16|Ívar Ingimarsson|DF|Iceland|wiki=Ívar Ingimarsson
+17|Bobby Convey|MF|United States|wiki=Bobby Convey
+18|Sam Sodje|DF|Nigeria|wiki=Sam Sodje
+19|Liam Rosenior|DF|England|wiki=Liam Rosenior
+19|Seol Ki-hyeon|MF|South Korea|wiki=Seol Ki-hyeon
+20|Emerse Faé|MF|Ivory Coast|wiki=Emerse Faé
+22|André Bikey|DF|Cameroon|wiki=André Bikey
+23|Ulises de la Cruz|DF|Ecuador|wiki=Ulises de la Cruz
+24|Shane Long|FW|Republic of Ireland|wiki=Shane Long
+28|Marek Matějovský|MF|Czech Republic|wiki=Marek Matějovský
+29|Michael Duberry|DF|England|wiki=Michael Duberry
+30|Jimmy Kébé|MF|Mali|wiki=Jimmy Kébé
+31|Simon Cox|FW|England|wiki=Simon Cox (footballer, born 1987)
+32|Adam Federici|GK|Australia|wiki=Adam Federici
+33|Scott Golbourne|DF|England|wiki=Scott Golbourne
+34|James Henry|MF|England|wiki=James Henry (footballer, born 1989)
+35|Alex Pearce|DF|Scotland|wiki=Alex Pearce (footballer, born 1988)
+[loaned-out]
+21|Graham Stack|GK|Republic of Ireland|wiki=Graham Stack (footballer)|club=Wolverhampton Wanderers
+25|Alan Bennett|DF|Republic of Ireland|wiki=Alan Bennett (footballer, born 1981)|club=Brentford
+26|Curtis Osano|DF|Kenya|wiki=Curtis Osano|club=Rushden & Diamonds
+27|Aaron Brown|DF|England|wiki=Aaron Brown (footballer, born 1983)|club=Walsall
+37|Hal Robson-Kanu|MF|Wales|wiki=Hal Robson-Kanu|club=Southend United
+39|Simon Church|FW|Wales|wiki=Simon Church|club=Yeovil Town
+40|Jem Karacan|MF|Turkey|wiki=Jem Karacan|club=Millwall
+41|Ben Hamer|GK|England|wiki=Ben Hamer|club=Brentford
+44|Scott Davies|MF|Republic of Ireland|wiki=Scott Davies (footballer, born 1988)|club=Aldershot Town
+[left]
+31|Simon Cox|FW|England|wiki=Simon Cox (footballer born 1987)|club=Swindon Town
+47|Péter Máté|DF|Hungary|wiki=Péter Máté (footballer, born 1984)|club=Debrecen

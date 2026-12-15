@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Southampton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Alex McCarthy|GK|England|wiki=Alex McCarthy
+2|Kyle Walker-Peters|DF|England|wiki=Kyle Walker-Peters
+3|Ryan Manning|DF|Republic of Ireland|wiki=Ryan Manning
+4|Flynn Downes|MF|England|wiki=Flynn Downes
+5|Jack Stephens|DF|England|wiki=Jack Stephens (footballer)
+6|Taylor Harwood-Bellis|DF|England|wiki=Taylor Harwood-Bellis
+7|Joe Aribo|MF|Nigeria|wiki=Joe Aribo
+8|Will Smallbone|MF|Republic of Ireland|wiki=Will Smallbone
+10|Adam Lallana|MF|England|wiki=Adam Lallana
+11|Ross Stewart|FW|Scotland|wiki=Ross Stewart (footballer, born 1996)
+13|Joe Lumley|GK|England|wiki=Joe Lumley
+14|James Bree|DF|England|wiki=James Bree (footballer)
+15|Nathan Wood|DF|England|wiki=Nathan Wood (footballer, born 2002)
+16|Yukinari Sugawara|DF|Japan|wiki=Yukinari Sugawara
+18|Mateus Fernandes|MF|Portugal|wiki=Mateus Fernandes (footballer)
+19|Cameron Archer|FW|England|wiki=Cameron Archer
+20|Kamaldeen Sulemana|MF|Ghana|wiki=Kamaldeen Sulemana
+21|Charlie Taylor|DF|England|wiki=Charlie Taylor (footballer, born 1993)
+24|Ryan Fraser|MF|Scotland|wiki=Ryan Fraser
+26|Lesley Ugochukwu|MF|France|wiki=Lesley Ugochukwu
+28|Juan Larios|DF|Spain|wiki=Juan Larios
+29|Albert Grønbæk|MF|Denmark|wiki=Albert Grønbæk
+30|Aaron Ramsdale|GK|England|wiki=Aaron Ramsdale
+32|Paul Onuachu|FW|Nigeria|wiki=Paul Onuachu
+33|Tyler Dibling|MF|England|wiki=Tyler Dibling
+34|Welington|DF|Brazil|wiki=Welington (footballer)
+35|Jan Bednarek|DF|Poland|wiki=Jan Bednarek
+37|Armel Bella-Kotchap|DF|Germany|wiki=Armel Bella-Kotchap
+39|Joachim Kayi Sanda|DF|France|wiki=Joachim Kayi Sanda

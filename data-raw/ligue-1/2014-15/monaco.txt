@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_AS_Monaco_FC_season
+# verified: false
+# captain: Jérémy Toulalan
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Danijel Subašić|GK|Croatia|wiki=Danijel Subašić
+2|Fabinho|DF|Brazil|wiki=Fabinho (footballer, born 1993)|club=Rio Ave
+3|Layvin Kurzawa|DF|France|wiki=Layvin Kurzawa
+5|Aymen Abdennour|DF|Tunisia|wiki=Aymen Abdennour
+6|Ricardo Carvalho|DF|Portugal|wiki=Ricardo Carvalho
+7|Nabil Dirar|MF|Morocco|wiki=Nabil Dirar
+8|João Moutinho|MF|Portugal|wiki=João Moutinho
+9|Dimitar Berbatov|FW|Bulgaria|wiki=Dimitar Berbatov
+9|Radamel Falcao|FW|Colombia|wiki=Radamel Falcao
+11|Lucas Ocampos|MF|Argentina|wiki=Lucas Ocampos
+12|Matheus Carvalho|FW|Brazil|wiki=Matheus Carvalho|club=Fluminense
+13|Wallace|DF|Brazil|wiki=Wallace (footballer, born October 1994)|club=Braga
+14|Tiémoué Bakayoko|MF|France|wiki=Tiémoué Bakayoko
+15|Bernardo Silva|MF|Portugal|wiki=Bernardo Silva
+16|Maarten Stekelenburg|GK|Netherlands|wiki=Maarten Stekelenburg|club=Fulham
+17|Yannick Carrasco|MF|Belgium|wiki=Yannick Carrasco
+18|Valère Germain|FW|France|wiki=Valère Germain
+19|Lacina Traoré|FW|Ivory Coast|wiki=Lacina Traoré
+20|Borja López|DF|Spain|wiki=Borja López
+21|Elderson Echiéjilé|DF|Nigeria|wiki=Elderson Echiéjilé
+22|Geoffrey Kondogbia|MF|France|wiki=Geoffrey Kondogbia
+23|Anthony Martial|FW|France|wiki=Anthony Martial
+24|Andrea Raggi|DF|Italy|wiki=Andrea Raggi
+25|Alain Traoré|FW|Burkina Faso|wiki=Alain Traoré|club=Lorient
+28|Jérémy Toulalan|MF|France|wiki=Jérémy Toulalan
+29|Dylan Bahamboula|MF|France|wiki=Dylan Bahamboula
+33|Aboubakar Kamara|FW|France|wiki=Aboubakar Kamara
+34|Abdou Diallo|DF|Senegal|wiki=Abdou Diallo
+37|Abdou Aziz Thiam|MF|France|wiki=Abdou Aziz Thiam
+38|Almamy Touré|DF|Mali|wiki=Almamy Touré
+40|Marc-Aurèle Caillard|GK|France|wiki=Marc-Aurèle Caillard
+[loaned-out]
+-|Delvin N'Dinga|MF|Congo|wiki=Delvin N'Dinga|club=Olympiacos
+-|Edgar Salli|FW|Cameroon|wiki=Edgar Salli|club=Académica de Coimbra
+-|Fawzi Ouaamar|MF|Morocco|wiki=Fawzi Ouaamar|club=Arles-Avignon
+-|Gaetano Monachello|FW|Italy|wiki=Gaetano Monachello|club=Virtus Lanciano
+-|Jessy Pi|MF|France|wiki=Jessy Pi|club=Troyes
+-|Marcel Tisserand|DF|DR Congo|wiki=Marcel Tisserand|club=Toulouse
+-|Mounir Obbadi|MF|Morocco|wiki=Mounir Obbadi|club=Hellas Verona
+-|Nicolas Isimat-Mirin|DF|France|wiki=Nicolas Isimat-Mirin|club=PSV
+-|Paul Nardi|GK|France|wiki=Paul Nardi|club=Nancy
+-|Quentin Ngakoutou|FW|France|wiki=Quentin Ngakoutou|club=Arles-Avignon
+-|Tafsir Chérif|FW|Guinea|wiki=Tafsir Chérif|club=Auxerre
+-|Yarouba Cissako|DF|France|wiki=Yarouba Cissako|club=Zulte Waregem

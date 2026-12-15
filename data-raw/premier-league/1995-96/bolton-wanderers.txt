@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Bolton_Wanderers_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Keith Branagan|GK|England|wiki=Keith Branagan
+2|Scott Green|DF|England|wiki=Scott Green (footballer)
+3|Jimmy Phillips|DF|England|wiki=Jimmy Phillips (footballer born 1966)
+4|Saša Ćurčić|MF|FR Yugoslavia|wiki=Saša Ćurčić
+5|Guðni Bergsson|DF|Iceland|wiki=Guðni Bergsson
+6|Alan Stubbs|DF|England|wiki=Alan Stubbs
+7|David Lee|MF|England|wiki=David Lee (footballer born 1967)
+9|Mixu Paatelainen|FW|Finland|wiki=Mixu Paatelainen
+10|John McGinlay|FW|Scotland|wiki=John McGinlay
+11|Alan Thompson|MF|England|wiki=Alan Thompson (footballer born 1973)
+12|Scott Sellars|MF|England|wiki=Scott Sellars
+13|Aidan Davison|GK|Northern Ireland|wiki=Aidan Davison
+14|Fabian de Freitas|FW|Netherlands|wiki=Fabian de Freitas
+15|Bryan Small|DF|England|wiki=Bryan Small
+16|Gavin Ward|GK|England|wiki=Gavin Ward (footballer)
+17|Simon Coleman|DF|England|wiki=Simon Coleman
+18|Nicky Spooner|DF|England|wiki=Nicky Spooner
+19|Stuart Whittaker|MF|England|wiki=Stuart Whittaker
+20|Nathan Blake|FW|Wales|wiki=Nathan Blake
+21|Chris Fairclough|DF|England|wiki=Chris Fairclough
+22|Gerry Taggart|DF|Northern Ireland|wiki=Gerry Taggart
+23|Andy Todd|DF|England|wiki=Andy Todd (footballer born 1974)
+24|Steve McAnespie|DF|Scotland|wiki=Steve McAnespie
+25|Scott Taylor|FW|England|wiki=Scott Taylor (footballer born 1976)
+26|Wayne Burnett|MF|England|wiki=Wayne Burnett
+29|Greg Strong|DF|England|wiki=Greg Strong
+30|Mark Powell|DF|England
+31|Mark Westhead|GK|England|wiki=Mark Westhead
+32|Neil Marsh|DF|England
+33|Chris Gregory|DF|England
+34|Matt Bowman|MF|England
+[left]
+4|Jason McAteer|MF|Republic of Ireland|wiki=Jason McAteer|club=Liverpool
+8|Richard Sneekes|MF|Netherlands|wiki=Richard Sneekes|club=West Bromwich Albion
+12|Neil McDonald|MF|England|wiki=Neil McDonald (footballer)|club=Preston North End
+15|Mark Patterson|MF|England|wiki=Mark Patterson (footballer born 1965)|club=Sheffield United
+20|Owen Coyle|FW|Republic of Ireland|wiki=Owen Coyle|club=Dundee United

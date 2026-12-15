@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/FC_Bayern_Munich
+# verified: false
+# captain: Manuel Neuer
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Manuel Neuer|GK|Germany|wiki=Manuel Neuer
+2|Dayot Upamecano|DF|France|wiki=Dayot Upamecano
+3|Kim Min-jae|DF|South Korea|wiki=Kim Min-jae (footballer)
+4|Jonathan Tah|DF|Germany|wiki=Jonathan Tah
+6|Joshua Kimmich|MF|Germany|wiki=Joshua Kimmich
+7|Serge Gnabry|FW|Germany|wiki=Serge Gnabry
+8|Tom Bischof|MF|Germany|wiki=Tom Bischof
+9|Harry Kane|FW|England|wiki=Harry Kane
+10|Jamal Musiala|MF|Germany|wiki=Jamal Musiala
+11|Nathaniel Brown|DF|Germany|wiki=Nathaniel Brown (footballer)
+14|Luis Díaz|FW|Colombia|wiki=Luis Díaz (footballer, born 1997)
+17|Michael Olise|FW|France|wiki=Michael Olise
+19|Alphonso Davies|DF|Canada|wiki=Alphonso Davies
+21|Hiroki Itō|DF|Japan|wiki=Hiroki Itō (footballer, born 1999)
+23|Sacha Boey|DF|France|wiki=Sacha Boey
+26|Sven Ulreich|GK|Germany|wiki=Sven Ulreich
+27|Konrad Laimer|MF|Austria|wiki=Konrad Laimer
+34|Ismael Saibari|MF|Morocco|wiki=Ismael Saibari
+39|Bara Sapoko Ndiaye|MF|Senegal|wiki=Bara Sapoko Ndiaye
+40|Jonas Urbig|GK|Germany|wiki=Jonas Urbig
+42|Lennart Karl|MF|Germany|wiki=Lennart Karl
+44|Josip Stanišić|DF|Croatia|wiki=Josip Stanišić
+45|Aleksandar Pavlović|MF|Germany|wiki=Aleksandar Pavlović (footballer)
+47|David Santos Daiber|MF|Portugal|wiki=David Santos Daiber
+[loaned-out]
+-|Arijon Ibrahimović|MF|Germany|wiki=Arijon Ibrahimović|club=FC Augsburg
+-|Bryan Zaragoza|FW|Spain|wiki=Bryan Zaragoza|club=Espanyol
+-|Deniz Ofli|DF|Turkey|wiki=Deniz Ofli|club=Karlsruher SC
+-|Felipe Chávez|MF|Peru|wiki=Felipe Chávez|club=1. FC Magdeburg
+-|Javier Fernández|MF|Spain|wiki=Javier Fernández (footballer, born 2006)|club=1. FC Nürnberg

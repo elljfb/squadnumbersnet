@@ -1,0 +1,60 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Sunderland_A.F.C._season
+# verified: false
+# captain: Dean Whitehead
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Craig Gordon|GK|Scotland|wiki=Craig Gordon
+2|Phil Bardsley|DF|England|wiki=Phil Bardsley
+3|George McCartney|DF|Northern Ireland|wiki=George McCartney (footballer)
+4|Teemu Tainio|MF|Finland|wiki=Teemu Tainio
+5|Nyron Nosworthy|DF|Jamaica|wiki=Nyron Nosworthy
+6|Dean Whitehead|MF|England|wiki=Dean Whitehead
+7|Carlos Edwards|MF|Trinidad and Tobago|wiki=Carlos Edwards
+8|Steed Malbranque|MF|France|wiki=Steed Malbranque
+9|Djibril Cissé|FW|France|wiki=Djibril Cissé|club=Marseille
+10|Kieran Richardson|MF|England|wiki=Kieran Richardson
+11|El Hadji Diouf|FW|Senegal|wiki=El Hadji Diouf
+12|Liam Miller|MF|Republic of Ireland|wiki=Liam Miller
+12|Tal Ben Haim|DF|Israel|wiki=Tal Ben Haim|club=Manchester City
+13|Darren Ward|GK|Wales|wiki=Darren Ward (footballer, born 1974)
+14|Daryl Murphy|FW|Republic of Ireland|wiki=Daryl Murphy
+15|Danny Collins|DF|Wales|wiki=Danny Collins (footballer)
+16|Michael Chopra|FW|England|wiki=Michael Chopra
+17|Kenwyne Jones|FW|Trinidad and Tobago|wiki=Kenwyne Jones
+18|Grant Leadbitter|MF|England|wiki=Grant Leadbitter
+19|Dwight Yorke|MF|Trinidad and Tobago|wiki=Dwight Yorke
+20|Andy Reid|MF|Republic of Ireland|wiki=Andy Reid (Irish footballer)
+21|Calum Davenport|DF|England|wiki=Calum Davenport|club=West Ham United
+21|Pascal Chimbonda|DF|France|wiki=Pascal Chimbonda
+22|Danny Higginbotham|DF|England|wiki=Danny Higginbotham
+23|David Healy|FW|Northern Ireland|wiki=David Healy (footballer)
+24|Trevor Carson|GK|Northern Ireland|wiki=Trevor Carson
+25|Jean-Yves Mvoto|DF|France|wiki=Jean-Yves Mvoto
+26|Anton Ferdinand|DF|England|wiki=Anton Ferdinand
+29|Peter Hartley|DF|England|wiki=Peter Hartley (footballer)
+30|Paul McShane|DF|Republic of Ireland|wiki=Paul McShane (footballer)
+31|David Connolly|FW|Republic of Ireland|wiki=David Connolly
+32|Márton Fülöp|GK|Hungary|wiki=Márton Fülöp
+34|Jack Colback|MF|England|wiki=Jack Colback
+35|Michael Kay|DF|England|wiki=Michael Kay (footballer)
+36|Nathan Luscombe|MF|England|wiki=Nathan Luscombe
+37|Robbie Weir|MF|Northern Ireland|wiki=Robbie Weir
+38|Jamie Chandler|MF|England|wiki=Jamie Chandler
+39|Martyn Waghorn|FW|England|wiki=Martyn Waghorn
+40|David Dowson|FW|England|wiki=David Dowson
+41|David Meyler|MF|Republic of Ireland|wiki=David Meyler
+42|Jordan Henderson|MF|England|wiki=Jordan Henderson
+43|Conor Hourihane|MF|Republic of Ireland|wiki=Conor Hourihane
+44|Anthony Stokes|FW|Republic of Ireland|wiki=Anthony Stokes
+45|Jordan Cook|MF|England|wiki=Jordan Cook
+46|Nick Colgan|GK|Republic of Ireland|wiki=Nick Colgan
+[left]
+26|Dickson Etuhu|MF|Nigeria|wiki=Dickson Etuhu|club=Fulham
+27|Russell Anderson|DF|Scotland|wiki=Russell Anderson|club=Burnley
+28|Graham Kavanagh|MF|Republic of Ireland|wiki=Graham Kavanagh|club=Carlisle United
+33|Michael Liddle|DF|Republic of Ireland|wiki=Michael Liddle|club=Carlisle United
+45|Rade Prica|FW|Sweden|wiki=Rade Prica|club=Rosenborg
+-|Arnau Riera|MF|Spain|wiki=Arnau Riera|club=Falkirk
+-|Greg Halford|DF|England|wiki=Greg Halford|club=Sheffield United
+-|Ross Wallace|MF|Scotland|wiki=Ross Wallace|club=Preston North End
+-|Roy O'Donovan|FW|Republic of Ireland|wiki=Roy O'Donovan|club=Blackpool

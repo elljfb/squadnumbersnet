@@ -1,0 +1,193 @@
+{
+  "season": "1999-00",
+  "competition": "premier-league",
+  "team": "watford",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Watford_F.C._season",
+  "verified": false,
+  "captain": "68g3ed",
+  "entries": [
+    {
+      "number": 1,
+      "player": "zzmyr2",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "saca57",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "y3rdtf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "68g3ed",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3dwxs8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "red57z",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "mr3t8s",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "9xxbkd",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xryppf",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ffm8qb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "sddmga",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "52ptrc",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "jftkp9",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "t6naz6",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "eymaxn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "sdpz7c",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "mzxq45",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bfwsrk",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "tc6rst",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "t7nt4p",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pvqjkb",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "k7n7r2",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jgfza9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "tyjqf6",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "jacgkn",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "mzn4x5",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "va88zh",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "7gzjdf",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "ja3wbg",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "2mfgvy",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "stnr67",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "n3xkj4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bddqyc",
+      "status": "left"
+    },
+    {
+      "number": 21,
+      "player": "jqtmey",
+      "status": "left",
+      "otherClub": "Bristol City"
+    },
+    {
+      "number": 28,
+      "player": "qyz54n",
+      "status": "left",
+      "otherClub": "Greenock Morton"
+    },
+    {
+      "number": 42,
+      "player": "wmtk4y",
+      "status": "left",
+      "otherClub": "Carlton SC"
+    }
+  ]
+}

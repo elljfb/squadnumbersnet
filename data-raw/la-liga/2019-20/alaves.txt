@@ -1,0 +1,53 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Deportivo_Alav%C3%A9s_season
+# verified: false
+# captain: Fernando Pacheco
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Fernando Pacheco|GK|Spain|wiki=Fernando Pacheco Flores
+3|Rubén Duarte|DF|Spain|wiki=Rubén Duarte
+4|Rodrigo Ely|DF|Brazil|wiki=Rodrigo Ely
+5|Víctor Laguardia|DF|Spain|wiki=Víctor Laguardia
+6|Guillermo Maripán|DF|Chile|wiki=Guillermo Maripán
+6|Lisandro Magallán|DF|Argentina|wiki=Lisandro Magallán|club=Ajax
+7|Lucas Pérez|FW|Spain|wiki=Lucas Pérez
+8|Tomás Pina|MF|Spain|wiki=Tomás Pina
+8|Tomás Pina|MF|Spain|wiki=Tomás Pina Isla
+9|Joselu|FW|Spain|wiki=Joselu
+10|John Guidetti|FW|Sweden|wiki=John Guidetti
+10|Víctor Camarasa|MF|Spain|wiki=Víctor Camarasa|club=Betis
+11|Luis Rioja|FW|Spain|wiki=Luis Rioja
+12|Rafa Navarro|DF|Spain|wiki=Rafa Navarro (footballer, born 1994)
+13|Antonio Sivera|GK|Spain|wiki=Antonio Sivera
+13|Roberto|GK|Spain|wiki=Roberto Jiménez (footballer, born 1986)|club=West Ham United
+14|Burgui|MF|Spain|wiki=Burgui
+15|Javier Muñoz|MF|Spain|wiki=Javier Muñoz (Spanish footballer)
+15|Ljubomir Fejsa|MF|Serbia|wiki=Ljubomir Fejsa|club=Benfica
+16|Daniel Torres|MF|Colombia|wiki=Daniel Alejandro Torres
+16|Édgar Méndez|MF|Spain|wiki=Édgar Méndez
+17|Adrián Marín|DF|Spain|wiki=Adrián Marín Gómez
+18|Aleix Vidal|MF|Spain|wiki=Aleix Vidal|club=Sevilla
+19|Manu García|MF|Spain|wiki=Manu García (footballer, born 1986)
+20|Pere Pons|MF|Spain|wiki=Pere Pons
+21|Martín Aguirregabiria|DF|Spain|wiki=Martín Aguirregabiria
+22|Mubarak Wakaso|MF|Ghana|wiki=Mubarak Wakaso
+23|Ximo Navarro|DF|Spain|wiki=Ximo Navarro (footballer, born 1990)
+24|Oliver Burke|FW|Scotland|wiki=Oliver Burke|club=West Brom
+27|Tachi|DF|Spain|wiki=Tachi (footballer)
+28|Javi López|DF|Spain|wiki=Javier López Carballo
+29|Borja Sainz|MF|Spain|wiki=Borja Sainz
+31|Aritz Castro|GK|Spain|wiki=Aritz Castro
+32|Paulino|FW|Spain|wiki=Paulino de la Fuente Gómez
+35|Ismael Gutiérrez|MF|Spain|wiki=Ismael Gutiérrez Montilla|club=Betis
+36|Abdallahi Mahmoud|DF|Mauritania|wiki=Abdallahi Mahmoud
+38|José Rodríguez|MF|Panama|wiki=José Luis Rodríguez (footballer, born 1998)
+-|Jeando Fuchs|DF|Cameroon|wiki=Jeando Fuchs
+[loaned-out]
+-|Adrián Diéguez|DF|Spain|wiki=Adrián Diéguez|club=Alcorcón
+-|Anderson Emanuel|FW|Angola|wiki=Anderson Emanuel|club=Fuenlabrada
+-|Einar Galilea|DF|Spain|wiki=Einar Galilea|club=NK Istra
+-|Ermedin Demirović|FW|Bosnia and Herzegovina|wiki=Ermedin Demirović|club=St. Gallen
+-|Olivier Verdon|DF|Benin|wiki=Olivier Verdon|club=Eupen
+-|Patrick Twumasi|FW|Ghana|wiki=Patrick Twumasi|club=Gazişehir
+-|Rafa Páez|DF|Spain|wiki=Rafael Páez|club=NK Istra
+-|Ramón Miérez|FW|Argentina|wiki=Ramón Miérez|club=Tenerife
+-|Saúl García|DF|Spain|wiki=Saúl García Cabrero|club=Rayo Vallecano

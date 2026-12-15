@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Hull_City_A.F.C._season
+# verified: false
+# captain: Michael Dawson
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Allan McGregor|GK|Scotland|wiki=Allan McGregor
+2|Moses Odubajo|DF|England|wiki=Moses Odubajo
+3|Andrew Robertson|DF|Scotland|wiki=Andrew Robertson (footballer)
+4|Alex Bruce|DF|Northern Ireland|wiki=Alex Bruce (footballer, born 1984)
+5|Harry Maguire|DF|England|wiki=Harry Maguire
+6|Curtis Davies|DF|England|wiki=Curtis Davies
+7|David Meyler|MF|Republic of Ireland|wiki=David Meyler
+8|Tom Huddlestone|MF|England|wiki=Tom Huddlestone
+9|Abel Hernández|FW|Uruguay|wiki=Abel Hernández
+10|Alfred N'Diaye|MF|Senegal|wiki=Alfred N'Diaye|club=Villarreal
+10|Robert Snodgrass|MF|Scotland|wiki=Robert Snodgrass
+11|Sam Clucas|MF|England|wiki=Sam Clucas
+12|Dušan Kuciak|GK|Slovakia|wiki=Dušan Kuciak
+13|Andrea Ranocchia|DF|Italy|wiki=Andrea Ranocchia|club=Internazionale
+14|Jake Livermore|MF|England|wiki=Jake Livermore
+14|Omar Elabdellaoui|DF|Norway|wiki=Omar Elabdellaoui|club=Olympiacos
+15|Shaun Maloney|MF|Scotland|wiki=Shaun Maloney
+16|Eldin Jakupović|GK|Switzerland|wiki=Eldin Jakupović
+17|James Weir|MF|England|wiki=James Weir (footballer)
+17|Kamil Grosicki|FW|Poland|wiki=Kamil Grosicki
+18|Dieumerci Mbokani|FW|DR Congo|wiki=Dieumerci Mbokani|club=Dynamo Kyiv
+19|Will Keane|FW|England|wiki=Will Keane
+20|Adama Diomande|FW|Norway|wiki=Adama Diomande
+21|Michael Dawson|DF|England|wiki=Michael Dawson (footballer)
+22|Markus Henriksen|FW|Norway|wiki=Markus Henriksen
+23|David Marshall|GK|Scotland|wiki=David Marshall (Scottish footballer)
+24|Oumar Niasse|FW|Senegal|wiki=Oumar Niasse|club=Everton
+25|Ryan Mason|MF|England|wiki=Ryan Mason
+27|Ahmed Elmohamady|DF|Egypt|wiki=Ahmed Elmohamady
+28|Josh Tymon|DF|England|wiki=Josh Tymon
+29|Jarrod Bowen|FW|England|wiki=Jarrod Bowen
+30|Daniel Batty|MF|England|wiki=Daniel Batty
+31|Brian Lenihan|DF|Republic of Ireland|wiki=Brian Lenihan (footballer)
+32|Greg Luer|FW|England|wiki=Greg Luer
+34|Ellis Barkworth|MF|England|wiki=Ellis Barkworth
+35|Will Mannion|GK|England|wiki=Will Mannion
+36|Greg Olley|MF|England|wiki=Greg Olley
+39|Ben Hinchliffe|FW|England|wiki=Ben Hinchliffe (footballer)
+40|Evandro|MF|Brazil|wiki=Evandro Goebel
+50|Lazar Marković|MF|Serbia|wiki=Lazar Marković|club=Liverpool
+[loaned-out]
+33|Johan Ter Horst|FW|England|club=York City
+37|Josh Clackstone|DF|England|wiki=Josh Clackstone|club=Notts County
+38|Harvey Rodgers|DF|England|wiki=Harvey Rodgers|club=Accrington Stanley

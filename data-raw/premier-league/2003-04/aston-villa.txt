@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Aston_Villa_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Thomas Sørensen|GK|Denmark|wiki=Thomas Sørensen
+2|Mark Delaney|DF|Wales|wiki=Mark Delaney (footballer)
+3|Jlloyd Samuel|DF|Trinidad and Tobago|wiki=Jlloyd Samuel
+4|Olof Mellberg|DF|Sweden|wiki=Olof Mellberg
+5|Alpay Özalan|DF|Turkey|wiki=Alpay Özalan
+6|Gareth Barry|MF|England|wiki=Gareth Barry
+7|Lee Hendrie|MF|England|wiki=Lee Hendrie
+8|Gavin McCann|MF|England|wiki=Gavin McCann
+9|Dion Dublin|FW|England|wiki=Dion Dublin
+10|Darius Vassell|FW|England|wiki=Darius Vassell
+11|Nolberto Solano|MF|Peru|wiki=Nolberto Solano
+12|Thomas Hitzlsperger|MF|Germany|wiki=Thomas Hitzlsperger
+13|Stefan Postma|GK|Netherlands|wiki=Stefan Postma
+14|Marcus Allbäck|FW|Sweden|wiki=Marcus Allbäck
+15|Ulises de la Cruz|DF|Ecuador|wiki=Ulises de la Cruz
+16|Peter Crouch|FW|England|wiki=Peter Crouch
+17|Peter Whittingham|MF|England|wiki=Peter Whittingham
+18|Juan Pablo Ángel|FW|Colombia|wiki=Juan Pablo Ángel
+19|Boško Balaban|FW|Croatia|wiki=Boško Balaban
+20|Mustapha Hadji|MF|Morocco|wiki=Mustapha Hadji
+23|Stefan Moore|FW|England|wiki=Stefan Moore
+24|Liam Ridgewell|DF|England|wiki=Liam Ridgewell
+25|Peter Enckelman|GK|Finland|wiki=Peter Enckelman
+26|Mark Kinsella|MF|Republic of Ireland|wiki=Mark Kinsella
+27|Ronny Johnsen|DF|Norway|wiki=Ronny Johnsen
+28|Danny Jackman|DF|England|wiki=Danny Jackman
+31|Luke Moore|FW|England|wiki=Luke Moore
+-|Boaz Myhill|GK|Wales|wiki=Boaz Myhill
+-|Jon Bewers|DF|England|wiki=Jon Bewers
+-|Ryan Amoo|DF|England|wiki=Ryan Amoo

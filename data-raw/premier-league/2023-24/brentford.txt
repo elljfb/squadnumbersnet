@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Brentford_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Flekken|GK|Netherlands|wiki=Mark Flekken
+2|Aaron Hickey|DF|Scotland|wiki=Aaron Hickey
+3|Rico Henry|DF|Jamaica|wiki=Rico Henry
+4|Charlie Goode|DF|England|wiki=Charlie Goode
+5|Ethan Pinnock|DF|Jamaica|wiki=Ethan Pinnock
+6|Christian Nørgaard|MF|Denmark|wiki=Christian Nørgaard
+7|Neal Maupay|FW|France|wiki=Neal Maupay
+7|Sergi Canós|FW|Spain|wiki=Sergi Canós
+8|Mathias Jensen|MF|Denmark|wiki=Mathias Jensen
+9|Kevin Schade|FW|Germany|wiki=Kevin Schade
+10|Josh Dasilva|MF|England|wiki=Josh Dasilva
+11|Yoane Wissa|FW|DR Congo|wiki=Yoane Wissa
+12|Sergio Reguilón|DF|Spain|wiki=Sergio Reguilón
+13|Mathias Jørgensen|DF|Denmark|wiki=Mathias Jørgensen
+14|Saman Ghoddos|MF|Iran|wiki=Saman Ghoddos
+15|Frank Onyeka|MF|Nigeria|wiki=Frank Onyeka
+16|Ben Mee|DF|England|wiki=Ben Mee
+17|Ivan Toney|FW|England|wiki=Ivan Toney
+19|Bryan Mbeumo|FW|Cameroon|wiki=Bryan Mbeumo
+20|Kristoffer Ajer|DF|Norway|wiki=Kristoffer Ajer
+21|Thomas Strakosha|GK|Albania|wiki=Thomas Strakosha
+22|Nathan Collins|DF|Republic of Ireland|wiki=Nathan Collins
+23|Keane Lewis-Potter|FW|England|wiki=Keane Lewis-Potter
+24|Mikkel Damsgaard|MF|Denmark|wiki=Mikkel Damsgaard
+25|Myles Peart-Harris|MF|England|wiki=Myles Peart-Harris
+26|Shandon Baptiste|MF|Grenada|wiki=Shandon Baptiste
+27|Vitaly Janelt|MF|Germany|wiki=Vitaly Janelt
+29|Mads Bech Sørensen|DF|Denmark|wiki=Mads Bech Sørensen
+30|Mads Roerslev|DF|Denmark|wiki=Mads Roerslev
+31|Hákon Valdimarsson|GK|Iceland|wiki=Hákon Valdimarsson
+32|Ryan Trevitt|MF|England|wiki=Ryan Trevitt
+33|Yehor Yarmolyuk|MF|Ukraine|wiki=Yehor Yarmolyuk
+36|Kim Ji-soo|DF|South Korea|wiki=Kim Ji-soo (footballer)
+37|Michael Olakigbe|FW|England|wiki=Michael Olakigbe
+38|Ethan Brierley|MF|England|wiki=Ethan Brierley
+40|Ellery Balcombe|GK|England|wiki=Ellery Balcombe
+41|Vincent Angelini|GK|Scotland|wiki=Vincent Angelini
+42|Val Adedokun|DF|Republic of Ireland|wiki=Val Adedokun
+43|Benjamin Fredrick|DF|Nigeria|wiki=Benjamin Fredrick
+50|Benjamin Arthur|DF|England|wiki=Benjamin Arthur (footballer)
+52|Yunus Emre Konak|MF|Turkey|wiki=Yunus Emre Konak
+-|David Raya|GK|Spain|wiki=David Raya
+-|Fin Stevens|DF|Wales|wiki=Fin Stevens
+-|Matthew Cox|GK|England|wiki=Matthew Cox (footballer)
+-|Paris Maghoma|MF|England|wiki=Paris Maghoma

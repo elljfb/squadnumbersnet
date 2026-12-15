@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_West_Ham_United_F.C._season
+# verified: false
+# captain: Julian Dicks
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Luděk Mikloško|GK|Czech Republic|wiki=Luděk Mikloško
+2|Tim Breacker|DF|England|wiki=Tim Breacker
+3|Julian Dicks|DF|England|wiki=Julian Dicks
+4|Steve Potts|DF|England|wiki=Steve Potts (footballer)
+5|Richard Hall|DF|England|wiki=Richard Hall (footballer)
+6|Danny Williamson|MF|England|wiki=Danny Williamson (footballer)
+7|Ian Bishop|MF|England|wiki=Ian Bishop (footballer)
+8|Marc Rieper|DF|Denmark|wiki=Marc Rieper
+9|Paul Kitson|FW|England|wiki=Paul Kitson
+9|Tony Cottee|FW|England|wiki=Tony Cottee
+10|John Hartson|FW|Wales|wiki=John Hartson
+10|Paulo Futre|FW|Portugal|wiki=Paulo Futre
+11|Florin Răducioiu|FW|Romania|wiki=Florin Răducioiu
+11|Steve Lomas|MF|Northern Ireland|wiki=Steve Lomas
+12|Keith Rowland|DF|Northern Ireland|wiki=Keith Rowland
+13|Hugo Porfirio|MF|Portugal|wiki=Hugo Porfirio
+13|Hugo Porfírio|MF|Portugal|wiki=Hugo Porfírio|club=Sporting CP
+14|Iain Dowie|FW|Northern Ireland|wiki=Iain Dowie
+16|John Moncur|MF|England|wiki=John Moncur
+17|Stan Lazaridis|MF|Australia|wiki=Stan Lazaridis
+18|Ilie Dumitrescu|MF|Romania|wiki=Ilie Dumitrescu
+19|Mike Newell|FW|England|wiki=Mike Newell (footballer)
+19|Robbie Slater|MF|Australia|wiki=Robbie Slater
+20|Mark Bowen|DF|England|wiki=Mark Bowen (footballer)
+21|Les Sealey|GK|England|wiki=Les Sealey
+23|Steve Jones|FW|England|wiki=Steve Jones (footballer, born March 1970)
+24|Michael Hughes|MF|Northern Ireland|wiki=Michael Hughes (footballer)
+25|Lee Hodges|MF|England|wiki=Lee Hodges (footballer, born 1978)
+26|Frank Lampard|MF|England|wiki=Frank Lampard
+27|Rio Ferdinand|DF|England|wiki=Rio Ferdinand
+28|Slaven Bilić|DF|Croatia|wiki=Slaven Bilić
+29|Emmanuel Omoyinmi|FW|Nigeria|wiki=Emmanuel Omoyinmi
+30|Steve Mautone|GK|Australia|wiki=Steve Mautone
+31|Neil Finn|GK|England|wiki=Neil Finn (footballer)
+32|Scott Mean|MF|England|wiki=Scott Mean
+33|Lee Boylan|FW|Republic of Ireland|wiki=Lee Boylan
+[left]
+15|Kenny Brown|DF|England|wiki=Kenny Brown (footballer, born 1967)|club=Birmingham City
+21|Peter Shilton|GK|England|wiki=Peter Shilton|club=Leyton Orient
+22|Adrian Whitbread|DF|England|wiki=Adrian Whitbread|club=Portsmouth

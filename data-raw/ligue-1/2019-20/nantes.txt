@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_FC_Nantes_season
+# verified: false
+# captain: Abdoulaye Touré
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alban Lafont|GK|France|wiki=Alban Lafont|club=Fiorentina
+2|Fábio|DF|Brazil|wiki=Fábio (footballer, born 1990)
+3|Wesley Moustache|DF|France
+4|Nicolas Pallois|DF|France|wiki=Nicolas Pallois
+6|Roli Pereira de Sa|MF|France|wiki=Roli Pereira de Sa
+7|Kalifa Coulibaly|FW|Mali|wiki=Kalifa Coulibaly
+8|Marcus Coco|FW|France|wiki=Marcus Coco
+10|Cristian Benavente|MF|Peru|wiki=Cristian Benavente|club=Pyramids FC
+11|Mehdi Abeid|MF|Algeria|wiki=Mehdi Abeid
+12|Dennis Appiah|DF|France|wiki=Dennis Appiah
+13|Molla Wagué|DF|Mali|wiki=Molla Wagué
+14|Charles Traoré|DF|Mali|wiki=Charles Traoré
+15|Anthony Limbombe|FW|Belgium|wiki=Anthony Limbombe
+16|Alexandre Olliero|GK|France|wiki=Alexandre Olliero
+17|Ludovic Blas|MF|France|wiki=Ludovic Blas
+18|Samuel Moutoussamy|MF|DR Congo|wiki=Samuel Moutoussamy
+19|Abdoulaye Touré|MF|France|wiki=Abdoulaye Touré (footballer)
+20|Andrei Girotto|DF|Brazil|wiki=Andrei Girotto
+21|Rene Krhin|MF|Slovenia|wiki=Rene Krhin
+22|Bridge Ndilu|FW|France|wiki=Bridge Ndilu
+23|Thomas Basila|DF|France|wiki=Thomas Basila
+24|Élie Youan|FW|France|wiki=Élie Youan
+25|Josué Homawoo|DF|Togo|wiki=Josué Homawoo
+26|Imran Louza|MF|France|wiki=Imran Louza
+27|Moses Simon|MF|Nigeria|wiki=Moses Simon|club=Levante
+28|Renaud Emond|FW|Belgium|wiki=Renaud Emond
+29|Batista Mendy|DF|France
+30|Denis Petric|GK|Slovenia|wiki=Denis Petric
+32|Kader Bamba|FW|France|wiki=Kader Bamba
+33|Percy Prado|DF|Peru|wiki=Percy Prado
+[loaned-out]
+-|Abou Ba|MF|France|wiki=Abou Ba|club=Aris
+-|Lucas Evangelista|MF|Brazil|wiki=Lucas Evangelista|club=Vitoria SC
+-|Maxime Dupé|GK|France|wiki=Maxime Dupé|club=Clermont Foot
+-|Quentin Braat|GK|France|wiki=Quentin Braat|club=Niort
+-|Randal Kolo|FW|DR Congo|wiki=Randal Kolo|club=Boulogne

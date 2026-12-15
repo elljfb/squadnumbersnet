@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_M%C3%A1laga_CF_season
+# verified: false
+# captain: Recio
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Roberto|GK|Spain|wiki=Roberto Jiménez Gago|club=Espanyol
+2|Bakary Koné|DF|Burkina Faso|wiki=Bakary Koné
+2|Ignasi Miquel|DF|Spain|wiki=Ignasi Miquel
+3|Diego González|DF|Spain|wiki=Diego González Polanco
+4|Luis Hernández|DF|Spain|wiki=Luis Hernández Rodríguez
+5|Esteban Rolón|MF|Argentina|wiki=Esteban Rolón
+6|Zdravko Kuzmanović|MF|Serbia|wiki=Zdravko Kuzmanović|club=Basel
+7|Juankar|DF|Spain|wiki=Juan Carlos (footballer, born 1990)
+7|Manuel Iturra|MF|Chile|wiki=Manuel Iturra
+8|Adrián|MF|Spain|wiki=Adrián González Morales
+9|Borja Bastón|FW|Spain|wiki=Borja Bastón|club=Swansea City
+10|Juanpi|MF|Venezuela|wiki=Juanpi
+11|Chory Castro|MF|Uruguay|wiki=Chory Castro
+12|Brown Ideye|FW|Nigeria|wiki=Brown Ideye
+12|Cifu|DF|Spain|wiki=Cifu (footballer, born 1990)
+13|Cenk Gönen|GK|Turkey|wiki=Cenk Gönen
+14|Recio|MF|Spain|wiki=Recio (footballer)
+15|Federico Ricca|DF|Uruguay|wiki=Federico Ricca
+16|Adalberto Peñaranda|FW|Venezuela|wiki=Adalberto Peñaranda|club=Watford
+17|Isaac Success|FW|Nigeria|wiki=Isaac Success
+17|Javi Ontiveros|MF|Spain|wiki=Javier Ontiveros
+18|Roberto Rosales|DF|Venezuela|wiki=Roberto Rosales
+19|Alberto Bueno|FW|Spain|wiki=Alberto Bueno
+19|Emanuel Cecchini|MF|Argentina|wiki=Emanuel Cecchini
+20|Keko|MF|Spain|wiki=Keko (footballer, born 1991)
+21|Jony|MF|Spain|wiki=Jony Rodríguez
+22|Maxime Lestienne|MF|Belgium|wiki=Maxime Lestienne
+22|Paul Baysse|DF|France|wiki=Paul Baysse
+23|Miguel Torres|DF|Spain|wiki=Miguel Torres Gómez
+24|Diego Rolán|FW|Uruguay|wiki=Diego Rolán|club=Bordeaux
+25|Andrés Prieto|GK|Spain|wiki=Andrés Prieto (footballer, born 1993)
+25|Mehdi Lacen|MF|Algeria|wiki=Mehdi Lacen
+26|Youssef En-Nesyri|FW|Morocco|wiki=Youssef En-Nesyri
+27|Álex Robles|DF|Spain|wiki=Alejandro Robles García
+28|Álex Mula|MF|Spain|wiki=Álex Mula
+29|Ian Pino|DF|Spain|wiki=Ian Pino Soler
+29|Luis Muñoz|DF|Spain|wiki=José Luis Muñoz León
+35|Iván Rodríguez|DF|Spain|wiki=Iván Rodríguez del Pozo
+37|Alberto López|DF|Spain|wiki=Alberto López (footballer, born 1995)
+38|Juan Cruz|FW|Argentina|wiki=Juan Cruz (footballer, born 2000)

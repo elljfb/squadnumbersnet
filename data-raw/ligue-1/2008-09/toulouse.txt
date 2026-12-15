@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Toulouse_FC_season
+# verified: false
+# captain: Mauro Cetto
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sébastien Hamel|GK|France|wiki=Sébastien Hamel
+2|Mohamed Fofana|DF|France|wiki=Mohamed Fofana (footballer, born March 1985)
+3|Daniel Congré|DF|France|wiki=Daniel Congré
+4|Mauro Cetto|DF|Argentina|wiki=Mauro Cetto
+5|Jérémy Mathieu|DF|France|wiki=Jérémy Mathieu
+7|Fodé Mansaré|FW|Guinea|wiki=Fodé Mansaré
+8|Étienne Didot|MF|France|wiki=Étienne Didot
+9|Søren Larsen|FW|Denmark|wiki=Søren Larsen
+10|Bryan Bergougnoux|FW|France|wiki=Bryan Bergougnoux
+11|André-Pierre Gignac|FW|France|wiki=André-Pierre Gignac
+12|Cheikh M'Bengue|DF|France|wiki=Cheikh M'Bengue
+14|Pantxi Sirieix|MF|France|wiki=Pantxi Sirieix
+15|Paulo César|MF|Brazil|wiki=Paulo César Arruda Parente
+16|Cédric Carrasso|GK|France|wiki=Cédric Carrasso
+17|Alexandre Bonnet|MF|France|wiki=Alexandre Bonnet
+19|Xavier Pentecôte|FW|France|wiki=Xavier Pentecôte
+20|Mathieu Berson|MF|France|wiki=Mathieu Berson
+22|Moussa Sissoko|MF|France|wiki=Moussa Sissoko
+23|Albin Ebondo|DF|France|wiki=Albin Ebondo
+25|Daniel Braaten|MF|Norway|wiki=Daniel Braaten
+27|Franck Tabanou|MF|France|wiki=Franck Tabanou
+28|Ahmed Soukouna|FW|France|wiki=Ahmed Soukouna
+29|Étienne Capoue|MF|France|wiki=Étienne Capoue
+30|Olivier Blondel|GK|France|wiki=Olivier Blondel
+[loaned-out]
+21|Pavel Fořt|FW|Czech Republic|wiki=Pavel Fořt|club=Slavia Prague
+-|Eduardo Ratinho|DF|Brazil|wiki=Eduardo Ratinho|club=Fluminense
+-|Hérita Ilunga|DF|DR Congo|wiki=Hérita Ilunga|club=West Ham United

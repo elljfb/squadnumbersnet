@@ -1,0 +1,149 @@
+{
+  "season": "2023-24",
+  "competition": "bundesliga",
+  "team": "heidenheim",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_1._FC_Heidenheim_season",
+  "verified": false,
+  "captain": "nk6e23",
+  "entries": [
+    {
+      "number": 1,
+      "player": "5e4qtj",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nk6e23",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "adqyww",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6mbpan",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3adwjc",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "rvaaqy",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vy9jpq",
+      "status": "squad",
+      "otherClub": "Werder Bremen",
+      "otherTeam": "werder-bremen"
+    },
+    {
+      "number": 9,
+      "player": "2fb9p4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "gm7kfe",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "kmzrnc",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "6rwj8m",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jgrxds",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9fnz29",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8hfa5t",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "e6shhj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ae94rf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wndvjn",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zvg6ne",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "3dfaf5",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "86dbdn",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "gj8n3n",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "dsrwx6",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "ha9q7z",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "cvred2",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "42mq87",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "sva48n",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ac4ca3",
+      "status": "loaned-out",
+      "otherClub": "MSV Duisburg",
+      "otherTeam": "msv-duisburg"
+    }
+  ]
+}

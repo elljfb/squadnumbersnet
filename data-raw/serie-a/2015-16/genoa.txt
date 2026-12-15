@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Genoa_CFC_season
+# verified: false
+# captain: Nicolás Burdisso
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mattia Perin|GK|Italy|wiki=Mattia Perin
+2|Alassane També|DF|Mali|wiki=Alassane També
+3|Cristian Ansaldi|DF|Argentina|wiki=Cristian Ansaldi|club=Zenit Saint Petersburg
+4|Sebastian De Maio|DF|France|wiki=Sebastian De Maio
+5|Armando Izzo|DF|Italy|wiki=Armando Izzo
+8|Nicolás Burdisso|DF|Argentina|wiki=Nicolás Burdisso
+9|Bruno Gomes|FW|Brazil|wiki=Bruno Gomes (footballer, born 1996)|club=Internacional
+10|Diego Perotti|MF|Argentina|wiki=Diego Perotti
+11|Alessio Cerci|FW|Italy|wiki=Alessio Cerci|club=Atlético Madrid
+11|Diogo Figueiras|DF|Portugal|wiki=Diogo Figueiras
+13|Serge Gakpé|FW|Togo|wiki=Serge Gakpé
+15|Giovanni Marchese|DF|Italy|wiki=Giovanni Marchese (footballer)
+16|Diego Capel|MF|Spain|wiki=Diego Capel
+17|Suso|MF|Spain|wiki=Suso (footballer)|club=Milan
+18|Olivier Ntcham|MF|France|wiki=Olivier Ntcham|club=Manchester City
+19|Leonardo Pavoletti|FW|Italy|wiki=Leonardo Pavoletti
+20|Tino Costa|MF|Argentina|wiki=Tino Costa
+21|Goran Pandev|FW|North Macedonia|wiki=Goran Pandev
+22|Darko Lazović|MF|Serbia|wiki=Darko Lazović
+23|Eugenio Lamanna|GK|Italy|wiki=Eugenio Lamanna
+24|Ezequiel Muñoz|DF|Argentina|wiki=Ezequiel Muñoz
+27|Juraj Kucka|MF|Slovakia|wiki=Juraj Kucka
+27|Samir Ujkani|GK|Kosovo|wiki=Samir Ujkani
+29|Riccardo Fiamozzi|DF|Italy|wiki=Riccardo Fiamozzi
+30|Luca Rigoni|MF|Italy|wiki=Luca Rigoni
+31|Blerim Džemaili|MF|Switzerland|wiki=Blerim Džemaili|club=Galatasaray
+32|Antonio Donnarumma|GK|Italy|wiki=Antonio Donnarumma
+34|Gabriel Silva|DF|Brazil|wiki=Gabriel Silva (footballer, born 1991)|club=Udinese
+37|Giuseppe Panico|FW|Italy|wiki=Giuseppe Panico
+42|Tim Matavž|FW|Slovenia|wiki=Tim Matavž|club=Augsburg
+77|Panagiotis Tachtsidis|MF|Greece|wiki=Panagiotis Tachtsidis
+88|Tomás Rincón|MF|Venezuela|wiki=Tomás Rincón
+90|Issa Cissokho|DF|Senegal|wiki=Issa Cissokho (footballer)
+93|Diego Laxalt|MF|Uruguay|wiki=Diego Laxalt|club=Internazionale
+98|Raúl Asencio|FW|Spain
+[loaned-out]
+-|Aleandro Rosi|DF|Italy|wiki=Aleandro Rosi|club=Frosinone
+-|Francesco Todisco|MF|Italy|club=Rimini
+-|Lukas Zima|GK|Czech Republic|wiki=Lukas Zima|club=Perugia
+-|Marco Soprano|MF|Italy|wiki=Marco Soprano|club=Cosenza
+-|Michael Ventre|MF|Italy|club=Cosenza
+-|Moro Alhassan|MF|Ghana|wiki=Moro Alhassan|club=Carrarese
+-|Riccardo Improta|FW|Italy|wiki=Riccardo Improta|club=Cesena
+-|Rolando Mandragora|MF|Italy|wiki=Rolando Mandragora|club=Pescara

@@ -1,0 +1,255 @@
+{
+  "season": "2019-20",
+  "competition": "bundesliga",
+  "team": "werder-bremen",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_SV_Werder_Bremen_season",
+  "verified": false,
+  "captain": "8tsbx7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jbby38",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gqmym4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "c6yrzm",
+      "status": "squad",
+      "otherClub": "1899 Hoffenheim"
+    },
+    {
+      "number": 4,
+      "player": "a7n6sv",
+      "status": "squad",
+      "otherClub": "Borussia Mönchengladbach",
+      "otherTeam": "borussia-monchengladbach"
+    },
+    {
+      "number": 5,
+      "player": "6z3rec",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "edr3t9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "62nfff",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "6brjen",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5gxs5d",
+      "status": "squad",
+      "otherClub": "Hertha BSC",
+      "otherTeam": "hertha-bsc"
+    },
+    {
+      "number": 9,
+      "player": "jfcztd",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6mdkjj",
+      "status": "squad",
+      "otherClub": "1899 Hoffenheim"
+    },
+    {
+      "number": 11,
+      "player": "rgwbmc",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "v9g5cm",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "xakdvm",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "47vjzz",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dfypff",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "8tsbx7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "zt2dyk",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8qy57g",
+      "status": "squad",
+      "otherClub": "Borussia Dortmund",
+      "otherTeam": "borussia-dortmund"
+    },
+    {
+      "number": 22,
+      "player": "eryjwc",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "q5pdgb",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "7g9rw6",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "6q5z59",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "zhmqys",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7vqj8r",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "zskye8",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "358wzg",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "x8ya2c",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ts93tv",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "n2x6tr",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "fkr354",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "et4mer",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "5fycd6",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "23zf6m",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "z9x39w",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "nps5w8",
+      "status": "left",
+      "otherClub": "KFC Uerdingen",
+      "otherTeam": "kfc-uerdingen"
+    },
+    {
+      "number": 36,
+      "player": "ba6an2",
+      "status": "left",
+      "otherClub": "Magdeburg"
+    },
+    {
+      "number": null,
+      "player": "9j6d9g",
+      "status": "left",
+      "otherClub": "KFC Uerdingen",
+      "otherTeam": "kfc-uerdingen"
+    },
+    {
+      "number": null,
+      "player": "42mq87",
+      "status": "left",
+      "otherClub": "FC Emmen"
+    },
+    {
+      "number": null,
+      "player": "22j83j",
+      "status": "left",
+      "otherClub": "Hallescher FC"
+    },
+    {
+      "number": null,
+      "player": "dh9rmd",
+      "status": "left",
+      "otherClub": "Royal Excel Mouscron"
+    },
+    {
+      "number": null,
+      "player": "c6hcc9",
+      "status": "left",
+      "otherClub": "PEC Zwolle"
+    },
+    {
+      "number": null,
+      "player": "xtyqry",
+      "status": "left",
+      "otherClub": "VfL Osnabrück"
+    },
+    {
+      "number": null,
+      "player": "qyd2zw",
+      "status": "left",
+      "otherClub": "Carl Zeiss Jena"
+    },
+    {
+      "number": null,
+      "player": "jyxpy5",
+      "status": "left",
+      "otherClub": "Wolfsberger AC"
+    }
+  ]
+}

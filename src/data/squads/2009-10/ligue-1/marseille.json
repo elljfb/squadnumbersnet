@@ -1,0 +1,196 @@
+{
+  "season": "2009-10",
+  "competition": "ligue-1",
+  "team": "marseille",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Olympique_de_Marseille_season",
+  "verified": false,
+  "captain": "n25en8",
+  "entries": [
+    {
+      "number": 1,
+      "player": "edvp8y",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "9j63yq",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "a9dd93",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "hbr7kv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zrkrmf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "g28pzw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sd5y83",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "fmefbe",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6ze2f5",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "48trmt",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "n25en8",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "kdp96q",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2fdxz3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ykc3bs",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "t2tgva",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "s7pxvk",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "9qtv74",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "m4zqqj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "j92kr5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "6k6azq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zc5zkm",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "gmd7xj",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "pptfgb",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8nz7gw",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kmkgqv",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "wkrevb",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "x77559",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "c6xf8y",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "6kk7cw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "596pdz",
+      "status": "loaned-out",
+      "otherClub": "Ajaccio",
+      "otherTeam": "ajaccio"
+    },
+    {
+      "number": 26,
+      "player": "exgadh",
+      "status": "loaned-out",
+      "otherClub": "Ajaccio",
+      "otherTeam": "ajaccio"
+    },
+    {
+      "number": null,
+      "player": "gyzbkk",
+      "status": "loaned-out",
+      "otherClub": "Arles-Avignon",
+      "otherTeam": "arles-avignon"
+    },
+    {
+      "number": null,
+      "player": "s4wamh",
+      "status": "loaned-out",
+      "otherClub": "Cassis Carnoux"
+    },
+    {
+      "number": null,
+      "player": "wmg4f4",
+      "status": "loaned-out",
+      "otherClub": "Valenciennes",
+      "otherTeam": "valenciennes"
+    },
+    {
+      "number": null,
+      "player": "qeq2vj",
+      "status": "loaned-out",
+      "otherClub": "Amiens",
+      "otherTeam": "amiens"
+    }
+  ]
+}

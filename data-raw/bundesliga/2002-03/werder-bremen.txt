@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_SV_Werder_Bremen_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jakub Wierzchowski|GK|Poland|wiki=Jakub Wierzchowski
+4|Fabian Ernst|DF|Germany|wiki=Fabian Ernst
+6|Frank Baumann|MF|Germany|wiki=Frank Baumann (footballer)
+7|Paul Stalteri|DF|Canada|wiki=Paul Stalteri
+8|Krisztián Lisztes|MF|Hungary|wiki=Krisztián Lisztes (footballer, born 1976)
+9|Angelos Charisteas|FW|Greece|wiki=Angelos Charisteas
+10|Johan Micoud|MF|France|wiki=Johan Micoud
+11|Ivica Banović|MF|Croatia|wiki=Ivica Banović
+14|Frank Verlaat|DF|Netherlands|wiki=Frank Verlaat
+16|Pascal Borel|GK|Germany|wiki=Pascal Borel
+17|Ivan Klasnić|FW|Croatia|wiki=Ivan Klasnić
+18|Markus Daun|FW|Germany|wiki=Markus Daun
+19|Viktor Skrypnyk|DF|Ukraine|wiki=Viktor Skrypnyk
+20|Mladen Krstajić|DF|Serbia and Montenegro|wiki=Mladen Krstajić
+22|Marco Reich|MF|Germany|wiki=Marco Reich
+23|Ludovic Magnin|DF|Switzerland|wiki=Ludovic Magnin
+24|Tim Borowski|MF|Germany|wiki=Tim Borowski
+27|Christian Schulz|DF|Germany|wiki=Christian Schulz
+28|Razundara Tjikuzu|MF|Namibia|wiki=Razundara Tjikuzu
+30|Michael Jürgen|GK|Germany|wiki=Michael Jürgen
+31|Alexander Walke|GK|Germany|wiki=Alexander Walke
+32|Ailton|FW|Brazil|wiki=Aílton (footballer, born 1973)
+33|Mike Barten|DF|Germany|wiki=Mike Barten
+34|Manuel Friedrich|DF|Germany|wiki=Manuel Friedrich
+35|Marco Stier|MF|Germany|wiki=Marco Stier
+36|Stefan Beckert|MF|Germany|wiki=Stefan Beckert
+37|Christian Lenze|MF|Germany|wiki=Christian Lenze
+38|Nelson Valdez|FW|Paraguay|wiki=Nelson Valdez
+39|Björn Schierenbeck|DF|Germany|wiki=Björn Schierenbeck
+[left]
+3|Stefan Blank|DF|Germany|wiki=Stefan Blank|club=St. Pauli
+21|Holger Wehlage|MF|Germany|wiki=Holger Wehlage|club=Union Berlin
+25|Philip Salyer|DF|United States|wiki=Philip Salyer|club=Dallas Burn
+26|Simon Rolfes|MF|Germany|wiki=Simon Rolfes|club=SSV Reutlingen 05
+29|Blaise Mamoum|FW|Cameroon|wiki=Blaise Mamoum|club=Waldhof Mannheim

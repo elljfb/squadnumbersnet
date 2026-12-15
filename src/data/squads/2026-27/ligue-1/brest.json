@@ -1,0 +1,143 @@
+{
+  "season": "2026-27",
+  "competition": "ligue-1",
+  "team": "brest",
+  "source": "https://en.wikipedia.org/wiki/Stade_Brestois_29",
+  "verified": false,
+  "captain": "zwk8hr",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ehzp5b",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 2,
+      "player": "6kd3z4",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "mhewfz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zwk8hr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "yyddmv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "aztwrn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4etmqz",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cst3qr",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "p43d7y",
+      "status": "squad",
+      "otherClub": "Lille",
+      "otherTeam": "lille"
+    },
+    {
+      "number": 12,
+      "player": "h74dzw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7chve5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "7m26yv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "3z4wap",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "mz7txq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kkkgtf",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "scy5t8",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "xynsxd",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "gjs2gy",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "fwxvt2",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "3dh5rv",
+      "status": "squad",
+      "otherClub": "Saint-Étienne",
+      "otherTeam": "saint-etienne"
+    },
+    {
+      "number": 49,
+      "player": "txa6jv",
+      "status": "squad"
+    },
+    {
+      "number": 71,
+      "player": "8chtsm",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "c9hpcf",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "gdrf6a",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "z9q3r6",
+      "status": "loaned-out",
+      "otherClub": "Bastia",
+      "otherTeam": "bastia"
+    }
+  ]
+}

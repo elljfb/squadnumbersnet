@@ -1,0 +1,180 @@
+{
+  "season": "2016-17",
+  "competition": "ligue-1",
+  "team": "bordeaux",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_FC_Girondins_de_Bordeaux_season",
+  "verified": false,
+  "captain": "75bjx2",
+  "entries": [
+    {
+      "number": 1,
+      "player": "6fv7e4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "dz7x4q",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cmwdzp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "dm6x83",
+      "status": "squad",
+      "otherClub": "Zenit Saint Petersburg"
+    },
+    {
+      "number": 5,
+      "player": "v4zzdg",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "39942t",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rdd5r5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "z52bpj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ex8ak6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "g9rr25",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8jtfjb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "xsgnpp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "d7daft",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "acmtgr",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zsvfxd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "n5kxdv",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "75bjx2",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7q9gmc",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3rvdjn",
+      "status": "squad",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 21,
+      "player": "v42b7b",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "sgk5v9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "fszy45",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "5cnnwy",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "szmja5",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "vrbyzn",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "vysars",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4khj72",
+      "status": "loaned-out",
+      "otherClub": "APOEL"
+    },
+    {
+      "number": null,
+      "player": "xz7yzr",
+      "status": "loaned-out",
+      "otherClub": "Bastia",
+      "otherTeam": "bastia"
+    },
+    {
+      "number": null,
+      "player": "7yv55p",
+      "status": "loaned-out",
+      "otherClub": "SM Caen"
+    },
+    {
+      "number": null,
+      "player": "3f9jzm",
+      "status": "loaned-out",
+      "otherClub": "Anderlecht"
+    },
+    {
+      "number": null,
+      "player": "vc47n5",
+      "status": "loaned-out",
+      "otherClub": "Pau FC"
+    },
+    {
+      "number": null,
+      "player": "qnmx3t",
+      "status": "loaned-out",
+      "otherClub": "Corinthians"
+    }
+  ]
+}

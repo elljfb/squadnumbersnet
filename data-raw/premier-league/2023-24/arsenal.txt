@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Arsenal_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Aaron Ramsdale|GK|Unknown|wiki=Aaron Ramsdale
+2|William Saliba|DF|Unknown|wiki=William Saliba
+3|Kieran Tierney|DF|Unknown|wiki=Kieran Tierney
+4|Ben White|DF|Unknown|wiki=Ben White (footballer)
+5|Thomas Partey|MF|Unknown|wiki=Thomas Partey
+6|Gabriel Magalhães|DF|Unknown|wiki=Gabriel Magalhães
+7|Bukayo Saka|FW|Unknown|wiki=Bukayo Saka
+8|Martin Ødegaard|MF|Unknown|wiki=Martin Ødegaard
+9|Gabriel Jesus|FW|Unknown|wiki=Gabriel Jesus
+10|Emile Smith Rowe|MF|Unknown|wiki=Emile Smith Rowe
+11|Gabriel Martinelli|FW|Unknown|wiki=Gabriel Martinelli
+12|Jurriën Timber|DF|Unknown|wiki=Jurriën Timber
+14|Eddie Nketiah|FW|Unknown|wiki=Eddie Nketiah
+15|Jakub Kiwior|DF|Unknown|wiki=Jakub Kiwior
+17|Cédric Soares|DF|Unknown|wiki=Cédric Soares
+18|Takehiro Tomiyasu|DF|Unknown|wiki=Takehiro Tomiyasu
+19|Leandro Trossard|FW|Unknown|wiki=Leandro Trossard
+20|Jorginho|MF|Unknown|wiki=Jorginho (footballer, born December 1991)
+21|Fábio Vieira|MF|Unknown|wiki=Fábio Vieira (footballer, born 2000)
+22|David Raya|GK|Unknown|wiki=David Raya
+23|Albert Sambi Lokonga|MF|Unknown|wiki=Albert Sambi Lokonga
+24|Reiss Nelson|FW|Unknown|wiki=Reiss Nelson
+25|Mohamed Elneny|MF|Unknown|wiki=Mohamed Elneny
+27|Marquinhos|FW|Unknown|wiki=Marquinhos (footballer, born 2003)
+29|Kai Havertz|MF|Unknown|wiki=Kai Havertz
+31|Karl Hein|GK|Unknown|wiki=Karl Hein (footballer)
+33|Arthur Okonkwo|GK|Unknown|wiki=Arthur Okonkwo
+35|Oleksandr Zinchenko|DF|Unknown|wiki=Oleksandr Zinchenko (footballer)
+41|Declan Rice|MF|Unknown|wiki=Declan Rice
+-|Nuno Tavares|DF|Unknown|wiki=Nuno Tavares

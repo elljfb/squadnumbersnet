@@ -1,0 +1,36 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2000-2001_de_l'AS_Saint-%C3%89tienne
+# verified: false
+# captain: Jean-Guy Wallemme
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Jérôme Alonzo|GK|France|wiki=Jérôme Alonzo
+2|Allan Olesen|DF|Denmark|wiki=Allan Olesen
+3|Luiz Alberto da Silva Oliveira|DF|Brazil|wiki=Luiz Alberto (footballer, born 1977)
+5|Baptiste Lafleuriel|MF|France
+5|Jérôme Tagherset|MF|France
+5|Patrice Carteron|DF|France|wiki=Patrice Carteron
+6|Bjorn Tore Kvarme|DF|Norway|wiki=Bjørn Tore Kvarme
+7|Tchiressoua Guel|MF|Ivory Coast|wiki=Tchiressoua Guel
+8|Fabien Boudarène|MF|France|wiki=Fabien Boudarène
+9|Aleksandr Panov|FW|Russia|wiki=Aleksandr Panov (footballer)
+10|Stéphane Pédron|MF|France|wiki=Stéphane Pédron
+11|Karim Fellahi|MF|France|wiki=Karim Fellahi
+12|José Aloisio|FW|Brazil|wiki=Aloísio Chulapa
+14|Loïc Chavériat|FW|France
+15|Pape Sarr|MF|Senegal|wiki=Pape Sarr
+16|Maxym Levytsky|GK|Ukraine|wiki=Maksym Levytskyi
+17|Laurent Huard|MF|France|wiki=Laurent Huard
+18|Alain Masudi|MF|DR Congo|wiki=Alain Masudi
+19|Sylvain Meslien|DF|France|wiki=Sylvain Meslien
+20|Christophe Sanchez|FW|France|wiki=Christophe Sanchez
+21|Alex Dias de Almeida|FW|Brazil|wiki=Alex Dias
+22|Fousseni Diawara|DF|Mali|wiki=Fousseni Diawara
+23|Stéphane Hernandez|DF|France|wiki=Stéphane Hernandez
+25|Lucien Mettomo|DF|Cameroon|wiki=Lucien Mettomo
+26|Jean-Guy Wallemme|DF|France|wiki=Jean-Guy Wallemme
+27|Julien Sablé|MF|France|wiki=Julien Sablé
+28|Alex Di Rocco|FW|France|wiki=Alex Di Rocco
+30|Jérémie Janot|GK|France|wiki=Jérémie Janot
+33|Mickaël Pontal|DF|France
+-|Lionel Potillon|DF|France|wiki=Lionel Potillon

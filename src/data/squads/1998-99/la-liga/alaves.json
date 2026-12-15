@@ -1,0 +1,149 @@
+{
+  "season": "1998-99",
+  "competition": "la-liga",
+  "team": "alaves",
+  "source": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Deportivo_Alav%C3%A9s_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "qjv44x",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "n6fhgp",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "vtdwt7",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "gy4y38",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "6par26",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "q7rc3c",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "aerxy3",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gbs88b",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5xwcwt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "63f3dx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6gb44w",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "p6tj3v",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "xddn96",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "nexfqg",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 15,
+      "player": "dkwyxn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "nr75ek",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "f4xk47",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "xp93x8",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "vq52za",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "snzzny",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dtaypg",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "evc8r3",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "evgga4",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "8eggrk",
+      "status": "squad",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": 25,
+      "player": "jqvrzk",
+      "status": "squad",
+      "otherClub": "Feyenoord"
+    },
+    {
+      "number": 26,
+      "player": "s382bm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "vybcfg",
+      "status": "squad"
+    }
+  ]
+}

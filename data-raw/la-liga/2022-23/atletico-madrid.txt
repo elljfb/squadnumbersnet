@@ -1,0 +1,51 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Atl%C3%A9tico_Madrid_season
+# verified: false
+# captain: José Giménez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ivo Grbić|GK|Croatia|wiki=Ivo Grbić (footballer)
+2|José Giménez|DF|Uruguay|wiki=José María Giménez
+3|Sergio Reguilón|DF|Spain|wiki=Sergio Reguilón|club=Tottenham Hotspur
+4|Geoffrey Kondogbia|MF|Central African Republic|wiki=Geoffrey Kondogbia
+5|Rodrigo De Paul|MF|Argentina|wiki=Rodrigo De Paul
+6|Koke|MF|Spain|wiki=Koke (footballer, born 1992)
+7|João Félix|FW|Portugal|wiki=João Félix
+8|Antoine Griezmann|FW|France|wiki=Antoine Griezmann
+9|Matheus Cunha|FW|Brazil|wiki=Matheus Cunha
+9|Memphis Depay|FW|Netherlands|wiki=Memphis Depay
+10|Ángel Correa|FW|Argentina|wiki=Ángel Correa
+11|Thomas Lemar|MF|France|wiki=Thomas Lemar
+12|Matt Doherty|DF|Republic of Ireland|wiki=Matt Doherty (footballer, born 1992)
+12|Renan Lodi|DF|Brazil|wiki=Renan Lodi
+13|Jan Oblak|GK|Slovenia|wiki=Jan Oblak
+14|Marcos Llorente|MF|Spain|wiki=Marcos Llorente
+15|Stefan Savić|DF|Montenegro|wiki=Stefan Savić
+16|Nahuel Molina|DF|Argentina|wiki=Nahuel Molina
+17|Saúl|MF|Spain|wiki=Saúl Ñíguez
+18|Felipe|DF|Brazil|wiki=Felipe (footballer, born 1989)
+19|Álvaro Morata|FW|Spain|wiki=Álvaro Morata
+20|Axel Witsel|MF|Belgium|wiki=Axel Witsel
+21|Yannick Carrasco|MF|Belgium|wiki=Yannick Carrasco
+22|Mario Hermoso|DF|Spain|wiki=Mario Hermoso
+23|Reinildo Mandava|DF|Mozambique|wiki=Reinildo Mandava
+24|Pablo Barrios|MF|Spain|wiki=Pablo Barrios (footballer)
+26|Marcos Paulo|FW|Portugal|wiki=Marcos Paulo (footballer, born 2001)
+29|Carlos Martín|FW|Spain|wiki=Carlos Martín (footballer)
+31|Antonio Gomis|GK|Spain|wiki=Antonio Gomis
+32|Alberto Moreno|MF|Spain|wiki=Alberto Moreno Rebanal
+[loaned-out]
+-|Borja Garcés|FW|Spain|wiki=Borja Garcés|club=Tenerife
+-|Cedric Teguia|FW|Spain|wiki=Cedric Teguia|club=Córdoba
+-|Diego Espejo|DF|Spain|wiki=Diego Espejo|club=Atlético Ottawa
+-|Germán Valera|FW|Spain|wiki=Germán Valera|club=Andorra
+-|Giuliano Simeone|FW|Argentina|wiki=Giuliano Simeone|club=Zaragoza
+-|Javi Serrano|MF|Spain|wiki=Javi Serrano|club=Ibiza
+-|Juan Sanabria|MF|Uruguay|wiki=Juan Manuel Sanabria|club=Atlético San Luis
+-|Manu Sánchez|DF|Spain|wiki=Manu Sánchez (footballer, born 2000)|club=Osasuna
+-|Mariano Gómez|DF|Argentina|wiki=Mariano Gómez (footballer)|club=Badajoz
+-|Rodrigo Riquelme|MF|Spain|wiki=Rodrigo Riquelme (footballer, born 2000)|club=Girona
+-|Samuel Lino|FW|Brazil|wiki=Samuel Lino|club=Valencia
+-|Sergio Camello|FW|Spain|wiki=Sergio Camello|club=Rayo Vallecano
+-|Sergio Camus|DF|Spain|wiki=Sergio Camus|club=Atlético Ottawa
+-|Víctor Mollejo|FW|Spain|wiki=Víctor Mollejo|club=Zaragoza
+-|Vitolo|MF|Spain|wiki=Vitolo (footballer, born 1989)|club=Las Palmas

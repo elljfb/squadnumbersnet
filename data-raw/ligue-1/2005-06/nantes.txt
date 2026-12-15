@@ -1,0 +1,35 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2005-2006_du_FC_Nantes_Atlantique
+# verified: false
+# captain: Mickaël Landreau
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Mickaël Landreau|GK|France|wiki=Mickaël Landreau
+3|Franck Signorino|DF|France|wiki=Franck Signorino
+4|Mauro Cetto|DF|Argentina|wiki=Mauro Cetto
+5|Jean-Jacques Pierre|DF|Haiti|wiki=Jean-Jacques Pierre
+6|Émerse Faé|MF|Ivory Coast|wiki=Emerse Faé
+8|Frédéric Da Rocha|MF|France|wiki=Frédéric Da Rocha
+9|Dennis Oliech|FW|Kenya|wiki=Dennis Oliech
+9|Grégory Pujol|FW|France|wiki=Grégory Pujol
+10|Gilles Yapi-Yapo|MF|Ivory Coast|wiki=Gilles Yapi Yapo
+11|Aurélien Capoue|MF|France|wiki=Aurélien Capoue
+12|Pascal Delhommeau|DF|France|wiki=Pascal Delhommeau
+13|Mamadou Diallo|MF|Mali|wiki=Mamadou Diallo (footballer, born 1982)
+14|Olivier Quint|MF|France|wiki=Olivier Quint
+15|Nicolas Savinaud|MF|France|wiki=Nicolas Savinaud
+16|Tony Heurtebis|GK|France|wiki=Tony Heurtebis
+17|Jérémy Toulalan|MF|France|wiki=Jérémy Toulalan
+18|Imed Mhadhbi|MF|Tunisia|wiki=Imed Mhedhebi
+20|Karim El Mourabet|DF|France|wiki=Karim El Mourabet
+21|Luigi Glombard|FW|France|wiki=Luigi Glombard
+23|Bocundji Ca|MF|Guinea-Bissau|wiki=Bocundji Cá
+24|Loic Guillon|DF|France|wiki=Loïc Guillon
+25|Julio Hernán Rossi|FW|Argentina|wiki=Julio Hernán Rossi
+26|Habib Bamogo|FW|France|wiki=Habib Bamogo
+27|Fouad Bouguerra|MF|Algeria|wiki=Fouad Bouguerra
+28|Claudiu Keșerü|MF|Romania|wiki=Claudiu Keșerü
+29|Miloš Dimitrijević|MF|Serbia|wiki=Miloš Dimitrijević
+33|Dimitri Payet|MF|France|wiki=Dimitri Payet
+34|Kévin Das Neves|DF|France|wiki=Kévin das Neves
+35|David Leray|DF|France|wiki=David Leray

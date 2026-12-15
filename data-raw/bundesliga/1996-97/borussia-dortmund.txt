@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Borussia_Dortmund_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Stefan Klos|GK|Germany|wiki=Stefan Klos
+2|Knut Reinhardt|DF|Germany|wiki=Knut Reinhardt
+3|René Schneider|DF|Germany|wiki=René Schneider (footballer)
+4|Steffen Freund|MF|Germany|wiki=Steffen Freund
+5|Júlio César|DF|Brazil|wiki=Júlio César da Silva
+6|Matthias Sammer|DF|Germany|wiki=Matthias Sammer
+7|Stefan Reuter|DF|Germany|wiki=Stefan Reuter
+8|Michael Zorc|MF|Germany|wiki=Michael Zorc
+9|Stéphane Chapuisat|FW|Switzerland|wiki=Stéphane Chapuisat
+10|Andreas Möller|MF|Germany|wiki=Andreas Möller
+11|Heiko Herrlich|FW|Germany|wiki=Heiko Herrlich
+12|Wolfgang de Beer|GK|Germany|wiki=Wolfgang de Beer
+13|Karl-Heinz Riedle|FW|Germany|wiki=Karl-Heinz Riedle
+14|Paul Lambert|MF|Scotland|wiki=Paul Lambert
+15|Jürgen Kohler|DF|Germany|wiki=Jürgen Kohler
+16|Martin Kree|DF|Germany|wiki=Martin Kree
+17|Jörg Heinrich|MF|Germany|wiki=Jörg Heinrich
+18|Lars Ricken|MF|Germany|wiki=Lars Ricken
+19|Paulo Sousa|MF|Portugal|wiki=Paulo Sousa
+22|Ibrahim Tanko|FW|Ghana|wiki=Ibrahim Tanko
+23|René Tretschok|MF|Germany|wiki=René Tretschok
+26|Frank Riethmann|MF|Germany|wiki=Frank Riethmann
+27|Wolfgang Feiersinger|DF|Austria|wiki=Wolfgang Feiersinger
+28|Jovan Kirovski|FW|United States|wiki=Jovan Kirovski
+29|Vladimir But|MF|Russia|wiki=Vladimir But
+[left]
+20|Günter Kutowski|DF|Germany|wiki=Günter Kutowski|club=Rot-Weiss Essen
+21|Carsten Wolters|MF|Germany|wiki=Carsten Wolters|club=Duisburg

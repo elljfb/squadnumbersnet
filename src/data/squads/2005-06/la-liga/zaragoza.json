@@ -1,0 +1,134 @@
+{
+  "season": "2005-06",
+  "competition": "la-liga",
+  "team": "zaragoza",
+  "source": "https://it.wikipedia.org/wiki/Real_Zaragoza_2005-2006",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "ekdt2r",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "te6s7d",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5tqzyq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "wwxeye",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "n5xfkp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "27xke4",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bxqw56",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wr92fb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "z87pn3",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "qdb5rv",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "a95jeb",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jxdwmf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bj3znx",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6pzym7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "reah4q",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "pad2nv",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5y6rtt",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2b97fk",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wzr622",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "8bd665",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "bp5ftm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "t7kdvg",
+      "status": "left"
+    },
+    {
+      "number": 13,
+      "player": "gettdr",
+      "status": "left"
+    },
+    {
+      "number": 19,
+      "player": "8mgbz5",
+      "status": "left"
+    },
+    {
+      "number": 23,
+      "player": "ff44h4",
+      "status": "left"
+    }
+  ]
+}

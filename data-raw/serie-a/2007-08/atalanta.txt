@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Atalanta_Bergamasca_Calcio_2007-2008
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|George Forsyth|GK|Peru|wiki=George Forsyth (footballer)
+2|Leonardo Talamonti|DF|Argentina|wiki=Leonardo Talamonti
+3|Manuel Belleri|DF|Italy|wiki=Manuel Belleri
+4|Costinha|MF|Portugal|wiki=Costinha
+5|Thomas Manfredini|DF|Italy|wiki=Thomas Manfredini
+6|Gianpaolo Bellini|DF|Italy|wiki=Gianpaolo Bellini
+9|Michele Paolucci|FW|Italy|wiki=Michele Paolucci
+10|Simone Inzaghi|FW|Italy|wiki=Simone Inzaghi
+11|Zlatan Muslimović|FW|Bosnia and Herzegovina|wiki=Zlatan Muslimović
+14|Karamoko Cissé|FW|Guinea|wiki=Karamoko Cissé
+15|Diego De Ascentis|MF|Italy|wiki=Diego De Ascentis
+16|Claudio Rivalta|DF|Italy|wiki=Claudio Rivalta
+17|Tiberio Guarente|MF|Italy|wiki=Tiberio Guarente
+18|Andrea Ivan|GK|Italy|wiki=Andrea Ivan
+21|Fernando Tissone|MF|Argentina|wiki=Fernando Tissone
+22|Simone Padoin|MF|Italy|wiki=Simone Padoin
+23|Antonio Langella|FW|Italy|wiki=Antonio Langella
+26|Maximiliano Pellegrino|DF|Argentina|wiki=Maximiliano Pellegrino
+27|Daniele Capelli|DF|Italy|wiki=Daniele Capelli
+28|Giacomo Bonaventura|MF|Italy|wiki=Giacomo Bonaventura
+30|Ferdinando Coppola|GK|Italy|wiki=Ferdinando Coppola
+31|Michele Marconi|FW|Italy|wiki=Michele Marconi
+32|Riccardo Fissore|DF|Italy|wiki=Riccardo Fissore
+33|Sergio Floccari|FW|Italy|wiki=Sergio Floccari
+72|Cristiano Doni|MF|Italy|wiki=Cristiano Doni
+79|Adriano Ferreira Pinto|MF|Brazil|wiki=Ferreira Pinto (footballer, born 1979)
+80|Moris Carrozzieri|DF|Italy|wiki=Moris Carrozzieri
+[left]
+3|Adriano Pereira da Silva|DF|Brazil|wiki=Adriano (footballer, born April 1982)
+7|Marino Defendi|FW|Italy|wiki=Marino Defendi
+8|Antonino Bernardini|MF|Italy|wiki=Antonino Bernardini
+9|Riccardo Zampagna|FW|Italy|wiki=Riccardo Zampagna

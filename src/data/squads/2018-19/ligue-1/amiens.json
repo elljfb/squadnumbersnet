@@ -1,0 +1,186 @@
+{
+  "season": "2018-19",
+  "competition": "ligue-1",
+  "team": "amiens",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Amiens_SC_season",
+  "verified": false,
+  "captain": "dzyzwk",
+  "entries": [
+    {
+      "number": 1,
+      "player": "92nkdf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "dzyzwk",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "a48cnq",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qzpg2m",
+      "status": "squad",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": 5,
+      "player": "eppdac",
+      "status": "squad",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": 6,
+      "player": "7t46z7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rzhrcm",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "tsa8r7",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 10,
+      "player": "q6sgrk",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mtryjg",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "s7s6e4",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dzc2g9",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "bk67zq",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "h2r9vb",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "qqnzj3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "gs6gyw",
+      "status": "squad",
+      "otherClub": "Toulouse",
+      "otherTeam": "toulouse"
+    },
+    {
+      "number": 19,
+      "player": "3nwdnf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "s6595c",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "crpwnt",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "3h5ynm",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "c6ns64",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "q6hvmb",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xkzm8f",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "c5cn8z",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "gh8swm",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "89bkjy",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "bgppv5",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "kk6p5r",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "z7y4yp",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "asn9s2",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "ejwrp6",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "a2x66q",
+      "status": "loaned-out",
+      "otherClub": "Villefranche"
+    },
+    {
+      "number": null,
+      "player": "dejy37",
+      "status": "loaned-out",
+      "otherClub": "Paris FC",
+      "otherTeam": "paris-fc"
+    }
+  ]
+}

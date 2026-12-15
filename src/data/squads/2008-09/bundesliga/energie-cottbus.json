@@ -1,0 +1,194 @@
+{
+  "season": "2008-09",
+  "competition": "bundesliga",
+  "team": "energie-cottbus",
+  "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Energie_Cottbus_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "5rwcky",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "x8js7b",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "y47bzw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "d95trd",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "qf8m8f",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "h3dg2g",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "khx22k",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "aw2cp2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6wgkht",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2sm2j4",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "mvyes4",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6bfq7j",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "482j8c",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "x3tsnj",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "y96as7",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dhfyxv",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ww2hbc",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "rg34w2",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "m97rbe",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "sxcf9v",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "2wz3j5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "6432ds",
+      "status": "squad",
+      "otherClub": "Mladá Boleslav"
+    },
+    {
+      "number": 26,
+      "player": "s2q6mm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "54n7mt",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "pgmjpc",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "de3q3c",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "2sf93r",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "nv9y9p",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ewk9vw",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "x7zsar",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "dr7kw9",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "8zfz6h",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "dmsh7t",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zzjzke",
+      "status": "left",
+      "otherClub": "Guingamp",
+      "otherTeam": "guingamp"
+    },
+    {
+      "number": 22,
+      "player": "5b5j9g",
+      "status": "left",
+      "otherClub": "Stuttgarter Kickers"
+    },
+    {
+      "number": 24,
+      "player": "vhbgp9",
+      "status": "left",
+      "otherClub": "Germinal Beerschot"
+    }
+  ]
+}

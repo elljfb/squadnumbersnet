@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Deportivo_Alav%C3%A9s_season
+# verified: false
+# captain: Víctor Laguardia
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Fernando Pacheco|GK|Spain|wiki=Fernando Pacheco
+1|Fernando Pacheco|GK|Spain|wiki=Fernando Pacheco Flores
+2|Nahuel Tenaglia|DF|Argentina|wiki=Nahuel Tenaglia|club=Talleres de Córdoba
+2|Tachi|DF|Spain|wiki=Tachi (footballer)
+3|Rubén Duarte|DF|Spain|wiki=Rubén Duarte
+4|Matt Miazga|DF|United States|wiki=Matt Miazga|club=Chelsea
+5|Víctor Laguardia|DF|Spain|wiki=Víctor Laguardia
+6|Mamadou Loum|MF|Senegal|wiki=Mamadou Loum|club=FC Porto
+7|Lucas Pérez|FW|Spain|wiki=Lucas Pérez
+7|Mamadou Sylla|FW|Senegal|wiki=Mamadou Sylla (footballer, born 1994)
+7|Manu Vallejo|FW|Spain|wiki=Manu Vallejo|club=Valencia
+8|Tomás Pina|MF|Spain|wiki=Tomás Pina
+8|Tomás Pina|MF|Spain|wiki=Tomás Pina Isla
+9|Joselu|FW|Spain|wiki=Joselu
+10|John Guidetti|FW|Sweden|wiki=John Guidetti
+11|Luis Rioja|FW|Spain|wiki=Luis Rioja
+12|Saúl García|DF|Spain|wiki=Saúl García (footballer, born 1994)
+13|Antonio Sivera|GK|Spain|wiki=Antonio Sivera
+14|Manu García|MF|Spain|wiki=Manu García (footballer, born 1998)|club=Sporting Gijón
+15|Toni Moya|MF|Spain|wiki=Toni Moya
+16|Gonzalo Escalante|MF|Argentina|wiki=Gonzalo Escalante|club=Lazio
+17|Édgar Méndez|MF|Spain|wiki=Édgar Méndez
+18|Facundo Pellistri|FW|Uruguay|wiki=Facundo Pellistri|club=Manchester United
+20|Pere Pons|MF|Spain|wiki=Pere Pons
+21|Martín Aguirregabiria|DF|Spain|wiki=Martín Aguirregabiria
+22|Florian Lejeune|DF|France|wiki=Florian Lejeune
+23|Ximo Navarro|DF|Spain|wiki=Ximo Navarro (footballer, born 1990)
+24|Miguel de la Fuente|FW|Spain|wiki=Miguel de la Fuente
+25|Jason|MF|Spain|wiki=Jason (Spanish footballer)
+26|Abdel Abqar|DF|Morocco|wiki=Abdel Abqar
+26|Javi López|DF|Spain|wiki=Javier López Carballo
+27|Javi López|DF|Spain|wiki=Javi López (footballer, born 2002)
+30|Abdallahi Mahmoud|DF|Mauritania|wiki=Abdallahi Mahmoud
+31|Jesús Owono|GK|Equatorial Guinea|wiki=Jesús Owono
+[loaned-out]
+-|Antonio Perera|MF|Spain|wiki=Antonio Perera|club=Istra 1961
+-|Aritz Castro|GK|Spain|wiki=Aritz Castro|club=Arenas Getxo
+-|Borja Sainz|MF|Spain|wiki=Borja Sainz|club=Zaragoza
+-|Carlos Isaac|DF|Spain|wiki=Carlos Isaac (footballer)|club=Oviedo
+-|José Luis Rodríguez|MF|Panama|wiki=José Luis Rodríguez (footballer, born 1998)|club=Sporting Gijón
+-|Taichi Hara|FW|Japan|wiki=Taichi Hara|club=Sint-Truiden

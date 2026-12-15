@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_West_Ham_United_F.C._season
+# verified: false
+# captain: Nigel Reo-Coker
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Roy Carroll|GK|Northern Ireland|wiki=Roy Carroll
+2|Lucas Neill|DF|Australia|wiki=Lucas Neill
+2|Tyrone Mears|DF|Jamaica|wiki=Tyrone Mears
+3|Paul Konchesky|DF|England|wiki=Paul Konchesky
+4|Daniel Gabbidon|DF|Wales|wiki=Daniel Gabbidon
+4|Danny Gabbidon|DF|Wales|wiki=Danny Gabbidon
+5|Anton Ferdinand|DF|England|wiki=Anton Ferdinand
+6|George McCartney|DF|Northern Ireland|wiki=George McCartney (footballer)
+7|Christian Dailly|MF|Scotland|wiki=Christian Dailly
+8|Teddy Sheringham|FW|England|wiki=Teddy Sheringham
+9|Dean Ashton|FW|England|wiki=Dean Ashton
+10|Marlon Harewood|FW|England|wiki=Marlon Harewood
+11|Matthew Etherington|MF|England|wiki=Matthew Etherington
+12|Carlton Cole|FW|England|wiki=Carlton Cole
+13|Luis Boa Morte|MF|Portugal|wiki=Luis Boa Morte
+13|Luís Boa Morte|MF|Portugal|wiki=Luís Boa Morte
+14|John Paintsil|DF|Ghana|wiki=John Paintsil
+15|Yossi Benayoun|MF|Israel|wiki=Yossi Benayoun
+16|Javier Mascherano|MF|Argentina|wiki=Javier Mascherano
+17|Hayden Mullins|MF|England|wiki=Hayden Mullins
+18|Jonathan Spector|DF|United States|wiki=Jonathan Spector
+19|James Collins|DF|Wales|wiki=James Collins (footballer, born 1983)
+20|Nigel Reo-Coker|MF|England|wiki=Nigel Reo-Coker
+21|Robert Green|GK|England|wiki=Robert Green
+22|Tony Stokes|MF|England|wiki=Tony Stokes
+23|Jimmy Walker|GK|England|wiki=Jimmy Walker (footballer, born 1973)
+24|Mark Noble|MF|England|wiki=Mark Noble
+25|Bobby Zamora|FW|England|wiki=Bobby Zamora
+26|Shaun Newton|MF|England|wiki=Shaun Newton
+27|Calum Davenport|DF|England|wiki=Calum Davenport
+28|Kyel Reid|MF|England|wiki=Kyel Reid
+29|Lee Bowyer|MF|England|wiki=Lee Bowyer
+30|James Tomkins|DF|England|wiki=James Tomkins (footballer)
+31|Marek Štěch|GK|Czech Republic|wiki=Marek Štěch
+32|Carlos Tevez|FW|Argentina|wiki=Carlos Tevez
+33|Nigel Quashie|MF|Scotland|wiki=Nigel Quashie
+35|Matthew Upson|DF|England|wiki=Matthew Upson
+37|Kepa|FW|Spain|wiki=Kepa Blanco|club=Sevilla
+[left]
+13|Gábor Király|GK|Hungary|wiki=Gábor Király|club=Crystal Palace
+13|Stephen Bywater|GK|England|wiki=Stephen Bywater|club=Derby County
+27|Hogan Ephraim|FW|England|wiki=Hogan Ephraim|club=Colchester United

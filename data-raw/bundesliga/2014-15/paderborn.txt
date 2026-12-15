@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_SC_Paderborn_07_season
+# verified: false
+# captain: Uwe Hünemeier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Lukas Kruse|GK|Germany|wiki=Lukas Kruse
+2|Uwe Hünemeier|DF|Germany|wiki=Uwe Hünemeier
+3|Rafa|DF|Spain|wiki=Rafa (footballer, born 1985)
+4|Lukas Rupp|DF|Germany|wiki=Lukas Rupp
+5|Patrick Ziegler|DF|Germany|wiki=Patrick Ziegler
+6|Marvin Bakalorz|MF|Germany|wiki=Marvin Bakalorz
+7|Jens Wemmer|MF|Germany|wiki=Jens Wemmer
+8|Mario Vrančić|MF|Germany|wiki=Mario Vrančić
+9|Stefan Kutschke|FW|Germany|wiki=Stefan Kutschke
+10|Mahir Sağlık|FW|Turkey|wiki=Mahir Sağlık
+11|Moritz Stoppelkamp|MF|Germany|wiki=Moritz Stoppelkamp
+12|Alexander Nübel|GK|Germany|wiki=Alexander Nübel
+13|Christian Strohdiek|DF|Germany|wiki=Christian Strohdiek
+14|Thomas Bertels|MF|Germany|wiki=Thomas Bertels
+15|Elias Kachunga|FW|Germany|wiki=Elias Kachunga
+17|Alban Meha|MF|Albania|wiki=Alban Meha
+19|Nico Burchert|GK|Germany|wiki=Nico Burchert
+20|Marc Vucinovic|MF|Germany|wiki=Marc Vucinovic
+21|Daniel Brückner|MF|Germany|wiki=Daniel Brückner
+22|Michael Heinloth|DF|Germany|wiki=Michael Heinloth
+23|Mirnes Pepić|MF|Montenegro
+24|Viktor Maier|FW|Germany
+25|Martin Amedick|DF|Germany|wiki=Martin Amedick
+26|Florian Hartherz|DF|Germany|wiki=Florian Hartherz
+27|Idir Ouali|MF|Algeria|wiki=Idir Ouali
+28|Tim Welker|DF|Germany|wiki=Tim Welker
+30|Süleyman Koç|MF|Germany|wiki=Süleyman Koç
+33|Daniel Lück|GK|Germany|wiki=Daniel Lück
+34|Marvin Ducksch|FW|Germany|wiki=Marvin Ducksch|club=Dortmund
+[left]
+29|Rick ten Voorde|FW|Netherlands|wiki=Rick ten Voorde|club=FC Dordrecht
+31|Saliou Sané|FW|Germany|club=Holstein Kiel
+-|Sebastian Schonlau|MF|Germany|wiki=Sebastian Schonlau|club=SC Verl

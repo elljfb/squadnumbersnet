@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Everton_F.C._season
+# verified: false
+# captain: Phil Neville
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ján Mucha|GK|Slovakia|wiki=Ján Mucha
+2|Tony Hibbert|DF|England|wiki=Tony Hibbert
+3|Leighton Baines|DF|England|wiki=Leighton Baines
+4|Darron Gibson|MF|Republic of Ireland|wiki=Darron Gibson
+5|John Heitinga|DF|Netherlands|wiki=John Heitinga
+6|Phil Jagielka|DF|England|wiki=Phil Jagielka
+7|Nikica Jelavić|FW|Croatia|wiki=Nikica Jelavić
+8|Bryan Oviedo|MF|Costa Rica|wiki=Bryan Oviedo
+11|Kevin Mirallas|FW|Belgium|wiki=Kevin Mirallas
+14|Steven Naismith|FW|Scotland|wiki=Steven Naismith
+15|Sylvain Distin|DF|France|wiki=Sylvain Distin
+16|Thomas Hitzlsperger|MF|Germany|wiki=Thomas Hitzlsperger
+18|Phil Neville|DF|England|wiki=Phil Neville
+19|Magaye Gueye|FW|Senegal|wiki=Magaye Gueye
+20|Ross Barkley|MF|England|wiki=Ross Barkley
+21|Leon Osman|MF|England|wiki=Leon Osman
+22|Steven Pienaar|MF|South Africa|wiki=Steven Pienaar
+23|Séamus Coleman|DF|Republic of Ireland|wiki=Séamus Coleman
+24|Tim Howard|GK|United States|wiki=Tim Howard
+25|Marouane Fellaini|MF|Belgium|wiki=Marouane Fellaini
+26|John Stones|DF|England|wiki=John Stones
+27|Apostolos Vellios|FW|Greece|wiki=Apostolos Vellios
+28|Victor Anichebe|FW|Nigeria|wiki=Victor Anichebe
+30|Francisco Júnior|MF|Portugal|wiki=Francisco Júnior
+31|Matthew Kennedy|FW|Scotland|wiki=Matthew Kennedy (Scottish footballer)
+34|Shane Duffy|DF|Republic of Ireland|wiki=Shane Duffy
+42|Luke Garbutt|DF|England|wiki=Luke Garbutt
+43|Conor McAleny|FW|England|wiki=Conor McAleny
+[loaned-out]
+41|Jake Bidwell|DF|England|wiki=Jake Bidwell|club=Brentford

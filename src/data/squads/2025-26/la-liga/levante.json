@@ -1,0 +1,189 @@
+{
+  "season": "2025-26",
+  "competition": "la-liga",
+  "team": "levante",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Levante_UD_season",
+  "verified": false,
+  "captain": "xw3xf2",
+  "entries": [
+    {
+      "number": 1,
+      "player": "wxck7j",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gs8qhb",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 3,
+      "player": "ysa96e",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 4,
+      "player": "xw3xf2",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "r9mnkw",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vnzazr",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "cqbgy8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "f23wna",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6d2swf",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xhjaz9",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "n9gqvt",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "wb7nx7",
+      "status": "squad",
+      "otherClub": "Athletic Bilbao",
+      "otherTeam": "athletic-bilbao"
+    },
+    {
+      "number": 13,
+      "player": "tertf8",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "dhf5jf",
+      "status": "squad",
+      "otherClub": "Lille",
+      "otherTeam": "lille"
+    },
+    {
+      "number": 16,
+      "player": "r6n3aw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6hx2ks",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "phg37c",
+      "status": "squad",
+      "otherClub": "Real Betis",
+      "otherTeam": "betis"
+    },
+    {
+      "number": 19,
+      "player": "3a9nhs",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "j346pd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "fjb5hc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "73kkv7",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pt44pb",
+      "status": "squad",
+      "otherClub": "Celta Vigo",
+      "otherTeam": "celta-vigo"
+    },
+    {
+      "number": 24,
+      "player": "8rr53h",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xpmd33",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "3c6z87",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "zqczya",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9yhkw8",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "6jzm86",
+      "status": "loaned-out",
+      "otherClub": "Cartagena"
+    },
+    {
+      "number": null,
+      "player": "fxscx7",
+      "status": "loaned-out",
+      "otherClub": "Teruel"
+    },
+    {
+      "number": null,
+      "player": "ngth2b",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "7kafgj",
+      "status": "loaned-out",
+      "otherClub": "Valencia Mestalla"
+    },
+    {
+      "number": null,
+      "player": "2vmfsm",
+      "status": "loaned-out",
+      "otherClub": "Marítimo"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Real_Valladolid_season
+# verified: false
+# captain: Jordi Masip
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jordi Masip|GK|Spain|wiki=Jordi Masip
+2|Joaquín|DF|Spain|wiki=Joaquín Fernández Moreno
+3|Moi|DF|Spain|wiki=Moisés Delgado
+4|Kiko|DF|Spain|wiki=Kiko (Spanish footballer, born 1988)
+4|Kiko Olivas|DF|Spain|wiki=Kiko Olivas
+5|Fernando Calero|DF|Spain|wiki=Fernando Calero
+6|Luismi|MF|Spain|wiki=Luismi (footballer, born 1992)
+7|Ivi|FW|Spain|wiki=Ivi (footballer)|club=Levante
+7|Waldo Rubio|FW|Spain|wiki=Waldo Rubio
+8|Borja Fernández|MF|Spain|wiki=Borja Fernández (footballer, born 1981)
+9|Enes Ünal|FW|Turkey|wiki=Enes Ünal|club=Villarreal
+10|Óscar Plano|MF|Spain|wiki=Óscar Plano
+11|Daniele Verde|MF|Italy|wiki=Daniele Verde|club=Roma
+12|Christopher Ramos|FW|Spain|wiki=Christopher Ramos de la Flor
+12|Sergi Guardiola|FW|Spain|wiki=Sergi Guardiola
+13|Yoel|GK|Spain|wiki=Yoel Rodríguez Oterino|club=Eibar
+14|Rubén Alcaraz|MF|Spain|wiki=Rubén Alcaraz
+15|Alberto Guitián|DF|Spain|wiki=Alberto Guitián
+15|Pablo Hervías|MF|Spain|wiki=Pablo Hervías
+16|Antonio Cotán|MF|Spain|wiki=Antonio Cotán
+17|Javi Moyano|DF|Spain|wiki=Javi Moyano
+18|Antoñito|DF|Spain|wiki=Antoñito (footballer, born 1987)
+19|Toni|MF|Spain|wiki=Laureano Antonio Villa Suárez
+20|Duje Čop|FW|Croatia|wiki=Duje Čop|club=Standard Liège
+21|Míchel|MF|Spain|wiki=Míchel (footballer, born 1988)
+22|Nacho|DF|Spain|wiki=Nacho (footballer, born 1989)
+23|Anuar Tuhami|MF|Morocco|wiki=Anuar Mohamed Tuhami
+24|Keko|MF|Spain|wiki=Keko (footballer, born 1991)|club=Málaga
+27|Miguel|FW|Spain|wiki=Miguel de la Fuente Escudero
+32|Leonardo Suárez|MF|Argentina|wiki=Leonardo Suárez|club=Villarreal
+42|Stiven Plaza|FW|Ecuador|wiki=Stiven Plaza
+[loaned-out]
+-|Antonio Domínguez|MF|Spain|wiki=Antonio Domínguez Sacramento|club=Sabadell
+-|Churripi|GK|Spain|wiki=José Antonio Caro (footballer, born 1994)|club=Albacete
+-|David Mayoral|MF|Spain|wiki=David Mayoral|club=Alcorcón
+-|Fede|MF|Spain|wiki=Fede San Emeterio|club=Granada

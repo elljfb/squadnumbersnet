@@ -1,0 +1,202 @@
+{
+  "season": "2023-24",
+  "competition": "bundesliga",
+  "team": "mainz",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_1._FSV_Mainz_05_season",
+  "verified": false,
+  "captain": "6fkh65",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jt8qyv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "54n48j",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "epjk9c",
+      "status": "squad",
+      "otherClub": "Liverpool",
+      "otherTeam": "liverpool"
+    },
+    {
+      "number": 4,
+      "player": "agasft",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7tnktx",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "3qg5z8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "wjwe29",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "k7wq4e",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "e35y3r",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "g5rstf",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zdawq6",
+      "status": "squad",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 14,
+      "player": "3ateb2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mw9dff",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kkkgtf",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6h243k",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "p82hnd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "927kxg",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "5b2q9t",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "hq23wr",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "vweemg",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jjee2a",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "nfwxf7",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "x9jcaz",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6fkh65",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "52ra5x",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "e776e3",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "rdqfjd",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "qj5gd8",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "rph3ap",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "hbsd35",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "8qrakm",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "pbkw5v",
+      "status": "loaned-out",
+      "otherClub": "Austria Lustenau"
+    },
+    {
+      "number": null,
+      "player": "mmm7q5",
+      "status": "loaned-out",
+      "otherClub": "Huddersfield Town",
+      "otherTeam": "huddersfield-town"
+    },
+    {
+      "number": null,
+      "player": "c9p822",
+      "status": "loaned-out",
+      "otherClub": "SV Sandhausen"
+    },
+    {
+      "number": null,
+      "player": "wkf9ec",
+      "status": "loaned-out",
+      "otherClub": "Eintracht Braunschweig",
+      "otherTeam": "eintracht-braunschweig"
+    },
+    {
+      "number": null,
+      "player": "cr9qw8",
+      "status": "loaned-out",
+      "otherClub": "Karlsruher SC",
+      "otherTeam": "karlsruher"
+    }
+  ]
+}

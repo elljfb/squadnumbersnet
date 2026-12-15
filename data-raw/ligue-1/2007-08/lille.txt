@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Lille_OSC_season
+# verified: false
+# captain: Grégory Tafforeau
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Tony Sylva|GK|Senegal|wiki=Tony Mario Sylva
+2|Mathieu Debuchy|MF|France|wiki=Mathieu Debuchy
+3|Samuel Robail|MF|France|wiki=Samuel Robail
+4|Jérémy Taravel|DF|France|wiki=Jérémy Taravel
+6|Pierre-Alain Frau|FW|France|wiki=Pierre-Alain Frau
+7|Yohan Cabaye|MF|France|wiki=Yohan Cabaye
+8|Michel Fernandes Bastos|DF|Brazil|wiki=Michel Fernandes Bastos
+9|Patrick Kluivert|FW|Netherlands|wiki=Patrick Kluivert
+10|Ludovic Obraniak|MF|Poland|wiki=Ludovic Obraniak
+11|Souleymane Youla|FW|Guinea|wiki=Souleymane Youla
+12|Kamulete Makiese|FW|France|wiki=Kamulete Makiese
+13|Nicolas Fauvergue|FW|France|wiki=Nicolas Fauvergue
+14|Luis Alfredo Yanes Padilla|MF|Colombia|wiki=Luis Alfredo Yanes Padilla
+15|Emerson da Conceição|DF|Brazil|wiki=Emerson da Conceição
+16|Grégory Malicki|GK|France|wiki=Grégory Malicki
+17|Jean Makoun|MF|Cameroon|wiki=Jean Makoun
+18|Franck Beria|DF|Madagascar|wiki=Franck Beria
+19|Peter Franquart|DF|France|wiki=Peter Franquart
+20|Grégory Tafforeau|DF|France|wiki=Grégory Tafforeau
+21|Marko Marić|MF|Croatia|wiki=Marko Marić (footballer, born 1983)
+22|Aurélien Chedjou|MF|Cameroon|wiki=Aurélien Chedjou
+23|Adil Rami|DF|Morocco|wiki=Adil Rami
+24|Rio Mavuba|MF|France|wiki=Rio Mavuba|club=Villarreal CF
+25|Nicolas Plestan|DF|France|wiki=Nicolas Plestan
+26|Stephan Lichtsteiner|DF|Switzerland|wiki=Stephan Lichtsteiner
+27|Kevin Mirallas|FW|Belgium|wiki=Kevin Mirallas
+28|Henri Ewane-Elong|DF|Cameroon|wiki=Henri Ewane-Elong
+29|Stéphane Dumont|MF|France|wiki=Stéphane Dumont
+30|Laurent Pichon|GK|France|wiki=Laurent Pichon
+33|Eden Hazard|MF|Belgium|wiki=Eden Hazard
+34|Badis Lebbihi|DF|Algeria|wiki=Badis Lebbihi
+35|Omar Benzerga|MF|France|wiki=Omar Benzerga
+40|Alexander Oukidja|GK|France|wiki=Alexander Oukidja
+[left]
+3|Alexis Zywiecki|DF|France|wiki=Alexis Zywiecki|club=Dijon FCO
+5|Larson Touré|FW|France|wiki=Larson Touré|club=Grenoble Foot 38
+5|Rafael Schmitz|DF|Brazil|wiki=Rafael Schmitz|club=Birmingham City
+6|Emra Tahirović|FW|Sweden|wiki=Emra Tahirović|club=FC Zürich
+6|Flavien Le Postollec|MF|Ivory Coast|wiki=Flavien Le Postollec|club=FC Brussels
+10|Daniel Gygax|MF|Switzerland|wiki=Daniel Gygax|club=FC Metz
+32|Yohan Lacroix|GK|France|wiki=Yohan Lacroix|club=L'Entente SSG
+-|Dieudonné Owona|DF|Cameroon|wiki=Dieudonné Owona|club=FC Brussels

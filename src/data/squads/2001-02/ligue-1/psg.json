@@ -1,0 +1,183 @@
+{
+  "season": "2001-02",
+  "competition": "ligue-1",
+  "team": "psg",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Paris_Saint-Germain_FC_season",
+  "verified": false,
+  "captain": "6mmjn6",
+  "entries": [
+    {
+      "number": 1,
+      "player": "x4pwvr",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "9qtv74",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "5vthwj",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tyn9eq",
+      "status": "squad",
+      "otherClub": "Barcelona B"
+    },
+    {
+      "number": 5,
+      "player": "3fxxkz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6mmjn6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "78wdtd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "pz8gx3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2234ga",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wcaydf",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8akg5j",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "p3c2st",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "h952zz",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "wqpw6d",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "axwt76",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6qtm72",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "g28pzw",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "gkfwbm",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2pstgv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "2w67tj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ef3n5n",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "nb3vm9",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "k2njqk",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "8q6j43",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "ezhzpg",
+      "status": "squad",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    },
+    {
+      "number": 11,
+      "player": "f3pcxh",
+      "status": "left",
+      "otherClub": "Newcastle United",
+      "otherTeam": "newcastle-united"
+    },
+    {
+      "number": 14,
+      "player": "fasyx9",
+      "status": "left",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 15,
+      "player": "4sqm58",
+      "status": "left",
+      "otherClub": "Newcastle United",
+      "otherTeam": "newcastle-united"
+    },
+    {
+      "number": 17,
+      "player": "sgaz9b",
+      "status": "left",
+      "otherClub": "Martigues"
+    },
+    {
+      "number": 25,
+      "player": "qsykkb",
+      "status": "left",
+      "otherClub": "AEK Athens"
+    },
+    {
+      "number": 26,
+      "player": "b377kr",
+      "status": "left",
+      "otherClub": "Montpelier"
+    },
+    {
+      "number": 27,
+      "player": "cmzrs3",
+      "status": "left",
+      "otherClub": "Martigues"
+    }
+  ]
+}

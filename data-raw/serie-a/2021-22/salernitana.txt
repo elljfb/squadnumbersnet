@@ -1,0 +1,59 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_US_Salernitana_1919_season
+# verified: false
+# captain: Franck Ribéry
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Vincenzo Fiorillo|GK|Italy|wiki=Vincenzo Fiorillo
+2|Mamadou Coulibaly|MF|Senegal|wiki=Mamadou Coulibaly (footballer, born 1999)|club=Udinese
+3|Matteo Ruggeri|DF|Italy|wiki=Matteo Ruggeri|club=Atalanta
+4|Paweł Jaroszyński|DF|Poland|wiki=Paweł Jaroszyński|club=Genoa
+5|Frédéric Veseli|DF|Albania|wiki=Frédéric Veseli
+6|Stefan Strandberg|DF|Norway|wiki=Stefan Strandberg
+7|Franck Ribéry|MF|France|wiki=Franck Ribéry
+8|Andrea Schiavone|MF|Italy|wiki=Andrea Schiavone (footballer)
+9|Federico Bonazzoli|FW|Italy|wiki=Federico Bonazzoli|club=Sampdoria
+10|Simone Verdi|FW|Italy|wiki=Simone Verdi|club=Torino
+11|Milan Đurić|FW|Bosnia and Herzegovina|wiki=Milan Đurić (footballer, born 1990)
+12|Antonio Russo|GK|Italy|wiki=Antonio Russo (footballer)
+13|Éderson|MF|Brazil|wiki=Éderson (footballer, born 1999)
+14|Francesco Di Tacchio|MF|Italy|wiki=Francesco Di Tacchio
+15|Emil Bohinen|MF|Norway|wiki=Emil Bohinen|club=CSKA Moscow
+16|Ivan Radovanović|MF|Serbia|wiki=Ivan Radovanović
+17|Federico Fazio|DF|Argentina|wiki=Federico Fazio
+18|Lassana Coulibaly|MF|Mali|wiki=Lassana Coulibaly
+19|Luca Ranieri|DF|Italy|wiki=Luca Ranieri|club=Fiorentina
+20|Grigoris Kastanos|MF|Cyprus|wiki=Grigoris Kastanos|club=Juventus
+21|Nadir Zortea|DF|Italy|wiki=Nadir Zortea|club=Atalanta
+22|Joel Obi|MF|Nigeria|wiki=Joel Obi
+23|Norbert Gyömbér|DF|Slovakia|wiki=Norbert Gyömbér
+24|Wajdi Kechrida|DF|Tunisia|wiki=Wajdi Kechrida
+25|Radu Drăgușin|DF|Romania|wiki=Radu Drăgușin|club=Juventus
+28|Leonardo Capezzi|MF|Italy|wiki=Leonardo Capezzi
+30|Pasquale Mazzocchi|MF|Italy|wiki=Pasquale Mazzocchi|club=Venezia
+31|Riccardo Gagliolo|DF|Sweden|wiki=Riccardo Gagliolo
+33|Filippo Delli Carri|DF|Italy|wiki=Filippo Delli Carri|club=Juventus
+55|Luigi Sepe|GK|Italy|wiki=Luigi Sepe|club=Parma
+63|Edoardo Vergani|FW|Italy|wiki=Edoardo Vergani
+72|Vid Belec|GK|Slovenia|wiki=Vid Belec
+87|Mikael|FW|Brazil|wiki=Mikael (footballer, born 1999)|club=Sport Recife
+88|Diego Perotti|FW|Argentina|wiki=Diego Perotti
+99|Lys Mousset|FW|France|wiki=Lys Mousset|club=Sheffield United
+[loaned-out]
+-|Agostino Del Regno|MF|Italy|wiki=Agostino Del Regno|club=Paganese
+-|Alessandro Micai|GK|Italy|wiki=Alessandro Micai|club=Reggina
+-|Carmine Iannone|MF|Italy|wiki=Carmine Iannone|club=Paganese
+-|Edoardo Iannoni|MF|Italy|wiki=Edoardo Iannoni|club=Ancona-Matelica
+-|Filippo D'Andrea|FW|Italy|wiki=Filippo D'Andrea|club=Teramo
+-|Francesco Orlando|MF|Italy|wiki=Francesco Orlando (footballer)|club=Alessandria
+-|Gaetano Vitale|MF|Italy|wiki=Gaetano Vitale|club=Seregno
+-|Gioacchino Galeotafiore|DF|Italy|wiki=Gioacchino Galeotafiore|club=Seregno
+-|Giuseppe Fella|FW|Italy|wiki=Giuseppe Fella|club=Palermo
+-|Julian Kristoffersen|FW|Norway|wiki=Julian Kristoffersen|club=Cosenza
+-|Kaleb Jimenez Castillo|MF|Spain|wiki=Kaleb Jimenez Castillo|club=Seregno
+-|Luka Bogdan|DF|Croatia|wiki=Luka Bogdan|club=Ternana
+-|Michele Cavion|MF|Italy|wiki=Michele Cavion|club=Vicenza
+-|Mirko Esposito|DF|Italy|wiki=Mirko Esposito|club=Mantova
+-|Reda Boultam|MF|Netherlands|wiki=Reda Boultam|club=Cosenza
+-|Sanasi Sy|DF|France|wiki=Sanasi Sy|club=Cosenza
+-|Simy|FW|Nigeria|wiki=Simeon Nwankwo|club=Parma
+-|Valerio Mantovani|DF|Italy|wiki=Valerio Mantovani|club=Alessandria

@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_1._FSV_Mainz_05_season
+# verified: false
+# captain: Moussa Niakhaté
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Finn Dahmen|GK|Germany|wiki=Finn Dahmen
+3|Aarón Martín|DF|Spain|wiki=Aarón Martín (footballer, born 1997)
+4|Jerry St. Juste|DF|Netherlands|wiki=Jerry St. Juste
+5|Jean-Paul Boëtius|MF|Netherlands|wiki=Jean-Paul Boëtius
+6|Anton Stach|MF|Germany|wiki=Anton Stach
+7|Lee Jae-sung|MF|South Korea|wiki=Lee Jae-sung (footballer, born 1992)
+8|Leandro Barreiro|MF|Luxembourg|wiki=Leandro Barreiro
+9|Karim Onisiwo|FW|Austria|wiki=Karim Onisiwo
+11|Marcus Ingvartsen|FW|Denmark|wiki=Marcus Ingvartsen|club=Union Berlin
+16|Stefan Bell|DF|Germany|wiki=Stefan Bell
+18|Daniel Brosinski|DF|Germany|wiki=Daniel Brosinski
+19|Moussa Niakhaté|DF|France|wiki=Moussa Niakhaté
+22|Kevin Stöger|MF|Austria|wiki=Kevin Stöger
+23|Anderson Lucoqui|DF|Angola|wiki=Anderson Lucoqui
+24|Merveille Papela|MF|Germany|wiki=Merveille Papela
+25|Niklas Tauer|MF|Germany|wiki=Niklas Tauer
+26|Paul Nebel|MF|Germany|wiki=Paul Nebel
+27|Robin Zentner|GK|Germany|wiki=Robin Zentner
+29|Jonathan Burkardt|FW|Germany|wiki=Jonathan Burkardt
+30|Silvan Widmer|DF|Switzerland|wiki=Silvan Widmer
+31|Dominik Kohr|MF|Germany|wiki=Dominik Kohr|club=Eintracht Frankfurt
+32|Lasse Rieß|GK|Germany
+33|Omer Hanin|GK|Israel|wiki=Omer Hanin
+34|David Nemeth|DF|Austria|wiki=David Nemeth
+35|Stephan Fürstner|MF|Germany|wiki=Stephan Fürstner
+36|Kaito Mizuta|MF|Japan|wiki=Kaito Mizuta
+37|Delano Burgzorg|FW|Netherlands|wiki=Delano Burgzorg|club=Heracles Almelo
+38|Ben Bobzien|FW|Germany
+42|Alexander Hack|DF|Germany|wiki=Alexander Hack
+43|Romario Rösch|MF|Germany|wiki=Romario Rösch
+[loaned-out]
+-|Abass Issah|FW|Ghana|wiki=Abass Issah|club=Rijeka
+-|Dimitri Lavalée|DF|Belgium|wiki=Dimitri Lavalée|club=Sint-Truiden
+-|Edimilson Fernandes|MF|Switzerland|wiki=Edimilson Fernandes|club=Young Boys
+-|Jean-Philippe Mateta|FW|France|wiki=Jean-Philippe Mateta|club=Crystal Palace
+-|Jonathan Meier|DF|Germany|wiki=Jonathan Meier|club=Hansa Rostock
+-|Luca Kilian|DF|Germany|wiki=Luca Kilian|club=FC Köln
+-|Marlon Mustapha|FW|Austria|wiki=Marlon Mustapha|club=Admira Wacker
+-|Ronaël Pierre-Gabriel|DF|France|wiki=Ronaël Pierre-Gabriel|club=Brest

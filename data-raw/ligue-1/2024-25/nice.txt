@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_OGC_Nice_season
+# verified: false
+# captain: Dante
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marcin Bułka|GK|Poland|wiki=Marcin Bułka
+2|Ali Abdi|DF|Tunisia|wiki=Ali Abdi (footballer)
+4|Dante|DF|Brazil|wiki=Dante (footballer)
+5|Mohamed Abdelmonem|DF|Egypt|wiki=Mohamed Abdelmonem
+6|Hicham Boudaoui|MF|Algeria|wiki=Hicham Boudaoui
+7|Jérémie Boga|FW|Ivory Coast|wiki=Jérémie Boga
+8|Pablo Rosario|MF|Netherlands|wiki=Pablo Rosario
+9|Terem Moffi|FW|Nigeria|wiki=Terem Moffi
+10|Sofiane Diop|FW|Morocco|wiki=Sofiane Diop
+11|Morgan Sanson|MF|France|wiki=Morgan Sanson
+15|Youssoufa Moukoko|FW|Germany|wiki=Youssoufa Moukoko|club=Borussia Dortmund
+19|Badredine Bouanani|MF|Algeria|wiki=Badredine Bouanani
+20|Tom Louchet|DF|France|wiki=Tom Louchet
+22|Tanguy Ndombele|MF|France|wiki=Tanguy Ndombele
+24|Gaëtan Laborde|FW|France|wiki=Gaëtan Laborde
+25|Mohamed-Ali Cho|FW|France|wiki=Mohamed-Ali Cho
+26|Melvin Bard|DF|France|wiki=Melvin Bard
+28|Baptiste Santamaria|MF|France|wiki=Baptiste Santamaria|club=Rennes
+29|Evann Guessand|FW|Ivory Coast|wiki=Evann Guessand
+31|Maxime Dupé|GK|France|wiki=Maxime Dupé
+33|Antoine Mendy|DF|Senegal|wiki=Antoine Mendy (footballer)
+44|Amidou Doumbouya|DF|France|wiki=Amidou Doumbouya
+45|Victor Orakpo|FW|Nigeria|wiki=Victor Orakpo
+55|Youssouf Ndayishimiye|MF|Burundi|wiki=Youssouf Ndayishimiye
+64|Moïse Bombito|DF|Canada|wiki=Moïse Bombito
+77|Teddy Boulhendi|GK|Algeria|wiki=Teddy Boulhendi
+92|Jonathan Clauss|DF|France|wiki=Jonathan Clauss
+[loaned-out]
+-|Aliou Baldé|FW|Guinea|wiki=Aliou Baldé|club=Lausanne-Sport
+-|Ayoub Amraoui|DF|Morocco|wiki=Ayoub Amraoui|club=Martigues
+-|Billal Brahimi|MF|Algeria|wiki=Billal Brahimi|club=Sint-Truiden
+-|Issiaga Camara|MF|Guinea|wiki=Issiaga Camara (footballer, born 2005)|club=Dijon
+-|Jean-Clair Todibo|DF|France|wiki=Jean-Clair Todibo|club=West Ham United
+-|Mattia Viti|DF|Italy|wiki=Mattia Viti|club=Empoli
+-|Rareș Ilie|MF|Romania|wiki=Rareș Ilie|club=Catanzaro

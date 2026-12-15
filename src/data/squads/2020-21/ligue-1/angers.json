@@ -1,0 +1,184 @@
+{
+  "season": "2020-21",
+  "competition": "ligue-1",
+  "team": "angers",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Angers_SCO_season",
+  "verified": false,
+  "captain": "8aak5e",
+  "entries": [
+    {
+      "number": 1,
+      "player": "6fv7e4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "q4thg4",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tkrfj3",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "8aak5e",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "357yca",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "3mwgtk",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "hzqxx6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "b4ynfp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "7zzc5y",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "rcxtqd",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "cbv3ty",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6sp2c6",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2mj5m8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jbz6e9",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "t3zm2x",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "xqqfmf",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 19,
+      "player": "tp5bea",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "yy4qzz",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "jvp62s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6kxbb9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ndq9g7",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "6najd3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "zaz242",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "4vk5qm",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "qg4k6p",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "rzq9w6",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "wxcq88",
+      "status": "squad",
+      "otherClub": "FC Sion"
+    },
+    {
+      "number": 32,
+      "player": "g9rr25",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "etqafh",
+      "status": "loaned-out",
+      "otherClub": "Burnley",
+      "otherTeam": "burnley"
+    },
+    {
+      "number": null,
+      "player": "bj58fz",
+      "status": "loaned-out",
+      "otherClub": "SO Cholet"
+    },
+    {
+      "number": null,
+      "player": "s4qetk",
+      "status": "loaned-out",
+      "otherClub": "Sivasspor"
+    },
+    {
+      "number": null,
+      "player": "kx2xsb",
+      "status": "loaned-out",
+      "otherClub": "FC Sion"
+    },
+    {
+      "number": null,
+      "player": "qhwxef",
+      "status": "loaned-out",
+      "otherClub": "Wolverhampton"
+    }
+  ]
+}

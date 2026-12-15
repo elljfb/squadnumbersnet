@@ -1,0 +1,151 @@
+{
+  "season": "2006-07",
+  "competition": "bundesliga",
+  "team": "hertha-bsc",
+  "source": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Hertha_BSC_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 3,
+      "player": "a9fspf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kherww",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "cp7b64",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "8vjrqh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "96rw9d",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bj8zsr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "d7wtxh",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "nb85qy",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ypwdq9",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "295awh",
+      "status": "squad",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": 14,
+      "player": "shpb4h",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "yfjtfb",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "72gmdm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "y9qmva",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "8y29rx",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6qamjg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ekwfa2",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "tqkmh7",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "y5tzt5",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "ttmvg8",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "4572fe",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rm357x",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "dmsh7t",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "dzdcbm",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "y7pz46",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "q2pf56",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "bse8f6",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "3bkkze",
+      "status": "squad"
+    }
+  ]
+}

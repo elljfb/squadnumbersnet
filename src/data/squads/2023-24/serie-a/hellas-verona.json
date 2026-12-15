@@ -1,0 +1,291 @@
+{
+  "season": "2023-24",
+  "competition": "serie-a",
+  "team": "hellas-verona",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Hellas_Verona_FC_season",
+  "verified": false,
+  "captain": "nt293g",
+  "entries": [
+    {
+      "number": 1,
+      "player": "5946zt",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "d56sxn",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "hvt3dn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "wghcgh",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "nt293g",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "sk5ptt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "zq44wk",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jxddbn",
+      "status": "squad",
+      "otherClub": "Charlotte FC"
+    },
+    {
+      "number": 13,
+      "player": "mne9nc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2b3zmh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mz6ewe",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "rp67ne",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "gdmgre",
+      "status": "squad",
+      "otherClub": "Nantes",
+      "otherTeam": "nantes"
+    },
+    {
+      "number": 19,
+      "player": "hgmwes",
+      "status": "squad",
+      "otherClub": "Sporting Lisbon"
+    },
+    {
+      "number": 21,
+      "player": "zkddsd",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "gaxem6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "cnbzds",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "qbpegz",
+      "status": "squad",
+      "otherClub": "Hertha BSC",
+      "otherTeam": "hertha-bsc"
+    },
+    {
+      "number": 27,
+      "player": "dknbzp",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "ey2sbn",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "fy89gh",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "cmkwfs",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "4s2855",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "ghcnsw",
+      "status": "squad",
+      "otherClub": "Vitória"
+    },
+    {
+      "number": 38,
+      "player": "5ghwpk",
+      "status": "squad",
+      "otherClub": "Charleroi"
+    },
+    {
+      "number": 42,
+      "player": "w4rdsw",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "nrh96z",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 99,
+      "player": "pp962e",
+      "status": "squad",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": null,
+      "player": "q799wx",
+      "status": "loaned-out",
+      "otherClub": "Monterosi"
+    },
+    {
+      "number": null,
+      "player": "6jqhtf",
+      "status": "loaned-out",
+      "otherClub": "Triestina"
+    },
+    {
+      "number": null,
+      "player": "m3ytm7",
+      "status": "loaned-out",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": null,
+      "player": "hakqkc",
+      "status": "loaned-out",
+      "otherClub": "De Graafschap"
+    },
+    {
+      "number": null,
+      "player": "5nseap",
+      "status": "loaned-out",
+      "otherClub": "Mantova"
+    },
+    {
+      "number": null,
+      "player": "vwbtbv",
+      "status": "loaned-out",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": null,
+      "player": "smcp7z",
+      "status": "loaned-out",
+      "otherClub": "Arzignano"
+    },
+    {
+      "number": null,
+      "player": "tbymq5",
+      "status": "loaned-out",
+      "otherClub": "Montebelluna"
+    },
+    {
+      "number": null,
+      "player": "xq8nae",
+      "status": "loaned-out",
+      "otherClub": "Arzignano"
+    },
+    {
+      "number": null,
+      "player": "vypxxb",
+      "status": "loaned-out",
+      "otherClub": "Arzignano"
+    },
+    {
+      "number": null,
+      "player": "jvweya",
+      "status": "loaned-out",
+      "otherClub": "Pergolettese"
+    },
+    {
+      "number": null,
+      "player": "sf8e8r",
+      "status": "loaned-out",
+      "otherClub": "Fatih Karagümrük"
+    },
+    {
+      "number": null,
+      "player": "dqg3jz",
+      "status": "loaned-out",
+      "otherClub": "Fortuna Sittard"
+    },
+    {
+      "number": null,
+      "player": "8n7y3w",
+      "status": "loaned-out",
+      "otherClub": "Fatih Karagümrük"
+    },
+    {
+      "number": null,
+      "player": "re7zr8",
+      "status": "loaned-out",
+      "otherClub": "Basel"
+    },
+    {
+      "number": null,
+      "player": "mk4382",
+      "status": "loaned-out",
+      "otherClub": "Aris Limassol"
+    },
+    {
+      "number": null,
+      "player": "93fjf7",
+      "status": "loaned-out",
+      "otherClub": "Cosenza"
+    },
+    {
+      "number": null,
+      "player": "aq6t2q",
+      "status": "loaned-out",
+      "otherClub": "Pro Sesto"
+    },
+    {
+      "number": null,
+      "player": "9hs2pq",
+      "status": "loaned-out",
+      "otherClub": "Ankaragücü"
+    },
+    {
+      "number": null,
+      "player": "md6nnd",
+      "status": "loaned-out",
+      "otherClub": "Lucchese"
+    },
+    {
+      "number": null,
+      "player": "wc6ezg",
+      "status": "loaned-out",
+      "otherClub": "Bari",
+      "otherTeam": "bari"
+    }
+  ]
+}

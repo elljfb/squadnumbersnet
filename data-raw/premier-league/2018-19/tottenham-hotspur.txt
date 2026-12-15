@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Tottenham_Hotspur_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Hugo Lloris|GK|France|wiki=Hugo Lloris
+2|Kieran Trippier|DF|England|wiki=Kieran Trippier
+3|Danny Rose|DF|England|wiki=Danny Rose (footballer, born 1990)
+4|Toby Alderweireld|DF|Belgium|wiki=Toby Alderweireld
+5|Jan Vertonghen|DF|Belgium|wiki=Jan Vertonghen
+6|Davinson Sánchez|DF|Colombia|wiki=Davinson Sánchez
+7|Son Heung-min|FW|South Korea|wiki=Son Heung-min
+8|Harry Winks|MF|England|wiki=Harry Winks
+9|Vincent Janssen|FW|Netherlands|wiki=Vincent Janssen
+10|Harry Kane|FW|England|wiki=Harry Kane
+11|Erik Lamela|FW|Argentina|wiki=Erik Lamela
+12|Victor Wanyama|MF|Kenya|wiki=Victor Wanyama
+13|Michel Vorm|GK|Netherlands|wiki=Michel Vorm
+14|Georges-Kévin Nkoudou|FW|France|wiki=Georges-Kévin Nkoudou
+15|Eric Dier|MF|England|wiki=Eric Dier
+16|Kyle Walker-Peters|DF|England|wiki=Kyle Walker-Peters
+17|Moussa Sissoko|MF|France|wiki=Moussa Sissoko
+18|Fernando Llorente|FW|Spain|wiki=Fernando Llorente
+20|Dele Alli|MF|England|wiki=Dele Alli
+21|Juan Foyth|DF|Argentina|wiki=Juan Foyth
+22|Paulo Gazzaniga|GK|Argentina|wiki=Paulo Gazzaniga
+23|Christian Eriksen|MF|Denmark|wiki=Christian Eriksen
+24|Serge Aurier|DF|Ivory Coast|wiki=Serge Aurier
+25|Josh Onomah|MF|England|wiki=Josh Onomah
+27|Lucas Moura|FW|Brazil|wiki=Lucas Moura
+33|Ben Davies|DF|Wales|wiki=Ben Davies (footballer, born 1993)
+38|Cameron Carter-Vickers|DF|United States|wiki=Cameron Carter-Vickers
+40|Luke Amos|MF|England|wiki=Luke Amos
+52|Oliver Skipp|MF|England|wiki=Oliver Skipp

@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David James|GK|England|wiki=David James (footballer, born 1970)
+2|David Sommeil|DF|France|wiki=David Sommeil
+3|Ben Thatcher|DF|Wales|wiki=Ben Thatcher
+4|Tuomas Haapala|MF|Finland|wiki=Tuomas Haapala
+5|Sylvain Distin|DF|France|wiki=Sylvain Distin
+6|Claudio Reyna|MF|United States|wiki=Claudio Reyna
+8|Joey Barton|MF|England|wiki=Joey Barton
+9|Andy Cole|FW|England|wiki=Andy Cole
+10|Antoine Sibierski|MF|France|wiki=Antoine Sibierski
+11|Darius Vassell|FW|England|wiki=Darius Vassell
+12|Nicky Weaver|GK|England|wiki=Nicky Weaver
+14|Kiki Musampa|MF|Netherlands|wiki=Kiki Musampa|club=Atlético Madrid
+16|Nedum Onuoha|DF|England|wiki=Nedum Onuoha
+17|Sun Jihai|DF|China|wiki=Sun Jihai
+18|Danny Mills|DF|England|wiki=Danny Mills
+19|Albert Riera|MF|Spain|wiki=Albert Riera|club=Espanyol
+20|Georgios Samaras|FW|Greece|wiki=Georgios Samaras
+22|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne
+25|Geert De Vlieger|GK|Belgium|wiki=Geert De Vlieger
+26|Matt Mills|DF|England|wiki=Matt Mills
+27|Mikkel Bischoff|DF|Denmark|wiki=Mikkel Bischoff
+28|Trevor Sinclair|MF|England|wiki=Trevor Sinclair
+33|Kasper Schmeichel|GK|Denmark|wiki=Kasper Schmeichel
+36|Karl Bermingham|FW|Republic of Ireland|wiki=Karl Bermingham
+37|Ian Bennett|MF|England
+38|Stephen Ireland|MF|Republic of Ireland|wiki=Stephen Ireland
+40|Lee Croft|MF|England|wiki=Lee Croft
+41|Stephen Jordan|DF|England|wiki=Stephen Jordan (footballer)
+42|Bradley Wright-Phillips|FW|England|wiki=Bradley Wright-Phillips
+43|Ishmael Miller|FW|England|wiki=Ishmael Miller
+44|Willo Flood|MF|Republic of Ireland|wiki=Willo Flood
+45|Micah Richards|DF|England|wiki=Micah Richards
+[left]
+7|Robbie Fowler|FW|England|wiki=Robbie Fowler|club=Liverpool
+20|Yasser Hussein|MF|Qatar|wiki=Hussein Yasser
+31|Jonathan D'Laryea|MF|England|wiki=Jonathan D'Laryea|club=Mansfield Town

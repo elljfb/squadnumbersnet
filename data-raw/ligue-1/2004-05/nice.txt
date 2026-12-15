@@ -1,0 +1,30 @@
+# source: https://it.wikipedia.org/wiki/Olympique_Gymnaste_Club_de_Nice_C%C3%B4te_d'Azur_2004-2005
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Damien Grégorini|GK|France|wiki=Damien Gregorini
+2|Cédric Varrault|DF|France|wiki=Cédric Varrault
+3|José Cobos|DF|France|wiki=José Cobos (footballer)
+4|Jean-Paul Kalala|MF|DR Congo|wiki=Jean-Paul Kalala
+5|François Grenet|MF|France|wiki=François Grenet
+6|Olivier Echouafni|MF|France|wiki=Olivier Echouafni
+7|Roberto Bisconti|MF|Belgium|wiki=Roberto Bisconti
+8|Ederson|MF|Brazil|wiki=Ederson (footballer, born January 1986)
+10|Serge Dié|MF|Ivory Coast|wiki=Serge Dié
+11|Edgaras Jankauskas|FW|Lithuania|wiki=Edgaras Jankauskas
+13|Jacques Abardonado|DF|France|wiki=Jacques Abardonado
+14|Florent Balmont|MF|France|wiki=Florent Balmont
+15|Florian Jarjat|DF|France|wiki=Florian Jarjat
+16|Bruno Valencony|GK|France|wiki=Bruno Valencony
+17|Sammy Traoré|DF|Mali|wiki=Sammy Traoré
+18|Sébastien Roudet|MF|France|wiki=Sébastien Roudet
+19|Marama Vahirua|FW|France|wiki=Marama Vahirua
+20|Franco Dolci|MF|Argentina|wiki=Franco Dolci
+21|Martin Djetou|DF|France|wiki=Martin Djetou
+22|Kamel Larbi|MF|Algeria|wiki=Kamel Larbi
+23|Thibault Scotto|MF|France|wiki=Thibault Scotto
+24|Victor Agali|FW|Nigeria|wiki=Victor Agali
+25|Christophe Meslin|FW|France|wiki=Christophe Meslin
+27|Yoann Bigné|MF|France|wiki=Yoann Bigné
+30|Hilaire Munoz|GK|France

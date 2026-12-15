@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_VfL_Bochum_season
+# verified: false
+# captain: Anthony Losilla
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manuel Riemann|GK|Germany|wiki=Manuel Riemann
+2|Cristian Gamboa|DF|Costa Rica|wiki=Cristian Gamboa
+3|Danilo Soares|DF|Brazil|wiki=Danilo Soares
+4|Erhan Mašović|DF|Serbia|wiki=Erhan Mašović
+5|Bernardo|DF|Brazil|wiki=Bernardo (footballer, born 1995)
+6|Patrick Osterhage|MF|Germany|wiki=Patrick Osterhage
+7|Kevin Stöger|MF|Austria|wiki=Kevin Stöger
+8|Anthony Losilla|MF|France|wiki=Anthony Losilla
+9|Gonçalo Paciência|FW|Portugal|wiki=Gonçalo Paciência|club=Celta Vigo
+9|Simon Zoller|FW|Germany|wiki=Simon Zoller
+10|Philipp Förster|MF|Germany|wiki=Philipp Förster
+11|Takuma Asano|FW|Japan|wiki=Takuma Asano
+13|Lukas Daschner|MF|Germany|wiki=Lukas Daschner
+14|Tim Oermann|DF|Germany|wiki=Tim Oermann
+15|Felix Passlack|DF|Germany|wiki=Felix Passlack
+16|Andreas Luthe|GK|Germany|wiki=Andreas Luthe
+17|Agon Elezi|MF|North Macedonia|wiki=Agon Elezi
+18|Jordi Osei-Tutu|DF|Ghana|wiki=Jordi Osei-Tutu
+19|Matúš Bero|MF|Slovakia|wiki=Matúš Bero
+20|Ivan Ordets|DF|Ukraine|wiki=Ivan Ordets|club=Dynamo Moscow
+21|Michael Esser|GK|Germany|wiki=Michael Esser
+22|Christopher Antwi-Adjei|FW|Ghana|wiki=Christopher Antwi-Adjei
+23|Niclas Thiede|GK|Germany|wiki=Niclas Thiede
+24|Mats Pannewig|MF|Germany|wiki=Mats Pannewig
+25|Mohammed Tolba|DF|Egypt
+27|Moritz Kwarteng|MF|Germany|wiki=Moritz Kwarteng
+29|Moritz Broschinski|FW|Germany|wiki=Moritz Broschinski
+30|Moritz Römling|DF|Germany|wiki=Moritz Römling
+31|Keven Schlotterbeck|DF|Germany|wiki=Keven Schlotterbeck|club=SC Freiburg
+32|Maximilian Wittek|DF|Germany|wiki=Maximilian Wittek
+33|Philipp Hofmann|FW|Germany|wiki=Philipp Hofmann
+41|Noah Loosli|DF|Switzerland|wiki=Noah Loosli
+[loaned-out]
+-|Gerrit Holtmann|FW|Philippines|wiki=Gerrit Holtmann|club=Darmstadt 98
+-|Paul Grave|GK|Germany|club=Wuppertaler SV

@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Siena_2007-2008
+# verified: false
+# captain: Simone Vergassola
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Alexander Manninger|GK|Austria|wiki=Alex Manninger
+2|Ricardo Verón|MF|Argentina|wiki=Ricardo Verón
+5|Paul Codrea|MF|Romania|wiki=Paul Codrea
+6|Houssine Kharja|MF|Morocco|wiki=Houssine Kharja
+7|Mario Frick|FW|Liechtenstein|wiki=Mario Frick (footballer)
+8|Simone Vergassola|MF|Italy|wiki=Simone Vergassola
+9|Christian Riganò|FW|Italy|wiki=Christian Riganò
+9|Daniele Corvia|FW|Italy|wiki=Daniele Corvia
+10|Enrico Chiesa|FW|Italy|wiki=Enrico Chiesa
+11|Paolo De Ceglie|MF|Italy|wiki=Paolo De Ceglie
+13|Luca Rossettini|DF|Italy|wiki=Luca Rossettini
+14|Daniele Galloppa|MF|Italy|wiki=Daniele Galloppa
+15|Simone Loria|DF|Italy|wiki=Simone Loria
+18|Leandro Grimi|DF|Argentina|wiki=Leandro Grimi
+19|Gennaro Esposito|MF|Italy
+20|Andrea Rossi|MF|Italy|wiki=Andrea Rossi (footballer)
+21|Tomas Locatelli|FW|Italy|wiki=Tomas Locatelli
+22|Alberto|MF|Brazil|wiki=Alberto Valentim
+23|Lukáš Jarolím|MF|Czech Republic|wiki=Lukáš Jarolím
+28|Mirko Guadalupi|MF|Italy
+29|Cristian Bucchi|FW|Italy|wiki=Cristian Bucchi
+30|Fernando Forestieri|FW|Italy|wiki=Fernando Forestieri
+31|Dimitrios Eleftheropoulos|GK|Greece|wiki=Dimitrios Eleftheropoulos
+32|Massimo Maccarone|FW|Italy|wiki=Massimo Maccarone
+33|Daniele Ficagna|DF|Italy|wiki=Daniele Ficagna
+50|Anssi Jaakkola|GK|Finland|wiki=Anssi Jaakkola
+55|Manuel Coppola|MF|Italy|wiki=Manuel Coppola
+70|Caetano|MF|Brazil|wiki=Caetano Calil
+73|Valerio Bertotto|DF|Italy|wiki=Valerio Bertotto
+90|Daniele Portanova|DF|Italy|wiki=Daniele Portanova
+99|Richard Porta|FW|Uruguay|wiki=Richard Porta

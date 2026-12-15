@@ -1,0 +1,183 @@
+{
+  "season": "2017-18",
+  "competition": "la-liga",
+  "team": "betis",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Real_Betis_season",
+  "verified": false,
+  "captain": "ft66r9",
+  "entries": [
+    {
+      "number": 1,
+      "player": "fbksxp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "g5x534",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "fsr8ck",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kw64c6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "a29w3s",
+      "status": "squad",
+      "otherClub": "Swansea City",
+      "otherTeam": "swansea-city"
+    },
+    {
+      "number": 6,
+      "player": "m53b2y",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "yrbk7q",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "th8cd3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "25xzr6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5rvxj6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zy8649",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 12,
+      "player": "djwfph",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 12,
+      "player": "ttab3h",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ft66r9",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ddvess",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9vjnt3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "26qq63",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "pc4crg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "9kfye4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dgyx2z",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "q68djf",
+      "status": "squad",
+      "otherClub": "Middlesbrough",
+      "otherTeam": "middlesbrough"
+    },
+    {
+      "number": 20,
+      "player": "tf82qr",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "7xwq4y",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "5tt5cx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "yvvm98",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "pefgs9",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "jcdmcn",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "pvfypv",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "esahfw",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "3bmdnd",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "8m3hb6",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "46fk52",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "3h7n3s",
+      "status": "squad"
+    }
+  ]
+}

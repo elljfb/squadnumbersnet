@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Sunderland_A.F.C._season
+# verified: false
+# captain: Michael Gray
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Thomas Sørensen|GK|Denmark|wiki=Thomas Sørensen
+2|Chris Makin|DF|England|wiki=Chris Makin
+2|Patrice Carteron|DF|France|wiki=Patrice Carteron|club=Saint-Étienne
+3|Michael Gray|DF|England|wiki=Michael Gray (footballer)
+4|Don Hutchison|MF|Scotland|wiki=Don Hutchison
+5|Steve Bould|DF|England|wiki=Steve Bould
+6|Paul Butler|DF|Republic of Ireland|wiki=Paul Butler (footballer, born 1972)
+8|Gavin McCann|MF|England|wiki=Gavin McCann
+9|Niall Quinn|FW|Republic of Ireland|wiki=Niall Quinn
+10|Kevin Phillips|FW|England|wiki=Kevin Phillips (footballer)
+11|Kevin Kilbane|MF|Republic of Ireland|wiki=Kevin Kilbane
+12|Daniele Dichio|FW|England|wiki=Daniele Dichio
+12|Danny Dichio|FW|England|wiki=Danny Dichio
+14|Darren Holloway|DF|England|wiki=Darren Holloway
+15|Carsten Fredgaard|MF|Denmark|wiki=Carsten Fredgaard
+16|Alex Rae|MF|Scotland|wiki=Alex Rae (footballer, born 1969)
+17|Jody Craddock|DF|England|wiki=Jody Craddock
+18|Darren Williams|DF|England|wiki=Darren Williams
+19|Éric Roy|MF|France|wiki=Éric Roy (footballer)
+20|Stefan Schwarz|MF|Sweden|wiki=Stefan Schwarz
+21|Paul Thirlwell|MF|England|wiki=Paul Thirlwell
+22|Neil Wainwright|MF|England|wiki=Neil Wainwright
+23|Chris Lumsdon|MF|England|wiki=Chris Lumsdon
+24|George McCartney|DF|Northern Ireland|wiki=George McCartney (footballer)
+25|Mark Maley|DF|England|wiki=Mark Maley
+26|Thomas Butler|MF|Republic of Ireland|wiki=Thomas Butler (footballer)
+27|Michael Reddy|FW|Republic of Ireland|wiki=Michael Reddy
+28|John Oster|MF|Wales|wiki=John Oster
+29|Tom Peeters|MF|Belgium|wiki=Tom Peeters
+30|Jurgen Macho|GK|Austria|wiki=Jurgen Macho
+30|Jürgen Macho|GK|Austria|wiki=Jürgen Macho
+31|Milton Núñez|FW|Honduras|wiki=Milton Núñez
+32|Stanislav Varga|DF|Slovakia|wiki=Stanislav Varga
+33|Julio Arca|DF|Argentina|wiki=Julio Arca
+34|Kevin Kyle|FW|Scotland|wiki=Kevin Kyle
+36|Emerson Thome|DF|Brazil|wiki=Emerson Thome
+37|Brendan McGill|MF|Republic of Ireland|wiki=Brendan McGill
+38|Ben Clark|MF|England|wiki=Ben Clark (footballer, born 1983)
+[left]
+40|Michael Ingham|GK|Northern Ireland|wiki=Michael Ingham (footballer)|club=Cliftonville

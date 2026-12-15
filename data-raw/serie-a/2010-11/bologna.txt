@@ -1,0 +1,42 @@
+# source: https://it.wikipedia.org/wiki/Bologna_Football_Club_1909_2010-2011
+# verified: false
+# captain: Marco Di Vaio
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Emiliano Viviano|GK|Italy|wiki=Emiliano Viviano
+2|Juan Cruz|DF|Spain|wiki=Juan Cruz (footballer, born 1992)
+3|Archimede Morleo|DF|Italy|wiki=Archimede Morleo
+4|Rene Krhin|MF|Slovenia|wiki=Rene Krhin
+5|Massimo Mutarelli|MF|Italy|wiki=Massimo Mutarelli
+6|Miguel Britos|DF|Uruguay|wiki=Miguel Britos
+7|Francesco Della Rocca|MF|Italy|wiki=Francesco Della Rocca
+8|György Garics|MF|Austria|wiki=György Garics
+9|Marco Di Vaio|FW|Italy|wiki=Marco Di Vaio
+10|Gastón Ramírez|MF|Uruguay|wiki=Gastón Ramírez
+11|Manuel Gavilán|FW|Spain
+12|Albin Ekdal|MF|Sweden|wiki=Albin Ekdal
+13|Daniele Portanova|DF|Italy|wiki=Daniele Portanova
+14|Andrea Pisanu|MF|Italy|wiki=Andrea Pisanu
+15|Diego Fernando Pérez|MF|Uruguay|wiki=Diego Pérez (footballer)
+16|Andrea Esposito|DF|Italy|wiki=Andrea Esposito
+17|Ivan Radovanović|MF|Serbia|wiki=Ivan Radovanović
+18|Vaggelīs Moras|DF|Greece|wiki=Vangelis Moras
+19|Matteo Rubin|DF|Italy|wiki=Matteo Rubin
+20|Henry Giménez|FW|Uruguay|wiki=Henry Giménez
+21|Nicolò Cherubin|DF|Italy|wiki=Nicolò Cherubin
+22|Cristiano Lupatelli|GK|Italy|wiki=Cristiano Lupatelli
+23|Riccardo Regno|DF|Italy
+24|Antonio Buscè|MF|Italy|wiki=Antonio Buscè
+25|Nemanja Mitrovič|DF|Slovenia|wiki=Nemanja Mitrović (footballer)
+26|Gaby Mudingayi|MF|Belgium|wiki=Gaby Mudingayi
+28|Jacopo Mantovani|MF|Italy
+29|Nicola Capellini|MF|Italy
+32|Federico Casarini|MF|Italy|wiki=Federico Casarini
+33|Giacomo Venturi|GK|Italy
+35|Daniele Paponi|FW|Italy|wiki=Daniele Paponi
+39|Andrea Ingegneri|DF|Italy
+44|Filippo Lombardi|GK|Italy
+69|Riccardo Meggiorini|FW|Italy|wiki=Riccardo Meggiorini
+77|Luca Siligardi|MF|Italy|wiki=Luca Siligardi
+87|Bruno Montelongo|DF|Uruguay|wiki=Bruno Montelongo

@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/Le_Mans_FC
+# verified: false
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Ewan Hatfout|GK|France|wiki=Ewan Hatfout
+5|Harold Voyer|DF|Martinique|wiki=Harold Voyer
+6|Edwin Quarshie|MF|Central African Republic|wiki=Edwin Quarshie
+7|Billal Brahimi|FW|Algeria|wiki=Billal Brahimi
+8|Alexandre Lauray|MF|France|wiki=Alexandre Lauray
+9|Antoine Rabillard|FW|France|wiki=Antoine Rabillard
+10|Jean Vercruysse|MF|France|wiki=Jean Vercruysse
+11|Adil Bourabaa|MF|Algeria|wiki=Adil Bourabaa
+12|João Almeida|DF|Brazil|wiki=João Almeida (footballer, born 2006)|club=Coritiba
+13|Habib Diallo|FW|Senegal|wiki=Habib Diallo
+14|Louis Mafouta|FW|Central African Republic|wiki=Louis Mafouta
+15|Noa Boissé|DF|France|wiki=Noa Boissé
+16|Raúl Torrente|DF|Spain|wiki=Raúl Torrente|club=Dinamo Zagreb
+17|Samuel Yohou|DF|France|wiki=Samuel Yohou
+18|Lucas Buades|DF|France|wiki=Lucas Buadés
+19|Djibril Sidibé|DF|France|wiki=Djibril Sidibé (footballer, born 1992)
+20|William Harhouz|FW|France|wiki=William Harhouz
+21|Théo Eyoum|DF|France|wiki=Théo Eyoum
+22|Lucas Calodat|DF|France|wiki=Lucas Calodat
+23|Daouda Traoré|MF|France|wiki=Daouda Traoré|club=Southampton
+25|Dame Gueye|FW|Senegal|wiki=Dame Gueye
+26|Rayan Bamba|DF|France|wiki=Rayan Bamba|club=Rennes
+27|Martin Rossignol|MF|France|wiki=Martin Rossignol
+28|Erwan Colas|FW|France|wiki=Erwan Colas
+29|Lucas Bretelle|MF|France|wiki=Lucas Bretelle
+55|Augustin Delbecque|GK|France
+76|Yasser Larouci|DF|Algeria|wiki=Yasser Larouci
+98|Nicolas Kocik|GK|France|wiki=Nicolas Kocik
+99|Enzo Vagner|FW|Brazil|wiki=Enzo Vagner|club=Coritiba
+[loaned-out]
+-|Izhak Hammoudi|MF|France|club=Bourges
+-|Nathan Tronchet|DF|France|club=Haguenau

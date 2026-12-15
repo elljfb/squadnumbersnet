@@ -1,0 +1,24 @@
+{
+  "season": "2008-09",
+  "competition": "ligue-1",
+  "team": "auxerre",
+  "source": "https://fr.wikipedia.org/wiki/Saison_2008-2009_de_l'AJ_Auxerre",
+  "verified": false,
+  "entries": [
+    {
+      "number": 27,
+      "player": "xm8bnz",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "nbprg2",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "mg7hzs",
+      "status": "squad"
+    }
+  ]
+}

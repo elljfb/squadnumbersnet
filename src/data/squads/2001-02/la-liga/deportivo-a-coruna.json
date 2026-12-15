@@ -1,0 +1,190 @@
+{
+  "season": "2001-02",
+  "competition": "la-liga",
+  "team": "deportivo-a-coruna",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Deportivo_de_La_Coru%C3%B1a_season",
+  "verified": false,
+  "captain": "neqxnz",
+  "entries": [
+    {
+      "number": 1,
+      "player": "w6aw53",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hd229t",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ewd9gg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "yna7fg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xhkr79",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ptqraf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jmxwej",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "pvxt3v",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "9wwkn5",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "neqxnz",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "yrt9xr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "p5f84h",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "x42m5j",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "5bsvqg",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "z2cwh7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "c79tb8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "7av8gn",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "c72xrn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "aywrne",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "jdrydz",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2ptsmv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "nx9j2k",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "9fsg9z",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "588nh6",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "vfrg33",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "j3pswa",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "sz5ymv",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cfs43j",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9knct6",
+      "status": "loaned-out",
+      "otherClub": "Osasuna",
+      "otherTeam": "osasuna"
+    },
+    {
+      "number": null,
+      "player": "w9ezm9",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": null,
+      "player": "69geqe",
+      "status": "loaned-out",
+      "otherClub": "Tenerife",
+      "otherTeam": "tenerife"
+    },
+    {
+      "number": null,
+      "player": "nztqcm",
+      "status": "loaned-out",
+      "otherClub": "Tenerife",
+      "otherTeam": "tenerife"
+    },
+    {
+      "number": null,
+      "player": "27hvsh",
+      "status": "loaned-out",
+      "otherClub": "Cruz Azul"
+    },
+    {
+      "number": null,
+      "player": "mkvhbw",
+      "status": "loaned-out",
+      "otherClub": "Real Valladolid"
+    }
+  ]
+}

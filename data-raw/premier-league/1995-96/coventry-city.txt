@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Coventry_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Steve Ogrizovic|GK|England|wiki=Steve Ogrizovic
+2|Brian Borrows|DF|England|wiki=Brian Borrows
+3|David Burrows|DF|England|wiki=David Burrows (footballer)
+4|Paul Williams|DF|England|wiki=Paul Williams (footballer, born 1971)
+5|David Rennie|DF|Scotland|wiki=David Rennie (footballer)
+6|Kevin Richardson|MF|England|wiki=Kevin Richardson (footballer)
+7|Paul Telfer|MF|Scotland|wiki=Paul Telfer (footballer)
+8|Isaías|FW|Brazil|wiki=Isaías Marques Soares
+9|Peter Ndlovu|FW|Zimbabwe|wiki=Peter Ndlovu
+10|Dion Dublin|FW|England|wiki=Dion Dublin
+11|John Salako|MF|England|wiki=John Salako
+12|Dave Busst|DF|England|wiki=Dave Busst
+13|John Filan|GK|Australia|wiki=John Filan
+14|Noel Whelan|FW|England|wiki=Noel Whelan (footballer)
+16|Eoin Jess|MF|Scotland|wiki=Eoin Jess
+17|Ally Pickering|DF|England|wiki=Ally Pickering
+18|Marcus Hall|DF|England|wiki=Marcus Hall
+19|Iyseden Christie|FW|England|wiki=Iyseden Christie
+20|Steve Morgan|DF|England|wiki=Steve Morgan (footballer, born 1968)
+21|Carlita|MF|Portugal|wiki=Calita
+22|Willie Boland|MF|Republic of Ireland|wiki=Willie Boland
+23|Jonathan Gould|GK|Scotland|wiki=Jonathan Gould (goalkeeper)
+24|Richard Shaw|DF|England|wiki=Richard Shaw (footballer)
+25|Gary Gillespie|DF|Scotland|wiki=Gary Gillespie
+26|Gordon Strachan|MF|Scotland|wiki=Gordon Strachan
+27|Nii Lamptey|MF|Ghana|wiki=Nii Lamptey
+28|Darren Huckerby|FW|England|wiki=Darren Huckerby
+29|Colin Hunwick|GK|England
+30|Liam Daish|DF|Republic of Ireland|wiki=Liam Daish
+31|Lorcan Costello|DF|Republic of Ireland
+32|Andy Ducros|FW|England|wiki=Andy Ducros
+33|Sam Shilton|MF|England|wiki=Sam Shilton
+35|Adam Willis|DF|England|wiki=Adam Willis (footballer)
+[left]
+14|Leigh Jenkinson|MF|Wales|wiki=Leigh Jenkinson|club=St Johnstone
+15|Paul Cook|MF|England|wiki=Paul Cook (footballer)|club=Tranmere Rovers
+16|Julian Darby|MF|England|wiki=Julian Darby|club=West Bromwich Albion
+28|Jamie Barnwell-Edinboro|FW|England|wiki=Jamie Barnwell-Edinboro|club=Cambridge United
+30|Peter Shilton|GK|England|wiki=Peter Shilton|club=West Ham United
+34|Chris Whyte|DF|England|wiki=Chris Whyte|club=Birmingham City

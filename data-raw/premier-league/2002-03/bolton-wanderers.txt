@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Bolton_Wanderers_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Bernard Mendy|DF|France|wiki=Bernard Mendy|club=PSG
+3|Mike Whitlow|DF|England|wiki=Mike Whitlow
+4|Guðni Bergsson|DF|Iceland|wiki=Guðni Bergsson
+5|Bruno Ngotty|DF|France|wiki=Bruno Ngotty
+6|Paul Warhurst|DF|England|wiki=Paul Warhurst
+8|Per Frandsen|MF|Denmark|wiki=Per Frandsen
+9|Henrik Pedersen|FW|Denmark|wiki=Henrik Pedersen (footballer)
+10|Jay-Jay Okocha|FW|Nigeria|wiki=Jay-Jay Okocha
+11|Ricardo Gardner|MF|Jamaica|wiki=Ricardo Gardner
+12|Jonathan Walters|FW|Republic of Ireland|wiki=Jonathan Walters
+13|Youri Djorkaeff|FW|France|wiki=Youri Djorkaeff
+14|Gareth Farrelly|MF|Republic of Ireland|wiki=Gareth Farrelly
+15|Kevin Nolan|MF|England|wiki=Kevin Nolan
+16|Iván Campo|DF|Spain|wiki=Iván Campo|club=Real Madrid
+17|Florent Laville|DF|France|wiki=Florent Laville|club=Lyon
+18|Pierre-Yves André|FW|France|wiki=Pierre-Yves André|club=Nantes
+19|Delroy Facey|FW|England|wiki=Delroy Facey
+20|Salva Ballesta|FW|Spain|wiki=Salva Ballesta|club=Valencia
+21|Chris Armstrong|FW|England|wiki=Chris Armstrong (footballer born 1971)
+22|Jussi Jääskeläinen|GK|Finland|wiki=Jussi Jääskeläinen
+23|Danny Livesey|DF|England|wiki=Danny Livesey
+24|Anthony Barness|DF|England|wiki=Anthony Barness
+25|Simon Charlton|DF|England|wiki=Simon Charlton
+28|Jermaine Johnson|MF|Jamaica|wiki=Jermaine Johnson (soccer)
+29|Stig Tøfting|MF|Denmark|wiki=Stig Tøfting
+30|Kevin Poole|GK|England|wiki=Kevin Poole
+33|Colin Hendry|DF|Scotland|wiki=Colin Hendry
+34|Jeff Smith|MF|England|wiki=Jeff Smith (footballer, born 1980)
+36|Nicky Hunt|DF|England|wiki=Nicky Hunt
+[left]
+1|Steve Banks|GK|England|wiki=Steve Banks (footballer)|club=Stoke City
+7|Bülent Akın|MF|Turkey|wiki=Bülent Akın
+17|Michael Ricketts|FW|England|wiki=Michael Ricketts|club=Middlesbrough
+18|Dean Holdsworth|FW|England|wiki=Dean Holdsworth|club=Coventry City
+20|Nicky Southall|MF|England|wiki=Nicky Southall|club=Gillingham
+21|Bo Hansen|FW|Denmark|wiki=Bo Hansen|club=Midtjylland
+26|David Norris|MF|England|wiki=David Norris (footballer)|club=Plymouth Argyle
+36|David Holdsworth|DF|England|wiki=David Holdsworth|club=Scarborough
+38|Wayne Buchanan|MF|Northern Ireland|wiki=Wayne Buchanan
+39|Ciaran Ryan|MF|Republic of Ireland|wiki=Ciaran Ryan
+41|Alan O'Hare|DF|Republic of Ireland|wiki=Alan O'Hare|club=Chesterfield

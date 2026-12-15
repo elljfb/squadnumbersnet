@@ -1,0 +1,29 @@
+# source: https://it.wikipedia.org/wiki/Turn-_und_Sportverein_M%C3%BCnchen_von_1860_1996-1997
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Bernd Meier|GK|Germany
+3|Thomas Miller|DF|Germany
+4|Marco Walker|DF|Switzerland|wiki=Marco Walker
+5|Rayk Schröder|DF|Germany
+7|Horst Heldt|MF|Germany|wiki=Horst Heldt
+8|Manfred Schwabl|MF|Germany|wiki=Manfred Schwabl
+9|Olaf Bodden|FW|Germany
+10|Piotr Nowak|MF|Poland|wiki=Piotr Nowak
+11|Bernhard Winkler|FW|Germany
+12|Rainer Berg|GK|Germany
+13|Harald Cerny|MF|Austria|wiki=Harald Cerny
+14|Ronny Ernst|DF|Germany
+15|Holger Greilich|DF|Germany
+16|Jens Jeremies|MF|Germany|wiki=Jens Jeremies
+17|Daniel Borimirov|MF|Bulgaria|wiki=Daniel Borimirov
+18|Ivica Grlić|MF|Bosnia and Herzegovina|wiki=Ivica Grlić
+19|Abedi Pelé|MF|Ghana|wiki=Abedi Pele
+20|Miroslav Stević|MF|Serbia|wiki=Miroslav Stević
+22|Matthias Hamann|DF|Germany|wiki=Matthias Hamann
+23|Jörg Böhme|MF|Germany|wiki=Jörg Böhme
+24|Christian Holzer|GK|Germany
+25|Michael Hofmann|GK|Germany
+33|Manfred Bender|MF|Germany|wiki=Manfred Bender
+34|Matthew Okoh|MF|United States

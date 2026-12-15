@@ -1,0 +1,159 @@
+{
+  "season": "2007-08",
+  "competition": "bundesliga",
+  "team": "karlsruher",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Karlsruher_SC_season",
+  "verified": false,
+  "captain": "2z3qq2",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jbhj5g",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vd8nnm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "tad2ve",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6np6dy",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2z3qq2",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "rqp98m",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "vk8crt",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "3vy6sf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "67cz6z",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mmz97s",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ywkx9w",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "egt869",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "cp9c2j",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pv6f43",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "brqz8b",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6q97p8",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ztt8ba",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "4ddkvt",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "keec35",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "r7sq4s",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "47vjzz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "g7ajck",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ds7dk3",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "4vt5m6",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "sjs35z",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6anfxx",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "88jjpt",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 11,
+      "player": "bk9ycy",
+      "status": "left",
+      "otherClub": "Erzgebirge Aue"
+    },
+    {
+      "number": 28,
+      "player": "myh72p",
+      "status": "left",
+      "otherClub": "Sandhausen"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Stade_Rennais_FC_season
+# verified: false
+# captain: Romain Danzé
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Benoît Costil|GK|France|wiki=Benoît Costil
+3|Cheikh M'Bengue|DF|Senegal|wiki=Cheikh M'Bengue
+4|Mexer|DF|Mozambique|wiki=Mexer
+6|Gelson Fernandes|MF|Switzerland|wiki=Gelson Fernandes
+7|Paul-Georges Ntep|FW|France|wiki=Paul-Georges Ntep
+8|Abdoulaye Doucouré|MF|France|wiki=Abdoulaye Doucouré
+9|Ola Toivonen|FW|Sweden|wiki=Ola Toivonen
+10|Kamil Grosicki|FW|Poland|wiki=Kamil Grosicki
+11|Philipp Hosiner|FW|Austria|wiki=Philipp Hosiner
+12|Steven Moreira|DF|France|wiki=Steven Moreira
+13|Christian Brüls|MF|Belgium|wiki=Christian Brüls
+14|Fallou Diagné|DF|Senegal|wiki=Fallou Diagné
+15|Jean Makoun|MF|Cameroon|wiki=Jean Makoun
+16|Olivier Sorin|GK|France|wiki=Olivier Sorin
+17|Vincent Pajot|MF|France|wiki=Vincent Pajot
+18|Pedro Henrique|MF|Brazil|wiki=Pedro Henrique Konzen
+19|Ermir Lenjani|DF|Albania|wiki=Ermir Lenjani
+21|Benjamin André|MF|France|wiki=Benjamin André
+22|Sylvain Armand|DF|France|wiki=Sylvain Armand
+23|Anders Konradsen|MF|Norway|wiki=Anders Ågnes Konradsen
+24|Sanjin Prcić|MF|Bosnia and Herzegovina|wiki=Sanjin Prcić
+25|Zana Allée|MF|France|wiki=Zana Allée
+27|Habib Habibou|FW|Central African Republic|wiki=Habib Habibou
+28|Gjoko Zajkov|DF|North Macedonia|wiki=Gjoko Zajkov
+29|Romain Danzé|DF|France|wiki=Romain Danzé
+30|Christopher Dilo|GK|France|wiki=Christopher Dilo
+[loaned-out]
+-|Abdoulaye Diallo|GK|France|wiki=Abdoulaye Diallo|club=Le Havre
+-|Adrien Hunou|MF|France|wiki=Adrien Hunou|club=Clermont
+-|Axel Ngando|MF|France|wiki=Axel Ngando|club=Angers
+-|Cédric Hountondji|DF|France|wiki=Cédric Hountondji|club=Châteauroux
+-|Cheick Fantamady Diarra|FW|Mali|wiki=Cheick Fantamady Diarra|club=Auxerre
+-|Edvinas Gertmonas|GK|Lithuania|wiki=Edvinas Gertmonas|club=Atlantas
+-|Sadio Diallo|FW|Guinea|wiki=Sadio Diallo|club=Lorient
+-|Wesley Saïd|FW|France|wiki=Wesley Saïd|club=Laval

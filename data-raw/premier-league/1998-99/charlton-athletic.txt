@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_Charlton_Athletic_F.C._season
+# verified: false
+# captain: Mark Kinsella
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Saša Ilić|GK|FR Yugoslavia|wiki=Saša Ilić (footballer, born 1972)
+2|Danny Mills|DF|England|wiki=Danny Mills
+3|Chris Powell|DF|England|wiki=Chris Powell
+4|Neil Redfearn|MF|England|wiki=Neil Redfearn
+5|Richard Rufus|DF|England|wiki=Richard Rufus
+6|Eddie Youds|DF|England|wiki=Eddie Youds
+7|Shaun Newton|MF|England|wiki=Shaun Newton
+8|Mark Kinsella|MF|Republic of Ireland|wiki=Mark Kinsella
+9|Andy Hunt|FW|England|wiki=Andy Hunt (footballer)
+10|Clive Mendonca|FW|England|wiki=Clive Mendonca
+11|John Robinson|MF|Wales|wiki=John Robinson (footballer, born 1971)
+12|Steve Brown|DF|England|wiki=Steve Brown (footballer, born 1972)
+13|Andy Petterson|GK|Australia|wiki=Andy Petterson
+14|Mark Bowen|DF|Wales|wiki=Mark Bowen (footballer)
+15|Keith Jones|MF|England|wiki=Keith Jones (English footballer)
+16|Paul Mortimer|MF|England|wiki=Paul Mortimer
+17|Mark Bright|FW|England|wiki=Mark Bright
+18|Matty Holmes|MF|England|wiki=Matty Holmes
+19|Steve Jones|FW|England|wiki=Steve Jones (footballer, born March 1970)
+20|Anthony Barness|DF|England|wiki=Anthony Barness
+22|Kevin Lisbie|FW|England|wiki=Kevin Lisbie
+23|Carl Tiler|DF|England|wiki=Carl Tiler
+24|Kevin Nicholls|MF|England|wiki=Kevin Nicholls
+25|Gary Poole|DF|England|wiki=Gary Poole
+26|Paul Konchesky|DF|England|wiki=Paul Konchesky
+27|Scott Parker|MF|England|wiki=Scott Parker
+28|Simon Royce|GK|England|wiki=Simon Royce
+29|Bradley Allen|FW|England|wiki=Bradley Allen
+30|Mike Salmon|GK|England|wiki=Mike Salmon (footballer)
+31|Anthony Allman|DF|England
+32|Jonathan Fortune|DF|England|wiki=Jonathan Fortune
+33|Kevin James|DF|England|wiki=Kevin James (English footballer)
+34|Matthew Lee|DF|England
+35|Paul Smith|GK|England|wiki=Paul Smith (footballer, born 1979)
+36|Frazer Toms|MF|England|wiki=Frazer Toms
+37|John Barnes|MF|England|wiki=John Barnes (footballer)
+38|Dave Tuttle|DF|England|wiki=Dave Tuttle|club=Crystal Palace
+39|Martin Pringle|FW|Sweden|wiki=Martin Pringle
+40|Graham Stuart|MF|England|wiki=Graham Stuart (footballer)
+41|Michael Beale|MF|England|wiki=Michael Beale (football coach)
+[left]
+21|Paul Emblen|MF|England|wiki=Paul Emblen|club=Wycombe Wanderers
+23|Stuart Balmer|DF|Scotland|wiki=Stuart Balmer|club=Wigan Athletic
+37|Emeka Ifejiagwa|DF|Nigeria|wiki=Emeka Ifejiagwa|club=Osasuna
+-|Lee Doherty|DF|England|wiki=Lee Doherty|club=Brighton & Hove Albion

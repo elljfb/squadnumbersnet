@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Bolton_Wanderers_F.C._season
+# verified: false
+# captain: Kevin Nolan
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ali Al Habsi|GK|Oman|wiki=Ali Al Habsi
+2|Nicky Hunt|DF|England|wiki=Nicky Hunt
+4|Kevin Nolan|MF|England|wiki=Kevin Nolan
+5|Abdoulaye Méïté|DF|Ivory Coast|wiki=Abdoulaye Méïté
+6|Gary Speed|MF|Wales|wiki=Gary Speed
+7|Stelios Giannakopoulos|MF|Greece|wiki=Stelios Giannakopoulos
+8|Iván Campo|MF|Spain|wiki=Iván Campo
+9|Henrik Pedersen|FW|Denmark|wiki=Henrik Pedersen (footballer)
+11|Ricardo Gardner|MF|Jamaica|wiki=Ricardo Gardner
+12|Ian Walker|GK|England|wiki=Ian Walker (footballer)
+14|Kevin Davies|FW|England|wiki=Kevin Davies
+15|David Thompson|MF|England|wiki=David Thompson (footballer born 1977)
+16|Andranik Teymourian|MF|Iran|wiki=Andranik Teymourian
+17|Quinton Fortune|MF|South Africa|wiki=Quinton Fortune
+20|Ricardo Vaz Tê|FW|Portugal|wiki=Ricardo Vaz Tê
+21|El Hadji Diouf|FW|Senegal|wiki=El Hadji Diouf
+22|Jussi Jääskeläinen|GK|Finland|wiki=Jussi Jääskeläinen
+23|Idan Tal|MF|Israel|wiki=Idan Tal
+24|Joey O'Brien|MF|Republic of Ireland|wiki=Joey O'Brien
+25|Abdoulaye Faye|DF|Senegal|wiki=Abdoulaye Faye
+26|Tal Ben Haim|DF|Israel|wiki=Tal Ben Haim
+27|César|DF|Spain|wiki=César Martín
+28|Ľubomír Michalík|DF|Slovakia|wiki=Ľubomír Michalík
+29|Zoltán Harsányi|FW|Slovakia|wiki=Zoltán Harsányi
+30|Chris Howarth|GK|England|wiki=Chris Howarth
+37|James Sinclair|MF|England|wiki=James Sinclair (footballer)
+39|Nicolas Anelka|FW|France|wiki=Nicolas Anelka
+41|Jarosław Fojut|DF|Poland|wiki=Jarosław Fojut
+42|Johann Smith|FW|United States|wiki=Johann Smith
+44|Błażej Augustyn|DF|Poland|wiki=Błażej Augustyn
+45|Robert Sissons|DF|England|wiki=Robert Sissons
+46|Scott Jamieson|MF|Australia|wiki=Scott Jamieson
+[left]
+18|Jared Borgetti|FW|Mexico|wiki=Jared Borgetti|club=Al-Ittihad

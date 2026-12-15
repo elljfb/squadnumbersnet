@@ -1,0 +1,33 @@
+# source: https://it.wikipedia.org/wiki/Bayer_04_Leverkusen_Fu%C3%9Fball_1999-2000
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Adam Matysek|GK|Poland|wiki=Adam Matysek
+2|Robert Kovač|DF|Croatia|wiki=Robert Kovač
+3|Marko Babić|MF|Croatia|wiki=Marko Babić (footballer)
+4|Jörg Reeb|MF|Germany
+5|Jens Nowotny|DF|Germany|wiki=Jens Nowotny
+6|Boris Živković|DF|Croatia|wiki=Boris Živković
+7|Robson Ponte|MF|Brazil|wiki=Robson Ponte
+8|Zé Roberto|MF|Brazil|wiki=Zé Roberto
+9|Ulf Kirsten|FW|Germany|wiki=Ulf Kirsten
+10|Emerson|MF|Brazil|wiki=Emerson (footballer, born 1976)
+11|Paulo Rink|FW|Germany|wiki=Paulo Rink
+12|Thomas Brdarić|FW|Germany|wiki=Thomas Brdarić
+13|Michael Ballack|MF|Germany|wiki=Michael Ballack
+14|Torben Hoffmann|DF|Germany
+16|Mirosław Spizak|FW|Poland
+18|Frankie Hejduk|MF|United States|wiki=Frankie Hejduk
+19|Vratislav Greško|MF|Slovakia|wiki=Vratislav Greško
+20|Frank Juric|GK|Australia|wiki=Frank Juric
+21|Zoran Mamić|MF|Croatia|wiki=Zoran Mamić
+22|Stefan Beinlich|MF|Germany|wiki=Stefan Beinlich
+24|Dariush Yazdani|MF|Iran|wiki=Dariush Yazdani
+25|Bernd Schneider|MF|Germany|wiki=Bernd Schneider (footballer)
+26|Landon Donovan|MF|United States|wiki=Landon Donovan
+27|Oliver Neuville|FW|Germany|wiki=Oliver Neuville
+28|Carsten Ramelow|MF|Germany|wiki=Carsten Ramelow
+30|Markus Daun|FW|Germany|wiki=Markus Daun
+31|Rüdiger Vollborn|GK|Germany|wiki=Rüdiger Vollborn
+39|Jurica Vranješ|MF|Croatia|wiki=Jurica Vranješ

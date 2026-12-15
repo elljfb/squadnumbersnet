@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_AS_Monaco_FC_season
+# verified: false
+# captain: Ludovic Giuly
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Stéphane Porato|GK|France|wiki=Stéphane Porato
+3|Patrice Evra|DF|France|wiki=Patrice Evra
+4|Hugo Ibarra|DF|Argentina|wiki=Hugo Ibarra|club=Porto
+6|Jaroslav Plašil|MF|Czech Republic|wiki=Jaroslav Plašil
+7|Lucas Bernardi|MF|Argentina|wiki=Lucas Bernardi
+8|Ludovic Giuly|MF|France|wiki=Ludovic Giuly
+9|Dado Pršo|FW|Croatia|wiki=Dado Pršo
+10|Fernando Morientes|FW|Spain|wiki=Fernando Morientes|club=Real Madrid
+12|Joseph Dayo Oshadogan|DF|Italy|wiki=Joseph Dayo Oshadogan
+14|Édouard Cissé|MF|France|wiki=Édouard Cissé|club=Paris Saint-Germain
+15|Akis Zikos|MF|Greece|wiki=Akis Zikos
+16|André Biancarelli|GK|France|wiki=André Biancarelli
+18|Shabani Nonda|FW|DR Congo|wiki=Shabani Nonda
+19|Sébastien Squillaci|DF|France|wiki=Sébastien Squillaci
+20|Arnaud Lescure|DF|France|wiki=Arnaud Lescure
+21|Nicolas Hislen|MF|France|wiki=Nicolas Hislen
+22|Laurent Lanteri|FW|France|wiki=Laurent Lanteri
+24|Emmanuel Adebayor|FW|Togo|wiki=Emmanuel Adebayor
+25|Jérôme Rothen|MF|France|wiki=Jérôme Rothen
+26|Souleymane Camara|FW|Senegal|wiki=Souleymane Camara
+27|Julien Rodriguez|DF|France|wiki=Julien Rodriguez
+28|Marco Ramos|DF|Portugal|wiki=Marco Ramos (football)
+28|Marco Ramos|DF|Portugal|wiki=Marco Ramos (footballer)
+29|Tony Sylva|GK|Senegal|wiki=Tony Sylva
+30|Flavio Roma|GK|Italy|wiki=Flavio Roma
+31|Sébastien Grax|FW|France|wiki=Sébastien Grax
+32|Gaël Givet|DF|France|wiki=Gaël Givet
+33|Nicolas Raynier|FW|France|wiki=Nicolas Raynier
+34|Jimmy Juan|MF|France|wiki=Jimmy Juan
+35|Hassan El Fakiri|MF|Norway|wiki=Hassan El Fakiri
+37|Sébastien Carole|MF|France|wiki=Sébastien Carole
+38|Laurent Mohellebi|MF|France|wiki=Laurent Mohellebi
+39|Jim Ablancourt|DF|France|wiki=Jim Ablancourt
+41|Nicolas Maurice-Belay|FW|France|wiki=Nicolas Maurice-Belay
+[loaned-out]
+-|Djibril Sidibé|MF|Mali|wiki=Djibril Sidibé (footballer, born 1982)|club=Châteauroux

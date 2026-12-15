@@ -1,0 +1,172 @@
+{
+  "season": "2026-27",
+  "competition": "la-liga",
+  "team": "deportivo-a-coruna",
+  "source": "https://en.wikipedia.org/wiki/Deportivo_de_A_Coru%C3%B1a",
+  "verified": false,
+  "captain": "z8ykwj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "q37vac",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "cwvmeh",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "w4c435",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "bm83pv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nmtfpn",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "g7gxae",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 7,
+      "player": "9jh9bp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "z8ykwj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "sry6c8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mw33nw",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fqesjm",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "cfe699",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dmvpjr",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "5sa9ef",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "y6895e",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "qjz3jg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pkvgag",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 18,
+      "player": "azttk3",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kyeyja",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "y2wnab",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 21,
+      "player": "7gpy52",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "cpeet8",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "b34b9w",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "tq8d5z",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "gwjjzg",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "sb6pfm",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "engp57",
+      "status": "loaned-out",
+      "otherClub": "VfL Bochum",
+      "otherTeam": "bochum"
+    },
+    {
+      "number": null,
+      "player": "rpbrm4",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "789g9k",
+      "status": "loaned-out",
+      "otherClub": "Penafiel"
+    },
+    {
+      "number": null,
+      "player": "wb627f",
+      "status": "loaned-out",
+      "otherClub": "Al Ain"
+    }
+  ]
+}

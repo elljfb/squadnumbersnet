@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Real_Betis_season
+# verified: false
+# captain: Jorge Molina
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Dani Giménez|GK|Spain|wiki=Dani Giménez
+2|Francisco Molinero|DF|Spain|wiki=Francisco Molinero
+3|Amro Tarek|DF|Egypt|wiki=Amro Tarek
+4|Bruno|DF|Spain|wiki=Bruno González
+5|Foued Kadir|MF|Algeria|wiki=Foued Kadir
+7|Joaquín|MF|Spain|wiki=Joaquín (footballer, born 1981)
+9|Ricky van Wolfswinkel|FW|Netherlands|wiki=Ricky van Wolfswinkel|club=Norwich City
+10|Dani Ceballos|MF|Spain|wiki=Dani Ceballos
+11|Juan Manuel Vargas|MF|Peru|wiki=Juan Manuel Vargas
+12|Cristiano Piccini|DF|Italy|wiki=Cristiano Piccini
+13|Antonio Adán|GK|Spain|wiki=Antonio Adán
+14|Xavi Torres|MF|Spain|wiki=Xavi Torres
+15|Didier Digard|MF|France|wiki=Didier Digard
+16|Álvaro Cejudo|MF|Spain|wiki=Álvaro Cejudo
+17|Heiko Westermann|DF|Germany|wiki=Heiko Westermann
+18|Alfred N'Diaye|MF|Senegal|wiki=Alfred N'Diaye
+19|Jorge Molina|FW|Spain|wiki=Jorge Molina Vidal
+20|Germán Pezzella|DF|Argentina|wiki=Germán Pezzella
+21|Álvaro Vadillo|MF|Spain|wiki=Álvaro Vadillo
+22|Francisco Portillo|MF|Spain|wiki=Francisco Portillo (footballer, born 1990)
+23|Rafael van der Vaart|MF|Netherlands|wiki=Rafael van der Vaart
+24|Rubén Castro|FW|Spain|wiki=Rubén Castro
+25|Petros|MF|Brazil|wiki=Petros Matheus dos Santos Araújo
+33|Francisco Varela|DF|Spain|wiki=Francisco Varela (footballer, born 1994)
+41|Pedro López|GK|Spain|wiki=Pedro López Galisteo
+52|Fabián|MF|Spain|wiki=Fabián Ruiz Peña
+-|Charly Musonda|MF|Belgium|wiki=Charly Musonda (footballer, born 1996)|club=Chelsea
+-|Leandro Damião|FW|Brazil|wiki=Leandro Damião
+[loaned-out]
+-|Álex Alegría|FW|Spain|wiki=Alexander Alegría|club=Numancia
+-|Álex Martínez|DF|Spain|wiki=Álex Martínez (footballer, born 1990)|club=Elche
+-|Braian Rodríguez|FW|Uruguay|wiki=Braian Rodríguez|club=Grêmio
+-|Dani Pacheco|MF|Spain|wiki=Daniel Pacheco|club=Alavés
+-|José Caro|DF|Spain|wiki=José Antonio Caro (footballer, born 1993)|club=Elche
+-|Lorenzo Reyes|MF|Chile|wiki=Lorenzo Reyes|club=Almería

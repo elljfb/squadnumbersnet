@@ -1,0 +1,42 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_ChievoVerona_2004-2005
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Luca Marchegiani|GK|Italy|wiki=Luca Marchegiani
+2|John Mensah|DF|Ghana|wiki=John Mensah
+3|Alfredo Cariello|MF|Italy|wiki=Alfredo Cariello
+4|Paolo Codognola|GK|Italy
+5|Luciano|MF|Brazil|wiki=Luciano (footballer, born 1975)
+6|Alessandro Potenza|DF|Italy|wiki=Alessandro Potenza
+7|Franco Semioli|MF|Italy|wiki=Franco Semioli
+8|Roberto Baronio|MF|Italy|wiki=Roberto Baronio
+9|Simone Tiribocchi|FW|Italy|wiki=Simone Tiribocchi
+10|Andrea Zanchetta|MF|Italy|wiki=Andrea Zanchetta
+11|Amauri|FW|Brazil|wiki=Amauri
+12|Júlio César|GK|Brazil|wiki=Júlio César (football goalkeeper, born 1979)
+14|Emanuele Pesaresi|DF|Italy|wiki=Emanuele Pesaresi
+15|Diego Silva Reis|MF|Brazil
+16|Ivone De Franceschi|MF|Italy|wiki=Ivone De Franceschi
+17|Leonardo Moracci|DF|Italy
+18|Davide Marchini|MF|Italy|wiki=Davide Marchini
+19|Daniele Franceschini|MF|Italy|wiki=Daniele Franceschini
+20|Massimiliano Fusani|MF|Italy|wiki=Massimiliano Fusani
+21|Paolo Sammarco|MF|Italy|wiki=Paolo Sammarco
+23|Salvatore Lanna|DF|Italy|wiki=Salvatore Lanna
+24|Federico Cossato|FW|Italy|wiki=Federico Cossato
+25|César|DF|Brazil|wiki=César (footballer, born May 1979)
+27|Fabio Moro|DF|Italy|wiki=Fabio Moro
+28|Mattia Marchesetti|MF|Italy|wiki=Mattia Marchesetti
+29|Davide Mandelli|DF|Italy|wiki=Davide Mandelli
+31|Sergio Pellissier|FW|Italy|wiki=Sergio Pellissier
+32|Marco Malagò|DF|Italy|wiki=Marco Malagò
+33|Matteo Brighi|MF|Italy|wiki=Matteo Brighi
+34|Sergio Marcon|GK|Italy|wiki=Sergio Marcon
+40|Higo Seara|MF|Brazil
+41|Davide Succi|FW|Italy|wiki=Davide Succi
+72|Lorenzo D'Anna|DF|Italy|wiki=Lorenzo D'Anna
+83|Marco Esposito|DF|Italy|wiki=Marco Esposito
+[left]
+6|Giuseppe Aquaro|DF|Switzerland|wiki=Giuseppe Aquaro
+20|Riccardo Allegretti|MF|Italy|wiki=Riccardo Allegretti

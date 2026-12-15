@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Granada_CF_season
+# verified: false
+# captain: Víctor Díaz
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Raúl Fernández|GK|Spain|wiki=Raúl Fernández (footballer, born 1988)
+2|Bruno Méndez|DF|Uruguay|wiki=Bruno Méndez (footballer)
+3|Faitout Maouassa|DF|France|wiki=Faitout Maouassa|club=Club Brugge
+4|Miguel Rubio|DF|Spain|wiki=Miguel Ángel (footballer, born March 1998)
+5|Jesús Vallejo|DF|Spain|wiki=Jesús Vallejo|club=Real Madrid
+6|Martin Hongla|MF|Cameroon|wiki=Martin Hongla
+7|Lucas Boyé|FW|Argentina|wiki=Lucas Boyé
+8|Matías Arezo|FW|Uruguay|wiki=Matías Arezo
+9|José Callejón|FW|Spain|wiki=José Callejón
+10|Antonio Puertas|FW|Spain|wiki=Antonio Puertas
+11|Myrto Uzuni|FW|Albania|wiki=Myrto Uzuni
+12|Ricard Sánchez|DF|Spain|wiki=Ricard Sánchez
+13|Marc Martínez|GK|Spain|wiki=Marc Martínez (footballer, born 1990)
+14|Ignasi Miquel|DF|Spain|wiki=Ignasi Miquel
+15|Carlos Neva|DF|Spain|wiki=Carlos Neva
+16|Víctor Díaz|DF|Spain|wiki=Víctor Díaz (footballer, born 1988)
+17|Theo Corbeanu|FW|Canada|wiki=Theo Corbeanu
+18|Kamil Jóźwiak|FW|Poland|wiki=Kamil Jóźwiak
+19|Facundo Pellistri|FW|Uruguay|wiki=Facundo Pellistri|club=Manchester United
+20|Sergio Ruiz|MF|Spain|wiki=Sergio Ruiz (footballer)
+21|Óscar Melendo|MF|Spain|wiki=Óscar Melendo
+22|Kamil Piątkowski|DF|Poland|wiki=Kamil Piątkowski|club=Red Bull Salzburg
+23|Gerard Gumbau|MF|Spain|wiki=Gerard Gumbau
+24|Gonzalo Villar|MF|Spain|wiki=Gonzalo Villar (footballer)
+25|Augusto Batalla|GK|Argentina|wiki=Augusto Batalla|club=River Plate
+28|Raúl Torrente|DF|Spain|wiki=Raúl Torrente
+31|Adri López|GK|Spain|wiki=Adri López
+[loaned-out]
+-|Alberto Soro|MF|Spain|wiki=Alberto Soro|club=Vizela
+-|Alpha Diounkou|DF|Senegal|wiki=Alpha Diounkou|club=AEK Larnaca
+-|André Ferreira|GK|Portugal|wiki=André Ferreira (footballer, born 1996)|club=Valladolid
+-|Bryan Zaragoza|FW|Spain|wiki=Bryan Zaragoza|club=Bayern Munich
+-|Famara Diédhiou|FW|Senegal|wiki=Famara Diédhiou|club=Cardiff City
+-|Njegoš Petrović|MF|Serbia|wiki=Njegoš Petrović|club=Vojvodina
+-|Shon Weissman|FW|Israel|wiki=Shon Weissman|club=Salernitana
+-|Víctor Meseguer|MF|Spain|wiki=Víctor Meseguer|club=Valladolid

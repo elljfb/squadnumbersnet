@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_VfB_Stuttgart_season
+# verified: false
+# captain: Wataru Endo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Florian Müller|GK|Germany|wiki=Florian Müller (footballer, born 1997)
+2|Waldemar Anton|DF|Germany|wiki=Waldemar Anton
+3|Wataru Endo|MF|Japan|wiki=Wataru Endo
+4|Josha Vagnoman|DF|Germany|wiki=Josha Vagnoman
+5|Konstantinos Mavropanos|DF|Greece|wiki=Konstantinos Mavropanos
+6|Clinton Mola|MF|England|wiki=Clinton Mola
+7|Tanguy Coulibaly|MF|France|wiki=Tanguy Coulibaly
+8|Enzo Millot|MF|France|wiki=Enzo Millot
+9|Saša Kalajdžić|FW|Austria|wiki=Saša Kalajdžić
+9|Serhou Guirassy|FW|Guinea|wiki=Serhou Guirassy|club=Rennes
+10|Tiago Tomás|FW|Portugal|wiki=Tiago Tomás|club=Sporting CP
+11|Juan José Perea|FW|Colombia|wiki=Juan José Perea
+14|Silas Katompa Mvumpa|FW|DR Congo|wiki=Silas Katompa Mvumpa
+15|Pascal Stenzel|DF|Germany|wiki=Pascal Stenzel
+16|Atakan Karazor|MF|Germany|wiki=Atakan Karazor
+17|Darko Churlinov|MF|North Macedonia|wiki=Darko Churlinov
+17|Genki Haraguchi|MF|Japan|wiki=Genki Haraguchi
+19|Wahid Faghir|FW|Denmark|wiki=Wahid Faghir
+20|Luca Pfeiffer|FW|Germany|wiki=Luca Pfeiffer
+21|Hiroki Itō|DF|Japan|wiki=Hiroki Itō (footballer, born 1999)
+22|Chris Führich|MF|Germany|wiki=Chris Führich
+23|Dan-Axel Zagadou|DF|France|wiki=Dan-Axel Zagadou
+24|Borna Sosa|DF|Croatia|wiki=Borna Sosa
+25|Lilian Egloff|MF|Germany|wiki=Lilian Egloff
+27|Alou Kuol|FW|Australia|wiki=Alou Kuol
+28|Nikolas Nartey|MF|Denmark|wiki=Nikolas Nartey
+29|Philipp Klement|MF|Germany|wiki=Philipp Klement
+31|Gil Dias|FW|Portugal|wiki=Gil Dias
+31|Mateo Klimowicz|MF|Germany|wiki=Mateo Klimowicz
+32|Naouirou Ahamada|MF|France|wiki=Naouirou Ahamada
+33|Fabian Bredlow|GK|Germany|wiki=Fabian Bredlow
+34|Ömer Faruk Beyaz|MF|Turkey|wiki=Ömer Faruk Beyaz
+36|Laurin Ulrich|MF|Germany
+37|Antonis Aidonis|DF|Germany|wiki=Antonis Aidonis
+39|Thomas Kastanaras|FW|Greece|wiki=Thomas Kastanaras
+42|Fabian Schock|GK|Germany|wiki=Fabian Schock
+42|Florian Schock|GK|Germany
+43|Maxime Awoudja|DF|Germany|wiki=Maxime Awoudja
+[loaned-out]
+-|Mohamed Sankoh|FW|Netherlands|wiki=Mohamed Sankoh|club=Vitesse
+-|Momo Cissé|FW|Guinea|wiki=Momo Cissé|club=Wisła Kraków
+-|Roberto Massimo|MF|Germany|wiki=Roberto Massimo|club=Académico Viseu

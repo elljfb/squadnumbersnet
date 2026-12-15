@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Sporting_de_Gij%C3%B3n_season
+# verified: false
+# captain: David Barral
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Juan Pablo|GK|Spain|wiki=Juan Pablo Colinas
+2|Alberto Botía|DF|Spain|wiki=Alberto Botía
+3|André Castro|MF|Portugal|wiki=André Castro|club=Porto
+5|Alberto Rivera|MF|Spain|wiki=Alberto Rivera Pizarro
+6|Carmelo|MF|Spain|wiki=Carmelo González (footballer)
+7|Ayoze|MF|Spain|wiki=Ayoze García
+8|Sebastián Eguren|MF|Uruguay|wiki=Sebastián Eguren
+9|Mate Bilić|FW|Croatia|wiki=Mate Bilić
+10|Nacho Novo|FW|Spain|wiki=Nacho Novo
+11|Alberto Lora|MF|Spain|wiki=Alberto Lora
+12|Grégory Arnolin|DF|France|wiki=Grégory Arnolin
+13|Raúl Domínguez|GK|Spain|wiki=Raúl Domínguez Carral
+14|Iván Hernández|DF|Spain|wiki=Iván Hernández (football)
+15|Roberto Canella|DF|Spain|wiki=Roberto Canella
+16|Sergio Álvarez|MF|Spain|wiki=Sergio Álvarez Díaz
+17|Damián Suárez|DF|Uruguay|wiki=Damián Suárez
+18|Adrián Colunga|FW|Spain|wiki=Adrián Colunga|club=Getafe
+18|Luis Morán|FW|Spain|wiki=Luis Morán
+19|Gastón Sangoy|FW|Argentina|wiki=Gastón Sangoy
+20|Miguel de las Cuevas|MF|Spain|wiki=Miguel de las Cuevas
+21|Nacho Cases|MF|Spain|wiki=Nacho Cases
+22|Ricardo|MF|Spain|wiki=Ricardo León Brito
+23|David Barral|FW|Spain|wiki=David Barral
+24|Óscar Trejo|FW|Argentina|wiki=Óscar Trejo
+25|Iván Cuéllar|GK|Spain|wiki=Iván Cuéllar
+26|Pedro Orfila|DF|Spain|wiki=Pedro Orfila
+28|Juan Muñiz|MF|Spain|wiki=Juan Muñiz (footballer, born 1992)
+31|Álex Menéndez|DF|Spain|wiki=Álex Menéndez
+32|Formose Mendy|MF|Guinea-Bissau|wiki=Formose Mendy (footballer, born 1989)
+33|Álex Gálvez|DF|Spain|wiki=Álex Gálvez
+35|Moisés García|DF|Spain|wiki=Moisés García Rosa

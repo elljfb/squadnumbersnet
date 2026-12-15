@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/1994%E2%80%9395_Leicester_City_F.C._season
+# verified: false
+# captain: Steve Walsh
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Gavin Ward|GK|England|wiki=Gavin Ward (footballer)
+2|Simon Grayson|DF|England|wiki=Simon Grayson
+3|Mike Whitlow|DF|England|wiki=Mike Whitlow
+4|Jimmy Willis|DF|England|wiki=Jimmy Willis (footballer)
+5|Steve Walsh|DF|England|wiki=Steve Walsh (footballer)
+6|Mark Robins|FW|England|wiki=Mark Robins
+7|Julian Joachim|FW|England|wiki=Julian Joachim
+8|Mark Blake|MF|England|wiki=Mark Blake (footballer, born 1970)
+9|Iwan Roberts|FW|Wales|wiki=Iwan Roberts
+10|Mark Draper|MF|England|wiki=Mark Draper
+11|Ian Ormondroyd|FW|England|wiki=Ian Ormondroyd
+12|Richard Smith|DF|England|wiki=Richard Smith (footballer, born 1970)
+14|Nicky Mohan|DF|England|wiki=Nicky Mohan
+15|Brian Carey|DF|Republic of Ireland|wiki=Brian Carey
+18|Garry Parker|MF|England|wiki=Garry Parker
+19|Colin Hill|DF|England|wiki=Colin Hill (footballer)
+20|David Oldfield|MF|England|wiki=David Oldfield (footballer)
+21|Lee Philpott|MF|England|wiki=Lee Philpott
+22|Jamie Lawrence|DF|Jamaica|wiki=Jamie Lawrence (footballer, born 1970)
+23|Emile Heskey|FW|England|wiki=Emile Heskey
+24|Neil Lewis|DF|England|wiki=Neil Lewis (footballer)
+25|David Lowe|FW|England|wiki=David Lowe (footballer)
+26|Phil Gee|FW|England|wiki=Phil Gee
+27|Lee Ellison|FW|England|wiki=Lee Ellison
+29|Sam McMahon|MF|England|wiki=Sam McMahon (footballer)
+30|Ian Thompson|MF|England
+31|Scott Eustace|DF|England|wiki=Scott Eustace
+32|Russell Hoult|GK|England|wiki=Russell Hoult
+33|Kevin Poole|GK|England|wiki=Kevin Poole
+[left]
+6|Steve Agnew|MF|England|wiki=Steve Agnew|club=Sunderland
+16|Franz Carr|MF|England|wiki=Franz Carr|club=Aston Villa
+17|Steve Thompson|MF|England|wiki=Steve Thompson (footballer, born 1964)|club=Burnley
+22|Gary Mills|MF|England|wiki=Gary Mills (footballer, born 1961)|club=Notts County
+34|Mike Galloway|DF|Scotland|wiki=Mike Galloway (footballer)|club=Celtic

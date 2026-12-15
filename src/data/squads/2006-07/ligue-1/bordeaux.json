@@ -1,0 +1,186 @@
+{
+  "season": "2006-07",
+  "competition": "ligue-1",
+  "team": "bordeaux",
+  "source": "https://en.wikipedia.org/wiki/2006%E2%80%9307_FC_Girondins_de_Bordeaux_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "mpd4n2",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hza6he",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3fpkt5",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zpgzm4",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "jdcpws",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "c46wdx",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "bttxcw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c8wzve",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zr9xpc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "gyjbt7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "r94zma",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "qkyh6z",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "b6qwtz",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "pnmgce",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jp2ysm",
+      "status": "squad",
+      "otherClub": "Lens",
+      "otherTeam": "lens"
+    },
+    {
+      "number": 16,
+      "player": "8f9k4z",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kazyes",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "r9hx3j",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ea4tpf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ghe6r3",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "b5emgd",
+      "status": "squad",
+      "otherClub": "Dynamo Moscow"
+    },
+    {
+      "number": 23,
+      "player": "d6dhy3",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "6v3c54",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "sdwrtm",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "6nmeyb",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "3qvp98",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "asrw8q",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "5zk4wq",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ww9qpj",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "p4mj23",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "xcbe2b",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "bhsb5b",
+      "status": "left",
+      "otherClub": "Recreativo de Huelva"
+    },
+    {
+      "number": 7,
+      "player": "esxfqv",
+      "status": "left",
+      "otherClub": "Nice",
+      "otherTeam": "nice"
+    },
+    {
+      "number": 15,
+      "player": "7adh7x",
+      "status": "left",
+      "otherClub": "Gueugnon"
+    }
+  ]
+}

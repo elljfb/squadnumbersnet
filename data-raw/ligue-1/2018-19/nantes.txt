@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_FC_Nantes_season
+# verified: false
+# captain: Valentin Rongier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Maxime Dupé|GK|France|wiki=Maxime Dupé
+2|Fábio|DF|Brazil|wiki=Fábio (footballer, born 1990)
+3|Diego Carlos|DF|Brazil|wiki=Diego Carlos Santos Silva
+4|Nicolas Pallois|DF|France|wiki=Nicolas Pallois
+5|Edgar Ié|DF|Portugal|wiki=Edgar Ié
+5|Kara Mbodji|DF|Senegal|wiki=Kara Mbodji|club=Anderlecht
+5|Koffi Djidji|DF|Ivory Coast|wiki=Koffi Djidji
+6|Lucas Lima|DF|Brazil|wiki=Lucas Pedro Alves de Lima
+7|Kalifa Coulibaly|FW|Mali|wiki=Kalifa Coulibaly
+8|Joris Kayembe|FW|Belgium|wiki=Joris Kayembe
+9|Emiliano Sala|FW|Argentina|wiki=Emiliano Sala
+10|Abdul Majeed Waris|FW|Ghana|wiki=Abdul Majeed Waris|club=Porto
+11|Alexander Kačaniklić|MF|Sweden|wiki=Alexander Kačaniklić
+11|Valentin Eysseric|MF|France|wiki=Valentin Eysseric
+12|Gabriel Boschilia|MF|Brazil|wiki=Gabriel Boschilia|club=Monaco
+13|Matt Miazga|DF|United States|wiki=Matt Miazga|club=Chelsea
+14|Charles Traoré|DF|Mali|wiki=Charles Traoré
+15|Randal Kolo|FW|DR Congo|wiki=Randal Kolo
+16|Alexandre Olliero|GK|France|wiki=Alexandre Olliero
+17|Lucas Evangelista|MF|Brazil|wiki=Lucas Evangelista
+18|Samuel Moutoussamy|MF|France|wiki=Samuel Moutoussamy
+19|Abdoulaye Touré|MF|France|wiki=Abdoulaye Touré (footballer)
+20|Andrei Girotto|MF|Brazil|wiki=Andrei Girotto
+21|Rene Krhin|MF|Slovenia|wiki=Rene Krhin
+22|Anthony Limbombe|FW|Belgium|wiki=Anthony Limbombe
+23|Abdoulaye Dabo|MF|France|wiki=Abdoulaye Dabo
+24|Alexis Alégué|DF|Cameroon|wiki=Alexis Alégué
+25|Enock Kwateng|DF|France|wiki=Enock Kwateng
+26|Anthony Walongwa|DF|DR Congo|wiki=Anthony Walongwa
+27|Antonio Mance|FW|Croatia|wiki=Antonio Mance
+27|Santy Ngom|FW|Senegal|wiki=Santy Ngom
+28|Valentin Rongier|MF|France|wiki=Valentin Rongier
+29|Batista Mendy|DF|France
+30|Ciprian Tătărușanu|GK|Romania|wiki=Ciprian Tătărușanu
+31|Kolbeinn Sigþórsson|FW|Iceland|wiki=Kolbeinn Sigþórsson
+33|Imran Louza|MF|France|wiki=Imran Louza
+34|Elie Youan|FW|France
+34|Thomas Basila|DF|France
+40|Quentin Braat|GK|France|wiki=Quentin Braat
+[loaned-out]
+-|Yassine El Ghanassy|MF|Belgium|wiki=Yassine El Ghanassy|club=Al-Raed

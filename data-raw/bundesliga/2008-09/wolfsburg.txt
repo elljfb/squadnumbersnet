@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_VfL_Wolfsburg_season
+# verified: false
+# captain: Josué
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Diego Benaglio|GK|Switzerland|wiki=Diego Benaglio
+2|Cristian Zaccardo|DF|Italy|wiki=Cristian Zaccardo
+3|Rodrigo Alvim|DF|Brazil|wiki=Rodrigo Alvim
+4|Marcel Schäfer|DF|Germany|wiki=Marcel Schäfer
+5|Ricardo Costa|DF|Portugal|wiki=Ricardo Costa (footballer, born 1981)
+6|Jan Šimůnek|DF|Czech Republic|wiki=Jan Šimůnek
+7|Josué|MF|Brazil|wiki=Josué Anunciado de Oliveira
+8|Yoshito Ōkubo|FW|Japan|wiki=Yoshito Ōkubo
+9|Edin Džeko|FW|Bosnia and Herzegovina|wiki=Edin Džeko
+10|Zvjezdan Misimović|MF|Bosnia and Herzegovina|wiki=Zvjezdan Misimović
+11|Caiuby|FW|Brazil|wiki=Caiuby
+12|André Lenz|GK|Germany|wiki=André Lenz
+13|Makoto Hasebe|MF|Japan|wiki=Makoto Hasebe
+15|Daniel Adlung|MF|Germany|wiki=Daniel Adlung
+17|Alexander Madlung|DF|Germany|wiki=Alexander Madlung
+19|Peter Pekarík|DF|Slovakia|wiki=Peter Pekarík
+20|Sascha Riether|DF|Germany|wiki=Sascha Riether
+21|Patrick Platins|GK|Germany|wiki=Patrick Platins
+22|Kevin Wolze|DF|Germany|wiki=Kevin Wolze
+23|Grafite|FW|Brazil|wiki=Grafite
+24|Ashkan Dejagah|MF|Iran|wiki=Ashkan Dejagah
+25|Christian Gentner|MF|Germany|wiki=Christian Gentner
+27|Alexander Esswein|MF|Germany|wiki=Alexander Esswein
+32|Sebastian Schindzielorz|MF|Germany|wiki=Sebastian Schindzielorz
+33|Daniel Reiche|DF|Germany|wiki=Daniel Reiche
+35|Marwin Hitz|GK|Switzerland|wiki=Marwin Hitz
+37|Sergei Karimov|DF|Kazakhstan|wiki=Sergei Karimov
+43|Andrea Barzagli|DF|Italy|wiki=Andrea Barzagli
+[left]
+8|Daniel Baier|MF|Germany|wiki=Daniel Baier|club=Augsburg
+14|Jonathan Santana|MF|Paraguay|wiki=Jonathan Santana|club=San Lorenzo
+16|Mahir Sağlık|FW|Turkey|wiki=Mahir Sağlık|club=Karlsruhe
+18|Jacek Krzynówek|MF|Poland|wiki=Jacek Krzynówek|club=Hannover 96
+19|Vlad Munteanu|MF|Romania|wiki=Vlad Munteanu|club=Arminia Bielefeld
+31|Alexander Laas|MF|Germany|wiki=Alexander Laas|club=Arminia Bielefeld
+31|Bernd Korzynietz|DF|Germany|wiki=Bernd Korzynietz|club=Arminia Bielefeld

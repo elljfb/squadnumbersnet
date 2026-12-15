@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_RB_Leipzig_season
+# verified: false
+# captain: Willi Orbán
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Péter Gulácsi|GK|Hungary|wiki=Péter Gulácsi
+3|Angeliño|DF|Spain|wiki=Angeliño
+4|Willi Orbán|DF|Hungary|wiki=Willi Orbán
+5|Dayot Upamecano|DF|France|wiki=Dayot Upamecano
+6|Ibrahima Konaté|DF|France|wiki=Ibrahima Konaté
+7|Marcel Sabitzer|MF|Austria|wiki=Marcel Sabitzer
+8|Amadou Haidara|MF|Mali|wiki=Amadou Haidara
+9|Yussuf Poulsen|FW|Denmark|wiki=Yussuf Poulsen
+10|Emil Forsberg|MF|Sweden|wiki=Emil Forsberg
+11|Hwang Hee-chan|FW|South Korea|wiki=Hwang Hee-chan
+13|Philipp Tschauner|GK|Germany|wiki=Philipp Tschauner
+14|Tyler Adams|MF|United States|wiki=Tyler Adams
+16|Lukas Klostermann|DF|Germany|wiki=Lukas Klostermann
+17|Ademola Lookman|FW|England|wiki=Ademola Lookman
+17|Dominik Szoboszlai|MF|Hungary|wiki=Dominik Szoboszlai
+18|Christopher Nkunku|MF|France|wiki=Christopher Nkunku
+19|Alexander Sørloth|FW|Norway|wiki=Alexander Sørloth
+20|Lazar Samardžić|MF|Germany|wiki=Lazar Samardžić
+21|Justin Kluivert|FW|Netherlands|wiki=Justin Kluivert|club=Roma
+22|Nordi Mukiele|DF|France|wiki=Nordi Mukiele
+23|Marcel Halstenberg|DF|Germany|wiki=Marcel Halstenberg
+25|Dani Olmo|MF|Spain|wiki=Dani Olmo
+27|Konrad Laimer|MF|Austria|wiki=Konrad Laimer
+32|Tim Schreiber|GK|Germany|wiki=Tim Schreiber
+33|Josep Martínez|GK|Spain|wiki=Josep Martínez
+35|Fabrice Hartmann|FW|Germany|wiki=Fabrice Hartmann
+38|Hugo Novoa|FW|Spain
+38|Hugo Novoa Ramos|FW|Spain
+39|Benjamin Henrichs|DF|Germany|wiki=Benjamin Henrichs|club=Monaco
+41|Dennis Borkowski|FW|Germany|wiki=Dennis Borkowski
+44|Kevin Kampl|MF|Slovenia|wiki=Kevin Kampl
+45|Eric Martel|DF|Germany|wiki=Eric Martel
+47|Joscha Wosz|MF|Germany|wiki=Joscha Wosz
+[left]
+-|Frederik Jäkel|DF|Germany|wiki=Frederik Jäkel|club=Oostende
+-|Hannes Wolf|MF|Austria|wiki=Hannes Wolf (footballer)|club=Borussia Mönchengladbach
+-|Joško Gvardiol|DF|Croatia|wiki=Joško Gvardiol|club=Dinamo Zagreb
+-|Luan Cândido|DF|Brazil|wiki=Luan Cândido|club=Red Bull Bragantino
+-|Marcelo Saracchi|DF|Uruguay|wiki=Marcelo Saracchi|club=Galatasaray
+-|Tom Krauß|MF|Germany|wiki=Tom Krauß|club=FC Nürnberg
+-|Yvon Mvogo|GK|Switzerland|wiki=Yvon Mvogo|club=PSV

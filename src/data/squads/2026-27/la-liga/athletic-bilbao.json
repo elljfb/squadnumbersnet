@@ -1,0 +1,201 @@
+{
+  "season": "2026-27",
+  "competition": "la-liga",
+  "team": "athletic-bilbao",
+  "source": "https://en.wikipedia.org/wiki/Athletic_Bilbao",
+  "verified": false,
+  "captain": "hmvdkg",
+  "entries": [
+    {
+      "number": 1,
+      "player": "5n39x6",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zbxr27",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6t7q2k",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "kn2r78",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "643fe7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "22x4f9",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "grcej8",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hmvdkg",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "hhzw3w",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8bkdzg",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "69pnnb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "5s324e",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ysdz7z",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9j5bfw",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "f6ph8z",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jn6yd8",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "fx77cn",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "szsaam",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "c5r6b2",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "cemb34",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "fbgfd9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5b2pc6",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "293rwe",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "xt3jm7",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "6bc66g",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "k2r7nv",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "dv8eeg",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "m8hpnz",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "gy348s",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "a2ntaf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "6dsbgb",
+      "status": "loaned-out",
+      "otherClub": "West Ham United",
+      "otherTeam": "west-ham-united"
+    },
+    {
+      "number": null,
+      "player": "py2v38",
+      "status": "loaned-out",
+      "otherClub": "Eldense"
+    },
+    {
+      "number": null,
+      "player": "6ke6jc",
+      "status": "loaned-out",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": null,
+      "player": "3jyxpj",
+      "status": "loaned-out",
+      "otherClub": "Córdoba",
+      "otherTeam": "cordoba"
+    },
+    {
+      "number": null,
+      "player": "r6493x",
+      "status": "loaned-out",
+      "otherClub": "Eibar",
+      "otherTeam": "eibar"
+    },
+    {
+      "number": null,
+      "player": "ybxzhp",
+      "status": "loaned-out",
+      "otherClub": "Córdoba",
+      "otherTeam": "cordoba"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Sportiva_Bari_1998-1999
+# verified: false
+# captain: Luigi Garzya
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Francesco Mancini|GK|Italy|wiki=Francesco Mancini (footballer, born 1968)
+2|Luigi Garzya|DF|Italy|wiki=Luigi Garzya
+3|Rocco Roberto Paris|DF|Italy
+4|Gaetano De Rosa|DF|Italy|wiki=Gaetano De Rosa
+5|Michael Madsen|MF|Denmark|wiki=Michael Madsen (footballer)
+6|Rodolfo Giorgetti|MF|Italy|wiki=Rodolfo Giorgetti
+7|Mauro Bressan|MF|Italy|wiki=Mauro Bressan
+8|Daniel Andersson|MF|Sweden|wiki=Daniel Andersson (footballer, born 1977)
+9|Yksel Osmanovski|FW|Sweden|wiki=Yksel Osmanovski
+10|Michele Marcolini|MF|Italy|wiki=Michele Marcolini
+11|Phil Masinga|FW|South Africa|wiki=Phil Masinga
+12|Giovanni Indiveri|GK|Italy|wiki=Giovanni Indiveri
+13|Duccio Innocenti|DF|Italy|wiki=Duccio Innocenti
+14|Davide Olivares|MF|Italy|wiki=Davide Olivares
+15|Diego De Ascentis|MF|Italy|wiki=Diego De Ascentis
+17|Miguel Ángel Guerrero|FW|Colombia|wiki=Miguel Guerrero
+19|Gianluca Zambrotta|MF|Italy|wiki=Gianluca Zambrotta
+20|Hany Said|DF|Egypt|wiki=Hany Said (footballer, born 1980)
+21|Grégory Campi|MF|MCO|wiki=Grégory Campi
+24|Gionatha Spinesi|FW|Italy|wiki=Gionatha Spinesi
+25|Michele Tarallo|FW|Italy
+28|Rachid Neqrouz|DF|Morocco|wiki=Rachid Neqrouz
+30|Attilio Gregori|GK|Italy|wiki=Attilio Gregori
+[left]
+18|Peter Knudsen|MF|Denmark|wiki=Peter Knudsen (footballer, born 1973)
+23|Carlo Sassarini|DF|Italy

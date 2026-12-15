@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Derby_County_F.C._season
+# verified: false
+# captain: Darryl Powell
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mart Poom|GK|Estonia|wiki=Mart Poom
+2|Horacio Carbonari|DF|Argentina|wiki=Horacio Carbonari
+3|Brian O'Neil|DF|Scotland|wiki=Brian O'Neil (footballer born 1972)
+3|Brian O'Neil|DF|Scotland|wiki=Brian O'Neil (footballer, born 1972)
+4|Darryl Powell|MF|Jamaica|wiki=Darryl Powell
+6|Chris Riggott|DF|England|wiki=Chris Riggott
+7|Benito Carbone|MF|Italy|wiki=Benito Carbone
+7|Rob Lee|MF|England|wiki=Rob Lee
+7|Seth Johnson|MF|England|wiki=Seth Johnson (footballer)
+8|Craig Burley|MF|Scotland|wiki=Craig Burley
+9|Deon Burton|FW|Jamaica|wiki=Deon Burton
+10|Georgi Kinkladze|MF|Georgia|wiki=Georgi Kinkladze
+11|Fabrizio Ravanelli|FW|Italy|wiki=Fabrizio Ravanelli
+12|Malcolm Christie|FW|England|wiki=Malcolm Christie
+14|Lee Morris|FW|England|wiki=Lee Morris (footballer)
+15|Danny Higginbotham|DF|England|wiki=Danny Higginbotham
+16|Luciano Zavagno|MF|Argentina|wiki=Luciano Zavagno
+17|Youl Mawéné|DF|France|wiki=Youl Mawéné
+18|Richard Jackson|DF|England|wiki=Richard Jackson (footballer, born 1980)
+19|Steve Elliott|DF|England|wiki=Steve Elliott (footballer, born 1978)
+20|Gary Twigg|FW|Scotland|wiki=Gary Twigg
+20|Ian Feuer|GK|United States|wiki=Ian Feuer
+21|Adam Murray|MF|England|wiki=Adam Murray
+22|Daniele Daino|DF|Italy|wiki=Daniele Daino
+22|Warren Barton|DF|England|wiki=Warren Barton
+23|Paul Boertien|MF|England|wiki=Paul Boertien
+24|Andy Oakes|GK|England|wiki=Andy Oakes (footballer)
+25|Branko Strupar|FW|Belgium|wiki=Branko Strupar
+26|Marvin Robinson|FW|England|wiki=Marvin Robinson (footballer)
+27|Patrick Foletti|GK|Switzerland|wiki=Patrick Foletti
+28|Simo Valakari|MF|Finland|wiki=Simo Valakari
+29|Ian Evatt|DF|England|wiki=Ian Evatt
+31|Adam Bolder|MF|England|wiki=Adam Bolder
+37|Pierre Ducrocq|MF|France|wiki=Pierre Ducrocq
+38|François Grenet|DF|France|wiki=François Grenet
+[left]
+20|Stefano Eranio|MF|Italy|wiki=Stefano Eranio
+27|Con Blatsis|DF|Australia|wiki=Con Blatsis|club=Colchester United

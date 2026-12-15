@@ -1,0 +1,166 @@
+{
+  "season": "2022-23",
+  "competition": "serie-a",
+  "team": "salernitana",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_US_Salernitana_1919_season",
+  "verified": false,
+  "captain": "fehahn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jwnkdy",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ve4t98",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "prrw44",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3csqyr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "pahd3s",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "3ad4hc",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "pp962e",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "7xgszt",
+      "status": "squad",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": 11,
+      "player": "kgpv6s",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "9qt7qz",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "b8wb7n",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "cd9twb",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "fehahn",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2mj5m8",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bnj2bg",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gv5pkh",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mh33by",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "8epdmw",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "z7y4yp",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "p38tzc",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "rqzds4",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 30,
+      "player": "myfrph",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ca92cn",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "6jszg5",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 66,
+      "player": "aq5qtt",
+      "status": "squad"
+    },
+    {
+      "number": 71,
+      "player": "ypjpse",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "ar8npd",
+      "status": "squad",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": 98,
+      "player": "93q4zb",
+      "status": "squad",
+      "otherClub": "Internazionale"
+    },
+    {
+      "number": 99,
+      "player": "vp9wvt",
+      "status": "squad",
+      "otherClub": "Hertha BSC",
+      "otherTeam": "hertha-bsc"
+    }
+  ]
+}

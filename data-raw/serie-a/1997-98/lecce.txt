@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Unione_Sportiva_Lecce_1997-1998
+# verified: false
+# captain: Francesco Palmieri
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Fabrizio Lorieri|GK|Italy|wiki=Fabrizio Lorieri
+2|Carmelo Mancuso|DF|Italy|wiki=Carmelo Mancuso
+4|Luigi Piangerelli|MF|Italy|wiki=Luigi Piangerelli
+5|Giuseppe Baronchelli|DF|Italy|wiki=Giuseppe Baronchelli
+9|Francesco De Francesco|FW|Italy|wiki=Francesco De Francesco
+11|Francesco Palmieri|FW|Italy|wiki=Francesco Palmieri (footballer)
+12|Ivan Aiardi|GK|Italy
+14|Francesco Bellucci|DF|Italy
+15|Francesco Cozza|MF|Italy|wiki=Francesco Cozza (footballer)
+16|Maurizio Rossi|MF|Italy|wiki=Maurizio Rossi (footballer, born 1970)
+17|Paolo Annoni|DF|Italy
+18|Giovanni Pittalis|MF|Italy
+19|Stefano Casale|MF|Italy|wiki=Stefano Casale
+21|Raffaele Costantino|FW|Italy
+22|Giuseppe Anastasi|DF|Italy
+23|William Viali|DF|Italy|wiki=William Viali
+24|Alessandro Conticchio|MF|Italy|wiki=Alessandro Conticchio
+25|Nenad Sakić|DF|Yugoslavia|wiki=Nenad Sakić
+26|Jean-Pierre Cyprien|DF|France|wiki=Jean-Pierre Cyprien
+27|Dejan Govedarica|MF|Yugoslavia|wiki=Dejan Govedarica
+31|Stefano Rossini|DF|Italy|wiki=Stefano Rossini
+32|Alessandro Iannuzzi|FW|Italy|wiki=Alessandro Iannuzzi
+33|Serhij Atel'kin|FW|Ukraine|wiki=Serhiy Atelkin
+34|Giuseppe Giannini|MF|Italy|wiki=Giuseppe Giannini
+[left]
+6|Richard Vanigli|DF|Italy|wiki=Richard Vanigli
+8|Mark Edusei|MF|Ghana|wiki=Mark Edusei
+10|Riccardo Maspero|MF|Italy|wiki=Riccardo Maspero
+28|Michael Hatz|DF|Austria|wiki=Michael Hatz
+29|Andrés Martínez|MF|Uruguay|wiki=Andrés Martínez (footballer)
+30|Daniele Dichio|FW|England|wiki=Danny Dichio

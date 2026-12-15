@@ -1,0 +1,210 @@
+{
+  "season": "2015-16",
+  "competition": "ligue-1",
+  "team": "lille",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Lille_OSC_season",
+  "verified": false,
+  "captain": "6v3c54",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r2qbsb",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ndz37t",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ttzrap",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6bsdhr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ytgzyj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "xqqfmf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6sp2c6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "44wg72",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "9bkgj4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mz3fpd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "sjkz7k",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "tep6a2",
+      "status": "squad",
+      "otherClub": "Shanghai Shenhua"
+    },
+    {
+      "number": 14,
+      "player": "qa5gtp",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 15,
+      "player": "vm935k",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "4dm6h2",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "4k3rgh",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "de9vnn",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "jpyy5x",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "34gcpq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "6v3c54",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "aktzm5",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "5qqgf3",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "m8qptv",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "37z67t",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "6cfx4c",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ywtqsp",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 39,
+      "player": "kjwtk2",
+      "status": "squad",
+      "otherClub": "Swansea City",
+      "otherTeam": "swansea-city"
+    },
+    {
+      "number": 40,
+      "player": "zm8hzw",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "z857wf",
+      "status": "loaned-out",
+      "otherClub": "Boulogne",
+      "otherTeam": "boulogne"
+    },
+    {
+      "number": null,
+      "player": "kqt5rh",
+      "status": "loaned-out",
+      "otherClub": "Red Star"
+    },
+    {
+      "number": null,
+      "player": "47gt8c",
+      "status": "loaned-out",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    },
+    {
+      "number": null,
+      "player": "czr79m",
+      "status": "loaned-out",
+      "otherClub": "Luzern"
+    },
+    {
+      "number": null,
+      "player": "nsg3mp",
+      "status": "loaned-out",
+      "otherClub": "Caen",
+      "otherTeam": "caen"
+    },
+    {
+      "number": null,
+      "player": "ncsx5x",
+      "status": "loaned-out",
+      "otherClub": "Nottingham Forest",
+      "otherTeam": "nottingham-forest"
+    },
+    {
+      "number": null,
+      "player": "w6b5ft",
+      "status": "loaned-out",
+      "otherClub": "Auxerre",
+      "otherTeam": "auxerre"
+    },
+    {
+      "number": null,
+      "player": "jsqxzf",
+      "status": "loaned-out",
+      "otherClub": "Zulte Waregem"
+    }
+  ]
+}

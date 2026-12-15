@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_FC_Augsburg_season
+# verified: false
+# captain: Jeffrey Gouweleeuw
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Finn Dahmen|GK|Germany|wiki=Finn Dahmen
+2|Robert Gumny|DF|Poland|wiki=Robert Gumny
+3|Mads Valentin|DF|Denmark|wiki=Mads Valentin
+4|Reece Oxford|MF|England|wiki=Reece Oxford
+5|Patric Pfeiffer|DF|Ghana|wiki=Patric Pfeiffer
+6|Jeffrey Gouweleeuw|DF|Netherlands|wiki=Jeffrey Gouweleeuw
+7|Dion Drena Beljo|FW|Croatia|wiki=Dion Drena Beljo
+8|Elvis Rexhbeçaj|MF|Kosovo|wiki=Elvis Rexhbeçaj
+9|Ermedin Demirović|FW|Bosnia and Herzegovina|wiki=Ermedin Demirović
+10|Arne Maier|MF|Germany|wiki=Arne Maier
+11|Mërgim Berisha|FW|Germany|wiki=Mërgim Berisha
+11|Pep Biel|MF|Spain|wiki=Pep Biel|club=Olympiacos
+14|Masaya Okugawa|MF|Japan|wiki=Masaya Okugawa
+15|Jozo Stanić|DF|Croatia|wiki=Jozo Stanić
+16|Ruben Vargas|MF|Switzerland|wiki=Ruben Vargas
+17|Kristijan Jakić|MF|Croatia|wiki=Kristijan Jakić|club=Eintracht Frankfurt
+17|Noah Sarenren Bazee|MF|Germany|wiki=Noah Sarenren Bazee
+18|Tim Breithaupt|MF|Germany|wiki=Tim Breithaupt
+19|Felix Uduokhai|DF|Germany|wiki=Felix Uduokhai
+20|Sven Michel|FW|Germany|wiki=Sven Michel (footballer)
+21|Phillip Tietz|FW|Germany|wiki=Phillip Tietz
+22|Iago|DF|Brazil|wiki=Iago (footballer, born 1997)
+22|Iago|DF|Brazil|wiki=Iago Amaral Borduchi
+23|Maximilian Bauer|DF|Germany|wiki=Maximilian Bauer (footballer, born 2000)
+24|Fredrik Jensen|MF|Finland|wiki=Fredrik Jensen (footballer, born 1997)
+26|Frederik Winther|DF|Denmark|wiki=Frederik Winther
+27|Arne Engels|MF|Belgium|wiki=Arne Engels
+30|Niklas Dorsch|MF|Germany|wiki=Niklas Dorsch
+32|Raphael Framberger|DF|Germany|wiki=Raphael Framberger
+33|Marcel Łubik|GK|Poland
+34|Nathanaël Mbuku|FW|France|wiki=Nathanaël Mbuku
+36|Mert Kömür|MF|Germany|wiki=Mert Kömür
+38|David Čolina|DF|Croatia|wiki=David Čolina
+39|Japhet Tanganga|DF|England|wiki=Japhet Tanganga
+40|Tomáš Koubek|GK|Czech Republic|wiki=Tomáš Koubek
+42|Aaron Zehnter|DF|Germany|wiki=Aaron Zehnter
+43|Kevin Mbabu|DF|Switzerland|wiki=Kevin Mbabu|club=Fulham
+48|Irvin Cardona|FW|France|wiki=Irvin Cardona
+[loaned-out]
+-|Daniel Klein|GK|Germany|club=SV Sandhausen
+-|Henri Koudossou|MF|Germany|wiki=Henri Koudossou|club=ADO Den Haag
+-|Lasse Günther|FW|Germany|wiki=Lasse Günther|club=SV Wehen Wiesbaden
+-|Lukas Petkov|FW|Germany|wiki=Lukas Petkov|club=Greuther Fürth

@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Borussia_Dortmund_season
+# verified: false
+# captain: Marcel Schmelzer
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Roman Weidenfeller|GK|Germany|wiki=Roman Weidenfeller
+3|Park Joo-ho|DF|South Korea|wiki=Park Joo-ho
+4|Neven Subotić|DF|Serbia|wiki=Neven Subotić
+5|Marc Bartra|DF|Spain|wiki=Marc Bartra
+6|Sven Bender|MF|Germany|wiki=Sven Bender
+7|Ousmane Dembélé|MF|France|wiki=Ousmane Dembélé
+8|Nuri Şahin|MF|Turkey|wiki=Nuri Şahin
+9|Emre Mor|MF|Turkey|wiki=Emre Mor
+10|Mario Götze|MF|Germany|wiki=Mario Götze
+11|Marco Reus|FW|Germany|wiki=Marco Reus
+13|Raphaël Guerreiro|DF|Portugal|wiki=Raphaël Guerreiro
+14|Alexander Isak|FW|Sweden|wiki=Alexander Isak
+17|Pierre-Emerick Aubameyang|FW|Gabon|wiki=Pierre-Emerick Aubameyang
+18|Sebastian Rode|MF|Germany|wiki=Sebastian Rode
+20|Adrián Ramos|FW|Colombia|wiki=Adrián Ramos
+21|André Schürrle|MF|Germany|wiki=André Schürrle
+22|Christian Pulisic|MF|United States|wiki=Christian Pulisic
+23|Shinji Kagawa|MF|Japan|wiki=Shinji Kagawa
+24|Mikel Merino|MF|Spain|wiki=Mikel Merino
+25|Sokratis Papastathopoulos|DF|Greece|wiki=Sokratis Papastathopoulos
+26|Łukasz Piszczek|DF|Poland|wiki=Łukasz Piszczek
+27|Gonzalo Castro|MF|Germany|wiki=Gonzalo Castro
+28|Matthias Ginter|DF|Germany|wiki=Matthias Ginter
+29|Marcel Schmelzer|DF|Germany|wiki=Marcel Schmelzer
+30|Felix Passlack|MF|Germany|wiki=Felix Passlack
+32|Dženis Burnić|MF|Germany|wiki=Dženis Burnić
+33|Julian Weigl|MF|Germany|wiki=Julian Weigl
+34|Jacob Bruun Larsen|MF|Denmark|wiki=Jacob Bruun Larsen
+37|Erik Durm|DF|Germany|wiki=Erik Durm
+38|Roman Bürki|GK|Switzerland|wiki=Roman Bürki
+39|Hendrik Bonmann|GK|Germany|wiki=Hendrik Bonmann

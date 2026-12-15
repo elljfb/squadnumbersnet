@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Dani Aranzubia|GK|Spain|wiki=Dani Aranzubia
+2|Manuel Pablo|DF|Spain|wiki=Manuel Pablo
+3|Filipe Luís|DF|Brazil|wiki=Filipe Luís
+4|Piscu|DF|Spain|wiki=Adrián López Rodríguez
+5|Fabricio Coloccini|DF|Argentina|wiki=Fabricio Coloccini
+5|Zé Castro|DF|Portugal|wiki=Zé Castro|club=Atlético Madrid
+6|Julian de Guzman|MF|Canada|wiki=Julian de Guzman
+7|Alberto Lopo|DF|Spain|wiki=Alberto Lopo
+8|Sergio|MF|Spain|wiki=Sergio (footballer, born 1976)
+9|Sebastián Taborda|FW|Uruguay|wiki=Sebastián Taborda
+10|Joan Verdú|MF|Spain|wiki=Joan Verdú (footballer)
+11|Riki|FW|Spain|wiki=Riki (footballer, born 1980)
+12|Mista|FW|Spain|wiki=Mista (footballer)
+13|Gustavo Munúa|GK|Uruguay|wiki=Gustavo Munúa
+14|Pablo Álvarez|MF|Spain|wiki=Pablo Álvarez (footballer, born 1980)
+15|Laure|DF|Spain|wiki=Laure (footballer)
+16|Antonio Tomás|MF|Spain|wiki=Antonio Tomás
+17|Ángel Lafita|MF|Spain|wiki=Ángel Lafita
+18|Andrés Guardado|MF|Mexico|wiki=Andrés Guardado
+19|Diego Colotto|DF|Argentina|wiki=Diego Colotto
+20|Cristian|FW|Spain|wiki=Cristian Hidalgo
+21|Juan Carlos Valerón|MF|Spain|wiki=Juan Carlos Valerón
+22|Juan Rodríguez|MF|Spain|wiki=Juan Rodríguez (footballer, born 1982)
+23|Rodolfo Bodipo|FW|Equatorial Guinea|wiki=Rodolfo Bodipo
+23|Xisco|FW|Spain|wiki=Xisco (footballer, born 1986)
+24|Pablo Amo|DF|Spain|wiki=Pablo Amo
+25|Antonio Barragán|DF|Spain|wiki=Antonio Barragán
+30|Fabri|GK|Spain|wiki=Fabricio Agosto
+32|Juanan|DF|Spain|wiki=Juanan
+36|Lassad Nouioui|FW|Tunisia|wiki=Lassad Nouioui
+-|Adrián|FW|Spain|wiki=Adrián López
+-|Dudu Aouate|GK|Israel|wiki=Dudu Aouate
+-|Iván Carril|MF|Spain|wiki=Iván Carril
+-|Manu|GK|Spain|wiki=Manu Fernández (footballer, born 1986)
+-|Omar Bravo|FW|Mexico|wiki=Omar Bravo
+[loaned-out]
+-|Aythami|DF|Spain|wiki=Aythami Artiles|club=Xerez
+-|Rodri|DF|Spain|wiki=Rodri (footballer, born 1984)|club=Marítimo
+-|Rubén Castro|FW|Spain|wiki=Rubén Castro|club=Huesca

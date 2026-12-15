@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Portsmouth_F.C._season
+# verified: false
+# captain: David James
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David James|GK|England|wiki=David James (footballer, born 1970)
+3|Ricardo Rocha|DF|Portugal|wiki=Ricardo Rocha (footballer, born 1978)
+4|Aaron Mokoena|MF|South Africa|wiki=Aaron Mokoena
+5|Jamie O'Hara|MF|England|wiki=Jamie O'Hara (footballer)|club=Tottenham Hotspur
+6|Hayden Mullins|MF|England|wiki=Hayden Mullins
+7|Hermann Hreiðarsson|DF|Iceland|wiki=Hermann Hreiðarsson
+8|Papa Bouba Diop|MF|Senegal|wiki=Papa Bouba Diop
+9|Frédéric Piquionne|FW|France|wiki=Frédéric Piquionne|club=Lyon
+11|Michael Brown|MF|England|wiki=Michael Brown (footballer, born 1977)
+15|Antti Niemi|GK|Finland|wiki=Antti Niemi (footballer)
+16|Steve Finnan|DF|Republic of Ireland|wiki=Steve Finnan
+17|John Utaka|FW|Nigeria|wiki=John Utaka
+18|Anthony Vanden Borre|DF|Belgium|wiki=Anthony Vanden Borre|club=Genoa
+19|Danny Webber|FW|England|wiki=Danny Webber
+20|Tommy Smith|FW|England|wiki=Tommy Smith (footballer, born 1980)
+21|Jamie Ashdown|GK|England|wiki=Jamie Ashdown
+22|Richard Hughes|MF|Scotland|wiki=Richard Hughes (footballer)
+23|Kevin-Prince Boateng|MF|Ghana|wiki=Kevin-Prince Boateng
+24|Aruna Dindane|FW|Ivory Coast|wiki=Aruna Dindane|club=Lens
+26|Tal Ben Haim|DF|Israel|wiki=Tal Ben Haim
+27|Nwankwo Kanu|FW|Nigeria|wiki=Nwankwo Kanu
+31|Liam O'Brien|GK|England|wiki=Liam O'Brien (footballer, born 1991)
+32|Hassan Yebda|MF|Algeria|wiki=Hassan Yebda|club=Benfica
+33|Angelos Basinas|MF|Greece|wiki=Angelos Basinas
+35|Marc Wilson|DF|Republic of Ireland|wiki=Marc Wilson (footballer)
+37|Gaël N'Lundulu|FW|France|wiki=Gaël N'Lundulu
+38|Marlon Pack|MF|England|wiki=Marlon Pack
+39|Nadir Belhadj|DF|Algeria|wiki=Nadir Belhadj
+40|Joel Ward|DF|England|wiki=Joel Ward (footballer)
+41|Matt Ritchie|MF|England|wiki=Matt Ritchie
+43|James Hurst|DF|England|wiki=James Hurst (footballer)
+44|Luke Wilkinson|DF|England|wiki=Luke Wilkinson
+46|Lennard Sowah|DF|Germany|wiki=Lennard Sowah
+47|Nadir Çiftçi|FW|Netherlands|wiki=Nadir Çiftçi
+[left]
+2|Linvoy Primus|DF|England|wiki=Linvoy Primus
+3|Younès Kaboul|DF|France|wiki=Younès Kaboul|club=Tottenham Hotspur
+10|David Nugent|FW|England|wiki=David Nugent|club=Burnley
+14|Mike Williamson|DF|England|wiki=Mike Williamson (footballer)|club=Newcastle United
+14|Quincy Owusu-Abeyie|FW|Ghana|wiki=Quincy Owusu-Abeyie|club=Spartak Moscow
+15|Sylvain Distin|DF|France|wiki=Sylvain Distin|club=Everton
+19|Niko Kranjčar|MF|Croatia|wiki=Niko Kranjčar|club=Tottenham Hotspur
+25|Duško Tošić|DF|Serbia|wiki=Duško Tošić|club=Queen's Park Rangers
+31|Asmir Begović|GK|Bosnia and Herzegovina|wiki=Asmir Begović|club=Stoke City
+42|Gauthier Mahoto|MF|France|wiki=Gauthier Mahoto|club=Bastia

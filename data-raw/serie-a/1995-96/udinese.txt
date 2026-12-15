@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Udinese_Calcio_1995-1996
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Graziano Battistini|GK|Italy|wiki=Graziano Battistini (footballer)
+2|Thomas Helveg|DF|Denmark|wiki=Thomas Helveg
+3|Raffaele Sergio|DF|Italy|wiki=Raffaele Sergio
+4|Fabio Rossitto|MF|Italy|wiki=Fabio Rossitto
+5|Alessandro Calori|DF|Italy|wiki=Alessandro Calori
+7|Raffaele Ametrano|MF|Italy|wiki=Raffaele Ametrano
+9|Stefano Borgonovo|FW|Italy|wiki=Stefano Borgonovo
+10|Giovanni Stroppa|MF|Italy|wiki=Giovanni Stroppa
+11|Paolo Poggi|FW|Italy|wiki=Paolo Poggi
+12|Attilio Gregori|GK|Italy|wiki=Attilio Gregori
+13|Valerio Bertotto|DF|Italy|wiki=Valerio Bertotto
+14|Stefano Desideri|MF|Italy|wiki=Stefano Desideri
+15|Luca Compagnon|DF|Italy
+16|Giuliano Giannichedda|MF|Italy|wiki=Giuliano Giannichedda
+17|Stefano Pellegrini|DF|Italy|wiki=Stefano Pellegrini (footballer, born 1967)
+18|Cristian Mauro|MF|Italy
+20|Oliver Bierhoff|FW|Germany|wiki=Oliver Bierhoff
+21|Francesco Marino|FW|Italy
+22|Alessandro Testaferrata|GK|Italy
+24|Giovanni Bia|DF|Italy|wiki=Giovanni Bia
+25|Marek Koźmiński|DF|Poland|wiki=Marek Koźmiński
+26|Salvatore Matrecano|DF|Italy|wiki=Salvatore Matrecano
+27|Igor Shalimov|MF|Russia|wiki=Igor Shalimov
+28|Vincenzo Montalbano|DF|Italy
+-|Mohammed Gargo|DF|Ghana|wiki=Mohammed Gargo
+[left]
+6|Alessandro Manni|MF|Italy
+8|David Stefani|MF|Italy
+19|Jonathan Bachini|MF|Italy|wiki=Jonathan Bachini
+23|Roberto Ripa|DF|Italy
+-|Massimiliano Caniato|GK|Italy
+-|Tiziano Zampieri|FW|Italy

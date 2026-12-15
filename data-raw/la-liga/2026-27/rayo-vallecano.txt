@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/Rayo_Vallecano
+# verified: false
+# captain: Óscar Valentín
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Dani Cárdenas|GK|Spain|wiki=Daniel Cárdenas
+2|Andrei Rațiu|DF|Romania|wiki=Andrei Rațiu
+3|Marash Kumbulla|DF|Albania|wiki=Marash Kumbulla|club=Roma
+4|Pedro Díaz|MF|Spain|wiki=Pedro Díaz (footballer, born 1998)
+5|Luiz Felipe|DF|Italy|wiki=Luiz Felipe (footballer, born March 1997)
+6|Pathé Ciss|MF|Senegal|wiki=Pathé Ciss
+7|Isi Palazón|FW|Spain|wiki=Isi Palazón
+8|Unai López|MF|Spain|wiki=Unai López
+9|Alemão|FW|Brazil|wiki=Alemão (footballer, born 1998)
+10|Sergio Camello|FW|Spain|wiki=Sergio Camello
+11|Randy Nteka|FW|Angola|wiki=Randy Nteka
+13|Augusto Batalla|GK|Argentina|wiki=Augusto Batalla
+14|Giorgi Tsitaishvili|MF|Georgia|wiki=Giorgi Tsitaishvili
+15|Mujaid Sadick|DF|Spain|wiki=Mujaid Sadick|club=Genk
+17|Adrià Pedrosa|DF|Spain|wiki=Adrià Pedrosa|club=Sevilla
+18|Álvaro García|MF|Spain|wiki=Álvaro García (footballer, born 1992)
+19|Jorge de Frutos|FW|Spain|wiki=Jorge de Frutos
+20|Iván Balliu|DF|Albania|wiki=Iván Balliu
+21|Fran Pérez|FW|Spain|wiki=Fran Pérez (footballer, born 2002)
+22|Pelayo Fernández|DF|Spain|wiki=Pelayo Fernández
+23|Óscar Valentín|MF|Spain|wiki=Óscar Valentín
+24|Florian Lejeune|DF|France|wiki=Florian Lejeune
+25|Emil Audero|GK|Indonesia|wiki=Emil Audero|club=Como
+33|Jozhua Vertrouwd|DF|Netherlands|wiki=Jozhua Vertrouwd
+36|Gnangoro Bouare|MF|Spain|wiki=Gnangoro Bouare
+37|Rayane Belaid|MF|Spain|wiki=Rayane Belaid
+[loaned-out]
+-|Etienne Eto'o|FW|Cameroon|wiki=Etienne Eto'o (footballer, born 2002)|club=Racing Ferrol

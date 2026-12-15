@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Empoli_FC_season
+# verified: false
+# captain: Filippo Bandinelli
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Samuele Perisan|GK|Italy|wiki=Samuele Perisan
+3|Liberato Cacace|DF|New Zealand|wiki=Liberato Cacace
+4|Sebastian Walukiewicz|DF|Poland|wiki=Sebastian Walukiewicz|club=Cagliari
+5|Alberto Grassi|MF|Italy|wiki=Alberto Grassi|club=Parma
+6|Koni De Winter|DF|Belgium|wiki=Koni De Winter|club=Juventus
+7|Sam Lammers|FW|Netherlands|wiki=Sam Lammers
+8|Liam Henderson|MF|Scotland|wiki=Liam Henderson
+9|Martín Satriano|FW|Uruguay|wiki=Martín Satriano|club=Internazionale
+10|Nedim Bajrami|MF|Albania|wiki=Nedim Bajrami
+11|Jean-Daniel Akpa Akpro|MF|Ivory Coast|wiki=Jean-Daniel Akpa Akpro|club=Lazio
+13|Guglielmo Vicario|GK|Italy|wiki=Guglielmo Vicario
+14|Marko Pjaca|FW|Croatia|wiki=Marko Pjaca|club=Juventus
+17|Emmanuel Ekong|FW|Sweden|wiki=Emmanuel Ekong
+18|Răzvan Marin|MF|Romania|wiki=Răzvan Marin|club=Cagliari
+19|Francesco Caputo|FW|Italy|wiki=Francesco Caputo|club=Sampdoria
+20|Duccio Degli Innocenti|MF|Italy|wiki=Duccio Degli Innocenti
+21|Jacopo Fazzini|MF|Italy|wiki=Jacopo Fazzini
+22|Samir Ujkani|GK|Kosovo|wiki=Samir Ujkani
+23|Mattia Destro|FW|Italy|wiki=Mattia Destro
+24|Tyronne Ebuehi|DF|Nigeria|wiki=Tyronne Ebuehi
+25|Filippo Bandinelli|MF|Italy|wiki=Filippo Bandinelli
+26|Lorenzo Tonelli|DF|Italy|wiki=Lorenzo Tonelli
+28|Nicolò Cambiaghi|FW|Italy|wiki=Nicolò Cambiaghi|club=Atalanta
+30|Petar Stojanović|DF|Slovenia|wiki=Petar Stojanović (footballer)
+32|Nicolas Haas|MF|Switzerland|wiki=Nicolas Haas
+33|Sebastiano Luperto|DF|Italy|wiki=Sebastiano Luperto|club=Napoli
+34|Ardian Ismajli|DF|Albania|wiki=Ardian Ismajli
+35|Tommaso Baldanzi|MF|Italy|wiki=Tommaso Baldanzi
+55|Emanuel Vignato|FW|Italy|wiki=Emanuel Vignato|club=Bologna
+65|Fabiano Parisi|DF|Italy|wiki=Fabiano Parisi
+87|Herculano Nabian|FW|Portugal|wiki=Herculano Nabian
+91|Roberto Piccoli|FW|Italy|wiki=Roberto Piccoli|club=Atalanta
+[loaned-out]
+-|Alessio Rosa|FW|Italy|wiki=Alessio Rosa|club=Juve Stabia
+-|Andrea La Mantia|FW|Italy|wiki=Andrea La Mantia|club=SPAL
+-|Davide Merola|FW|Italy|wiki=Davide Merola|club=Pescara
+-|Francesco Donati|DF|Italy|wiki=Francesco Donati|club=Ascoli
+-|Gabriel Meli|GK|Italy|wiki=Gabriel Meli|club=Recanatese
+-|Giovanni Crociata|MF|Italy|wiki=Giovanni Crociata|club=Cittadella
+-|Kristjan Asllani|MF|Albania|wiki=Kristjan Asllani|club=Internazionale
+-|Leo Štulac|MF|Slovenia|wiki=Leo Štulac|club=Palermo
+-|Leonardo Pezzola|DF|Italy|wiki=Leonardo Pezzola|club=San Donato Tavarnelle
+-|Luca Belardinelli|MF|Italy|wiki=Luca Belardinelli|club=Südtirol
+-|Niccolò Chiorra|GK|Italy|wiki=Niccolò Chiorra|club=Mantova
+-|Tommaso Fantacci|MF|Italy|wiki=Tommaso Fantacci|club=Arzignano

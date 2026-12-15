@@ -1,0 +1,29 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Loris Karius|GK|Germany|wiki=Loris Karius
+2|Nathaniel Clyne|DF|England|wiki=Nathaniel Clyne
+4|Virgil van Dijk|DF|Netherlands|wiki=Virgil van Dijk
+5|Georginio Wijnaldum|MF|Netherlands|wiki=Georginio Wijnaldum
+6|Dejan Lovren|DF|Croatia|wiki=Dejan Lovren
+7|James Milner|MF|England|wiki=James Milner
+9|Roberto Firmino|FW|Brazil|wiki=Roberto Firmino
+11|Mohamed Salah|FW|Egypt|wiki=Mohamed Salah
+12|Joe Gomez|DF|England|wiki=Joe Gomez
+14|Jordan Henderson|MF|England|wiki=Jordan Henderson
+17|Ragnar Klavan|DF|Estonia|wiki=Ragnar Klavan
+18|Alberto Moreno|DF|Spain|wiki=Alberto Moreno
+19|Sadio Mané|FW|Senegal|wiki=Sadio Mané
+20|Adam Lallana|MF|England|wiki=Adam Lallana
+21|Alex Oxlade-Chamberlain|MF|England|wiki=Alex Oxlade-Chamberlain
+22|Simon Mignolet|GK|Belgium|wiki=Simon Mignolet
+23|Emre Can|MF|Germany|wiki=Emre Can
+26|Andy Robertson|DF|Scotland|wiki=Andy Robertson
+28|Danny Ings|FW|England|wiki=Danny Ings
+29|Dominic Solanke|FW|England|wiki=Dominic Solanke
+32|Joël Matip|DF|Cameroon|wiki=Joël Matip
+34|Ádám Bogdán|GK|Hungary|wiki=Ádám Bogdán
+52|Danny Ward|GK|Wales|wiki=Danny Ward (Welsh footballer)
+58|Ben Woodburn|FW|Wales|wiki=Ben Woodburn
+66|Trent Alexander-Arnold|DF|England|wiki=Trent Alexander-Arnold

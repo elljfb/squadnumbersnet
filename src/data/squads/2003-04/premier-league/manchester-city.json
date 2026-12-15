@@ -1,0 +1,205 @@
+{
+  "season": "2003-04",
+  "competition": "premier-league",
+  "team": "manchester-city",
+  "source": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Manchester_City_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "nfhvsz",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "ttcw22",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gsw785",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8egt3z",
+      "status": "squad",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": 4,
+      "player": "cj7phn",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4sqm58",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "7eh4d3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8q75sa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "h5yztb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "gkpgvf",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "e9xn9f",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "svhnva",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "n77kmt",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gegc86",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "d7sq9k",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "amkyp4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "dzbmg5",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6kvn5b",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "p3cmjy",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "bq6x5b",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "r4jzft",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "zdb6we",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "6s4f66",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "njcd8a",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "nmtqe4",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6afv99",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "rm357x",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "c757x6",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "2234ga",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "wdxgp6",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "hj6j7y",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "655jw3",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "8y8eh4",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "xnpxwt",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wcaz4h",
+      "status": "left"
+    },
+    {
+      "number": 16,
+      "player": "mkqhwx",
+      "status": "left",
+      "otherClub": "Walsall"
+    },
+    {
+      "number": 25,
+      "player": "7acajy",
+      "status": "left",
+      "otherClub": "Kaiserslautern"
+    },
+    {
+      "number": 40,
+      "player": "g2tcb4",
+      "status": "left",
+      "otherClub": "Barnsley",
+      "otherTeam": "barnsley"
+    }
+  ]
+}

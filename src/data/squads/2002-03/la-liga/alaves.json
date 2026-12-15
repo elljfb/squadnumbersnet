@@ -1,0 +1,151 @@
+{
+  "season": "2002-03",
+  "competition": "la-liga",
+  "team": "alaves",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Deportivo_Alav%C3%A9s_season",
+  "verified": false,
+  "captain": "6par26",
+  "entries": [
+    {
+      "number": 1,
+      "player": "2y7pkg",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "7q4ctt",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 3,
+      "player": "vtdwt7",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5h5ngq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "6par26",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "t7e6y9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fz2sn5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "w598zm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6abv63",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "63f3dx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6gb44w",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "cp3bas",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "v4tejd",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "nr75ek",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "at5x7p",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "522mfj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "hkbhrs",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ytvatr",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "zee4d2",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "gy3kpn",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "vabpsr",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 26,
+      "player": "yrk45p",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "842haj",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "w8nhm7",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3rz44w",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3bmjd2",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "bwtfx3",
+      "status": "loaned-out",
+      "otherClub": "Eibar",
+      "otherTeam": "eibar"
+    }
+  ]
+}

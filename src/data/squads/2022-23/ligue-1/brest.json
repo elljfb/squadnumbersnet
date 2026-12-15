@@ -1,0 +1,174 @@
+{
+  "season": "2022-23",
+  "competition": "ligue-1",
+  "team": "brest",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Stade_Brestois_29_season",
+  "verified": false,
+  "captain": "bjyvje",
+  "entries": [
+    {
+      "number": 1,
+      "player": "nsd6qx",
+      "status": "squad",
+      "otherClub": "Talleres"
+    },
+    {
+      "number": 2,
+      "player": "3pm734",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "tswh28",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "hcs6pt",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zwk8hr",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "k4d9mp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4etmqz",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "epxyac",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "j2rby6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "g5f7by",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "d3r2eh",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "cecc2h",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "p7bfsp",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "za2fqp",
+      "status": "squad",
+      "otherClub": "Bordeaux",
+      "otherTeam": "bordeaux"
+    },
+    {
+      "number": 18,
+      "player": "3bsd3y",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "sp5hhs",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "bjyvje",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "bkgvft",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "xrr8pm",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4dpgre",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "c9hpcf",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "e32ff3",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "zaz242",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "93wea8",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "cqg9hy",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "vpwysy",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 40,
+      "player": "hhbwx9",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "5deeew",
+      "status": "squad",
+      "otherClub": "Saint-Étienne",
+      "otherTeam": "saint-etienne"
+    },
+    {
+      "number": 97,
+      "player": "8kfwsj",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "56exrz",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "6kd3z4",
+      "status": "squad",
+      "otherClub": "Reims",
+      "otherTeam": "reims"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_AS_Roma_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rui Patrício|GK|Portugal|wiki=Rui Patrício
+2|Rick Karsdorp|DF|Netherlands|wiki=Rick Karsdorp
+3|Roger Ibañez|DF|Brazil|wiki=Roger Ibañez
+4|Bryan Cristante|MF|Italy|wiki=Bryan Cristante
+6|Chris Smalling|DF|England|wiki=Chris Smalling
+7|Lorenzo Pellegrini|MF|Italy|wiki=Lorenzo Pellegrini
+8|Nemanja Matić|MF|Serbia|wiki=Nemanja Matić
+9|Tammy Abraham|FW|England|wiki=Tammy Abraham
+11|Andrea Belotti|FW|Italy|wiki=Andrea Belotti
+14|Diego Llorente|DF|Spain|wiki=Diego Llorente
+14|Eldor Shomurodov|FW|Uzbekistan|wiki=Eldor Shomurodov
+17|Matías Viña|DF|Uruguay|wiki=Matías Viña
+18|Ola Solbakken|FW|Norway|wiki=Ola Solbakken
+19|Zeki Çelik|DF|Turkey|wiki=Zeki Çelik
+20|Mady Camara|MF|Guinea|wiki=Mady Camara
+21|Paulo Dybala|FW|Argentina|wiki=Paulo Dybala
+22|Nicolò Zaniolo|MF|Italy|wiki=Nicolò Zaniolo
+23|Gianluca Mancini|DF|Italy|wiki=Gianluca Mancini
+24|Marash Kumbulla|DF|Albania|wiki=Marash Kumbulla
+25|Georginio Wijnaldum|MF|Netherlands|wiki=Georginio Wijnaldum
+37|Leonardo Spinazzola|DF|Italy|wiki=Leonardo Spinazzola
+52|Edoardo Bove|MF|Italy|wiki=Edoardo Bove
+55|Ebrima Darboe|MF|Gambia|wiki=Ebrima Darboe
+59|Nicola Zalewski|MF|Poland|wiki=Nicola Zalewski
+62|Cristian Volpato|MF|Italy|wiki=Cristian Volpato
+63|Pietro Boer|GK|Italy|wiki=Pietro Boer
+68|Benjamin Tahirović|MF|Bosnia and Herzegovina|wiki=Benjamin Tahirović
+92|Stephan El Shaarawy|FW|Italy|wiki=Stephan El Shaarawy
+99|Mile Svilar|GK|Serbia|wiki=Mile Svilar
+[loaned-out]
+-|Bryan Reynolds|DF|United States|wiki=Bryan Reynolds (soccer)|club=Westerlo
+-|Carles Pérez|FW|Spain|wiki=Carles Pérez|club=Celta Vigo
+-|Davide Mastrantonio|GK|Italy|club=Triestina
+-|Gonzalo Villar|MF|Spain|wiki=Gonzalo Villar (footballer)|club=Getafe
+-|Justin Kluivert|FW|Netherlands|wiki=Justin Kluivert|club=Valencia
+-|Ruben Providence|FW|France|wiki=Ruben Providence|club=TSV Hartberg

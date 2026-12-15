@@ -1,0 +1,272 @@
+{
+  "season": "2009-10",
+  "competition": "serie-a",
+  "team": "juventus",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Juventus_FC_season",
+  "verified": false,
+  "captain": "8y8h2f",
+  "entries": [
+    {
+      "number": 1,
+      "player": "3hdmqp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "44jgkp",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kpmb5x",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "j9kqwc",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4jd9v9",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "nqreka",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8h67ac",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "s749fm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "cyt5rf",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8y8h2f",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "q98xfm",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "wv8x2z",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "fprrtf",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "mptnav",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zd2vzs",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ykxxbf",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "q2e8n4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3xengn",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "4afhcw",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "t5eys3",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "smqjhq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "kwesr4",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ar8npd",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 27,
+      "player": "5tf6qc",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8pyxn4",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "5g7at9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "2rb74g",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "p225gn",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "zgzcf4",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "qx6y79",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "766qsm",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "mv3zsq",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "c4w86c",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "j696ac",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4cqvz4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "k3e4ee",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zvreks",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "dmh4yj",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "d83kfy",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "jtxtrk",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rgdckc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "s8nntj",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "xg8gaj",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wfzsgd",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tfr8qp",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "jy5fsn",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wz3crh",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ayrcfg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "bwhcjk",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ykjpa4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "86ynmv",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "babhkm",
+      "status": "squad"
+    }
+  ]
+}

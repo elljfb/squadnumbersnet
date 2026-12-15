@@ -1,0 +1,194 @@
+{
+  "season": "2018-19",
+  "competition": "la-liga",
+  "team": "betis",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Real_Betis_season",
+  "verified": false,
+  "captain": "fsr8ck",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9es5js",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jcdmcn",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "fsr8ck",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kw64c6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "26qq63",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "a6keeg",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "yrbk7q",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "pab4nz",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "25xzr6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "keb5sv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5rvxj6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "tf82qr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "haex4t",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ddpmka",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6x953q",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "pc4crg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "9kfye4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dgyx2z",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "q68djf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3bmdnd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "n9v9da",
+      "status": "squad",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 22,
+      "player": "djjz9r",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "yvvm98",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2fb6gg",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "dn6z2d",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "6k2np8",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "6xjrav",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "46fk52",
+      "status": "loaned-out",
+      "otherClub": "Rayo Majadahonda"
+    },
+    {
+      "number": null,
+      "player": "sqa2ae",
+      "status": "loaned-out",
+      "otherClub": "Rayo Vallecano",
+      "otherTeam": "rayo-vallecano"
+    },
+    {
+      "number": null,
+      "player": "7xwq4y",
+      "status": "loaned-out",
+      "otherClub": "PAOK"
+    },
+    {
+      "number": null,
+      "player": "5tt5cx",
+      "status": "loaned-out",
+      "otherClub": "Alavés",
+      "otherTeam": "alaves"
+    },
+    {
+      "number": null,
+      "player": "pvfypv",
+      "status": "loaned-out",
+      "otherClub": "Almería",
+      "otherTeam": "almeria"
+    },
+    {
+      "number": null,
+      "player": "8m3hb6",
+      "status": "loaned-out",
+      "otherClub": "Elche",
+      "otherTeam": "elche"
+    },
+    {
+      "number": null,
+      "player": "th8cd3",
+      "status": "loaned-out",
+      "otherClub": "Cardiff City",
+      "otherTeam": "cardiff-city"
+    }
+  ]
+}

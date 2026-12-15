@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Stoke_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Asmir Begović|GK|Bosnia and Herzegovina|wiki=Asmir Begović
+3|Danny Higginbotham|DF|England|wiki=Danny Higginbotham
+4|Robert Huth|DF|Germany|wiki=Robert Huth
+5|Danny Collins|DF|Wales|wiki=Danny Collins (footballer)
+6|Glenn Whelan|MF|Republic of Ireland|wiki=Glenn Whelan
+8|Tom Soares|MF|England|wiki=Tom Soares
+9|Kenwyne Jones|FW|Trinidad and Tobago|wiki=Kenwyne Jones
+10|Ricardo Fuller|FW|Jamaica|wiki=Ricardo Fuller
+11|Mamady Sidibé|FW|Mali|wiki=Mamady Sidibé
+12|Marc Wilson|DF|Republic of Ireland|wiki=Marc Wilson (Irish footballer)
+14|Danny Pugh|MF|England|wiki=Danny Pugh
+15|Salif Diao|MF|Senegal|wiki=Salif Diao
+16|Jermaine Pennant|MF|England|wiki=Jermaine Pennant
+17|Ryan Shawcross|DF|England|wiki=Ryan Shawcross
+18|Dean Whitehead|MF|England|wiki=Dean Whitehead
+19|Jonathan Walters|FW|Republic of Ireland|wiki=Jonathan Walters
+20|Matthew Upson|DF|England|wiki=Matthew Upson
+21|Andrew Davies|DF|England|wiki=Andrew Davies (footballer)
+23|Michael Tonge|MF|England|wiki=Michael Tonge
+24|Rory Delap|MF|Republic of Ireland|wiki=Rory Delap
+25|Peter Crouch|FW|England|wiki=Peter Crouch
+26|Matthew Etherington|MF|England|wiki=Matthew Etherington
+27|Carlo Nash|GK|England|wiki=Carlo Nash
+28|Andy Wilkinson|DF|England|wiki=Andy Wilkinson
+29|Thomas Sørensen|GK|Denmark|wiki=Thomas Sørensen
+30|Ryan Shotton|DF|England|wiki=Ryan Shotton
+32|Diego Arismendi|MF|Uruguay|wiki=Diego Arismendi
+33|Cameron Jerome|FW|England|wiki=Cameron Jerome
+35|Ben Marshall|FW|England|wiki=Ben Marshall (footballer)
+36|Matthew Lund|MF|Northern Ireland|wiki=Matthew Lund
+38|Florent Cuvelier|MF|Belgium|wiki=Florent Cuvelier
+39|Jonathan Woodgate|DF|England|wiki=Jonathan Woodgate
+40|Wilson Palacios|MF|Honduras|wiki=Wilson Palacios
+41|Michael Clarkson|MF|England
+42|Louis Moult|FW|England|wiki=Louis Moult
+44|Lucas Dawson|MF|England|wiki=Lucas Dawson (English footballer)

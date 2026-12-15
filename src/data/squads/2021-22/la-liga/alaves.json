@@ -1,0 +1,216 @@
+{
+  "season": "2021-22",
+  "competition": "la-liga",
+  "team": "alaves",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Deportivo_Alav%C3%A9s_season",
+  "verified": false,
+  "captain": "7m5579",
+  "entries": [
+    {
+      "number": 1,
+      "player": "fb778z",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "effcv8",
+      "status": "squad",
+      "otherClub": "Talleres de Córdoba"
+    },
+    {
+      "number": 2,
+      "player": "g8hrbz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yxmaph",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "wbbqxn",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 5,
+      "player": "7m5579",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "hsayh8",
+      "status": "squad",
+      "otherClub": "FC Porto"
+    },
+    {
+      "number": 7,
+      "player": "5nb2y5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "m3fdjg",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "27zmz7",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 8,
+      "player": "39vk7k",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "x3zzas",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4s54gq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "bys9j9",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "vz5ynb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "3m3bbw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ewdxyk",
+      "status": "squad",
+      "otherClub": "Sporting Gijón",
+      "otherTeam": "sporting-gijon"
+    },
+    {
+      "number": 15,
+      "player": "mx98s6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "pwnt65",
+      "status": "squad",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 17,
+      "player": "ncr3ag",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5wywr8",
+      "status": "squad",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    },
+    {
+      "number": 20,
+      "player": "fq5y63",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "263nvw",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "87f7nd",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "b34b9w",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "qytdzx",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wjhq48",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "qspmjd",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "j26thb",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "by4dgh",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "ygq5hb",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "q234xw",
+      "status": "loaned-out",
+      "otherClub": "Istra 1961"
+    },
+    {
+      "number": null,
+      "player": "p39y45",
+      "status": "loaned-out",
+      "otherClub": "Arenas Getxo"
+    },
+    {
+      "number": null,
+      "player": "gnbe6k",
+      "status": "loaned-out",
+      "otherClub": "Zaragoza",
+      "otherTeam": "zaragoza"
+    },
+    {
+      "number": null,
+      "player": "bx77nw",
+      "status": "loaned-out",
+      "otherClub": "Oviedo",
+      "otherTeam": "oviedo"
+    },
+    {
+      "number": null,
+      "player": "6nymhp",
+      "status": "loaned-out",
+      "otherClub": "Sporting Gijón",
+      "otherTeam": "sporting-gijon"
+    },
+    {
+      "number": null,
+      "player": "3g2p6g",
+      "status": "loaned-out",
+      "otherClub": "Sint-Truiden"
+    }
+  ]
+}

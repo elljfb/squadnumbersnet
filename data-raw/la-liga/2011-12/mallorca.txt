@@ -1,0 +1,24 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_RCD_Mallorca_season
+# verified: false
+# captain: José Nunes
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Juan Calatayud|GK|Spain|wiki=Juan Calatayud
+3|João Victor|MF|Brazil|wiki=João Victor de Albuquerque Bruno
+4|Iván Ramis|DF|Spain|wiki=Iván Ramis
+5|Tomás Pina|MF|Spain|wiki=Tomás Pina Isla
+6|Sergio Tejera|MF|Spain|wiki=Sergio Tejera
+7|Michael Pereira|MF|France|wiki=Michael Pereira
+8|Emilio Nsue|FW|Equatorial Guinea|wiki=Emilio Nsue
+10|Tomer Hemed|FW|Israel|wiki=Tomer Hemed
+11|Chory Castro|MF|Uruguay|wiki=Chory Castro
+13|Dudu Aouate|GK|Israel|wiki=Dudu Aouate
+14|Akihiro Ienaga|MF|Japan|wiki=Akihiro Ienaga
+15|Pablo Cáceres|DF|Uruguay|wiki=Pablo Cáceres Rodríguez
+16|José Nunes|DF|Portugal|wiki=José Nunes
+18|Víctor Casadesús|FW|Spain|wiki=Víctor Casadesús
+19|José Luis Martí|MF|Spain|wiki=José Luis Martí
+21|Martí Crespí|DF|Spain|wiki=Martí Crespí
+22|Pau Cendrós|DF|Spain|wiki=Pau Cendrós López
+23|Fernando Tissone|MF|Argentina|wiki=Fernando Tissone
+-|Kevin|DF|Spain|wiki=Kevin García Martínez

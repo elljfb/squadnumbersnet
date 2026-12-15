@@ -1,0 +1,218 @@
+{
+  "season": "2026-27",
+  "competition": "ligue-1",
+  "team": "rennes",
+  "source": "https://en.wikipedia.org/wiki/Stade_Rennais_FC",
+  "verified": false,
+  "captain": "9cf5np",
+  "entries": [
+    {
+      "number": 4,
+      "player": "t5parv",
+      "status": "squad",
+      "otherClub": "Toulouse",
+      "otherTeam": "toulouse"
+    },
+    {
+      "number": 5,
+      "player": "xd87aw",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "m99j4g",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wmmcv5",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "z5jesb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "gpnzdv",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "dhbrdj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3sf5nh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fwjarj",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "rmzd97",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "z9p22g",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9cf5np",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rqzds4",
+      "status": "squad",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 24,
+      "player": "rw77jq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "39sa28",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "rptmv6",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "9bhc7f",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "frg46j",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "5deeew",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "fbn48d",
+      "status": "squad"
+    },
+    {
+      "number": 60,
+      "player": "zz96gx",
+      "status": "squad"
+    },
+    {
+      "number": 65,
+      "player": "4ztv2p",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "gadayg",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "nraqmc",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "yh2b9n",
+      "status": "squad",
+      "otherClub": "Galatasaray"
+    },
+    {
+      "number": null,
+      "player": "g23bga",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "p2gsvb",
+      "status": "loaned-out",
+      "otherClub": "Nice",
+      "otherTeam": "nice"
+    },
+    {
+      "number": null,
+      "player": "s4p54m",
+      "status": "loaned-out",
+      "otherClub": "Queens Park Rangers",
+      "otherTeam": "queens-park-rangers"
+    },
+    {
+      "number": null,
+      "player": "7prfzz",
+      "status": "loaned-out",
+      "otherClub": "Wolverhampton Wanderers",
+      "otherTeam": "wolverhampton-wanderers"
+    },
+    {
+      "number": null,
+      "player": "3kg8a6",
+      "status": "loaned-out",
+      "otherClub": "Concarneau"
+    },
+    {
+      "number": null,
+      "player": "383jzx",
+      "status": "loaned-out",
+      "otherClub": "Quevilly-Rouen"
+    },
+    {
+      "number": null,
+      "player": "6v3em4",
+      "status": "loaned-out",
+      "otherClub": "1. FC Nürnberg",
+      "otherTeam": "nurnberg"
+    },
+    {
+      "number": null,
+      "player": "3f4ayx",
+      "status": "loaned-out",
+      "otherClub": "Montpellier",
+      "otherTeam": "montpellier"
+    },
+    {
+      "number": null,
+      "player": "ths54e",
+      "status": "loaned-out",
+      "otherClub": "Villefranche"
+    },
+    {
+      "number": null,
+      "player": "jg7s6n",
+      "status": "loaned-out",
+      "otherClub": "Le Mans",
+      "otherTeam": "le-mans"
+    },
+    {
+      "number": null,
+      "player": "6mgk4x",
+      "status": "loaned-out",
+      "otherClub": "Porto"
+    },
+    {
+      "number": null,
+      "player": "9z4wfc",
+      "status": "loaned-out",
+      "otherClub": "Racing Santander",
+      "otherTeam": "racing-santander"
+    }
+  ]
+}

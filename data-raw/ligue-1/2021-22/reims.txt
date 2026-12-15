@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Stade_de_Reims_season
+# verified: false
+# captain: Yunis Abdelhamid
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Predrag Rajković|GK|Serbia|wiki=Predrag Rajković
+2|Wout Faes|DF|Belgium|wiki=Wout Faes
+3|Ghislain Konan|DF|Ivory Coast|wiki=Ghislain Konan
+4|Maxime Busi|DF|Belgium|wiki=Maxime Busi|club=Parma
+5|Yunis Abdelhamid|DF|Morocco|wiki=Yunis Abdelhamid
+6|Andreaw Gravillon|DF|Guadeloupe|wiki=Andreaw Gravillon|club=Inter
+7|El Bilal Touré|FW|Mali|wiki=El Bilal Touré
+8|Jens Cajuste|MF|Sweden|wiki=Jens Cajuste
+10|Arbër Zeneli|MF|Kosovo|wiki=Arbër Zeneli
+11|Nathanaël Mbuku|FW|France|wiki=Nathanaël Mbuku
+12|Alexis Flips|MF|France|wiki=Alexis Flips
+14|Valon Berisha|MF|Kosovo|wiki=Valon Berisha
+15|Marshall Munetsi|MF|Zimbabwe|wiki=Marshall Munetsi
+16|Yehvann Diouf|GK|France|wiki=Yehvann Diouf
+17|Anastasios Donis|FW|Greece|wiki=Anastasios Donis
+18|Fraser Hornby|FW|Scotland|wiki=Fraser Hornby
+19|Mitchell van Bergen|MF|Netherlands|wiki=Mitchell van Bergen
+20|Ilan Kebbal|MF|France|wiki=Ilan Kebbal
+21|Azor Matusiwa|MF|Netherlands|wiki=Azor Matusiwa
+22|Hugo Ekitike|FW|France|wiki=Hugo Ekitike
+23|Moreto Cassamá|MF|Guinea-Bissau|wiki=Moreto Cassamá
+25|Moussa Doumbia|MF|Mali|wiki=Moussa Doumbia (footballer, born 1994)
+26|Dion Lopy|MF|Senegal|wiki=Dion Lopy
+28|Bradley Locko|DF|France|wiki=Bradley Locko
+30|Nicolas Penneteau|GK|France|wiki=Nicolas Penneteau
+32|Thomas Foket|DF|Belgium|wiki=Thomas Foket
+[loaned-out]
+-|Dario Marešić|DF|Austria|wiki=Dario Marešić|club=LASK
+-|Dereck Kutesa|MF|Switzerland|wiki=Dereck Kutesa|club=Zulte Waregem
+-|Dialy N'Diaye|GK|Senegal|club=Boulogne
+-|Fodé Doucouré|DF|Mali|wiki=Fodé Doucouré|club=Red Star
+-|Kaj Sierhuis|FW|Netherlands|wiki=Kaj Sierhuis|club=Heracles Almelo
+-|Moïse Sakava|MF|Cameroon|wiki=Moïse Sakava|club=Differdange
+-|Moustapha Mbow|DF|Senegal|wiki=Mamadou Moustapha Mbow|club=Nîmes
+-|N'Dri Philippe Koffi|FW|Ivory Coast|wiki=N'Dri Philippe Koffi|club=Paços Ferreira
+-|Rafik Guitane|MF|France|wiki=Rafik Guitane|club=Marítimo
+-|Thibault De Smet|DF|Belgium|wiki=Thibault De Smet|club=Beerschot
+-|Timothé Nkada|FW|France|wiki=Timothé Nkada|club=Orléans

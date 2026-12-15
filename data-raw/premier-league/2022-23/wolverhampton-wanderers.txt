@@ -1,0 +1,53 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Wolverhampton_Wanderers_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|José Sá|GK|Portugal|wiki=José Sá
+2|Ki-Jana Hoever ¤|DF|Netherlands
+3|Rayan Aït-Nouri|DF|Algeria|wiki=Rayan Aït-Nouri
+4|Nathan Collins|DF|Republic of Ireland|wiki=Nathan Collins
+5|Mario Lemina|MF|Gabon|wiki=Mario Lemina
+6|Boubacar Traoré ‡|MF|Mali
+6|Bruno Jordão ¤|MF|Portugal
+7|Pedro Neto|FW|Portugal|wiki=Pedro Neto
+8|Rúben Neves|MF|Portugal|wiki=Rúben Neves
+9|Raúl Jiménez|FW|Mexico|wiki=Raúl Jiménez
+10|Daniel Podence|FW|Portugal|wiki=Daniel Podence
+11|Hwang Hee-chan|FW|South Korea|wiki=Hwang Hee-chan
+12|Matheus Cunha ‡|FW|Brazil
+13|Matija Sarkic ¤|GK|Montenegro
+14|Yerson Mosquera ¤|DF|Colombia
+15|Craig Dawson|DF|England|wiki=Craig Dawson
+15|Willy Boly †|DF|Ivory Coast
+16|Conor Coady ¤|DF|England
+17|Gonçalo Guedes ¤|FW|Portugal
+18|Morgan Gibbs-White †|MF|England
+18|Saša Kalajdžić|FW|Austria|wiki=Saša Kalajdžić
+19|Jonny|DF|Spain|wiki=Jonny (footballer)
+20|Chiquinho|FW|Portugal|wiki=Chiquinho (footballer, born 2000)
+21|Fábio Silva ¤|FW|Portugal
+21|Pablo Sarabia|MF|Spain|wiki=Pablo Sarabia
+22|Nélson Semedo|DF|Portugal|wiki=Nélson Semedo
+23|Max Kilman|DF|England|wiki=Max Kilman
+24|Toti Gomes|DF|Portugal|wiki=Toti Gomes
+25|Connor Ronan †|MF|Republic of Ireland
+25|Dan Bentley|GK|England|wiki=Dan Bentley (footballer)
+27|Matheus Nunes|MF|Portugal|wiki=Matheus Nunes
+28|João Moutinho|MF|Portugal|wiki=João Moutinho
+29|Diego Costa|FW|Spain|wiki=Diego Costa
+30|Leonardo Campana †|FW|Ecuador
+32|Leander Dendoncker †|MF|Belgium
+33|Ryan Giles ¤|MF|England
+34|Dion Sanderson ¤|DF|England
+35|João Gomes|MF|Brazil|wiki=João Gomes (footballer, born 2001)
+37|Adama Traoré|FW|Spain|wiki=Adama Traoré (footballer, born 1996)
+39|Luke Cundle ¤|MF|England
+40|Hayao Kawabe ¤|MF|Japan
+55|Jackson Smith ¤|GK|England
+59|Joe Hodge|MF|Republic of Ireland|wiki=Joe Hodge
+62|Andreas Søndergaard †|GK|Denmark
+63|Nathan Fraser|FW|Republic of Ireland
+64|Hugo Bueno|DF|Spain|wiki=Hugo Bueno (footballer, born 2002)
+66|Harvey Griffiths|MF|England
+77|Chem Campbell ¤|FW|Wales
+81|Dexter Lembikisa|DF|Jamaica|wiki=Dexter Lembikisa

@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Everton_F.C._season
+# verified: false
+# captain: Dave Watson
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Neville Southall|GK|Wales|wiki=Neville Southall
+2|Earl Barrett|DF|England|wiki=Earl Barrett
+3|Andy Hinchcliffe|DF|England|wiki=Andy Hinchcliffe
+4|David Unsworth|DF|England|wiki=David Unsworth
+5|Dave Watson|DF|England|wiki=Dave Watson
+6|Gary Ablett|DF|England|wiki=Gary Ablett (English footballer)
+7|Graham Stuart|MF|England|wiki=Graham Stuart (footballer)
+8|Paul Rideout|FW|England|wiki=Paul Rideout
+9|Duncan Ferguson|FW|Scotland|wiki=Duncan Ferguson
+10|Barry Horne|MF|Wales|wiki=Barry Horne (footballer)
+11|Anders Limpar|MF|Sweden|wiki=Anders Limpar
+12|Daniel Amokachi|FW|Nigeria|wiki=Daniel Amokachi
+13|Jason Kearton|GK|Australia|wiki=Jason Kearton
+14|John Ebbrell|MF|England|wiki=John Ebbrell
+15|Matt Jackson|DF|England|wiki=Matt Jackson (footballer)
+16|Vinny Samways|MF|England|wiki=Vinny Samways
+17|Andrei Kanchelskis|MF|Russia|wiki=Andrei Kanchelskis
+18|Joe Parkinson|MF|England|wiki=Joe Parkinson
+19|Marc Hottiger|DF|Switzerland|wiki=Marc Hottiger
+20|Tony Grant|FW|England|wiki=Tony Grant (English footballer)
+21|Craig Short|DF|England|wiki=Craig Short
+22|Peter Holcroft|MF|England
+23|Michael Branch|FW|England|wiki=Michael Branch (footballer)
+24|Jon O'Connor|DF|England|wiki=Jon O'Connor
+25|Neil Moore|DF|England|wiki=Neil Moore (footballer)
+26|Graham Allen|DF|England|wiki=Graham Allen (footballer)
+27|Mark Grugel|MF|England
+28|Chris Price|MF|England
+29|Andrew Weathers|MF|England
+30|Gerard Hennigan|MF|England
+32|Chris Bull|DF|England
+33|Jamie Speare|GK|England|wiki=Jamie Speare
+35|John Hills|DF|England|wiki=John Hills (footballer)
+[left]
+19|Stuart Barlow|FW|England|wiki=Stuart Barlow|club=Oldham Athletic
+23|Alex Smith|DF|England|wiki=Alex Smith (footballer born 1976)|club=Swindon Town
+34|Paul Holmes|DF|England|wiki=Paul Holmes (footballer)|club=West Bromwich Albion

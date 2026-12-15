@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_Middlesbrough_F.C._season
+# verified: false
+# captain: Andy Townsend
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Schwarzer|GK|Australia|wiki=Mark Schwarzer
+2|Curtis Fleming|DF|Republic of Ireland|wiki=Curtis Fleming
+3|Dean Gordon|DF|England|wiki=Dean Gordon
+4|Steve Vickers|DF|England|wiki=Steve Vickers (footballer)
+5|Gianluca Festa|DF|Italy|wiki=Gianluca Festa
+6|Gary Pallister|DF|England|wiki=Gary Pallister
+7|Robbie Mustoe|MF|England|wiki=Robbie Mustoe
+8|Paul Gascoigne|MF|England|wiki=Paul Gascoigne
+9|Marco Branca|FW|Italy|wiki=Marco Branca
+10|Brian Deane|FW|England|wiki=Brian Deane
+11|Alan Moore|MF|Republic of Ireland|wiki=Alan Moore (footballer)
+13|Marlon Beresford|GK|England|wiki=Marlon Beresford
+14|Phil Stamp|MF|England|wiki=Phil Stamp
+15|Neil Maddison|MF|England|wiki=Neil Maddison
+16|Andy Townsend|MF|Republic of Ireland|wiki=Andy Townsend
+17|Vladimír Kinder|DF|Slovakia|wiki=Vladimír Kinder
+18|Andy Campbell|FW|England|wiki=Andy Campbell
+19|Hamilton Ricard|FW|Colombia|wiki=Hamilton Ricard
+20|Alun Armstrong|FW|England|wiki=Alun Armstrong (footballer)
+21|Craig Harrison|DF|England|wiki=Craig Harrison (footballer)
+22|Mark Summerbell|MF|England|wiki=Mark Summerbell
+23|Keith O'Neill|MF|Republic of Ireland|wiki=Keith O'Neill (footballer)
+24|Steve Baker|DF|England|wiki=Steve Baker (footballer, born 1978)
+25|Ben Roberts|GK|England|wiki=Ben Roberts (footballer)
+27|Anthony Ormerod|MF|England|wiki=Anthony Ormerod
+28|Robbie Stockdale|DF|Scotland|wiki=Robbie Stockdale
+29|Colin Cooper|DF|England|wiki=Colin Cooper
+30|Micky Cummins|MF|Republic of Ireland|wiki=Micky Cummins
+31|Jason Gavin|DF|Republic of Ireland|wiki=Jason Gavin (footballer)
+[left]
+10|Paul Merson|MF|England|wiki=Paul Merson|club=Aston Villa
+12|Mikkel Beck|FW|Denmark|wiki=Mikkel Beck|club=Derby
+23|Clayton Blackmore|DF|Wales|wiki=Clayton Blackmore|club=Barnsley
+26|Gustavo Lombardi|DF|Argentina|wiki=Gustavo Lombardi|club=River Plate
+-|Kris Trevor|FW|England|club=Gateshead

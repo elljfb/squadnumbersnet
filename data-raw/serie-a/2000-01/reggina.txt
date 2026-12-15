@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Reggina_Calcio_2000-2001
+# verified: false
+# captain: Francesco Cozza
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Massimo Taibi|GK|Italy|wiki=Massimo Taibi
+2|Martin Jiránek|DF|Czech Republic|wiki=Martin Jiránek
+3|Luca Mezzano|DF|Italy|wiki=Luca Mezzano
+4|Marco Caneira|DF|Portugal|wiki=Marco Caneira
+5|Andrea Zanchetta|MF|Italy|wiki=Andrea Zanchetta
+6|Giovanni Morabito|DF|Italy|wiki=Giovanni Morabito
+8|José Mamede|MF|Portugal|wiki=José Mamede
+9|Erjon Bogdani|FW|Albania|wiki=Erjon Bogdani
+10|Francesco Cozza|MF|Italy|wiki=Francesco Cozza (footballer)
+11|Massimo Marazzina|FW|Italy|wiki=Massimo Marazzina
+13|Jorge Vargas|MF|Chile|wiki=Jorge Vargas (footballer, born 1976)
+17|Paulo Sérgio da Costa|MF|Portugal|wiki=Paulo Costa (footballer)
+18|Salvatore Vicari|MF|Italy|wiki=Salvatore Vicari
+19|Joseph Dayo Oshadogan|DF|Italy|wiki=Joseph Dayo Oshadogan
+20|Ezio Brevi|MF|Italy|wiki=Ezio Brevi
+21|Lorenzo Stovini|DF|Italy|wiki=Lorenzo Stovini
+22|Emanuele Belardi|GK|Italy|wiki=Emanuele Belardi
+23|Andrea Bernini|MF|Italy|wiki=Andrea Bernini
+26|Ricardo Verón|MF|Argentina|wiki=Ricardo Verón
+27|Pietro Arabia|MF|Italy
+28|Gianluca Macrì|FW|Italy
+30|Antonio Castelli|GK|Italy
+31|Mozart|MF|Brazil|wiki=Mozart (footballer)
+32|Maurizio Nassi|FW|Italy|wiki=Maurizio Nassi
+33|Davide Dionigi|FW|Italy|wiki=Davide Dionigi
+-|Serge Dié|MF|Ivory Coast|wiki=Serge Dié
+[left]
+7|Gustavo Reggi|FW|Argentina|wiki=Gustavo Reggi
+14|Wladimiro Sbaglia|MF|Italy
+15|Ivan Franceschini|DF|Italy|wiki=Ivan Franceschini
+16|Alessandro Zoppetti|DF|Italy|wiki=Alessandro Zoppetti
+25|Davide Possanzini|FW|Italy|wiki=Davide Possanzini

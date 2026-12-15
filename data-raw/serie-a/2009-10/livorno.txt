@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Sportiva_Livorno_Calcio_2009-2010
+# verified: false
+# captain: Francesco Tavano
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Alfonso De Lucia|GK|Italy|wiki=Alfonso De Lucia
+2|Romano Perticone|DF|Italy|wiki=Romano Perticone
+3|Antonio Filippini|MF|Italy|wiki=Antonio Filippini
+4|Nelson Rivas|DF|Colombia|wiki=Nelson Rivas
+5|Davide Marchini|MF|Italy|wiki=Davide Marchini
+6|Fabio Galante|DF|Italy|wiki=Fabio Galante
+7|Nico Pulzetti|MF|Italy|wiki=Nico Pulzetti
+8|Martin Bergvold|MF|Denmark|wiki=Martin Bergvold
+9|Tomas Danilevičius|FW|Lithuania|wiki=Tomas Danilevičius
+10|Francesco Tavano|FW|Italy|wiki=Francesco Tavano
+11|Pasquale Malara|FW|Italy
+13|Dario Knežević|DF|Croatia|wiki=Dario Knežević
+16|Andrea Esposito|DF|Italy|wiki=Andrea Esposito
+17|Leonardo Migliónico|DF|Uruguay|wiki=Leonardo Migliónico
+19|Davide Di Gennaro|FW|Italy|wiki=Davide Di Gennaro
+20|Claudio Bellucci|FW|Italy|wiki=Claudio Bellucci
+21|Davide Moro|MF|Italy|wiki=Davide Moro
+22|Jürgen Prutsch|MF|Austria|wiki=Jürgen Prutsch
+24|Mozart Santos Batista Júnior|MF|Brazil|wiki=Mozart (footballer)
+25|Rubinho|GK|Brazil|wiki=Rubinho (footballer)
+30|Welle Ossou|DF|Senegal
+46|Mirko Pieri|DF|Italy|wiki=Mirko Pieri
+59|Marcus Diniz|DF|Brazil|wiki=Marcus Diniz
+77|Cristian Raimondi|DF|Italy|wiki=Cristian Raimondi
+87|Luigi Vitale|MF|Italy|wiki=Luigi Vitale
+89|Andrea Conti|GK|Italy
+90|Luca Simeoni|MF|Italy
+92|Francesco Bardi|GK|Italy|wiki=Francesco Bardi
+99|Cristiano Lucarelli|FW|Italy|wiki=Cristiano Lucarelli

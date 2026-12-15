@@ -1,0 +1,176 @@
+{
+  "season": "2003-04",
+  "competition": "la-liga",
+  "team": "celta-vigo",
+  "source": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Celta_de_Vigo_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "xfffyz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "babtk2",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "7pjc5t",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "gq69sa",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "47k5x7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "m6tmdr",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6nx3k5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "hp8evn",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "3n3vth",
+      "status": "squad",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": 10,
+      "player": "2rdf4p",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "wryg3p",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "yazp7v",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "7prms8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "w2sjgr",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "2xyk9d",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "my8cqw",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tp5yh4",
+      "status": "squad",
+      "otherClub": "Internazionale"
+    },
+    {
+      "number": 19,
+      "player": "8dpsyd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6jk6wj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "cwtdx8",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "cqfynn",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5czm2n",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3w2k5m",
+      "status": "squad",
+      "otherClub": "Partizan Belgrade"
+    },
+    {
+      "number": 26,
+      "player": "gmwhev",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ss2783",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8rxype",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "8cyjer",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "wp4e52",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "s8v7fd",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "rtdntv",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "7zxb5d",
+      "status": "left",
+      "otherClub": "Tenerife",
+      "otherTeam": "tenerife"
+    },
+    {
+      "number": 24,
+      "player": "t977tm",
+      "status": "left",
+      "otherClub": "Krylia Sovetov"
+    }
+  ]
+}

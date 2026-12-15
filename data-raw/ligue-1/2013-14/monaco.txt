@@ -1,0 +1,52 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_AS_Monaco_FC_season
+# verified: false
+# captain: Valère Germain
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Danijel Subašić|GK|Croatia|wiki=Danijel Subašić
+2|Fabinho|DF|Brazil|wiki=Fabinho (footballer, born 1993)|club=Rio Ave
+3|Layvin Kurzawa|DF|France|wiki=Layvin Kurzawa
+4|Borja López|DF|Spain|wiki=Borja López
+5|Aymen Abdennour|DF|Tunisia|wiki=Aymen Abdennour|club=Toulouse
+6|Ricardo Carvalho|DF|Portugal|wiki=Ricardo Carvalho
+7|Nabil Dirar|MF|Morocco|wiki=Nabil Dirar
+8|João Moutinho|MF|Portugal|wiki=João Moutinho
+9|Radamel Falcao|FW|Colombia|wiki=Radamel Falcao
+10|James Rodríguez|MF|Colombia|wiki=James Rodríguez
+11|Lucas Ocampos|MF|Argentina|wiki=Lucas Ocampos
+14|Jakob Poulsen|MF|Denmark|wiki=Jakob Poulsen
+15|Dimitar Berbatov|FW|Bulgaria|wiki=Dimitar Berbatov
+16|Sergio Romero|GK|Argentina|wiki=Sergio Romero|club=Sampdoria
+17|Yannick Carrasco|MF|Belgium|wiki=Yannick Carrasco
+18|Valère Germain|FW|France|wiki=Valère Germain
+19|Mounir Obbadi|MF|Morocco|wiki=Mounir Obbadi
+20|Nicolas Isimat-Mirin|DF|France|wiki=Nicolas Isimat-Mirin
+21|Elderson Echiéjilé|DF|Nigeria|wiki=Elderson Echiéjilé
+22|Eric Abidal|DF|France|wiki=Eric Abidal
+23|Anthony Martial|FW|France|wiki=Anthony Martial
+24|Andrea Raggi|DF|Italy|wiki=Andrea Raggi
+25|Jessy Pi|MF|France|wiki=Jessy Pi
+27|Delvin N'Dinga|MF|Congo|wiki=Delvin N'Dinga
+27|Geoffrey Kondogbia|MF|France|wiki=Geoffrey Kondogbia
+28|Jérémy Toulalan|MF|France|wiki=Jérémy Toulalan
+29|Emmanuel Rivière|FW|Martinique|wiki=Emmanuel Rivière
+30|Flavio Roma|GK|Italy|wiki=Flavio Roma
+31|Andreas Wolf|DF|Germany|wiki=Andreas Wolf
+32|Marcel Tisserand|DF|DR Congo|wiki=Marcel Tisserand
+40|Marc-Aurèle Caillard|GK|France|wiki=Marc-Aurèle Caillard
+41|Axel Maraval|GK|France|wiki=Axel Maraval
+-|Lacina Traoré|FW|Ivory Coast|wiki=Lacina Traoré
+-|Nacer Barazite|FW|Netherlands|wiki=Nacer Barazite
+-|Sébastien Chabbert|GK|France|wiki=Sébastien Chabbert
+[loaned-out]
+4|Carl Medjani|DF|Algeria|wiki=Carl Medjani|club=Valenciennes
+13|Jérémy Labor|DF|France|wiki=Jérémy Labor|club=FC Brussels
+16|Martin Sourzac|GK|France|wiki=Martin Sourzac|club=FC Brussels
+21|Gary Kagelmacher|DF|Uruguay|wiki=Gary Kagelmacher|club=Valenciennes
+25|Gaetano Monachello|FW|Italy|wiki=Gaetano Monachello|club=Cercle Brugge
+26|Terence Makengo|FW|France|wiki=Terence Makengo|club=Châteauroux
+28|Edgar Salli|MF|Cameroon|wiki=Edgar Salli|club=Lens
+-|Aadil Assana|MF|France|wiki=Aadil Assana|club=Bastia
+-|Dominique Pandor|MF|France|club=Stade Brestois
+-|Jérôme Phojo|DF|France|wiki=Jérôme Phojo|club=Bastia
+-|Tristan Dingomé|MF|France|wiki=Tristan Dingomé|club=Le Havre

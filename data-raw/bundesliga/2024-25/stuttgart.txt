@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_VfB_Stuttgart_season
+# verified: false
+# captain: Angelo Stiller
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Fabian Bredlow|GK|Germany|wiki=Fabian Bredlow
+2|Ameen Al Dakhil|DF|Belgium|wiki=Ameen Al Dakhil
+2|Ameen Al-Dakhil|DF|Belgium|wiki=Ameen Al-Dakhil
+3|Ramon Hendriks|DF|Netherlands|wiki=Ramon Hendriks
+4|Josha Vagnoman|DF|Germany|wiki=Josha Vagnoman
+5|Yannik Keitel|MF|Germany|wiki=Yannik Keitel
+6|Angelo Stiller|MF|Germany|wiki=Angelo Stiller
+7|Maximilian Mittelstädt|DF|Germany|wiki=Maximilian Mittelstädt
+8|Enzo Millot|MF|France|wiki=Enzo Millot
+9|Ermedin Demirović|FW|Bosnia and Herzegovina|wiki=Ermedin Demirović
+10|El Bilal Touré|FW|Mali|wiki=El Bilal Touré|club=Atalanta
+11|Nick Woltemade|FW|Germany|wiki=Nick Woltemade
+13|Frans Krätzig|DF|Germany|wiki=Frans Krätzig
+14|Luca Jaquez|DF|Switzerland|wiki=Luca Jaquez
+14|Silas|FW|DR Congo|wiki=Silas Katompa Mvumpa
+15|Pascal Stenzel|DF|Germany|wiki=Pascal Stenzel
+16|Atakan Karazor|MF|Turkey|wiki=Atakan Karazor
+17|Justin Diehl|FW|Germany|wiki=Justin Diehl
+18|Jamie Leweling|FW|Germany|wiki=Jamie Leweling
+19|Wahid Faghir|FW|Denmark|wiki=Wahid Faghir
+20|Leonidas Stergiou|DF|Switzerland|wiki=Leonidas Stergiou
+21|Stefan Drljača|GK|Germany|wiki=Stefan Drljača
+22|Thomas Kastanaras|FW|Germany|wiki=Thomas Kastanaras
+23|Dan-Axel Zagadou|DF|France|wiki=Dan-Axel Zagadou
+24|Jeff Chabot|DF|Germany|wiki=Jeff Chabot
+25|Jacob Bruun Larsen|FW|Denmark|wiki=Jacob Bruun Larsen
+26|Deniz Undav|FW|Germany|wiki=Deniz Undav
+27|Chris Führich|MF|Germany|wiki=Chris Führich
+28|Nikolas Nartey|MF|Denmark|wiki=Nikolas Nartey
+29|Anthony Rouault|DF|France|wiki=Anthony Rouault
+29|Finn Jeltsch|DF|Germany|wiki=Finn Jeltsch
+32|Fabian Rieder|MF|Switzerland|wiki=Fabian Rieder|club=Rennes
+33|Alexander Nübel|GK|Germany|wiki=Alexander Nübel|club=Bayern Munich
+36|Laurin Ulrich|MF|Germany|wiki=Laurin Ulrich
+40|Luca Raimund|FW|Germany|wiki=Luca Raimund
+41|Dennis Seimen|GK|Germany|wiki=Dennis Seimen
+45|Anrie Chase|DF|Japan|wiki=Anrie Chase
+53|Mohamed Sankoh|FW|Netherlands|wiki=Mohamed Sankoh
+[loaned-out]
+-|Jeong Woo-yeong|FW|South Korea|wiki=Jeong Woo-yeong|club=Union Berlin
+-|Jovan Milošević|FW|Serbia|wiki=Jovan Milošević|club=Partizan
+-|Juan José Perea|FW|Colombia|wiki=Juan José Perea|club=Zürich
+-|Luca Pfeiffer|FW|Germany|wiki=Luca Pfeiffer|club=Karlsruher SC

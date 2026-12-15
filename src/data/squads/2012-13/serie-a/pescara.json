@@ -1,0 +1,296 @@
+{
+  "season": "2012-13",
+  "competition": "serie-a",
+  "team": "pescara",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Delfino_Pescara_1936_season",
+  "verified": false,
+  "captain": "aadp3e",
+  "entries": [
+    {
+      "number": 2,
+      "player": "ykyz67",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "rgvq2v",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 3,
+      "player": "3mjqj9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "aadp3e",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "sym2z7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "85c6pm",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "3rw9s7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "h6vxjh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jzez5z",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "32bzer",
+      "status": "squad",
+      "otherClub": "Standard Liège"
+    },
+    {
+      "number": 9,
+      "player": "3mn745",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qkpgg9",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "atekwf",
+      "status": "squad",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": 14,
+      "player": "gqw8zp",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "mcdhfc",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "7q3qzd",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "8pdz6s",
+      "status": "squad",
+      "otherClub": "Empoli",
+      "otherTeam": "empoli"
+    },
+    {
+      "number": 17,
+      "player": "4cb3t9",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hmrcdj",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "mgveps",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "hx3834",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "jztw55",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "bbte2w",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "vgjgss",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "gm8ywf",
+      "status": "squad",
+      "otherClub": "CSKA Moscow"
+    },
+    {
+      "number": 23,
+      "player": "akcgc2",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "hkzmsn",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "2c8gwe",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "epd6hn",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "k3zj2h",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "b4nfgc",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "xrrjhn",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "249jcn",
+      "status": "squad"
+    },
+    {
+      "number": 60,
+      "player": "5v2adv",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "6je3dr",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "me37zw",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 80,
+      "player": "7tfs6z",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "qm4v45",
+      "status": "squad"
+    },
+    {
+      "number": 93,
+      "player": "p3d8r8",
+      "status": "squad",
+      "otherClub": "Atlético Nacional"
+    },
+    {
+      "number": 94,
+      "player": "c84m7s",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "56azv4",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "a8kzvr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cdwgcb",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "hymm8h",
+      "status": "loaned-out",
+      "otherClub": "Ternana"
+    },
+    {
+      "number": null,
+      "player": "fbk342",
+      "status": "loaned-out",
+      "otherClub": "Campobasso"
+    },
+    {
+      "number": null,
+      "player": "27zax2",
+      "status": "loaned-out",
+      "otherClub": "Aprilia"
+    },
+    {
+      "number": null,
+      "player": "p4nb4p",
+      "status": "loaned-out",
+      "otherClub": "Paganese"
+    },
+    {
+      "number": null,
+      "player": "rnph3t",
+      "status": "loaned-out",
+      "otherClub": "Campobasso"
+    },
+    {
+      "number": null,
+      "player": "zvhrfx",
+      "status": "loaned-out",
+      "otherClub": "Lanciano"
+    },
+    {
+      "number": null,
+      "player": "m22mgz",
+      "status": "loaned-out",
+      "otherClub": "Chieti"
+    },
+    {
+      "number": null,
+      "player": "9xkkyz",
+      "status": "loaned-out",
+      "otherClub": "Ternana"
+    },
+    {
+      "number": null,
+      "player": "tj6gdy",
+      "status": "loaned-out",
+      "otherClub": "Ternana"
+    },
+    {
+      "number": null,
+      "player": "gj2kez",
+      "status": "loaned-out",
+      "otherClub": "Nocerina"
+    }
+  ]
+}

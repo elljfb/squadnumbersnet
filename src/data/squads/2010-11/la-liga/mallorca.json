@@ -1,0 +1,154 @@
+{
+  "season": "2010-11",
+  "competition": "la-liga",
+  "team": "mallorca",
+  "source": "https://en.wikipedia.org/wiki/2010%E2%80%9311_RCD_Mallorca_season",
+  "verified": false,
+  "captain": "xdqy6s",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mbv23s",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6r4r43",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "me2tp7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "g7jb6v",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sdjkbz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c3wv2h",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "dmtjcf",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "dpmztw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "d839tc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wfapek",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "xdqy6s",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "h7em6p",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "csm9ky",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ca5rft",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "acg63p",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "j9n7em",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ys6c3q",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "bmrrnf",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "6tn5pc",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "46hgs2",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "39vk7k",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "f4e93k",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "tr8f6p",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "hz7bvn",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "b34b9w",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "bhgj5j",
+      "status": "left",
+      "otherClub": "São Paulo"
+    },
+    {
+      "number": 10,
+      "player": "bttxcw",
+      "status": "left",
+      "otherClub": "Bordeaux",
+      "otherTeam": "bordeaux"
+    },
+    {
+      "number": 15,
+      "player": "ddr5my",
+      "status": "left",
+      "otherClub": "Gimnàstic de Tarragona"
+    }
+  ]
+}

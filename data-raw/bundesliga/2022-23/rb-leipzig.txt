@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_RB_Leipzig_season
+# verified: false
+# captain: Péter Gulácsi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Péter Gulácsi|GK|Hungary|wiki=Péter Gulácsi
+2|Mohamed Simakan|DF|France|wiki=Mohamed Simakan
+3|Angeliño|DF|Spain|wiki=Angeliño
+4|Willi Orbán|DF|Hungary|wiki=Willi Orbán
+7|Dani Olmo|MF|Spain|wiki=Dani Olmo
+8|Amadou Haidara|MF|Mali|wiki=Amadou Haidara
+9|Yussuf Poulsen|FW|Denmark|wiki=Yussuf Poulsen
+10|Emil Forsberg|MF|Sweden|wiki=Emil Forsberg
+11|Timo Werner|FW|Germany|wiki=Timo Werner
+13|Ørjan Nyland|GK|Norway|wiki=Ørjan Nyland
+16|Lukas Klostermann|DF|Germany|wiki=Lukas Klostermann
+17|Dominik Szoboszlai|MF|Hungary|wiki=Dominik Szoboszlai
+18|Christopher Nkunku|FW|France|wiki=Christopher Nkunku
+19|André Silva|FW|Portugal|wiki=André Silva (footballer, born 1995)
+21|Janis Blaswich|GK|Germany|wiki=Janis Blaswich
+22|David Raum|DF|Germany|wiki=David Raum
+23|Marcel Halstenberg|DF|Germany|wiki=Marcel Halstenberg
+24|Xaver Schlager|MF|Austria|wiki=Xaver Schlager
+25|Sanoussy Ba|DF|Germany|wiki=Sanoussy Ba
+26|Ilaix Moriba|MF|Guinea|wiki=Ilaix Moriba
+27|Konrad Laimer|MF|Austria|wiki=Konrad Laimer
+28|Caden Clark|DF|United States|wiki=Caden Clark
+32|Joško Gvardiol|DF|Croatia|wiki=Joško Gvardiol
+34|Jonas Nickisch|GK|Germany|wiki=Jonas Nickisch
+35|Alexander Sørloth|FW|Norway|wiki=Alexander Sørloth
+36|Timo Schlieck|GK|Germany|wiki=Timo Schlieck
+37|Abdou Diallo|DF|Senegal|wiki=Abdou Diallo|club=Paris Saint-Germain
+37|Ademola Lookman|FW|Nigeria|wiki=Ademola Lookman
+38|Hugo Novoa|FW|Spain|wiki=Hugo Novoa
+39|Benjamin Henrichs|DF|Germany|wiki=Benjamin Henrichs
+44|Kevin Kampl|MF|Slovenia|wiki=Kevin Kampl
+[left]
+-|Dennis Borkowski|FW|Germany|wiki=Dennis Borkowski|club=Dynamo Dresden
+-|Fabrice Hartmann|FW|Germany|wiki=Fabrice Hartmann|club=Sligo Rovers
+-|Frederik Jäkel|DF|Germany|wiki=Frederik Jäkel|club=Arminia Bielefeld
+-|Josep Martínez|GK|Spain|wiki=Josep Martínez|club=Genoa
+-|Mehmet Ibrahimi|FW|Germany|wiki=Mehmet Ibrahimi|club=Eintracht Braunschweig
+-|Tim Schreiber|GK|Germany|wiki=Tim Schreiber|club=Holstein Kiel
+-|Tom Krauß|MF|Germany|wiki=Tom Krauß|club=Schalke 04

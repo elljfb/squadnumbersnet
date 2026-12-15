@@ -1,0 +1,62 @@
+# asOf: 2026-09-01
+# source: https://en.wikipedia.org/wiki/Chelsea_F.C.
+# verified: false
+# captain: Reece James
+[squad]
+1|Emiliano Martínez|GK|Argentina
+2|Marco Palestra|DF|Italy
+3|Wesley Fofana|DF|France
+4|Valentín Barco|MF|Argentina
+5|Maxence Lacroix|DF|France
+6|Levi Colwill|DF|England
+7|Pedro Neto|FW|Portugal
+9|João Pedro|FW|Brazil
+10|Cole Palmer|MF|England
+11|Jamie Gittens|FW|England
+14|Jordan Henderson|MF|England
+17|Morgan Rogers|MF|England
+18|Danny Welbeck|FW|England
+21|Jorrel Hato|DF|Netherlands
+22|Emmanuel Emegha|FW|Netherlands
+23|Geovany Quenda|FW|Portugal
+24|Reece James|DF|England
+25|Moisés Caicedo|MF|Ecuador
+27|Malo Gusto|DF|France
+28|Teddy Sharman-Lowe|GK|England
+29|Pep Chavarría|DF|Spain
+30|Aarón Anselmino|DF|Argentina
+31|Reggie Watson|MF|England
+32|Mahdi Nicoll-Jazuli|MF|England
+34|Josh Acheampong|DF|England
+37|Olutayo Subuloye|DF|England
+39|Mike Penders|GK|Belgium
+41|Estêvão|FW|Brazil
+44|Gabriel Slonina|GK|United States
+45|Roméo Lavia|MF|Belgium
+[loaned-out]
+-|Robert Sánchez|GK|Spain
+-|Filip Jörgensen|GK|Denmark
+-|Ted Curd|GK|England
+-|Max Merrick|GK|England
+-|Hudson Sands|GK|England
+-|Axel Disasi|DF|France|loan=Crystal Palace
+-|Benoît Badiashile|DF|France
+-|Mamadou Sarr|DF|Senegal
+-|Caleb Wiley|DF|United States
+-|Genesis Antwi|DF|Sweden
+-|Harrison Murray-Campbell|DF|England
+-|Ishe Samuels-Smith|DF|England
+-|Kaiden Wilson|DF|England
+-|Dário Essugo|MF|Portugal
+-|Kiano Dyer|MF|England
+-|Landon Emenalo|MF|England
+-|Ollie Harrison|MF|England
+-|Reggie Walsh|MF|England
+-|Alejandro Garnacho|FW|Argentina|loan=Aston Villa
+-|Mykhailo Mudryk|FW|Ukraine|loan=Tottenham Hotspur
+-|Jesse Derry|FW|England
+-|Ryan Kavuma-McQueen|FW|England
+-|Shim Mheuka|FW|England
+-|Dujuan Richards|FW|Jamaica
+-|Dastan Satpayev|FW|Kazakhstan
+-|Shaun Wade|FW|Republic of Ireland

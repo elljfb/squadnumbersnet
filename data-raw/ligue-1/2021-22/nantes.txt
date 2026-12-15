@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_FC_Nantes_season
+# verified: false
+# captain: Alban Lafont
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alban Lafont|GK|France|wiki=Alban Lafont
+2|Fábio|DF|Brazil|wiki=Fábio (footballer, born 1990)
+3|Andrei Girotto|DF|Brazil|wiki=Andrei Girotto
+4|Nicolas Pallois|DF|France|wiki=Nicolas Pallois
+5|Pedro Chirivella|MF|Spain|wiki=Pedro Chirivella
+6|Roli Pereira de Sa|MF|France|wiki=Roli Pereira de Sa
+7|Kalifa Coulibaly|FW|Mali|wiki=Kalifa Coulibaly
+8|Wylan Cyprien|MF|France|wiki=Wylan Cyprien|club=Parma
+10|Ludovic Blas|MF|France|wiki=Ludovic Blas
+11|Marcus Coco|FW|France|wiki=Marcus Coco
+12|Dennis Appiah|DF|France|wiki=Dennis Appiah
+14|Charles Traoré|DF|Mali|wiki=Charles Traoré
+16|Rémy Descamps|GK|France|wiki=Rémy Descamps
+18|Samuel Moutoussamy|MF|DR Congo|wiki=Samuel Moutoussamy
+19|Willem Geubbels|FW|France|wiki=Willem Geubbels|club=Monaco
+20|Jean-Kévin Augustin|FW|France|wiki=Jean-Kévin Augustin
+21|Jean-Charles Castelletto|DF|Cameroon|wiki=Jean-Charles Castelletto
+23|Randal Kolo Muani|FW|France|wiki=Randal Kolo Muani
+24|Sébastien Corchia|DF|France|wiki=Sébastien Corchia
+26|Osman Bukari|FW|Ghana|wiki=Osman Bukari|club=Gent
+27|Moses Simon|MF|Nigeria|wiki=Moses Simon
+29|Quentin Merlin|MF|France|wiki=Quentin Merlin
+30|Denis Petrić|GK|Slovenia|wiki=Denis Petrić
+[loaned-out]
+-|Abou Ba|MF|France|wiki=Abou Ba|club=Alessandria
+-|Bridge Ndilu|FW|France|wiki=Bridge Ndilu|club=Quevilly-Rouen
+-|Kader Bamba|FW|France|wiki=Kader Bamba|club=Amiens

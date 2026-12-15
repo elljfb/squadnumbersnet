@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_CA_Osasuna_season
+# verified: false
+# captain: David García
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Herrera|GK|Spain|wiki=Sergio Herrera (footballer, born 1993)
+3|Juan Cruz|DF|Spain|wiki=Juan Cruz (footballer, born 1992)
+4|Unai García|DF|Spain|wiki=Unai García
+5|David García|DF|Spain|wiki=David García (footballer, born 1994)
+6|Lucas Torró|MF|Spain|wiki=Lucas Torró
+7|Jon Moncayola|MF|Spain|wiki=Jon Moncayola
+10|Aimar Oroz|MF|Spain|wiki=Aimar Oroz
+11|Kike Barja|MF|Spain|wiki=Kike Barja
+12|Jesús Areso|DF|Spain|wiki=Jesús Areso
+13|Aitor Fernández|GK|Spain|wiki=Aitor Fernández (footballer, born 1991)
+14|Rubén García|MF|Spain|wiki=Rubén García (footballer, born 1993)
+15|Rubén Peña|DF|Spain|wiki=Rubén Peña
+16|Moi Gómez|MF|Spain|wiki=Moi Gómez
+17|Ante Budimir|FW|Croatia|wiki=Ante Budimir
+19|Pablo Ibáñez|MF|Spain|wiki=Pablo Ibáñez (footballer, born 1998)
+20|José Manuel Arnáiz|FW|Spain|wiki=José Arnaiz
+22|Johan Mojica|DF|Colombia|wiki=Johan Mojica|club=Villarreal
+23|Raúl García|FW|Spain|wiki=Raúl García (footballer, born 2000)
+24|Alejandro Catena|DF|Spain|wiki=Alejandro Catena
+28|Jorge Herrando|DF|Spain|wiki=Jorge Herrando
+34|Iker Muñoz|MF|Spain|wiki=Iker Muñoz
+[loaned-out]
+-|Diego Moreno|DF|Spain|wiki=Diego Moreno (footballer, born 2001)|club=Cartagena
+-|Iker Benito|FW|Spain|wiki=Iker Benito|club=Andorra
+-|Javi Martínez|MF|Spain|wiki=Javi Martínez (footballer, born 1999)|club=Huesca
+-|Nacho Vidal|DF|Spain|wiki=Nacho Vidal (footballer)|club=Mallorca

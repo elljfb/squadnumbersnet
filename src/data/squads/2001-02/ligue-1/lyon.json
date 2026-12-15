@@ -1,0 +1,143 @@
+{
+  "season": "2001-02",
+  "competition": "ligue-1",
+  "team": "lyon",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Olympique_Lyonnais_season",
+  "verified": false,
+  "captain": "5phw5s",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ewxckf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "m9jzdw",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cysz37",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "gbzpcv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "hn348c",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "55krcn",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5phw5s",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "trg298",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ey4b2n",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "pdfqk3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "q894mq",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "j8m5c2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "9jqt4n",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "km4e73",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "prjqse",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "vxtzxa",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "t69hv6",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "s9w4bt",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "6bsdhr",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "mkmxqr",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "nctkdr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "a3qha6",
+      "status": "left",
+      "otherClub": "Lens",
+      "otherTeam": "lens"
+    },
+    {
+      "number": 7,
+      "player": "2xndfw",
+      "status": "left",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    },
+    {
+      "number": 11,
+      "player": "xjxxgz",
+      "status": "left",
+      "otherClub": "Bastia",
+      "otherTeam": "bastia"
+    },
+    {
+      "number": 23,
+      "player": "wr95zv",
+      "status": "left",
+      "otherClub": "Bordeaux",
+      "otherTeam": "bordeaux"
+    }
+  ]
+}

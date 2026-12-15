@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Olympique_Lyonnais_season
+# verified: false
+# captain: Juninho
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Grégory Coupet|GK|France|wiki=Grégory Coupet
+2|François Clerc|DF|France|wiki=François Clerc
+3|Cris|DF|Brazil|wiki=Cris (footballer, born 1977)
+4|Patrick Müller|DF|Switzerland|wiki=Patrick Müller (footballer)
+5|Caçapa|DF|Brazil|wiki=Cláudio Caçapa
+5|Mathieu Bodmer|MF|France|wiki=Mathieu Bodmer
+6|Kim Källström|MF|Sweden|wiki=Kim Källström
+7|Milan Baroš|FW|Czech Republic|wiki=Milan Baroš
+8|Juninho|MF|Brazil|wiki=Juninho Pernambucano
+9|Fred|FW|Brazil|wiki=Fred (footballer, born 1983)
+10|Florent Malouda|MF|France|wiki=Florent Malouda
+10|Karim Benzema|FW|France|wiki=Karim Benzema
+11|Fabio Grosso|DF|Italy|wiki=Fabio Grosso
+14|Sidney Govou|MF|France|wiki=Sidney Govou
+15|Alou Diarra|MF|France|wiki=Alou Diarra
+18|Hatem Ben Arfa|MF|France|wiki=Hatem Ben Arfa
+19|César Delgado|FW|Argentina|wiki=César Delgado
+20|Anthony Réveillère|DF|France|wiki=Anthony Réveillère
+20|Eric Abidal|DF|France|wiki=Eric Abidal
+21|Marc Crosas|MF|Spain|wiki=Marc Crosas
+21|Nadir Belhadj|DF|Algeria|wiki=Nadir Belhadj|club=Sedan
+21|Tiago|MF|Portugal|wiki=Tiago Mendes
+22|Anderson|DF|Brazil|wiki=Anderson Cléber Beraldo
+22|Sylvain Wiltord|FW|France|wiki=Sylvain Wiltord
+23|Jérémy Berthod|DF|France|wiki=Jérémy Berthod
+23|Kader Keïta|FW|Ivory Coast|wiki=Abdul Kader Keïta
+23|Kader Keïta|FW|Ivory Coast|wiki=Kader Keïta
+24|Romain Beynié|MF|France|wiki=Romain Beynié
+25|Joan Hartock|GK|France|wiki=Joan Hartock
+27|Anthony Mounier|FW|France|wiki=Anthony Mounier
+28|Jérémy Toulalan|MF|France|wiki=Jérémy Toulalan
+29|Sébastien Squillaci|DF|France|wiki=Sébastien Squillaci
+30|Rémy Vercoutre|GK|France|wiki=Rémy Vercoutre
+32|Jean-Alain Boumsong|DF|France|wiki=Jean-Alain Boumsong
+33|Mickael Charvet|DF|France|wiki=Mickael Charvet
+35|Frédéric Roux|GK|France|wiki=Frédéric Roux
+38|Gregory Bettiol|FW|France|wiki=Gregory Bettiol
+39|Mourad Benhamida|DF|France|wiki=Mourad Benhamida
+-|Ederson|MF|Brazil|wiki=Ederson Honorato Campos
+-|Rémy Riou|GK|France|wiki=Rémy Riou
+[left]
+12|Loïc Rémy|FW|France|wiki=Loïc Rémy|club=Lens
+15|Sandy Paillot|DF|France|wiki=Sandy Paillot|club=Grenoble
+26|Fábio Santos|MF|Brazil|wiki=Fábio dos Santos Barbosa|club=São Paulo

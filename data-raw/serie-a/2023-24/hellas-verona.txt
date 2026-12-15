@@ -1,0 +1,55 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Hellas_Verona_FC_season
+# verified: false
+# captain: Darko Lazović
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Lorenzo Montipò|GK|Italy|wiki=Lorenzo Montipò
+4|Koray Günter|DF|Germany|wiki=Koray Günter
+6|Reda Belahyane|MF|France|wiki=Reda Belahyane
+7|Elayis Tavsan|MF|Netherlands|wiki=Elayis Tavsan
+8|Darko Lazović|MF|Serbia|wiki=Darko Lazović
+9|Thomas Henry|FW|France|wiki=Thomas Henry (footballer)
+10|Stefan Mitrović|FW|Serbia|wiki=Stefan Mitrović (footballer, born August 2002)
+11|Karol Świderski|FW|Poland|wiki=Karol Świderski|club=Charlotte FC
+13|Juan Manuel Cruz|FW|Argentina
+14|Joselito|MF|Spain
+16|Mattia Chiesa|GK|Italy|wiki=Mattia Chiesa
+17|Tijjani Noslin|FW|Netherlands|wiki=Tijjani Noslin
+18|Fabien Centonze|DF|France|wiki=Fabien Centonze|club=Nantes
+19|Rúben Vinagre|DF|Portugal|wiki=Rúben Vinagre|club=Sporting Lisbon
+21|Dani Silva|MF|Portugal
+22|Alessandro Berardi|GK|Italy|wiki=Alessandro Berardi
+23|Giangiacomo Magnani|DF|Italy|wiki=Giangiacomo Magnani
+25|Suat Serdar|MF|Germany|wiki=Suat Serdar|club=Hertha BSC
+27|Paweł Dawidowicz|DF|Poland|wiki=Paweł Dawidowicz
+31|Tomáš Suslov|MF|Slovakia|wiki=Tomáš Suslov
+32|Juan David Cabal|DF|Colombia|wiki=Juan David Cabal
+33|Ondrej Duda|MF|Slovakia|wiki=Ondrej Duda
+34|Simone Perilli|GK|Italy|wiki=Simone Perilli
+37|Charlys|MF|Brazil|club=Vitória
+38|Jackson Tchatchoua|MF|Belgium|wiki=Jackson Tchatchoua|club=Charleroi
+42|Diego Coppola|DF|Italy|wiki=Diego Coppola
+90|Michael Folorunsho|MF|Italy|wiki=Michael Folorunsho|club=Napoli
+99|Federico Bonazzoli|FW|Italy|wiki=Federico Bonazzoli|club=Salernitana
+[loaned-out]
+-|Bruno Conti|MF|Italy|club=Monterosi
+-|Christian Pierobon|MF|Italy|club=Triestina
+-|Daniele Ghilardi|DF|Italy|wiki=Daniele Ghilardi|club=Sampdoria
+-|David Flakus Bosilj|FW|Slovenia|wiki=David Flakus Bosilj|club=De Graafschap
+-|Davide Bragantini|MF|Italy|club=Mantova
+-|Davide Faraoni|DF|Italy|wiki=Davide Faraoni|club=Fiorentina
+-|Denis Cazzadori|MF|Italy|club=Arzignano
+-|Diego Fornari|DF|Italy|club=Montebelluna
+-|Edoardo Bernardi|DF|Italy|club=Arzignano
+-|Elia Boseggia|GK|Italy|club=Arzignano
+-|Federico Caia|FW|Italy|club=Pergolettese
+-|Federico Ceccherini|DF|Italy|wiki=Federico Ceccherini|club=Fatih Karagümrük
+-|Jayden Braaf|FW|Netherlands|wiki=Jayden Braaf|club=Fortuna Sittard
+-|Kevin Lasagna|FW|Italy|wiki=Kevin Lasagna|club=Fatih Karagümrük
+-|Kevin Rüegg|DF|Switzerland|wiki=Kevin Rüegg|club=Basel
+-|Mariusz Stępiński|FW|Poland|wiki=Mariusz Stępiński|club=Aris Limassol
+-|Mateusz Praszelik|MF|Poland|wiki=Mateusz Praszelik|club=Cosenza
+-|Mattia Florio|FW|Italy|wiki=Mattia Florio|club=Pro Sesto
+-|Mert Çetin|DF|Turkey|wiki=Mert Çetin|club=Ankaragücü
+-|Philip Yeboah|FW|Ghana|wiki=Philip Yeboah|club=Lucchese
+-|Yayah Kallon|FW|Sierra Leone|wiki=Yayah Kallon|club=Bari

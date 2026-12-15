@@ -1,0 +1,145 @@
+{
+  "season": "2009-10",
+  "competition": "la-liga",
+  "team": "villarreal",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Villarreal_CF_season",
+  "verified": false,
+  "captain": "7zhjbd",
+  "entries": [
+    {
+      "number": 1,
+      "player": "44en5t",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "5j3yvc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "x2b5vv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "z2cwh7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "z894jw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kx8rmp",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xqkj4j",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "bxqw56",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "h2ff55",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "wwpa2y",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zhz6bg",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "bqvs8e",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wyvpc4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hp8evn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7zhjbd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ccjx8a",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9e2d64",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "sk5hcy",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "j7amxy",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "cmhvsm",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "445rd2",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "mas22v",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "mwrqfh",
+      "status": "loaned-out",
+      "otherClub": "Grêmio"
+    },
+    {
+      "number": null,
+      "player": "ba9xaw",
+      "status": "loaned-out",
+      "otherClub": "Hull City",
+      "otherTeam": "hull-city"
+    },
+    {
+      "number": null,
+      "player": "mh7k3h",
+      "status": "loaned-out",
+      "otherClub": "AIK"
+    },
+    {
+      "number": null,
+      "player": "ztmm43",
+      "status": "loaned-out",
+      "otherClub": "Maccabi Haifa"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_RC_Lens_season
+# verified: false
+# captain: Florian Sotoca
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Régis Gurtner|GK|France|wiki=Régis Gurtner
+2|Ruben Aguilar|DF|France|wiki=Ruben Aguilar
+4|Nidal Čelik|DF|Bosnia and Herzegovina|wiki=Nidal Čelik
+5|Andrija Bulatović|MF|Montenegro|wiki=Andrija Bulatović
+6|Samson Baidoo|DF|Austria|wiki=Samson Baidoo
+7|Florian Sotoca|FW|France|wiki=Florian Sotoca
+8|Mamadou Sangaré|MF|Mali|wiki=Mamadou Sangaré
+9|Allan Saint-Maximin|FW|France|wiki=Allan Saint-Maximin
+10|Florian Thauvin|FW|France|wiki=Florian Thauvin
+11|Odsonne Édouard|FW|France|wiki=Odsonne Édouard
+14|Matthieu Udol|DF|France|wiki=Matthieu Udol
+16|Mathieu Gorgelin|GK|France|wiki=Mathieu Gorgelin
+18|Fodé Sylla|MF|France|wiki=Fodé Sylla (footballer)
+19|Abdallah Sima|FW|Senegal|wiki=Abdallah Sima
+20|Malang Sarr|DF|France|wiki=Malang Sarr
+21|Amadou Haidara|MF|Mali|wiki=Amadou Haidara
+22|Wesley Saïd|FW|France|wiki=Wesley Saïd
+23|Saud Abdulhamid|DF|Saudi Arabia|wiki=Saud Abdulhamid|club=Roma
+24|Jonathan Gradit|DF|France|wiki=Jonathan Gradit
+25|Ismaëlo Ganiou|DF|Burkina Faso|wiki=Ismaëlo Ganiou
+26|Anthony Bermont|MF|France|wiki=Anthony Bermont
+27|Arthur Masuaku|DF|DR Congo|wiki=Arthur Masuaku|club=Sunderland
+28|Adrien Thomasson|MF|France|wiki=Adrien Thomasson
+31|Alpha Diallo|MF|France
+32|Kyllian Antonio|DF|France|wiki=Kyllian Antonio
+34|Erawan Garnier|FW|Thailand|wiki=Erawan Garnier
+38|Rayan Fofana|FW|France|wiki=Rayan Fofana
+40|Robin Risser|GK|France|wiki=Robin Risser
+60|Ilan Jourdren|GK|France
+[loaned-out]
+-|Anass Zaroury|MF|Morocco|wiki=Anass Zaroury|club=Panathinaikos
+-|Angelo Fulgini|MF|New Caledonia|wiki=Angelo Fulgini|club=Al-Taawoun
+-|Facundo Medina|DF|Argentina|wiki=Facundo Medina|club=Marseille
+-|Gabin Capuano|FW|France|wiki=Gabin Capuano|club=Boulogne
+-|Goduine Koyalipou|FW|Central African Republic|wiki=Goduine Koyalipou|club=Angers
+-|Hervé Koffi|GK|Burkina Faso|wiki=Hervé Koffi|club=Angers
+-|Jeremy Agbonifo|FW|Sweden|wiki=Jeremy Agbonifo|club=BK Häcken
+-|Jhoanner Chávez|DF|Ecuador|wiki=Jhoanner Chávez|club=Sparta Prague
+-|Kembo Diliwidi|FW|France|wiki=Kembo Diliwidi|club=Quevilly-Rouen
+-|Mattia Fortin|GK|Italy|wiki=Mattia Fortin|club=Padova
+-|Rémy Labeau Lascary|FW|Guadeloupe|wiki=Rémy Labeau Lascary|club=Brest
+-|Souleymane Sagnan|DF|Mali|wiki=Souleymane Sagnan|club=Caen
+-|Yannick Pandor|GK|Comoros|wiki=Yannick Pandor|club=Francs Borains

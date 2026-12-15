@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Borussia_Verein_f%C3%BCr_Leibes%C3%BCbungen_1900_M%C3%B6nchengladbach_2024-2025
+# verified: false
+# captain: Jonas Omlin
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Jonas Omlin|GK|Switzerland|wiki=Jonas Omlin
+2|Fabio Chiarodia|DF|Italy|wiki=Fabio Chiarodia
+3|Ko Itakura|DF|Japan|wiki=Kō Itakura
+5|Marvin Friedrich|DF|Germany|wiki=Marvin Friedrich
+7|Kevin Stöger|FW|Austria|wiki=Kevin Stöger
+8|Julian Weigl|MF|Germany|wiki=Julian Weigl
+9|Franck Honorat|FW|France|wiki=Franck Honorat
+10|Florian Neuhaus|MF|Germany|wiki=Florian Neuhaus
+11|Tim Kleindienst|FW|Germany|wiki=Tim Kleindienst
+13|Shiō Fukuda|FW|Japan|wiki=Shiō Fukuda
+14|Alassane Pléa|MF|France|wiki=Alassane Pléa
+16|Philipp Sander|MF|Germany|wiki=Philipp Sander
+19|Nathan Ngoumou|FW|France|wiki=Nathan Ngoumou
+20|Luca Netz|DF|Germany|wiki=Luca Netz
+21|Tobias Sippel|GK|Germany|wiki=Tobias Sippel
+22|Stefan Lainer|DF|Austria|wiki=Stefan Lainer
+25|Robin Hack|FW|Germany|wiki=Robin Hack
+26|Lukas Ullrich|DF|Germany|wiki=Lukas Ullrich
+27|Rocco Reitz|MF|Germany|wiki=Rocco Reitz
+29|Joe Scally|DF|United States|wiki=Joe Scally
+30|Nico Elvedi|DF|Switzerland|wiki=Nico Elvedi
+31|Tomáš Čvančara|FW|Czech Republic|wiki=Tomáš Čvančara
+33|Moritz Nicolas|GK|Germany|wiki=Moritz Nicolas
+34|Charles Herrmann|FW|Germany
+38|Yvandro Borges Sanches|MF|Luxembourg|wiki=Yvandro Borges Sanches
+39|Niklas Swider|MF|Germany
+42|Tiago Pereira Cardoso|GK|Luxembourg|wiki=Tiago Pereira Cardoso
+[left]
+17|Kouadio Koné|DF|France|wiki=Manu Koné
+28|Grant-Leon Ranos|FW|Armenia|wiki=Grant-Leon Ranos
+41|Jan Olschowsky|GK|Germany|wiki=Jan Olschowsky

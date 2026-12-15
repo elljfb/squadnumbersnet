@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Udinese_Calcio_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Juan Musso|GK|Argentina|wiki=Juan Musso
+2|Francisco Sierralta|DF|Chile|wiki=Francisco Sierralta
+3|Samir|DF|Brazil|wiki=Samir Santos
+4|Nicholas Opoku|DF|Ghana|wiki=Nicholas Opoku
+5|William Troost-Ekong|DF|Nigeria|wiki=William Troost-Ekong
+6|Seko Fofana|MF|Ivory Coast|wiki=Seko Fofana
+7|Stefano Okaka|FW|Italy|wiki=Stefano Okaka
+8|Mato Jajalo|MF|Bosnia and Herzegovina|wiki=Mato Jajalo
+10|Rodrigo De Paul|FW|Argentina|wiki=Rodrigo De Paul
+11|Walace|MF|Brazil|wiki=Walace (footballer, born 1995)
+12|Ken Sema|MF|Sweden|wiki=Ken Sema
+15|Kevin Lasagna|FW|Italy|wiki=Kevin Lasagna
+17|Bram Nuytinck|DF|Netherlands|wiki=Bram Nuytinck
+18|Hidde ter Avest|DF|Netherlands|wiki=Hidde ter Avest
+19|Jens Stryger Larsen|DF|Denmark|wiki=Jens Stryger Larsen
+23|Ignacio Pussetto|FW|Argentina|wiki=Ignacio Pussetto
+27|Samuele Perisan|GK|Italy|wiki=Samuele Perisan
+30|Ilija Nestorovski|FW|North Macedonia|wiki=Ilija Nestorovski
+38|Rolando Mandragora|MF|Italy|wiki=Rolando Mandragora
+50|Rodrigo Becão|DF|Brazil|wiki=Rodrigo Becão
+61|Marco Ballarini|MF|Italy|wiki=Marco Ballarini
+64|Martin Palumbo|MF|Norway|wiki=Martin Palumbo
+72|Antonín Barák|MF|Czech Republic|wiki=Antonín Barák
+77|Marvin Zeegelaar|DF|Netherlands|wiki=Marvin Zeegelaar
+87|Sebastian De Maio|DF|France|wiki=Sebastian De Maio
+88|Nícolas|GK|Brazil|wiki=Nícolas Andrade
+91|Łukasz Teodorczyk|FW|Poland|wiki=Łukasz Teodorczyk
+97|Giuseppe Pezzella|DF|Italy|wiki=Giuseppe Pezzella
+-|Sebastian Prödl|DF|Austria|wiki=Sebastian Prödl

@@ -1,0 +1,190 @@
+{
+  "season": "2014-15",
+  "competition": "serie-a",
+  "team": "torino",
+  "source": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Torino_FC_season",
+  "verified": false,
+  "captain": "rm6jk9",
+  "entries": [
+    {
+      "number": 1,
+      "player": "k6m5ng",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "fvahd9",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3xengn",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cgavtg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "9x8hhh",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "a8cmj5",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 7,
+      "player": "fgqske",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 8,
+      "player": "x4cmdj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "7e9p79",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "q83y9y",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "axz6v5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "wyw9v2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2hf8nz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "886ay2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "w6snrw",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "zagnqy",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "j6m5am",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "j79j2s",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9kf4a9",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "q98xfm",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "an272b",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 24,
+      "player": "wvftfj",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rm6jk9",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "fc477a",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7g4ngf",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "bs5qmq",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "nr8twp",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "nhdtc7",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "27tr56",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "jc2eph",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "c27cbt",
+      "status": "squad"
+    },
+    {
+      "number": 74,
+      "player": "5vj7rv",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "brwqfh",
+      "status": "squad"
+    },
+    {
+      "number": 91,
+      "player": "q2ncgd",
+      "status": "squad"
+    },
+    {
+      "number": 94,
+      "player": "c7fw7s",
+      "status": "squad"
+    }
+  ]
+}

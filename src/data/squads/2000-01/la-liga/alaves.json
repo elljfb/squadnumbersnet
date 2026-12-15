@@ -1,0 +1,154 @@
+{
+  "season": "2000-01",
+  "competition": "la-liga",
+  "team": "alaves",
+  "source": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Deportivo_Alav%C3%A9s_season",
+  "verified": false,
+  "captain": "6par26",
+  "entries": [
+    {
+      "number": 1,
+      "player": "xzdh3p",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vftt3k",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "vtdwt7",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5h5ngq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "6par26",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "t7e6y9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fz2sn5",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "n2tnk3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "63f3dx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6gb44w",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "cp3bas",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "7q4ctt",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 16,
+      "player": "nr75ek",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "s382bm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "522mfj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "hkbhrs",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "snzzny",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "3rz44w",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7433my",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "3bmjd2",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "qjv44x",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "stgphy",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "vybcfg",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "bwtfx3",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "smg32c",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "fsbqx3",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5g5gdq",
+      "status": "left",
+      "otherClub": "Hajduk Split"
+    },
+    {
+      "number": 22,
+      "player": "evc8r3",
+      "status": "left",
+      "otherClub": "Lleida"
+    }
+  ]
+}

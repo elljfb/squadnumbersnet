@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_Wimbledon_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Neil Sullivan|GK|Scotland|wiki=Neil Sullivan
+2|Kenny Cunningham|DF|Republic of Ireland|wiki=Kenny Cunningham
+3|Alan Kimble|DF|England|wiki=Alan Kimble
+4|Andy Roberts|MF|England|wiki=Andy Roberts (footballer)
+5|Dean Blackwell|DF|England|wiki=Dean Blackwell
+6|Ben Thatcher|DF|England|wiki=Ben Thatcher
+7|Carl Cort|FW|England|wiki=Carl Cort
+8|Robbie Earle|MF|Jamaica|wiki=Robbie Earle
+9|John Hartson|FW|Wales|wiki=John Hartson
+10|Jason Euell|MF|England|wiki=Jason Euell
+11|Marcus Gayle|FW|Jamaica|wiki=Marcus Gayle
+12|Neal Ardley|MF|England|wiki=Neal Ardley
+13|Paul Heald|GK|England|wiki=Paul Heald
+14|Tore Pedersen|DF|Norway|wiki=Tore Pedersen
+15|Carl Leaburn|FW|England|wiki=Carl Leaburn
+16|Michael Hughes|MF|Northern Ireland|wiki=Michael Hughes (footballer)
+18|Gareth Ainsworth|MF|England|wiki=Gareth Ainsworth
+19|Walid Badir|DF|Israel|wiki=Walid Badir
+20|Martin Andresen|MF|Norway|wiki=Martin Andresen
+21|Duncan Jupp|DF|Scotland|wiki=Duncan Jupp
+22|Chris Willmott|DF|England|wiki=Chris Willmott
+24|Damien Francis|MF|England|wiki=Damien Francis
+29|Trond Andersen|MF|Norway|wiki=Trond Andersen
+30|Hermann Hreiðarsson|DF|Iceland|wiki=Hermann Hreiðarsson
+32|Wayne Gray|FW|England|wiki=Wayne Gray (footballer)
+34|Andreas Lund|FW|Norway|wiki=Andreas Lund
+[left]
+20|Efan Ekoku|FW|Nigeria|wiki=Efan Ekoku|club=Grasshoppers
+25|Jon Goodman|FW|Republic of Ireland|wiki=Jon Goodman
+26|Ceri Hughes|MF|Wales|wiki=Ceri Hughes|club=Portsmouth
+31|Danny Hodges|DF|England|wiki=Danny Hodges (footballer)
+36|Patrick Agyemang|FW|England|wiki=Patrick Agyemang (footballer, born 1980)|club=Brentford
+-|Andy Pearce|DF|England|wiki=Andy Pearce|club=Aldershot Town

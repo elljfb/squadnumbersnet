@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Montpellier_HSC_season
+# verified: false
+# captain: Vitorino Hilton
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Laurent Pionnier|GK|France|wiki=Laurent Pionnier
+2|Ruben Aguilar|DF|France|wiki=Ruben Aguilar
+3|Daniel Congré|DF|France|wiki=Daniel Congré
+4|Vitorino Hilton|DF|Brazil|wiki=Vitorino Hilton
+5|Pedro Mendes|DF|Portugal|wiki=Pedro Mendes (footballer, born October 1990)
+6|Junior Sambia|MF|France|wiki=Junior Sambia|club=Niort
+7|Paul Lasne|MF|France|wiki=Paul Lasne
+8|Ambroise Oyongo|DF|Cameroon|wiki=Ambroise Oyongo
+9|Jonathan Ikoné|FW|France|wiki=Jonathan Ikoné|club=Paris SG
+13|Ellyes Skhiri|MF|Tunisia|wiki=Ellyes Skhiri
+14|Giovanni Sio|FW|Ivory Coast|wiki=Giovanni Sio
+15|Bryan Passi|DF|France|wiki=Bryan Passi
+16|Dimitry Bertaud|GK|France|wiki=Dimitry Bertaud
+17|Jérémie Porsan-Clemente|FW|France|wiki=Jérémie Porsan-Clemente
+18|Isaac Mbenza|FW|Belgium|wiki=Isaac Mbenza
+19|Souleymane Camara|FW|Senegal|wiki=Souleymane Camara
+20|Keagan Dolly|FW|South Africa|wiki=Keagan Dolly
+22|Killian Sanson|MF|France|wiki=Killian Sanson
+23|Nordi Mukiele|DF|France|wiki=Nordi Mukiele
+24|Jérôme Roussillon|DF|France|wiki=Jérôme Roussillon
+26|Morgan Poaty|DF|France|wiki=Morgan Poaty
+27|Facundo Píriz|MF|Uruguay|wiki=Facundo Píriz|club=Grozny
+29|Casimir Ninga|FW|Chad|wiki=Rodrigue Ninga
+31|Nicolas Cozza|DF|France|wiki=Nicolas Cozza
+40|Benjamin Lecomte|GK|France|wiki=Benjamin Lecomte
+[loaned-out]
+-|Jonathan Ligali|GK|France|wiki=Jonathan Ligali|club=Dunkerque

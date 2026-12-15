@@ -1,0 +1,164 @@
+{
+  "season": "2017-18",
+  "competition": "la-liga",
+  "team": "girona",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Girona_FC_season",
+  "verified": false,
+  "captain": "sjdacb",
+  "entries": [
+    {
+      "number": 1,
+      "player": "7zxrn2",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "tfsxmd",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wsfv2s",
+      "status": "squad",
+      "otherClub": "Rayo Vallecano",
+      "otherTeam": "rayo-vallecano"
+    },
+    {
+      "number": 4,
+      "player": "wa2rv6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "a65e34",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "sjdacb",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gxte2w",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "fq5y63",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2dnpf5",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "7yf6ae",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6vzch5",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hpqtx5",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 13,
+      "player": "njprgt",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8wrwv3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "yh4ycf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "snft8m",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "3e395b",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 18,
+      "player": "jtq3st",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 19,
+      "player": "gvjzhs",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "w9nh8w",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6y8k6v",
+      "status": "squad",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 21,
+      "player": "a9n8nr",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "h9r95g",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 24,
+      "player": "h7geg2",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "2xawst",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 29,
+      "player": "nwnzep",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "tq2kax",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "kc94yw",
+      "status": "squad"
+    }
+  ]
+}

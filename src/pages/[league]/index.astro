@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LeagueHeader from '../../components/LeagueHeader.astro';
+import TeamGrid from '../../components/TeamGrid.astro';
+import { allCompetitions, seasonsOfLeague, squadsFor, url, type Competition } from '../../lib/data';
+
+export async function getStaticPaths() {
+  const comps = await allCompetitions();
+  return comps.map((competition) => ({ params: { league: competition.id }, props: { competition } }));
+}
+
+const { competition: c } = Astro.props as { competition: Competition };
+const seasons = await seasonsOfLeague(c.id);
+const latest = seasons.find((ls) => ls.season.current) ?? seasons[0];
+const squads = latest ? await squadsFor({ competition: c.id, season: latest.season.id }) : [];
+const playerCount = squads.reduce((n, s) => n + s.squad.length, 0);
+---
+<BaseLayout
+  title={`${c.name} squad numbers`}
+  description={latest
+    ? `${c.name} squad numbers for ${latest.season.label}: all ${latest.teams.length} clubs and ${playerCount} first-team shirt numbers.`
+    : `${c.name} squad numbers.`}
+>
+  <div class="wrap">
+    <LeagueHeader
+      competition={c}
+      active="overview"
+      title={`${c.name} squad numbers`}
+      lede={latest && `${c.country}'s ${c.tier === 1 ? 'top' : `tier ${c.tier}`} division. ${latest.teams.length} clubs and ${playerCount} first-team squad numbers in ${latest.season.label}.`}
+    />
+
+    {latest && (
+      <section>
+        <h2>{latest.season.label} clubs</h2>
+        <TeamGrid teams={latest.teams} promoted={latest.promoted.map((t) => t.id)} />
+        <p style="margin-top:1rem"><a class="btn" href={url.leagueSeason(c, latest.season)}>All {latest.season.label} squads →</a></p>
+      </section>
+    )}
+
+    <h2>Seasons</h2>
+    <ul>
+      {seasons.map((ls) => (
+        <li><a href={url.leagueSeason(c, ls.season)}>{c.name} {ls.season.label}</a> · {ls.teams.length} clubs</li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>

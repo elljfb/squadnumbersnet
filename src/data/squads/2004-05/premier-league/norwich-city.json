@@ -1,0 +1,175 @@
+{
+  "season": "2004-05",
+  "competition": "premier-league",
+  "team": "norwich-city",
+  "source": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Norwich_City_F.C._season",
+  "verified": false,
+  "captain": "atzmen",
+  "entries": [
+    {
+      "number": 1,
+      "player": "wh9f72",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ryv2n7",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "q7kayb",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "atzmen",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "8q75sa",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "cvyktc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "2ffbj6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "4sr7xh",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "p4najj",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 11,
+      "player": "a57b8j",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "heqr66",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "whtn94",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "6r8kbw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "9m5wz3",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kysa8s",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "jbzzgb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "esqm8z",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "p265gk",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "aj7d99",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "8eztmf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "gfxvhw",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "tbq5dv",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9kcg4v",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "mqgx33",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "nrzt5a",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "mbf9ax",
+      "status": "loaned-out",
+      "otherClub": "Sheffield Wednesday",
+      "otherTeam": "sheffield-wednesday"
+    },
+    {
+      "number": 28,
+      "player": "8spyb2",
+      "status": "loaned-out",
+      "otherClub": "Northampton Town"
+    },
+    {
+      "number": 2,
+      "player": "ybfeh2",
+      "status": "left",
+      "otherClub": "Stockport County"
+    },
+    {
+      "number": 4,
+      "player": "cnkhw5",
+      "status": "left",
+      "otherClub": "West Ham United",
+      "otherTeam": "west-ham-united"
+    },
+    {
+      "number": 25,
+      "player": "fx6b9v",
+      "status": "left",
+      "otherClub": "Wycombe Wanderers"
+    },
+    {
+      "number": null,
+      "player": "aepqc7",
+      "status": "left",
+      "otherClub": "Cambridge United"
+    }
+  ]
+}

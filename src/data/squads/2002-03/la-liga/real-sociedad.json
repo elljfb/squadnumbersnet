@@ -1,0 +1,147 @@
+{
+  "season": "2002-03",
+  "competition": "la-liga",
+  "team": "real-sociedad",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Real_Sociedad_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "95qz76",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "m32t5s",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "te6s7d",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "w39mmn",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "j2tbzx",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "7m9zqx",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "7575ds",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bp4e9d",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "pajc8b",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "tphdkc",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "3v2gah",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "rvjvmc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "4yvvy9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "zdyjy3",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "xqkj4j",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dx6hzn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kw6y84",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "9n2wph",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "b68hzf",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "efgvgk",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "zz74gt",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "kk3ryp",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ex4bzs",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "zfaypr",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "hzwzd2",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "857fpt",
+      "status": "left",
+      "otherClub": "Real Unión"
+    },
+    {
+      "number": 27,
+      "player": "kh4aa2",
+      "status": "left",
+      "otherClub": "Eibar",
+      "otherTeam": "eibar"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_FC_Schalke_04_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jens Lehmann|GK|Germany|wiki=Jens Lehmann
+2|Thomas Linke|DF|Germany|wiki=Thomas Linke
+3|Radoslav Látal|MF|Czech Republic|wiki=Radoslav Látal
+4|Yves Eigenrauch|DF|Germany|wiki=Yves Eigenrauch
+5|Thomas Dooley|DF|United States|wiki=Thomas Dooley
+6|Andreas Müller|MF|Germany|wiki=Andreas Müller (footballer, born 1962)
+7|Uwe Weidemann|MF|Germany|wiki=Uwe Weidemann
+8|Ingo Anderbrügge|MF|Germany|wiki=Ingo Anderbrügge
+9|Youri Mulder|FW|Netherlands|wiki=Youri Mulder
+10|Olaf Thon|MF|Germany|wiki=Olaf Thon
+11|Martin Max|FW|Germany|wiki=Martin Max
+12|Marco van Hoogdalem|DF|Netherlands|wiki=Marco van Hoogdalem
+12|Uwe Scherr|MF|Germany|wiki=Uwe Scherr
+14|David Wagner|FW|United States|wiki=David Wagner (soccer)
+15|Michael Prus|DF|Germany|wiki=Michael Prus
+16|Oliver Held|MF|Germany|wiki=Oliver Held
+17|Frank Schön|DF|Germany
+18|Thomas Kläsener|DF|Germany|wiki=Thomas Kläsener
+19|Mike Büskens|MF|Germany|wiki=Mike Büskens
+20|Jiří Němec|MF|Czech Republic|wiki=Jiří Němec
+21|Marco Kurz|DF|Germany|wiki=Marco Kurz
+22|Mathias Schober|GK|Germany|wiki=Mathias Schober
+23|Arnold Dybek|MF|Germany
+24|Marc Wilmots|MF|Belgium|wiki=Marc Wilmots
+26|Johan de Kock|DF|Netherlands|wiki=Johan de Kock
+31|Miguel Pereira|FW|Angola|wiki=Miguel Pereira (Angolan footballer)
+36|Ralf Regenbogen|FW|Germany
+37|Mike Möllensiep|FW|Germany|wiki=Mike Möllensiep
+[left]
+13|Waldemar Ksienzyk|MF|Germany|wiki=Waldemar Ksienzyk|club=Waldhof Mannheim

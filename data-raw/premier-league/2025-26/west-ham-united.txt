@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mads Hermansen|GK|Denmark|wiki=Mads Hermansen
+2|Kyle Walker-Peters|DF|England|wiki=Kyle Walker-Peters
+3|Maximilian Kilman|DF|England|wiki=Maximilian Kilman
+4|Axel Disasi|DF|France|wiki=Axel Disasi
+5|Igor Julio|DF|Brazil|wiki=Igor Julio
+5|Nayef Aguerd|DF|Morocco|wiki=Nayef Aguerd
+7|Crysencio Summerville|FW|Netherlands|wiki=Crysencio Summerville
+8|James Ward-Prowse|MF|England|wiki=James Ward-Prowse
+9|Callum Wilson|FW|England|wiki=Callum Wilson
+10|Lucas Paquetá|MF|Brazil|wiki=Lucas Paquetá
+11|Niclas Füllkrug|FW|Germany|wiki=Niclas Füllkrug
+11|Taty Castellanos|FW|Argentina|wiki=Taty Castellanos
+12|El Hadji Malick Diouf|DF|Senegal|wiki=El Hadji Malick Diouf
+15|Konstantinos Mavropanos|DF|Greece|wiki=Konstantinos Mavropanos
+17|Adama Traoré|FW|Spain|wiki=Adama Traoré (footballer, born 1996)
+17|Luis Guilherme|FW|Brazil|wiki=Luis Guilherme
+18|Mateus Fernandes|MF|Portugal|wiki=Mateus Fernandes (footballer)
+19|Pablo|FW|Brazil|wiki=Pablo (footballer, born 2004)
+20|Jarrod Bowen|FW|England|wiki=Jarrod Bowen
+21|Keiber Lamadrid|MF|Venezuela|wiki=Keiber Lamadrid
+23|Alphonse Areola|GK|France|wiki=Alphonse Areola
+24|Guido Rodríguez|MF|Argentina|wiki=Guido Rodríguez
+25|Jean-Clair Todibo|DF|France|wiki=Jean-Clair Todibo
+27|Soungoutou Magassa|MF|France|wiki=Soungoutou Magassa
+28|Tomáš Souček|MF|Czech Republic|wiki=Tomáš Souček
+29|Aaron Wan-Bissaka|DF|DR Congo|wiki=Aaron Wan-Bissaka
+30|Oliver Scarles|DF|England|wiki=Oliver Scarles
+32|Freddie Potts|MF|England|wiki=Freddie Potts
+39|Andy Irving|MF|Scotland|wiki=Andy Irving
+40|George Earthy|MF|England|wiki=George Earthy
+49|Finlay Herrick|GK|England|wiki=Finlay Herrick
+50|Callum Marshall|FW|Northern Ireland|wiki=Callum Marshall
+55|Mohamadou Kanté|MF|France|wiki=Mohamadou Kanté
+61|Lewis Orford|MF|England|wiki=Lewis Orford (footballer)
+63|Ezra Mayers|DF|England|wiki=Ezra Mayers

@@ -1,0 +1,33 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2013-2014_du_FC_Nantes
+# verified: false
+# captain: Filip Djordjevic
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Rémy Riou|GK|France|wiki=Rémy Riou
+3|Papy Djilobodji|DF|Senegal|wiki=Papy Djilobodji
+4|Oswaldo Vizcarrondo|DF|Venezuela|wiki=Oswaldo Vizcarrondo
+5|Olivier Veigneau|DF|France|wiki=Olivier Veigneau
+6|Rémi Gomis|MF|Senegal|wiki=Rémi Gomis
+7|Fabrice Pancrate|MF|France|wiki=Fabrice Pancrate
+8|Vincent Bessat|MF|France|wiki=Vincent Bessat
+9|Filip Djordjevic|FW|Serbia|wiki=Filip Đorđević
+10|Fernando Aristeguieta|FW|Venezuela|wiki=Fernando Aristeguieta
+11|Ismaël Bangoura|FW|Guinea|wiki=Ismaël Bangoura
+12|Birama Touré|MF|Mali|wiki=Birama Touré
+13|Serge Gakpé|FW|Togo|wiki=Serge Gakpé
+14|Georges-Kévin N'Koudou|MF|France|wiki=Georges-Kévin Nkoudou
+15|Bănel Nicoliță|MF|Romania|wiki=Bănel Nicoliță
+16|Erwin Zelazny|GK|France|wiki=Erwin Zelazny
+17|Saad Trabelsi|MF|Tunisia
+18|Lucas Deaux|MF|France|wiki=Lucas Deaux
+19|Alejandro Bedoya|MF|United States|wiki=Alejandro Bedoya
+20|Adrien Trebel|MF|France|wiki=Adrien Trebel
+21|Johan Audel|FW|France|wiki=Johan Audel
+22|Issa Cissokho|DF|Senegal|wiki=Issa Cissokho (footballer)
+23|Itay Shechter|FW|Israel|wiki=Itay Shechter
+24|Chaker Alhadhur|DF|Comoros|wiki=Chaker Alhadhur
+25|Jordan Veretout|MF|France|wiki=Jordan Veretout
+26|Koffi Djidji|DF|Ivory Coast|wiki=Koffi Djidji
+27|Adama Niane|FW|Mali|wiki=Adama Niane (footballer)
+30|Maxime Dupé|GK|France|wiki=Maxime Dupé

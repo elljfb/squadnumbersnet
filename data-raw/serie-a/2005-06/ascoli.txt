@@ -1,0 +1,44 @@
+# source: https://it.wikipedia.org/wiki/Ascoli_Calcio_1898_2005-2006
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Alessandro Boccolini|GK|Italy
+3|Cristiano Del Grosso|DF|Italy|wiki=Cristiano Del Grosso
+4|Alessandro Moro|MF|Italy|wiki=Alessandro Moro
+5|Domenico Giampà|MF|Italy|wiki=Domenico Giampà
+6|Mirko Cudini|DF|Italy|wiki=Mirko Cudini
+7|Ivano Della Morte|MF|Italy|wiki=Ivano Della Morte
+8|Michele Fini|MF|Italy|wiki=Michele Fini
+9|Marco Ferrante|FW|Italy|wiki=Marco Ferrante
+10|Nicolás Córdova|MF|Chile|wiki=Nicolás Córdova
+11|Alfredo Cariello|MF|Italy|wiki=Alfredo Cariello
+13|Francesco Carbone|DF|Italy|wiki=Francesco Carbone
+14|Roberto Guana|MF|Italy|wiki=Roberto Guana
+15|Daniele Adani|DF|Italy|wiki=Daniele Adani
+16|Gianluca Comotto|DF|Italy|wiki=Gianluca Comotto
+17|Pasquale Foggia|MF|Italy|wiki=Pasquale Foggia
+18|Andrea Parola|MF|Italy|wiki=Andrea Parola
+19|Igor Budan|FW|Croatia|wiki=Igor Budan
+20|Giampietro Perrulli|MF|Italy|wiki=Giampietro Perrulli
+20|Paul Ramirez|MF|Venezuela
+24|Massimo Paci|DF|Italy|wiki=Massimo Paci
+25|Luigi Giorgi|MF|Italy|wiki=Luigi Giorgi (footballer)
+28|Ferdinando Coppola|GK|Italy|wiki=Ferdinando Coppola
+32|Corrado Colombo|FW|Italy|wiki=Corrado Colombo
+51|Carlo Zotti|GK|Italy|wiki=Carlo Zotti
+53|Maurizio Lauro|DF|Italy|wiki=Maurizio Lauro
+55|Domenico Cristiano|MF|Italy|wiki=Domenico Cristiano
+61|Thiago Schumacher|FW|Brazil|wiki=Schumacher (footballer)
+79|Saša Bjelanović|FW|Croatia|wiki=Saša Bjelanović
+80|Maurizio Domizzi|DF|Italy|wiki=Maurizio Domizzi
+87|Patrick Guglielmelli|MF|Italy
+98|Riccardo Bonetto|DF|Italy|wiki=Riccardo Bonetto
+99|Fabio Quagliarella|FW|Italy|wiki=Fabio Quagliarella
+-|Elinton Andrade|GK|Brazil|wiki=Elinton Andrade
+[left]
+2|Mattia Biso|MF|Italy|wiki=Mattia Biso
+21|Nicola Zanini|FW|Italy|wiki=Nicola Zanini
+23|Riccardo Corallo|DF|Italy|wiki=Riccardo Corallo
+30|Valerio Virga|MF|Italy|wiki=Valerio Virga
+77|Vittorio Tosto|DF|Italy|wiki=Vittorio Tosto

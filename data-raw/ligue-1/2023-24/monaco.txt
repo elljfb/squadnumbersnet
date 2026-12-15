@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_AS_Monaco_FC_season
+# verified: false
+# captain: Wissam Ben Yedder
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Radosław Majecki|GK|Poland|wiki=Radosław Majecki
+2|Vanderson|DF|Brazil|wiki=Vanderson (footballer, born 2001)
+3|Guillermo Maripán|DF|Chile|wiki=Guillermo Maripán
+4|Mohamed Camara|MF|Mali|wiki=Mohamed Camara (footballer, born January 2000)
+5|Thilo Kehrer|DF|Germany|wiki=Thilo Kehrer
+6|Denis Zakaria|MF|Switzerland|wiki=Denis Zakaria
+7|Eliesse Ben Seghir|MF|Morocco|wiki=Eliesse Ben Seghir
+8|Eliot Matazo|MF|Belgium|wiki=Eliot Matazo
+9|Myron Boadu|FW|Netherlands|wiki=Myron Boadu
+10|Wissam Ben Yedder|FW|France|wiki=Wissam Ben Yedder
+12|Caio Henrique|DF|Brazil|wiki=Caio Henrique
+14|Ismail Jakobs|DF|Senegal|wiki=Ismail Jakobs
+16|Philipp Köhn|GK|Switzerland|wiki=Philipp Köhn
+17|Aleksandr Golovin|MF|Russia|wiki=Aleksandr Golovin (footballer)
+18|Takumi Minamino|MF|Japan|wiki=Takumi Minamino
+19|Youssouf Fofana|MF|France|wiki=Youssouf Fofana (French footballer)
+20|Kassoum Ouattara|DF|France|wiki=Kassoum Ouattara
+21|Maghnes Akliouche|MF|France|wiki=Maghnes Akliouche
+22|Mohammed Salisu|DF|Ghana|wiki=Mohammed Salisu
+23|Yllan Okou|DF|France|wiki=Yllan Okou
+26|Ruben Aguilar|DF|France|wiki=Ruben Aguilar
+27|Krépin Diatta|FW|Senegal|wiki=Krépin Diatta
+29|Folarin Balogun|FW|United States|wiki=Folarin Balogun
+34|Chrislain Matsima|DF|France|wiki=Chrislain Matsima
+36|Breel Embolo|FW|Switzerland|wiki=Breel Embolo
+37|Edan Diop|MF|France|wiki=Edan Diop
+41|Antonin Cartillier|DF|France|wiki=Antonin Cartillier
+42|Mamadou Coulibaly|MF|France|wiki=Mamadou Coulibaly (footballer, born 2004)
+45|Saïmon Bouabré|MF|France|wiki=Saïmon Bouabré
+47|Lucas Michel|MF|France|wiki=Lucas Michel
+50|Yann Lienard|GK|France|wiki=Yann Lienard
+77|Gelson Martins|MF|Portugal|wiki=Gelson Martins
+88|Soungoutou Magassa|MF|France|wiki=Soungoutou Magassa
+99|Wilfried Singo|DF|Ivory Coast|wiki=Wilfried Singo

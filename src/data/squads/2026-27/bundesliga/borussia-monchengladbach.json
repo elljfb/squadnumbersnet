@@ -1,0 +1,204 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "borussia-monchengladbach",
+  "source": "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach",
+  "verified": false,
+  "captain": "gm7kfe",
+  "entries": [
+    {
+      "number": 1,
+      "player": "je54j7",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "6knvbz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "7q6a6t",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "ysgsrk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "j258v2",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tybfgm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "g2abwb",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "k7b2me",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "epxyac",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "sddmxs",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "gm7kfe",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "xbnvd9",
+      "status": "squad",
+      "otherClub": "Slavia Prague"
+    },
+    {
+      "number": 16,
+      "player": "nxsa8x",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ykybv6",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hyvqdk",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "s7wzy2",
+      "status": "squad",
+      "otherClub": "Como",
+      "otherTeam": "como"
+    },
+    {
+      "number": 20,
+      "player": "zeax2b",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "e6yexz",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "z539a2",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pezhkm",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "w4xrh5",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "c7bfmx",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "kpafzy",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "d576ky",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "e776e3",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "php7qa",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "wtqxt2",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "d75ca6",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "bd6jjk",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "bbh8g9",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "k3e84k",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "5t2hag",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "5y3ted",
+      "status": "loaned-out",
+      "otherClub": "Eintracht Braunschweig",
+      "otherTeam": "eintracht-braunschweig"
+    },
+    {
+      "number": null,
+      "player": "m5geze",
+      "status": "loaned-out",
+      "otherClub": "Viktoria Köln"
+    },
+    {
+      "number": null,
+      "player": "3jdm4t",
+      "status": "loaned-out",
+      "otherClub": "Zulte Waregem"
+    },
+    {
+      "number": null,
+      "player": "32rbcq",
+      "status": "loaned-out",
+      "otherClub": "RAAL La Louvière"
+    },
+    {
+      "number": null,
+      "player": "paw8ep",
+      "status": "loaned-out",
+      "otherClub": "Hradec Králové"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "season": "2004-05",
+  "competition": "premier-league",
+  "team": "manchester-city",
+  "source": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Manchester_City_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "nfhvsz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gsw785",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "g2avk5",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4sqm58",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "7eh4d3",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "h5yztb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "e9xn9f",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "svhnva",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "n77kmt",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qaswfh",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 16,
+      "player": "dv6jh2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "d7sq9k",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "pge6pm",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6kvn5b",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "p3cmjy",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "bq6x5b",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wzb5gm",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "zdb6we",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "6s4f66",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "njcd8a",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "nmtqe4",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6afv99",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "47dypa",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "rm357x",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "c757x6",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "2vw56y",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "j35hky",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "wdxgp6",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "kxjams",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "8y8eh4",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "gkpgvf",
+      "status": "left",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    },
+    {
+      "number": 21,
+      "player": "dfe22c",
+      "status": "left",
+      "otherClub": "Rangers"
+    },
+    {
+      "number": 39,
+      "player": "2234ga",
+      "status": "left",
+      "otherClub": "Fenerbahçe"
+    },
+    {
+      "number": 43,
+      "player": "655jw3",
+      "status": "left",
+      "otherClub": "Leicester City",
+      "otherTeam": "leicester-city"
+    }
+  ]
+}

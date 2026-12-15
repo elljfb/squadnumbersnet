@@ -1,0 +1,181 @@
+{
+  "season": "2021-22",
+  "competition": "bundesliga",
+  "team": "bochum",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_VfL_Bochum_season",
+  "verified": false,
+  "captain": "bdwfsx",
+  "entries": [
+    {
+      "number": 1,
+      "player": "75nq7z",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gxfhff",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "r4gk9n",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "b5ndax",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "syx432",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "w8sw2m",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "v3vtqb",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bdwfsx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "e6ekbx",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "pptr4g",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "9xjqjp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wwre4x",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "2shj8k",
+      "status": "squad",
+      "otherClub": "1899 Hoffenheim"
+    },
+    {
+      "number": 17,
+      "player": "87tvs6",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "qx7se4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ns2fmf",
+      "status": "squad",
+      "otherClub": "VfL Wolfsburg",
+      "otherTeam": "wolfsburg"
+    },
+    {
+      "number": 21,
+      "player": "qxeb24",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "yaz5a8",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "batbfg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "6jsteb",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "k93vcs",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "tmpevv",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "7tnktx",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "4zs4gy",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "wkd5vw",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "3bk9dw",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "kvejgm",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "v2bn4m",
+      "status": "squad",
+      "otherClub": "Hertha BSC",
+      "otherTeam": "hertha-bsc"
+    },
+    {
+      "number": 40,
+      "player": "h5x5fs",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "mr7ekx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "prk87h",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4yapt2",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "kr2f7e",
+      "status": "loaned-out",
+      "otherClub": "Türkgücü München"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "season": "2016-17",
+  "competition": "premier-league",
+  "team": "west-bromwich-albion",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_West_Bromwich_Albion_F.C._season",
+  "verified": false,
+  "captain": "zn3ady",
+  "entries": [
+    {
+      "number": 1,
+      "player": "j5rj59",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "5ht827",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wsqthp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "e3kc5f",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "q7r8gn",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jyk6df",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5y2sx3",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "243ggm",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "m96xq4",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wbqhbd",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "e9e48d",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6m6skz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "2g8w4w",
+      "status": "squad",
+      "otherClub": "Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": 13,
+      "player": "rq2yh3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2p49yw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bv2p5w",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "xtdcar",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5pghyx",
+      "status": "squad",
+      "otherClub": "Everton",
+      "otherTeam": "everton"
+    },
+    {
+      "number": 22,
+      "player": "6jaemd",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ajn3fd",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "zn3ady",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3jafhw",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "rfc4rz",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "59am3d",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "pjp24k",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "eannaa",
+      "status": "left",
+      "otherClub": "Brighton & Hove Albion",
+      "otherTeam": "brighton"
+    },
+    {
+      "number": 16,
+      "player": "gxfhff",
+      "status": "left",
+      "otherClub": "Celtic"
+    },
+    {
+      "number": 19,
+      "player": "dfp3cp",
+      "status": "left",
+      "otherClub": "Sheffield Wednesday",
+      "otherTeam": "sheffield-wednesday"
+    },
+    {
+      "number": 41,
+      "player": "pgjhtb",
+      "status": "left",
+      "otherClub": "Carlisle United"
+    },
+    {
+      "number": 44,
+      "player": "by2jpe",
+      "status": "left",
+      "otherClub": "Shrewsbury Town"
+    }
+  ]
+}

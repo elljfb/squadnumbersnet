@@ -1,0 +1,168 @@
+{
+  "season": "2016-17",
+  "competition": "serie-a",
+  "team": "empoli",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Empoli_FC_season",
+  "verified": false,
+  "captain": "wmt3ef",
+  "entries": [
+    {
+      "number": 1,
+      "player": "nv6evs",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "rw6vs2",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hp4yza",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "7vpe9t",
+      "status": "squad",
+      "otherClub": "Inter"
+    },
+    {
+      "number": 5,
+      "player": "sj236c",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 6,
+      "player": "sadghm",
+      "status": "squad",
+      "otherClub": "Leeds",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": 7,
+      "player": "wmt3ef",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "xgz9x5",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "vdgk6e",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fgqske",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "p4eyjb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "vhqwnn",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "wc7jp5",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "qbzb28",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jcvdqk",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "th4twv",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "xdf3f4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "a4bhjf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "zpkcs7",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "pqjc8b",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "x9m4cs",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "akcgc2",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "q4vtwt",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "sk86wg",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "m7apbb",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 31,
+      "player": "hf5wj8",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "mmmxmp",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "sea4w4",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "sfy5rb",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 89,
+      "player": "9srqhc",
+      "status": "squad"
+    }
+  ]
+}

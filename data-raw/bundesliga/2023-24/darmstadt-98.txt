@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_SV_Darmstadt_98_season
+# verified: false
+# captain: Marcel Schuhen
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marcel Schuhen|GK|Germany|wiki=Marcel Schuhen
+3|Thomas Isherwood|DF|Sweden|wiki=Thomas Isherwood
+4|Christoph Zimmermann|DF|Germany|wiki=Christoph Zimmermann
+5|Matej Maglica|DF|Croatia|wiki=Matej Maglica
+6|Marvin Mehlem|MF|Germany|wiki=Marvin Mehlem
+7|Braydon Manu|MF|Germany|wiki=Braydon Manu
+8|Fabian Schnellhardt|MF|Germany|wiki=Fabian Schnellhardt
+9|Fraser Hornby|FW|Scotland|wiki=Fraser Hornby
+11|Tobias Kempe|MF|Germany|wiki=Tobias Kempe
+13|Morten Behrens|GK|Germany|wiki=Morten Behrens
+14|Christoph Klarer|DF|Austria|wiki=Christoph Klarer
+15|Fabian Nürnberger|MF|Germany|wiki=Fabian Nürnberger
+16|Andreas Müller|MF|Germany|wiki=Andreas Müller (footballer, born 2000)
+17|Julian Justvan|MF|Germany|wiki=Julian Justvan|club=Hoffenheim
+18|Mathias Honsak|MF|Austria|wiki=Mathias Honsak
+19|Emir Karić|DF|Austria|wiki=Emir Karić
+20|Jannik Müller|DF|Germany|wiki=Jannik Müller
+22|Aaron Seydel|FW|Germany|wiki=Aaron Seydel
+23|Klaus Gjasula|MF|Albania|wiki=Klaus Gjasula
+24|Luca Pfeiffer|FW|Germany|wiki=Luca Pfeiffer|club=Stuttgart
+25|Gerrit Holtmann|FW|Philippines|wiki=Gerrit Holtmann|club=Bochum
+26|Matthias Bader|DF|Germany|wiki=Matthias Bader
+27|Tim Skarke|FW|Germany|wiki=Tim Skarke|club=Union Berlin
+28|Bartol Franjić|MF|Croatia|wiki=Bartol Franjić|club=Wolfsburg
+29|Oscar Vilhelmsson|FW|Sweden|wiki=Oscar Vilhelmsson
+30|Alexander Brunst|GK|Germany|wiki=Alexander Brunst
+32|Fabian Holland|DF|Germany|wiki=Fabian Holland (footballer)
+38|Clemens Riedel|DF|Germany|wiki=Clemens Riedel
+40|Sebastian Polter|FW|Germany|wiki=Sebastian Polter|club=Schalke 04
+42|Fabio Torsiello|FW|Germany|wiki=Fabio Torsiello
+45|Max Wendt|GK|Germany
+[loaned-out]
+10|Filip Stojilković|FW|Switzerland|wiki=Filip Stojilković|club=1. FC Kaiserslautern
+-|Henry Crosthwaite|FW|Germany|wiki=Henry Crosthwaite|club=Hallescher FC
+-|John Peter Sesay|MF|Sierra Leone|wiki=John Peter Sesay|club=Union Titus Pétange

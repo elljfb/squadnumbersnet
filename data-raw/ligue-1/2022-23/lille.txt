@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Lille_OSC_season
+# verified: false
+# captain: José Fonte
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Léo Jardim|GK|Brazil|wiki=Léo Jardim
+3|Tiago Djaló|DF|Portugal|wiki=Tiago Djaló
+4|Alexsandro|DF|Brazil|wiki=Alexsandro (footballer, born 1999)
+4|Alexsandro Ribeiro|DF|Brazil|wiki=Alexsandro Ribeiro
+5|Gabriel Gudmundsson|DF|Sweden|wiki=Gabriel Gudmundsson
+6|José Fonte|DF|Portugal|wiki=José Fonte
+7|Jonathan Bamba|FW|Ivory Coast|wiki=Jonathan Bamba
+8|Jonas Martin|MF|France|wiki=Jonas Martin
+9|Jonathan David|FW|Canada|wiki=Jonathan David
+10|Rémy Cabella|MF|France|wiki=Rémy Cabella
+11|Adam Ounas|FW|Algeria|wiki=Adam Ounas
+11|Yusuf Yazıcı|MF|Turkey|wiki=Yusuf Yazıcı
+13|Akim Zedadka|DF|Algeria|wiki=Akim Zedadka
+15|Leny Yoro|DF|France|wiki=Leny Yoro
+16|Adam Jakubech|GK|Slovakia|wiki=Adam Jakubech
+18|Bafodé Diakité|DF|France|wiki=Bafodé Diakité
+19|Mattéo Makhabe|MF|France|wiki=Mattéo Makhabe
+20|Angel Gomes|MF|England|wiki=Angel Gomes
+21|Benjamin André|MF|France|wiki=Benjamin André
+22|Timothy Weah|FW|United States|wiki=Timothy Weah
+23|Edon Zhegrova|MF|Kosovo|wiki=Edon Zhegrova
+25|Benoît Costil|GK|France|wiki=Benoît Costil
+26|Alan Virginius|FW|France|wiki=Alan Virginius
+27|Mohamed Bayo|FW|Guinea|wiki=Mohamed Bayo
+28|André Gomes|MF|Portugal|wiki=André Gomes|club=Everton
+30|Lucas Chevalier|GK|France|wiki=Lucas Chevalier
+31|Ismaily|DF|Brazil|wiki=Ismaily (footballer)
+32|Amine Messoussa|FW|France|wiki=Amine Messoussa
+35|Carlos Baleba|MF|Cameroon|wiki=Carlos Baleba
+38|Simon Ramet|MF|France|wiki=Simon Ramet
+[loaned-out]
+-|Rocco Ascone|MF|France|wiki=Rocco Ascone|club=Nordsjaelland

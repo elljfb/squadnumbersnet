@@ -1,0 +1,234 @@
+{
+  "season": "2023-24",
+  "competition": "serie-a",
+  "team": "cagliari",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Cagliari_Calcio_season",
+  "verified": false,
+  "captain": "ahhwn4",
+  "entries": [
+    {
+      "number": 1,
+      "player": "b47t4e",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qfdnyh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ahhwn4",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "d3cj9r",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "dskmcz",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "yz7bf2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "kp9dmx",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "tsv3qt",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "7j8xx4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "zvrnh7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6egnmq",
+      "status": "squad",
+      "otherClub": "Internazionale"
+    },
+    {
+      "number": 21,
+      "player": "5zd9bd",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "yg3j2b",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3hgsv3",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "cnweec",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "nebr7f",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "pwxqqs",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "z6s9bd",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "zew525",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "24jssk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "m796cm",
+      "status": "squad",
+      "otherClub": "Monza",
+      "otherTeam": "monza"
+    },
+    {
+      "number": 33,
+      "player": "frfcka",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "fb5qrh",
+      "status": "squad"
+    },
+    {
+      "number": 61,
+      "player": "xqztha",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 70,
+      "player": "v6xz22",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 77,
+      "player": "365bsg",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "y2wsf7",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "pjfk5r",
+      "status": "loaned-out",
+      "otherClub": "Ternana"
+    },
+    {
+      "number": null,
+      "player": "d4gf77",
+      "status": "loaned-out",
+      "otherClub": "Feralpisalò"
+    },
+    {
+      "number": null,
+      "player": "ken7sp",
+      "status": "loaned-out",
+      "otherClub": "Catanzaro"
+    },
+    {
+      "number": null,
+      "player": "mb7cr4",
+      "status": "loaned-out",
+      "otherClub": "Olbia"
+    },
+    {
+      "number": null,
+      "player": "4cnhzd",
+      "status": "loaned-out",
+      "otherClub": "Olbia"
+    },
+    {
+      "number": null,
+      "player": "kfddn9",
+      "status": "loaned-out",
+      "otherClub": "Venezia",
+      "otherTeam": "venezia"
+    },
+    {
+      "number": null,
+      "player": "bj52cc",
+      "status": "loaned-out",
+      "otherClub": "Pescara",
+      "otherTeam": "pescara"
+    },
+    {
+      "number": null,
+      "player": "435e4v",
+      "status": "loaned-out",
+      "otherClub": "Pontedera"
+    },
+    {
+      "number": null,
+      "player": "fvf946",
+      "status": "loaned-out",
+      "otherClub": "Olbia"
+    },
+    {
+      "number": null,
+      "player": "ap2gjw",
+      "status": "loaned-out",
+      "otherClub": "Olbia"
+    },
+    {
+      "number": null,
+      "player": "vz46tg",
+      "status": "loaned-out",
+      "otherClub": "WSG Tirol"
+    },
+    {
+      "number": null,
+      "player": "s26p69",
+      "status": "loaned-out",
+      "otherClub": "Empoli",
+      "otherTeam": "empoli"
+    },
+    {
+      "number": null,
+      "player": "nbmjfd",
+      "status": "loaned-out",
+      "otherClub": "Novara",
+      "otherTeam": "novara"
+    }
+  ]
+}

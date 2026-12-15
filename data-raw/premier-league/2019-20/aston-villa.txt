@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Aston_Villa_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tom Heaton|GK|England|wiki=Tom Heaton
+3|Neil Taylor|DF|Wales|wiki=Neil Taylor (footballer)
+4|Danny Drinkwater|MF|England|wiki=Danny Drinkwater
+5|James Chester|DF|Wales|wiki=James Chester
+6|Douglas Luiz|MF|Brazil|wiki=Douglas Luiz
+7|John McGinn|MF|Scotland|wiki=John McGinn
+8|Henri Lansbury|MF|England|wiki=Henri Lansbury
+9|Wesley|FW|Brazil|wiki=Wesley Moraes
+10|Jack Grealish|MF|England|wiki=Jack Grealish
+11|Marvelous Nakamba|MF|Zimbabwe|wiki=Marvelous Nakamba
+12|Jed Steer|GK|England|wiki=Jed Steer
+14|Conor Hourihane|MF|Republic of Ireland|wiki=Conor Hourihane
+15|Ezri Konsa|DF|England|wiki=Ezri Konsa
+17|Trézéguet|MF|Egypt|wiki=Trézéguet (Egyptian footballer)
+18|Matt Targett|DF|England|wiki=Matt Targett (footballer)
+19|Borja Bastón|FW|Spain|wiki=Borja Bastón
+20|Mbwana Samatta|FW|Tanzania|wiki=Mbwana Samatta
+21|Anwar El Ghazi|MF|Netherlands|wiki=Anwar El Ghazi
+22|Björn Engels|DF|Belgium|wiki=Björn Engels
+23|Jota|MF|Spain|wiki=Jota (Spanish footballer)
+24|Frédéric Guilbert|DF|France|wiki=Frédéric Guilbert
+25|Ørjan Nyland|GK|Norway|wiki=Ørjan Nyland
+26|Jonathan Kodjia|FW|Ivory Coast|wiki=Jonathan Kodjia
+27|Ahmed Elmohamady|DF|Egypt|wiki=Ahmed Elmohamady
+28|Lovre Kalinić|GK|Croatia|wiki=Lovre Kalinić
+29|Pepe Reina|GK|Spain|wiki=Pepe Reina
+30|Kortney Hause|DF|England|wiki=Kortney Hause
+31|Matija Sarkic|GK|Montenegro|wiki=Matija Sarkic
+36|Indiana Vassilev|FW|United States|wiki=Indiana Vassilev
+39|Keinan Davis|FW|England|wiki=Keinan Davis
+40|Tyrone Mings|DF|England|wiki=Tyrone Mings
+41|Jacob Ramsey|MF|England|wiki=Jacob Ramsey
+51|Cameron Archer|FW|England|wiki=Cameron Archer

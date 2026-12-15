@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Hamburger_SV_season
+# verified: false
+# captain: Gōtoku Sakai
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|René Adler|GK|Germany|wiki=René Adler
+2|Dennis Diekmeier|DF|Germany|wiki=Dennis Diekmeier
+3|Cléber|DF|Brazil|wiki=Cléber (footballer, born 1990)
+4|Emir Spahić|DF|Bosnia and Herzegovina|wiki=Emir Spahić
+5|Johan Djourou|DF|Switzerland|wiki=Johan Djourou
+6|Douglas Santos|DF|Brazil|wiki=Douglas Santos (footballer, born 1994)
+7|Bobby Wood|FW|United States|wiki=Bobby Wood (soccer)
+8|Lewis Holtby|MF|Germany|wiki=Lewis Holtby
+9|Kyriakos Papadopoulos|DF|Greece|wiki=Kyriakos Papadopoulos|club=Bayer Leverkusen
+10|Pierre-Michel Lasogga|FW|Germany|wiki=Pierre-Michel Lasogga
+11|Michael Gregoritsch|FW|Austria|wiki=Michael Gregoritsch
+12|Walace|MF|Brazil|wiki=Walace (footballer, born 1995)
+13|Mërgim Mavraj|DF|Albania|wiki=Mërgim Mavraj
+14|Aaron Hunt|MF|Germany|wiki=Aaron Hunt
+15|Luca Waldschmidt|FW|Germany|wiki=Luca Waldschmidt
+16|Vasilije Janjičić|MF|Switzerland|wiki=Vasilije Janjičić
+17|Filip Kostić|MF|Serbia|wiki=Filip Kostić
+18|Bakery Jatta|FW|Gambia|wiki=Bakery Jatta
+19|Dren Feka|MF|Germany|wiki=Dren Feka
+20|Albin Ekdal|MF|Sweden|wiki=Albin Ekdal
+21|Nabil Bahoui|MF|Sweden|wiki=Nabil Bahoui
+22|Matthias Ostrzolek|DF|Germany|wiki=Matthias Ostrzolek
+23|Alen Halilović|MF|Croatia|wiki=Alen Halilović
+24|Gōtoku Sakai|DF|Japan|wiki=Gōtoku Sakai
+25|Mats Köhlert|FW|Germany|wiki=Mats Köhlert
+27|Nicolai Müller|MF|Germany|wiki=Nicolai Müller
+28|Gideon Jung|DF|Germany|wiki=Gideon Jung
+30|Andreas Hirzel|GK|Switzerland|wiki=Andreas Hirzel
+31|Christian Mathenia|GK|Germany|wiki=Christian Mathenia
+32|Frank Ronstadt|MF|Germany|wiki=Frank Ronstadt
+34|Finn Porath|MF|Germany|wiki=Finn Porath
+36|Tom Mickel|GK|Germany|wiki=Tom Mickel
+37|Seo Young-jae|DF|South Korea|wiki=Seo Young-jae
+39|Ashton Götz|DF|Germany|wiki=Ashton Götz
+[left]
+3|Cléber Reis|DF|Brazil|wiki=Cléber Reis|club=Santos

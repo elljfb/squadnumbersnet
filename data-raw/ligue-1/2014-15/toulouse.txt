@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Toulouse_FC_season
+# verified: false
+# captain: Abel Aguilar
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Zacharie Boucher|GK|France|wiki=Zacharie Boucher
+2|Maxime Spano|DF|France|wiki=Maxime Spano
+3|Jean-Armel Kana-Biyik|DF|Cameroon|wiki=Jean-Armel Kana-Biyik
+4|Tongo Doumbia|MF|Mali|wiki=Tongo Doumbia
+5|Issiaga Sylla|DF|Guinea|wiki=Issiaga Sylla
+6|William Matheus|DF|Brazil|wiki=William Matheus
+7|Jean-Daniel Akpa Akpro|DF|Ivory Coast|wiki=Jean-Daniel Akpa Akpro
+8|Étienne Didot|MF|France|wiki=Étienne Didot
+9|Martin Braithwaite|FW|Denmark|wiki=Martin Braithwaite
+10|Wissam Ben Yedder|FW|France|wiki=Wissam Ben Yedder
+11|Aleksandar Pešić|FW|Serbia|wiki=Aleksandar Pešić
+12|Florian David|FW|France
+14|Pantxi Sirieix|MF|France|wiki=Pantxi Sirieix
+15|Uroš Spajić|DF|Serbia|wiki=Uroš Spajić
+16|Marc Vidal|GK|France|wiki=Marc Vidal (footballer, born 1991)
+17|Adrien Regattin|MF|Morocco|wiki=Adrien Regattin
+18|Óscar Trejo|MF|Argentina|wiki=Óscar Trejo
+20|Steeve Yago|DF|Burkina Faso|wiki=Steeve Yago
+21|Abel Aguilar|MF|Colombia|wiki=Abel Aguilar
+22|Dušan Veškovac|DF|Serbia|wiki=Dušan Veškovac
+23|Marcel Tisserand|DF|France|wiki=Marcel Tisserand|club=Monaco
+24|Pavle Ninkov|DF|Serbia|wiki=Pavle Ninkov
+25|Dragoș Grigore|DF|Romania|wiki=Dragoș Grigore
+26|Zaniou Sana|FW|Burkina Faso
+27|Amadou Soukouna|FW|France|wiki=Amadou Soukouna
+28|Mihai Roman|MF|Romania|wiki=Mihai Roman
+29|François Moubandje|DF|Switzerland|wiki=François Moubandje
+30|Ali Ahamada|GK|France|wiki=Ali Ahamada
+34|Alexis Blin|MF|France|wiki=Alexis Blin
+40|Lionel Mpasi|GK|France
+-|Yann Bodiger|MF|France|wiki=Yann Bodiger
+[loaned-out]
+-|Dominik Furman|MF|Poland|wiki=Dominik Furman|club=Legia Warsaw
+-|Serge Aurier|DF|Ivory Coast|wiki=Serge Aurier|club=Paris Saint-Germain

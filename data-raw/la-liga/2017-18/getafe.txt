@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Getafe_CF_season
+# verified: false
+# captain: Cata Díaz
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Emiliano Martínez|GK|Argentina|wiki=Emiliano Martínez|club=Arsenal
+2|Djené|DF|Togo|wiki=Djené Dakonam
+3|Vitorino Antunes|DF|Portugal|wiki=Vitorino Antunes|club=Dynamo Kyiv
+4|Bruno|DF|Spain|wiki=Bruno González Cabrera
+5|Markel Bergara|MF|Spain|wiki=Markel Bergara|club=Real Sociedad
+6|Cata Díaz|DF|Argentina|wiki=Cata Díaz
+6|Leandro Cabrera|DF|Uruguay|wiki=Leandro Cabrera
+7|Álvaro Jiménez|MF|Spain|wiki=Álvaro José Jiménez Guerrero
+8|Mathieu Flamini|MF|France|wiki=Mathieu Flamini
+8|Mehdi Lacen|MF|Algeria|wiki=Mehdi Lacen
+9|Ángel|FW|Spain|wiki=Ángel Luis Rodríguez Díaz
+10|Gaku Shibasaki|MF|Japan|wiki=Gaku Shibasaki
+11|Chuli|FW|Spain|wiki=Chuli
+11|Loïc Rémy|FW|France|wiki=Loïc Rémy
+12|Francisco Portillo|MF|Spain|wiki=Francisco Portillo (footballer, born 1990)
+13|Vicente Guaita|GK|Spain|wiki=Vicente Guaita
+14|Sergio Mora|MF|Spain|wiki=Sergio Mora Sánchez
+15|Francisco Molinero|DF|Spain|wiki=Francisco Molinero
+16|Cala|DF|Spain|wiki=Cala (footballer, born 1989)
+17|Mathías Olivera|DF|Uruguay|wiki=Mathías Olivera
+18|Mauro Arambarri|MF|Uruguay|wiki=Mauro Arambarri|club=Boston River
+19|Jorge Molina|FW|Spain|wiki=Jorge Molina Vidal
+20|Dani Pacheco|MF|Spain|wiki=Daniel Pacheco
+21|Fayçal Fajr|MF|Morocco|wiki=Fayçal Fajr
+22|Damián Suárez|DF|Uruguay|wiki=Damián Suárez
+23|Amath|FW|Senegal|wiki=Amath Ndiaye Diedhiou
+24|Jefferson Montero|MF|Ecuador|wiki=Jefferson Montero|club=Swansea City
+25|Filip Manojlović|GK|Serbia|wiki=Filip Manojlović
+26|Carlos Calderón|MF|Spain|wiki=Carlos Calderón López
+28|Barri|MF|Spain|wiki=Diego Barri
+30|Hugo Duro|FW|Spain|wiki=Hugo Duro Perales
+31|Merveil Ndockyt|MF|Congo|wiki=Merveil Ndockyt
+36|Alberto Redondo|DF|Spain|wiki=Alberto Redondo
+37|Miguel Ángel Rubio|DF|Spain|wiki=Miguel Ángel Rubio Lestán
+38|David Alba|DF|Spain|wiki=David Alba Fernández
+-|Johannes van den Bergh|MF|Germany|wiki=Johannes van den Bergh
+-|Karim Yoda|MF|France|wiki=Karim Yoda
+-|Nicolás Gorosito|DF|Argentina|wiki=Nicolás Ezequiel Gorosito
+-|Rolf Feltscher|DF|Venezuela|wiki=Rolf Feltscher

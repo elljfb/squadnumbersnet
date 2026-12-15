@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_FC_Girondins_de_Bordeaux_season
+# verified: false
+# captain: Lamine Sané
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ažbe Jug|GK|Slovenia|wiki=Ažbe Jug
+2|Mariano|DF|Brazil|wiki=Mariano Ferreira Filho
+2|Mariano|DF|Brazil|wiki=Mariano (footballer, born 1986)
+3|Diego Contento|DF|Germany|wiki=Diego Contento
+4|Tiago Ilori|DF|Portugal|wiki=Tiago Ilori|club=Liverpool
+5|Nicolas Pallois|DF|France|wiki=Nicolas Pallois
+6|Lamine Sané|DF|Senegal|wiki=Lamine Sané
+7|Abdou Traoré|MF|Mali|wiki=Abdou Traoré (footballer born 1988)
+7|Abdou Traoré|MF|Mali|wiki=Abdou Traoré (footballer, born 1988)
+8|Grégory Sertić|MF|France|wiki=Grégory Sertic
+9|Diego Rolán|FW|Uruguay|wiki=Diego Rolán
+10|Henri Saivet|MF|Senegal|wiki=Henri Saivet
+11|Clément Chantôme|MF|France|wiki=Clément Chantôme
+11|Emiliano Sala|FW|Argentina|wiki=Emiliano Sala
+12|Hadi Sacko|FW|France|wiki=Hadi Sacko
+12|Isaac Kiese Thelin|FW|Sweden|wiki=Isaac Kiese Thelin
+13|Thomas Touré|FW|France|wiki=Thomas Touré
+14|Cheick Diabaté|FW|Mali|wiki=Cheick Diabaté (footballer, born 1988)
+15|Younés Kaabouni|MF|France|wiki=Younés Kaabouni
+15|Younès Kaabouni|MF|France|wiki=Younès Kaabouni
+16|Cédric Carrasso|GK|France|wiki=Cédric Carrasso
+17|André Poko|MF|Gabon|wiki=André Biyogo Poko
+18|Jaroslav Plašil|MF|Czech Republic|wiki=Jaroslav Plašil
+19|Nicolas Maurice-Belay|MF|France|wiki=Nicolas Maurice-Belay
+20|Jussiê|MF|Brazil|wiki=Jussiê
+21|Cédric Yamberé|DF|France|wiki=Cédric Yamberé
+21|Cédric Yambéré|DF|France|wiki=Cédric Yambéré
+22|Julien Faubert|DF|Martinique|wiki=Julien Faubert
+24|Wahbi Khazri|MF|Tunisia|wiki=Wahbi Khazri
+27|Marc Planus|DF|France|wiki=Marc Planus
+28|David Djigla|FW|Benin|wiki=David Djigla
+29|Maxime Poundjé|DF|France|wiki=Maxime Poundjé
+30|Jérôme Prior|GK|France|wiki=Jérôme Prior
+33|Sessi D'Almeida|MF|France|wiki=Sessi D'Almeida
+34|Enzo Crivelli|FW|France|wiki=Enzo Crivelli
+36|Frédéric Guilbert|DF|France|wiki=Frédéric Guilbert
+-|Robin Maulun|MF|France|wiki=Robin Maulun
+-|Steve Shamal|FW|France|wiki=Steve Shamal

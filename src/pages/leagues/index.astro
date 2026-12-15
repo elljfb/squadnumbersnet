@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { allCompetitions, latestLeagueSeason, url } from '../../lib/data';
+
+const comps = await allCompetitions();
+const rows = await Promise.all(comps.map(async (c) => ({ c, latest: await latestLeagueSeason(c.id) })));
+const byCountry = new Map<string, typeof rows>();
+for (const r of rows) byCountry.set(r.c.country, [...(byCountry.get(r.c.country) ?? []), r]);
+---
+<BaseLayout title="Leagues" description="Squad numbers by league. Pick a competition to see its clubs, players and shirt numbers.">
+  <div class="wrap">
+    <header class="page-head">
+      <Breadcrumbs items={[{ label: 'Leagues' }]} />
+      <h1>Leagues</h1>
+      <p class="lede">Every competition we cover, by country.</p>
+    </header>
+    {[...byCountry.entries()].map(([country, list]) => (
+      <section>
+        <h2>{country}</h2>
+        <div class="grid cards">
+          {list.map(({ c, latest }) => (
+            <a class="card" href={url.league(c)} style="color:inherit">
+              <h3 style="margin:0 0 .25rem">{c.name}</h3>
+              <p class="muted" style="margin:0">{latest ? `${latest.season.label} · ${latest.teams.length} clubs` : 'No seasons yet'}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

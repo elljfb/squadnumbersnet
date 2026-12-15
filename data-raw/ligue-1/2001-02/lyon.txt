@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Olympique_Lyonnais_season
+# verified: false
+# captain: Sonny Anderson
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Grégory Coupet|GK|France|wiki=Grégory Coupet
+2|Éric Deflandre|DF|Belgium|wiki=Éric Deflandre
+3|Edmílson|DF|Brazil|wiki=Edmílson
+4|Florent Laville|DF|France|wiki=Florent Laville
+6|Philippe Violeau|MF|France|wiki=Philippe Violeau
+8|Pierre Laigle|MF|France|wiki=Pierre Laigle
+9|Sonny Anderson|FW|Brazil|wiki=Sonny Anderson
+10|Eric Carrière|MF|France|wiki=Eric Carrière
+12|Juninho Pernambucano|MF|Brazil|wiki=Juninho Pernambucano
+13|Jérémie Brechet|DF|France|wiki=Jérémie Brechet
+14|Sidney Govou|FW|France|wiki=Sidney Govou
+15|Christophe Delmotte|DF|Belgium|wiki=Christophe Delmotte
+17|Marc-Vivien Foé|MF|Cameroon|wiki=Marc-Vivien Foé
+18|Péguy Luyindula|FW|France|wiki=Péguy Luyindula
+19|Jean-Marc Chanelet|DF|France|wiki=Jean-Marc Chanelet
+20|Patrick Müller|DF|Switzerland|wiki=Patrick Müller (footballer)
+21|Frédéric Née|FW|France|wiki=Frédéric Née
+22|David Linarès|MF|France|wiki=David Linarès
+29|Florent Balmont|MF|France|wiki=Florent Balmont
+31|Caçapa|DF|Brazil|wiki=Cláudio Caçapa
+33|Bryan Bergougnoux|MF|France|wiki=Bryan Bergougnoux
+[left]
+5|Jacek Bąk|MF|Poland|wiki=Jacek Bąk|club=Lens
+7|Steve Marlet|FW|France|wiki=Steve Marlet|club=Fulham
+11|Tony Vairelles|FW|France|wiki=Tony Vairelles|club=Bastia
+23|Vikash Dhorasoo|MF|France|wiki=Vikash Dhorasoo|club=Bordeaux

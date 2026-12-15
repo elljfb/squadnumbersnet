@@ -1,0 +1,158 @@
+{
+  "season": "1997-98",
+  "competition": "premier-league",
+  "team": "leicester-city",
+  "source": "https://en.wikipedia.org/wiki/1997%E2%80%9398_Leicester_City_F.C._season",
+  "verified": false,
+  "captain": "ezy6f3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "hnvcna",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "ey5wzx",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ezy6f3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "dw5wyt",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "zvnyxn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "trmwc6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "r2tdja",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "y4e9mt",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "83n68n",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "y5m42y",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "7xwycz",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "y3sfqs",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "nk7h83",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ensyng",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "a4g7kb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6mmaew",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "m286s2",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "3ycyyw",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "x4zbh6",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "85qez6",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "64d3cb",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "n7p89n",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "fezgy8",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "2tqd8z",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "hf25dn",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "8gphzy",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "c95zps",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "c68xwb",
+      "status": "left",
+      "otherClub": "Bolton Wanderers",
+      "otherTeam": "bolton-wanderers"
+    },
+    {
+      "number": 12,
+      "player": "4hwnnw",
+      "status": "left",
+      "otherClub": "CD Ourense"
+    }
+  ]
+}

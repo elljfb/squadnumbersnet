@@ -1,0 +1,260 @@
+{
+  "season": "2019-20",
+  "competition": "la-liga",
+  "team": "alaves",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Deportivo_Alav%C3%A9s_season",
+  "verified": false,
+  "captain": "fb778z",
+  "entries": [
+    {
+      "number": 1,
+      "player": "fb778z",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yxmaph",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "m5mhxh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7m5579",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "avknwp",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "nncjjy",
+      "status": "squad",
+      "otherClub": "Ajax"
+    },
+    {
+      "number": 7,
+      "player": "5nb2y5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "39vk7k",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "x3zzas",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4s54gq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "th8cd3",
+      "status": "squad",
+      "otherClub": "Betis"
+    },
+    {
+      "number": 11,
+      "player": "bys9j9",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "g5x534",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "3m3bbw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "26bzsw",
+      "status": "squad",
+      "otherClub": "West Ham United",
+      "otherTeam": "west-ham-united"
+    },
+    {
+      "number": 14,
+      "player": "5x54bx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wyftdh",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "xvakp6",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 16,
+      "player": "weywrh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ncr3ag",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "5z3qew",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "25eze9",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 19,
+      "player": "wg2dh7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "fq5y63",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "263nvw",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bvk6x6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "b34b9w",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ccptrw",
+      "status": "squad",
+      "otherClub": "West Brom"
+    },
+    {
+      "number": 27,
+      "player": "g8hrbz",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "j26thb",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "gnbe6k",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "p39y45",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "58gjsw",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "drtf68",
+      "status": "squad",
+      "otherClub": "Betis"
+    },
+    {
+      "number": 36,
+      "player": "by4dgh",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "6nymhp",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "seztss",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "jsdnsr",
+      "status": "loaned-out",
+      "otherClub": "Alcorcón"
+    },
+    {
+      "number": null,
+      "player": "4bdh99",
+      "status": "loaned-out",
+      "otherClub": "Fuenlabrada"
+    },
+    {
+      "number": null,
+      "player": "gaetkj",
+      "status": "loaned-out",
+      "otherClub": "NK Istra"
+    },
+    {
+      "number": null,
+      "player": "5hhfrt",
+      "status": "loaned-out",
+      "otherClub": "St. Gallen"
+    },
+    {
+      "number": null,
+      "player": "dx6szf",
+      "status": "loaned-out",
+      "otherClub": "Eupen"
+    },
+    {
+      "number": null,
+      "player": "96xj2s",
+      "status": "loaned-out",
+      "otherClub": "Gazişehir"
+    },
+    {
+      "number": null,
+      "player": "evdwx4",
+      "status": "loaned-out",
+      "otherClub": "NK Istra"
+    },
+    {
+      "number": null,
+      "player": "gp2ktn",
+      "status": "loaned-out",
+      "otherClub": "Tenerife",
+      "otherTeam": "tenerife"
+    },
+    {
+      "number": null,
+      "player": "vz5ynb",
+      "status": "loaned-out",
+      "otherClub": "Rayo Vallecano",
+      "otherTeam": "rayo-vallecano"
+    }
+  ]
+}

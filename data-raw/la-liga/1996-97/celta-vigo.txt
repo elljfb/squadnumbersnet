@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_RC_Celta_de_Vigo_season
+# verified: false
+# captain: Patxi Salinas
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Patxi Villanueva|GK|Spain|wiki=Patxi Villanueva
+2|Alejo|DF|Spain|wiki=Alejo Indias
+3|Rafael Berges|DF|Spain|wiki=Rafael Berges
+4|Patxi Salinas|DF|Spain|wiki=Patxi Salinas
+5|José del Solar|MF|Peru|wiki=José del Solar
+6|Mazinho|MF|Brazil|wiki=Mazinho
+7|Milorad Ratković|MF|Bosnia and Herzegovina|wiki=Milorad Ratković
+8|Ángel Merino|MF|Spain|wiki=Ángel Merino
+9|Haim Revivo|MF|Israel|wiki=Haim Revivo
+10|Vladimir Gudelj|FW|Bosnia and Herzegovina|wiki=Vladimir Gudelj
+11|Geli|MF|Spain|wiki=Geli (footballer)
+12|Andoni Lakabeg|DF|Spain|wiki=Andoni Lakabeg
+13|Richard Dutruel|GK|France|wiki=Richard Dutruel
+14|Adriano Teixeira|DF|Brazil|wiki=Adriano Teixeira
+15|Eusebio|MF|Spain|wiki=Eusebio Sacristán
+16|Borja Agirretxu|DF|Spain|wiki=Borja Agirretxu
+17|Daniel Dutuel|MF|France|wiki=Daniel Dutuel
+18|Juan Sánchez|FW|Spain|wiki=Juan Sánchez (footballer, born 1972)
+19|Srđan Bajčetić|MF|FR Yugoslavia|wiki=Srđan Bajčetić
+20|Juan Manuel Prieto|FW|Spain
+21|José Manuel Tárraga|DF|Spain|wiki=José Manuel Tárraga
+22|Josema|DF|Spain
+23|Carlos Pérez|MF|Spain|wiki=Carlos Pérez (footballer, born 1971)
+23|Moisés|FW|Spain|wiki=Moisés García León
+24|Aleksandr Mostovoi|MF|Russia|wiki=Aleksandr Mostovoi
+25|José Luis Diezma|GK|Spain|wiki=José Luis Diezma
+26|David Belenguer|MF|Spain|wiki=David Belenguer
+26|José Ramón Dacosta|DF|Spain
+27|Javi González|MF|Spain|wiki=Javi González (footballer, born 1974)
+-|Pablo Couñago|FW|Spain|wiki=Pablo Couñago

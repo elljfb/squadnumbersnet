@@ -1,0 +1,72 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Genoa_CFC_season
+# verified: false
+# captain: Domenico Criscito
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Adrian Šemper|GK|Croatia|wiki=Adrian Šemper
+2|Stefano Sabelli|DF|Italy|wiki=Stefano Sabelli
+3|Zinho Vanheusden|DF|Belgium|wiki=Zinho Vanheusden|club=Internazionale
+4|Domenico Criscito|DF|Italy|wiki=Domenico Criscito
+5|Andrea Masiello|DF|Italy|wiki=Andrea Masiello
+8|Francesco Cassata|MF|Italy|wiki=Francesco Cassata
+8|Nadiem Amiri|MF|Germany|wiki=Nadiem Amiri|club=Bayer Leverkusen
+9|Felipe Caicedo|FW|Ecuador|wiki=Felipe Caicedo
+9|Roberto Piccoli|FW|Italy|wiki=Roberto Piccoli|club=Atalanta
+10|Filippo Melegoni|MF|Italy|wiki=Filippo Melegoni|club=Atalanta
+11|Albert Guðmundsson|MF|Iceland|wiki=Albert Guðmundsson (footballer, born 1997)
+11|Valon Behrami|MF|Switzerland|wiki=Valon Behrami
+13|Mattia Bani|DF|Italy|wiki=Mattia Bani
+14|Davide Biraschi|DF|Italy|wiki=Davide Biraschi
+15|Johan Vásquez|DF|Mexico|wiki=Johan Vásquez (footballer, born 1998)
+16|Riccardo Calafiori|DF|Italy|wiki=Riccardo Calafiori|club=Roma
+17|Lennart Czyborra|DF|Germany|wiki=Lennart Czyborra
+18|Paolo Ghiglione|DF|Italy|wiki=Paolo Ghiglione
+19|Goran Pandev|FW|North Macedonia|wiki=Goran Pandev
+20|Caleb Ekuban|FW|Ghana|wiki=Caleb Ekuban
+21|Ivan Radovanović|MF|Serbia|wiki=Ivan Radovanović
+22|Federico Marchetti|GK|Italy|wiki=Federico Marchetti
+23|Mattia Destro|FW|Italy|wiki=Mattia Destro
+24|Flavio Bianchi|FW|Italy|wiki=Flavio Bianchi
+27|Stefano Sturaro|MF|Italy|wiki=Stefano Sturaro
+32|Morten Frendrup|MF|Denmark|wiki=Morten Frendrup
+33|Hernani|MF|Brazil|wiki=Hernani Azevedo Júnior|club=Parma
+36|Silvan Hefti|DF|Switzerland|wiki=Silvan Hefti
+44|Aleksander Buksa|FW|Poland|wiki=Aleksander Buksa
+45|Kelvin Yeboah|FW|Italy|wiki=Kelvin Yeboah
+47|Milan Badelj|MF|Croatia|wiki=Milan Badelj
+50|Andrea Cambiaso|MF|Italy|wiki=Andrea Cambiaso
+52|Nikola Maksimović|DF|Serbia|wiki=Nikola Maksimović
+55|Leo Skiri Østigård|DF|Norway|wiki=Leo Skiri Østigård|club=Brighton & Hove Albion
+57|Salvatore Sirigu|GK|Italy|wiki=Salvatore Sirigu
+65|Nicolò Rovella|MF|Italy|wiki=Nicolò Rovella|club=Juventus
+66|Laurens Serpe|DF|Italy|wiki=Laurens Serpe
+90|Manolo Portanova|MF|Italy|wiki=Manolo Portanova
+91|Yayah Kallon|FW|Sierra Leone|wiki=Yayah Kallon
+93|Mohamed Farès|MF|Algeria|wiki=Mohamed Farès
+94|Abdoulaye Touré|MF|France|wiki=Abdoulaye Touré (footballer)
+99|Pablo Galdames|MF|Chile|wiki=Pablo Galdames Millán
+[loaned-out]
+-|Alberto Paleari|GK|Italy|wiki=Alberto Paleari|club=Benevento
+-|Alessandro Vogliacco|DF|Italy|wiki=Alessandro Vogliacco|club=Benevento
+-|Andrea Favilli|FW|Italy|wiki=Andrea Favilli (footballer)|club=Monza
+-|Antonio Candela|DF|Italy|wiki=Antonio Candela|club=Cesena
+-|Claudio Spinelli|FW|Argentina|wiki=Claudio Spinelli|club=Oleksandriya
+-|Daniel Dumbravanu|DF|Moldova|wiki=Daniel Dumbravanu|club=Siena
+-|Elia Petrelli|FW|Italy|wiki=Elia Petrelli|club=Carrarese
+-|Federico Valietti|DF|Italy|wiki=Federico Valietti|club=Pordenone
+-|Felipe Estrella|FW|Brazil|wiki=Felipe Estrella|club=Catania
+-|Filip Jagiełło|MF|Poland|wiki=Filip Jagiełło|club=Brescia
+-|Gabriel Charpentier|FW|France|wiki=Gabriel Charpentier|club=Frosinone
+-|Giacomo Calò|FW|Italy|wiki=Giacomo Calò|club=Benevento
+-|Giordano Conti|FW|Italy|wiki=Giordano Conti|club=Sanremese
+-|Giuseppe Caso|FW|Italy|wiki=Giuseppe Caso|club=Cosenza
+-|Kevin Agudelo|MF|Colombia|wiki=Kevin Agudelo|club=Spezia
+-|Lorenzo Andrenacci|GK|Italy|wiki=Lorenzo Andrenacci|club=Brescia
+-|Luis Mukaj|DF|Albania|wiki=Luis Mukaj|club=Torres
+-|Marcos Curado|DF|Argentina|wiki=Marcos Curado|club=Perugia
+-|Mattia Zennaro|MF|Italy|wiki=Mattia Zennaro|club=Pergolettese
+-|Nicolas Boiga|FW|Italy|wiki=Nicolas Boiga|club=Montevarchi
+-|Oscar Malltezi|MF|Albania|wiki=Oscar Malltezi|club=Prato
+-|Paweł Jaroszyński|DF|Poland|wiki=Paweł Jaroszyński|club=Salernitana
+-|Steeve-Mike Eyango|MF|France|wiki=Steeve-Mike Eboa Ebongue|club=Siena
+-|Vittorio Parigini|MF|Italy|wiki=Vittorio Parigini|club=Como

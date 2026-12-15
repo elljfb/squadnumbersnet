@@ -1,0 +1,198 @@
+{
+  "season": "2019-20",
+  "competition": "premier-league",
+  "team": "everton",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Everton_F.C._season",
+  "verified": false,
+  "captain": "mz7s94",
+  "entries": [
+    {
+      "number": 1,
+      "player": "v9dcts",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "pywdf7",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hppn3f",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tfyn4y",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "exnn3p",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "68xbp3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "825qqh",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "s9nxfx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "w6ay7w",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "r3vjvw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "nebr7f",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "dd9whn",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "mjhxgz",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "p9ns97",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "de9vnn",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 20,
+      "player": "vzjnrs",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "y3xwqa",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "e5jtzz",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ed5etd",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mz7s94",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3eqfav",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ancpy9",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "6aax4m",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "52vrwh",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "w7wx5n",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "nfewdc",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "axyrh3",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "devjez",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "63hmcm",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "c9qdsv",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "jap5bm",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "q7vd6g",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "sqwdph",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "r5eset",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": 25,
+      "player": "3492af",
+      "status": "loaned-out",
+      "otherClub": "Hull City",
+      "otherTeam": "hull-city"
+    },
+    {
+      "number": 30,
+      "player": "ej7m7z",
+      "status": "loaned-out",
+      "otherClub": "Wigan Athletic",
+      "otherTeam": "wigan-athletic"
+    }
+  ]
+}

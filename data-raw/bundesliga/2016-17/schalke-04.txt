@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_FC_Schalke_04_season
+# verified: false
+# captain: Benedikt Höwedes
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ralf Fährmann|GK|Germany|wiki=Ralf Fährmann
+4|Benedikt Höwedes|DF|Germany|wiki=Benedikt Höwedes
+5|Johannes Geis|MF|Germany|wiki=Johannes Geis
+6|Sead Kolašinac|DF|Bosnia and Herzegovina|wiki=Sead Kolašinac
+7|Max Meyer|MF|Germany|wiki=Max Meyer (footballer)
+8|Leon Goretzka|MF|Germany|wiki=Leon Goretzka
+9|Franco Di Santo|FW|Argentina|wiki=Franco Di Santo
+10|Nabil Bentaleb|MF|Algeria|wiki=Nabil Bentaleb|club=Tottenham
+11|Yevhen Konoplyanka|MF|Ukraine|wiki=Yevhen Konoplyanka|club=Sevilla
+13|Eric Maxim Choupo-Moting|FW|Cameroon|wiki=Eric Maxim Choupo-Moting
+14|Baba Rahman|DF|Ghana|wiki=Baba Rahman|club=Chelsea
+15|Dennis Aogo|MF|Germany|wiki=Dennis Aogo
+17|Benjamin Stambouli|MF|France|wiki=Benjamin Stambouli
+18|Daniel Caligiuri|MF|Germany|wiki=Daniel Caligiuri
+19|Guido Burgstaller|FW|Austria|wiki=Guido Burgstaller
+20|Thilo Kehrer|DF|Germany|wiki=Thilo Kehrer
+21|Alessandro Schöpf|MF|Austria|wiki=Alessandro Schöpf
+22|Atsuto Uchida|DF|Japan|wiki=Atsuto Uchida
+23|Coke|DF|Spain|wiki=Coke (footballer)
+24|Holger Badstuber|DF|Germany|wiki=Holger Badstuber|club=Bayern Munich
+25|Klaas-Jan Huntelaar|FW|Netherlands|wiki=Klaas-Jan Huntelaar
+27|Sascha Riether|DF|Germany|wiki=Sascha Riether
+28|Joshua Bitter|DF|Germany|wiki=Joshua Bitter
+29|Naldo|DF|Brazil|wiki=Naldo (footballer, born 1982)
+30|Timon Wellenreuther|GK|Germany|wiki=Timon Wellenreuther
+31|Matija Nastasić|DF|Serbia|wiki=Matija Nastasić
+32|Bernard Tekpetey|FW|Ghana|wiki=Bernard Tekpetey
+33|Donis Avdijaj|FW|Kosovo|wiki=Donis Avdijaj
+35|Alexander Nübel|GK|Germany|wiki=Alexander Nübel
+36|Breel Embolo|FW|Switzerland|wiki=Breel Embolo
+40|Phil Neumann|DF|Germany|wiki=Phil Neumann
+42|Haji Wright|FW|United States|wiki=Haji Wright

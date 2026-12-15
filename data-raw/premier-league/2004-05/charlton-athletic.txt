@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Charlton_Athletic_F.C._season
+# verified: false
+# captain: Matt Holland
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Dean Kiely|GK|Republic of Ireland|wiki=Dean Kiely
+2|Luke Young|DF|England|wiki=Luke Young (footballer, born 1979)
+5|Chris Perry|DF|England|wiki=Chris Perry (English footballer)
+6|Mark Fish|DF|South Africa|wiki=Mark Fish
+7|Radostin Kishishev|DF|Bulgaria|wiki=Radostin Kishishev
+8|Matt Holland|MF|Republic of Ireland|wiki=Matt Holland
+9|Jason Euell|FW|Jamaica|wiki=Jason Euell
+10|Kevin Lisbie|FW|Jamaica|wiki=Kevin Lisbie
+11|Francis Jeffers|FW|England|wiki=Francis Jeffers
+12|Hermann Hreiðarsson|DF|Iceland|wiki=Hermann Hreiðarsson
+13|Danny Murphy|MF|England|wiki=Danny Murphy (footballer, born 1977)
+14|Jerome Thomas|MF|England|wiki=Jerome Thomas
+15|Talal El Karkouri|DF|Morocco|wiki=Talal El Karkouri
+16|Stephan Andersen|GK|Denmark|wiki=Stephan Andersen
+17|Shaun Bartlett|FW|South Africa|wiki=Shaun Bartlett
+18|Paul Konchesky|DF|England|wiki=Paul Konchesky
+19|Dennis Rommedahl|MF|Denmark|wiki=Dennis Rommedahl
+20|Bryan Hughes|MF|England|wiki=Bryan Hughes
+21|Jonatan Johansson|FW|Finland|wiki=Jonatan Johansson (footballer)
+24|Jonathan Fortune|DF|England|wiki=Jonathan Fortune
+25|Simon Royce|GK|England|wiki=Simon Royce
+28|Osei Sankofa|DF|England|wiki=Osei Sankofa
+29|Neil McCafferty|MF|Republic of Ireland|wiki=Neil McCafferty
+30|Stacy Long|MF|England|wiki=Stacy Long
+31|Lloyd Sam|MF|England|wiki=Lloyd Sam
+32|Mark Ricketts|DF|England|wiki=Mark Ricketts (footballer)
+33|Alex Varney|FW|England
+34|Barry Fuller|DF|England|wiki=Barry Fuller
+[left]
+3|Chris Powell|DF|England|wiki=Chris Powell|club=West Ham United
+4|Graham Stuart|MF|England|wiki=Graham Stuart (footballer)|club=Norwich City
+22|Jamal Campbell-Ryce|MF|Jamaica|wiki=Jamal Campbell-Ryce|club=Rotherham United
+23|Michael Turner|DF|England|wiki=Michael Turner (footballer, born 1983)|club=Brentford
+26|Paul Rachubka|GK|England|wiki=Paul Rachubka|club=Huddersfield Town

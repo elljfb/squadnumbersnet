@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Olympique_de_Marseille_season
+# verified: false
+# captain: Bafétimbi Gomis
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Brice Samba|GK|France|wiki=Brice Samba
+2|Hiroki Sakai|DF|Japan|wiki=Hiroki Sakai
+3|Dória|DF|Brazil|wiki=Dória
+4|Karim Rekik|DF|Netherlands|wiki=Karim Rekik
+5|Abou Diaby|MF|France|wiki=Abou Diaby
+6|Rolando|DF|Portugal|wiki=Rolando (footballer)
+7|Rémy Cabella|MF|France|wiki=Rémy Cabella
+8|Morgan Sanson|MF|France|wiki=Morgan Sanson
+10|Lucas Ocampos|MF|Argentina|wiki=Lucas Ocampos
+11|Dimitri Payet|FW|France|wiki=Dimitri Payet
+12|Henri Bedimo|DF|Cameroon|wiki=Henri Bedimo
+13|Grégory Sertic|MF|France|wiki=Grégory Sertic
+14|Clinton N'Jie|FW|Cameroon|wiki=Clinton N'Jie|club=Tottenham Hotspur
+15|Tomáš Hubočan|DF|Slovakia|wiki=Tomáš Hubočan
+16|Yohann Pelé|GK|France|wiki=Yohann Pelé
+17|Bouna Sarr|DF|Senegal|wiki=Bouna Sarr
+18|Bafétimbi Gomis|FW|France|wiki=Bafétimbi Gomis|club=Captain
+19|William Vainqueur|MF|France|wiki=William Vainqueur|club=Roma
+20|Saîf-Eddine Khaoui|MF|Tunisia|wiki=Saîf-Eddine Khaoui
+21|Patrice Evra|DF|France|wiki=Patrice Evra
+22|Aaron Leya Iseka|FW|Belgium|wiki=Aaron Leya Iseka|club=Anderlecht
+23|Zinédine Machach|MF|France|wiki=Zinédine Machach|club=Toulouse
+24|Rod Fanni|DF|France|wiki=Rod Fanni
+25|Bill Tuiloma|MF|New Zealand|wiki=Bill Tuiloma
+26|Florian Thauvin|FW|France|wiki=Florian Thauvin|club=Newcastle United
+27|Maxime Lopez|MF|France|wiki=Maxime Lopez
+28|Antoine Rabillard|FW|France|wiki=Antoine Rabillard
+29|André-Frank Zambo Anguissa|MF|Cameroon|wiki=André-Frank Zambo Anguissa
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda
+32|Jérémie Porsan-Clemente|FW|France|wiki=Jérémie Porsan-Clemente
+33|Yusuf Sari|FW|Turkey|wiki=Yusuf Sari
+35|Stéphane Sparagna|DF|France|wiki=Stéphane Sparagna
+40|Florian Escales|GK|France|wiki=Florian Escales
+[loaned-out]
+-|Baptiste Aloé|DF|France|wiki=Baptiste Aloé|club=Valenciennes
+-|Gaël Andonian|DF|Armenia|wiki=Gaël Andonian|club=Veria
+-|Julien Fabri|GK|France|wiki=Julien Fabri|club=Bourg-Péronnas

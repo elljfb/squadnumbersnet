@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_RC_Lens_season
+# verified: false
+# captain: Yannick Cahuzac
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Wuilker Faríñez|GK|Venezuela|wiki=Wuilker Faríñez
+3|Deiver Machado|DF|Colombia|wiki=Deiver Machado
+4|Kevin Danso|DF|Austria|wiki=Kevin Danso
+5|Christopher Wooh|DF|Cameroon|wiki=Christopher Wooh
+6|Patrick Berg|MF|Norway|wiki=Patrick Berg
+7|Florian Sotoca|FW|France|wiki=Florian Sotoca
+8|Seko Fofana|MF|Ivory Coast|wiki=Seko Fofana
+9|Ignatius Ganago|FW|Cameroon|wiki=Ignatius Ganago
+10|Gaël Kakuta|MF|DR Congo|wiki=Gaël Kakuta
+11|Jonathan Clauss|DF|France|wiki=Jonathan Clauss
+14|Facundo Medina|DF|Argentina|wiki=Facundo Medina
+15|Arnaud Kalimuendo|FW|France|wiki=Arnaud Kalimuendo|club=Paris SG
+15|Steven Fortès|DF|Cape Verde|wiki=Steven Fortès
+16|Jean-Louis Leca|GK|France|wiki=Jean-Louis Leca
+18|Yannick Cahuzac|MF|France|wiki=Yannick Cahuzac
+19|Ismaël Boura|DF|Comoros|wiki=Ismaël Boura
+20|David Costa|MF|Portugal|wiki=David Da Costa (footballer, born 2001)
+21|Massadio Haïdara|DF|Mali|wiki=Massadio Haïdara
+22|Wesley Saïd|FW|France|wiki=Wesley Saïd
+23|Simon Banza|FW|DR Congo|wiki=Simon Banza
+24|Jonathan Gradit|DF|France|wiki=Jonathan Gradit
+25|Corentin Jean|FW|France|wiki=Corentin Jean
+27|Charles Boli|MF|Scotland|wiki=Charles Boli
+28|Cheick Doucouré|MF|Mali|wiki=Cheick Doucouré
+29|Przemysław Frankowski|MF|Poland|wiki=Przemysław Frankowski
+30|Valentino Lesieur|GK|Portugal|wiki=Valentino Lesieur
+33|Ibrahima Baldé|FW|France|wiki=Ibrahima Baldé (footballer, born 2003)
+33|Mamadou Camara|MF|Senegal
+34|Jonathan Varane|MF|France|wiki=Jonathan Varane
+35|Adrien Louveau|DF|France|wiki=Adrien Louveau
+40|Yannick Pandor|GK|Comoros|wiki=Yannick Pandor
+-|Adam Oudjani|MF|France
+-|Boubakar Camara|FW|France
+-|Gaëtan Robail|FW|France|wiki=Gaëtan Robail
+-|Jules Keita|FW|Guinea|wiki=Jules Keita
+-|Tom Ducrocq|MF|France|wiki=Tom Ducrocq
+[loaned-out]
+-|Mohamed Cissé|FW|France|wiki=Mohamed Cissé (footballer, born 2002)|club=Orléans

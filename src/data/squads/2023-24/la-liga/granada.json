@@ -1,0 +1,205 @@
+{
+  "season": "2023-24",
+  "competition": "la-liga",
+  "team": "granada",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Granada_CF_season",
+  "verified": false,
+  "captain": "va9kvs",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r34nty",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gx8frg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yp2y7g",
+      "status": "squad",
+      "otherClub": "Club Brugge"
+    },
+    {
+      "number": 4,
+      "player": "dns94e",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "yz6yrr",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 6,
+      "player": "kgcwn8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "hx943f",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c698v8",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "pwrt2w",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fykt37",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "db4s6c",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "58nc3h",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "xa9rf7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "229kn5",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "yznmd2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "va9kvs",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "x56bjw",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "yxkrqg",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5wywr8",
+      "status": "squad",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    },
+    {
+      "number": 20,
+      "player": "22v2tm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "349na2",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "z5t6m3",
+      "status": "squad",
+      "otherClub": "Red Bull Salzburg"
+    },
+    {
+      "number": 23,
+      "player": "tytsb5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "pq4nrj",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "z327p8",
+      "status": "squad",
+      "otherClub": "River Plate"
+    },
+    {
+      "number": 28,
+      "player": "3dr5dr",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "rb3tkm",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "pna2mp",
+      "status": "loaned-out",
+      "otherClub": "Vizela"
+    },
+    {
+      "number": null,
+      "player": "d5gtz7",
+      "status": "loaned-out",
+      "otherClub": "AEK Larnaca"
+    },
+    {
+      "number": null,
+      "player": "dmpz4m",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": null,
+      "player": "kmvtfz",
+      "status": "loaned-out",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": null,
+      "player": "b4etef",
+      "status": "loaned-out",
+      "otherClub": "Cardiff City",
+      "otherTeam": "cardiff-city"
+    },
+    {
+      "number": null,
+      "player": "ahjexp",
+      "status": "loaned-out",
+      "otherClub": "Vojvodina"
+    },
+    {
+      "number": null,
+      "player": "w2erdq",
+      "status": "loaned-out",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": null,
+      "player": "caevdc",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    }
+  ]
+}

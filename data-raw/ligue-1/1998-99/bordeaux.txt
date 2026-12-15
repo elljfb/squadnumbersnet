@@ -1,0 +1,30 @@
+# source: https://it.wikipedia.org/wiki/Football_Club_des_Girondins_de_Bordeaux_1998-1999
+# verified: false
+# captain: Michel Pavon
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Marc Delaroche|GK|France
+2|David Jemmali|DF|France|wiki=David Jemmali
+3|Víctor Torres Mestre|DF|Spain|wiki=Víctor Torres Mestre
+4|Niša Saveljić|DF|Yugoslavia|wiki=Niša Saveljić
+5|Romain Ferrier|DF|France
+6|Kiki Musampa|MF|Netherlands|wiki=Kiki Musampa
+7|Michel Pavon|MF|France|wiki=Michel Pavon
+8|Johan Micoud|MF|France|wiki=Johan Micoud
+9|Lilian Laslandes|FW|France|wiki=Lilian Laslandes
+10|Ali Benarbia|MF|Algeria|wiki=Ali Benarbia
+11|Sylvain Wiltord|FW|France|wiki=Sylvain Wiltord
+14|François Grenet|DF|France|wiki=François Grenet
+15|Cédric Anselin|MF|France|wiki=Cédric Anselin
+16|Ulrich Ramé|GK|France|wiki=Ulrich Ramé
+17|Bruno Da Rocha|MF|France
+18|Lassina Diabaté|MF|Ivory Coast|wiki=Lassina Diabaté
+19|Kaba Diawara|FW|Guinea|wiki=Kaba Diawara
+21|Kodjo Afanou|DF|Togo|wiki=Kodjo Afanou
+23|Pascal Philippe|DF|France
+24|Hervé Alicarte|DF|France|wiki=Hervé Alicarte
+25|Ivan Vukomanović|MF|Yugoslavia
+26|Iván Pérez Muñoz|FW|Spain|wiki=Iván Pérez (footballer, born 1976)
+27|Pascal Feindouno|FW|Guinea|wiki=Pascal Feindouno
+32|Jérémy Stinat|DF|France|wiki=Jérémy Stinat

@@ -1,0 +1,53 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Newcastle_United_F.C._season
+# verified: false
+# captain: Scott Parker
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+2|Stephen Carr|DF|Republic of Ireland|wiki=Stephen Carr
+4|Nolberto Solano|MF|Peru|wiki=Nolberto Solano
+5|Emre Belözoğlu|MF|Turkey|wiki=Emre Belözoğlu
+7|Albert Luque|FW|Spain|wiki=Albert Luque
+8|Kieron Dyer|MF|England|wiki=Kieron Dyer
+9|Obafemi Martins|FW|Nigeria|wiki=Obafemi Martins
+10|Michael Owen|FW|England|wiki=Michael Owen
+11|Damien Duff|MF|Republic of Ireland|wiki=Damien Duff
+12|Steve Harper|GK|England|wiki=Steve Harper (footballer)
+12|Steve Harper|GK|England|wiki=Steve Harper
+14|Charles N'Zogbia|MF|France|wiki=Charles N'Zogbia
+15|Giuseppe Rossi|FW|Italy|wiki=Giuseppe Rossi
+15|Oguchi Onyewu|DF|United States|wiki=Oguchi Onyewu
+16|James Milner|MF|England|wiki=James Milner (footballer)
+16|James Milner|MF|England|wiki=James Milner
+17|Scott Parker|MF|England|wiki=Scott Parker (footballer)
+17|Scott Parker|MF|England|wiki=Scott Parker
+18|Craig Moore|DF|Australia|wiki=Craig Moore
+19|Titus Bramble|DF|England|wiki=Titus Bramble
+20|Antoine Sibierski|FW|France|wiki=Antoine Sibierski
+21|Lee Clark|MF|England|wiki=Lee Clark (footballer)
+22|Nicky Butt|MF|England|wiki=Nicky Butt
+23|Shola Ameobi|FW|England|wiki=Shola Ameobi
+24|Pavel Srníček|GK|Czech Republic|wiki=Pavel Srníček
+26|Peter Ramage|DF|England|wiki=Peter Ramage
+27|Steven Taylor|DF|England|wiki=Steven Taylor (footballer)
+30|David Edgar|DF|Canada|wiki=David Edgar (soccer, born 1987)
+32|Paul Huntington|DF|England|wiki=Paul Huntington
+33|Celestine Babayaro|DF|Nigeria|wiki=Celestine Babayaro
+34|Olivier Bernard|DF|France|wiki=Olivier Bernard
+35|Matty Pattison|MF|South Africa|wiki=Matty Pattison
+37|Alan O'Brien|MF|Republic of Ireland|wiki=Alan O'Brien
+39|Andy Carroll|FW|England|wiki=Andy Carroll
+40|Tim Krul|GK|Netherlands|wiki=Tim Krul
+42|James Troisi|MF|Australia|wiki=James Troisi
+43|Kazenga LuaLua|MF|DR Congo|wiki=Kazenga LuaLua
+49|Fraser Forster|GK|England|wiki=Fraser Forster
+-|David Templeton|MF|Scotland|wiki=David Templeton
+-|Erol Bulut|DF|Turkey|wiki=Erol Bulut
+-|Garra Dembélé|FW|France|wiki=Garra Dembélé
+-|Lee Kerr|FW|England|wiki=Lee Kerr
+-|Michael Morrison|DF|England|wiki=Michael Morrison (footballer)
+-|Pierre Boya|FW|Cameroon|wiki=Pierre Boya
+-|Wael Gomaa|DF|Egypt|wiki=Wael Gomaa
+[left]
+6|Jean-Alain Boumsong|DF|France|wiki=Jean-Alain Boumsong|club=Juventus
+-|Liam Atkin|DF|England|wiki=Liam Atkin|club=Carlisle United

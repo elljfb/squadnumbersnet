@@ -1,0 +1,183 @@
+{
+  "season": "2024-25",
+  "competition": "serie-a",
+  "team": "atalanta",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Atalanta_BC_season",
+  "verified": false,
+  "captain": "mpfm83",
+  "entries": [
+    {
+      "number": 1,
+      "player": "q6fv9z",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "mpfm83",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "tjd4sc",
+      "status": "squad",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": 4,
+      "player": "z76erg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7g3gbj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "etg5kf",
+      "status": "squad",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": 6,
+      "player": "cnweec",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "75v2yd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jfmd4h",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6dm4ax",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qhby4k",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "dps49f",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "hmayvg",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "p8amms",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "996bd8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "feapfe",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mgkbc9",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gv9edr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "vdanj5",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "n8k36r",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "gwkkn5",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 25,
+      "player": "9tb32j",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "g98znn",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "rzdrjy",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "fcwny3",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "qky74x",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ct2vjh",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "9amzce",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "kp26rk",
+      "status": "squad",
+      "otherClub": "Frosinone",
+      "otherTeam": "frosinone"
+    },
+    {
+      "number": 46,
+      "player": "4c7b7r",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "d2p59h",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "m88azg",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "ckjd4x",
+      "status": "squad"
+    }
+  ]
+}

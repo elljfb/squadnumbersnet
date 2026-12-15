@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/AJ_Auxerre
+# verified: false
+# captain: Kévin Danois
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Paul Nardi|GK|France|wiki=Paul Nardi
+3|Rémy Labeau Lascary|FW|Guadeloupe|wiki=Rémy Labeau Lascary|club=Lens
+4|Axel Tuanzebe|DF|DR Congo|wiki=Axel Tuanzebe
+5|Kévin Danois|MF|France|wiki=Kévin Danois
+8|Naouirou Ahamada|MF|France|wiki=Naouirou Ahamada
+9|Cameron Archer|FW|England|wiki=Cameron Archer|club=Southampton
+13|Telli Siwe|DF|France|wiki=Telli Siwe
+15|Christ Makosso|DF|Congo|wiki=Christ Makosso
+17|Pierre Ekwah|MF|France|wiki=Pierre Ekwah|club=Saint-Étienne
+18|Assane Dioussé|MF|Senegal|wiki=Assane Dioussé
+19|Danny Namaso|FW|Cameroon|wiki=Danny Namaso
+20|Sinaly Diomandé|DF|Ivory Coast|wiki=Sinaly Diomandé
+22|Fredrik Oppegård|DF|Norway|wiki=Fredrik Oppegård
+23|Mamadou Diop|GK|Mauritania|wiki=Mamadou Diop (footballer)
+24|Bryan Okoh|DF|Switzerland|wiki=Bryan Okoh
+27|Lamine Sy|DF|Senegal|wiki=Lamine Sy
+28|Romain Faivre|MF|France|wiki=Romain Faivre|club=Bournemouth
+29|Marvin Senaya|DF|Ghana|wiki=Marvin Senaya
+31|Ryan Rodin|FW|France|wiki=Ryan Rodin
+32|Rayan Mandengue|FW|Cameroon
+34|Lamfia Dioubaté|MF|France
+35|Elikya Legros|DF|France|wiki=Elikya Legros
+36|Tidiane Devernois|MF|France|wiki=Tidiane Devernois
+37|Louis Mezerette|GK|France
+45|Salimou Danfakha|DF|France
+46|Arthur Piedfort|MF|Belgium|wiki=Arthur Piedfort
+49|Wei Xiangxin|FW|China|wiki=Wei Xiangxin
+77|Aristide Zossou|MF|Ivory Coast|wiki=Aristide Zossou
+92|Clément Akpa|DF|Ivory Coast|wiki=Clément Akpa
+93|Sékou Fofana|DF|Ivory Coast|wiki=Sékou Fofana (footballer, born 2003)
+[loaned-out]
+-|Francisco Sierralta|DF|Chile|wiki=Francisco Sierralta|club=Piast Gliwice
+-|Josué Casimir|FW|Haiti|wiki=Josué Casimir|club=Dynamo Moscow
+-|Lasso Coulibaly|MF|Ivory Coast|wiki=Lasso Coulibaly|club=Viborg
+-|Theo Bair|FW|Canada|wiki=Theo Bair|club=Bolton Wanderers
+-|Théo De Percin|GK|France|wiki=Théo De Percin|club=Bastia

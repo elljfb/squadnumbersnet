@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_AS_Saint-%C3%89tienne_season
+# verified: false
+# captain: Loïc Perrin
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Anthony Maisonnial|GK|France|wiki=Anthony Maisonnial
+2|Kévin Théophile-Catherine|DF|France|wiki=Kévin Théophile-Catherine
+3|Pierre-Yves Polomat|DF|France|wiki=Pierre-Yves Polomat
+4|Oussama Tannane|FW|Morocco|wiki=Oussama Tannane
+5|Vincent Pajot|MF|France|wiki=Vincent Pajot
+6|Jérémy Clément|MF|France|wiki=Jérémy Clément
+7|Jean-Christophe Bahebeck|FW|France|wiki=Jean-Christophe Bahebeck|club=Paris SG
+7|Max Gradel|FW|Ivory Coast|wiki=Max Gradel
+8|Benjamin Corgnet|MF|France|wiki=Benjamin Corgnet
+9|Nolan Roux|FW|France|wiki=Nolan Roux
+10|Renaud Cohade|MF|France|wiki=Renaud Cohade
+11|Valentin Eysseric|MF|France|wiki=Valentin Eysseric|club=Nice
+11|Yohan Mollo|FW|France|wiki=Yohan Mollo
+13|Franck Tabanou|DF|France|wiki=Franck Tabanou|club=Swansea City
+14|Neal Maupay|FW|France|wiki=Neal Maupay
+15|Erin Pinheiro|MF|Cape Verde|wiki=Erin Pinheiro
+16|Stéphane Ruffier|GK|France|wiki=Stéphane Ruffier
+17|Jonathan Bamba|FW|Ivory Coast|wiki=Jonathan Bamba
+17|Ole Selnæs|MF|Norway|wiki=Ole Selnæs
+18|Fabien Lemoine|MF|France|wiki=Fabien Lemoine
+19|Florentin Pogba|DF|Guinea|wiki=Florentin Pogba
+20|Jonathan Brison|DF|France|wiki=Jonathan Brison
+21|Romain Hamouma|FW|France|wiki=Romain Hamouma
+22|Kevin Monnet-Paquet|FW|France|wiki=Kevin Monnet-Paquet
+22|Kévin Monnet-Paquet|FW|France|wiki=Kévin Monnet-Paquet
+23|Alexander Søderlund|FW|Norway|wiki=Alexander Søderlund
+24|Loïc Perrin|DF|France|wiki=Loïc Perrin
+25|Kévin Malcuit|DF|France|wiki=Kévin Malcuit
+26|Moustapha Bayal Sall|DF|Senegal|wiki=Moustapha Bayal Sall
+27|Robert Berić|FW|Slovenia|wiki=Robert Berić
+28|Ismaël Diomande|MF|Ivory Coast|wiki=Ismaël Diomandé (footballer, born 1992)
+29|François Clerc|DF|France|wiki=François Clerc
+30|Jessy Moulin|GK|France|wiki=Jessy Moulin
+31|Benjamin Karamoko|DF|Mali|wiki=Benjamin Karamoko
+32|Benoît Assou-Ekotto|DF|Cameroon|wiki=Benoît Assou-Ekotto
+33|Ronaël Pierre-Gabriel|DF|France|wiki=Ronaël Pierre-Gabriel
+34|Dekoke|MF|France|wiki=Nathan Dekoke
+36|Cazim Suljic|MF|Bosnia and Herzegovina|wiki=Cazim Suljic
+37|Hugo Roussey|FW|France|wiki=Hugo Roussey
+-|Dylan Saint-Louis|FW|France|wiki=Dylan Saint-Louis
+[loaned-out]
+-|Paul Baysse|DF|France|wiki=Paul Baysse|club=Nice

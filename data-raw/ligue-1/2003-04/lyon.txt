@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Olympique_Lyonnais_season
+# verified: false
+# captain: Patrick Müller
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Grégory Coupet|GK|France|wiki=Grégory Coupet
+2|Éric Deflandre|DF|Belgium|wiki=Éric Deflandre
+3|Edmílson|DF|Brazil|wiki=Edmílson
+4|Michael Essien|MF|Ghana|wiki=Michael Essien
+5|Caçapa|DF|Brazil|wiki=Cláudio Caçapa
+7|Mahamadou Diarra|MF|Mali|wiki=Mahamadou Diarra
+8|Juninho Pernambucano|MF|Brazil|wiki=Juninho Pernambucano
+9|Giovane Élber|FW|Brazil|wiki=Giovane Élber
+10|Eric Carrière|MF|France|wiki=Eric Carrière
+11|Florent Malouda|MF|France|wiki=Florent Malouda
+12|Anthony Réveillère|DF|France|wiki=Anthony Réveillère
+14|Sidney Govou|MF|France|wiki=Sidney Govou
+15|Christophe Delmotte|DF|Belgium|wiki=Christophe Delmotte
+18|Peguy Luyindula|FW|France|wiki=Peguy Luyindula
+20|Patrick Müller|DF|Switzerland|wiki=Patrick Müller (footballer)
+22|Romain Sartre|DF|France|wiki=Romain Sartre
+23|Jérémy Berthod|DF|France|wiki=Jérémy Berthod
+24|Vikash Dhorasoo|MF|France|wiki=Vikash Dhorasoo
+25|Rémy Vercoutre|GK|France|wiki=Rémy Vercoutre
+27|Julien Viale|FW|France|wiki=Julien Viale
+29|Yohan Gomez|MF|France|wiki=Yohan Gomez
+30|Nicolas Puydebois|GK|France|wiki=Nicolas Puydebois
+31|Bryan Bergougnoux|MF|France|wiki=Bryan Bergougnoux
+32|François Clerc|DF|France|wiki=François Clerc
+35|Fabien Caballero|GK|France|wiki=Fabien Caballero
+36|Jérémy Clément|MF|France|wiki=Jérémy Clément
+[left]
+6|Philippe Violeau|MF|France|wiki=Philippe Violeau|club=Auxerre
+13|Jérémie Bréchet|DF|France|wiki=Jérémie Bréchet|club=Inter Milan
+26|Gaël Genevier|DF|France|wiki=Gaël Genevier|club=Perugia

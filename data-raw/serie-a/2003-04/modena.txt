@@ -1,0 +1,41 @@
+# source: https://it.wikipedia.org/wiki/Modena_Football_Club_2003-2004
+# verified: false
+# captain: Marco Ballotta
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Andrea Sentimenti|GK|Italy
+2|Vincenzo Vado|DF|Italy
+3|Jacopo Balestri|DF|Italy|wiki=Iacopo Balestri
+4|Paolo Ponzo|MF|Italy|wiki=Paolo Ponzo
+5|Mauro Mayer|DF|Italy
+6|Luca Ungari|DF|Italy
+7|Omar Milanetto|MF|Italy|wiki=Omar Milanetto
+8|Antonio Marasco|MF|Italy|wiki=Antonio Marasco
+9|David Limberský|MF|Czech Republic|wiki=David Limberský
+10|Maurizio Domizzi|DF|Italy|wiki=Maurizio Domizzi
+11|Marco Ballotta|GK|Italy|wiki=Marco Ballotta
+13|Adriano Zancopè|GK|Italy|wiki=Adriano Zancopè
+14|Riccardo Allegretti|MF|Italy|wiki=Riccardo Allegretti
+15|Diomansy Kamara|FW|Senegal|wiki=Diomansy Kamara
+18|Stephen Ayodele Makinwa|FW|Nigeria|wiki=Stephen Makinwa
+19|Vedin Musić|DF|Bosnia and Herzegovina|wiki=Vedin Musić
+20|Fabio Vignaroli|FW|Italy|wiki=Fabio Vignaroli
+21|Nicola Amoruso|FW|Italy|wiki=Nicola Amoruso
+22|Massimo Marazzina|FW|Italy|wiki=Massimo Marazzina
+23|Simone Pavan|DF|Italy|wiki=Simone Pavan
+24|Marco Bernardi|DF|Italy
+25|Nicola Campedelli|MF|Italy|wiki=Nicola Campedelli
+26|Andrea Camatti|DF|Italy
+27|Matteo Pivotto|DF|Italy|wiki=Matteo Pivotto
+29|Roberto Cevoli|DF|San Marino|wiki=Roberto Cevoli
+77|Massimo Scoponi|MF|Italy
+82|John Mensah|DF|Ghana|wiki=John Mensah
+86|Antonio Scrò|MF|Italy
+99|Alessandro Grandoni|DF|Italy|wiki=Alessandro Grandoni
+[left]
+9|Carlo Taldo|FW|Italy
+10|Nicola Corrent|MF|Italy|wiki=Nicola Corrent
+16|Manuel De Luca|FW|Italy
+22|Cristian Stellini|DF|Italy|wiki=Cristian Stellini
+47|Lorenzo Del Sole|MF|Italy

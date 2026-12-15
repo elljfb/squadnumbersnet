@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Portsmouth_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shaka Hislop|GK|Trinidad and Tobago|wiki=Shaka Hislop
+2|Linvoy Primus|DF|England|wiki=Linvoy Primus
+3|Dejan Stefanović|DF|Serbia and Montenegro|wiki=Dejan Stefanović
+4|David Unsworth|DF|England|wiki=David Unsworth
+6|Arjan de Zeeuw|DF|Netherlands|wiki=Arjan de Zeeuw
+8|Steve Stone|MF|England|wiki=Steve Stone (footballer)
+11|Giannis Skopelitis|MF|Greece|wiki=Giannis Skopelitis|club=Egaleo
+14|Matthew Taylor|MF|England|wiki=Matthew Taylor (footballer, born 1981)
+16|Andy Griffin|DF|England|wiki=Andy Griffin
+18|Aliou Cissé|MF|Senegal|wiki=Aliou Cissé
+19|Ricardo Fuller|FW|Jamaica|wiki=Ricardo Fuller
+20|Yakubu|FW|Nigeria|wiki=Yakubu (footballer)
+21|Diomansy Kamara|FW|Senegal|wiki=Diomansy Kamara
+22|Richard Hughes|MF|Scotland|wiki=Richard Hughes (footballer)
+23|Patrik Berger|MF|Czech Republic|wiki=Patrik Berger
+26|Gary O'Neil|MF|England|wiki=Gary O'Neil
+27|Aleksandar Rodić|FW|Slovenia|wiki=Aleksandar Rodić
+28|James Keene|FW|England|wiki=James Keene (footballer)
+30|Jamie Ashdown|GK|England|wiki=Jamie Ashdown
+32|Lomana Tresor LuaLua|FW|DR Congo|wiki=Lomana Tresor LuaLua
+33|Kostas Chalkias|GK|Greece|wiki=Kostas Chalkias
+34|Valéry Mézague|MF|Cameroon|wiki=Valéry Mézague|club=Montpellier
+[left]
+7|Kevin Harper|MF|Scotland|wiki=Kevin Harper|club=Stoke City
+10|Eyal Berkovic|MF|Israel|wiki=Eyal Berkovic
+11|Nigel Quashie|MF|Scotland|wiki=Nigel Quashie|club=Southampton
+13|Rowan Vine|FW|England|wiki=Rowan Vine|club=Luton Town
+15|Amdy Faye|MF|Senegal|wiki=Amdy Faye|club=Newcastle United
+25|Harald Wapenaar|GK|Netherlands|wiki=Harald Wapenaar|club=Vitesse Arnhem
+27|Eddie Howe|DF|England|wiki=Eddie Howe|club=AFC Bournemouth
+28|John Curtis|DF|England|wiki=John Curtis (footballer born 1978)|club=Nottingham Forest
+29|Mark Burchill|FW|Scotland|wiki=Mark Burchill|club=Hearts
+31|Sebastian Schemmel|DF|France|wiki=Sebastian Schemmel
+33|Lewis Buxton|DF|England|wiki=Lewis Buxton|club=Stoke City
+36|Anthony Pulis|MF|England|wiki=Anthony Pulis|club=Stoke City
+37|Ivica Mornar|MF|Croatia|wiki=Ivica Mornar|club=Rennes

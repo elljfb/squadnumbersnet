@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_AFC_Bournemouth_season
+# verified: false
+# captain: Simon Francis
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Artur Boruc|GK|Poland|wiki=Artur Boruc
+2|Simon Francis|DF|England|wiki=Simon Francis (footballer)
+3|Steve Cook|DF|England|wiki=Steve Cook
+3|Steve Cook|DF|England|wiki=Steve Cook (footballer)
+4|Dan Gosling|MF|England|wiki=Dan Gosling
+5|Nathan Aké|DF|Netherlands|wiki=Nathan Aké
+6|Andrew Surman|MF|England|wiki=Andrew Surman
+7|Marc Pugh|MF|England|wiki=Marc Pugh
+8|Jefferson Lerma|MF|Colombia|wiki=Jefferson Lerma
+9|Lys Mousset|FW|France|wiki=Lys Mousset
+10|Jordon Ibe|MF|England|wiki=Jordon Ibe
+11|Charlie Daniels|DF|England|wiki=Charlie Daniels (footballer)
+12|Aaron Ramsdale|GK|England|wiki=Aaron Ramsdale
+13|Callum Wilson|FW|England|wiki=Callum Wilson (footballer, born 1992)
+13|Callum Wilson|FW|England|wiki=Callum Wilson (English footballer)
+15|Adam Smith|DF|England|wiki=Adam Smith (footballer, born 1991)
+16|Lewis Cook|MF|England|wiki=Lewis Cook (footballer, born 1997)
+17|Joshua King|FW|Norway|wiki=Joshua King (footballer, born 1992)
+18|Jermain Defoe|FW|England|wiki=Jermain Defoe
+19|Junior Stanislas|MF|England|wiki=Junior Stanislas
+20|David Brooks|MF|Wales|wiki=David Brooks (footballer)
+21|Diego Rico|DF|Spain|wiki=Diego Rico
+22|Emerson Hyndman|MF|United States|wiki=Emerson Hyndman
+23|Nathaniel Clyne|DF|England|wiki=Nathaniel Clyne
+24|Ryan Fraser|MF|Scotland|wiki=Ryan Fraser
+25|Jack Simpson|DF|England|wiki=Jack Simpson (footballer)
+26|Tyrone Mings|DF|England|wiki=Tyrone Mings
+27|Asmir Begović|GK|Bosnia and Herzegovina|wiki=Asmir Begović
+28|Kyle Taylor|MF|England|wiki=Kyle Taylor
+29|Dominic Solanke|FW|England|wiki=Dominic Solanke
+33|Chris Mepham|DF|Wales|wiki=Chris Mepham
+42|Mark Travers|GK|Republic of Ireland|wiki=Mark Travers
+44|Sam Surridge|FW|England|wiki=Sam Surridge

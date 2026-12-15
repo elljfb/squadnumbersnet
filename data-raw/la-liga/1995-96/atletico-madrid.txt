@@ -1,0 +1,29 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Atl%C3%A9tico_Madrid_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|José Francisco Molina|GK|Spain|wiki=José Francisco Molina
+2|Tomás|DF|Spain|wiki=Tomás Reñones
+3|Toni|DF|Spain|wiki=Antonio Muñoz Gómez
+4|Roberto Solozábal|DF|Spain|wiki=Roberto Solozábal
+5|Juanma López|DF|Spain|wiki=Juan Manuel López (footballer)
+6|Santi Denia|DF|Spain|wiki=Santiago Denia
+7|Leonardo Biagini|FW|Argentina|wiki=Leonardo Biagini
+8|Juan Vizcaíno|MF|Spain|wiki=Juan Vizcaíno
+9|Lyuboslav Penev|FW|Bulgaria|wiki=Lyuboslav Penev
+10|Milinko Pantić|MF|FR Yugoslavia|wiki=Milinko Pantić
+11|Pirri|MF|Spain|wiki=Pirri (footballer, born 1970)
+12|Fernando Correa|FW|Uruguay|wiki=Fernando Correa
+13|Ricardo|GK|Spain|wiki=Ricardo López Felipe
+14|Diego Simeone|MF|Argentina|wiki=Diego Simeone
+15|Quinton Fortune|MF|South Africa|wiki=Quinton Fortune
+16|José de la Sagra|MF|Spain|wiki=José de la Sagra
+17|Juan Carlos|FW|Spain
+18|Roberto|MF|Spain|wiki=Roberto Fresnedoso
+19|Kiko|FW|Spain|wiki=Kiko (footballer, born 1972)
+20|Delfí Geli|DF|Spain|wiki=Delfí Geli
+21|Jose Luis Perez Caminero|MF|Spain|wiki=José Luis Caminero
+25|Iván Rocha|DF|Brazil|wiki=Iván Rocha
+26|Felipe|GK|Spain
+[left]
+23|Dani|MF|Spain|club=Mallorca

@@ -1,0 +1,251 @@
+{
+  "season": "2025-26",
+  "competition": "serie-a",
+  "team": "roma",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_AS_Roma_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 2,
+      "player": "bfwnr7",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pkvgag",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "jscry6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "8dp5wj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "vf2nrn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "saqsnm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2htxxp",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "gzvwaj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "676n3e",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qmpfac",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "gspnj5",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cayt34",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "hhr8ga",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "cbd2my",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "996kqt",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wea8ck",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mz6qqr",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5rdy76",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "wbc6ns",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "v224hq",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "pgrqgv",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "7de67m",
+      "status": "squad"
+    },
+    {
+      "number": 60,
+      "player": "2943g8",
+      "status": "squad"
+    },
+    {
+      "number": 61,
+      "player": "xcshrk",
+      "status": "squad"
+    },
+    {
+      "number": 66,
+      "player": "excr6r",
+      "status": "squad"
+    },
+    {
+      "number": 68,
+      "player": "vtqde6",
+      "status": "squad"
+    },
+    {
+      "number": 75,
+      "player": "w2ka3t",
+      "status": "squad"
+    },
+    {
+      "number": 78,
+      "player": "4xkstt",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "m3ytm7",
+      "status": "squad"
+    },
+    {
+      "number": 91,
+      "player": "sw36qj",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "7kb9vs",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "mfzryn",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "kmvtfz",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "5qsrkz",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "6q485w",
+      "status": "loaned-out",
+      "otherClub": "PSV"
+    },
+    {
+      "number": null,
+      "player": "xqztha",
+      "status": "loaned-out",
+      "otherClub": "İstanbul Başakşehir"
+    },
+    {
+      "number": null,
+      "player": "n57865",
+      "status": "loaned-out",
+      "otherClub": "Avellino"
+    },
+    {
+      "number": null,
+      "player": "ds6ajb",
+      "status": "loaned-out",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": null,
+      "player": "rez4ns",
+      "status": "loaned-out",
+      "otherClub": "Prato"
+    },
+    {
+      "number": null,
+      "player": "cvqgtd",
+      "status": "loaned-out",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": null,
+      "player": "v5y8ng",
+      "status": "loaned-out",
+      "otherClub": "Mallorca",
+      "otherTeam": "mallorca"
+    },
+    {
+      "number": null,
+      "player": "3eg3em",
+      "status": "loaned-out",
+      "otherClub": "Juve Stabia"
+    },
+    {
+      "number": null,
+      "player": "nz3day",
+      "status": "loaned-out",
+      "otherClub": "Bari",
+      "otherTeam": "bari"
+    },
+    {
+      "number": null,
+      "player": "pwp3wm",
+      "status": "loaned-out",
+      "otherClub": "Lens",
+      "otherTeam": "lens"
+    },
+    {
+      "number": null,
+      "player": "wdk9fv",
+      "status": "loaned-out",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    }
+  ]
+}

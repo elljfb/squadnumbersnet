@@ -1,0 +1,31 @@
+# source: https://fr.wikipedia.org/wiki/Saison_1996-1997_du_FC_Nantes_Atlantique
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Dominique Casagrande|GK|France|wiki=Dominique Casagrande
+2|Serge Le Dizet|DF|France|wiki=Serge Le Dizet
+3|Christophe Pignol|DF|France|wiki=Christophe Pignol
+4|Bruno Carotti|DF|France|wiki=Bruno Carotti
+5|Laurent Guyot|DF|France|wiki=Laurent Guyot
+6|Jean-Michel Ferri|MF|France|wiki=Jean-Michel Ferri
+7|Claude Makelele|MF|France|wiki=Claude Makélélé
+8|Jocelyn Gourvennec|MF|France|wiki=Jocelyn Gourvennec
+9|Nenad Bjeković|FW|République fédérale de Yougoslavie|wiki=Nenad Bjeković (footballer, born 1974)
+10|Japhet N'Doram|FW|Chad|wiki=Japhet N'Doram
+11|Javier Mazzoni|FW|Argentina|wiki=Javier Mazzoni
+12|Christophe Le Roux|MF|France|wiki=Christophe Le Roux
+13|Eddy Capron|DF|France|wiki=Eddy Capron
+14|Frédéric Da Rocha|MF|France|wiki=Frédéric Da Rocha
+15|Nicolas Savinaud|MF|France|wiki=Nicolas Savinaud
+16|Éric Loussouarn|GK|France
+17|Éric Decroix|DF|France|wiki=Éric Decroix
+18|Franck Renou|FW|Cameroon|wiki=Franck Renou
+19|Jean-Marc Chanelet|DF|France|wiki=Jean-Marc Chanelet
+19|Josselin Ngah|FW|France
+20|Adel Sellimi|FW|Tunisia|wiki=Adel Sellimi
+21|Mickaël Landreau|GK|France|wiki=Mickaël Landreau
+24|Mehdi Leroy|MF|France|wiki=Mehdi Leroy
+25|Olivier Monterrubio|MF|France|wiki=Olivier Monterrubio
+26|Éric Carrière|MF|France|wiki=Eric Carrière
+27|Alioune Touré|FW|France|wiki=Alioune Touré

@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Leicester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ian Walker|GK|England|wiki=Ian Walker (footballer)
+2|Andrew Impey|DF|England|wiki=Andrew Impey
+2|Andy Impey|MF|England|wiki=Andy Impey
+3|Frank Sinclair|DF|Jamaica|wiki=Frank Sinclair
+4|Gerry Taggart|DF|Northern Ireland|wiki=Gerry Taggart
+5|Craig Hignett|MF|England|wiki=Craig Hignett
+6|Muzzy Izzet|MF|Turkey|wiki=Muzzy Izzet
+7|Keith Gillespie|MF|Northern Ireland|wiki=Keith Gillespie
+8|Lilian Nalis|MF|France|wiki=Lilian Nalis
+9|Les Ferdinand|FW|England|wiki=Les Ferdinand
+10|James Scowcroft|FW|England|wiki=James Scowcroft
+11|Jordan Stewart|MF|England|wiki=Jordan Stewart (footballer born 1982)
+11|Jordan Stewart|DF|England|wiki=Jordan Stewart (footballer, born 1982)
+12|Paul Brooker|MF|England|wiki=Paul Brooker
+13|Steffen Freund|MF|Germany|wiki=Steffen Freund|club=1. FC Kaiserslautern
+14|Callum Davidson|DF|Scotland|wiki=Callum Davidson
+15|Alan Rogers|DF|England|wiki=Alan Rogers (footballer born 1977)
+15|Alan Rogers|MF|England|wiki=Alan Rogers (footballer, born 1977)
+16|Danny Coyne|GK|Wales|wiki=Danny Coyne
+18|Matt Elliott|DF|Scotland|wiki=Matt Elliott (footballer)
+20|Trevor Benjamin|FW|Jamaica|wiki=Trevor Benjamin
+21|Riccardo Scimeca|DF|England|wiki=Riccardo Scimeca
+22|Paul Dickov|FW|Scotland|wiki=Paul Dickov
+24|Steve Howey|DF|England|wiki=Steve Howey (footballer)
+25|Matt Heath|DF|England|wiki=Matt Heath (footballer)
+27|Brian Deane|FW|England|wiki=Brian Deane
+27|Steve Guppy|MF|England|wiki=Steve Guppy
+28|Peter Canero|MF|Scotland|wiki=Peter Canero
+29|John Curtis|DF|England|wiki=John Curtis (footballer, born 1978)
+32|Billy McKinlay|MF|Scotland|wiki=Billy McKinlay
+33|Ben Thatcher|DF|Wales|wiki=Ben Thatcher
+34|Nicolas Priet|DF|France
+38|Marcus Bent|FW|England|wiki=Marcus Bent|club=Ipswich Town
+44|Nikos Dabizas|DF|Greece|wiki=Nikos Dabizas
+[left]
+28|Jon Ashton|MF|England|wiki=Jon Ashton|club=Oxford United
+29|John Curtis|DF|England|wiki=John Curtis (footballer born 1978)|club=Portsmouth
+-|Nicky Summerbee|MF|England|wiki=Nicky Summerbee|club=Bradford City

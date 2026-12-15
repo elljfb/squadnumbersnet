@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Peter Schmeichel|GK|Denmark|wiki=Peter Schmeichel
+2|David Sommeil|DF|France|wiki=David Sommeil
+3|Niclas Jensen|DF|Denmark|wiki=Niclas Jensen
+4|Gerard Wiekens|DF|Netherlands|wiki=Gerard Wiekens
+5|Sylvain Distin|DF|France|wiki=Sylvain Distin
+6|Kevin Horlock|MF|Northern Ireland|wiki=Kevin Horlock
+7|Darren Huckerby|FW|England|wiki=Darren Huckerby
+8|Ali Benarbia|MF|Algeria|wiki=Ali Benarbia
+9|Paulo Wanchope|FW|Costa Rica|wiki=Paulo Wanchope
+10|Shaun Goater|FW|Bermuda|wiki=Shaun Goater
+11|Jon Macken|FW|England|wiki=Jon Macken
+12|Nicky Weaver|GK|England|wiki=Nicky Weaver
+13|Christian Negouai|MF|France|wiki=Christian Negouai
+14|Eyal Berkovic|DF|Israel|wiki=Eyal Berkovic
+15|Alf-Inge Haaland|DF|Norway|wiki=Alf-Inge Haaland
+16|Paul Ritchie|DF|Scotland|wiki=Paul Ritchie (footballer born 1975)
+17|Sun Jihai|DF|China|wiki=Sun Jihai
+19|Danny Tiatto|MF|Australia|wiki=Danny Tiatto
+20|Carlo Nash|GK|England|wiki=Carlo Nash
+21|Vicente Matías Vuoso|FW|Argentina|wiki=Vicente Matías Vuoso
+22|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne
+23|Marc-Vivien Foé|MF|Cameroon|wiki=Marc-Vivien Foé|club=Lyon
+24|Steve Howey|DF|England|wiki=Steve Howey (footballer)
+25|Lucien Mettomo|DF|Cameroon|wiki=Lucien Mettomo
+27|Mikkel Bischoff|DF|Denmark|wiki=Mikkel Bischoff
+28|Tyrone Loran|DF|Netherlands|wiki=Tyrone Loran
+29|Shaun Wright-Phillips|MF|England|wiki=Shaun Wright-Phillips
+30|Paddy McCarthy|DF|Republic of Ireland|wiki=Paddy McCarthy
+31|Djamel Belmadi|MF|Algeria|wiki=Djamel Belmadi|club=Marseille
+32|Kevin Stuhr-Ellegaard|GK|Denmark|wiki=Kevin Stuhr-Ellegaard
+33|Robbie Fowler|FW|England|wiki=Robbie Fowler
+34|Stephen Jordan|DF|England|wiki=Stephen Jordan (footballer)
+35|Brian Murphy|GK|Republic of Ireland|wiki=Brian Murphy (soccer player)
+36|Glenn Whelan|MF|Republic of Ireland|wiki=Glenn Whelan
+39|Nicolas Anelka|FW|France|wiki=Nicolas Anelka
+40|Chris Shuker|MF|England|wiki=Chris Shuker
+41|Joey Barton|MF|England|wiki=Joey Barton
+[left]
+18|Jeff Whitley|MF|Northern Ireland|wiki=Jeff Whitley
+31|Laurent Charvet|DF|France|wiki=Laurent Charvet|club=Sochaux
+33|Chris Killen|FW|New Zealand|wiki=Chris Killen|club=Oldham Athletic
+33|Tim Flowers|GK|England|wiki=Tim Flowers|club=Leicester City
+37|Terry Dunfield|MF|Canada|wiki=Terry Dunfield|club=Bury
+38|Rhys Day|MF|Wales|wiki=Rhys Day|club=Mansfield Town
+44|Karim Kerkar|MF|Algeria|wiki=Karim Kerkar

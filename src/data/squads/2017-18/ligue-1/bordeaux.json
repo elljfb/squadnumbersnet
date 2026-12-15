@@ -1,0 +1,209 @@
+{
+  "season": "2017-18",
+  "competition": "ligue-1",
+  "team": "bordeaux",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_FC_Girondins_de_Bordeaux_season",
+  "verified": false,
+  "captain": "75bjx2",
+  "entries": [
+    {
+      "number": 1,
+      "player": "tqgmef",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "dz7x4q",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cmwdzp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "5mgme3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "39942t",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5cnnwy",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "hza6he",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "vvjct5",
+      "status": "squad",
+      "otherClub": "Middlesbrough",
+      "otherTeam": "middlesbrough"
+    },
+    {
+      "number": 10,
+      "player": "jsqxzf",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 11,
+      "player": "8jtfjb",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3xtfqn",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "nawvqn",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "k85hvs",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "yer6t6",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "hf5wj8",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 18,
+      "player": "75bjx2",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "cyptnn",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3rvdjn",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "v42b7b",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "r9yehc",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "sgk5v9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "fszy45",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "qnmx3t",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "dx6szf",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "vrbyzn",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "vysars",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "kbaczc",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "3kbjk7",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "fzg33e",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "58mekm",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "hsp5sb",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "hfva65",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "dm6x83",
+      "status": "loaned-out",
+      "otherClub": "Eibar",
+      "otherTeam": "eibar"
+    },
+    {
+      "number": null,
+      "player": "2nkynz",
+      "status": "loaned-out",
+      "otherClub": "Pau"
+    },
+    {
+      "number": null,
+      "player": "szmja5",
+      "status": "loaned-out",
+      "otherClub": "Tours"
+    },
+    {
+      "number": null,
+      "player": "ex8ak6",
+      "status": "loaned-out",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    },
+    {
+      "number": null,
+      "player": "6fv7e4",
+      "status": "loaned-out",
+      "otherClub": "Clermont",
+      "otherTeam": "clermont"
+    }
+  ]
+}

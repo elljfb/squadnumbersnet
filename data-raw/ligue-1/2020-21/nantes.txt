@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_FC_Nantes_season
+# verified: false
+# captain: Nicolas Pallois
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alban Lafont|GK|France|wiki=Alban Lafont|club=Fiorentina
+2|Fábio|DF|Brazil|wiki=Fábio (footballer, born 1990)
+3|Andrei Girotto|MF|Brazil|wiki=Andrei Girotto
+4|Nicolas Pallois|DF|France|wiki=Nicolas Pallois
+5|Pedro Chirivella|MF|Spain|wiki=Pedro Chirivella
+6|Roli Pereira de Sa|MF|France|wiki=Roli Pereira de Sa
+7|Kalifa Coulibaly|FW|Mali|wiki=Kalifa Coulibaly
+10|Ludovic Blas|MF|France|wiki=Ludovic Blas
+11|Marcus Coco|FW|France|wiki=Marcus Coco
+12|Dennis Appiah|DF|France|wiki=Dennis Appiah
+14|Charles Traoré|DF|Mali|wiki=Charles Traoré
+15|Thomas Basila|DF|France|wiki=Thomas Basila
+17|Anthony Limbombe|FW|Belgium|wiki=Anthony Limbombe
+19|Abdoulaye Touré|MF|France|wiki=Abdoulaye Touré (footballer)
+20|Jean-Kévin Augustin|FW|France|wiki=Jean-Kévin Augustin
+21|Jean-Charles Castelletto|DF|Cameroon|wiki=Jean-Charles Castelletto
+22|Bridge Ndilu|FW|France|wiki=Bridge Ndilu
+23|Randal Kolo|FW|France|wiki=Randal Kolo
+24|Sébastien Corchia|DF|France|wiki=Sébastien Corchia
+26|Imran Louza|MF|France|wiki=Imran Louza
+27|Moses Simon|FW|Nigeria|wiki=Moses Simon
+28|Renaud Emond|FW|Belgium|wiki=Renaud Emond
+29|Batista Mendy|MF|France|wiki=Batista Mendy
+30|Denis Petrić|GK|Slovenia|wiki=Denis Petrić
+32|Kader Bamba|FW|France|wiki=Kader Bamba
+40|Charly Jan|GK|France
+[left]
+-|Abdoulaye Dabo|MF|France|wiki=Abdoulaye Dabo|club=Juventus U23
+-|Abou Ba|MF|France|wiki=Abou Ba|club=Cosenza
+-|Élie Youan|FW|France|wiki=Élie Youan|club=St. Gallen
+-|Lucas Evangelista|MF|Brazil|wiki=Lucas Evangelista|club=Red Bull Bragantino
+-|Molla Wagué|DF|Mali|wiki=Molla Wagué|club=Amiens
+-|Samuel Moutoussamy|MF|DR Congo|wiki=Samuel Moutoussamy|club=Fortuna Sittard

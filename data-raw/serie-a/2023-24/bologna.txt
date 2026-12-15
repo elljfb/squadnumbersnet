@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Bologna_FC_1909_season
+# verified: false
+# captain: Lewis Ferguson
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+3|Stefan Posch|DF|Austria|wiki=Stefan Posch
+4|Mihajlo Ilić|DF|Serbia|wiki=Mihajlo Ilić
+5|Adama Soumaoro|DF|France|wiki=Adama Soumaoro
+6|Nikola Moro|MF|Croatia|wiki=Nikola Moro
+7|Riccardo Orsolini|FW|Italy|wiki=Riccardo Orsolini
+8|Nicolás Domínguez|MF|Argentina|wiki=Nicolás Domínguez
+8|Remo Freuler|MF|Switzerland|wiki=Remo Freuler|club=Nottingham Forest
+9|Joshua Zirkzee|FW|Netherlands|wiki=Joshua Zirkzee
+10|Jesper Karlsson|FW|Sweden|wiki=Jesper Karlsson
+10|Marko Arnautović|FW|Austria|wiki=Marko Arnautović
+11|Dan Ndoye|MF|Switzerland|wiki=Dan Ndoye
+14|Kevin Bonifazi|DF|Italy|wiki=Kevin Bonifazi
+15|Victor Kristiansen|DF|Denmark|wiki=Victor Kristiansen|club=Leicester City
+16|Tommaso Corazza|DF|Italy|wiki=Tommaso Corazza
+17|Oussama El Azzouzi|MF|Morocco|wiki=Oussama El Azzouzi
+18|Santiago Castro|FW|Argentina|wiki=Santiago Castro (footballer, born 2004)
+19|Lewis Ferguson|MF|Scotland|wiki=Lewis Ferguson
+20|Michel Aebischer|MF|Switzerland|wiki=Michel Aebischer
+21|Jens Odgaard|FW|Denmark|wiki=Jens Odgaard|club=AZ
+22|Charalampos Lykogiannis|DF|Greece|wiki=Charalampos Lykogiannis
+23|Nicola Bagnolini|GK|Italy|wiki=Nicola Bagnolini
+25|Niklas Pyyhtiä|MF|Finland|wiki=Niklas Pyyhtiä
+26|Jhon Lucumí|DF|Colombia|wiki=Jhon Lucumí
+28|Łukasz Skorupski|GK|Poland|wiki=Łukasz Skorupski
+29|Lorenzo De Silvestri|DF|Italy|wiki=Lorenzo De Silvestri
+31|Sam Beukema|DF|Netherlands|wiki=Sam Beukema
+33|Riccardo Calafiori|DF|Italy|wiki=Riccardo Calafiori
+34|Federico Ravaglia|GK|Italy|wiki=Federico Ravaglia
+56|Alexis Saelemaekers|MF|Belgium|wiki=Alexis Saelemaekers|club=Milan
+77|Sydney van Hooijdonk|FW|Netherlands|wiki=Sydney van Hooijdonk
+80|Giovanni Fabbian|MF|Italy|wiki=Giovanni Fabbian
+82|Kacper Urbański|MF|Poland|wiki=Kacper Urbański
+[loaned-out]
+-|Andri Baldursson|MF|Iceland|wiki=Andri Baldursson|club=IF Elfsborg
+-|Antonio Raimondo|FW|Italy|wiki=Antonio Raimondo|club=Ternana
+-|Ebenezer Annan|DF|Ghana|wiki=Ebenezer Annan|club=Novi Pazar
+-|Gennaro Anatriello|FW|Italy|club=Alessandria
+-|Gianmarco Cangiano|FW|Italy|wiki=Gianmarco Cangiano|club=Pescara
+-|Joaquín Sosa|DF|Uruguay|wiki=Joaquín Sosa|club=CF Montréal
+-|Luis Binks|DF|England|wiki=Luis Binks|club=Coventry City
+-|Mattia Pagliuca|FW|Italy|wiki=Mattia Pagliuca|club=Brindisi
+-|Orji Okwonkwo|FW|Nigeria|wiki=Orji Okwonkwo|club=Reggiana
+-|Riccardo Stivanello|DF|Italy|wiki=Riccardo Stivanello|club=Juventus Next Gen

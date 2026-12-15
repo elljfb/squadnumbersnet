@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/Getafe_CF
+# verified: false
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Jiří Letáček|GK|Czech Republic|wiki=Jiří Letáček
+2|Dakonam Djené|DF|Togo|wiki=Dakonam Djené
+3|Davinchi|DF|Spain|wiki=Davinchi
+4|Saba Sazonov|DF|Georgia|wiki=Saba Sazonov
+5|Abdel Abqar|DF|Morocco|wiki=Abdel Abqar
+6|Mario Martín|MF|Spain|wiki=Mario Martín
+7|Juanmi|FW|Spain|wiki=Juanmi (footballer, born 1993)
+8|Nemanja Gudelj|MF|Serbia|wiki=Nemanja Gudelj
+9|Borja Mayoral|FW|Spain|wiki=Borja Mayoral
+10|Martín Satriano|FW|Uruguay|wiki=Martín Satriano
+11|Ramon Terrats|MF|Spain|wiki=Ramon Terrats
+13|David Soria|GK|Spain|wiki=David Soria
+14|Dani Carvajal|DF|Spain|wiki=Dani Carvajal
+15|Sebastián Boselli|DF|Uruguay|wiki=Sebastián Boselli
+16|Francho Serrano|MF|Spain|wiki=Francho Serrano
+17|Kiko Femenía|DF|Spain|wiki=Kiko Femenía
+18|Christantus Uche|MF|Nigeria|wiki=Christantus Uche
+19|Enes Ünal|FW|Turkey|wiki=Enes Ünal
+20|Iván Azón|FW|Spain|wiki=Iván Azón|club=Como
+21|Andrés García|DF|Spain|wiki=Andrés García (footballer, born 2003)|club=Aston Villa
+22|Johan Mojica|DF|Colombia|wiki=Johan Mojica
+23|Orel Mangala|MF|Belgium|wiki=Orel Mangala|club=Lyon
+24|Zaid Romero|DF|Argentina|wiki=Zaid Romero
+26|Jean Ives Valou|DF|Ivory Coast|wiki=Jean Ives Valou|club=Villarreal
+[loaned-out]
+-|Álex Sancris|FW|Spain|wiki=Álex Sancris|club=Leganés
+-|Gorka Rivera|DF|Spain|wiki=Gorka Rivera|club=Unionistas
+-|Yassin Tallal|FW|Morocco|wiki=Yassin Tallal|club=Real Unión
+-|Yvan Neyou|MF|Cameroon|wiki=Yvan Neyou|club=Volos

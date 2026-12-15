@@ -1,0 +1,180 @@
+{
+  "season": "2001-02",
+  "competition": "premier-league",
+  "team": "west-ham-united",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_West_Ham_United_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "nfhvsz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "yshey8",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "fv96nb",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "gsb7dw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "t76ren",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mdk6sq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ktnp83",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "njcd8a",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "e6hpn3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "snqcsn",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "mbvrwn",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "hfe3c9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "qx6ef9",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "2zzfk2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xan4be",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "g4rxyc",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "swfs3x",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3hw72g",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2z7qqe",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "rky9pg",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "53s7cs",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "9wyb7j",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "kry7ek",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "y95885",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "c6abvq",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xsjtbb",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "c5r8hw",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "63jjp5",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "zcbpge",
+      "status": "left",
+      "otherClub": "Peterborough United"
+    },
+    {
+      "number": 38,
+      "player": "xpmzh3",
+      "status": "left",
+      "otherClub": "Southend United"
+    },
+    {
+      "number": 39,
+      "player": "9y67y9",
+      "status": "left",
+      "otherClub": "Sheffield Wednesday",
+      "otherTeam": "sheffield-wednesday"
+    },
+    {
+      "number": 40,
+      "player": "ckfrqc",
+      "status": "left",
+      "otherClub": "Peterborough United"
+    },
+    {
+      "number": null,
+      "player": "aadp3e",
+      "status": "left",
+      "otherClub": "Pistoiese"
+    }
+  ]
+}

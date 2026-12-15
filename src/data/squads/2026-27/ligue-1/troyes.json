@@ -1,0 +1,166 @@
+{
+  "season": "2026-27",
+  "competition": "ligue-1",
+  "team": "troyes",
+  "source": "https://en.wikipedia.org/wiki/ES_Troyes_AC",
+  "verified": false,
+  "captain": "y8bkvm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "aeczbw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "726xnt",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kazrst",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "er8js5",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2kf8xc",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "y8bkvm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "bdge9n",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qnqt6p",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xrr8pm",
+      "status": "squad",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": 10,
+      "player": "veak65",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ynf9kr",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "m7nmqe",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kqkw37",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xb3cpq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7wzrqt",
+      "status": "squad",
+      "otherClub": "Columbus Crew"
+    },
+    {
+      "number": 23,
+      "player": "mys48h",
+      "status": "squad",
+      "otherClub": "Standard Liège"
+    },
+    {
+      "number": 26,
+      "player": "ddtnsz",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "xkb9bt",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "mkvnag",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "3pn2rm",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "5ahdqz",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "xsc8wn",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "zzyxpp",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "jp7vc3",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "ft6v5m",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "drcjr7",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "b3a444",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "ma635f",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9dpyex",
+      "status": "loaned-out",
+      "otherClub": "Lommel"
+    },
+    {
+      "number": null,
+      "player": "ks85k5",
+      "status": "loaned-out",
+      "otherClub": "Villefranche"
+    }
+  ]
+}

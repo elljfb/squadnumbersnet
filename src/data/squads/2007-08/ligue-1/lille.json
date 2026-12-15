@@ -1,0 +1,225 @@
+{
+  "season": "2007-08",
+  "competition": "ligue-1",
+  "team": "lille",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Lille_OSC_season",
+  "verified": false,
+  "captain": "wesk7j",
+  "entries": [
+    {
+      "number": 1,
+      "player": "bydwfw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "z7gfxg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "vtaaz9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "e8e73f",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "qrc9gr",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "kre8y9",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ksemvg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zt663e",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "m4wfyw",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "72t3wb",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "snq9z3",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "8mqc33",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ye4p5g",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "je8kpt",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zep6v5",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "h2wjjz",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "4k3rgh",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "nqvwqj",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wesk7j",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "bwthnk",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "3byndn",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "csz7sp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "6v3c54",
+      "status": "squad",
+      "otherClub": "Villarreal CF"
+    },
+    {
+      "number": 25,
+      "player": "bv3yn9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "gscq25",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "btrj5x",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "znsgeh",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "b3t3ms",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "z39m2c",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "q5jshh",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "t7xffq",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "xk5fad",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "r7vcwp",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "x2f58t",
+      "status": "left",
+      "otherClub": "Dijon FCO"
+    },
+    {
+      "number": 5,
+      "player": "b5p88d",
+      "status": "left",
+      "otherClub": "Grenoble Foot 38"
+    },
+    {
+      "number": 5,
+      "player": "zqvq76",
+      "status": "left",
+      "otherClub": "Birmingham City",
+      "otherTeam": "birmingham-city"
+    },
+    {
+      "number": 6,
+      "player": "nv2w8r",
+      "status": "left",
+      "otherClub": "FC Zürich"
+    },
+    {
+      "number": 6,
+      "player": "gv4g48",
+      "status": "left",
+      "otherClub": "FC Brussels"
+    },
+    {
+      "number": 10,
+      "player": "g9zhv5",
+      "status": "left",
+      "otherClub": "FC Metz"
+    },
+    {
+      "number": 32,
+      "player": "5cv923",
+      "status": "left",
+      "otherClub": "L'Entente SSG"
+    },
+    {
+      "number": null,
+      "player": "yn9842",
+      "status": "left",
+      "otherClub": "FC Brussels"
+    }
+  ]
+}

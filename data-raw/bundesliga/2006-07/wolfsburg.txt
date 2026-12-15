@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_VfL_Wolfsburg_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Simon Jentzsch|GK|Germany|wiki=Simon Jentzsch
+2|Facundo Quiroga|DF|Argentina|wiki=Facundo Hernán Quiroga
+3|Peter Van der Heyden|DF|Belgium|wiki=Peter Van der Heyden
+4|Alexander Madlung|DF|Germany|wiki=Alexander Madlung
+5|Kevin Hofland|DF|Netherlands|wiki=Kevin Hofland
+6|Tommie van der Leegte|MF|Netherlands|wiki=Tommie van der Leegte
+7|Juan Carlos Menseguez|FW|Argentina|wiki=Juan Carlos Menseguez
+8|Marian Hristov|MF|Bulgaria|wiki=Marian Hristov
+9|Diego Klimowicz|FW|Argentina|wiki=Diego Klimowicz
+10|Jacek Krzynówek|MF|Poland|wiki=Jacek Krzynówek
+11|Mike Hanke|FW|Germany|wiki=Mike Hanke
+12|André Lenz|GK|Germany|wiki=André Lenz
+13|Isaac Boakye|FW|Ghana|wiki=Isaac Boakye
+14|Jonathan Santana|MF|Paraguay|wiki=Jonathan Santana
+15|Hans Sarpei|DF|Ghana|wiki=Hans Sarpei
+16|Uwe Möhrle|DF|Germany|wiki=Uwe Möhrle
+17|Christopher Lamprecht|DF|Germany|wiki=Christopher Lamprecht
+18|Cédric Makiadi|MF|DR Congo|wiki=Cédric Makiadi
+20|Miroslav Karhan|MF|Slovakia|wiki=Miroslav Karhan
+21|Patrick Platins|GK|Germany|wiki=Patrick Platins|club=Augsburg
+22|Alex|MF|Portugal|wiki=Alex (footballer, born 1979)
+23|Michael Stegmayer|DF|Germany|wiki=Michael Stegmayer
+24|Steve Müller|DF|Germany|wiki=Steve Müller
+26|Sergej Evljuskin|MF|Germany|wiki=Sergej Evljuskin
+27|Pablo Thiam|MF|Guinea|wiki=Pablo Thiam
+28|Kamani Hill|FW|United States|wiki=Kamani Hill
+30|Valdet Rama|MF|Serbia|wiki=Valdet Rama
+31|Emre Öztürk|MF|Germany|wiki=Emre Öztürk (footballer, born 1986)
+32|Marcelinho Paraíba|MF|Brazil|wiki=Marcelinho Paraíba
+33|Julio dos Santos|MF|Paraguay|wiki=Julio dos Santos|club=Bayern Munich
+[left]
+19|Rick Hoogendorp|FW|Netherlands|wiki=Rick Hoogendorp|club=ADO Den Haag
+25|Karsten Fischer|MF|Germany|wiki=Karsten Fischer|club=SC Paderborn
+32|Abuda|FW|Brazil|wiki=Abuda (footballer, born 1986)|club=Germinal Beerschot

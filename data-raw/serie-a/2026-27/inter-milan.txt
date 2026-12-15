@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/Inter_Milan
+# verified: false
+# captain: Lautaro Martínez
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Josep Martínez|GK|Spain|wiki=Josep Martínez
+5|Aleksandar Stanković|MF|Serbia|wiki=Aleksandar Stanković (footballer, born 2005)
+6|John Stones|DF|England|wiki=John Stones
+7|Piotr Zieliński|MF|Poland|wiki=Piotr Zieliński
+8|Petar Sučić|MF|Croatia|wiki=Petar Sučić
+9|Marcus Thuram|FW|France|wiki=Marcus Thuram
+10|Lautaro Martínez|FW|Argentina|wiki=Lautaro Martínez
+11|Luis Henrique|MF|Brazil|wiki=Luis Henrique (footballer, born 2001)
+12|Raffaele Di Gennaro|GK|Italy|wiki=Raffaele Di Gennaro
+14|Ange-Yoan Bonny|FW|Ivory Coast|wiki=Ange-Yoan Bonny
+17|Andy Diouf|MF|France|wiki=Andy Diouf
+20|Hakan Çalhanoğlu|MF|Turkey|wiki=Hakan Çalhanoğlu
+21|Curtis Jones|MF|England|wiki=Curtis Jones (footballer, born 2001)
+22|Henrikh Mkhitaryan|MF|Armenia|wiki=Henrikh Mkhitaryan
+23|Nicolò Barella|MF|Italy|wiki=Nicolò Barella
+25|Manuel Akanji|DF|Switzerland|wiki=Manuel Akanji
+28|Benjamin Pavard|DF|France|wiki=Benjamin Pavard
+30|Carlos Augusto|DF|Brazil|wiki=Carlos Augusto (footballer)
+31|Yann Bisseck|DF|Germany|wiki=Yann Aurel Bisseck
+32|Federico Dimarco|DF|Italy|wiki=Federico Dimarco
+49|Ivan Provedel|GK|Italy|wiki=Ivan Provedel
+94|Pio Esposito|FW|Italy|wiki=Pio Esposito
+95|Alessandro Bastoni|DF|Italy|wiki=Alessandro Bastoni
+99|Djed Spence|DF|England|wiki=Djed Spence
+[loaned-out]
+-|Davide Frattesi|MF|Italy|wiki=Davide Frattesi|club=Lazio
+-|Ebenezer Akinsanmiro|MF|Nigeria|wiki=Ebenezer Akinsanmiro|club=Monza
+-|Kristjan Asllani|MF|Albania|wiki=Kristjan Asllani|club=Al Jazira
+-|Tomás Palacios|DF|Argentina|wiki=Tomás Palacios (footballer)|club=Estudiantes (LP)
+-|Valentín Carboni|MF|Argentina|wiki=Valentín Carboni|club=Racing Club
+-|Yanis Massolin|MF|France|wiki=Yanis Massolin|club=Cagliari
+-|Yvan Maye|DF|France|wiki=Yvan Maye|club=Monza

@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_TSG_1899_Hoffenheim_season
+# verified: false
+# captain: Eugen Polanski
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oliver Baumann|GK|Germany|wiki=Oliver Baumann
+3|Pavel Kadeřábek|DF|Czech Republic|wiki=Pavel Kadeřábek
+4|Ermin Bičakčić|DF|Bosnia and Herzegovina|wiki=Ermin Bičakčić
+5|Fabian Schär|DF|Switzerland|wiki=Fabian Schär
+6|Sebastian Rudy|MF|Germany|wiki=Sebastian Rudy
+7|Lukas Rupp|MF|Germany|wiki=Lukas Rupp
+8|Eugen Polanski|MF|Poland|wiki=Eugen Polanski
+9|Eduardo Vargas|FW|Chile|wiki=Eduardo Vargas
+11|Jiloan Hamad|MF|Sweden|wiki=Jiloan Hamad
+12|Danilo Soares|DF|Brazil|wiki=Danilo Soares
+13|Kerem Demirbay|MF|Turkey|wiki=Kerem Demirbay
+14|Sandro Wagner|FW|Germany|wiki=Sandro Wagner
+15|Jeremy Toljan|DF|Germany|wiki=Jeremy Toljan
+16|Pirmin Schwegler|MF|Switzerland|wiki=Pirmin Schwegler
+17|Steven Zuber|MF|Switzerland|wiki=Steven Zuber
+18|Nadiem Amiri|MF|Germany|wiki=Nadiem Amiri
+19|Mark Uth|FW|Germany|wiki=Mark Uth
+20|Kim Jin-su|DF|South Korea|wiki=Kim Jin-su
+21|Benjamin Hübner|DF|Germany|wiki=Benjamin Hübner
+22|Kevin Vogt|MF|Germany|wiki=Kevin Vogt
+23|Marco Terrazzino|FW|Germany|wiki=Marco Terrazzino
+25|Niklas Süle|DF|Germany|wiki=Niklas Süle
+27|Andrej Kramarić|FW|Croatia|wiki=Andrej Kramarić
+28|Ádám Szalai|FW|Hungary|wiki=Ádám Szalai
+30|Philipp Ochs|FW|Germany|wiki=Philipp Ochs
+32|Dennis Geiger|MF|Germany
+33|Alexander Stolz|GK|Germany|wiki=Alexander Stolz
+34|Barış Atik|FW|Turkey|wiki=Barış Atik
+36|Gregor Kobel|GK|Switzerland|wiki=Gregor Kobel

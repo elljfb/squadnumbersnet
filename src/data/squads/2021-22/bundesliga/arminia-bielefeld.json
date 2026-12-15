@@ -1,0 +1,173 @@
+{
+  "season": "2021-22",
+  "competition": "bundesliga",
+  "team": "arminia-bielefeld",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Arminia_Bielefeld_season",
+  "verified": false,
+  "captain": "h8v27a",
+  "entries": [
+    {
+      "number": 1,
+      "player": "kshgaf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "eczp5m",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "y9mwxg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "eg75cs",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2s7b2h",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fqnkap",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dd855n",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "h8v27a",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "7t2mjw",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "63td62",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zhmqys",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "mkj78j",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "w5y6ba",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "5e5xek",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "akt7za",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "c73jsx",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "j3frsd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "w4xrh5",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "378v2n",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "yzatrs",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ctv92c",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6q72b3",
+      "status": "squad",
+      "otherClub": "LASK"
+    },
+    {
+      "number": 34,
+      "player": "rdn8zj",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "fw2tqm",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "gfag4f",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "mgsvwj",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cg5r57",
+      "status": "loaned-out",
+      "otherClub": "Ingolstadt"
+    },
+    {
+      "number": null,
+      "player": "w527pm",
+      "status": "loaned-out",
+      "otherClub": "Eintracht Braunschweig",
+      "otherTeam": "eintracht-braunschweig"
+    },
+    {
+      "number": null,
+      "player": "5wy48e",
+      "status": "loaned-out",
+      "otherClub": "FC Utrecht"
+    },
+    {
+      "number": null,
+      "player": "w6gkny",
+      "status": "loaned-out",
+      "otherClub": "TSV Hartberg"
+    },
+    {
+      "number": null,
+      "player": "f3kvhq",
+      "status": "loaned-out",
+      "otherClub": "Eintracht Braunschweig",
+      "otherTeam": "eintracht-braunschweig"
+    }
+  ]
+}

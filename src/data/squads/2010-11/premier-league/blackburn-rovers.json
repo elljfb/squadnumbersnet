@@ -1,0 +1,151 @@
+{
+  "season": "2010-11",
+  "competition": "premier-league",
+  "team": "blackburn-rovers",
+  "source": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Blackburn_Rovers_F.C._season",
+  "verified": false,
+  "captain": "5mpjky",
+  "entries": [
+    {
+      "number": 1,
+      "player": "xrdfnj",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vjmjgy",
+      "status": "squad",
+      "otherClub": "Schalke 04",
+      "otherTeam": "schalke-04"
+    },
+    {
+      "number": 3,
+      "player": "jggwe2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5mpjky",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "y2km3a",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "82yfhv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "s2nv9v",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4jvd9b",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "met72n",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "gsw7f3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ggzpzj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "2tqcwa",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zfxwk3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "7wbdpn",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xznj6h",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "znp8m8",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 20,
+      "player": "5egveq",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "7epkw2",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "674fhh",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "f4ddd7",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ck7gda",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "n97d9x",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "yazpq9",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "3ctk8s",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "mnpp26",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "w2fh3s",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "ya8k5g",
+      "status": "squad",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    }
+  ]
+}

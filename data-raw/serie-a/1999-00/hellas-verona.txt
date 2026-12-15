@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Hellas_Verona_Football_Club_1999-2000
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Graziano Battistini|GK|Italy|wiki=Graziano Battistini (footballer)
+2|Aimo Diana|DF|Italy|wiki=Aimo Diana
+3|Gianluca Falsini|DF|Italy|wiki=Gianluca Falsini
+4|Marco Franceschetti|DF|Italy|wiki=Marco Franceschetti
+5|Antonio Marasco|MF|Italy|wiki=Antonio Marasco
+6|Natale Gonnella|DF|Italy|wiki=Natale Gonnella
+7|Marco Giandebiaggi|MF|Italy
+8|Domenico Morfeo|MF|Italy|wiki=Domenico Morfeo
+9|Michele Cossato|FW|Italy|wiki=Michele Cossato
+10|Adaílton|FW|Brazil|wiki=Adaílton (footballer, born 1977)
+11|Fabrizio Cammarata|FW|Italy|wiki=Fabrizio Cammarata
+12|Gianluca Pegolo|GK|Italy|wiki=Gianluca Pegolo
+15|Vincenzo Italiano|MF|Italy|wiki=Vincenzo Italiano
+16|Giuseppe Anastasi|MF|Italy
+17|Sébastien Frey|GK|France|wiki=Sébastien Frey
+19|Emiliano Salvetti|MF|Italy|wiki=Emiliano Salvetti
+20|Anthony Šerić|DF|Croatia|wiki=Anthony Šerić
+21|Leonardo Colucci|MF|Italy|wiki=Leonardo Colucci
+22|Ivan Rajčić|MF|Croatia|wiki=Ivan Rajčić
+23|Cristian Brocchi|MF|Italy|wiki=Cristian Brocchi
+24|Giancarlo Filippini|DF|Italy|wiki=Giancarlo Filippini
+25|Alessandro Romano|MF|Italy|wiki=Alessandro Romano (footballer, born 1969)
+26|Luigi Apolloni|DF|Italy|wiki=Luigi Apolloni
+27|Martino Melis|MF|Italy
+29|Martin Laursen|DF|Denmark|wiki=Martin Laursen
+34|Elvis Abbruscato|FW|Italy|wiki=Elvis Abbruscato
+[left]
+8|Marco Piovanelli|MF|Italy
+9|Robert Špehar|FW|Croatia|wiki=Robert Špehar
+14|Alfredo Aglietti|FW|Italy|wiki=Alfredo Aglietti
+18|Tonči Žilić|DF|Croatia|wiki=Tonči Žilić
+25|Luca Mezzano|DF|Italy|wiki=Luca Mezzano
+26|Alessandro Pagano|MF|Italy
+28|Andrea Cossu|MF|Italy|wiki=Andrea Cossu (footballer, born 1980)

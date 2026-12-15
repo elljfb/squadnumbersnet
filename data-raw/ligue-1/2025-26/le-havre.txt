@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Havre_Athletic_Club_2025-2026
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+4|Gautier Lloris|DF|France|wiki=Gautier Lloris
+6|Étienne Youté Kinkoué|DF|France|wiki=Étienne Youté Kinkoué
+7|Loïc Nego|DF|Hungary|wiki=Loïc Négo
+8|Yassine Kechta|MF|Morocco|wiki=Yassine Kechta
+10|Felix Mambimbi|FW|Switzerland|wiki=Felix Mambimbi
+11|Godson Kyeremeh|FW|France|wiki=Godson Kyeremeh
+13|Fodé Doucouré|DF|Mali|wiki=Fodé Doucouré
+14|Rassoul Ndiaye|MF|Senegal|wiki=Rassoul Ndiaye
+15|Ayumu Seko|DF|Japan|wiki=Ayumu Seko
+17|Sofiane Boufal|MF|Morocco|wiki=Sofiane Boufal
+18|Yanis Zouaoui|DF|France|wiki=Yanis Zouaoui
+19|Lucas Gourna-Douath|MF|France|wiki=Lucas Gourna-Douath
+20|Noam Obougou|FW|France
+24|Guy-Noël Zohouri|MF|Ivory Coast
+25|Ally Samatta|FW|Tanzania|wiki=Mbwana Samatta
+26|Simon Ebonog|MF|France|wiki=Simon Ebonog
+27|Enzo Koffi|DF|France|wiki=Enzo Koffi
+29|Stephan Zagadou|DF|France|wiki=Stephan Zagadou
+30|Reda Khadra|MF|Germany|wiki=Reda Khadra
+32|Timothée Pembélé|DF|France|wiki=Timothée Pembélé
+33|Kenny Quetant|FW|France|wiki=Kenny Quetant
+45|Issa Soumaré|MF|Senegal|wiki=Issa Soumaré
+50|Paul Argney|GK|France
+77|Lionel Mpasi|GK|DR Congo|wiki=Lionel Mpasi
+78|Daren Mosengo|MF|France
+93|Arouna Sangante|DF|Senegal|wiki=Arouna Sangante
+94|Abdoulaye Touré|MF|Guinea|wiki=Abdoulaye Touré (footballer)
+99|Mory Diaw|FW|Senegal|wiki=Mory Diaw
+[left]
+9|Damián Pizarro|FW|Chile|wiki=Damián Pizarro
+21|Younes Namli|FW|Denmark|wiki=Younes Namli
+23|Thomas Delaine|DF|France|wiki=Thomas Delaine

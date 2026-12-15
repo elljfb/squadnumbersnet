@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/FC_Schalke_04
+# verified: false
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Loris Karius|GK|Germany|wiki=Loris Karius
+4|Hasan Kuruçay|DF|Turkey|wiki=Hasan Kuruçay
+5|Timo Becker|DF|Germany|wiki=Timo Becker
+6|Ron Schallenberg|MF|Germany|wiki=Ron Schallenberg
+7|Hwang Hee-chan|FW|South Korea|wiki=Hwang Hee-chan|club=Wolverhampton Wanderers
+8|Robin Gosens|MF|Germany|wiki=Robin Gosens|club=Fiorentina
+9|Moussa Sylla|FW|Mali|wiki=Moussa Sylla (footballer, born 1999)
+10|Edin Džeko|FW|Bosnia and Herzegovina|wiki=Edin Džeko
+11|Bryan Lasme|FW|France|wiki=Bryan Lasme
+13|Satoshi Tanaka|MF|Japan|wiki=Satoshi Tanaka
+14|Janik Bachmann|MF|Germany|wiki=Janik Bachmann
+15|Emil Højlund|FW|Denmark|wiki=Emil Højlund
+17|Adrian Gantenbein|DF|Switzerland|wiki=Adrian Gantenbein
+19|Kenan Karaman|FW|Turkey|wiki=Kenan Karaman
+20|Junior Adamu|FW|Austria|wiki=Junior Adamu
+21|Dejan Ljubičić|MF|Austria|wiki=Dejan Ljubičić
+22|Kevin Müller|GK|Germany|wiki=Kevin Müller (footballer)
+23|Soufiane El-Faouzi|MF|Morocco|wiki=Soufiane El-Faouzi
+24|Adil Aouchiche|MF|Algeria|wiki=Adil Aouchiche
+25|Nikola Katić|DF|Bosnia and Herzegovina|wiki=Nikola Katić
+27|Finn Porath|MF|Germany|wiki=Finn Porath
+29|Junior Dina Ebimbe|MF|Cameroon|wiki=Junior Dina Ebimbe
+33|Vitalie Becker|DF|Germany|wiki=Vitalie Becker
+36|Johannes Siebeking|GK|Germany|wiki=Johannes Siebeking
+38|Luca Vozar|MF|Germany|wiki=Luca Vozar
+39|Maximilian Wöber|DF|Austria|wiki=Maximilian Wöber
+43|Mertcan Ayhan|DF|Turkey|wiki=Mertcan Ayhan
+[loaned-out]
+-|Christian Gomis|FW|Senegal|wiki=Christian Gomis (footballer, born 2000)|club=Tenerife
+-|Dylan Leonard|DF|Australia|wiki=Dylan Leonard|club=Alemannia Aachen
+-|Felipe Sánchez|DF|Argentina|wiki=Felipe Sánchez|club=Santos Laguna
+-|Jakob Sachse|FW|Germany|wiki=Jakob Sachse|club=Viktoria Köln
+-|Luca Podlech|GK|Germany|wiki=Luca Podlech|club=Aalesunds FK
+-|Martin Wasinski|DF|Belgium|wiki=Martin Wasinski|club=Almere City
+-|Mika Wallentowitz|MF|Germany|wiki=Mika Wallentowitz|club=Greuther Fürth
+-|Peter Remmert|FW|Germany|wiki=Peter Remmert|club=MSV Duisburg

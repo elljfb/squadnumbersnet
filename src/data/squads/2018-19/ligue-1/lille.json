@@ -1,0 +1,186 @@
+{
+  "season": "2018-19",
+  "competition": "ligue-1",
+  "team": "lille",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Lille_OSC_season",
+  "verified": false,
+  "captain": "34gcpq",
+  "entries": [
+    {
+      "number": 1,
+      "player": "24mvnb",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ttzrap",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "bwygyb",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "34gcpq",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5mayx9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "a9j3f8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c795dk",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6ybtrm",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4wa89m",
+      "status": "squad",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    },
+    {
+      "number": 11,
+      "player": "7twsyr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "k8b2dy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ey9pqw",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "xbvyw7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zm8hzw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "hhr8ga",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xe9y2k",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qp4k34",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "afhmh4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "97cgkc",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "vq8gbg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "35eegp",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jnr633",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "5cm84b",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "dbwtrd",
+      "status": "squad",
+      "otherClub": "Belenenses"
+    },
+    {
+      "number": 30,
+      "player": "4afd4c",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "bdggm8",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "yn7vjp",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "b3qt4d",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "6kbdap",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4x3373",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "v868wy",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9bkgj4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "c8yj7h",
+      "status": "loaned-out",
+      "otherClub": "Fortuna Sittard"
+    },
+    {
+      "number": null,
+      "player": "vrgg9s",
+      "status": "loaned-out",
+      "otherClub": "Paris FC",
+      "otherTeam": "paris-fc"
+    }
+  ]
+}

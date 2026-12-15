@@ -1,0 +1,233 @@
+{
+  "season": "2020-21",
+  "competition": "ligue-1",
+  "team": "nice",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_OGC_Nice_season",
+  "verified": false,
+  "captain": "g2gyc3",
+  "entries": [
+    {
+      "number": 2,
+      "player": "vebc6s",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yhpbdp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "g2gyc3",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3csqyr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "p9ns97",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "pywgxa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bjyvje",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "eef948",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "vgnbm4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ezav4k",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "sp84zj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "e27t4e",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "4z34v6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "pj5xpx",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cw9xb3",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 19,
+      "player": "wc2q6w",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gfkaw8",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8pq5eq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ywtqsp",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 23,
+      "player": "g4tq5b",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ewa728",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "6q9s7s",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 27,
+      "player": "rp4fzs",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7sdqjv",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "4fdb55",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 30,
+      "player": "4djjh5",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "asz63z",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "gc3d8s",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "6nz4cp",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "j3e8ec",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "s93b9b",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "94psat",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "ybcfx4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "nb7fc6",
+      "status": "loaned-out",
+      "otherClub": "Lausanne"
+    },
+    {
+      "number": null,
+      "player": "qbyc7v",
+      "status": "loaned-out",
+      "otherClub": "Lausanne"
+    },
+    {
+      "number": null,
+      "player": "qz9jjs",
+      "status": "loaned-out",
+      "otherClub": "Châteauroux",
+      "otherTeam": "chateauroux"
+    },
+    {
+      "number": null,
+      "player": "s69xyd",
+      "status": "loaned-out",
+      "otherClub": "Cosenza"
+    },
+    {
+      "number": null,
+      "player": "tgt6df",
+      "status": "loaned-out",
+      "otherClub": "Lausanne"
+    },
+    {
+      "number": null,
+      "player": "jcqsge",
+      "status": "loaned-out",
+      "otherClub": "Lausanne"
+    },
+    {
+      "number": null,
+      "player": "5e32x4",
+      "status": "loaned-out",
+      "otherClub": "Lausanne"
+    },
+    {
+      "number": null,
+      "player": "4f6w8p",
+      "status": "loaned-out",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    }
+  ]
+}

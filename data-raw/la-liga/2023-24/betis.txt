@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Real_Betis_season
+# verified: false
+# captain: Nabil Fekir
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Claudio Bravo|GK|Chile|wiki=Claudio Bravo
+2|Héctor Bellerín|DF|Spain|wiki=Héctor Bellerín
+3|Juan Miranda|DF|Spain|wiki=Juan Miranda (footballer)
+4|Johnny Cardoso|MF|United States|wiki=Johnny Cardoso
+4|Paul Akouokou|MF|Ivory Coast|wiki=Paul Akouokou
+5|Guido Rodríguez|MF|Argentina|wiki=Guido Rodríguez
+6|Germán Pezzella|DF|Argentina|wiki=Germán Pezzella
+7|Abde Ezzalzouli|FW|Morocco|wiki=Abde Ezzalzouli
+8|Nabil Fekir|MF|France|wiki=Nabil Fekir
+9|Borja Iglesias|FW|Spain|wiki=Borja Iglesias
+9|Chimy Ávila|FW|Argentina|wiki=Chimy Ávila
+10|Ayoze Pérez|FW|Spain|wiki=Ayoze Pérez
+11|Cédric Bakambu|FW|DR Congo|wiki=Cédric Bakambu
+11|Luiz Henrique|FW|Brazil|wiki=Luiz Henrique (footballer, born 2001)
+12|Willian José|FW|Brazil|wiki=Willian José
+13|Rui Silva|GK|Portugal|wiki=Rui Silva (footballer, born 1994)
+14|William Carvalho|MF|Portugal|wiki=William Carvalho
+15|Marc Bartra|DF|Spain|wiki=Marc Bartra
+16|Juan Cruz|FW|Spain|wiki=Juan Cruz (footballer, born 2000)
+17|Rodri Sánchez|MF|Spain|wiki=Rodri (footballer, born 2000)
+18|Andrés Guardado|MF|Mexico|wiki=Andrés Guardado
+18|Pablo Fornals|MF|Spain|wiki=Pablo Fornals
+19|Luiz Felipe|DF|Italy|wiki=Luiz Felipe (footballer, born March 1997)
+19|Sokratis Papastathopoulos|DF|Greece|wiki=Sokratis Papastathopoulos
+20|Abner|DF|Brazil|wiki=Abner Vinícius
+21|Marc Roca|MF|Spain|wiki=Marc Roca|club=Leeds United
+22|Isco|MF|Spain|wiki=Isco
+23|Youssouf Sabaly|DF|Senegal|wiki=Youssouf Sabaly
+24|Aitor Ruibal|DF|Spain|wiki=Aitor Ruibal
+27|Sergi Altimira|MF|Spain|wiki=Sergi Altimira
+28|Chadi Riad|DF|Morocco|wiki=Chadi Riad
+30|Fran Vieites|GK|Spain|wiki=Fran Vieites
+32|Nobel Mendy|DF|France|wiki=Nobel Mendy
+33|Xavi Pleguezuelo|DF|Spain|wiki=Xavi Pleguezuelo
+34|Ricardo Visus|DF|Spain|wiki=Ricardo Visus
+38|Assane Diao|MF|Spain|wiki=Assane Diao
+39|Ginés Sorroche|MF|Spain|wiki=Ginés Sorroche
+40|Enrique Fernández|MF|Spain|wiki=Enrique Fernández (footballer, born 2003)
+42|Pablo Busto|DF|Spain|wiki=Pablo Busto González
+[loaned-out]
+-|Álex Collado|MF|Spain|wiki=Álex Collado|club=Al-Okhdood
+-|Félix Garreta|DF|Spain|wiki=Félix Garreta|club=Amorebieta
+-|Ismael Sierra|DF|Spain|wiki=Ismael Sierra Arnal|club=Teruel
+-|Juanmi|FW|Spain|wiki=Juanmi (footballer, born 1993)|club=Cádiz
+-|Rober González|FW|Spain|wiki=Rober (footballer)|club=NEC Nijmegen

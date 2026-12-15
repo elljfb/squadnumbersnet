@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/Crystal_Palace_F.C.
+# verified: false
+# captain: Dean Henderson
+[squad]
+1|Dean Henderson|GK|England
+3|Tyrick Mitchell|DF|England
+4|Chadi Riad|DF|Morocco
+5|Axel Disasi|DF|France|loan=Chelsea
+6|Jaydee Canvot|DF|France
+7|Ismaïla Sarr|FW|Senegal
+8|Jefferson Lerma|MF|Colombia
+9|Eddie Nketiah|FW|England
+10|Yeremy Pino|MF|Spain
+11|Dwight McNeil|MF|England
+12|Zavier Gozo|FW|United States
+14|Jean-Philippe Mateta|FW|France
+17|Takehiro Tomiyasu|DF|Japan
+18|Daichi Kamada|MF|Japan
+19|Will Hughes|MF|England
+20|Adam Wharton|MF|England
+21|Honest Ahanor|DF|Italy
+22|Jørgen Strand Larsen|FW|Norway
+23|Quinten Timber|MF|Netherlands
+24|Darío Osorio|FW|Chile
+25|Anan Khalaili|DF|Israel
+26|Chris Richards|DF|United States
+28|Cheick Doucouré|MF|Mali
+29|Evann Guessand|FW|Ivory Coast|loan=Aston Villa
+30|Óscar Mingueza|DF|Spain
+31|Remi Matthews|GK|England
+33|Ben Chilwell|DF|England
+44|Walter Benítez|GK|Argentina
+[loaned-out]
+-|Owen Goodman|GK|Canada
+-|Borna Sosa|DF|Croatia
+-|Rio Cardines|DF|Trinidad and Tobago
+-|Matheus França|MF|Brazil
+-|Romain Esse|FW|England
+-|Jesurun Rak-Sakyi|FW|Ghana

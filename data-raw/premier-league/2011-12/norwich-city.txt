@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Norwich_City_F.C._season
+# verified: false
+# captain: Russell Martin
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|John Ruddy|GK|England|wiki=John Ruddy
+2|Russell Martin|DF|Scotland|wiki=Russell Martin (footballer)
+3|Adam Drury|DF|England|wiki=Adam Drury (footballer, born 1978)
+4|Bradley Johnson|MF|England|wiki=Bradley Johnson
+5|Steve Morison|FW|Wales|wiki=Steve Morison
+6|Zak Whitbread|DF|United States|wiki=Zak Whitbread
+7|Andrew Crofts|MF|Wales|wiki=Andrew Crofts (footballer)
+8|James Vaughan|FW|England|wiki=James Vaughan (footballer born 1988)
+9|Grant Holt|FW|England|wiki=Grant Holt
+10|Simeon Jackson|FW|Canada|wiki=Simeon Jackson
+11|Andrew Surman|MF|England|wiki=Andrew Surman
+12|Anthony Pilkington|MF|Republic of Ireland|wiki=Anthony Pilkington
+13|Declan Rudd|GK|England|wiki=Declan Rudd
+14|Wes Hoolahan|MF|Republic of Ireland|wiki=Wes Hoolahan
+15|David Fox|MF|England|wiki=David Fox (footballer)
+17|Elliott Bennett|MF|England|wiki=Elliott Bennett
+19|Simon Lappin|MF|Scotland|wiki=Simon Lappin
+20|Leon Barnett|DF|England|wiki=Leon Barnett
+21|Aaron Wilbraham|FW|England|wiki=Aaron Wilbraham
+22|Elliott Ward|DF|England|wiki=Elliott Ward
+23|Marc Tierney|DF|Republic of Ireland|wiki=Marc Tierney
+24|Jonny Howson|MF|England|wiki=Jonathan Howson
+25|Kyle Naughton|DF|England|wiki=Kyle Naughton|club=Tottenham Hotspur
+26|Daniel Ayala|DF|Spain|wiki=Daniel Ayala (footballer)
+30|Matt Ball|MF|Northern Ireland|wiki=Matt Ball (footballer)
+31|Jed Steer|GK|England|wiki=Jed Steer
+[loaned-out]
+16|Chris Martin|FW|England|wiki=Chris Martin (footballer, born 1988)|club=Crystal Palace
+18|Korey Smith|MF|England|wiki=Korey Smith|club=Barnsley
+27|Tom Adeyemi|MF|England|wiki=Tom Adeyemi|club=Oldham Athletic
+28|George Francomb|DF|England|wiki=George Francomb|club=Hibernian
+29|Josh Dawkin|MF|Wales|wiki=Josh Dawkin|club=Kettering Town

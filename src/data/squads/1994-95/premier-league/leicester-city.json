@@ -1,0 +1,188 @@
+{
+  "season": "1994-95",
+  "competition": "premier-league",
+  "team": "leicester-city",
+  "source": "https://en.wikipedia.org/wiki/1994%E2%80%9395_Leicester_City_F.C._season",
+  "verified": false,
+  "captain": "ezy6f3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "74w98c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "esev6f",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "c68xwb",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kmmces",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ezy6f3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "4hwnnw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8vgvt9",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "xj3swv",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "j678wz",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "m7zze3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mdm3rx",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "jz7cff",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6rrcx7",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wxxpbn",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "y4e9mt",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "s8zmz7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "enjr4a",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8yfsdv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "6x6nef",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "83n68n",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "gzrgp4",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jqhdah",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "h8w9sv",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "974s2h",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "x4zbh6",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "gp3aad",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "vwrcmd",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "kfmye8",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "4pvnp9",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "nbfq5n",
+      "status": "left",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": 16,
+      "player": "enrs5x",
+      "status": "left",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 17,
+      "player": "p6fmwj",
+      "status": "left",
+      "otherClub": "Burnley",
+      "otherTeam": "burnley"
+    },
+    {
+      "number": 22,
+      "player": "7dgz6g",
+      "status": "left",
+      "otherClub": "Notts County"
+    },
+    {
+      "number": 34,
+      "player": "9pac4e",
+      "status": "left",
+      "otherClub": "Celtic"
+    }
+  ]
+}

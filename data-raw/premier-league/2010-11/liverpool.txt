@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Brad Jones|GK|Australia|wiki=Brad Jones (footballer)
+1|Diego Cavalieri|GK|Brazil|wiki=Diego Cavalieri
+2|Glen Johnson|DF|England|wiki=Glen Johnson (English footballer)
+3|Paul Konchesky|DF|England|wiki=Paul Konchesky
+4|Alberto Aquilani|MF|Italy|wiki=Alberto Aquilani
+4|Raul Meireles|MF|Portugal|wiki=Raul Meireles
+5|Daniel Agger|DF|Denmark|wiki=Daniel Agger
+6|Fábio Aurélio|DF|Brazil|wiki=Fábio Aurélio
+7|Luis Suárez|FW|Uruguay|wiki=Luis Suárez (Uruguayan footballer)
+8|Steven Gerrard|MF|England|wiki=Steven Gerrard
+9|Andy Carroll|FW|England|wiki=Andy Carroll
+9|Fernando Torres|FW|Spain|wiki=Fernando Torres
+10|Joe Cole|MF|England|wiki=Joe Cole
+12|Dani Pacheco|FW|Spain|wiki=Dani Pacheco
+14|Milan Jovanović|MF|Serbia|wiki=Milan Jovanović (footballer, born 1981)
+16|Sotirios Kyrgiakos|DF|Greece|wiki=Sotirios Kyrgiakos
+17|Maxi Rodríguez|MF|Argentina|wiki=Maxi Rodríguez
+18|Dirk Kuyt|FW|Netherlands|wiki=Dirk Kuyt
+19|Ryan Babel|FW|Netherlands|wiki=Ryan Babel
+20|Javier Mascherano|MF|Argentina|wiki=Javier Mascherano
+21|Lucas|MF|Brazil|wiki=Lucas Leiva
+22|Danny Wilson|DF|Scotland|wiki=Danny Wilson (footballer, born 1991)
+23|Jamie Carragher|DF|England|wiki=Jamie Carragher
+24|David Ngog|FW|France|wiki=David Ngog
+25|Pepe Reina|GK|Spain|wiki=Pepe Reina
+26|Jay Spearing|MF|England|wiki=Jay Spearing
+28|Christian Poulsen|MF|Denmark|wiki=Christian Poulsen
+32|Stephen Darby|DF|England|wiki=Stephen Darby
+33|Jonjo Shelvey|MF|England|wiki=Jonjo Shelvey
+34|Martin Kelly|DF|England|wiki=Martin Kelly (footballer)
+37|Martin Škrtel|DF|Slovakia|wiki=Martin Škrtel
+38|Jon Flanagan|DF|England|wiki=Jon Flanagan
+38|Lauri Dalla Valle|FW|Finland|wiki=Lauri Dalla Valle
+39|Nathan Eccleston|FW|England|wiki=Nathan Eccleston
+45|Tom Ince|FW|England|wiki=Tom Ince
+46|David Amoo|FW|England|wiki=David Amoo
+49|Jack Robinson|DF|England|wiki=Jack Robinson (footballer, born 1993)

@@ -1,0 +1,219 @@
+{
+  "season": "2023-24",
+  "competition": "la-liga",
+  "team": "girona",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Girona_FC_season",
+  "verified": false,
+  "captain": "gxte2w",
+  "entries": [
+    {
+      "number": 1,
+      "player": "nw2pdq",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "tfsxmd",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6n458z",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "ykbg9c",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "k3hymn",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "dh8gj9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gxte2w",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "zmcezn",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2htxxp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "h7geg2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "saxvt2",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "hp33jx",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "h9r95g",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "yh4ycf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "vvgvna",
+      "status": "squad",
+      "otherClub": "Troyes",
+      "otherTeam": "troyes"
+    },
+    {
+      "number": 17,
+      "player": "kk7ynn",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "emrkge",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 19,
+      "player": "2yerdg",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "fgay73",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 21,
+      "player": "cjwqfs",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "awat89",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "j2vg7k",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2dnpf5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "5cd8c5",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 26,
+      "player": "dmakbr",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "smh3pn",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "p5vpkk",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "8xfgwp",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "26agcm",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "p46edc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "x847z9",
+      "status": "loaned-out",
+      "otherClub": "Córdoba",
+      "otherTeam": "cordoba"
+    },
+    {
+      "number": null,
+      "player": "z62m23",
+      "status": "loaned-out",
+      "otherClub": "AEK Athens"
+    },
+    {
+      "number": null,
+      "player": "pdq7v4",
+      "status": "loaned-out",
+      "otherClub": "Cartagena"
+    },
+    {
+      "number": null,
+      "player": "3yjxf7",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "trmbqt",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "27zmz7",
+      "status": "loaned-out",
+      "otherClub": "Zaragoza",
+      "otherTeam": "zaragoza"
+    },
+    {
+      "number": null,
+      "player": "ewqtrm",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": null,
+      "player": "ssrwfm",
+      "status": "loaned-out",
+      "otherClub": "Barcelona Atlètic"
+    }
+  ]
+}

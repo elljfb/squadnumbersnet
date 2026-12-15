@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Southampton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Bruce Grobbelaar|GK|Zimbabwe|wiki=Bruce Grobbelaar
+2|Jason Dodd|DF|England|wiki=Jason Dodd
+3|Francis Benali|DF|England|wiki=Francis Benali
+4|Jim Magilton|MF|Northern Ireland|wiki=Jim Magilton
+5|Richard Hall|DF|England|wiki=Richard Hall (footballer)
+6|Ken Monkou|DF|Netherlands|wiki=Ken Monkou
+7|Matt Le Tissier|MF|England|wiki=Matt Le Tissier
+8|Gordon Watson|FW|England|wiki=Gordon Watson (footballer, born 1971)
+9|Neil Shipperley|FW|England|wiki=Neil Shipperley
+10|Neil Maddison|MF|England|wiki=Neil Maddison
+11|Neil Heaney|MF|England|wiki=Neil Heaney
+12|Tommy Widdrington|MF|England|wiki=Tommy Widdrington
+13|Dave Beasant|GK|England|wiki=Dave Beasant
+14|Simon Charlton|DF|England|wiki=Simon Charlton
+15|Alan Neilson|MF|Wales|wiki=Alan Neilson
+16|David Hughes|MF|England|wiki=David Hughes (footballer, born 1972)
+17|Paul Tisdale|MF|England|wiki=Paul Tisdale
+18|Craig Maskell|FW|England|wiki=Craig Maskell
+19|Mark Walters|MF|England|wiki=Mark Walters
+19|Paul Allen|MF|England|wiki=Paul Allen (footballer)
+20|Paul McDonald|DF|Scotland|wiki=Paul McDonald (Scottish footballer)
+21|Frankie Bennett|FW|England|wiki=Frankie Bennett
+22|Barry Venison|DF|England|wiki=Barry Venison
+22|Peter Whiston|DF|England|wiki=Peter Whiston
+23|Darryl Flahavan|GK|England|wiki=Darryl Flahavan
+24|Christer Warren|MF|England|wiki=Christer Warren
+25|Paul Sheerin|MF|Scotland|wiki=Paul Sheerin
+26|Matthew Robinson|DF|England|wiki=Matthew Robinson (footballer, born 1974)
+27|Matt Oakley|MF|England|wiki=Matt Oakley
+-|Derek Allan|DF|Scotland|wiki=Derek Allan

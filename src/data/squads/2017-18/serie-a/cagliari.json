@@ -1,0 +1,172 @@
+{
+  "season": "2017-18",
+  "competition": "serie-a",
+  "team": "cagliari",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Cagliari_Calcio_season",
+  "verified": false,
+  "captain": "zvs5ff",
+  "entries": [
+    {
+      "number": 1,
+      "player": "d2xzrj",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "enh4na",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "czxe7f",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zvs5ff",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nt2g7m",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "agbfr4",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "e4kp93",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "kjfrjj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "t3ezq3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2v66yv",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 16,
+      "player": "tb3n2n",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "z97k6m",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ff4zp2",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mqkfvk",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rt8eke",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "qfd52v",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4r2pc5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9kp3cr",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7a5fy5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "nmpkh5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "sym2z7",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jzm5ch",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "bjgq8c",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "kp9dmx",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8zpebf",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "24jssk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "nphv5f",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "83dfm2",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "rkyhcg",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "wccf5s",
+      "status": "squad"
+    },
+    {
+      "number": 56,
+      "player": "aqxkvk",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "3vr3cs",
+      "status": "squad"
+    }
+  ]
+}

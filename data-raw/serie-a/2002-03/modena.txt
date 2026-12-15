@@ -1,0 +1,32 @@
+# source: https://it.wikipedia.org/wiki/Modena_Football_Club_2002-2003
+# verified: false
+# captain: Marco Ballotta
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+2|Giuseppe Sculli|FW|Italy|wiki=Giuseppe Sculli
+3|Jacopo Balestri (I)|DF|Italy|wiki=Iacopo Balestri
+4|Paolo Ponzo|MF|Italy|wiki=Paolo Ponzo
+5|Mauro Mayer|DF|Italy
+6|Luca Ungari|DF|Italy
+7|Omar Milanetto|MF|Italy|wiki=Omar Milanetto
+8|Marcello Albino|MF|Italy
+9|Giacomo Ferrari|MF|Italy
+11|Andrea Fabbrini|FW|Italy|wiki=Andrea Fabbrini
+15|Diomansy Kamara|FW|Senegal|wiki=Diomansy Kamara
+16|Simone Pavan|DF|Italy|wiki=Simone Pavan
+18|Stefano Mauri|MF|Italy|wiki=Stefano Mauri
+20|Fabio Vignaroli|FW|Italy|wiki=Fabio Vignaroli
+21|Giuseppe Colucci|MF|Italy|wiki=Giuseppe Colucci (footballer)
+22|Marco Ballotta|GK|Italy|wiki=Marco Ballotta
+23|Andrea Quaglia|DF|Italy
+25|Nicola Campedelli|MF|Italy|wiki=Nicola Campedelli
+28|Adriano Zancopè|GK|Italy|wiki=Adriano Zancopè
+29|Roberto Cevoli|DF|San Marino|wiki=Roberto Cevoli
+35|Emiliano Moretti|DF|Italy|wiki=Emiliano Moretti
+53|Antonio Marasco|MF|Italy|wiki=Antonio Marasco
+77|Massimo Scoponi|MF|Italy
+[left]
+10|Rubens Pasino|MF|Italy
+19|Carlo Taldo|FW|Italy
+20|Marco Zamboni|DF|Italy|wiki=Marco Zamboni

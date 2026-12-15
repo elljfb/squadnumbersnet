@@ -1,0 +1,145 @@
+{
+  "season": "2011-12",
+  "competition": "bundesliga",
+  "team": "bayer-leverkusen",
+  "source": "https://it.wikipedia.org/wiki/Bayer_04_Leverkusen_Fu%C3%9Fball_2011-2012",
+  "verified": false,
+  "captain": "pd9w5w",
+  "entries": [
+    {
+      "number": 1,
+      "player": "hpvb4m",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "f8fz7n",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "nhgk7c",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "wxcvqm",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "hjmcd3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "pd9w5w",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "4wjj74",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "zbpjah",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ggh2hv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "yjvp56",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8f4prq",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "gbb2dv",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zce4rh",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "b27v65",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "faqekf",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "j3v59a",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5b2q9t",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8qy57g",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "neq4qn",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "grp7a6",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ys89qs",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "fqnkap",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "yb364t",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "p4jn6j",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "52ra5x",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "xsjdpb",
+      "status": "left"
+    },
+    {
+      "number": 31,
+      "player": "h3kff7",
+      "status": "left"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Sheffield_Wednesday_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kevin Pressman|GK|England|wiki=Kevin Pressman
+2|Peter Atherton|DF|England|wiki=Peter Atherton (footballer)
+3|Ian Nolan|DF|Northern Ireland|wiki=Ian Nolan
+4|Mark Pembridge|MF|Wales|wiki=Mark Pembridge
+5|Jon Newsome|DF|England|wiki=Jon Newsome
+6|Des Walker|DF|England|wiki=Des Walker
+7|Guy Whittingham|FW|England|wiki=Guy Whittingham
+8|Benito Carbone|FW|Italy|wiki=Benito Carbone
+8|Mark Bright|FW|England|wiki=Mark Bright
+9|David Hirst|FW|England|wiki=David Hirst (footballer)
+10|Andy Booth|FW|England|wiki=Andy Booth
+11|Regi Blinker|MF|Netherlands|wiki=Regi Blinker
+12|Graham Hyde|MF|England|wiki=Graham Hyde
+13|Matt Clarke|GK|England|wiki=Matt Clarke (footballer, born 1973)
+14|Steve Nicol|DF|Scotland|wiki=Steve Nicol
+16|John Sheridan|MF|Republic of Ireland|wiki=John Sheridan (footballer)
+17|Lee Briscoe|DF|England|wiki=Lee Briscoe
+18|Dejan Stefanović|DF|FR Yugoslavia|wiki=Dejan Stefanović
+19|Scott Oakes|MF|England|wiki=Scott Oakes
+20|Wayne Collins|MF|England|wiki=Wayne Collins (footballer)
+21|Ryan Jones|MF|Wales|wiki=Ryan Jones (footballer, born 1973)
+22|O'Neill Donaldson|FW|England|wiki=O'Neill Donaldson
+23|Mike Williams|FW|England|wiki=Mike Williams (footballer, born 1969)
+24|Brian Linighan|DF|England|wiki=Brian Linighan
+25|Ritchie Humphreys|MF|England|wiki=Ritchie Humphreys
+26|Orlando Trustfull|MF|Netherlands|wiki=Orlando Trustfull
+[left]
+15|Chris Waddle|MF|England|wiki=Chris Waddle|club=Falkirk

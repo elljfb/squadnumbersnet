@@ -1,0 +1,188 @@
+{
+  "season": "2001-02",
+  "competition": "bundesliga",
+  "team": "wolfsburg",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_VfL_Wolfsburg_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "cmk62z",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "c6b4xw",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8g73y4",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "fz4f7v",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7v3z67",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "s8dt2d",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "t2pe6n",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qtc2wt",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mcemdn",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xm3jrs",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "wepfx4",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hfv9gm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ed2g72",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2rftc3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "3n4f78",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "6d4pnb",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "fmsx53",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ftv5sb",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "er728t",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "kd3zaw",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "mhhzgx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pm7y76",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "9gbcfg",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "86ce4c",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "rvgf4b",
+      "status": "squad",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": 27,
+      "player": "aa6wg8",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "92rwd5",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "d9495w",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "6s663p",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "pv6f43",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "tad2ve",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "jk43nm",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "6rpcj3",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "3r5a22",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gj2pra",
+      "status": "left",
+      "otherClub": "Energie Cottbus",
+      "otherTeam": "energie-cottbus"
+    }
+  ]
+}

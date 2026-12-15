@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David de Gea|GK|Spain|wiki=David de Gea
+2|Victor Lindelöf|DF|Sweden|wiki=Victor Lindelöf
+3|Eric Bailly|DF|Ivory Coast|wiki=Eric Bailly
+4|Phil Jones|DF|England|wiki=Phil Jones (footballer, born 1992)
+5|Harry Maguire|DF|England|wiki=Harry Maguire
+6|Paul Pogba|MF|France|wiki=Paul Pogba
+7|Cristiano Ronaldo|FW|Portugal|wiki=Cristiano Ronaldo
+8|Juan Mata|MF|Spain|wiki=Juan Mata
+9|Anthony Martial|FW|France|wiki=Anthony Martial
+10|Marcus Rashford|FW|England|wiki=Marcus Rashford
+11|Mason Greenwood|FW|England|wiki=Mason Greenwood
+13|Lee Grant|GK|England|wiki=Lee Grant (footballer, born 1983)
+14|Jesse Lingard|MF|England|wiki=Jesse Lingard
+15|Andreas Pereira|MF|Brazil|wiki=Andreas Pereira
+16|Amad Diallo|FW|Ivory Coast|wiki=Amad Diallo
+17|Fred|MF|Brazil|wiki=Fred (footballer, born 1993)
+18|Bruno Fernandes|MF|Portugal|wiki=Bruno Fernandes
+19|Raphaël Varane|DF|France|wiki=Raphaël Varane
+20|Diogo Dalot|DF|Portugal|wiki=Diogo Dalot
+21|Daniel James|MF|Wales|wiki=Daniel James (footballer)
+21|Edinson Cavani|FW|Uruguay|wiki=Edinson Cavani
+22|Tom Heaton|GK|England|wiki=Tom Heaton
+23|Luke Shaw|DF|England|wiki=Luke Shaw
+25|Jadon Sancho|FW|England|wiki=Jadon Sancho
+26|Dean Henderson|GK|England|wiki=Dean Henderson
+27|Alex Telles|DF|Brazil|wiki=Alex Telles
+29|Aaron Wan-Bissaka|DF|England|wiki=Aaron Wan-Bissaka
+31|Nemanja Matić|MF|Serbia|wiki=Nemanja Matić
+33|Brandon Williams|DF|England|wiki=Brandon Williams (footballer)
+34|Donny van de Beek|MF|Netherlands|wiki=Donny van de Beek
+36|Anthony Elanga|FW|Sweden|wiki=Anthony Elanga
+37|James Garner|MF|England|wiki=James Garner (footballer, born 2001)
+39|Scott McTominay|MF|Scotland|wiki=Scott McTominay
+43|Teden Mengi|DF|England|wiki=Teden Mengi
+46|Hannibal Mejbri|MF|Tunisia|wiki=Hannibal Mejbri
+47|Shola Shoretire|FW|England|wiki=Shola Shoretire
+51|Matěj Kovář|GK|Czech Republic|wiki=Matěj Kovář
+72|Charlie Savage|MF|Wales|wiki=Charlie Savage (footballer)
+73|Zidane Iqbal|MF|Iraq|wiki=Zidane Iqbal
+75|Alejandro Garnacho|FW|Argentina|wiki=Alejandro Garnacho

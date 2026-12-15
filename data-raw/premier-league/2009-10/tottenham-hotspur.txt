@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Michael Dawson
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Heurelho Gomes|GK|Brazil|wiki=Heurelho Gomes
+3|Gareth Bale|DF|Wales|wiki=Gareth Bale
+4|Younes Kaboul|DF|France|wiki=Younes Kaboul
+5|David Bentley|MF|England|wiki=David Bentley
+6|Tom Huddlestone|MF|England|wiki=Tom Huddlestone
+7|Aaron Lennon|MF|England|wiki=Aaron Lennon
+8|Jermaine Jenas|MF|England|wiki=Jermaine Jenas
+9|Roman Pavlyuchenko|FW|Russia|wiki=Roman Pavlyuchenko
+12|Wilson Palacios|MF|Honduras|wiki=Wilson Palacios
+13|Jimmy Walker|GK|England|wiki=Jimmy Walker (footballer, born 1973)
+14|Luka Modrić|MF|Croatia|wiki=Luka Modrić
+15|Peter Crouch|FW|England|wiki=Peter Crouch
+17|Eiður Guðjohnsen|FW|Iceland|wiki=Eiður Guðjohnsen|club=Monaco
+18|Jermain Defoe|FW|England|wiki=Jermain Defoe
+19|Sébastien Bassong|DF|Cameroon|wiki=Sébastien Bassong
+20|Michael Dawson|DF|England|wiki=Michael Dawson (footballer)
+21|Niko Kranjčar|MF|Croatia|wiki=Niko Kranjčar
+22|Vedran Ćorluka|DF|Croatia|wiki=Vedran Ćorluka
+23|Carlo Cudicini|GK|Italy|wiki=Carlo Cudicini
+25|Danny Rose|MF|England|wiki=Danny Rose (footballer, born 1990)
+26|Ledley King|DF|England|wiki=Ledley King
+27|Ben Alnwick|GK|England|wiki=Ben Alnwick
+28|Kyle Walker|DF|England|wiki=Kyle Walker
+30|Dorian Dervite|DF|France|wiki=Dorian Dervite
+32|Benoît Assou-Ekotto|DF|Cameroon|wiki=Benoît Assou-Ekotto
+39|Jonathan Woodgate|DF|England|wiki=Jonathan Woodgate

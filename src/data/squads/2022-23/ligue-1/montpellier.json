@@ -1,0 +1,203 @@
+{
+  "season": "2022-23",
+  "competition": "ligue-1",
+  "team": "montpellier",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Montpellier_HSC_season",
+  "verified": false,
+  "captain": "x256bm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mkhv96",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "fjtws3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8vbftg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "ryr6wj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "m3283y",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "fmben8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gadayg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "kfarye",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8qb4rn",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "x256bm",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "vq5xdj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7chve5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "h75tzd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9asxaz",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9xsezt",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "r7gd46",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6peh5g",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "e95seh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7nek6x",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "4z7nxd",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "qw6r3n",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "28afsz",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "yp2y7g",
+      "status": "squad",
+      "otherClub": "Club Brugge"
+    },
+    {
+      "number": 28,
+      "player": "3sra76",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "4mywee",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "f2w6n4",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "kgme73",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "fkz7pc",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "6fbxca",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "ythpc3",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "jxjb94",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "nvj75r",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "3ws4eg",
+      "status": "squad"
+    },
+    {
+      "number": 75,
+      "player": "yz38c8",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "9bwqrh",
+      "status": "squad",
+      "otherClub": "Vitória de Guimarães"
+    },
+    {
+      "number": 90,
+      "player": "epv2vj",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "cgepft",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "vcz9w6",
+      "status": "loaned-out",
+      "otherClub": "Thun"
+    }
+  ]
+}

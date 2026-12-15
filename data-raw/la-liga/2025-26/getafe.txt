@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Getafe_CF_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jiří Letáček|GK|Czech Republic|wiki=Jiří Letáček
+2|Djené|DF|Togo|wiki=Djené
+3|Abdel Abqar|DF|Morocco|wiki=Abdel Abqar
+5|Luis Milla|MF|Spain|wiki=Luis Milla (footballer, born 1994)
+6|Mario Martín|MF|Spain|wiki=Mario Martín|club=Real Madrid
+7|Juanmi|FW|Spain|wiki=Juanmi (footballer, born 1993)
+8|Mauro Arambarri|MF|Uruguay|wiki=Mauro Arambarri
+9|Borja Mayoral|FW|Spain|wiki=Borja Mayoral
+10|Martín Satriano|FW|Uruguay|wiki=Martín Satriano|club=Lyon
+11|Abu Kamara|FW|England|wiki=Abu Kamara (footballer, born 2003)|club=Hull City
+12|Allan Nyom|DF|Cameroon|wiki=Allan Nyom
+13|David Soria|GK|Spain|wiki=David Soria
+14|Javi Muñoz|MF|Spain|wiki=Javier Muñoz (Spanish footballer)
+15|Sebastián Boselli|DF|Uruguay|wiki=Sebastián Boselli|club=River Plate
+16|Diego Rico|DF|Spain|wiki=Diego Rico
+17|Kiko Femenía|DF|Spain|wiki=Kiko Femenía
+18|Álex Sancris|FW|Spain|wiki=Álex Sancris
+19|Luis Vázquez|FW|Argentina|wiki=Luis Vázquez (footballer)|club=Anderlecht
+20|Veljko Birmančević|FW|Serbia|wiki=Veljko Birmančević|club=Sparta Prague
+21|Juan Iglesias|DF|Spain|wiki=Juan Iglesias
+22|Domingos Duarte|DF|Portugal|wiki=Domingos Duarte
+23|Adrián Liso|FW|Spain|wiki=Adrián Liso|club=Zaragoza
+24|Zaid Romero|DF|Argentina|wiki=Zaid Romero|club=Club Brugge
+26|Davinchi|DF|Spain|wiki=Davinchi
+[loaned-out]
+-|Christantus Uche|MF|Nigeria|wiki=Christantus Uche|club=Crystal Palace
+-|Coba da Costa|FW|Spain|wiki=Coba da Costa|club=Anderlecht
+-|Juan Berrocal|DF|Spain|wiki=Juan Berrocal|club=Atlanta United
+-|Peter González|FW|Dominican Republic|wiki=Peter González (footballer)|club=Valladolid
+-|Sebas Salazar|FW|Spain|wiki=Sebastián Salazar Trujillo|club=Villarreal B
+-|Yvan Neyou|MF|Cameroon|wiki=Yvan Neyou|club=Al-Okhdood

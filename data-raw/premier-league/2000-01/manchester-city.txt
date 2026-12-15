@@ -1,0 +1,56 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Manchester_City_F.C._season
+# verified: false
+# captain: Alf-Inge Haaland
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Nicky Weaver|GK|England|wiki=Nicky Weaver
+2|Lee Crooks|DF|England|wiki=Lee Crooks
+3|Richard Edghill|DF|England|wiki=Richard Edghill
+4|Gerard Wiekens|MF|Netherlands|wiki=Gerard Wiekens
+5|Andy Morrison|DF|Scotland|wiki=Andy Morrison
+6|Kevin Horlock|MF|Northern Ireland|wiki=Kevin Horlock
+7|Spencer Prior|DF|England|wiki=Spencer Prior
+8|Ian Bishop|MF|England|wiki=Ian Bishop (footballer)
+9|Paul Dickov|FW|Scotland|wiki=Paul Dickov
+10|Shaun Goater|FW|Bermuda|wiki=Shaun Goater
+11|Terry Cooke|MF|England|wiki=Terry Cooke
+12|Andrei Kanchelskis|MF|Russia|wiki=Andrei Kanchelskis|club=Rangers
+12|Danny Allsopp|FW|Australia|wiki=Danny Allsopp
+13|Tommy Wright|GK|Northern Ireland|wiki=Tommy Wright (footballer, born 1963)
+14|Gareth Taylor|FW|Wales|wiki=Gareth Taylor
+15|Alf-Inge Haaland|DF|Norway|wiki=Alf-Inge Haaland
+16|Paul Ritchie|DF|Scotland|wiki=Paul Ritchie (footballer born 1975)
+16|Paul Ritchie|DF|Scotland|wiki=Paul Ritchie (footballer, born 1975)
+17|Jim Whitley|MF|Northern Ireland|wiki=Jim Whitley
+18|Jeff Whitley|MF|Northern Ireland|wiki=Jeff Whitley
+19|Danny Tiatto|MF|Australia|wiki=Danny Tiatto
+20|Carlo Nash|GK|England|wiki=Carlo Nash
+21|Darren Huckerby|FW|England|wiki=Darren Huckerby
+22|George Weah|FW|Liberia|wiki=George Weah
+22|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne
+23|Paulo Wanchope|FW|Costa Rica|wiki=Paulo Wanchope
+24|Steve Howey|DF|England|wiki=Steve Howey (footballer)
+25|Richard Jobson|DF|England|wiki=Richard Jobson (footballer)
+26|Richard McKinney|GK|Republic of Ireland|wiki=Richard McKinney (footballer)
+27|Egil Østenstad|FW|Norway|wiki=Egil Østenstad|club=Blackburn Rovers
+28|Tony Grant|MF|England|wiki=Tony Grant (English footballer)
+29|Shaun Wright-Phillips|MF|England|wiki=Shaun Wright-Phillips
+30|Steven Hodgson|GK|England
+31|Laurent Charvet|DF|France|wiki=Laurent Charvet
+32|Leon Mike|FW|England|wiki=Leon Mike
+33|Chris Killen|FW|New Zealand|wiki=Chris Killen
+34|Mark Kennedy|MF|Republic of Ireland|wiki=Mark Kennedy (footballer, born 1976)
+35|Brian Murphy|GK|Republic of Ireland|wiki=Brian Murphy (soccer player)
+36|Danny Granville|DF|England|wiki=Danny Granville
+37|Terry Dunfield|MF|Canada|wiki=Terry Dunfield
+38|Rhys Day|DF|Wales|wiki=Rhys Day
+39|Dickson Etuhu|MF|Nigeria|wiki=Dickson Etuhu
+40|Chris Shuker|MF|England|wiki=Chris Shuker
+[left]
+12|Daniel Allsopp|FW|Australia|wiki=Daniel Allsopp|club=Notts County
+13|Tommy Wright|GK|Northern Ireland|wiki=Tommy Wright (Northern Ireland footballer)|club=Bolton Wanderers
+20|Gary Mason|MF|Scotland|wiki=Gary Mason (footballer)|club=Dunfermline Athletic
+21|Nick Fenton|DF|England|wiki=Nick Fenton|club=Notts County
+27|Shaun Holmes|DF|Republic of Ireland|wiki=Shaun Holmes
+31|David Laycock|MF|England
+37|Robert Taylor|FW|England|wiki=Robert Taylor (footballer, born 1971)|club=Wolverhampton Wanderers

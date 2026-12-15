@@ -1,0 +1,46 @@
+# source: https://it.wikipedia.org/wiki/Udinese_Calcio_1999-2000
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Luigi Turci|GK|Italy|wiki=Luigi Turci
+2|Gilberto D'Ignazio Pulpito|DF|Italy
+3|Antonio Orefice|DF|Italy
+4|Valerio Bertotto|DF|Italy|wiki=Valerio Bertotto
+5|Andrea Sottil|DF|Italy|wiki=Andrea Sottil
+6|Mohammed Gargo|DF|Ghana|wiki=Mohammed Gargo
+7|Stefano Fiore|MF|Italy|wiki=Stefano Fiore
+8|Henry van der Vegt|MF|Netherlands|wiki=Henry van der Vegt
+9|Roberto Sosa|FW|Argentina|wiki=Roberto Sosa (Argentine footballer)
+10|Tomas Locatelli|MF|Italy|wiki=Tomas Locatelli
+12|Olivier Renard|GK|Belgium|wiki=Olivier Renard
+13|Régis Genaux|DF|Belgium|wiki=Régis Genaux
+14|Vittorio Micolucci|DF|Italy|wiki=Vittorio Micolucci
+15|Marco Zanchi|DF|Italy|wiki=Marco Zanchi
+16|Giuliano Giannichedda|MF|Italy|wiki=Giuliano Giannichedda
+17|Mauro Esposito|FW|Italy|wiki=Mauro Esposito
+18|Zlatan Muslimović|FW|Bosnia and Herzegovina|wiki=Zlatan Muslimović
+19|Martin Jørgensen|MF|Denmark|wiki=Martin Jørgensen
+20|Roberto Muzzi|FW|Italy|wiki=Roberto Muzzi
+21|Alberto|MF|Brazil|wiki=Alberto Valentim
+22|Morgan De Sanctis|GK|Italy|wiki=Morgan De Sanctis
+23|Morten Bisgaard|MF|Denmark|wiki=Morten Bisgaard
+24|David Pizarro|MF|Chile|wiki=David Pizarro
+25|Mauricio Pineda|MF|Argentina|wiki=Mauricio Pineda (footballer, born 1975)
+26|Fabio Pittilino|DF|Italy
+27|Thomas Manfredini|DF|Italy|wiki=Thomas Manfredini
+28|Warley|FW|Brazil|wiki=Warley (footballer, born 1978)
+29|Massimo Margiotta|FW|Venezuela|wiki=Massimo Margiotta
+30|Marco Zamboni|DF|Italy|wiki=Marco Zamboni
+31|Armando Perna|DF|Italy|wiki=Armando Perna
+32|Alessandro Noselli|FW|Italy
+34|Abdoulaye Camara|DF|Mali|wiki=Abdoulaye Camara (footballer, born 1980)
+35|Stephen Appiah|MF|Ghana|wiki=Stephen Appiah
+36|Ousmane Sanda Sanda|FW|Cameroon
+[left]
+3|Delio Toledo|DF|Paraguay|wiki=Delio Toledo
+11|Paolo Poggi|FW|Italy|wiki=Paolo Poggi
+14|Jorginho Paulista|DF|Brazil|wiki=Jorginho Paulista
+21|Maurizio Bedin|MF|Italy|wiki=Maurizio Bedin
+26|Vito Lasalandra|MF|Italy
+33|Feliciano Magro|MF|Switzerland|wiki=Feliciano Magro

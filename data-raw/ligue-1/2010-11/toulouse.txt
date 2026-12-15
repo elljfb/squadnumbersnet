@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Toulouse_Football_Club_2010-2011
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Mathieu Valverde|GK|France|wiki=Mathieu Valverde
+2|Mohamed Fofana|DF|France|wiki=Mohamed Fofana (footballer, born March 1985)
+3|Daniel Congré|DF|France|wiki=Daniel Congré
+4|Mauro Cetto|DF|Argentina|wiki=Mauro Cetto
+5|Paulo Machado|MF|Portugal|wiki=Paulo Machado
+6|Antoine Devaux|MF|France|wiki=Antoine Devaux
+7|Fodé Mansaré|FW|Guinea|wiki=Fodé Mansaré
+8|Étienne Didot|MF|France|wiki=Étienne Didot
+9|Yannis Tafer|FW|France|wiki=Yannis Tafer
+11|Federico Santander|FW|Paraguay|wiki=Federico Santander
+12|Cheikh M'Bengue|DF|Senegal|wiki=Cheikh M'Bengue
+14|Pantxi Sirieix|MF|France|wiki=Pantxi Sirieix
+16|Marc Vidal|GK|France
+17|Jean-Joël Perrier-Doumbé|DF|Cameroon|wiki=Jean-Joël Perrier-Doumbé
+18|Søren Larsen|FW|Denmark|wiki=Søren Larsen
+21|Adrián Gunino|DF|Uruguay|wiki=Adrián Gunino
+22|Moussa Sissoko|MF|France|wiki=Moussa Sissoko
+22|Xavier Pentecôte|FW|France|wiki=Xavier Pentecôte
+25|Daniel Braaten|FW|Norway|wiki=Daniel Braaten
+26|Wissam Ben Yedder|MF|France|wiki=Wissam Ben Yedder
+27|Franck Tabanou|MF|France|wiki=Franck Tabanou
+28|Florian Aigouy|DF|France
+29|Étienne Capoue|MF|France|wiki=Étienne Capoue
+30|Yohann Pelé|GK|France|wiki=Yohann Pelé
+31|Ali Ahamada|GK|France|wiki=Ali Ahamada
+32|Rédah Atassi|DF|Morocco|wiki=Rédah Atassi
+33|Mickaël Firmin|DF|France|wiki=Mickaël Firmin
+34|Adrien Regattin|DF|France|wiki=Adrien Regattin
+35|Ahmed Soukouna|FW|France
+40|Luis Mejía|GK|Panama|wiki=Luis Mejía
+[left]
+13|Dany Nounkeu|DF|Cameroon|wiki=Dany Nounkeu
+21|André-Pierre Gignac|FW|France|wiki=André-Pierre Gignac

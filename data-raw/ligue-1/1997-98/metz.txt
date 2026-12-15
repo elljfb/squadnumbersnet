@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Football_Club_de_Metz_1997-1998
+# verified: false
+# captain: Sylvain Kastendeuch
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Lionel Letizi|GK|France|wiki=Lionel Letizi
+2|Pascal Pierre|DF|France|wiki=Pascal Pierre
+3|Philippe Gaillot|DF|France|wiki=Philippe Gaillot (footballer)
+4|Rigobert Song|DF|Cameroon|wiki=Rigobert Song
+5|Sylvain Kastendeuch|DF|France|wiki=Sylvain Kastendeuch
+6|Cyrille Serredszum|DF|France
+7|Robert Pirès|MF|France|wiki=Robert Pires
+8|Jocelyn Blanchard|MF|France|wiki=Jocelyn Blanchard
+9|Vladan Lukić|FW|Yugoslavia|wiki=Vladan Lukić
+10|Frédéric Meyrieu|MF|France|wiki=Frédéric Meyrieu
+11|Mihály Tóth|FW|Hungary|wiki=Mihály Tóth (footballer, born 1974)
+12|Grégory Proment|MF|France|wiki=Grégory Proment
+13|Stéphane Rondelaere|DF|France
+14|Geoffray Toyes|DF|France|wiki=Geoffray Toyes
+16|André Biancarelli|GK|France|wiki=André Biancarelli
+17|Franck Histilloles|FW|France
+18|Jeff Strasser|MF|Luxembourg|wiki=Jeff Strasser
+19|Stéphane Roda|MF|France
+20|Didier Neumann|MF|France
+21|Bruno Rodriguez|FW|France|wiki=Bruno Rodriguez (footballer)
+22|Stéphane Leoni|DF|France
+23|Moussa Latoundji|MF|Benin|wiki=Moussa Latoundji
+24|Louis Saha|FW|France|wiki=Louis Saha
+25|Danny Boffin|MF|Belgium|wiki=Danny Boffin
+27|Jonathan Jäger|FW|France|wiki=Jonathan Jäger
+28|Stéphane Morisot|DF|France
+30|Christophe Eggimann|GK|France
+[left]
+11|Amara Traoré|FW|Senegal|wiki=Amara Traoré

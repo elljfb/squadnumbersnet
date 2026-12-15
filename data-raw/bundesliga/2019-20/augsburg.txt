@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_FC_Augsburg_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Andreas Luthe|GK|Germany|wiki=Andreas Luthe
+2|Stephan Lichtsteiner|DF|Switzerland|wiki=Stephan Lichtsteiner
+3|Mads Valentin|DF|Denmark|wiki=Mads Valentin
+4|Felix Götze|MF|Germany|wiki=Felix Götze
+5|Marek Suchý|DF|Czech Republic|wiki=Marek Suchý
+6|Jeffrey Gouweleeuw|DF|Netherlands|wiki=Jeffrey Gouweleeuw
+7|Florian Niederlechner|FW|Germany|wiki=Florian Niederlechner
+8|Rani Khedira|MF|Germany|wiki=Rani Khedira
+9|Sergio Córdova|FW|Venezuela|wiki=Sergio Córdova
+10|Daniel Baier|MF|Germany|wiki=Daniel Baier
+11|Michael Gregoritsch|FW|Austria|wiki=Michael Gregoritsch
+13|Fabian Giefer|GK|Germany|wiki=Fabian Giefer
+14|Jan Morávek|MF|Czech Republic|wiki=Jan Morávek
+15|Jozo Stanić|DF|Croatia|wiki=Jozo Stanić
+16|Ruben Vargas|MF|Switzerland|wiki=Ruben Vargas
+17|Noah Sarenren Bazee|FW|Nigeria|wiki=Noah Sarenren Bazee
+18|Tin Jedvaj|DF|Croatia|wiki=Tin Jedvaj|club=Bayer Leverkusen
+19|Felix Uduokhai|DF|Germany|wiki=Felix Uduokhai|club=VfL Wolfsburg
+20|Julian Schieber|FW|Germany|wiki=Julian Schieber
+21|Tomáš Koubek|GK|Czech Republic|wiki=Tomáš Koubek
+22|Iago|DF|Brazil|wiki=Iago Amaral Borduchi
+23|Marco Richter|MF|Germany|wiki=Marco Richter
+24|Fredrik Jensen|MF|Finland|wiki=Fredrik Jensen (footballer, born 1997)
+25|Carlos Gruezo|MF|Ecuador|wiki=Carlos Gruezo (footballer, born 1995)
+26|Simon Asta|DF|Germany|wiki=Simon Asta
+27|Alfreð Finnbogason|FW|Iceland|wiki=Alfreð Finnbogason
+28|André Hahn|MF|Germany|wiki=André Hahn
+29|Eduard Löwen|MF|Germany|wiki=Eduard Löwen|club=Hertha BSC
+30|Caiuby|MF|Brazil|wiki=Caiuby
+31|Philipp Max|DF|Germany|wiki=Philipp Max
+32|Raphael Framberger|DF|Germany|wiki=Raphael Framberger
+34|Georg Teigl|MF|Austria|wiki=Georg Teigl
+35|Cheon Seong-hoon|FW|South Korea
+36|Reece Oxford|DF|England|wiki=Reece Oxford
+37|Maurice Malone|FW|Germany|wiki=Maurice Malone
+39|Benjamin Leneis|GK|Germany
+40|Tim Rieder|DF|Germany|wiki=Tim Rieder
+[loaned-out]
+-|Kevin Danso|DF|Austria|wiki=Kevin Danso|club=Southampton

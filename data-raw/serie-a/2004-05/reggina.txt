@@ -1,0 +1,41 @@
+# source: https://it.wikipedia.org/wiki/Reggina_Calcio_2004-2005
+# verified: false
+# captain: Mozart
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Nicola Pavarini|GK|Italy|wiki=Nicola Pavarini
+2|Juriy Cannarsa|DF|Italy|wiki=Juriy Cannarsa
+3|Iacopo Balestri|DF|Italy|wiki=Iacopo Balestri
+4|Felice Piccolo|DF|Italy|wiki=Felice Piccolo
+5|Carlos Humberto Paredes|MF|Paraguay|wiki=Carlos Paredes (footballer)
+6|Marco Zamboni|DF|Italy|wiki=Marco Zamboni
+8|Salvatore Soviero|GK|Italy
+9|Marco Borriello|FW|Italy|wiki=Marco Borriello
+10|Shunsuke Nakamura|MF|Japan|wiki=Shunsuke Nakamura
+14|Ivan Franceschini|DF|Italy|wiki=Ivan Franceschini
+15|Ilyas Zeytulaev|FW|Uzbekistan|wiki=Ilyos Zeytulayev
+18|Giuseppe Colucci|MF|Italy|wiki=Giuseppe Colucci (footballer)
+19|Giacomo Tedesco|MF|Italy|wiki=Giacomo Tedesco
+20|Giandomenico Mesto|MF|Italy|wiki=Giandomenico Mesto
+21|Emiliano Bonazzoli|FW|Italy|wiki=Emiliano Bonazzoli
+22|Mozart|MF|Brazil|wiki=Mozart (footballer)
+23|Ricardo Esteves|DF|Portugal|wiki=Ricardo Esteves
+29|Gaetano De Rosa|DF|Italy|wiki=Gaetano De Rosa
+30|Fabio Ceravolo|FW|Italy|wiki=Fabio Ceravolo
+31|Francesco Cosenza|DF|Italy|wiki=Francesco Cosenza
+32|Simone Missiroli|MF|Italy|wiki=Simone Missiroli
+33|Salvatore Scoppetta|DF|Italy
+34|Gaetano Ungaro|DF|Italy
+35|Bartolomeo Versace|MF|Italy
+36|Alberto Baggio|MF|Italy
+37|Nello Gambi|DF|Italy
+48|Giacomo Mazzi|GK|Italy
+77|Viktor Budjanskij|MF|Russia|wiki=Viktor Budyanskiy
+87|Agostino Spicuzza|GK|Italy
+88|Ivan Castiglia|MF|Italy|wiki=Ivan Castiglia
+[left]
+7|Ricardo Verón|MF|Argentina|wiki=Ricardo Verón
+11|Massimo Ganci|FW|Italy|wiki=Massimo Ganci
+16|Davide Dionigi|FW|Italy|wiki=Davide Dionigi
+26|Giovanni Morabito|DF|Italy|wiki=Giovanni Morabito

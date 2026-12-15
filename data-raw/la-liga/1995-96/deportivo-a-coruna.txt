@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# captain: Fran
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Francisco Liaño|GK|Spain|wiki=Francisco Liaño
+2|Voro|DF|Spain|wiki=Voro (footballer)
+3|Luis López Rekarte|DF|Spain|wiki=Luis López Rekarte
+4|José Luis Ribera|DF|Spain|wiki=José Luis Ribera
+5|Miroslav Đukić|DF|FR Yugoslavia|wiki=Miroslav Đukić
+6|Paco Jémez|DF|Spain|wiki=Paco Jémez
+7|Nando|DF|Spain|wiki=Nando (footballer, born May 1967)
+8|Alfredo Santaelena|MF|Spain|wiki=Alfredo Santaelena
+9|Dmitri Radchenko|FW|Russia|wiki=Dmitri Radchenko
+10|Fran|MF|Spain|wiki=Fran (footballer, born 1969)
+11|Bebeto|FW|Brazil|wiki=Bebeto
+12|Donato|MF|Spain|wiki=Donato (footballer)
+13|Agustín Elduayen|GK|Spain|wiki=Agustín Elduayen
+14|Txiki Begiristain|MF|Spain|wiki=Txiki Begiristain
+15|Mauro Silva|MF|Brazil|wiki=Mauro Silva
+16|Javier Manjarín|FW|Spain|wiki=Javier Manjarín
+17|Francisco Villarroya|DF|Spain|wiki=Francisco Villarroya
+18|Rafael Martín Vázquez|MF|Spain|wiki=Rafael Martín Vázquez
+19|Adolfo Aldana|MF|Spain|wiki=Adolfo Aldana
+20|Riesco|FW|Spain|wiki=Pedro Riesco
+21|Branko Milovanović|MF|FR Yugoslavia|wiki=Branko Milovanović
+22|Juan Canales|GK|Spain|wiki=Juan Canales
+23|David Fernández|FW|Spain|wiki=David Fernández (footballer, born 1976)
+24|Emilio Viqueira|MF|Spain|wiki=Emilio Viqueira
+25|Braulio|FW|Spain
+30|Maikel|FW|Spain|wiki=Maikel Hermann
+31|José Manuel Aira|DF|Spain|wiki=José Manuel Aira
+-|Juan Luis Cascallar|MF|Spain

@@ -1,0 +1,174 @@
+{
+  "season": "2016-17",
+  "competition": "la-liga",
+  "team": "alaves",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Deportivo_Alav%C3%A9s_season",
+  "verified": false,
+  "captain": "wg2dh7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "fb778z",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "eh6w96",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "m5mhxh",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 3,
+      "player": "stya7d",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vc29hk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7m5579",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "dhcaq3",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 7,
+      "player": "sx9mpa",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 8,
+      "player": "th8cd3",
+      "status": "squad",
+      "otherClub": "Levante",
+      "otherTeam": "levante"
+    },
+    {
+      "number": 9,
+      "player": "gstggk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ts6vd2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "b9cpzr",
+      "status": "squad",
+      "otherClub": "Shanghai Shenhua"
+    },
+    {
+      "number": 11,
+      "player": "s7b948",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "kcxgvj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "bc69ye",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 14,
+      "player": "43j2mv",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4rz2f9",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 16,
+      "player": "weywrh",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ncr3ag",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bydc78",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wg2dh7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5qvzws",
+      "status": "squad",
+      "otherClub": "Levante",
+      "otherTeam": "levante"
+    },
+    {
+      "number": 21,
+      "player": "6fyb9v",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "hcexvg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "p7yqce",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "kw64c6",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "y7s3hr",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ewdxyk",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "gaetkj",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "5jr84r",
+      "status": "squad"
+    }
+  ]
+}

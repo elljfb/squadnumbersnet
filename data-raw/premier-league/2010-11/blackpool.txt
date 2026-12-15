@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Blackpool_F.C._season
+# verified: false
+# captain: Charlie Adam
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Paul Rachubka|GK|England|wiki=Paul Rachubka
+2|Danny Coid|DF|England|wiki=Danny Coid
+3|Stephen Crainey|DF|Scotland|wiki=Stephen Crainey
+4|Keith Southern|MF|England|wiki=Keith Southern
+5|Neal Eardley|DF|Wales|wiki=Neal Eardley
+6|Ian Evatt|DF|England|wiki=Ian Evatt
+9|Marlon Harewood|FW|England|wiki=Marlon Harewood
+10|Brett Ormerod|FW|England|wiki=Brett Ormerod
+11|David Vaughan|MF|Wales|wiki=David Vaughan (footballer)
+12|Gary Taylor-Fletcher|MF|England|wiki=Gary Taylor-Fletcher
+13|Mark Halstead|GK|England|wiki=Mark Halstead
+14|Elliot Grandin|MF|France|wiki=Elliot Grandin
+15|Alex Baptiste|DF|England|wiki=Alex Baptiste
+16|Luke Varney|FW|England|wiki=Luke Varney|club=Derby County
+17|Chris Basham|MF|England|wiki=Chris Basham
+18|Jason Euell|FW|Jamaica|wiki=Jason Euell
+19|Ludovic Sylvestre|MF|France|wiki=Ludovic Sylvestre
+20|Craig Cathcart|DF|Northern Ireland|wiki=Craig Cathcart
+21|Matt Gilks|GK|Scotland|wiki=Matt Gilks
+21|Matthew Gilks|GK|Scotland|wiki=Matthew Gilks
+23|Matt Phillips|MF|England|wiki=Matt Phillips
+24|Rob Edwards|DF|Wales|wiki=Rob Edwards (footballer, born 1982)
+26|Charlie Adam|MF|Scotland|wiki=Charlie Adam
+27|Ishmel Demontagnac|MF|England|wiki=Ishmel Demontagnac
+28|Richard Kingson|GK|Ghana|wiki=Richard Kingson
+29|David Carney|MF|Australia|wiki=David Carney
+30|Stephen Husband|MF|Scotland|wiki=Stephen Husband
+31|Dekel Keinan|DF|Israel|wiki=Dekel Keinan
+32|Tom Barkhuizen|FW|England|wiki=Tom Barkhuizen
+33|Josh Roberts|DF|England
+33|Josh Roberts|MF|Wales|wiki=Josh Roberts (footballer)
+34|Liam Tomsett|MF|England|wiki=Liam Tomsett
+36|Kingsley Francis-Reynolds|MF|Jamaica|wiki=Kingsley Francis-Reynolds
+39|DJ Campbell|FW|England|wiki=DJ Campbell
+41|Sergei Kornilenko|FW|Belarus|wiki=Sergei Kornilenko|club=Zenit Saint Petersburg
+42|Jason Puncheon|MF|England|wiki=Jason Puncheon|club=Southampton
+43|Andy Reid|MF|Republic of Ireland|wiki=Andy Reid (Irish footballer)
+44|James Beattie|FW|England|wiki=James Beattie (footballer)|club=Rangers

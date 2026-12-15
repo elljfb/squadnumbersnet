@@ -1,0 +1,50 @@
+# source: https://it.wikipedia.org/wiki/Football_Club_Messina_Peloro_2004-2005
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Marco Storari|GK|Italia|wiki=Marco Storari
+2|Rahman Rezaei|DF|Iran|wiki=Rahman Rezaei
+4|Filippo Cristante|DF|Italia|wiki=Filippo Cristante
+5|Massimo Donati|MF|Italia|wiki=Massimo Donati
+6|Salvatore Aronica|DF|Italia|wiki=Salvatore Aronica
+7|Gaetano D'Agostino|MF|Italia|wiki=Gaetano D'Agostino
+8|Marco Zoro|DF|Costa d'Avorio|wiki=Marco Zoro
+9|Riccardo Zampagna|FW|Italia|wiki=Riccardo Zampagna
+10|Ivica Iliev|FW|Serbia|wiki=Ivica Iliev
+11|Arturo Di Napoli|FW|Italia|wiki=Arturo Di Napoli
+12|Raffaele Sorriso|GK|Italia
+14|Rok Štraus|MF|Slovenia|wiki=Rok Štraus
+15|Bertrand Zubiaurre|MF|France
+17|Domenico Giampà|MF|Italia|wiki=Domenico Giampà
+18|Nicola Amoruso|FW|Italia|wiki=Nicola Amoruso
+19|Alessandro Parisi|DF|Italia|wiki=Alessandro Parisi (footballer, born 1977)
+20|Atsushi Yanagisawa|FW|Giappone|wiki=Atsushi Yanagisawa
+21|Dimitrios Eleftheropoulos|GK|Grecia|wiki=Dimitrios Eleftheropoulos
+22|Patrick Voreau|GK|France
+23|José Mamede|MF|Portogallo|wiki=José Mamede
+24|Carmine Coppola|MF|Italia|wiki=Carmine Coppola (footballer)
+25|Luca Fusco|DF|Italia|wiki=Luca Fusco
+27|Marco Zanchi|DF|Italia|wiki=Marco Zanchi
+30|Alessandro Cucciari|MF|Italia|wiki=Alessandro Cucciari
+32|Rafael Pereira da Silva|MF|Brazil|wiki=Rafael (footballer, born 1980)
+41|Salvatore Sullo|MF|Italia|wiki=Salvatore Sullo
+50|Vittorio Bernardo|FW|Italia
+51|Pierpaolo Ruiz|MF|Italia
+52|Michele Menicozzo|DF|Italia
+53|Candeloro Roberto Assenzio|MF|Italia
+55|Giuseppe Oliva|DF|Italia
+56|Fabrizio Amendola|DF|Italia
+57|Filippo Moia|DF|Italia
+58|Salvatore D'Alterio|DF|Italia|wiki=Salvatore D'Alterio
+60|Giuseppe Santoro|GK|Italia
+61|Francisco Confeggi|DF|Argentina
+84|Jacopo Stazzi|DF|Italia
+[left]
+3|Salvatore Accursi|DF|Italia
+7|Panagiotis Gonias|MF|Grecia|wiki=Takis Gonias
+13|Raffaele Ametrano|DF|Italia|wiki=Raffaele Ametrano
+14|Vasco Morelli|MF|Italia
+16|Mirko Conte|DF|Italia|wiki=Mirko Conte
+18|Davide Arigò|MF|Italia
+54|Simone Eramo|DF|Italia

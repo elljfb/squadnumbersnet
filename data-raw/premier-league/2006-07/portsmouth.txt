@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Portsmouth_F.C._season
+# verified: false
+# captain: Dejan Stefanović
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David James|GK|England|wiki=David James (footballer, born 1970)
+2|Linvoy Primus|DF|England|wiki=Linvoy Primus
+3|Dejan Stefanović|DF|Serbia|wiki=Dejan Stefanović
+4|Glen Johnson|DF|England|wiki=Glen Johnson|club=Chelsea
+5|Andy O'Brien|DF|Republic of Ireland|wiki=Andy O'Brien (footballer)
+6|Djimi Traoré|DF|Mali|wiki=Djimi Traoré
+6|Manuel Fernandes|MF|Portugal|wiki=Manuel Fernandes (footballer, born 1986)
+7|David Thompson|MF|England|wiki=David Thompson (footballer, born 1977)
+8|Andy Cole|FW|England|wiki=Andy Cole
+9|Svetoslav Todorov|FW|Bulgaria|wiki=Svetoslav Todorov
+10|Lauren|DF|Cameroon|wiki=Lauren (Cameroonian footballer)
+11|Noé Pamarot|DF|France|wiki=Noé Pamarot
+14|Matthew Taylor|MF|England|wiki=Matthew Taylor (footballer, born 1981)
+17|Ognjen Koroman|MF|Serbia|wiki=Ognjen Koroman
+19|Niko Kranjčar|MF|Croatia|wiki=Niko Kranjčar
+22|Richard Hughes|MF|Scotland|wiki=Richard Hughes (footballer)
+23|Sol Campbell|DF|England|wiki=Sol Campbell
+24|Richard Duffy|DF|Wales|wiki=Richard Duffy
+25|Benjani|FW|Zimbabwe|wiki=Benjani
+25|Benjani Mwaruwari|FW|Zimbabwe|wiki=Benjani Mwaruwari
+26|Gary O'Neil|MF|England|wiki=Gary O'Neil
+27|Nwankwo Kanu|FW|Nigeria|wiki=Nwankwo Kanu
+28|Sean Davis|MF|England|wiki=Sean Davis (footballer, born 1979)
+29|Roudolphe Douala|MF|Cameroon|wiki=Roudolphe Douala|club=Sporting CP
+30|Pedro Mendes|MF|Portugal|wiki=Pedro Mendes (footballer, born 1979)
+30|Pedro Mendes|MF|Portugal|wiki=Pedro Miguel da Silva Mendes
+32|Lomana LuaLua|FW|DR Congo|wiki=Lomana LuaLua
+33|Dean Kiely|GK|Republic of Ireland|wiki=Dean Kiely
+34|Arnold Mvuemba|MF|DR Congo|wiki=Arnold Mvuemba|club=Rennes
+[left]
+16|Andy Griffin|DF|England|wiki=Andy Griffin|club=Stoke City
+20|Ivica Mornar|MF|Croatia|wiki=Ivica Mornar
+34|James Keene|FW|England|wiki=James Keene (footballer)|club=IF Elfsborg

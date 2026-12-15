@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_SS_Lazio_season
+# verified: false
+# captain: Ciro Immobile
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Thomas Strakosha|GK|Albania|wiki=Thomas Strakosha
+3|Luiz Felipe|DF|Italy|wiki=Luiz Felipe (footballer, born March 1997)
+4|Patric|DF|Spain|wiki=Patric (Spanish footballer)
+4|Patric|DF|Spain|wiki=Patric (footballer, born 1993)
+5|Gonzalo Escalante|MF|Argentina|wiki=Gonzalo Escalante
+6|Lucas Leiva|MF|Brazil|wiki=Lucas Leiva
+7|Felipe Anderson|MF|Brazil|wiki=Felipe Anderson
+8|Jean-Daniel Akpa Akpro|MF|Ivory Coast|wiki=Jean-Daniel Akpa Akpro
+9|Pedro|FW|Spain|wiki=Pedro (footballer, born 1987)
+10|Luis Alberto|FW|Spain|wiki=Luis Alberto (footballer, born 1992)
+11|Jovane Cabral|FW|Cape Verde|wiki=Jovane Cabral|club=Sporting CP
+16|Dimitrije Kamenović|DF|Serbia|wiki=Dimitrije Kamenović
+17|Ciro Immobile|FW|Italy|wiki=Ciro Immobile
+18|Luka Romero|FW|Argentina|wiki=Luka Romero
+19|Denis Vavro|DF|Slovakia|wiki=Denis Vavro
+20|Mattia Zaccagni|MF|Italy|wiki=Mattia Zaccagni|club=Hellas Verona
+21|Sergej Milinković-Savić|MF|Serbia|wiki=Sergej Milinković-Savić
+23|Elseid Hysaj|DF|Albania|wiki=Elseid Hysaj
+25|Pepe Reina|GK|Spain|wiki=Pepe Reina
+26|Ștefan Radu|DF|Romania|wiki=Ștefan Radu
+27|Raúl Moro|FW|Spain|wiki=Raúl Moro
+28|André Anderson|MF|Italy|wiki=André Anderson (footballer)
+29|Manuel Lazzari|MF|Italy|wiki=Manuel Lazzari
+31|Marius Adamonis|GK|Lithuania|wiki=Marius Adamonis
+32|Danilo Cataldi|MF|Italy|wiki=Danilo Cataldi
+33|Francesco Acerbi|DF|Italy|wiki=Francesco Acerbi
+44|Romano Floriani Mussolini|DF|Italy|wiki=Romano Floriani Mussolini
+77|Adam Marušić|DF|Montenegro|wiki=Adam Marušić
+88|Toma Bašić|MF|Croatia|wiki=Toma Bašić
+94|Vedat Muriqi|FW|Kosovo|wiki=Vedat Muriqi

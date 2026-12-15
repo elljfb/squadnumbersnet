@@ -1,0 +1,40 @@
+# source: https://it.wikipedia.org/wiki/Stade_Rennais_Football_Club_2012-2013
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Benoît Costil|GK|France|wiki=Benoît Costil
+2|Kévin Théophile-Catherine|DF|France|wiki=Kévin Théophile-Catherine
+3|Chris Mavinga|DF|France|wiki=Chris Mavinga
+4|Onyekachi Apam|DF|Nigeria|wiki=Onyekachi Apam
+6|Alou Diarra|MF|France|wiki=Alou Diarra
+7|Jonathan Pitroipa|MF|Burkina Faso|wiki=Jonathan Pitroipa
+8|Julien Féret|MF|France|wiki=Julien Féret
+9|Mevlüt Erdinç|FW|Turkey|wiki=Mevlüt Erdinç
+10|Sadio Diallo|FW|Guinea|wiki=Sadio Diallo
+11|Jirès Kembo Ekoko|FW|France|wiki=Jirès Kembo Ekoko
+12|Ejike Uzoenyi|MF|Nigeria|wiki=Ejike Uzoenyi
+13|Jean-Armel Kana-Biyik|DF|Cameroon|wiki=Jean-Armel Kana-Biyik
+14|Jean Makoun|MF|Cameroon|wiki=Jean Makoun
+16|Abdoulaye Diallo|GK|France
+18|Cheick Diarra|MF|Mali|wiki=Cheick Fantamady Diarra
+19|Romain Alessandrini|MF|France|wiki=Romain Alessandrini
+20|John Mensah|DF|Ghana|wiki=John Mensah
+21|Víctor Montaño|FW|Colombia|wiki=Víctor Montaño
+22|Anders Konradsen|MF|Norway|wiki=Anders Konradsen
+23|Hérita Ilunga|DF|DR Congo|wiki=Hérita Ilunga
+24|Dimitri Foulquier|DF|France|wiki=Dimitri Foulquier
+25|John Boye|DF|Ghana|wiki=John Boye
+26|Vincent Pajot|MF|France|wiki=Vincent Pajot
+27|Abdoulaye Sané|FW|Senegal|wiki=Abdoulaye Sané
+28|Abdoulaye Doucouré|FW|France|wiki=Abdoulaye Doucouré
+29|Romain Danzé|DF|France|wiki=Romain Danzé
+30|Cheick N'Diaye|GK|Senegal|wiki=Cheikh N'Diaye
+33|Axel Ngando|MF|France|wiki=Axel Ngando
+33|Steven Moreira|DF|France|wiki=Steven Moreira
+[left]
+6|Alexander Tettey|MF|Norway|wiki=Alexander Tettey
+12|Abdoulrazak Boukari|MF|Togo|wiki=Razak Boukari
+17|Yann M'Vila|MF|France|wiki=Yann M'Vila
+20|Yacine Brahimi|MF|Algeria|wiki=Yacine Brahimi
+22|Yassine Jebbour|DF|Morocco|wiki=Yassine Jebbour

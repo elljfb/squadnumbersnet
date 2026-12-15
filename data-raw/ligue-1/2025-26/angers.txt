@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Angers_Sporting_Club_de_l'Ouest_2025-2026
+# verified: false
+# captain: Haris Belkebla
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+2|Carlens Arcus|DF|Haiti|wiki=Carlens Arcus
+3|Jacques Ekomié|DF|Gabon|wiki=Jacques Ekomié
+4|Ousmane Camara|DF|France|wiki=Ousmane Camara (footballer, born 2003)
+5|Marius Courcoul|DF|France|wiki=Marius Courcoul
+6|Louis Mouton|MF|France|wiki=Louis Mouton
+7|Amine Sbaï|FW|Morocco|wiki=Amine Sbaï
+8|Branco van den Boomen|MF|Netherlands|wiki=Branco van den Boomen
+10|Himad Abdelli|MF|Algeria|wiki=Himad Abdelli
+11|Sidiki Chérif|FW|France|wiki=Sidiki Cherif
+12|Hervé Koffi|GK|Burkina Faso|wiki=Hervé Koffi
+14|Yassin Belkhdim|MF|Morocco|wiki=Yassin Belkhdim
+15|Pierrick Capelle|MF|France|wiki=Pierrick Capelle
+16|Melvin Zinga|GK|Congo
+17|Justin-Noël Kalumba|FW|France|wiki=Justin Kalumba
+18|Jim Allevinah|FW|Gabon|wiki=Jim Allevinah
+20|Marius Louër|DF|France|wiki=Marius Louër
+21|Jordan Lefort|DF|France|wiki=Jordan Lefort
+23|Dan Sinaté|DF|Mali
+24|Emmanuel Biumla|DF|France|wiki=Emmanuel Biumla
+25|Abdoulaye Bamba|DF|Ivory Coast|wiki=Abdoulaye Bamba
+26|Florent Hanin|DF|France|wiki=Florent Hanin
+27|Lilian Rao-Lisoa|DF|France|wiki=Lilian Raolisoa
+31|Harouna Djibirin|FW|Cameroon|wiki=Harouna Djibirin
+35|Prosper Peter|FW|France|wiki=Prosper Peter
+36|Lanroy Machine|FW|France|wiki=Lanroy Machine
+40|Oumar Pona|GK|Mali
+93|Haris Belkebla|MF|Algeria|wiki=Haris Belkebla
+[left]
+19|Esteban Lepaul|FW|France|wiki=Esteban Lepaul

@@ -1,0 +1,42 @@
+# source: https://it.wikipedia.org/wiki/Societ%C3%A0_Sportiva_Calcio_Napoli_2000-2001
+# verified: false
+# captain: Francesco Baldini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+2|Abdelilah Saber|DF|Morocco|wiki=Abdelilah Saber
+3|Facundo Hernán Quiroga|DF|Argentina|wiki=Facundo Quiroga (footballer, born 1978)
+4|Dario Baccin|DF|Italy|wiki=Dario Baccin
+5|Oscar Magoni|MF|Italy
+6|Salvatore Fresi|DF|Italy|wiki=Salvatore Fresi
+7|Francesco Moriero|MF|Italy|wiki=Francesco Moriero
+8|José Luís Vidigal|MF|Portugal|wiki=José Luís Vidigal
+9|Nicola Amoruso|FW|Italy|wiki=Nicola Amoruso
+11|Claudio Bellucci|FW|Italy|wiki=Claudio Bellucci
+13|Marek Jankulovski|MF|Czech Republic|wiki=Marek Jankulovski
+14|Gaetano Avolio|DF|Italy
+15|Francesco Baldini|DF|Italy|wiki=Francesco Baldini
+16|Luca Mondini|GK|Italy|wiki=Luca Mondini
+18|Fabio Pecchia|MF|Italy|wiki=Fabio Pecchia
+19|Amauri|FW|Brazil|wiki=Amauri
+20|Matuzalém|MF|Brazil|wiki=Matuzalém
+21|Emanuele Troise|DF|Italy|wiki=Emanuele Troise
+23|Roberto Stellone|FW|Italy|wiki=Roberto Stellone
+24|Antonio Floro Flores|FW|Italy|wiki=Antonio Floro Flores
+26|Giacomo Tedesco|MF|Italy|wiki=Giacomo Tedesco
+27|David Sesa|FW|Switzerland|wiki=David Sesa
+30|Mauricio Pineda|MF|Argentina|wiki=Mauricio Pineda (footballer, born 1975)
+32|Francesco Mancini|GK|Italy|wiki=Francesco Mancini (footballer, born 1968)
+33|Steinar Nilsen|DF|Norway|wiki=Steinar Nilsen
+35|Claudio Husaín|MF|Argentina|wiki=Claudio Husaín
+67|Alberto Fontana|GK|Italy|wiki=Alberto Fontana (footballer, born 1967)
+80|Antonio Bocchetti|DF|Italy|wiki=Antonio Bocchetti
+97|Edmundo|FW|Brazil|wiki=Edmundo (footballer)
+[left]
+1|Ferdinando Coppola|GK|Italy|wiki=Ferdinando Coppola
+4|Emiliano Bigica|MF|Italy|wiki=Emiliano Bigica
+17|Paquito|MF|Brazil|wiki=Paquito (footballer, born 1981)
+19|Ciro Caruso|DF|Italy|wiki=Ciro Caruso
+22|Damir Stojak|FW|Serbia e Montenegro|wiki=Damir Stojak
+25|Giorgio Di Vicino|MF|Italy|wiki=Giorgio Di Vicino
+28|Rabiu Afolabi|DF|Nigeria|wiki=Rabiu Afolabi

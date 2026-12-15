@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_TSG_1899_Hoffenheim_season
+# verified: false
+# captain: Benjamin Hübner
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oliver Baumann|GK|Germany|wiki=Oliver Baumann
+2|Joshua Brenet|DF|Curaçao|wiki=Joshua Brenet
+3|Pavel Kadeřábek|DF|Czech Republic|wiki=Pavel Kadeřábek
+4|Ermin Bičakčić|DF|Bosnia and Herzegovina|wiki=Ermin Bičakčić
+6|Håvard Nordtveit|DF|Norway|wiki=Håvard Nordtveit
+7|Jacob Bruun Larsen|FW|Denmark|wiki=Jacob Bruun Larsen
+8|Dennis Geiger|MF|Germany|wiki=Dennis Geiger (footballer, born 1998)
+9|Ihlas Bebou|FW|Togo|wiki=Ihlas Bebou
+10|Mu'nas Dabbur|FW|Israel|wiki=Mu'nas Dabbur
+11|Florian Grillitsch|MF|Austria|wiki=Florian Grillitsch
+12|Philipp Pentke|GK|Germany|wiki=Philipp Pentke
+13|Angelo Stiller|MF|Germany|wiki=Angelo Stiller
+14|Christoph Baumgartner|MF|Austria|wiki=Christoph Baumgartner
+15|Kasim Nuhu|DF|Ghana|wiki=Kasim Nuhu
+16|Sebastian Rudy|MF|Germany|wiki=Sebastian Rudy
+17|David Raum|DF|Germany|wiki=David Raum
+18|Diadie Samassékou|MF|Mali|wiki=Diadie Samassékou
+19|Ishak Belfodil|FW|Algeria|wiki=Ishak Belfodil
+20|Mijat Gaćinović|MF|Serbia|wiki=Mijat Gaćinović
+21|Benjamin Hübner|DF|Germany|wiki=Benjamin Hübner
+22|Kevin Vogt|DF|Germany|wiki=Kevin Vogt
+23|Sargis Adamyan|FW|Armenia|wiki=Sargis Adamyan
+24|Justin Che|DF|United States|wiki=Justin Che|club=FC Dallas
+25|Kevin Akpoguma|DF|Nigeria|wiki=Kevin Akpoguma
+27|Andrej Kramarić|FW|Croatia|wiki=Andrej Kramarić
+28|Chris Richards|DF|United States|wiki=Chris Richards (soccer)|club=Bayern Munich
+29|Robert Skov|FW|Denmark|wiki=Robert Skov
+30|Marco John|MF|Germany|wiki=Marco John
+32|Melayro Bogarde|DF|Netherlands|wiki=Melayro Bogarde
+33|Georginio Rutter|FW|France|wiki=Georginio Rutter
+35|Maximilian Beier|FW|Germany|wiki=Maximilian Beier
+36|Nahuel Noel|GK|Germany
+36|Nahuel Noll|GK|Germany|wiki=Nahuel Noll
+37|Luca Philipp|GK|Germany
+38|Stefan Posch|DF|Austria|wiki=Stefan Posch
+39|Tom Bischof|MF|Germany
+40|Umut Tohumcu|MF|Germany|wiki=Umut Tohumcu
+44|Fisnik Asllani|FW|Germany|wiki=Fisnik Asllani
+45|Nick Proschwitz|FW|Germany|wiki=Nick Proschwitz
+[left]
+-|David Otto|FW|Germany|wiki=David Otto|club=Jahn Regensburg
+-|Ilay Elmkies|MF|Israel|wiki=Ilay Elmkies|club=Admira Wacker
+-|Klauss|FW|Brazil|wiki=Klauss (footballer)|club=Sint-Truiden
+-|Kostas Stafylidis|DF|Greece|wiki=Kostas Stafylidis|club=VfL Bochum
+-|Lucas Ribeiro|DF|Brazil|wiki=Lucas Ribeiro (footballer, born 1999)|club=Ceará

@@ -1,0 +1,190 @@
+{
+  "season": "2024-25",
+  "competition": "la-liga",
+  "team": "alaves",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Deportivo_Alav%C3%A9s_season",
+  "verified": false,
+  "captain": "3m3bbw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "3m3bbw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "tr537n",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pt44pb",
+      "status": "squad",
+      "otherClub": "Celta Vigo",
+      "otherTeam": "celta-vigo"
+    },
+    {
+      "number": 4,
+      "player": "6acjqj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qspmjd",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "82py8s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "hs4ats",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ekjrf8",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6qjryy",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "gnz843",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "a4kyca",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "m26mbh",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ygq5hb",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "effcv8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "vysx95",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 16,
+      "player": "8hypeb",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dqrkgp",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "y9vyse",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "tf9cvj",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 21,
+      "player": "mdp8br",
+      "status": "squad",
+      "otherClub": "Getafe",
+      "otherTeam": "getafe"
+    },
+    {
+      "number": 22,
+      "player": "cbtmtb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "jrvkkv",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "954hc7",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 31,
+      "player": "4j23sj",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tdvk2x",
+      "status": "loaned-out",
+      "otherClub": "Granada",
+      "otherTeam": "granada"
+    },
+    {
+      "number": null,
+      "player": "hha42y",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "65xsqw",
+      "status": "loaned-out",
+      "otherClub": "Sestao River"
+    },
+    {
+      "number": null,
+      "player": "enssbk",
+      "status": "loaned-out",
+      "otherClub": "Sporting Gijón",
+      "otherTeam": "sporting-gijon"
+    },
+    {
+      "number": null,
+      "player": "k36z5h",
+      "status": "loaned-out",
+      "otherClub": "Atlético Madrid B"
+    },
+    {
+      "number": null,
+      "player": "jb8tcf",
+      "status": "loaned-out",
+      "otherClub": "Istra 1961"
+    },
+    {
+      "number": null,
+      "player": "6p59x4",
+      "status": "loaned-out",
+      "otherClub": "Eldense"
+    },
+    {
+      "number": null,
+      "player": "22v8sq",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    }
+  ]
+}

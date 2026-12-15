@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Swansea_City_A.F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Łukasz Fabiański|GK|Poland|wiki=Łukasz Fabiański
+2|Jordi Amat|DF|Spain|wiki=Jordi Amat (footballer)
+3|Jordan Ayew|FW|Ghana|wiki=Jordan Ayew
+4|Ki Sung-yueng|MF|South Korea|wiki=Ki Sung-yueng
+5|Mike van der Hoorn|DF|Netherlands|wiki=Mike van der Hoorn
+6|Alfie Mawson|DF|England|wiki=Alfie Mawson
+7|Leon Britton|MF|England|wiki=Leon Britton
+8|Leroy Fer|MF|Netherlands|wiki=Leroy Fer
+9|Fernando Llorente|FW|Spain|wiki=Fernando Llorente
+10|Borja Bastón|FW|Spain|wiki=Borja Bastón
+12|Nathan Dyer|FW|England|wiki=Nathan Dyer
+13|Kristoffer Nordfeldt|GK|Sweden|wiki=Kristoffer Nordfeldt
+15|Wayne Routledge|FW|England|wiki=Wayne Routledge
+16|Martin Olsson|DF|Sweden|wiki=Martin Olsson
+17|Modou Barrow|FW|Sweden|wiki=Modou Barrow
+19|Mark Birighitti|GK|Australia|wiki=Mark Birighitti
+20|Jefferson Montero|FW|Ecuador|wiki=Jefferson Montero
+22|Àngel Rangel|DF|Spain|wiki=Àngel Rangel
+23|Gylfi Sigurðsson|MF|Iceland|wiki=Gylfi Sigurðsson
+24|Jack Cork|MF|England|wiki=Jack Cork
+25|Gerhard Tremmel|GK|Germany|wiki=Gerhard Tremmel
+26|Kyle Naughton|DF|England|wiki=Kyle Naughton
+28|Luciano Narsingh|FW|Netherlands|wiki=Luciano Narsingh
+33|Federico Fernández|DF|Italy|wiki=Federico Fernández (footballer)
+35|Stephen Kingsley|DF|Scotland|wiki=Stephen Kingsley
+42|Tom Carroll|MF|England|wiki=Tom Carroll (English footballer)
+56|Jay Fulton|MF|Scotland|wiki=Jay Fulton
+62|Oli McBurnie|FW|Scotland|wiki=Oli McBurnie

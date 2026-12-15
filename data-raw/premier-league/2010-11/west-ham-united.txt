@@ -1,0 +1,56 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_West_Ham_United_F.C._season
+# verified: false
+# captain: Matthew Upson
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Robert Green|GK|England|wiki=Robert Green
+2|Winston Reid|DF|New Zealand|wiki=Winston Reid (footballer)
+2|Winston Reid|DF|New Zealand|wiki=Winston Reid
+3|Tal Ben-Haim|DF|Israel|wiki=Tal Ben-Haim
+4|Daniel Gabbidon|DF|Wales|wiki=Daniel Gabbidon
+4|Danny Gabbidon|DF|Wales|wiki=Danny Gabbidon
+5|James Tomkins|DF|England|wiki=James Tomkins (footballer)
+7|Kieron Dyer|MF|England|wiki=Kieron Dyer
+8|Scott Parker|MF|England|wiki=Scott Parker (footballer)
+8|Scott Parker|MF|England|wiki=Scott Parker
+9|Carlton Cole|FW|England|wiki=Carlton Cole
+10|Jack Collison|MF|Wales|wiki=Jack Collison
+11|Thomas Hitzlsperger|MF|Germany|wiki=Thomas Hitzlsperger
+12|Pablo Barrera|MF|Mexico|wiki=Pablo Barrera
+13|Luis Boa Morte|MF|Portugal|wiki=Luis Boa Morte
+13|Luís Boa Morte|MF|Portugal|wiki=Luís Boa Morte
+14|Radoslav Kovac|MF|Czech Republic|wiki=Radoslav Kovac
+14|Radoslav Kováč|MF|Czech Republic|wiki=Radoslav Kováč
+15|Matthew Upson|DF|England|wiki=Matthew Upson
+16|Mark Noble|MF|England|wiki=Mark Noble
+17|Benni McCarthy|FW|SAF|wiki=Benni McCarthy
+18|Jonathan Spector|MF|United States|wiki=Jonathan Spector
+19|Freddie Sears|FW|England|wiki=Freddie Sears
+20|Julien Faubert|DF|France|wiki=Julien Faubert
+21|Demba Ba|FW|Senegal|wiki=Demba Ba
+21|Valon Behrami|MF|Switzerland|wiki=Valon Behrami
+22|Manuel da Costa|DF|Portugal|wiki=Manuel da Costa (footballer, born 1986)
+23|Herita Ilunga|DF|DR Congo|wiki=Herita Ilunga
+23|Hérita Ilunga|DF|DR Congo|wiki=Hérita Ilunga
+24|Frank Nouble|FW|England|wiki=Frank Nouble
+25|Junior Stanislas|MF|England|wiki=Junior Stanislas
+26|Zavon Hines|FW|England|wiki=Zavon Hines
+27|Jordan Spence|DF|England|wiki=Jordan Spence
+28|Péter Kurucz|GK|Hungary|wiki=Péter Kurucz
+29|Marek Stech|GK|Czech Republic|wiki=Marek Stech
+29|Marek Štěch|GK|Czech Republic|wiki=Marek Štěch
+30|Frederic Piquionne|FW|France|wiki=Frederic Piquionne
+30|Frédéric Piquionne|FW|France|wiki=Frédéric Piquionne
+31|Ruud Boffin|GK|Belgium|wiki=Ruud Boffin
+32|Alessandro Diamanti|FW|Italy|wiki=Alessandro Diamanti
+32|Gary O'Neil|MF|England|wiki=Gary O'Neil
+33|Victor Obinna|FW|Nigeria|wiki=Victor Obinna|club=Internazionale
+34|Robbie Keane|FW|Republic of Ireland|wiki=Robbie Keane|club=Tottenham Hotspur
+36|Wayne Bridge|DF|England|wiki=Wayne Bridge|club=Manchester City
+37|Lars Jacobsen|DF|Denmark|wiki=Lars Jacobsen
+40|Anthony Edgar|MF|England|wiki=Anthony Edgar
+42|Cristian Montano|FW|Colombia|wiki=Cristian Montano
+44|Jordan Brown|DF|England|wiki=Jordan Brown (footballer, born 1991)
+46|Jake Larkins|GK|England|wiki=Jake Larkins
+[loaned-out]
+-|Matt Fry|DF|England|wiki=Matt Fry|club=Charlton Athletic

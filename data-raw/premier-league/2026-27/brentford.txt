@@ -1,0 +1,42 @@
+# asOf: 2026-08-28
+# source: https://en.wikipedia.org/wiki/Brentford_F.C.
+# verified: false
+# captain: Nathan Collins
+[squad]
+1|Caoimhín Kelleher|GK|Republic of Ireland
+2|Aaron Hickey|DF|Scotland
+3|Rico Henry|DF|Jamaica
+4|Sepp van den Berg|DF|Netherlands
+6|Yehor Yarmolyuk|MF|Ukraine
+7|Kevin Schade|FW|Germany
+8|Mathias Jensen|MF|Denmark
+9|Igor Thiago|FW|Brazil
+10|Josh Dasilva|MF|England
+11|Dango Ouattara|FW|Burkina Faso
+12|Hákon Valdimarsson|GK|Iceland
+13|Callum Wilson|FW|England
+14|Fábio Carvalho|MF|Portugal
+17|Antoni Milambo|MF|Netherlands
+18|Mamadou Sangaré|MF|Mali
+19|Jaidon Anthony|FW|England
+20|Kristoffer Ajer|DF|Norway
+22|Nathan Collins|DF|Republic of Ireland
+23|Keane Lewis-Potter|MF|England
+24|Mikkel Damsgaard|MF|Denmark
+25|El Hadji Malick Diouf|DF|Senegal
+27|Vitaly Janelt|MF|Germany
+31|Ellery Balcombe|GK|England
+33|Michael Kayode|DF|Italy
+36|Kim Ji-soo|DF|South Korea
+39|Gustavo Nunes|FW|Brazil
+44|Jannik Schuster|DF|Austria
+47|Kaye Furo|FW|Belgium
+48|Benjamin Fredrick|DF|Nigeria
+[loaned-out]
+21|Jayden Meghoma|DF|England
+26|Yunus Emre Konak|MF|Turkey
+41|Julian Eyestone|GK|United States
+43|Benjamin Arthur|DF|England
+45|Romelle Donovan|FW|England
+-|Matthew Cox|GK|England
+-|Josh Stephenson|DF|England

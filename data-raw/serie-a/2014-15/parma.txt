@@ -1,0 +1,134 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Parma_FC_season
+# verified: false
+# captain: Alessandro Lucarelli
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alex Cordaz|GK|Italy|wiki=Alex Cordaz
+2|Mattia Cassani|DF|Italy|wiki=Mattia Cassani
+3|Andi Lila|DF|Albania|wiki=Andi Lila
+4|Pedro Mendes|DF|Portugal|wiki=Pedro Filipe Mendes
+4|Pedro Mendes|DF|Portugal|wiki=Pedro Mendes (footballer, born October 1990)
+5|Abdelkader Ghezzal|FW|Algeria|wiki=Abdelkader Ghezzal
+6|Alessandro Lucarelli|DF|Italy|wiki=Alessandro Lucarelli
+7|Jonathan Biabiany|MF|France|wiki=Jonathan Biabiany
+8|José Mauri|MF|Italy|wiki=José Mauri
+9|Nicola Pozzi|FW|Italy|wiki=Nicola Pozzi
+10|Ishak Belfodil|FW|Algeria|wiki=Ishak Belfodil
+11|Amauri|FW|Italy|wiki=Amauri
+11|Paolo De Ceglie|DF|Italy|wiki=Paolo De Ceglie|club=Juventus
+13|Stefan Ristovski|DF|North Macedonia|wiki=Stefan Ristovski (footballer, born February 1992)
+14|Daniele Galloppa|MF|Italy|wiki=Daniele Galloppa
+15|Andrea Costa|DF|Italy|wiki=Andrea Costa (footballer)
+17|Raffaele Palladino|FW|Italy|wiki=Raffaele Palladino
+18|Massimo Gobbi|MF|Italy|wiki=Massimo Gobbi
+19|Felipe|DF|Brazil|wiki=Felipe dal Belo
+20|Soufiane Bidaoui|MF|Morocco|wiki=Soufiane Bidaoui
+21|Francesco Lodi|MF|Italy|wiki=Francesco Lodi|club=Catania
+22|Alessandro Iacobucci|GK|Italy|wiki=Alessandro Iacobucci
+23|Antonio Nocerino|MF|Italy|wiki=Antonio Nocerino|club=Milan
+24|Cristian Rodríguez|MF|Uruguay|wiki=Cristian Rodríguez
+26|Silvestre Varela|MF|Portugal|wiki=Silvestre Varela|club=Porto
+27|Fabiano Santacroce|DF|Italy|wiki=Fabiano Santacroce
+28|Zouhair Feddal|DF|Morocco|wiki=Zouhair Feddal
+29|Gabriel Paletta|DF|Italy|wiki=Gabriel Paletta
+30|Afriyie Acquah|MF|Ghana|wiki=Afriyie Acquah
+31|McDonald Mariga|MF|Kenya|wiki=McDonald Mariga
+33|Andrea Rispoli|DF|Italy|wiki=Andrea Rispoli
+34|Lukáš Haraslín|FW|Slovakia|wiki=Lukáš Haraslín
+37|Jérémie Broh|MF|Italy|wiki=Jérémie Broh
+58|Mirko Esposito|DF|Italy|wiki=Mirko Esposito
+70|Lucas Souza|MF|Brazil|wiki=Lucas Souza (footballer, born 1990)
+80|Cristóbal Jorquera|MF|Chile|wiki=Cristóbal Jorquera
+83|Antonio Mirante|GK|Italy|wiki=Antonio Mirante
+88|Massimo Coda|FW|Italy|wiki=Massimo Coda
+92|Marijan Ćorić|GK|Croatia|wiki=Marijan Ćorić
+99|Antonio Cassano|FW|Italy|wiki=Antonio Cassano
+-|Daniele Gragnoli|FW|Italy|wiki=Daniele Gragnoli
+-|Leandro Campagna|FW|Italy|wiki=Leandro Campagna
+-|Pavol Bajza|GK|Slovakia|wiki=Pavol Bajza
+[loaned-out]
+26|Gianluca Musacci|MF|Italy|wiki=Gianluca Musacci|club=Frosinone
+48|Alberto Cerri|FW|Italy|wiki=Alberto Cerri|club=Virtus Lanciano
+60|Filip Janković|MF|Serbia|wiki=Filip Janković|club=Catania
+-|Abdelaye Diakité|DF|France|wiki=Abdelaye Diakité|club=Teramo
+-|Abel Gigli|DF|Italy|wiki=Abel Gigli|club=Crotone
+-|Alberto Galuppo|DF|Italy|wiki=Alberto Galuppo
+-|Alberto Giuliatto|DF|Italy|wiki=Alberto Giuliatto|club=Venezia
+-|Alen Jogan|DF|Slovenia|wiki=Alen Jogan
+-|Alessandro Favalli|DF|Italy|wiki=Alessandro Favalli|club=Cremonese
+-|Alessandro Luparini|FW|Italy|wiki=Alessandro Luparini|club=Melfi
+-|Alessandro Piacenti|GK|Italy|wiki=Alessandro Piacenti|club=Vigor Lamezia
+-|Amedej Vetrih|MF|Slovenia|wiki=Amedej Vetrih
+-|Andrea Casarini|MF|Italy|wiki=Andrea Casarini|club=Bassano
+-|Andrea Dragonetti|MF|Italy|club=Salernitana
+-|Andrea Rossi|DF|Italy|wiki=Andrea Rossi (footballer)|club=Latina
+-|Andrea Rossini|GK|Italy|wiki=Andrea Rossini|club=Savona
+-|Andrea Scicchitano|MF|Italy|wiki=Andrea Scicchitano|club=Santarcangelo
+-|Angelo Bencivenga|DF|Italy|wiki=Angelo Bencivenga|club=Foggia
+-|Angelo Tartaglia|DF|Italy|wiki=Angelo Tartaglia (footballer)
+-|Antonio Grillo|MF|Italy|club=Salernitana
+-|Antonio Maglia|MF|Italy|club=Vigor Lamezia
+-|Badara Sarr|MF|Senegal|wiki=Badara Sarr|club=Catanzaro
+-|Camillo Ciano|FW|Italy|wiki=Camillo Ciano|club=Crotone
+-|Cosimo Chiricò|MF|Italy|wiki=Cosimo Chiricò|club=Ascoli Picchio
+-|Cristian Dell'Orco|DF|Italy|club=Ascoli Picchio
+-|Cristian Pedrinelli|MF|Italy|wiki=Cristian Pedrinelli|club=Renate
+-|Cristiano Bussi|FW|Italy
+-|Cristiano Spirito|DF|Italy|wiki=Cristiano Spirito|club=Vigor Lamezia
+-|Dániel Tőzsér|MF|Hungary|wiki=Dániel Tőzsér|club=Watford
+-|Daniele Bazzoffia|MF|Italy|wiki=Daniele Bazzoffia|club=Olhanense
+-|Daniele Bernasconi|FW|Italy|club=L'Aquila
+-|Daniele Casiraghi|MF|Italy|wiki=Daniele Casiraghi
+-|Dario Castaldo|DF|Italy|club=Lumezzane
+-|Denilson Gabionetta|FW|Brazil|wiki=Denilson Gabionetta|club=Salernitana
+-|Domenico Mungo|MF|Italy|wiki=Domenico Mungo|club=Pistoiese
+-|Errico Altobello|DF|Italy|club=Messina
+-|Federico Di Francesco|MF|Italy|wiki=Federico Di Francesco|club=Cremonese
+-|Francesco Anacoura|GK|Italy|wiki=Francesco Anacoura|club=Pro Vercelli
+-|Francesco Deli|MF|Italy|wiki=Francesco Deli
+-|Francesco Finocchio|MF|Italy|wiki=Francesco Finocchio|club=Pisa
+-|Gabriele Puccio|MF|Italy|wiki=Gabriele Puccio|club=Vigor Lamezia
+-|Gian Marco Ferrari|DF|Italy|wiki=Gian Marco Ferrari|club=Crotone
+-|Gianluca Lapadula|FW|Italy|wiki=Gianluca Lapadula|club=Teramo
+-|Gianluca Turchetta|MF|Italy|wiki=Gianluca Turchetta|club=Matera
+-|Gianni Munari|MF|Italy|wiki=Gianni Munari|club=Watford
+-|Gianvito Misuraca|FW|Italy|wiki=Gianvito Misuraca|club=Pisa
+-|Giordano Maccarone|DF|Italy|wiki=Giordano Maccarone|club=L'Aquila
+-|Giuseppe Caccavallo|FW|Italy|wiki=Giuseppe Caccavallo|club=Casertana
+-|Giuseppe Pacini|DF|Italy|wiki=Giuseppe Pacini|club=Tuttocuoio
+-|Gonzalo Mastriani|FW|Uruguay|wiki=Gonzalo Mastriani|club=Olhanense
+-|Ivan Cacchioli|GK|Italy|wiki=Ivan Cacchioli|club=L'Aquila
+-|Jorman Aguilar|FW|Panama|wiki=Jorman Aguilar|club=Olhanense
+-|Juan Antonio|FW|Argentina|wiki=Juan Antonio|club=FeralpiSalò
+-|Lazaros Fotias|DF|Greece|wiki=Lazaros Fotias|club=Zakynthos
+-|Lorenzo Pasqualini|DF|Italy|wiki=Lorenzo Pasqualini
+-|Luca Berardocco|MF|Italy|wiki=Luca Berardocco|club=Crotone
+-|Manuel Giandonato|MF|Italy|wiki=Manuel Giandonato|club=Salernitana
+-|Marco Modolo|DF|Italy|wiki=Marco Modolo
+-|Marco Paolini|DF|Italy|wiki=Marco Paolini (footballer)|club=San Marino
+-|Massimo Loviso|MF|Italy|wiki=Massimo Loviso
+-|Matija Širok|DF|Slovenia|wiki=Matija Širok
+-|Matteo Di Gennaro|DF|Italy|wiki=Matteo Di Gennaro|club=Renate
+-|Matteo Legittimo|DF|Italy|wiki=Matteo Legittimo|club=S.P.A.L.
+-|Matteo Pisseri|GK|Italy|wiki=Matteo Pisseri|club=Juve Stabia
+-|Mattia Sandrini|MF|Italy|wiki=Mattia Sandrini|club=Real Vicenza
+-|Mattia Sprocati|MF|Italy|wiki=Mattia Sprocati|club=Pro Vercelli
+-|Mauro Cioffi|FW|Italy|wiki=Mauro Cioffi|club=Vllaznia
+-|Michele Bentoglio|FW|Italy|wiki=Michele Bentoglio
+-|Michele Moroni|MF|Italy|wiki=Michele Moroni|club=Cremonese
+-|Mirko Pigliacelli|GK|Italy|wiki=Mirko Pigliacelli|club=Frosinone
+-|Mirko Ronchi|GK|Italy|club=Ascoli Picchio
+-|Nabil Taïder|MF|Tunisia|wiki=Nabil Taïder|club=Lokomotiv Sofia
+-|Nicola Ravaglia|GK|Italy|wiki=Nicola Ravaglia|club=Cosenza
+-|Paolo Dametto|DF|Italy|wiki=Paolo Dametto|club=Prato
+-|Pietro Baccolo|MF|Italy|wiki=Pietro Baccolo
+-|Pietro Manganelli|DF|Italy|wiki=Pietro Manganelli
+-|Riccardo Cocuzza|FW|Italy|wiki=Riccardo Cocuzza|club=Renate
+-|Ronaldo Vanin|DF|Brazil|wiki=Ronaldo Vanin
+-|Stefano Morrone|MF|Italy|wiki=Stefano Morrone|club=Pisa
+-|Stefano Rossini|MF|Italy|wiki=Stefano Rossini (footballer, born 1991)|club=Vigor Lamezia
+-|Stefano Russo|GK|Italy|wiki=Stefano Russo (footballer, born 1989)|club=Salernitana
+-|Tommaso Cancelloni|DF|Italy
+-|Tommaso Domini|MF|Italy
+-|Vito Falconieri|FW|Italy|wiki=Vito Falconieri|club=Pavia
+-|Yves Benoit Bationo|MF|Burkina Faso|wiki=Yves Benoit Bationo|club=Nîmes

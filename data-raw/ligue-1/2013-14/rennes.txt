@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Stade_Rennais_Football_Club_2013-2014
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Benoît Costil|GK|France|wiki=Benoît Costil
+2|Kévin Théophile-Catherine|DF|France|wiki=Kévin Théophile-Catherine
+3|Valerică Găman|DF|Romania|wiki=Valerică Găman
+4|Onyekachi Apam|DF|Nigeria|wiki=Onyekachi Apam
+5|Jean-Armel Kana-Biyik|DF|Cameroon|wiki=Jean-Armel Kana-Biyik
+7|Jonathan Pitroipa|MF|Burkina Faso|wiki=Jonathan Pitroipa
+8|Julien Féret|MF|France|wiki=Julien Féret
+9|Ola Toivonen|FW|Sweden|wiki=Ola Toivonen
+10|Sadio Diallo|MF|France|wiki=Sadio Diallo
+11|Nélson Oliveira|FW|Portugal|wiki=Nélson Oliveira
+12|Ejike Uzoenyi|MF|Nigeria|wiki=Ejike Uzoenyi
+12|Wesley Saïd|FW|France|wiki=Wesley Saïd
+14|Axel Ngando|MF|France|wiki=Axel Ngando
+15|Jean Makoun|MF|Cameroon|wiki=Jean Makoun
+16|Abdoulaye Diallo|GK|France|wiki=Abdoulaye Diallo
+17|Vincent Pajot|MF|France|wiki=Vincent Pajot
+18|Cheick Diarra|FW|Mali|wiki=Cheick Fantamady Diarra
+19|Romain Alessandrini|MF|France|wiki=Romain Alessandrini
+21|John Boye|DF|Ghana|wiki=John Boye
+22|Sylvain Armand|DF|France|wiki=Sylvain Armand
+23|Anders Ågnes Konradsen|MF|Norway|wiki=Anders Konradsen
+24|Dimitri Foulquier|DF|France|wiki=Dimitri Foulquier
+25|Zana Allée|FW|France|wiki=Zana Allée
+26|Cédric Hountondji|DF|France|wiki=Cédric Hountondji
+27|Abdoulaye Sané|FW|Senegal|wiki=Abdoulaye Sané
+28|Abdoulaye Doucouré|MF|France|wiki=Abdoulaye Doucouré
+29|Romain Danzé|MF|France|wiki=Romain Danzé
+30|Cheick N'Diaye|GK|Senegal|wiki=Cheikh N'Diaye
+31|Steven Moreira|DF|France|wiki=Steven Moreira
+32|Adrien Hunou|MF|France|wiki=Adrien Hunou
+35|Kamil Grosicki|MF|Poland|wiki=Kamil Grosicki
+-|Paul-Georges Ntep|FW|Cameroon|wiki=Paul-Georges Ntep

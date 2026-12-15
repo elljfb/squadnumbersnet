@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_FC_Girondins_de_Bordeaux_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Cédric Carrasso|GK|France|wiki=Cédric Carrasso
+2|Michaël Ciani|DF|France|wiki=Michaël Ciani
+3|Henrique|DF|Brazil|wiki=Carlos Henrique dos Santos Souza
+4|Alou Diarra|MF|France|wiki=Alou Diarra
+5|Fernando Menegazzo|MF|Brazil|wiki=Fernando Menegazzo
+6|Salif Sane|DF|Senegal|wiki=Salif Sane
+7|Yoan Gouffran|FW|France|wiki=Yoan Gouffran
+8|Fahid Ben Khalfallah|MF|Tunisia|wiki=Fahid Ben Khalfallah
+9|André|FW|Brazil|wiki=André Felipe
+10|Jussiê|FW|Brazil|wiki=Jussiê
+14|Floyd Ayité|MF|Togo|wiki=Floyd Ayité
+15|Vujadin Savić|DF|Serbia|wiki=Vujadin Savić
+16|Ulrich Ramé|GK|France|wiki=Ulrich Ramé
+17|Wendel|MF|Brazil|wiki=Wendel Geraldo
+18|Jaroslav Plašil|MF|Czech Republic|wiki=Jaroslav Plašil
+19|Pierre Ducasse|MF|France|wiki=Pierre Ducasse (footballer)
+21|Matthieu Chalmé|DF|France|wiki=Matthieu Chalmé
+22|Anthony Modeste|FW|France|wiki=Anthony Modeste (French footballer)
+23|Florian Marange|DF|France|wiki=Florian Marange
+25|Cheikh Diabaté|FW|Mali|wiki=Cheick Diabaté (footballer, born 1988)
+27|Marc Planus|DF|France|wiki=Marc Planus
+28|Benoît Trémoulinas|DF|France|wiki=Benoît Trémoulinas
+29|Lamine Sané|DF|Senegal|wiki=Lamine Sané
+30|Kévin Olimpa|GK|France|wiki=Kévin Olimpa
+33|Rémi Elissalde|MF|France|wiki=Rémi Elissalde
+40|Abdoulaye Keita|GK|France|wiki=Abdoulaye Keita (footballer, born 1990)
+50|Ažbe Jug|GK|Slovenia|wiki=Ažbe Jug

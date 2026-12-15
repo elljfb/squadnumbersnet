@@ -1,0 +1,52 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Spezia_Calcio_season
+# verified: false
+# captain: Claudio Terzi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jeroen Zoet|GK|Netherlands|wiki=Jeroen Zoet
+3|Juan Ramos|DF|Uruguay|wiki=Juan Manuel Ramos
+4|Gennaro Acampora|MF|Italy|wiki=Gennaro Acampora
+5|Riccardo Marchizza|DF|Italy|wiki=Riccardo Marchizza|club=Sassuolo
+6|Luca Mora|MF|Italy|wiki=Luca Mora
+7|Jacopo Sala|DF|Italy|wiki=Jacopo Sala
+8|Matteo Ricci|MF|Italy|wiki=Matteo Ricci (footballer, born May 1994)
+9|Andrey Galabinov|FW|Bulgaria|wiki=Andrey Galabinov
+10|Lucien Agoumé|MF|France|wiki=Lucien Agoumé|club=Inter Milan
+11|Emmanuel Gyasi|FW|Ghana|wiki=Emmanuel Gyasi
+12|Titas Krapikas|GK|Lithuania|wiki=Titas Krapikas
+13|Elio Capradossi|DF|Italy|wiki=Elio Capradossi
+14|Federico Mattiello|DF|Italy|wiki=Federico Mattiello|club=Atalanta
+16|Paolo Bartolomei|MF|Italy|wiki=Paolo Bartolomei
+17|Diego Farias|FW|Brazil|wiki=Diego Farias|club=Cagliari
+18|M'Bala Nzola|FW|France|wiki=M'Bala Nzola
+19|Claudio Terzi|DF|Italy|wiki=Claudio Terzi
+20|Simone Bastoni|DF|Italy|wiki=Simone Bastoni
+21|Salva Ferrer|DF|Spain|wiki=Salva Ferrer
+22|Jeff Chabot|DF|Germany|wiki=Jeff Chabot|club=Sampdoria
+23|Riccardo Saponara|MF|Italy|wiki=Riccardo Saponara|club=Fiorentina
+24|Nahuel Estévez|MF|Argentina|wiki=Nahuel Estévez|club=Estudiantes
+25|Giulio Maggiore|MF|Italy|wiki=Giulio Maggiore
+26|Tommaso Pobega|MF|Italy|wiki=Tommaso Pobega|club=Milan
+27|Alessandro Deiola|MF|Italy|wiki=Alessandro Deiola
+28|Martin Erlić|DF|Croatia|wiki=Martin Erlić
+31|Daniele Verde|FW|Italy|wiki=Daniele Verde|club=AEK Athens
+34|Ardian Ismajli|DF|Albania|wiki=Ardian Ismajli
+39|Cristian Dell'Orco|DF|Italy|wiki=Cristian Dell'Orco|club=Sassuolo
+69|Luca Vignali|DF|Italy|wiki=Luca Vignali
+77|Rafael|GK|Brazil|wiki=Rafael (football goalkeeper)
+77|Rafael|GK|Brazil|wiki=Rafael (footballer, born March 1982)
+80|Kevin Agudelo|MF|Colombia|wiki=Kevin Agudelo|club=Genoa
+88|Léo Sena|MF|Brazil|wiki=Léo Sena|club=Atlético Mineiro
+91|Roberto Piccoli|FW|Italy|wiki=Roberto Piccoli|club=Atalanta
+94|Ivan Provedel|GK|Italy|wiki=Ivan Provedel
+[loaned-out]
+-|Adamo Haruna|MF|Nigeria|club=Grosseto
+-|Alessandro Bordin|MF|Italy|wiki=Alessandro Bordin|club=Casertana
+-|Axel Desjardins|GK|Canada|wiki=Axel Desjardins|club=Novara
+-|Cristian Cerretti|DF|Italy|club=Imolese
+-|Gregorio Morachioli|FW|Italy|club=Imolese
+-|Lorenzo Colombini|DF|Italy|wiki=Lorenzo Colombini|club=Novara
+-|Marco Angeletti|GK|Italy|club=Pontedera
+-|Matteo Figoli|MF|Italy|club=Pergolettese
+-|Sveinn Aron Guðjohnsen|FW|Iceland|wiki=Sveinn Aron Guðjohnsen|club=Odense
+-|Theophilus Awua|MF|Nigeria|wiki=Theophilus Awua|club=Pro Vercelli

@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_AS_Monaco_FC_season
+# verified: false
+# captain: Gaël Givet
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Guillaume Warmuz|GK|France|wiki=Guillaume Warmuz
+3|Manuel Dos Santos|DF|France|wiki=Manuel dos Santos Fernandes
+3|Patrice Evra|DF|France|wiki=Patrice Evra
+4|François Modesto|DF|France|wiki=François Modesto
+5|Diego Pérez|MF|Uruguay|wiki=Diego Pérez (footballer)
+6|Jaroslav Plašil|MF|Czech Republic|wiki=Jaroslav Plašil
+7|Lucas Bernardi|MF|Argentina|wiki=Lucas Bernardi
+8|Gerard|MF|Spain|wiki=Gerard López
+9|Javier Chevantón|FW|Uruguay|wiki=Javier Chevantón
+10|Alexandre Licata|FW|France|wiki=Alexandre Licata
+11|Olivier Sorlin|MF|France|wiki=Olivier Sorlin
+13|Maicon|DF|Brazil|wiki=Maicon Sisenando
+14|Toifilou Maoulida|FW|France|wiki=Toifilou Maoulida
+15|Akis Zikos|MF|Greece|wiki=Akis Zikos
+16|André Biancarelli|GK|France|wiki=André Biancarelli
+17|Olivier Kapo|MF|France|wiki=Olivier Kapo|club=Juventus
+18|Eric Cubilier|DF|France|wiki=Eric Cubilier
+19|Sébastien Squillaci|DF|France|wiki=Sébastien Squillaci
+20|Arnaud Lescure|DF|France|wiki=Arnaud Lescure
+21|Camel Meriem|MF|France|wiki=Camel Meriem
+22|David Gigliotti|FW|France|wiki=David Gigliotti
+23|Marco Di Vaio|FW|Italy|wiki=Marco Di Vaio
+24|Emmanuel Adebayor|FW|Togo|wiki=Emmanuel Adebayor
+25|Souleymane Camara|FW|Senegal|wiki=Souleymane Camara
+26|Frédéric Nimani|FW|France|wiki=Frédéric Nimani
+26|Marko Muslin|MF|France|wiki=Marko Muslin
+28|Nicolas Maurice-Belay|FW|France|wiki=Nicolas Maurice-Belay
+29|Malaury Martin|MF|France|wiki=Malaury Martin
+30|Flavio Roma|GK|Italy|wiki=Flavio Roma
+31|Olivier Veigneau|DF|France|wiki=Olivier Veigneau
+32|Gaël Givet|DF|France|wiki=Gaël Givet
+33|Alexis Allart|FW|France|wiki=Alexis Allart
+34|Serge Gakpe|MF|France|wiki=Serge Gakpe
+36|Christian Vieri|FW|Italy|wiki=Christian Vieri
+[loaned-out]
+-|Jimmy Juan|MF|France|wiki=Jimmy Juan|club=Ipswich Town
+-|Mohamed Kallon|MF|Sierra Leone|wiki=Mohamed Kallon|club=Ittihad
+-|Stéphane Ruffier|GK|France|wiki=Stéphane Ruffier|club=Aviron Bayonnais

@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Bayer_04_Leverkusen_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Bernd Leno|GK|Germany|wiki=Bernd Leno
+2|Daniel Schwaab|DF|Germany|wiki=Daniel Schwaab
+3|Stefan Reinartz|MF|Germany|wiki=Stefan Reinartz
+4|Philipp Wollscheid|DF|Germany|wiki=Philipp Wollscheid
+5|Manuel Friedrich|DF|Germany|wiki=Manuel Friedrich
+6|Simon Rolfes|MF|Germany|wiki=Simon Rolfes
+7|Junior Fernandes|FW|Chile|wiki=Junior Fernandes
+8|Lars Bender|MF|Germany|wiki=Lars Bender
+9|André Schürrle|FW|Germany|wiki=André Schürrle
+10|Renato Augusto|MF|Brazil|wiki=Renato Augusto
+11|Stefan Kießling|FW|Germany|wiki=Stefan Kießling
+13|Jens Hegeler|MF|Germany|wiki=Jens Hegeler
+14|Hajime Hosogai|MF|Japan|wiki=Hajime Hosogai
+16|Arkadiusz Milik|FW|Poland|wiki=Arkadiusz Milik
+17|Sebastian Boenisch|DF|Poland|wiki=Sebastian Boenisch
+18|Sidney Sam|MF|Germany|wiki=Sidney Sam
+19|Okan Aydın|FW|Germany|wiki=Okan Aydın
+19|Samed Yeşil|FW|Germany|wiki=Samed Yeşil
+20|Dani Carvajal|DF|Spain|wiki=Dani Carvajal
+21|Ömer Toprak|DF|Turkey|wiki=Ömer Toprak
+22|David Yelldell|GK|United States|wiki=David Yelldell
+23|Carlinhos|DF|Brazil|wiki=Carlos Vinícius Santos de Jesus
+24|Michal Kadlec|DF|Czech Republic|wiki=Michal Kadlec
+27|Gonzalo Castro|MF|Germany|wiki=Gonzalo Castro
+30|Kolja Pusch|MF|Germany|wiki=Kolja Pusch
+31|Dominik Kohr|MF|Germany|wiki=Dominik Kohr
+32|Jonas Meffert|MF|Germany|wiki=Jonas Meffert
+33|Michael Rensing|GK|Germany|wiki=Michael Rensing
+36|Niklas Lomb|GK|Germany|wiki=Niklas Lomb
+37|Tobias Steffen|FW|Germany|wiki=Tobias Steffen
+38|Karim Bellarabi|MF|Germany|wiki=Karim Bellarabi
+-|Julian Riedel|MF|Germany|wiki=Julian Riedel

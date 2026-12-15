@@ -1,0 +1,252 @@
+{
+  "season": "2018-19",
+  "competition": "la-liga",
+  "team": "villarreal",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Villarreal_CF_season",
+  "verified": false,
+  "captain": "9e2d64",
+  "entries": [
+    {
+      "number": 1,
+      "player": "kj83h8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "cbdqxg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kdtzg5",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "t5js87",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "dn7sy5",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "9r5p6n",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "c6feph",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "k73d7y",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "66cjaj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "hcsnak",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "j79mwh",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2hxshf",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7a9bna",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "p7e85s",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "y4tfsb",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "96q9qm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "zn487s",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dzz268",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kx8rmp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "kpwsq2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9e2d64",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rv5r9t",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3fd43s",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ns6vhf",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "bx3drm",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "svjpj2",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "qqv3t2",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "hz3f49",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "j2vg7k",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "vp2mzn",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "fn6nr3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "scsnas",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "77mts2",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zy8649",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cg7dg7",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "z56cjh",
+      "status": "loaned-out",
+      "otherClub": "Al Sadd"
+    },
+    {
+      "number": null,
+      "player": "pdrgwq",
+      "status": "loaned-out",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    },
+    {
+      "number": null,
+      "player": "9c43pw",
+      "status": "loaned-out",
+      "otherClub": "Rayo Majadahonda"
+    },
+    {
+      "number": null,
+      "player": "955528",
+      "status": "loaned-out",
+      "otherClub": "Elche",
+      "otherTeam": "elche"
+    },
+    {
+      "number": null,
+      "player": "43j2mv",
+      "status": "loaned-out",
+      "otherClub": "Boca Juniors"
+    },
+    {
+      "number": null,
+      "player": "gqzkm8",
+      "status": "loaned-out",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": null,
+      "player": "s3bjvb",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "t8ht9h",
+      "status": "loaned-out",
+      "otherClub": "Almería",
+      "otherTeam": "almeria"
+    },
+    {
+      "number": null,
+      "player": "et3jkt",
+      "status": "loaned-out",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    },
+    {
+      "number": null,
+      "player": "h8nm4f",
+      "status": "loaned-out",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    }
+  ]
+}

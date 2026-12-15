@@ -1,0 +1,201 @@
+{
+  "season": "2017-18",
+  "competition": "ligue-1",
+  "team": "lyon",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Olympique_Lyonnais_season",
+  "verified": false,
+  "captain": "tzb439",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mt73dy",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "s2f5pk",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "gah59j",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "5qn6ft",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mzep9m",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gzz2qg",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qp72sf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6enfpk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "449xdd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "xvmrr8",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "vq5xdj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "x8pgx3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jkdj3g",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "qtajgf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "s9tbzk",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mqyr5k",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pywgxa",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tzb439",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ezav4k",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "zjb3yw",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "5pknw5",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "vtd8g2",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "qyvje2",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ps37jb",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "t35vhj",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ymx9hw",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "xynsxd",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "t8hntd",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "62ew73",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "x3cz75",
+      "status": "loaned-out",
+      "otherClub": "Sochaux",
+      "otherTeam": "sochaux"
+    },
+    {
+      "number": null,
+      "player": "5c8tpv",
+      "status": "loaned-out",
+      "otherClub": "Orléans"
+    },
+    {
+      "number": null,
+      "player": "rbjsav",
+      "status": "loaned-out",
+      "otherClub": "Le Havre",
+      "otherTeam": "le-havre"
+    },
+    {
+      "number": null,
+      "player": "nv5493",
+      "status": "loaned-out",
+      "otherClub": "Orléans"
+    },
+    {
+      "number": null,
+      "player": "dmbbpx",
+      "status": "loaned-out",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": null,
+      "player": "kjyve6",
+      "status": "loaned-out",
+      "otherClub": "Gazélec"
+    },
+    {
+      "number": null,
+      "player": "j2rby6",
+      "status": "loaned-out",
+      "otherClub": "Nîmes",
+      "otherTeam": "nimes"
+    }
+  ]
+}

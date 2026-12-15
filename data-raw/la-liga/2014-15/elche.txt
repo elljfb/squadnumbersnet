@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Elche_CF_season
+# verified: false
+# captain: Edu Albácar
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manu Herrera|GK|Spain|wiki=Manu Herrera
+2|Damián Suárez|DF|Uruguay|wiki=Damián Suárez
+3|Enzo Roco|DF|Chile|wiki=Enzo Roco|club=Universidad Católica
+4|David Lombán|DF|Spain|wiki=David Lombán
+5|Domingo Cisma|DF|Spain|wiki=Domingo Cisma
+6|Pedro Mosquera|MF|Spain|wiki=Pedro Mosquera
+7|Aarón Ñíguez|MF|Spain|wiki=Aarón Ñíguez
+8|Adrián González|MF|Spain|wiki=Adrián González Morales
+9|Cristian Herrera|FW|Spain|wiki=Cristian Herrera
+10|Coro|FW|Spain|wiki=Ferran Corominas
+11|Garry Rodrigues|MF|Cape Verde|wiki=Garry Rodrigues
+14|José Ángel Alonso|DF|Spain|wiki=José Ángel Alonso
+17|Víctor Rodríguez|MF|Spain|wiki=Víctor Rodríguez Romero
+17|Víctor Rodríguez|MF|Spain|wiki=Víctor Rodríguez (Spanish footballer)
+18|Sergio Pelegrín|DF|Spain|wiki=Sergio Pelegrín
+19|Álvaro Giménez|FW|Spain|wiki=Álvaro Giménez
+20|Fayçal Fajr|MF|Morocco|wiki=Fayçal Fajr
+21|Edu Albácar|DF|Spain|wiki=Edu Albácar
+22|Jonathas|FW|Brazil|wiki=Jonathas de Jesus
+24|Mario Pašalić|MF|Croatia|wiki=Mario Pašalić|club=Chelsea
+25|Przemysław Tytoń|GK|Poland|wiki=Przemysław Tytoń|club=PSV
+34|Franco Fragapane|FW|Argentina|wiki=Franco Fragapane
+35|Rafa Gálvez|MF|Spain|wiki=Rafa Gálvez
+36|José Antonio Peral|DF|Spain|wiki=José Antonio Peral
+[loaned-out]
+-|Charlie I'Anson|DF|England|wiki=Charlie I'Anson|club=Oviedo
+-|Fidel Chaves|MF|Spain|wiki=Fidel Chaves de la Torre|club=Córdoba
+-|Jesús Tamayo|FW|Spain|wiki=Jesús Tamayo|club=Alcorcón B
+-|Miguel Ángel Garrido|MF|Spain|wiki=Miguel Ángel Garrido Cifuentes|club=Girona
+-|Nicolás Maturana|MF|Chile|wiki=Nicolás Maturana|club=Alcoyano
+-|Pelayo|MF|Spain|wiki=Pelayo Novo García|club=Lugo

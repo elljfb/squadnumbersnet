@@ -1,0 +1,260 @@
+{
+  "season": "2012-13",
+  "competition": "serie-a",
+  "team": "catania",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Calcio_Catania_season",
+  "verified": false,
+  "captain": "pjkbyj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "73bhta",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ktfk7k",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "sg8yn8",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "haqes9",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qk5g3a",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "zgzcf4",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "rvnmpj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "t3gnxc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3zye33",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "fba7wb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2b5bd9",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "sadghm",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "rat4xn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "xegtj5",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "hpwwnf",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9ta283",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xhpf55",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "p42d5f",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ptnx4e",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "d4fgvw",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "szmpgr",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "pjkbyj",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "sj7q8d",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "nze4mv",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ktypd9",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 32,
+      "player": "9gsdde",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "g4petn",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "tc5g53",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "6w5r6s",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rrskfb",
+      "status": "loaned-out",
+      "otherClub": "Como",
+      "otherTeam": "como"
+    },
+    {
+      "number": null,
+      "player": "sa22rd",
+      "status": "loaned-out",
+      "otherClub": "Bellaria"
+    },
+    {
+      "number": null,
+      "player": "4y7hgm",
+      "status": "loaned-out",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": null,
+      "player": "c4ffqa",
+      "status": "loaned-out",
+      "otherClub": "Milazzo"
+    },
+    {
+      "number": null,
+      "player": "x58c2h",
+      "status": "loaned-out",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": null,
+      "player": "yqmvjc",
+      "status": "loaned-out",
+      "otherClub": "Melfi"
+    },
+    {
+      "number": null,
+      "player": "5q83vm",
+      "status": "loaned-out",
+      "otherClub": "Grosseto"
+    },
+    {
+      "number": null,
+      "player": "swg4xj",
+      "status": "loaned-out",
+      "otherClub": "Modena",
+      "otherTeam": "modena"
+    },
+    {
+      "number": null,
+      "player": "2jdj3x",
+      "status": "loaned-out",
+      "otherClub": "Bellaria"
+    },
+    {
+      "number": null,
+      "player": "mt3k2t",
+      "status": "loaned-out",
+      "otherClub": "Bellaria"
+    },
+    {
+      "number": null,
+      "player": "v3hk5y",
+      "status": "loaned-out",
+      "otherClub": "Gorica"
+    },
+    {
+      "number": null,
+      "player": "dnv2at",
+      "status": "loaned-out",
+      "otherClub": "Barletta"
+    },
+    {
+      "number": null,
+      "player": "8tnczc",
+      "status": "loaned-out",
+      "otherClub": "Bellaria"
+    },
+    {
+      "number": null,
+      "player": "axz6v5",
+      "status": "loaned-out",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": null,
+      "player": "na5yga",
+      "status": "loaned-out",
+      "otherClub": "Spezia",
+      "otherTeam": "spezia"
+    },
+    {
+      "number": null,
+      "player": "b6v4t5",
+      "status": "loaned-out",
+      "otherClub": "Hellas Verona",
+      "otherTeam": "hellas-verona"
+    }
+  ]
+}

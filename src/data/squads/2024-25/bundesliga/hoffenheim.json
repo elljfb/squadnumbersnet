@@ -1,0 +1,236 @@
+{
+  "season": "2024-25",
+  "competition": "bundesliga",
+  "team": "hoffenheim",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_TSG_1899_Hoffenheim_season",
+  "verified": false,
+  "captain": "22ky9c",
+  "entries": [
+    {
+      "number": 1,
+      "player": "22ky9c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "y3v2pz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8jetsf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "avx5mt",
+      "status": "squad",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    },
+    {
+      "number": 5,
+      "player": "chkz9b",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vwzyeb",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8xta9z",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jjf2ny",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "fpsnyh",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zhp6z4",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8sz8cm",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "bgppv5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "3qg5z8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "f4acyk",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "m3y48f",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5t4bbv",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 20,
+      "player": "vg33qj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ggaycr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "kxa778",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dhzw4v",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rqpy69",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "t58scn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "hh2eaa",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "pekdb8",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "bedh5t",
+      "status": "squad",
+      "otherClub": "Sønderjyske"
+    },
+    {
+      "number": 33,
+      "player": "v345bd",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "vebc6s",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "pz9j22",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "6z4xg2",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "wqswvs",
+      "status": "squad"
+    },
+    {
+      "number": 52,
+      "player": "sgbtvx",
+      "status": "squad"
+    },
+    {
+      "number": 53,
+      "player": "knkv8v",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "pqbv9q",
+      "status": "left",
+      "otherClub": "Standard Liège"
+    },
+    {
+      "number": null,
+      "player": "r4xzfh",
+      "status": "left",
+      "otherClub": "Karlsruher SC",
+      "otherTeam": "karlsruher"
+    },
+    {
+      "number": null,
+      "player": "esbv6r",
+      "status": "left",
+      "otherClub": "SV Elversberg",
+      "otherTeam": "elversberg"
+    },
+    {
+      "number": null,
+      "player": "feftb9",
+      "status": "left",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": null,
+      "player": "nma4q8",
+      "status": "left",
+      "otherClub": "Greuther Fürth",
+      "otherTeam": "greuther-furth"
+    },
+    {
+      "number": null,
+      "player": "3dcm5w",
+      "status": "left",
+      "otherClub": "FC Augsburg",
+      "otherTeam": "augsburg"
+    },
+    {
+      "number": null,
+      "player": "dbxhny",
+      "status": "left",
+      "otherClub": "SV Elversberg",
+      "otherTeam": "elversberg"
+    },
+    {
+      "number": null,
+      "player": "nywx8r",
+      "status": "left",
+      "otherClub": "Greuther Fürth",
+      "otherTeam": "greuther-furth"
+    },
+    {
+      "number": null,
+      "player": "pvgzdy",
+      "status": "left",
+      "otherClub": "1. FC Nürnberg",
+      "otherTeam": "nurnberg"
+    }
+  ]
+}

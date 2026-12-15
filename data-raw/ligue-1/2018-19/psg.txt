@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Thiago Silva
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gianluigi Buffon|GK|Italy|wiki=Gianluigi Buffon
+2|Thiago Silva|DF|Brazil|wiki=Thiago Silva
+3|Presnel Kimpembe|DF|France|wiki=Presnel Kimpembe
+4|Thilo Kehrer|DF|Germany|wiki=Thilo Kehrer
+5|Marquinhos|DF|Brazil|wiki=Marquinhos
+6|Marco Verratti|MF|Italy|wiki=Marco Verratti
+7|Kylian Mbappé|FW|France|wiki=Kylian Mbappé
+8|Leandro Paredes|MF|Argentina|wiki=Leandro Paredes
+9|Edinson Cavani|FW|Uruguay|wiki=Edinson Cavani
+10|Neymar|FW|Brazil|wiki=Neymar
+11|Ángel Di María|MF|Argentina|wiki=Ángel Di María
+12|Thomas Meunier|DF|Belgium|wiki=Thomas Meunier
+13|Dani Alves|DF|Brazil|wiki=Dani Alves
+14|Juan Bernat|DF|Spain|wiki=Juan Bernat
+16|Alphonse Areola|GK|France|wiki=Alphonse Areola
+17|Eric Maxim Choupo-Moting|FW|Cameroon|wiki=Eric Maxim Choupo-Moting
+18|Giovani Lo Celso|MF|Argentina|wiki=Giovani Lo Celso
+19|Lassana Diarra|MF|France|wiki=Lassana Diarra
+20|Layvin Kurzawa|DF|France|wiki=Layvin Kurzawa
+21|Timothy Weah|FW|United States|wiki=Timothy Weah
+22|Jesé|FW|Spain|wiki=Jesé
+23|Julian Draxler|MF|Germany|wiki=Julian Draxler
+24|Christopher Nkunku|MF|France|wiki=Christopher Nkunku
+25|Adrien Rabiot|MF|France|wiki=Adrien Rabiot
+27|Moussa Diaby|FW|France|wiki=Moussa Diaby
+28|Antoine Bernede|MF|France|wiki=Antoine Bernede
+31|Colin Dagba|DF|France|wiki=Colin Dagba
+33|Metehan Güçlü|FW|Turkey|wiki=Metehan Güçlü
+34|Stanley N'Soki|DF|France|wiki=Stanley N'Soki
+36|Loïc Mbe Soh|DF|France|wiki=Loïc Mbe Soh
+37|Kévin Rimane|DF|France|wiki=Kévin Rimane
+50|Sébastien Cibois|GK|France|wiki=Sébastien Cibois

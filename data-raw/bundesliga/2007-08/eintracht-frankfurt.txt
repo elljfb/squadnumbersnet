@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Eintracht_Frankfurt_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oka Nikolov|GK|North Macedonia|wiki=Oka Nikolov
+2|Patrick Ochs|DF|Germany|wiki=Patrick Ochs
+3|Aarón Galindo|DF|Mexico|wiki=Aarón Galindo
+4|Christoph Preuß|DF|Germany|wiki=Christoph Preuß
+5|Aleksandar Vasoski|DF|North Macedonia|wiki=Aleksandar Vasoski
+6|Michael Fink|MF|Germany|wiki=Michael Fink (footballer)
+7|Benjamin Köhler|MF|Germany|wiki=Benjamin Köhler
+8|Vangelis Mantzios|FW|Greece|wiki=Vangelis Mantzios|club=Panathinaikos
+9|Marcel Heller|MF|Germany|wiki=Marcel Heller
+10|Markus Weissenberger|MF|Austria|wiki=Markus Weissenberger
+14|Alexander Meier|MF|Germany|wiki=Alexander Meier
+15|Mehdi Mahdavikia|DF|Iran|wiki=Mehdi Mahdavikia
+16|Christoph Spycher|DF|Switzerland|wiki=Christoph Spycher
+17|Martin Fenin|FW|Czech Republic|wiki=Martin Fenin
+18|Ioannis Amanatidis|FW|Greece|wiki=Ioannis Amanatidis
+20|Junichi Inamoto|MF|Japan|wiki=Junichi Inamoto
+21|Markus Pröll|GK|Germany|wiki=Markus Pröll
+22|Krešo Ljubičić|MF|Croatia|wiki=Krešo Ljubičić
+23|Marco Russ|DF|Germany|wiki=Marco Russ
+24|Martin Hess|DF|Germany|wiki=Martin Hess (footballer)
+26|Juvhel Tsoumou|FW|Germany|wiki=Juvhel Tsoumou
+27|Sotirios Kyrgiakos|DF|Germany|wiki=Sotirios Kyrgiakos
+28|Jan Zimmermann|GK|Germany|wiki=Jan Zimmermann (footballer, born 1985)
+29|Chris|DF|Brazil|wiki=Christian Maicon Hening
+30|Caio|MF|Brazil|wiki=Caio Alves
+31|Mounir Chaftar|DF|Germany|wiki=Mounir Chaftar
+32|Faton Toski|MF|Germany|wiki=Faton Toski
+[left]
+8|Albert Streit|MF|Germany|wiki=Albert Streit|club=Schalke 04
+11|Michael Thurk|FW|Germany|wiki=Michael Thurk|club=Augsburg
+19|Naohiro Takahara|FW|Japan|wiki=Naohiro Takahara|club=Urawa Red Diamonds

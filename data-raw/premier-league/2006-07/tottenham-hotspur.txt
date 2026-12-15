@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Ledley King
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Paul Robinson|GK|England|wiki=Paul Robinson (footballer, born 1979)
+2|Pascal Chimbonda|DF|France|wiki=Pascal Chimbonda
+3|Lee Young-pyo|DF|South Korea|wiki=Lee Young-pyo
+4|Didier Zokora|MF|Ivory Coast|wiki=Didier Zokora
+6|Teemu Tainio|MF|Finland|wiki=Teemu Tainio
+7|Paul Stalteri|MF|Canada|wiki=Paul Stalteri
+8|Jermaine Jenas|MF|England|wiki=Jermaine Jenas
+9|Dimitar Berbatov|FW|Bulgaria|wiki=Dimitar Berbatov
+10|Robbie Keane|FW|Republic of Ireland|wiki=Robbie Keane
+11|Mido|FW|Egypt|wiki=Mido (footballer)
+12|Radek Černý|GK|Czech Republic|wiki=Radek Černý|club=Slavia Prague
+13|Danny Murphy|MF|England|wiki=Danny Murphy (footballer, born 1977)
+14|Hossam Ghaly|MF|Egypt|wiki=Hossam Ghaly
+15|Steed Malbranque|MF|France|wiki=Steed Malbranque
+16|Reto Ziegler|DF|Switzerland|wiki=Reto Ziegler
+17|Ben Alnwick|GK|England|wiki=Ben Alnwick
+18|Jermain Defoe|FW|England|wiki=Jermain Defoe
+19|Adel Taarabt|MF|France|wiki=Adel Taarabt
+20|Michael Dawson|DF|England|wiki=Michael Dawson (footballer)
+22|Tom Huddlestone|MF|England|wiki=Tom Huddlestone
+24|Jamie O'Hara|MF|England|wiki=Jamie O'Hara (footballer)
+25|Aaron Lennon|MF|England|wiki=Aaron Lennon
+26|Ledley King|DF|England|wiki=Ledley King
+28|Lee Barnard|FW|England|wiki=Lee Barnard
+29|Philip Ifil|DF|England|wiki=Philip Ifil
+30|Anthony Gardner|DF|England|wiki=Anthony Gardner (footballer)
+32|Benoît Assou-Ekotto|DF|France|wiki=Benoît Assou-Ekotto
+33|Ricardo Rocha|DF|Portugal|wiki=Ricardo Rocha (footballer, born 1978)
+35|Dorian Dervite|DF|France|wiki=Dorian Dervite
+38|Charlie Lee|MF|England|wiki=Charlie Lee (English footballer)
+39|Andy Barcham|FW|England|wiki=Andy Barcham
+40|Robert Burch|GK|England|wiki=Rob Burch (footballer)
+45|Simon Dawkins|FW|England|wiki=Simon Dawkins
+[left]
+5|Edgar Davids|MF|Netherlands|wiki=Edgar Davids|club=Ajax
+17|Márton Fülöp|GK|Hungary|wiki=Márton Fülöp|club=Sunderland
+21|Wayne Routledge|MF|England|wiki=Wayne Routledge|club=Fulham
+27|Calum Davenport|DF|England|wiki=Calum Davenport|club=West Ham United

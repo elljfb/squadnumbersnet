@@ -1,0 +1,40 @@
+# source: https://it.wikipedia.org/wiki/Torino_Calcio_1995-1996
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Enzo Biato|GK|Italy
+2|Jocelyn Angloma|DF|France|wiki=Jocelyn Angloma
+3|Mauro Milanese|DF|Italy|wiki=Mauro Milanese
+4|Giulio Falcone|DF|Italy|wiki=Giulio Falcone
+5|Roberto Bacci|DF|Italy
+6|Roberto Maltagliati|DF|Italy|wiki=Roberto Maltagliati
+7|Ruggiero Rizzitelli|FW|Italy|wiki=Ruggiero Rizzitelli
+10|Abedi Pelé|MF|Ghana|wiki=Abedi Pele
+11|Paolo Cristallini|MF|Italy|wiki=Paolo Cristallini
+12|Domenico Doardo|GK|Italy|wiki=Domenico Doardo
+13|Alessandro Dal Canto|DF|Italy|wiki=Alessandro Dal Canto
+14|Sean Sogliano|DF|Italy|wiki=Sean Sogliano
+15|Fabio Moro|DF|Italy|wiki=Fabio Moro
+16|Antonino Bernardini|MF|Italy|wiki=Antonino Bernardini
+17|Michele Marcolini|MF|Italy|wiki=Michele Marcolini
+19|Moreno Longo|DF|Italy|wiki=Moreno Longo
+20|Davide Dionigi|FW|Italy|wiki=Davide Dionigi
+21|Felice Foglia|MF|Italy
+22|Alessandro Casciano|GK|Italy
+23|Vincenzo Sommese|MF|Italy|wiki=Vincenzo Sommese
+24|Roberto Cravero|DF|Italy|wiki=Roberto Cravero
+25|Luca Mezzano|DF|Italy|wiki=Luca Mezzano
+26|Alberto Bernardi|FW|Italy
+27|Veldin Karić|FW|Croatia|wiki=Veldin Karić
+28|Giuseppe Minaudo|MF|Italy|wiki=Giuseppe Minaudo
+29|Augustine Simo|MF|Cameroon|wiki=Augustine Simo
+30|Massimiliano Caniato|GK|Italy
+-|Daniele Di Donato|MF|Italy|wiki=Daniele Di Donato
+-|Marco Andreotti|MF|Italy
+-|Massimiliano Rindone|DF|Italy
+-|Stefano Mercuri|DF|Italy
+[left]
+8|Francesco Cozza|MF|Italy|wiki=Francesco Cozza (footballer)
+9|Hakan Şükür|FW|Turkey|wiki=Hakan Şükür
+18|Valeriano Fiorin|MF|Italy

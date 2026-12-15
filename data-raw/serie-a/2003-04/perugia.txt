@@ -1,0 +1,53 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Perugia_2003-2004
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Željko Kalac|GK|Australia|wiki=Zeljko Kalac
+2|Zé Maria|DF|Brazil|wiki=Zé Maria (footballer, born 1973)
+3|Eusebio Di Francesco|MF|Italy|wiki=Eusebio Di Francesco
+5|Christian Obodo|MF|Nigeria|wiki=Christian Obodo
+6|Giovanni Ignoffo|DF|Italy|wiki=Giovanni Ignoffo
+7|Guilherme Raymundo do Prado|MF|Brazil|wiki=Guly do Prado
+8|Michele Tardioli|GK|Italy|wiki=Michele Tardioli
+9|Jay Bothroyd|FW|England|wiki=Jay Bothroyd
+10|Franco Brienza|FW|Italy|wiki=Franco Brienza
+11|Paul Codrea|MF|Romania|wiki=Paul Codrea
+12|Stefano Pardini|GK|Italy
+14|Souleymane Diamoutene|DF|Mali|wiki=Souleymane Diamouténé
+15|Fabrizio Ravanelli|FW|Italy|wiki=Fabrizio Ravanelli
+16|Christian Manfredini|MF|Ivory Coast|wiki=Christian Manfredini
+17|Carlos Arano|DF|Argentina|wiki=Carlos Arano
+18|Salvatore Fresi|DF|Italy|wiki=Salvatore Fresi
+19|Saadi Gheddafi|MF|Libia 1977-2011|wiki=Al-Saadi Gaddafi
+20|Massimiliano Fusani|MF|Italy|wiki=Massimiliano Fusani
+21|Juan Turchi|FW|Argentina
+22|Marco Di Loreto|DF|Italy|wiki=Marco Di Loreto
+23|Luigi Giandomenico|FW|Italy
+24|Francesco Zerbini|FW|Italy
+25|Riccardo Cazzola|MF|Italy|wiki=Riccardo Cazzola
+26|Marcelo Zalayeta|FW|Uruguay|wiki=Marcelo Zalayeta
+27|Dario Hübner|FW|Italy|wiki=Dario Hübner
+28|Luca Gentili|DF|Italy|wiki=Luca Gentili (footballer, born 1972)
+29|Fabiano|DF|Brazil|wiki=Fabiano (footballer, born 1979)
+30|Ferdinand Coly|DF|Senegal|wiki=Ferdinand Coly
+33|Evangelos Nastos|DF|Greece|wiki=Vangelis Nastos
+35|Félix Benito|DF|Argentina
+37|Domenico Maietta|DF|Italy|wiki=Domenico Maietta
+40|Roberto Cardinale|DF|Italy|wiki=Roberto Cardinale
+44|Fabio Gatti|MF|Italy|wiki=Fabio Gatti
+[left]
+4|Giovanni Tedesco|MF|Italy|wiki=Giovanni Tedesco
+10|Emanuele Berrettoni|FW|Italy|wiki=Emanuele Berrettoni
+11|Fabio Grosso|DF|Italy|wiki=Fabio Grosso
+15|Zīsīs Vryzas|FW|Greece|wiki=Zisis Vryzas
+16|Luca Bisello Ragno|DF|Italy
+17|Jamal Alioui|DF|Morocco|wiki=Jamal Alioui
+18|Gaël Genevier|MF|France|wiki=Gaël Genevier
+23|Saša Bjelanović|FW|Croatia|wiki=Saša Bjelanović
+26|Fabio Filippi|MF|Italy
+29|Massimo Margiotta|FW|Italy|wiki=Massimo Margiotta
+37|Gabriele Scandurra|FW|Italy
+77|Domenico Di Dio|GK|Italy
+-|Alessandro Iannuzzi|FW|Italy|wiki=Alessandro Iannuzzi
+-|Kōnstantinos Loumpoutīs|DF|Greece|wiki=Kostas Louboutis

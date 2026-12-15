@@ -1,0 +1,33 @@
+# source: https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid_2003-2004
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Sergio Sánchez Sánchez|GK|Spain|wiki=Sergio Sánchez (footballer, born 1977)
+2|Cosmin Contra|DF|Romania|wiki=Cosmin Contra
+3|Gonzalo De los Santos|MF|Uruguay|wiki=Gonzalo de los Santos
+4|Mirsad Hibić|DF|Bosnia and Herzegovina|wiki=Mirsad Hibić
+5|José Antonio García Calvo|DF|Spain|wiki=José García Calvo
+6|Santiago Denia|DF|Spain|wiki=Santi Denia
+7|José María Movilla|MF|Spain|wiki=José María Movilla
+8|Kiki Musampa|MF|Netherlands|wiki=Kiki Musampa
+9|Fernando Torres|FW|Spain|wiki=Fernando Torres
+10|Jorge Larena-Avellaneda Roig|FW|Spain|wiki=Jorge Larena
+11|Rubén Olivera|MF|Uruguay|wiki=Rubén Olivera
+12|Sergi Barjuan|DF|Spain|wiki=Sergi Barjuán
+13|Germán Burgos|GK|Argentina|wiki=Germán Burgos
+14|Diego Simeone|MF|Argentina|wiki=Diego Simeone
+15|Carlos Aguilera Martín|DF|Spain|wiki=Carlos Aguilera (Spanish footballer)
+16|Matías Lequi|DF|Argentina|wiki=Matías Lequi
+17|Nano|MF|Spain|wiki=Nano (footballer, born 1982)
+18|Ariel Ibagaza|MF|Spain|wiki=Ariel Ibagaza
+19|Gaspar Gálvez|DF|Spain|wiki=Gaspar Gálvez
+20|Veljko Paunović|DF|Serbia and Montenegro|wiki=Veljko Paunović
+21|Ntemīs Nikolaïdīs|FW|Greece|wiki=Demis Nikolaidis
+22|Pablo Ibáñez|DF|Spain|wiki=Pablo Ibáñez
+23|Rodrigo Fabri|MF|Brazil|wiki=Rodrigo Fabri
+24|Álvaro Novo|MF|Spain|wiki=Álvaro Novo
+25|Diego Rivas|MF|Spain|wiki=Diego Rivas (footballer, born 1980)
+[left]
+1|Sergio Aragoneses|GK|Spain|wiki=Sergio Aragoneses
+11|Javi Moreno|FW|Spain|wiki=Javi Moreno (footballer, born 1974)

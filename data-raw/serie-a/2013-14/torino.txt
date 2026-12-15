@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Torino_FC_season
+# verified: false
+# captain: Kamil Glik
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jean-François Gillet|GK|Belgium|wiki=Jean-François Gillet
+2|Guillermo Rodríguez|DF|Uruguay|wiki=Guillermo Daniel Rodríguez
+3|Danilo D'Ambrosio|DF|Italy|wiki=Danilo D'Ambrosio
+4|Migjen Basha|MF|Albania|wiki=Migjen Basha
+5|Cesare Bovo|DF|Italy|wiki=Cesare Bovo
+7|Omar El Kaddouri|MF|Morocco|wiki=Omar El Kaddouri|club=Napoli
+8|Alexander Farnerud|MF|Sweden|wiki=Alexander Farnerud
+9|Ciro Immobile|FW|Italy|wiki=Ciro Immobile
+10|Barreto|FW|Brazil|wiki=Paulo Vitor Barreto
+11|Alessio Cerci|MF|Italy|wiki=Alessio Cerci
+14|Alessandro Gazzi|MF|Italy|wiki=Alessandro Gazzi
+16|Marcelo Larrondo|FW|Argentina|wiki=Marcelo Larrondo
+17|Salvatore Masiello|DF|Italy|wiki=Salvatore Masiello
+19|Nikola Maksimović|DF|Serbia|wiki=Nikola Maksimović|club=Red Star Belgrade
+20|Giuseppe Vives|MF|Italy|wiki=Giuseppe Vives
+22|Marco Chiosa|DF|Italy|wiki=Marco Chiosa
+23|Lys Gomis|GK|Senegal|wiki=Lys Gomis
+24|Emiliano Moretti|DF|Italy|wiki=Emiliano Moretti
+25|Kamil Glik|DF|Poland|wiki=Kamil Glik
+26|Giovanni Pasquale|DF|Italy|wiki=Giovanni Pasquale|club=Udinese
+27|Jasmin Kurtić|MF|Slovenia|wiki=Jasmin Kurtić|club=Sassuolo
+29|Filippo Scaglia|DF|Italy|wiki=Filippo Scaglia
+29|Marko Vešović|DF|Montenegro|wiki=Marko Vešović
+30|Daniele Padelli|GK|Italy|wiki=Daniele Padelli
+31|Emmanuel Gyasi|MF|Ghana|wiki=Emmanuel Gyasi
+32|Tommaso Berni|GK|Italy|wiki=Tommaso Berni
+33|Matteo Brighi|MF|Italy|wiki=Matteo Brighi
+34|Antonio Barreca|DF|Italy|wiki=Antonio Barreca
+36|Matteo Darmian|DF|Italy|wiki=Matteo Darmian
+49|Mattia Aramu|MF|Italy|wiki=Mattia Aramu
+51|Alessandro Comentale|MF|Italy
+63|Nicola Bellomo|MF|Italy|wiki=Nicola Bellomo (footballer)
+69|Riccardo Meggiorini|FW|Italy|wiki=Riccardo Meggiorini
+77|Panagiotis Tachtsidis|MF|Greece|wiki=Panagiotis Tachtsidis|club=Catania
+-|Ahmed Barusso|MF|Ghana|wiki=Ahmed Barusso
+-|Ilyos Zeytullayev|FW|Uzbekistan|wiki=Ilyos Zeytullayev

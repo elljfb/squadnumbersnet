@@ -1,0 +1,216 @@
+{
+  "season": "2023-24",
+  "competition": "ligue-1",
+  "team": "metz",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_FC_Metz_season",
+  "verified": false,
+  "captain": "b49s75",
+  "entries": [
+    {
+      "number": 1,
+      "player": "5hprha",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "4akqhh",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "b49s75",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "w5pwq8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "9pxbsz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qw5me2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "hzqxx6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ytm3hg",
+      "status": "squad",
+      "otherClub": "Ajax"
+    },
+    {
+      "number": 11,
+      "player": "bhpd42",
+      "status": "squad",
+      "otherClub": "Hatayspor"
+    },
+    {
+      "number": 12,
+      "player": "bq945w",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "26hjfs",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "rwgcj8",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "vp33sd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "qnjx8s",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "qnnvsf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "aky5ac",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wta7vk",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "g53b3q",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "qmkvpy",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "4dpgre",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xs6rnc",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "2a25g9",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "gdn9f3",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "9xw7xc",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "62ft5h",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "qrghgk",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "kp5x7z",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ms9n33",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "4c8zym",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "rpcr5g",
+      "status": "loaned-out",
+      "otherClub": "SAS Épinal"
+    },
+    {
+      "number": null,
+      "player": "cqekyr",
+      "status": "loaned-out",
+      "otherClub": "Châteauroux",
+      "otherTeam": "chateauroux"
+    },
+    {
+      "number": null,
+      "player": "q82598",
+      "status": "loaned-out",
+      "otherClub": "Cholet"
+    },
+    {
+      "number": null,
+      "player": "bsjz8t",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "y348dn",
+      "status": "loaned-out",
+      "otherClub": "Quevilly-Rouen"
+    },
+    {
+      "number": null,
+      "player": "2wda8x",
+      "status": "loaned-out",
+      "otherClub": "RAAL La Louvière"
+    },
+    {
+      "number": null,
+      "player": "5eedst",
+      "status": "loaned-out",
+      "otherClub": "Troyes",
+      "otherTeam": "troyes"
+    },
+    {
+      "number": null,
+      "player": "atzgbh",
+      "status": "loaned-out",
+      "otherClub": "Paris FC",
+      "otherTeam": "paris-fc"
+    },
+    {
+      "number": null,
+      "player": "dwp6s3",
+      "status": "loaned-out",
+      "otherClub": "Partizani"
+    }
+  ]
+}

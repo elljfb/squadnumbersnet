@@ -1,0 +1,172 @@
+{
+  "season": "2000-01",
+  "competition": "premier-league",
+  "team": "tottenham-hotspur",
+  "source": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Tottenham_Hotspur_F.C._season",
+  "verified": false,
+  "captain": "3fbr7c",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mxn852",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "dd52gq",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "5bf4kn",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4hxbwj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3fbr7c",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "hcavd3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "3c5nbe",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qtsfqp",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "8k4yan",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wdybkx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "py8qqs",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "9kcg4v",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "fqd42p",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jmtkwr",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "45jmer",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "zw7z8d",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "g2avk5",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "w2gy65",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "e9dmqk",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "756rvp",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ga8xhe",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7bvhkj",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "4xvnh5",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "fcqb9m",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "s9dq63",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "dxvst2",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "p44v3n",
+      "status": "left",
+      "otherClub": "Sheffield Wednesday",
+      "otherTeam": "sheffield-wednesday"
+    },
+    {
+      "number": 31,
+      "player": "rf2a3j",
+      "status": "left",
+      "otherClub": "West Bromwich Albion",
+      "otherTeam": "west-bromwich-albion"
+    },
+    {
+      "number": 32,
+      "player": "xppffb",
+      "status": "left",
+      "otherClub": "Kaiserslautern"
+    },
+    {
+      "number": 33,
+      "player": "aqz4wn",
+      "status": "left",
+      "otherClub": "Barnet"
+    },
+    {
+      "number": 34,
+      "player": "eg82wt",
+      "status": "left",
+      "otherClub": "Celtic"
+    }
+  ]
+}

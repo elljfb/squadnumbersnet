@@ -1,0 +1,43 @@
+# source: https://it.wikipedia.org/wiki/Atalanta_Bergamasca_Calcio_2004-2005
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Massimo Taibi|GK|Italy|wiki=Massimo Taibi
+2|Fabio Rustico|DF|Italy
+6|Gianpaolo Bellini|DF|Italy|wiki=Gianpaolo Bellini
+7|Michele Marcolini|MF|Italy|wiki=Michele Marcolini
+8|Antonino Bernardini|MF|Italy|wiki=Antonino Bernardini
+9|Davide Sinigaglia|FW|Italy|wiki=Davide Sinigaglia
+10|Lampros Choutos|FW|Greece|wiki=Lampros Choutos
+11|Igor Budan|FW|Croatia|wiki=Igor Budan
+13|Duccio Innocenti|DF|Italy|wiki=Duccio Innocenti
+16|Claudio Rivalta|DF|Italy|wiki=Claudio Rivalta
+18|Riccardo Montolivo|MF|Italy|wiki=Riccardo Montolivo
+20|Stephen Makinwa|FW|Nigeria|wiki=Stephen Makinwa
+21|Andrea Lazzari|MF|Italy|wiki=Andrea Lazzari (footballer)
+22|Nicola Mingazzini|MF|Italy|wiki=Nicola Mingazzini
+23|Daniele Capelli|DF|Italy|wiki=Daniele Capelli
+24|Luigi Sala|DF|Italy|wiki=Luigi Sala
+25|Cesare Natali|DF|Italy|wiki=Cesare Natali
+26|Marco Motta|DF|Italy|wiki=Marco Motta
+27|Alex Calderoni|GK|Italy|wiki=Alex Calderoni
+28|Nicholas Caglioni|GK|Italy|wiki=Nicholas Caglioni
+30|Andrea Consigli|GK|Italy|wiki=Andrea Consigli
+33|Mariano Stendardo|DF|Italy|wiki=Mariano Stendardo
+34|Marino Defendi|FW|Italy|wiki=Marino Defendi
+35|Adriano|DF|Brazil|wiki=Adriano (footballer, born April 1982)
+53|Giulio Migliaccio|MF|Italy|wiki=Giulio Migliaccio
+70|Biagio Pagano|MF|Italy|wiki=Biagio Pagano
+-|Massimo Gotti|DF|Italy
+[left]
+3|Natale Gonnella|DF|Italy|wiki=Natale Gonnella
+4|Demetrio Albertini|MF|Italy|wiki=Demetrio Albertini
+5|Stefano Lorenzi|DF|Italy|wiki=Stefano Lorenzi
+9|Carmine Gautieri|FW|Italy|wiki=Carmine Gautieri
+10|Piá|FW|Brazil|wiki=Piá (footballer, born 1982)
+17|Gleison Pinto dos Santos|DF|Brazil|wiki=Gleison Santos
+19|Damiano Zenoni|MF|Italy|wiki=Damiano Zenoni
+20|Gianni Comandini|FW|Italy|wiki=Gianni Comandini
+29|Giampaolo Pazzini|FW|Italy|wiki=Giampaolo Pazzini
+78|Luca Saudati|FW|Italy|wiki=Luca Saudati

@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_FC_Bayern_Munich_season
+# verified: false
+# captain: Manuel Neuer
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manuel Neuer|GK|Germany|wiki=Manuel Neuer
+2|Dayot Upamecano|DF|France|wiki=Dayot Upamecano
+4|Matthijs de Ligt|DF|Netherlands|wiki=Matthijs de Ligt
+5|Benjamin Pavard|DF|France|wiki=Benjamin Pavard
+6|Joshua Kimmich|MF|Germany|wiki=Joshua Kimmich
+7|Serge Gnabry|FW|Germany|wiki=Serge Gnabry
+8|Leon Goretzka|MF|Germany|wiki=Leon Goretzka
+10|Leroy Sané|FW|Germany|wiki=Leroy Sané
+11|Kingsley Coman|FW|France|wiki=Kingsley Coman
+13|Eric Maxim Choupo-Moting|FW|Cameroon|wiki=Eric Maxim Choupo-Moting
+14|Paul Wanner|MF|Austria|wiki=Paul Wanner
+17|Sadio Mané|FW|Senegal|wiki=Sadio Mané
+18|Marcel Sabitzer|MF|Austria|wiki=Marcel Sabitzer
+19|Alphonso Davies|MF|Canada|wiki=Alphonso Davies
+20|Bouna Sarr|DF|Senegal|wiki=Bouna Sarr
+21|Lucas Hernandez|DF|France|wiki=Lucas Hernandez
+22|João Cancelo|DF|Portugal|wiki=João Cancelo|club=Manchester City
+23|Daley Blind|DF|Netherlands|wiki=Daley Blind
+23|Tanguy Nianzou|DF|France|wiki=Tanguy Nianzou
+25|Thomas Müller|FW|Germany|wiki=Thomas Müller
+26|Sven Ulreich|GK|Germany|wiki=Sven Ulreich
+27|Yann Sommer|GK|Switzerland|wiki=Yann Sommer
+28|Gabriel Vidović|FW|Croatia|wiki=Gabriel Vidović
+32|Joshua Zirkzee|FW|Netherlands|wiki=Joshua Zirkzee
+35|Johannes Schenk|GK|Germany|wiki=Johannes Schenk
+38|Ryan Gravenberch|MF|Netherlands|wiki=Ryan Gravenberch
+39|Mathys Tel|FW|France|wiki=Mathys Tel
+40|Noussair Mazraoui|DF|Morocco|wiki=Noussair Mazraoui
+42|Jamal Musiala|MF|Germany|wiki=Jamal Musiala
+43|Adrian Fein|MF|Germany|wiki=Adrian Fein
+44|Josip Stanišić|DF|Croatia|wiki=Josip Stanišić
+46|Arijon Ibrahimović|MF|Germany|wiki=Arijon Ibrahimović

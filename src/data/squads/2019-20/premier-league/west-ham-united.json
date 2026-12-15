@@ -1,0 +1,159 @@
+{
+  "season": "2019-20",
+  "competition": "premier-league",
+  "team": "west-ham-united",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_West_Ham_United_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "ekpaep",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "d2vj72",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "czg2hz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2hyjsa",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sf4f3c",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jx8y3c",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5p8df9",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qcy37j",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fha86c",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "26bzsw",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "bx9eaj",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mxs8rx",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "82j3sx",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "k73d7y",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "9cb7n6",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "sth3s7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9nda7x",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "xb9zt6",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "d3htmd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "9pandq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "xwbqfa",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "qmbr7w",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "qzkxs9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "r6ae63",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "vcgfpy",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "rttfgw",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "nfqneq",
+      "status": "squad"
+    },
+    {
+      "number": 52,
+      "player": "a6tt39",
+      "status": "squad"
+    },
+    {
+      "number": 53,
+      "player": "n49zxm",
+      "status": "squad"
+    },
+    {
+      "number": 54,
+      "player": "jtkka8",
+      "status": "squad"
+    }
+  ]
+}

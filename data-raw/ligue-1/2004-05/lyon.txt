@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Olympique_Lyonnais_season
+# verified: false
+# captain: Caçapa
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Grégory Coupet|GK|France|wiki=Grégory Coupet
+3|Cris|DF|Brazil|wiki=Cris (footballer, born 1977)
+4|Michael Essien|MF|Ghana|wiki=Michael Essien
+5|Caçapa|DF|Brazil|wiki=Cláudio Caçapa
+7|Mahamadou Diarra|MF|Mali|wiki=Mahamadou Diarra
+8|Juninho Pernambucano|MF|Brazil|wiki=Juninho Pernambucano
+10|Florent Malouda|MF|France|wiki=Florent Malouda
+11|Nilmar|FW|Brazil|wiki=Nilmar
+12|Anthony Réveillère|DF|France|wiki=Anthony Réveillère
+13|Pierre-Alain Frau|FW|France|wiki=Pierre-Alain Frau
+14|Sidney Govou|MF|France|wiki=Sidney Govou
+15|Lamine Diatta|DF|France|wiki=Lamine Diatta
+20|Eric Abidal|DF|France|wiki=Eric Abidal
+21|Bryan Bergougnoux|MF|France|wiki=Bryan Bergougnoux
+22|Sylvain Wiltord|FW|France|wiki=Sylvain Wiltord
+23|Jérémy Berthod|DF|France|wiki=Jérémy Berthod
+25|Joan Hartock|GK|France|wiki=Joan Hartock
+26|Jérémy Clément|MF|France|wiki=Jérémy Clément
+27|Johann Truchet|DF|France|wiki=Johann Truchet
+28|Karim Benzema|FW|France|wiki=Karim Benzema
+29|Yohan Gomez|MF|France|wiki=Yohan Gomez
+30|Nicolas Puydebois|GK|France|wiki=Nicolas Puydebois
+31|Yacine Hima|MF|Algeria|wiki=Yacine Hima
+32|Sylvain Idangar|MF|Chad|wiki=Sylvain Idangar
+34|Hatem Ben Arfa|MF|France|wiki=Hatem Ben Arfa
+35|Daniel Jaccard|GK|France|wiki=Daniel Jaccard
+-|Kévin Jacmot|FW|France|wiki=Kévin Jacmot
+[left]
+6|Florent Balmont|MF|France|wiki=Florent Balmont|club=Nice
+9|Giovane Élber|FW|Brazil|wiki=Giovane Élber|club=Borussia Mönchengladbach
+19|Julien Viale|FW|France|wiki=Julien Viale|club=Reims
+22|Romain Sartre|DF|France|wiki=Romain Sartre|club=Laval

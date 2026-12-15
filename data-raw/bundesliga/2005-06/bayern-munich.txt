@@ -1,0 +1,33 @@
+# source: https://it.wikipedia.org/wiki/Fu%C3%9Fball-Club_Bayern_M%C3%BCnchen_2005-2006
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Oliver Kahn|GK|Germany|wiki=Oliver Kahn
+2|Willy Sagnol|DF|France|wiki=Willy Sagnol
+3|Lúcio|DF|Brazil|wiki=Lúcio
+5|Jan Mauersberger|DF|Germany
+6|Martín Demichelis|DF|Argentina|wiki=Martín Demichelis
+7|Mehmet Scholl|MF|Germany|wiki=Mehmet Scholl
+8|Ali Karimi|MF|Iran|wiki=Ali Karimi
+10|Roy Makaay|FW|Netherlands|wiki=Roy Makaay
+11|Zé Roberto|MF|Brazil|wiki=Zé Roberto
+13|Michael Ballack|MF|Germany|wiki=Michael Ballack
+14|Claudio Pizarro|FW|Peru|wiki=Claudio Pizarro
+16|Jens Jeremies|MF|Germany|wiki=Jens Jeremies
+17|Thorsten Fink|MF|Germany|wiki=Thorsten Fink
+18|Andreas Görlitz|DF|Germany|wiki=Andreas Görlitz
+19|Julio dos Santos|MF|Paraguay|wiki=Julio dos Santos
+20|Hasan Salihamidžić|MF|Bosnia and Herzegovina|wiki=Hasan Salihamidžić
+21|Philipp Lahm|DF|Germany|wiki=Philipp Lahm
+22|Michael Rensing|GK|Germany|wiki=Michael Rensing
+23|Owen Hargreaves|MF|England|wiki=Owen Hargreaves
+24|Roque Santa Cruz|FW|Paraguay|wiki=Roque Santa Cruz
+25|Valérien Ismaël|DF|France|wiki=Valérien Ismaël
+26|Sebastian Deisler|MF|Germany|wiki=Sebastian Deisler
+29|Bernd Dreher|GK|Germany|wiki=Bernd Dreher
+31|Bastian Schweinsteiger|MF|Germany|wiki=Bastian Schweinsteiger
+33|Paolo Guerrero|FW|Peru|wiki=Paolo Guerrero
+36|Jan Schlösser|GK|Germany
+39|Andreas Ottl|MF|Germany|wiki=Andreas Ottl
+69|Bixente Lizarazu|DF|France|wiki=Bixente Lizarazu

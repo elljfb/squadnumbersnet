@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Olympique_Lyonnais_season
+# verified: false
+# captain: Maxime Gonalons
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Anthony Lopes|GK|Portugal|wiki=Anthony Lopes
+2|Mehdi Zeffane|DF|Algeria|wiki=Mehdi Zeffane
+3|Henri Bedimo|DF|Cameroon|wiki=Henri Bedimo
+4|Bakary Koné|DF|Burkina Faso|wiki=Bakary Koné
+5|Milan Biševac|DF|Serbia|wiki=Milan Biševac
+6|Gueïda Fofana|MF|France|wiki=Gueïda Fofana
+7|Clément Grenier|MF|France|wiki=Clément Grenier
+8|Yoann Gourcuff|MF|France|wiki=Yoann Gourcuff
+10|Alexandre Lacazette|FW|France|wiki=Alexandre Lacazette
+11|Rachid Ghezzal|MF|France|wiki=Rachid Ghezzal
+12|Jordan Ferri|MF|France|wiki=Jordan Ferri
+13|Christophe Jallet|DF|France|wiki=Christophe Jallet
+14|Mouhamadou Dabo|DF|France|wiki=Mouhamadou Dabo
+17|Steed Malbranque|MF|France|wiki=Steed Malbranque
+18|Nabil Fekir|MF|France|wiki=Nabil Fekir
+19|Mohamed Yattara|FW|Guinea|wiki=Mohamed Yattara
+20|Clinton N'Jie|FW|Cameroon|wiki=Clinton N'Jie
+21|Maxime Gonalons|MF|France|wiki=Maxime Gonalons
+22|Lindsay Rose|DF|France|wiki=Lindsay Rose
+23|Samuel Umtiti|DF|France|wiki=Samuel Umtiti
+24|Corentin Tolisso|MF|France|wiki=Corentin Tolisso
+25|Yassine Benzia|FW|France|wiki=Yassine Benzia
+27|Maxwel Cornet|FW|France|wiki=Maxwel Cornet
+28|Arnold Mvuemba|MF|France|wiki=Arnold Mvuemba
+29|Farès Bahlouli|MF|France|wiki=Farès Bahlouli
+30|Mathieu Gorgelin|GK|France|wiki=Mathieu Gorgelin

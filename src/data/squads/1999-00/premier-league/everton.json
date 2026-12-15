@@ -1,0 +1,233 @@
+{
+  "season": "1999-00",
+  "competition": "premier-league",
+  "team": "everton",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Everton_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "42cpap",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "m24m8s",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zskb9y",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "ph9dys",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "64mkr4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "639ad5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "wsv8gc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qvy3se",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2ht9m9",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "gsb7dw",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "bc43b6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "eakwhw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ap73bq",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "r4eg2m",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "p3cmjy",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "sfjaeb",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jqppns",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ryegch",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6bgqhd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qzzjsp",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "s7vtpy",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fx5x24",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "vqnafw",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "b79mnc",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "nxg2bs",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "w4t73b",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "q5vbvh",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "4j98sa",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "tenfgy",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "9jyywn",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "9kywxh",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "fydfva",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bf6taz",
+      "status": "left",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    },
+    {
+      "number": 19,
+      "player": "jwmjdf",
+      "status": "left",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": 24,
+      "player": "e3zx77",
+      "status": "left",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 26,
+      "player": "r454yw",
+      "status": "left",
+      "otherClub": "Celtic"
+    },
+    {
+      "number": 28,
+      "player": "a6v7f2",
+      "status": "left",
+      "otherClub": "Hajduk Split"
+    },
+    {
+      "number": 29,
+      "player": "qkry8q",
+      "status": "left",
+      "otherClub": "Nuneaton Borough"
+    },
+    {
+      "number": 30,
+      "player": "vq8rsz",
+      "status": "left",
+      "otherClub": "Bolton Wanderers",
+      "otherTeam": "bolton-wanderers"
+    },
+    {
+      "number": 31,
+      "player": "hy8wzd",
+      "status": "left",
+      "otherClub": "Wolves"
+    },
+    {
+      "number": 32,
+      "player": "rp35bj",
+      "status": "left",
+      "otherClub": "Bolton Wanderers",
+      "otherTeam": "bolton-wanderers"
+    },
+    {
+      "number": 33,
+      "player": "5vsdgq",
+      "status": "left"
+    }
+  ]
+}

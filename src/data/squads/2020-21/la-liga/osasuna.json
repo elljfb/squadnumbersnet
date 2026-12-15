@@ -1,0 +1,219 @@
+{
+  "season": "2020-21",
+  "competition": "la-liga",
+  "team": "osasuna",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_CA_Osasuna_season",
+  "verified": false,
+  "captain": "tk3y44",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9n93gw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ahcdem",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hspftt",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tq49yh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2prby7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tk3y44",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "d6cxtn",
+      "status": "squad",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 8,
+      "player": "5tt5cx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2ysk6v",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "d2wynd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4dyyh7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "j6zy65",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "e9nq65",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gfd877",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wa2rv6",
+      "status": "squad",
+      "otherClub": "Girona",
+      "otherTeam": "girona"
+    },
+    {
+      "number": 16,
+      "player": "fxbcz7",
+      "status": "squad",
+      "otherClub": "Maldonado"
+    },
+    {
+      "number": 17,
+      "player": "mq7nkg",
+      "status": "squad",
+      "otherClub": "Mallorca",
+      "otherTeam": "mallorca"
+    },
+    {
+      "number": 17,
+      "player": "qc3dcn",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kbxtz4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3ben67",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6smjvb",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vpgv8v",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "5986yq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "y4grzw",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "64j5yz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xc2ah5",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "5ra2jw",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "y5tygy",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7599kq",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ssfhkz",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "pt73dh",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "mjjzj6",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "mttzky",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "srh7f5",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "pt44pb",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": null,
+      "player": "m93n4r",
+      "status": "loaned-out",
+      "otherClub": "Badajoz"
+    },
+    {
+      "number": null,
+      "player": "zj4kfz",
+      "status": "loaned-out",
+      "otherClub": "Alcorcón"
+    },
+    {
+      "number": null,
+      "player": "qsvrqj",
+      "status": "loaned-out",
+      "otherClub": "Tondela"
+    },
+    {
+      "number": null,
+      "player": "wbz7db",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    }
+  ]
+}

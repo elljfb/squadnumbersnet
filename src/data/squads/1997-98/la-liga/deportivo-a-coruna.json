@@ -1,0 +1,197 @@
+{
+  "season": "1997-98",
+  "competition": "la-liga",
+  "team": "deportivo-a-coruna",
+  "source": "https://en.wikipedia.org/wiki/1997%E2%80%9398_Deportivo_de_La_Coru%C3%B1a_season",
+  "verified": false,
+  "captain": "neqxnz",
+  "entries": [
+    {
+      "number": 1,
+      "player": "x42m5j",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "p2987d",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "nx9j2k",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "yna7fg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "pvxt3v",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ptqraf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "3srkcz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ehfywf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "7v9c99",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zecyry",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "neqxnz",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "b3affn",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "p5f84h",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "feseza",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "5ajyfk",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "hjemep",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "2pwgnq",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "rn48qf",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9v26bh",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ac7zvk",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "jdrydz",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ghrh35",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wc3pq8",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "27hvsh",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "27bz88",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wqc7ep",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "wmaxmq",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "j3pswa",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "t8sjdy",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "wsvb6v",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "c8jy73",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "sccaks",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "gnk8ft",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "yxt4zd",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "g7x28q",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "nqmfp6",
+      "status": "loaned-out",
+      "otherClub": "Campomaiorense"
+    },
+    {
+      "number": null,
+      "player": "z82d75",
+      "status": "loaned-out",
+      "otherClub": "Corinthians"
+    }
+  ]
+}

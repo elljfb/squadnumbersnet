@@ -1,0 +1,157 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "elversberg",
+  "source": "https://en.wikipedia.org/wiki/SV_Elversberg",
+  "verified": false,
+  "captain": "a7qjqw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "c232yh",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "bdzhf5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "2meewd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "a6g6rr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "8tcfjy",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "n5x7jr",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "pbzn4p",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "eyqpa2",
+      "status": "squad",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 10,
+      "player": "7ekpgv",
+      "status": "squad",
+      "otherClub": "VfB Stuttgart",
+      "otherTeam": "stuttgart"
+    },
+    {
+      "number": 12,
+      "player": "qn7pfj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8yyrrf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "p5kbbb",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "tgc2pc",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "a7qjqw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qg964x",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "3b95rc",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "dxtbky",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "89knzp",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "saz5fh",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "6rra9c",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "hz3y2p",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "s254yv",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "vhchxt",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "p8zca5",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "6rn46q",
+      "status": "squad",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": 42,
+      "player": "sgbtvx",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "4zga5k",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "h6nna5",
+      "status": "loaned-out",
+      "otherClub": "Cambuur"
+    }
+  ]
+}

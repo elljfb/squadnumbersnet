@@ -1,0 +1,34 @@
+# source: https://it.wikipedia.org/wiki/Club_Deportivo_Legan%C3%A9s_2024-2025
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Juan Soriano|GK|Spain|wiki=Juan Soriano (footballer)
+2|Adrià Altimira|DF|Spain|wiki=Adrià Altimira
+3|Jorge Sáenz|DF|Spain|wiki=Jorge Sáenz
+4|Borna Barišić|DF|Croatia|wiki=Borna Barišić
+5|Renato Tapia|DF|Peru|wiki=Renato Tapia
+6|Sergio González|MF|Spain|wiki=Sergio González (footballer, born 1992)
+7|Óscar Rodríguez|MF|Spain|wiki=Óscar Rodríguez (footballer, born 1998)
+8|Seydouba Cissé|MF|Mali|wiki=Seydouba Cissé
+9|Miguel de la Fuente|FW|Spain|wiki=Miguel de la Fuente
+10|Dani Raba|FW|Spain|wiki=Dani Raba
+11|Juan Cruz|MF|Argentina|wiki=Juan Cruz (footballer, born 1992)
+12|Valentin Rosier|DF|France|wiki=Valentin Rosier
+13|Marko Dmitrović|GK|Serbia|wiki=Marko Dmitrović
+14|Darko Brašanac|MF|Serbia|wiki=Darko Brašanac
+15|Enric Franquesa|DF|Spain|wiki=Enric Franquesa
+17|Yvan Neyou|MF|Cameroon|wiki=Yvan Neyou
+18|Duk|MF|Cape Verde|wiki=Duk (footballer)
+19|Diego García|FW|Spain|wiki=Diego García (footballer, born 2000)
+20|Javi Hernández|FW|Spain|wiki=Javi Hernández (footballer, born 1998)
+21|Roberto López|MF|Spain|wiki=Roberto López (footballer, born 2000)
+22|Matija Nastasić|DF|Serbia|wiki=Matija Nastasić
+23|Munir El Haddadi|FW|Morocco|wiki=Munir El Haddadi
+24|Julián Chicco|MF|Argentina|wiki=Julián Chicco
+30|Yan Diomande|FW|Ivory Coast|wiki=Yan Diomande
+-|Iker Bachiller|DF|Spain
+[left]
+4|Jackson Porozo|DF|Ecuador|wiki=Jackson Porozo
+18|Sébastien Haller|FW|Ivory Coast|wiki=Sébastien Haller
+22|Aritz Arambarri|DF|Spain|wiki=Aritz Arambarri

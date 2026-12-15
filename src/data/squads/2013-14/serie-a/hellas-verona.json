@@ -1,0 +1,159 @@
+{
+  "season": "2013-14",
+  "competition": "serie-a",
+  "team": "hellas-verona",
+  "source": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Hellas_Verona_FC_season",
+  "verified": false,
+  "captain": "s282ge",
+  "entries": [
+    {
+      "number": 1,
+      "player": "d2xzrj",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hwgjmn",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 3,
+      "player": "cfa9vw",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "bnghp6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "m7y7yk",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "b6v4t5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "4tj2b4",
+      "status": "squad",
+      "otherClub": "Inter"
+    },
+    {
+      "number": 8,
+      "player": "k34gzq",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "pgcr26",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mx97zv",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "9ct5vd",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "2pv8hp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "f3x72k",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "c8bbp3",
+      "status": "squad",
+      "otherClub": "River Plate"
+    },
+    {
+      "number": 15,
+      "player": "x2ygwj",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 16,
+      "player": "aaadyh",
+      "status": "squad",
+      "otherClub": "Siena",
+      "otherTeam": "siena"
+    },
+    {
+      "number": 18,
+      "player": "ba4enz",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "4fys39",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "msawvc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "s282ge",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "9x9c7z",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "zq4dff",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "cw3rm4",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "pyerpa",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "mqcpmf",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 31,
+      "player": "nr9kcw",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "mwe7vv",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "xvjy7x",
+      "status": "squad"
+    }
+  ]
+}

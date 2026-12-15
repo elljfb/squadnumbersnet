@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Real_Sociedad_season
+# verified: false
+# captain: Igor Zubeldia
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Álex Remiro|GK|Spain|wiki=Álex Remiro
+2|Álvaro Odriozola|DF|Spain|wiki=Álvaro Odriozola
+3|Aihen Muñoz|DF|Spain|wiki=Aihen Muñoz
+4|Martín Zubimendi|MF|Spain|wiki=Martín Zubimendi
+5|Igor Zubeldia|DF|Spain|wiki=Igor Zubeldia
+6|Aritz Elustondo|DF|Spain|wiki=Aritz Elustondo
+7|Ander Barrenetxea|FW|Spain|wiki=Ander Barrenetxea (footballer)
+8|Arsen Zakharyan|MF|Russia|wiki=Arsen Zakharyan
+9|Orri Óskarsson|FW|Iceland|wiki=Orri Óskarsson
+10|Mikel Oyarzabal|FW|Spain|wiki=Mikel Oyarzabal
+11|Sheraldo Becker|FW|Suriname|wiki=Sheraldo Becker
+12|Javi López|DF|Spain|wiki=Javi López (footballer, born 2002)
+13|Unai Marrero|GK|Spain|wiki=Unai Marrero
+14|Takefusa Kubo|FW|Japan|wiki=Takefusa Kubo
+15|Urko González de Zárate|MF|Spain|wiki=Urko González de Zárate
+16|Jon Ander Olasagasti|MF|Spain|wiki=Jon Ander Olasagasti
+17|Sergio Gómez|FW|Spain|wiki=Sergio Gómez (footballer, born 2000)
+18|Hamari Traoré|DF|Mali|wiki=Hamari Traoré
+19|Umar Sadiq|FW|Nigeria|wiki=Umar Sadiq
+20|Jon Pacheco|DF|Spain|wiki=Jon Pacheco
+21|Nayef Aguerd|DF|Morocco|wiki=Nayef Aguerd|club=West Ham United
+22|Beñat Turrientes|MF|Spain|wiki=Beñat Turrientes
+23|Brais Méndez|MF|Spain|wiki=Brais Méndez
+24|Luka Sučić|MF|Croatia|wiki=Luka Sučić
+25|Jon Magunazelaia|FW|Spain|wiki=Jon Magunazelaia
+27|Jon Aramburu|DF|Venezuela|wiki=Jon Aramburu
+28|Pablo Marín|MF|Spain|wiki=Pablo Marín (footballer, born 2003)
+[loaned-out]
+-|Alberto Dadie|MF|Spain|wiki=Alberto Dadie|club=Mirandés
+-|Carlos Fernández|FW|Spain|wiki=Carlos Fernández (footballer, born 1996)|club=Cádiz
+-|Jon Gorrotxategi|MF|Spain|wiki=Jon Gorrotxategi|club=Mirandés
+-|Jon Karrikaburu|FW|Spain|wiki=Jon Karrikaburu|club=Racing Santander

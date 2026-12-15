@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_SV_Werder_Bremen_season
+# verified: false
+# captain: Marco Friedl
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Michael Zetterer|GK|Germany|wiki=Michael Zetterer
+2|Olivier Deman|MF|Belgium|wiki=Olivier Deman
+3|Yukinari Sugawara|DF|Japan|wiki=Yukinari Sugawara|club=Southampton
+4|Niklas Stark|DF|Germany|wiki=Niklas Stark
+5|Amos Pieper|DF|Germany|wiki=Amos Pieper
+6|Jens Stage|MF|Denmark|wiki=Jens Stage
+7|Samuel Mbangula|FW|Belgium|wiki=Samuel Mbangula
+8|Mitchell Weiser|DF|Germany|wiki=Mitchell Weiser
+9|Keke Topp|FW|Germany|wiki=Keke Topp
+10|Leonardo Bittencourt|MF|Germany|wiki=Leonardo Bittencourt
+11|Justin Njinmah|FW|Germany|wiki=Justin Njinmah
+13|Karl Hein|GK|Estonia|wiki=Karl Hein (footballer)|club=Arsenal
+14|Senne Lynen|MF|Belgium|wiki=Senne Lynen
+17|Marco Grüll|FW|Austria|wiki=Marco Grüll
+18|Cameron Puertas|MF|Spain|wiki=Cameron Puertas|club=Al Qadsiah
+19|Jovan Milošević|FW|Serbia|wiki=Jovan Milošević|club=VfB Stuttgart
+20|Romano Schmid|MF|Austria|wiki=Romano Schmid
+21|Isak Hansen-Aarøen|FW|Norway|wiki=Isak Hansen-Aarøen
+22|Julián Malatini|DF|Argentina|wiki=Julián Malatini
+23|Isaac Schmidt|DF|Switzerland|wiki=Isaac Schmidt|club=Leeds United
+24|Patrice Čović|MF|Croatia|wiki=Patrice Čović
+25|Markus Kolke|GK|Germany|wiki=Markus Kolke
+27|Felix Agu|DF|Nigeria|wiki=Felix Agu
+28|Skelly Alvero|MF|France|wiki=Skelly Alvero
+29|Salim Musah|FW|Germany
+30|Mio Backhaus|GK|Germany|wiki=Mio Backhaus
+31|Karim Coulibaly|DF|Germany|wiki=Karim Coulibaly (footballer, born 2007)
+32|Marco Friedl|DF|Austria|wiki=Marco Friedl
+33|Mick Schmetgens|DF|Germany|wiki=Mick Schmetgens
+34|Wesley Adeh|MF|Germany
+37|Stefan Smarkalev|GK|Bulgaria|wiki=Stefan Smarkalev
+39|Maximilian Wöber|DF|Austria|wiki=Maximilian Wöber|club=Leeds United
+44|Victor Boniface|FW|Nigeria|wiki=Victor Boniface|club=Bayer Leverkusen
+[loaned-out]
+-|Dawid Kownacki|FW|Poland|wiki=Dawid Kownacki|club=Hertha BSC
+-|Naby Keïta|MF|Guinea|wiki=Naby Keïta|club=Ferencváros

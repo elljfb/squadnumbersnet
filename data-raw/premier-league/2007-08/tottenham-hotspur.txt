@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Robbie Keane
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Paul Robinson|GK|England|wiki=Paul Robinson (footballer, born 1979)
+2|Pascal Chimbonda|DF|France|wiki=Pascal Chimbonda
+3|Lee Young-pyo|DF|South Korea|wiki=Lee Young-pyo
+4|Didier Zokora|MF|Ivory Coast|wiki=Didier Zokora
+5|Younès Kaboul|DF|France|wiki=Younès Kaboul
+6|Teemu Tainio|MF|Finland|wiki=Teemu Tainio
+8|Jermaine Jenas|MF|England|wiki=Jermaine Jenas
+9|Dimitar Berbatov|FW|Bulgaria|wiki=Dimitar Berbatov
+10|Robbie Keane|FW|Republic of Ireland|wiki=Robbie Keane
+11|Gilberto|DF|Brazil|wiki=Gilberto (footballer, born 1976)
+12|Radek Černý|GK|Czech Republic|wiki=Radek Černý|club=Slavia Prague
+15|Steed Malbranque|MF|France|wiki=Steed Malbranque
+16|Gareth Bale|DF|Wales|wiki=Gareth Bale
+17|Kevin-Prince Boateng|MF|Germany|wiki=Kevin-Prince Boateng
+19|Adel Taarabt|MF|France|wiki=Adel Taarabt
+20|Michael Dawson|DF|England|wiki=Michael Dawson (footballer)
+22|Tom Huddlestone|MF|England|wiki=Tom Huddlestone
+23|Darren Bent|FW|England|wiki=Darren Bent
+24|Jamie O'Hara|MF|England|wiki=Jamie O'Hara (footballer)
+25|Aaron Lennon|MF|England|wiki=Aaron Lennon
+26|Ledley King|DF|England|wiki=Ledley King
+28|Alan Hutton|DF|Scotland|wiki=Alan Hutton
+31|Tommy Forecast|GK|England|wiki=Tommy Forecast
+32|Benoît Assou-Ekotto|DF|Cameroon|wiki=Benoît Assou-Ekotto
+33|Ricardo Rocha|DF|Portugal|wiki=Ricardo Rocha (footballer, born 1978)
+34|Andy Barcham|FW|England|wiki=Andy Barcham
+35|Dorian Dervite|DF|France|wiki=Dorian Dervite
+36|Simon Dawkins|FW|England|wiki=Simon Dawkins
+37|Danny Rose|MF|England|wiki=Danny Rose (footballer, born 1990)
+38|Troy Archibald-Henville|DF|England|wiki=Troy Archibald-Henville
+39|Jonathan Woodgate|DF|England|wiki=Jonathan Woodgate
+44|Chris Gunter|DF|Wales|wiki=Chris Gunter

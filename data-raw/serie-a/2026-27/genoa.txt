@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/Genoa_CFC
+# verified: false
+# captain: Johan Vásquez
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Justin Bijlow|GK|Netherlands|wiki=Justin Bijlow
+2|Mario Mitaj|DF|Albania|wiki=Mario Mitaj|club=Al-Ittihad
+3|Kingsley Ehizibue|DF|Netherlands|wiki=Kingsley Ehizibue
+4|Alex Amorim|MF|Brazil|wiki=Alex Amorim
+5|Leo Østigård|DF|Norway|wiki=Leo Østigård
+8|Tommaso Baldanzi|MF|Italy|wiki=Tommaso Baldanzi|club=Roma
+9|Vitinha|FW|Portugal|wiki=Vitinha (footballer, born March 2000)
+10|Júnior Messias|FW|Brazil|wiki=Junior Messias
+11|Ethan Meichtry|MF|Switzerland|wiki=Ethan Meichtry
+16|Cody Drameh|DF|England|wiki=Cody Drameh
+17|Elias Havel|FW|Austria|wiki=Elias Havel
+18|Milutin Osmajić|FW|Montenegro|wiki=Milutin Osmajić
+19|Joi Nuredini|FW|Albania|wiki=Joi Nuredini
+20|Stefano Sabelli|DF|Italy|wiki=Stefano Sabelli
+22|Johan Vásquez|DF|Mexico|wiki=Johan Vásquez (footballer, born 1998)
+25|Hamed Traorè|MF|Ivory Coast|wiki=Hamed Traorè|club=Marseille
+27|Alessandro Marcandalli|DF|Italy|wiki=Alessandro Marcandalli
+29|Lorenzo Colombo|FW|Italy|wiki=Lorenzo Colombo
+31|David Puczka|DF|Austria|wiki=David Puczka
+32|Morten Frendrup|MF|Denmark|wiki=Morten Frendrup
+34|Sebastian Otoa|DF|Denmark|wiki=Sebastian Otoa
+39|Daniele Sommariva|GK|Italy|wiki=Daniele Sommariva
+71|Samuel Wiafe|MF|Italy|wiki=Samuel Wiafe
+76|Lorenzo Venturino|FW|Italy|wiki=Lorenzo Venturino
+77|Mikael Egill Ellertsson|MF|Iceland|wiki=Mikael Egill Ellertsson
+92|Stephan El Shaarawy|FW|Italy|wiki=Stephan El Shaarawy
+97|Djibril Sow|MF|Switzerland|wiki=Djibril Sow
+99|Franz Stolz|GK|Austria|wiki=Franz Stolz
+[loaned-out]
+-|Adam Žulevič|FW|Slovakia|wiki=Adam Žulevič|club=Iraklis
+-|Alessandro Debenedetti|FW|Italy|wiki=Alessandro Debenedetti|club=Cesena
+-|Chec Bebel Doumbia|MF|Burkina Faso|wiki=Chec Bebel Doumbia|club=Rapid București
+-|Edoardo Meconi|DF|Italy|wiki=Edoardo Meconi|club=Gubbio
+-|Ernestas Lysionok|GK|Lithuania|wiki=Ernestas Lysionok|club=Dolomiti Bellunesi
+-|Gabriele Calvani|DF|Italy|wiki=Gabriele Calvani|club=Frosinone
+-|Gabriele Pessolani|FW|Italy|wiki=Gabriele Pessolani|club=Crema
+-|Gianluca Rossi|DF|Italy|wiki=Gianluca Rossi|club=Treviso
+-|Hugo Cuenca|FW|Paraguay|wiki=Hugo Cuenca (footballer)|club=Celta Vigo B
+-|Latif Ouedraogo|DF|Burkina Faso|wiki=Latif Ouedraogo|club=Rapid București
+-|Lorenzo Gagliardi|DF|Italy|wiki=Lorenzo Gagliardi|club=Team Altamura
+-|Patrizio Masini|MF|Italy|wiki=Patrizio Masini|club=Frosinone
+-|Seydou Fini|FW|Italy|wiki=Seydou Fini|club=Frosinone
+-|Simone Calvani|GK|Italy|wiki=Simone Calvani|club=Vado
+-|Tommaso Pittino|DF|Italy|wiki=Tommaso Pittino|club=Livorno

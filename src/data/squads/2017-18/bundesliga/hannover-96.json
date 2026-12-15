@@ -1,0 +1,203 @@
+{
+  "season": "2017-18",
+  "competition": "bundesliga",
+  "team": "hannover-96",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Hannover_96_season",
+  "verified": false,
+  "captain": "jad9t2",
+  "entries": [
+    {
+      "number": 1,
+      "player": "p7hmbs",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vkqjed",
+      "status": "squad",
+      "otherClub": "HNK Rijeka"
+    },
+    {
+      "number": 3,
+      "player": "z7b3n2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rxa69j",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qkdem3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "zk4n6y",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jad9t2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dwhtdg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "7tfs6z",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "92hg2h",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "j2rpah",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "fpsnyh",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jfcztd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "54jtdd",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "hkhcyk",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "3h3kgf",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "q6dchq",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "8fz4qy",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2km6kt",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qxeb24",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "rgwbmc",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ewbgmw",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "eybhk6",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bvhraa",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "v4ky77",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "dsc67t",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "hr9zs5",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "gcpppk",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "rkhdqs",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "jjr8de",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "8dnbfm",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "3vwghw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "5jqgvg",
+      "status": "loaned-out",
+      "otherClub": "Greuther Fürth",
+      "otherTeam": "greuther-furth"
+    },
+    {
+      "number": 21,
+      "player": "23hjdf",
+      "status": "loaned-out",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 28,
+      "player": "teb4mn",
+      "status": "loaned-out",
+      "otherClub": "SV Meppen"
+    },
+    {
+      "number": 29,
+      "player": "5z63kj",
+      "status": "loaned-out",
+      "otherClub": "Sint-Truidense V.V."
+    },
+    {
+      "number": 30,
+      "player": "zxsp3p",
+      "status": "loaned-out",
+      "otherClub": "SK Brann"
+    }
+  ]
+}

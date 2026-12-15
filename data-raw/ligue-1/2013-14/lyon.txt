@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Olympique_Lyonnais_season
+# verified: false
+# captain: Maxime Gonalons
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rémy Vercoutre|GK|France|wiki=Rémy Vercoutre
+2|Mehdi Zeffane|DF|France|wiki=Mehdi Zeffane
+3|Henri Bedimo|DF|Cameroon|wiki=Henri Bedimo
+4|Bakary Koné|DF|Burkina Faso|wiki=Bakary Koné
+5|Milan Biševac|DF|Serbia|wiki=Milan Biševac
+6|Gueïda Fofana|MF|France|wiki=Gueïda Fofana
+7|Clément Grenier|MF|France|wiki=Clément Grenier
+8|Yoann Gourcuff|MF|France|wiki=Yoann Gourcuff
+10|Alexandre Lacazette|FW|France|wiki=Alexandre Lacazette
+11|Rachid Ghezzal|MF|France|wiki=Rachid Ghezzal
+12|Jordan Ferri|MF|France|wiki=Jordan Ferri
+13|Miguel Lopes|DF|Portugal|wiki=Miguel Lopes|club=Sporting CP
+14|Mouhamadou Dabo|DF|France|wiki=Mouhamadou Dabo
+15|Mouhamadou-Naby Sarr|DF|France|wiki=Mouhamadou-Naby Sarr
+16|Anthony Lopes|GK|Portugal|wiki=Anthony Lopes
+17|Steed Malbranque|MF|France|wiki=Steed Malbranque
+18|Bafétimbi Gomis|FW|France|wiki=Bafétimbi Gomis
+19|Jimmy Briand|FW|France|wiki=Jimmy Briand
+20|Gaël Danic|MF|France|wiki=Gaël Danic
+21|Maxime Gonalons|MF|France|wiki=Maxime Gonalons
+23|Samuel Umtiti|DF|France|wiki=Samuel Umtiti
+24|Corentin Tolisso|MF|France|wiki=Corentin Tolisso
+25|Yassine Benzia|FW|Algeria|wiki=Yassine Benzia
+28|Arnold Mvuemba|MF|DR Congo|wiki=Arnold Mvuemba
+29|Fares Bahlouli|MF|France|wiki=Fares Bahlouli
+30|Mathieu Gorgelin|GK|France|wiki=Mathieu Gorgelin
+31|Nabil Fekir|MF|France|wiki=Nabil Fekir
+[loaned-out]
+-|Alassane Pléa|FW|France|wiki=Alassane Pléa|club=AJ Auxerre
+-|Mohamed Yattara|FW|Guinea|wiki=Mohamed Yattara|club=Angers SCO

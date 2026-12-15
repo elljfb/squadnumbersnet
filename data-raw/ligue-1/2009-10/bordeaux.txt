@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_FC_Girondins_de_Bordeaux_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Cédric Carrasso|GK|France|wiki=Cédric Carrasso
+2|Michaël Ciani|DF|France|wiki=Michaël Ciani
+3|Henrique|DF|Brazil|wiki=Carlos Henrique dos Santos Souza
+4|Alou Diarra|MF|France|wiki=Alou Diarra
+5|Fernando Menegazzo|MF|Brazil|wiki=Fernando Menegazzo
+6|Franck Jurietti|DF|France|wiki=Franck Jurietti
+7|Yoan Gouffran|FW|France|wiki=Yoan Gouffran
+8|Yoann Gourcuff|MF|France|wiki=Yoann Gourcuff
+9|Fernando Cavenaghi|FW|Argentina|wiki=Fernando Cavenaghi
+10|Jussiê|FW|Brazil|wiki=Jussiê
+11|David Bellion|FW|France|wiki=David Bellion
+13|Diego Placente|DF|Argentina|wiki=Diego Placente
+16|Ulrich Ramé|GK|France|wiki=Ulrich Ramé
+17|Wendel|MF|Brazil|wiki=Wendel Geraldo
+18|Jaroslav Plašil|MF|Czech Republic|wiki=Jaroslav Plašil
+20|Henri Saivet|MF|Senegal|wiki=Henri Saivet
+21|Matthieu Chalmé|DF|France|wiki=Matthieu Chalmé
+22|Grégory Sertic|MF|France|wiki=Grégory Sertic
+24|Abdou Traoré|MF|Mali|wiki=Abdou Traoré (footballer, born 1988)
+25|Ludovic Sané|MF|Senegal|wiki=Ludovic Sané
+27|Marc Planus|DF|France|wiki=Marc Planus
+28|Benoît Trémoulinas|DF|France|wiki=Benoît Trémoulinas
+29|Marouane Chamakh|FW|Morocco|wiki=Marouane Chamakh
+30|Abdoulaye Keita|GK|France|wiki=Abdoulaye Keita (footballer, born 1990)
+31|Johan Blonbou|MF|France|wiki=Johan Blonbou
+32|Guillaume Insou|MF|France|wiki=Guillaume Insou
+33|Fabien Farnolle|GK|France|wiki=Fabien Farnolle
+34|Christopher Glombard|DF|France|wiki=Christopher Glombard
+[left]
+12|Paul Lasne|MF|France|wiki=Paul Lasne|club=La Berrichonne
+19|Pierre Ducasse|MF|France|wiki=Pierre Ducasse (footballer)|club=Lorient
+26|Matthieu Saunier|DF|France|wiki=Matthieu Saunier|club=Rodez

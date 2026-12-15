@@ -1,0 +1,148 @@
+{
+  "season": "2009-10",
+  "competition": "la-liga",
+  "team": "xerez",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Xerez_CD_season",
+  "verified": false,
+  "captain": "fsvbea",
+  "entries": [
+    {
+      "number": 1,
+      "player": "82wwht",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "rbeswm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "fsvbea",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vkxy9f",
+      "status": "squad",
+      "otherClub": "Deportivo La Coruña"
+    },
+    {
+      "number": 5,
+      "player": "znqwdh",
+      "status": "squad",
+      "otherClub": "Independiente"
+    },
+    {
+      "number": 6,
+      "player": "m2txrg",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gj5w9t",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "aehcj3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ajxh9c",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "nqmfp6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fg6fhv",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ffczyj",
+      "status": "squad",
+      "otherClub": "Puebla"
+    },
+    {
+      "number": 13,
+      "player": "embe27",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 14,
+      "player": "v7kknv",
+      "status": "squad",
+      "otherClub": "Barcelona B"
+    },
+    {
+      "number": 15,
+      "player": "ecfr3r",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 16,
+      "player": "dhx2et",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 17,
+      "player": "x9zs9q",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bw4xkj",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 19,
+      "player": "98f5by",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rtvdqa",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "pvdc4z",
+      "status": "squad",
+      "otherClub": "Argentinos Juniors"
+    },
+    {
+      "number": 22,
+      "player": "jnxfb9",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 23,
+      "player": "se8sf6",
+      "status": "squad",
+      "otherClub": "Deportivo La Coruña"
+    },
+    {
+      "number": 24,
+      "player": "xxrs9v",
+      "status": "squad",
+      "otherClub": "Lens",
+      "otherTeam": "lens"
+    }
+  ]
+}

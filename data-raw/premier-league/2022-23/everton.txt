@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Everton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jordan Pickford|GK|England|wiki=Jordan Pickford
+2|James Tarkowski|DF|England|wiki=James Tarkowski
+3|Nathan Patterson|DF|Scotland|wiki=Nathan Patterson (footballer)
+4|Mason Holgate|DF|England|wiki=Mason Holgate
+5|Michael Keane|DF|England|wiki=Michael Keane (footballer, born 1993)
+7|Dwight McNeil|FW|England|wiki=Dwight McNeil
+8|Amadou Onana|MF|Belgium|wiki=Amadou Onana
+9|Dominic Calvert-Lewin|FW|England|wiki=Dominic Calvert-Lewin
+10|Anthony Gordon|FW|England|wiki=Anthony Gordon (footballer)
+11|Demarai Gray|FW|Jamaica|wiki=Demarai Gray
+13|Yerry Mina|DF|Colombia|wiki=Yerry Mina
+15|Asmir Begović|GK|Bosnia and Herzegovina|wiki=Asmir Begović
+16|Abdoulaye Doucouré|MF|Mali|wiki=Abdoulaye Doucouré
+17|Alex Iwobi|MF|Nigeria|wiki=Alex Iwobi
+19|Vitaliy Mykolenko|DF|Ukraine|wiki=Vitaliy Mykolenko
+20|Dele Alli|FW|England|wiki=Dele Alli
+20|Neal Maupay|FW|France|wiki=Neal Maupay
+22|Ben Godfrey|DF|England|wiki=Ben Godfrey
+23|Séamus Coleman|DF|Republic of Ireland|wiki=Séamus Coleman
+26|Tom Davies|MF|England|wiki=Tom Davies (footballer, born 1998)
+27|Idrissa Gueye|MF|Senegal|wiki=Idrissa Gueye
+29|Rúben Vinagre|DF|Portugal|wiki=Rúben Vinagre
+30|Conor Coady|DF|England|wiki=Conor Coady
+33|Salomón Rondón|FW|Venezuela|wiki=Salomón Rondón
+37|James Garner|MF|England|wiki=James Garner (footballer, born 2001)
+47|Thomas Cannon|FW|Republic of Ireland|wiki=Thomas Cannon (footballer)
+50|Ellis Simms|FW|England|wiki=Ellis Simms
+51|Lewis Warrington|MF|England|wiki=Lewis Warrington (footballer)
+56|Stanley Mills|FW|England|wiki=Stanley Mills (footballer)
+60|Isaac Price|MF|Northern Ireland|wiki=Isaac Price
+64|Reece Welch|DF|England|wiki=Reece Welch

@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David de Gea|GK|Spain|wiki=David de Gea
+2|Rafael|DF|Brazil|wiki=Rafael (footballer, born 1990)
+3|Patrice Evra|DF|France|wiki=Patrice Evra
+4|Phil Jones|DF|England|wiki=Phil Jones (footballer, born 1992)
+5|Rio Ferdinand|DF|England|wiki=Rio Ferdinand
+6|Jonny Evans|DF|Northern Ireland|wiki=Jonny Evans
+8|Anderson|MF|Brazil|wiki=Anderson (footballer, born 1988)
+8|Juan Mata|MF|Spain|wiki=Juan Mata
+10|Wayne Rooney|FW|England|wiki=Wayne Rooney
+11|Ryan Giggs|MF|Wales|wiki=Ryan Giggs
+12|Chris Smalling|DF|England|wiki=Chris Smalling
+13|Anders Lindegaard|GK|Denmark|wiki=Anders Lindegaard
+14|Javier Hernández|FW|Mexico|wiki=Javier Hernández
+15|Nemanja Vidić|DF|Serbia|wiki=Nemanja Vidić
+16|Michael Carrick|MF|England|wiki=Michael Carrick
+17|Nani|MF|Portugal|wiki=Nani (footballer)
+18|Ashley Young|MF|England|wiki=Ashley Young
+19|Danny Welbeck|FW|England|wiki=Danny Welbeck
+20|Robin van Persie|FW|Netherlands|wiki=Robin van Persie
+21|Ángelo Henríquez|FW|Chile|wiki=Ángelo Henríquez
+22|Fábio|DF|Brazil|wiki=Fábio Pereira da Silva
+23|Tom Cleverley|MF|England|wiki=Tom Cleverley
+24|Darren Fletcher|MF|Scotland|wiki=Darren Fletcher
+25|Antonio Valencia|MF|Ecuador|wiki=Antonio Valencia
+26|Shinji Kagawa|MF|Japan|wiki=Shinji Kagawa
+27|Federico Macheda|FW|Italy|wiki=Federico Macheda
+28|Alexander Büttner|DF|Netherlands|wiki=Alexander Büttner
+29|Wilfried Zaha|FW|England|wiki=Wilfried Zaha
+30|Guillermo Varela|DF|Uruguay|wiki=Guillermo Varela
+31|Marouane Fellaini|MF|Belgium|wiki=Marouane Fellaini
+32|Nick Powell|MF|England|wiki=Nick Powell
+33|Bebé|FW|Portugal|wiki=Bebé
+34|Tom Lawrence|MF|Wales|wiki=Tom Lawrence
+35|Jesse Lingard|MF|England|wiki=Jesse Lingard
+36|Marnick Vermijl|DF|Belgium|wiki=Marnick Vermijl
+38|Michael Keane|DF|England|wiki=Michael Keane (footballer, born 1993)
+39|Tom Thorpe|DF|England|wiki=Tom Thorpe
+40|Ben Amos|GK|England|wiki=Ben Amos
+42|Tyler Blackett|DF|England|wiki=Tyler Blackett
+44|Adnan Januzaj|MF|Belgium|wiki=Adnan Januzaj
+45|Davide Petrucci|MF|Italy|wiki=Davide Petrucci
+47|James Wilson|FW|England|wiki=James Wilson (footballer, born 1995)
+48|Will Keane|FW|England|wiki=Will Keane
+50|Sam Johnstone|GK|England|wiki=Sam Johnstone

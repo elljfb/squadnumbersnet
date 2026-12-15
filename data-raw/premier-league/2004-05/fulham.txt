@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Fulham_F.C._season
+# verified: false
+# captain: Lee Clark
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Edwin van der Sar|GK|Netherlands|wiki=Edwin van der Sar
+2|Moritz Volz|DF|Germany|wiki=Moritz Volz
+3|Carlos Bocanegra|DF|United States|wiki=Carlos Bocanegra
+4|Steed Malbranque|MF|France|wiki=Steed Malbranque
+5|Sylvain Legwinski|MF|France|wiki=Sylvain Legwinski
+6|Zat Knight|DF|England|wiki=Zat Knight
+7|Mark Pembridge|MF|Wales|wiki=Mark Pembridge
+8|Brian McBride|FW|United States|wiki=Brian McBride
+9|Andy Cole|FW|England|wiki=Andy Cole
+10|Lee Clark|MF|England|wiki=Lee Clark (footballer)
+11|Luís Boa Morte|FW|Portugal|wiki=Luís Boa Morte
+12|Mark Crossley|GK|Wales|wiki=Mark Crossley
+14|Papa Bouba Diop|MF|Senegal|wiki=Papa Bouba Diop
+15|Collins John|FW|Netherlands|wiki=Collins John
+17|Tomasz Radzinski|FW|Canada|wiki=Tomasz Radzinski
+19|Elvis Hammond|FW|Ghana|wiki=Elvis Hammond
+20|Claus Jensen|MF|Denmark|wiki=Claus Jensen
+21|Zesh Rehman|DF|England|wiki=Zesh Rehman
+23|Michael Timlin|MF|Republic of Ireland|wiki=Michael Timlin
+24|Alain Goma|DF|France|wiki=Alain Goma
+25|Malik Buari|MF|England|wiki=Malik Buari
+28|Liam Fontaine|DF|England|wiki=Liam Fontaine
+28|Omar Saleem|MF|England|wiki=Omar Saleem
+30|Adam Green|DF|England|wiki=Adam Green (footballer)
+35|Ian Pearce|DF|England|wiki=Ian Pearce (footballer)
+36|Billy McKinlay|DF|Scotland|wiki=Billy McKinlay
+37|Liam Rosenior|DF|England|wiki=Liam Rosenior

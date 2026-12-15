@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Everton_F.C._season
+# verified: false
+# captain: Phil Neville
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Carlo Nash|GK|England|wiki=Carlo Nash
+2|Tony Hibbert|DF|England|wiki=Tony Hibbert
+3|Leighton Baines|DF|England|wiki=Leighton Baines
+4|Joseph Yobo|DF|Nigeria|wiki=Joseph Yobo
+5|John Heitinga|DF|Netherlands|wiki=John Heitinga
+5|Joleon Lescott|DF|England|wiki=Joleon Lescott
+6|Phil Jagielka|DF|England|wiki=Phil Jagielka
+7|Diniyar Bilyaletdinov|MF|Russia|wiki=Diniyar Bilyaletdinov
+8|Louis Saha|FW|France|wiki=Louis Saha
+9|Landon Donovan|MF|United States|wiki=Landon Donovan
+10|Mikel Arteta|MF|Spain|wiki=Mikel Arteta
+11|Jô|FW|Brazil|wiki=Jô
+12|Iain Turner|GK|Scotland|wiki=Iain Turner
+14|James Vaughan|FW|England|wiki=James Vaughan (footballer, born 1988)
+15|Sylvain Distin|DF|France|wiki=Sylvain Distin
+17|Tim Cahill|MF|Australia|wiki=Tim Cahill
+18|Phil Neville|MF|England|wiki=Phil Neville
+19|Dan Gosling|MF|England|wiki=Dan Gosling
+20|Steven Pienaar|MF|South Africa|wiki=Steven Pienaar
+21|Leon Osman|MF|England|wiki=Leon Osman
+22|Yakubu|FW|Nigeria|wiki=Yakubu (footballer)
+23|Lucas Neill|DF|Australia|wiki=Lucas Neill
+23|Philippe Senderos|DF|Switzerland|wiki=Philippe Senderos|club=Arsenal
+24|Tim Howard|GK|United States|wiki=Tim Howard
+25|Marouane Fellaini|MF|Belgium|wiki=Marouane Fellaini
+26|Jack Rodwell|MF|England|wiki=Jack Rodwell
+27|Lukas Jutkiewicz|FW|Poland|wiki=Lukas Jutkiewicz
+28|Victor Anichebe|FW|Nigeria|wiki=Victor Anichebe
+29|Adam Forshaw|MF|England|wiki=Adam Forshaw
+30|John Ruddy|GK|England|wiki=John Ruddy
+31|Séamus Coleman|DF|Republic of Ireland|wiki=Séamus Coleman
+32|Luke Garbutt|DF|England|wiki=Luke Garbutt
+33|James McCarten|DF|England|wiki=James McCarten
+34|Shane Duffy|DF|Republic of Ireland|wiki=Shane Duffy
+34|Shane Duffy|DF|Republic of Ireland|wiki=Shane Duffy (soccer player)
+35|Kieran Agard|FW|England|wiki=Kieran Agard
+36|Jake Bidwell|DF|England|wiki=Jake Bidwell
+37|Jose Baxter|FW|England|wiki=Jose Baxter
+38|James Wallace|MF|England|wiki=James Wallace (footballer, born 1991)
+39|Hope Akpan|MF|England|wiki=Hope Akpan
+40|Conor McAleny|FW|England|wiki=Conor McAleny
+43|Shkodran Mustafi|DF|Germany|wiki=Shkodran Mustafi
+44|Nathan Craig|MF|Wales|wiki=Nathan Craig
+45|Aristote Nsiala|DF|DR Congo|wiki=Aristote Nsiala

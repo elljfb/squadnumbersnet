@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Chelsea_F.C._season
+# verified: false
+# captain: Dennis Wise
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Dmitri Kharine|GK|Russia|wiki=Dmitri Kharine
+2|Dan Petrescu|DF|Romania|wiki=Dan Petrescu
+3|Terry Phelan|DF|Republic of Ireland|wiki=Terry Phelan
+4|Ruud Gullit|MF|Netherlands|wiki=Ruud Gullit
+5|Frank Leboeuf|DF|France|wiki=Frank Leboeuf
+6|Steve Clarke|DF|Scotland|wiki=Steve Clarke
+7|John Spencer|FW|Scotland|wiki=John Spencer (Scottish footballer)
+8|Andy Myers|DF|England|wiki=Andy Myers
+9|Gianluca Vialli|FW|Italy|wiki=Gianluca Vialli
+10|Mark Hughes|FW|Wales|wiki=Mark Hughes
+11|Dennis Wise|MF|England|wiki=Dennis Wise
+12|Michael Duberry|DF|England|wiki=Michael Duberry
+13|Kevin Hitchcock|GK|England|wiki=Kevin Hitchcock
+14|Craig Burley|MF|Scotland|wiki=Craig Burley
+15|David Lee|DF|England|wiki=David Lee (footballer born 1969)
+16|Roberto Di Matteo|MF|Italy|wiki=Roberto Di Matteo
+17|Scott Minto|DF|England|wiki=Scott Minto
+18|Erland Johnsen|DF|Norway|wiki=Erland Johnsen
+19|Paul Parker|DF|England|wiki=Paul Parker (footballer)
+20|Frank Sinclair|DF|Jamaica|wiki=Frank Sinclair
+21|Jody Morris|MF|England|wiki=Jody Morris
+22|Mark Nicholls|FW|England|wiki=Mark Nicholls (footballer)
+23|Nick Colgan|GK|Republic of Ireland|wiki=Nick Colgan
+24|Eddie Newton|MF|England|wiki=Eddie Newton
+25|Gianfranco Zola|FW|Italy|wiki=Gianfranco Zola
+26|Neil Clement|DF|England|wiki=Neil Clement
+27|Paul Hughes|MF|England|wiki=Paul Hughes (footballer)
+28|Danny Granville|DF|England|wiki=Danny Granville
+29|Joe Sheerin|FW|England|wiki=Joe Sheerin
+30|Frode Grodås|GK|Norway|wiki=Frode Grodås
+[left]
+19|Gavin Peacock|MF|England|wiki=Gavin Peacock|club=Queen's Park Rangers
+31|Craig Forrest|GK|Canada|wiki=Craig Forrest|club=Ipswich Town
+-|David Rocastle|MF|England|wiki=David Rocastle|club=Norwich City

@@ -1,0 +1,159 @@
+{
+  "season": "2017-18",
+  "competition": "serie-a",
+  "team": "chievo",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_AC_ChievoVerona_season",
+  "verified": false,
+  "captain": "snvmmg",
+  "entries": [
+    {
+      "number": 1,
+      "player": "59743d",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kmsmqz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zdsxsx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "pzbr78",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "92n3xh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "7rcbsg",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "cd9twb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mk4382",
+      "status": "squad",
+      "otherClub": "Nantes",
+      "otherTeam": "nantes"
+    },
+    {
+      "number": 10,
+      "player": "svnpnb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "camchq",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "539yxm",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "kja7vy",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jh748j",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "xv6qyq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xhpf55",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "zpkcs7",
+      "status": "squad",
+      "otherClub": "Empoli",
+      "otherTeam": "empoli"
+    },
+    {
+      "number": 21,
+      "player": "xkzqrq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zz9czt",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "4tfbkf",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "pyerpa",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "snvmmg",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "y68yj5",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "bkxjdj",
+      "status": "squad"
+    },
+    {
+      "number": 56,
+      "player": "83bsde",
+      "status": "squad"
+    },
+    {
+      "number": 69,
+      "player": "w9ejp5",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "a44pzk",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "57sxga",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "9txybm",
+      "status": "squad"
+    },
+    {
+      "number": 98,
+      "player": "zqejkh",
+      "status": "squad"
+    }
+  ]
+}

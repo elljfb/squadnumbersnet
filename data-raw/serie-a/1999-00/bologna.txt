@@ -1,0 +1,41 @@
+# source: https://it.wikipedia.org/wiki/Bologna_Football_Club_1909_1999-2000
+# verified: false
+# captain: Giuseppe Signori
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Gianluca Pagliuca|GK|Italy|wiki=Gianluca Pagliuca
+2|Giovanni Bia|DF|Italy|wiki=Giovanni Bia
+3|Michele Paramatti|DF|Italy|wiki=Michele Paramatti
+4|Zé Elias|MF|Brazil|wiki=Zé Elias
+5|Giancarlo Marocchi|MF|Italy|wiki=Giancarlo Marocchi
+6|Massimo Tarantino|DF|Italy|wiki=Massimo Tarantino
+7|Carlo Nervo|MF|Italy|wiki=Carlo Nervo
+8|Klas Ingesson|MF|Sweden|wiki=Klas Ingesson
+9|Nicola Ventola|FW|Italy|wiki=Nicola Ventola
+10|Giuseppe Signori|MF|Italy|wiki=Giuseppe Signori
+11|Igor' Kolyvanov|FW|Russia|wiki=Igor Kolyvanov
+13|Nicola Boselli|DF|Italy|wiki=Nicola Boselli
+14|Alessandro Gamberini|DF|Italy|wiki=Alessandro Gamberini
+15|Eriberto|MF|Brazil|wiki=Luciano (footballer, born 1975)
+16|Giulio Falcone|DF|Italy|wiki=Giulio Falcone
+17|Paolo Orlandoni|GK|Italy|wiki=Paolo Orlandoni
+18|Davide Fontolan|MF|Italy|wiki=Davide Fontolan
+19|Massimo Paganin|DF|Italy|wiki=Massimo Paganin
+20|Pierre Womé|DF|Cameroon|wiki=Pierre Womé
+21|Jonatan Binotto|MF|Italy|wiki=Jonatan Binotto
+22|Andrea Ferrari|GK|Italy
+23|Alessandro Dal Canto|DF|Italy|wiki=Alessandro Dal Canto
+24|John Mensah|DF|Ghana|wiki=John Mensah
+25|Roberto Goretti|MF|Italy|wiki=Roberto Goretti
+26|Max Tonetto|DF|Italy|wiki=Max Tonetto
+27|Giovanni Piacentini|MF|Italy|wiki=Giovanni Piacentini
+28|Kennet Andersson|FW|Sweden|wiki=Kennet Andersson
+29|Marco Foschini|MF|Italy
+30|Cristian Zaccardo|DF|Italy|wiki=Cristian Zaccardo
+31|Gianni Careri|GK|Italy
+[left]
+12|Marco Roccati|GK|Italy|wiki=Marco Roccati
+17|Teddy Lučić|DF|Sweden|wiki=Teddy Lučić
+23|Fausto Ferrari|FW|Italy
+25|Giacomo Cipriani|FW|Italy|wiki=Giacomo Cipriani

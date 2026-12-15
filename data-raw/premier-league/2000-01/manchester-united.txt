@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Fabien Barthez|GK|France|wiki=Fabien Barthez
+2|Gary Neville|DF|England|wiki=Gary Neville
+3|Denis Irwin|DF|Republic of Ireland|wiki=Denis Irwin
+4|David May|DF|England|wiki=David May (footballer)
+5|Ronny Johnsen|DF|Norway|wiki=Ronny Johnsen
+6|Jaap Stam|DF|Netherlands|wiki=Jaap Stam
+7|David Beckham|MF|England|wiki=David Beckham
+8|Nicky Butt|MF|England|wiki=Nicky Butt
+9|Andy Cole|FW|England|wiki=Andy Cole
+10|Teddy Sheringham|FW|England|wiki=Teddy Sheringham
+11|Ryan Giggs|MF|Wales|wiki=Ryan Giggs
+12|Phil Neville|DF|England|wiki=Phil Neville
+13|Mark Bosnich|GK|Australia|wiki=Mark Bosnich
+14|Andy Goram|GK|Scotland|wiki=Andy Goram
+15|Jesper Blomqvist|MF|Sweden|wiki=Jesper Blomqvist
+16|Roy Keane|MF|Republic of Ireland|wiki=Roy Keane
+17|Raimond van der Gouw|GK|Netherlands|wiki=Raimond van der Gouw
+18|Paul Scholes|MF|England|wiki=Paul Scholes
+19|Dwight Yorke|FW|Trinidad and Tobago|wiki=Dwight Yorke
+20|Ole Gunnar Solskjær|FW|Norway|wiki=Ole Gunnar Solskjær
+21|Henning Berg|DF|Norway|wiki=Henning Berg
+22|Ronnie Wallwork|DF|England|wiki=Ronnie Wallwork
+23|Michael Clegg|DF|England|wiki=Michael Clegg (footballer)
+24|Wes Brown|DF|England|wiki=Wes Brown
+25|Quinton Fortune|MF|South Africa|wiki=Quinton Fortune
+27|Mikaël Silvestre|DF|France|wiki=Mikaël Silvestre
+28|Michael Stewart|MF|Scotland|wiki=Michael Stewart (footballer)
+30|John O'Shea|DF|Republic of Ireland|wiki=John O'Shea
+32|Bojan Djordjic|MF|Sweden|wiki=Bojan Djordjic
+33|Paul Rachubka|GK|England|wiki=Paul Rachubka
+34|Jonathan Greening|MF|England|wiki=Jonathan Greening
+35|David Healy|FW|Northern Ireland|wiki=David Healy (footballer)
+36|Luke Chadwick|MF|England|wiki=Luke Chadwick
+37|Danny Webber|FW|England|wiki=Danny Webber

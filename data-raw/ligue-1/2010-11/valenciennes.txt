@@ -1,0 +1,37 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2010-2011_du_Valenciennes_FC
+# verified: false
+# captain: Rudy Mater
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Nicolas Penneteau|GK|France|wiki=Nicolas Penneteau
+2|David Ducourtioux|DF|France|wiki=David Ducourtioux
+3|Christopher Mfuyi|DF|DR Congo|wiki=Christopher Mfuyi
+4|Dianbobo Baldé|DF|Guinea|wiki=Bobo Baldé
+5|Rafael|DF|Brazil|wiki=Rafael Schmitz
+6|Milan Biševac|DF|Serbia|wiki=Milan Biševac
+7|Jonathan Lacourt|MF|France|wiki=Jonathan Lacourt
+8|Gaël Danic|MF|France|wiki=Gaël Danic
+9|Vincent Aboubakar|FW|Cameroon|wiki=Vincent Aboubakar
+10|Mathieu Dossevi|MF|France|wiki=Matthieu Dossevi
+12|Rémi Gomis|MF|Senegal|wiki=Rémi Gomis
+14|Foued Kadir|MF|Algeria|wiki=Foued Kadir
+16|Jean-Louis Leca|GK|France|wiki=Jean-Louis Leca
+17|Carlos Sánchez|MF|Colombia|wiki=Carlos Sánchez (footballer, born 1986)
+18|Amara Bangoura|MF|Guinea|wiki=Amara Karba Bangoura
+19|Nam Tae-hee|MF|South Korea|wiki=Nam Tae-hee
+20|Benjamin Angoua|DF|Ivory Coast|wiki=Benjamin Angoua
+21|Nicolas Pallois|DF|France|wiki=Nicolas Pallois
+22|Guillaume Loriot|MF|France|wiki=Guillaume Loriot
+23|José Saez|MF|France|wiki=José Saez
+24|Gaëtan Bong|DF|Cameroon|wiki=Gaëtan Bong
+25|Rudy Mater|DF|France|wiki=Rudy Mater
+26|Renaud Cohade|MF|France|wiki=Renaud Cohade
+27|Mamadou Samassa|FW|Mali|wiki=Mamadou Samassa (footballer, born 1986)
+28|Grégory Pujol|FW|France|wiki=Grégory Pujol
+29|Lilian Bochet|FW|France
+30|Grégory Wimbée|GK|France|wiki=Grégory Wimbée
+31|Pierre Sagna|DF|Senegal
+32|Marco Da Silva|MF|Portugal
+33|Nicolas Isimat-Mirin|DF|France|wiki=Nicolas Isimat-Mirin
+34|Francis Massampu|FW|France

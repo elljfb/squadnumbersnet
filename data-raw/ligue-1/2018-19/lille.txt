@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Lille_OSC_season
+# verified: false
+# captain: Adama Soumaoro
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Adam Jakubech|GK|Slovakia|wiki=Adam Jakubech
+3|Youssouf Koné|DF|Mali|wiki=Youssouf Koné (footballer, born 1995)
+4|Gabriel|DF|Brazil|wiki=Gabriel (footballer, born 1997)
+5|Adama Soumaoro|DF|France|wiki=Adama Soumaoro
+6|José Fonte|DF|Portugal|wiki=José Fonte
+7|Rafael Leão|FW|Portugal|wiki=Rafael Leão
+8|Xeka|MF|Portugal|wiki=Xeka
+9|Loïc Rémy|FW|France|wiki=Loïc Rémy
+10|Rui Fonte|FW|Portugal|wiki=Rui Fonte|club=Fulham
+11|Luiz Araújo|FW|Brazil|wiki=Luiz de Araújo Guimarães Neto
+11|Luiz Araújo|FW|Brazil|wiki=Luiz Araújo (footballer)
+12|Jonathan Ikoné|MF|France|wiki=Jonathan Ikoné
+14|Jonathan Bamba|FW|France|wiki=Jonathan Bamba
+15|Edgar Ié|DF|Portugal|wiki=Edgar Ié
+16|Mike Maignan|GK|France|wiki=Mike Maignan
+17|Zeki Çelik|DF|Turkey|wiki=Zeki Çelik
+19|Nicolas Pépé|FW|Ivory Coast|wiki=Nicolas Pépé
+20|Thiago Maia|MF|Brazil|wiki=Thiago Maia
+21|Arton Zekaj|MF|Serbia|wiki=Arton Zekaj
+22|Yves Dabila|DF|Ivory Coast|wiki=Kouadio-Yves Dabila
+23|Thiago Mendes|MF|Brazil|wiki=Thiago Mendes
+24|Boubakary Soumaré|MF|France|wiki=Boubakary Soumaré
+25|Fodé Ballo-Touré|DF|France|wiki=Fodé Ballo-Touré
+26|Jérémy Pied|DF|France|wiki=Jérémy Pied
+28|Reinildo Mandava|DF|Mozambique|wiki=Reinildo Mandava|club=Belenenses
+30|Hervé Koffi|GK|Burkina Faso|wiki=Kouakou Hervé Koffi
+33|Hakim Ouro-Sama|DF|Togo|wiki=Hakim Ouro-Sama
+34|Benjamin Vérité|DF|France
+-|Anwar El Ghazi|FW|Netherlands|wiki=Anwar El Ghazi
+-|Hamza Mendyl|DF|Morocco|wiki=Hamza Mendyl
+-|Júnior Alonso|DF|Paraguay|wiki=Júnior Alonso
+-|Lebo Mothiba|FW|South Africa|wiki=Lebo Mothiba
+-|Yassine Benzia|FW|Algeria|wiki=Yassine Benzia
+[loaned-out]
+-|Agim Zeka|MF|Albania|wiki=Agim Zeka|club=Fortuna Sittard
+-|Rominigue Kouamé|MF|Mali|wiki=Rominigue Kouamé|club=Paris FC

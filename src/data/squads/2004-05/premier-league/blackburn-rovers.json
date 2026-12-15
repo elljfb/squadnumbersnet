@@ -1,0 +1,191 @@
+{
+  "season": "2004-05",
+  "competition": "premier-league",
+  "team": "blackburn-rovers",
+  "source": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Blackburn_Rovers_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "wjxg24",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kjn4qj",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4cy6vk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "552g9c",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5ncd7q",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "s2nv9v",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vzdzp6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "vy8pvb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qa9yh4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "tphdkc",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "2tqcwa",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "awhng5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gfeb93",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "gwqk6j",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4cw6yg",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jabfp9",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "qvtzvd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "epadja",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "whxc3v",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "eafhgb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qvvwap",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "5pref7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "xvnne4",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6zv8yp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "efna97",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4bn5fq",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "7fmq9n",
+      "status": "squad",
+      "otherClub": "Perugia",
+      "otherTeam": "perugia"
+    },
+    {
+      "number": 28,
+      "player": "jyh7xp",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "82yfhv",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "yfs9hn",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "y5m42y",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "gmbdvd",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ha8q2r",
+      "status": "left",
+      "otherClub": "Birmingham City",
+      "otherTeam": "birmingham-city"
+    },
+    {
+      "number": null,
+      "player": "dv3s9t",
+      "status": "left",
+      "otherClub": "Blackpool",
+      "otherTeam": "blackpool"
+    },
+    {
+      "number": null,
+      "player": "vbzzrs",
+      "status": "left",
+      "otherClub": "Colchester United"
+    }
+  ]
+}

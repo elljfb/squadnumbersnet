@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Eintracht_Frankfurt_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oka Nikolov|GK|North Macedonia|wiki=Oka Nikolov
+2|Patrick Ochs|DF|Germany|wiki=Patrick Ochs
+3|Andree Wiedener|DF|Germany|wiki=Andree Wiedener
+4|Christoph Preuß|DF|Germany|wiki=Christoph Preuß
+5|Aleksandar Vasoski|DF|North Macedonia|wiki=Aleksandar Vasoski
+7|Benjamin Köhler|MF|Germany|wiki=Benjamin Köhler
+8|Stefan Lexa|MF|Austria|wiki=Stefan Lexa
+9|Arie van Lent|FW|Netherlands|wiki=Arie van Lent
+10|Markus Weissenberger|MF|Austria|wiki=Markus Weissenberger
+11|Cha Du-ri|MF|South Korea|wiki=Cha Du-ri
+13|Jermaine Jones|MF|Germany|wiki=Jermaine Jones
+14|Alexander Meier|MF|Germany|wiki=Alexander Meier
+15|Jurica Puljiz|DF|Croatia|wiki=Jurica Puljiz
+16|Christoph Spycher|DF|Switzerland|wiki=Christoph Spycher
+17|Daniyel Cimen|MF|Germany|wiki=Daniyel Cimen
+18|Ioannis Amanatidis|FW|Greece|wiki=Ioannis Amanatidis
+20|Francisco Copado|FW|Germany|wiki=Francisco Copado
+21|Markus Pröll|GK|Germany|wiki=Markus Pröll
+22|Christopher Reinhard|DF|Germany|wiki=Christopher Reinhard
+23|Marco Russ|DF|Germany|wiki=Marco Russ
+24|Alexander Schur|MF|Germany|wiki=Alexander Schur
+26|Dominik Stroh-Engel|FW|Germany|wiki=Dominik Stroh-Engel
+28|Jan Zimmermann|GK|Germany|wiki=Jan Zimmermann (footballer, born 1985)
+29|Chris|DF|Brazil|wiki=Christian Maicon Hening
+30|Benjamin Huggel|MF|Switzerland|wiki=Benjamin Huggel
+31|Mounir Chaftar|DF|Germany|wiki=Mounir Chaftar
+33|Marko Rehmer|DF|Germany|wiki=Marko Rehmer
+34|Robert Cue|GK|Germany|wiki=Robert Cue
+[left]
+6|Christian Lenze|MF|Germany|wiki=Christian Lenze|club=Erzgebirge Aue
+12|Markus Husterer|DF|Germany|wiki=Markus Husterer|club=Bayern Munich II
+25|Alexander Huber|DF|Germany|wiki=Alexander Huber (footballer)|club=1899 Hoffenheim
+26|Nico Frommer|FW|Germany|wiki=Nico Frommer|club=Unterhaching

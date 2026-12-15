@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Borussia_Dortmund_season
+# verified: false
+# captain: Marco Reus
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gregor Kobel|GK|Switzerland|wiki=Gregor Kobel
+2|Mateu Morey|DF|Spain|wiki=Mateu Morey
+4|Nico Schlotterbeck|DF|Germany|wiki=Nico Schlotterbeck
+6|Salih Özcan|MF|Turkey|wiki=Salih Özcan
+7|Giovanni Reyna|MF|United States|wiki=Giovanni Reyna
+8|Mahmoud Dahoud|MF|Germany|wiki=Mahmoud Dahoud
+9|Sébastien Haller|FW|Ivory Coast|wiki=Sébastien Haller
+10|Thorgan Hazard|MF|Belgium|wiki=Thorgan Hazard
+11|Marco Reus|FW|Germany|wiki=Marco Reus
+13|Raphaël Guerreiro|DF|Portugal|wiki=Raphaël Guerreiro
+14|Nico Schulz|DF|Germany|wiki=Nico Schulz
+15|Mats Hummels|DF|Germany|wiki=Mats Hummels
+16|Julien Duranville|FW|Belgium|wiki=Julien Duranville
+17|Marius Wolf|MF|Germany|wiki=Marius Wolf
+18|Youssoufa Moukoko|FW|Germany|wiki=Youssoufa Moukoko
+19|Julian Brandt|MF|Germany|wiki=Julian Brandt
+20|Anthony Modeste|FW|France|wiki=Anthony Modeste (French footballer)
+21|Donyell Malen|FW|Netherlands|wiki=Donyell Malen
+22|Jude Bellingham|MF|England|wiki=Jude Bellingham
+23|Emre Can|MF|Germany|wiki=Emre Can
+24|Thomas Meunier|DF|Belgium|wiki=Thomas Meunier
+25|Niklas Süle|DF|Germany|wiki=Niklas Süle
+26|Julian Ryerson|DF|Norway|wiki=Julian Ryerson
+27|Karim Adeyemi|FW|Germany|wiki=Karim Adeyemi
+30|Felix Passlack|DF|Germany|wiki=Felix Passlack
+32|Abdoulaye Kamara|MF|Guinea|wiki=Abdoulaye Kamara
+33|Alexander Meyer|GK|Germany|wiki=Alexander Meyer (footballer, born 1991)
+35|Marcel Lotka|GK|Poland|wiki=Marcel Lotka
+36|Tom Rothe|MF|Germany|wiki=Tom Rothe
+38|Luca Unbehaun|GK|Germany|wiki=Luca Unbehaun
+42|Göktan Gürpüz|MF|Turkey|wiki=Göktan Gürpüz
+43|Jamie Bynoe-Gittens|MF|England|wiki=Jamie Bynoe-Gittens
+44|Soumaila Coulibaly|DF|France|wiki=Soumaïla Coulibaly (footballer, born 2003)
+46|Marco Pašalić|FW|Croatia|wiki=Marco Pašalić
+47|Antonios Papadopoulos|DF|Germany|wiki=Antonios Papadopoulos (footballer)
+49|Justin Njinmah|FW|Germany|wiki=Justin Njinmah
+[loaned-out]
+-|Ansgar Knauff|FW|Germany|wiki=Ansgar Knauff|club=Eintracht Frankfurt
+-|Jayden Braaf|FW|Netherlands|wiki=Jayden Braaf|club=Hellas Verona

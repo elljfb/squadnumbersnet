@@ -1,0 +1,207 @@
+{
+  "season": "2011-12",
+  "competition": "la-liga",
+  "team": "granada",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Granada_CF_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "gmwhev",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "5ht827",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "t2npqk",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8avntw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ymd2vw",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ebesme",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8kczht",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "hqa393",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "amqx2k",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xyn4bp",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "3xsxy6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "777v65",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "p2cmnr",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "tk4xph",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "th6scd",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "dn8s8x",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kqgyrt",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hbtvqp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2j7s6c",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "fyq8ac",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "yf8wn4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dr8542",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rtvdqa",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "7pccgg",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "t562s6",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "34xjcd",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "26cdc8",
+      "status": "loaned-out",
+      "otherClub": "Sabadell"
+    },
+    {
+      "number": null,
+      "player": "tndx4r",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    },
+    {
+      "number": null,
+      "player": "ecfr3r",
+      "status": "loaned-out",
+      "otherClub": "Celta Vigo",
+      "otherTeam": "celta-vigo"
+    },
+    {
+      "number": null,
+      "player": "32shdc",
+      "status": "loaned-out",
+      "otherClub": "Burgos"
+    },
+    {
+      "number": null,
+      "player": "rrqqzh",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    },
+    {
+      "number": null,
+      "player": "mz9hre",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    },
+    {
+      "number": null,
+      "player": "h3y6wm",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    },
+    {
+      "number": null,
+      "player": "mxxte6",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    },
+    {
+      "number": null,
+      "player": "ts6r38",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    },
+    {
+      "number": null,
+      "player": "2ntmfr",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    }
+  ]
+}

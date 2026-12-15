@@ -1,0 +1,53 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Sunderland_A.F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Craig Gordon|GK|Unknown|wiki=Craig Gordon
+2|Greg Halford|DF|Unknown|wiki=Greg Halford
+3|Ian Harte|DF|Unknown|wiki=Ian Harte
+4|Dickson Etuhu|MF|Unknown|wiki=Dickson Etuhu
+5|Nyron Nosworthy|DF|Unknown|wiki=Nyron Nosworthy
+6|Paul McShane|DF|Unknown|wiki=Paul McShane (footballer)
+7|Carlos Edwards|MF|Unknown|wiki=Carlos Edwards
+8|Dean Whitehead|MF|Unknown|wiki=Dean Whitehead
+9|Anthony Stokes|FW|Unknown|wiki=Anthony Stokes
+10|Kieran Richardson|MF|Unknown|wiki=Kieran Richardson
+11|Daryl Murphy|FW|Unknown|wiki=Daryl Murphy
+12|Liam Miller|MF|Unknown|wiki=Liam Miller
+13|Darren Ward|GK|Unknown|wiki=Darren Ward (footballer, born 1974)
+14|Danny Higginbotham|DF|Unknown|wiki=Danny Higginbotham
+14|Stern John|FW|Unknown|wiki=Stern John
+15|Danny Collins|DF|Unknown|wiki=Danny Collins (footballer)
+16|Michael Chopra|FW|Unknown|wiki=Michael Chopra
+17|Kenwyne Jones|FW|Unknown|wiki=Kenwyne Jones
+18|Grant Leadbitter|MF|Unknown|wiki=Grant Leadbitter
+19|Dwight Yorke|FW|Unknown|wiki=Dwight Yorke
+20|Andy Cole|FW|Unknown|wiki=Andy Cole
+20|Andy Reid|MF|Unknown|wiki=Andy Reid (Irish footballer)
+21|Russell Anderson|DF|Unknown|wiki=Russell Anderson
+22|Clive Clarke|DF|Unknown|wiki=Clive Clarke
+23|Roy O'Donovan|FW|Unknown|wiki=Roy O'Donovan
+24|Trevor Carson|GK|Unknown|wiki=Trevor Carson
+25|Jean-Yves Mvoto|DF|Unknown|wiki=Jean-Yves Mvoto
+26|Jack Pelter|DF|Unknown|wiki=Jack Pelter
+26|Phil Bardsley|DF|Unknown|wiki=Phil Bardsley
+27|Stanislav Varga|DF|Unknown|wiki=Stanislav Varga
+28|Graham Kavanagh|MF|Unknown|wiki=Graham Kavanagh
+29|Peter Hartley|DF|Unknown|wiki=Peter Hartley (footballer)
+30|Jake Richardson|MF|Unknown
+31|David Connolly|FW|Unknown|wiki=David Connolly
+32|Márton Fülöp|GK|Unknown|wiki=Márton Fülöp
+33|Ross Wallace|MF|Unknown|wiki=Ross Wallace
+34|Billy Dennehy|MF|Unknown|wiki=Billy Dennehy
+35|Michael Kay|DF|Unknown|wiki=Michael Kay (footballer)
+36|Gavin Donoghue|DF|Unknown
+37|Robbie Weir|MF|Unknown|wiki=Robbie Weir
+38|Jamie Chandler|MF|Unknown|wiki=Jamie Chandler
+39|Martyn Waghorn|FW|Unknown|wiki=Martyn Waghorn
+40|David Dowson|FW|Unknown|wiki=David Dowson
+41|Michael Liddle|DF|Unknown|wiki=Michael Liddle
+42|Jordan Henderson|MF|Unknown|wiki=Jordan Henderson
+43|Conor Hourihane|MF|Unknown|wiki=Conor Hourihane
+44|Jonny Evans|DF|Unknown|wiki=Jonny Evans
+45|Rade Prica|FW|Unknown|wiki=Rade Prica
+-|Tobias Hysén|MF|Unknown|wiki=Tobias Hysén

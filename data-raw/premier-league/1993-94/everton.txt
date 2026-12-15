@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/1993%E2%80%9394_Everton_F.C._season
+# verified: false
+# captain: Dave Watson
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Neville Southall|GK|Wales|wiki=Neville Southall
+2|Matt Jackson|DF|England|wiki=Matt Jackson (footballer)
+3|Andy Hinchcliffe|DF|England|wiki=Andy Hinchcliffe
+4|Ian Snodin|MF|England|wiki=Ian Snodin
+5|Dave Watson|DF|England|wiki=Dave Watson
+6|Gary Ablett|DF|England|wiki=Gary Ablett (English footballer)
+8|Graham Stuart|MF|England|wiki=Graham Stuart (footballer)
+9|Tony Cottee|FW|England|wiki=Tony Cottee
+10|Barry Horne|MF|Wales|wiki=Barry Horne (footballer)
+12|Paul Holmes|DF|England|wiki=Paul Holmes (footballer)
+13|Jason Kearton|GK|Australia|wiki=Jason Kearton
+14|John Ebbrell|MF|England|wiki=John Ebbrell
+15|Paul Rideout|FW|England|wiki=Paul Rideout
+16|Preki|MF|United States|wiki=Preki
+17|Anders Limpar|MF|Sweden|wiki=Anders Limpar
+18|Joe Parkinson|MF|England|wiki=Joe Parkinson
+19|Stuart Barlow|FW|England|wiki=Stuart Barlow
+20|Robert Warzycha|MF|Poland|wiki=Robert Warzycha
+21|Gary Rowett|DF|England|wiki=Gary Rowett
+22|Brett Angell|FW|England|wiki=Brett Angell
+23|John Doolan|MF|England|wiki=John Doolan (footballer born 1974)
+25|Neil Moore|DF|England|wiki=Neil Moore (footballer)
+26|David Unsworth|DF|England|wiki=David Unsworth
+27|Mark Powell|DF|England
+28|Terry Jones|MF|England
+29|Tony Grant|MF|England|wiki=Tony Grant (English footballer)
+30|Paul Tait|FW|England|wiki=Paul Tait (footballer born 1974)
+31|Steve Reeves|GK|England
+[left]
+7|Mark Ward|MF|England|wiki=Mark Ward (footballer born 1962)|club=Birmingham City
+11|Peter Beagrie|MF|England|wiki=Peter Beagrie|club=Manchester City
+17|Billy Kenny|MF|England|wiki=Billy Kenny (footballer born 1973)|club=Oldham Athletic
+18|Mo Johnston|FW|Scotland|wiki=Mo Johnston|club=Hearts

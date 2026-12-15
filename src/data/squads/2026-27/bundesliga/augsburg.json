@@ -1,0 +1,199 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "augsburg",
+  "source": "https://en.wikipedia.org/wiki/FC_Augsburg",
+  "verified": false,
+  "captain": "6f94ht",
+  "entries": [
+    {
+      "number": 1,
+      "player": "sqq239",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "d48qpp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qjben4",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "vxtxra",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6f94ht",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "m93r2x",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "6rm3pa",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "bzp4ae",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ajn9rg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qq7529",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3phvsh",
+      "status": "squad",
+      "otherClub": "VfB Stuttgart",
+      "otherTeam": "stuttgart"
+    },
+    {
+      "number": 15,
+      "player": "p7bfsp",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "z8nndw",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9c8db4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "sbzbpf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "vgnbm4",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2nywmn",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 22,
+      "player": "h7z4tc",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ny4w9p",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "23hjdf",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "7md354",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "5g293m",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "vvx3fs",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 37,
+      "player": "m4t6z7",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "nk59xz",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "nc9ag5",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "56h29h",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "p5n7gn",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qcapgv",
+      "status": "loaned-out",
+      "otherClub": "Rot-Weiss Essen"
+    },
+    {
+      "number": null,
+      "player": "s74wh9",
+      "status": "loaned-out",
+      "otherClub": "Nashville"
+    },
+    {
+      "number": null,
+      "player": "h8vtad",
+      "status": "loaned-out",
+      "otherClub": "PAOK"
+    },
+    {
+      "number": null,
+      "player": "bcvb2t",
+      "status": "loaned-out",
+      "otherClub": "Bolton Wanderers",
+      "otherTeam": "bolton-wanderers"
+    },
+    {
+      "number": null,
+      "player": "rwynbz",
+      "status": "loaned-out",
+      "otherClub": "Wisła Kraków"
+    },
+    {
+      "number": null,
+      "player": "5hw9xw",
+      "status": "loaned-out",
+      "otherClub": "Sint-Truiden"
+    },
+    {
+      "number": null,
+      "player": "56zjje",
+      "status": "loaned-out",
+      "otherClub": "Rijeka"
+    }
+  ]
+}

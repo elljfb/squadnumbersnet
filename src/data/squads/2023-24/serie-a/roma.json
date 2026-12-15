@@ -1,0 +1,210 @@
+{
+  "season": "2023-24",
+  "competition": "serie-a",
+  "team": "roma",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_AS_Roma_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "rzdrjy",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "wfn64e",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "d7zjqx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "jscry6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "8dp5wj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ztfx5g",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "vf2nrn",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2x74rf",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "dqxw7t",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "pzhbhp",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "7yggpz",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wyv5rt",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "hhr8ga",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wb97z6",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "996kqt",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "qp72sf",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mz6qqr",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "v5y8ng",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "pgrqgv",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "pcrdty",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "hkgmre",
+      "status": "squad"
+    },
+    {
+      "number": 52,
+      "player": "4gkbdx",
+      "status": "squad"
+    },
+    {
+      "number": 59,
+      "player": "8d693e",
+      "status": "squad"
+    },
+    {
+      "number": 60,
+      "player": "nz3day",
+      "status": "squad"
+    },
+    {
+      "number": 61,
+      "player": "xcshrk",
+      "status": "squad"
+    },
+    {
+      "number": 63,
+      "player": "db5592",
+      "status": "squad"
+    },
+    {
+      "number": 64,
+      "player": "cvqgtd",
+      "status": "squad"
+    },
+    {
+      "number": 66,
+      "player": "3eg3em",
+      "status": "squad"
+    },
+    {
+      "number": 67,
+      "player": "zsgvev",
+      "status": "squad"
+    },
+    {
+      "number": 68,
+      "player": "84svpy",
+      "status": "squad"
+    },
+    {
+      "number": 69,
+      "player": "pkvgag",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "c9n3be",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "7kb9vs",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "5qsrkz",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "eytet8",
+      "status": "loaned-out",
+      "otherClub": "Pro Vercelli"
+    },
+    {
+      "number": null,
+      "player": "nxpeps",
+      "status": "loaned-out",
+      "otherClub": "LASK"
+    },
+    {
+      "number": null,
+      "player": "xqztha",
+      "status": "loaned-out",
+      "otherClub": "Cagliari",
+      "otherTeam": "cagliari"
+    },
+    {
+      "number": null,
+      "player": "r6m7vy",
+      "status": "loaned-out",
+      "otherClub": "Matera"
+    },
+    {
+      "number": null,
+      "player": "9jmf98",
+      "status": "loaned-out",
+      "otherClub": "Urawa Red Diamonds"
+    }
+  ]
+}

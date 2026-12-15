@@ -1,0 +1,36 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2025-2026_du_FC_Lorient
+# verified: false
+# captain: Laurent Abergel
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Benjamin Leroy|GK|France|wiki=Benjamin Leroy
+2|Igor Silva|DF|Brazil|wiki=Igor Silva (footballer)
+3|Montassar Talbi|DF|Tunisia|wiki=Montassar Talbi
+5|Bamo Meïté|DF|Ivory Coast|wiki=Bamo Meïté
+6|Laurent Abergel|MF|France|wiki=Laurent Abergel
+7|Bandiougou Fadiga|MF|France|wiki=Bandiougou Fadiga
+8|Noah Cadiou|MF|France|wiki=Noah Cadiou
+9|Mohamed Bamba|FW|Ivory Coast|wiki=Mohamed Bamba (footballer, born 2001)
+10|Pablo Pagis|FW|France|wiki=Pablo Pagis
+11|Théo Le Bris|MF|France|wiki=Théo Le Bris
+12|Bamba Dieng|FW|Senegal|wiki=Bamba Dieng
+14|Trevan Sanusi|FW|England
+15|Aiyegun Tosin|FW|Benin|wiki=Aiyegun Tosin
+17|Jean-Victor Makengo|MF|France|wiki=Jean-Victor Makengo
+21|Bingourou Kamara|GK|Senegal|wiki=Bingourou Kamara
+25|Abdoulaye Faye|DF|Senegal|wiki=Abdoulaye Faye (footballer, born 2004)
+28|Sambou Soumano|FW|Senegal|wiki=Sambou Soumano
+29|Karim Dermane|MF|Togo|wiki=Dermane Karim
+32|Nathaniel Adjei|DF|Ghana|wiki=Nathaniel Adjei
+38|Yvon Mvogo|GK|Switzerland|wiki=Yvon Mvogo
+43|Arsène Kouassi|DF|Burkina Faso|wiki=Arsène Kouassi
+44|Darlin Yongwa|DF|Cameroon|wiki=Darlin Yongwa
+62|Arthur Avom|MF|Cameroon|wiki=Arthur Avom
+77|Pános Katséris|MF|Greece|wiki=Panos Katseris
+95|Isaak Touré|DF|France|wiki=Isaak Touré
+-|Dembo Sylla|DF|Guinea|wiki=Dembo Sylla
+-|Enzo Genton|DF|France|wiki=Enzo Genton
+-|Formose Mendy|DF|Senegal|wiki=Formose Mendy (footballer, born 2001)
+-|Jérémy Hatchi|FW|France
+-|Joel Mvuka|FW|Norway|wiki=Joel Mvuka

@@ -1,0 +1,225 @@
+{
+  "season": "2023-24",
+  "competition": "bundesliga",
+  "team": "augsburg",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_FC_Augsburg_season",
+  "verified": false,
+  "captain": "6f94ht",
+  "entries": [
+    {
+      "number": 1,
+      "player": "sqq239",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "54xpgx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6ssss2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "wwxe43",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "8cwg2z",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6f94ht",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "djswz6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ns2fmf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5hhfrt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "djh4g6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "3dcm5w",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "rphzjq",
+      "status": "squad",
+      "otherClub": "Olympiacos"
+    },
+    {
+      "number": 14,
+      "player": "63td62",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "f7mpkx",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "d7nn3c",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "h8vtad",
+      "status": "squad",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 17,
+      "player": "jjr8de",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9c8db4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "vzksdv",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "jt4ap5",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "85awfg",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "xxqkx9",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ckw9js",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "yay4e5",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "wr6dwn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "s3sjgr",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "84t5af",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "kcqbbg",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rwynbz",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "5hw9xw",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "ajn9rg",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "apzwyk",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "vw33fh",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "5ks5rc",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "g5tdjc",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "9kqwyx",
+      "status": "squad",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    },
+    {
+      "number": 48,
+      "player": "cecc2h",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wvgpth",
+      "status": "loaned-out",
+      "otherClub": "SV Sandhausen"
+    },
+    {
+      "number": null,
+      "player": "azcffd",
+      "status": "loaned-out",
+      "otherClub": "ADO Den Haag"
+    },
+    {
+      "number": null,
+      "player": "3b95rc",
+      "status": "loaned-out",
+      "otherClub": "SV Wehen Wiesbaden"
+    },
+    {
+      "number": null,
+      "player": "89knzp",
+      "status": "loaned-out",
+      "otherClub": "Greuther Fürth",
+      "otherTeam": "greuther-furth"
+    }
+  ]
+}

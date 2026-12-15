@@ -1,0 +1,239 @@
+{
+  "season": "1998-99",
+  "competition": "premier-league",
+  "team": "charlton-athletic",
+  "source": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Charlton_Athletic_F.C._season",
+  "verified": false,
+  "captain": "vzmeka",
+  "entries": [
+    {
+      "number": 1,
+      "player": "a2743y",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "pge6pm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "d7hp8z",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "e5c8yh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "bm4npw",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ks48bd",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8vvxzc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vzmeka",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xffjr2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cqnfdx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qkaaen",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "apxqw5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "hhhtp2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "f6szbe",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9tmfj9",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "nyte55",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2re6ye",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5t7a22",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "9x7vdp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ctjj9w",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "t9hvbr",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "gk27qt",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "gn8qqg",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4hmtdg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "c7az5c",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "rp2z4x",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "6he8mc",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "g7ykzg",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "99kv2b",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "5mt333",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "q4tj37",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "krj8rq",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "t8kfa8",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "3qjz9g",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "9thzbs",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "3pvb5n",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "jr7qhe",
+      "status": "squad",
+      "otherClub": "Crystal Palace",
+      "otherTeam": "crystal-palace"
+    },
+    {
+      "number": 39,
+      "player": "m7bcfh",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "q7kayb",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "92v8zb",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "g9hzzz",
+      "status": "left",
+      "otherClub": "Wycombe Wanderers"
+    },
+    {
+      "number": 23,
+      "player": "g8gf3q",
+      "status": "left",
+      "otherClub": "Wigan Athletic",
+      "otherTeam": "wigan-athletic"
+    },
+    {
+      "number": 37,
+      "player": "7v3z67",
+      "status": "left",
+      "otherClub": "Osasuna",
+      "otherTeam": "osasuna"
+    },
+    {
+      "number": null,
+      "player": "ktb2j5",
+      "status": "left",
+      "otherClub": "Brighton & Hove Albion",
+      "otherTeam": "brighton"
+    }
+  ]
+}

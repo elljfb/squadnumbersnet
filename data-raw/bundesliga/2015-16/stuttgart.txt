@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_VfB_Stuttgart_season
+# verified: false
+# captain: Christian Gentner
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mitchell Langerak|GK|Australia|wiki=Mitchell Langerak
+2|Emiliano Insúa|DF|Argentina|wiki=Emiliano Insúa
+3|Daniel Schwaab|DF|Germany|wiki=Daniel Schwaab
+4|Toni Šunjić|DF|Bosnia and Herzegovina|wiki=Toni Šunjić
+5|Timo Baumgartl|DF|Germany|wiki=Timo Baumgartl
+6|Georg Niedermeier|DF|Germany|wiki=Georg Niedermeier
+7|Martin Harnik|FW|Austria|wiki=Martin Harnik
+8|Lukas Rupp|MF|Germany|wiki=Lukas Rupp
+9|Robbie Kruse|FW|Australia|wiki=Robbie Kruse
+9|Vedad Ibišević|FW|Bosnia and Herzegovina|wiki=Vedad Ibišević
+10|Daniel Didavi|MF|Germany|wiki=Daniel Didavi
+11|Carlos Gruezo|MF|Ecuador|wiki=Carlos Gruezo (footballer, born 1995)
+14|Philip Heise|DF|Germany|wiki=Philip Heise
+15|Kevin Großkreutz|DF|Germany|wiki=Kevin Großkreutz
+16|Florian Klein|DF|Austria|wiki=Florian Klein
+17|Odisseas Vlachodimos|GK|Germany|wiki=Odisseas Vlachodimos
+18|Filip Kostić|MF|Serbia|wiki=Filip Kostić
+19|Timo Werner|FW|Germany|wiki=Timo Werner
+20|Christian Gentner|MF|Germany|wiki=Christian Gentner
+21|Adam Hloušek|DF|Czech Republic|wiki=Adam Hloušek
+22|Przemysław Tytoń|GK|Poland|wiki=Przemysław Tytoń
+23|Artem Kravets|FW|Ukraine|wiki=Artem Kravets|club=Dynamo Kyiv
+24|Antonio Rüdiger|DF|Germany|wiki=Antonio Rüdiger
+24|Federico Barba|DF|Italy|wiki=Federico Barba|club=Empoli
+26|Serey Die|MF|Ivory Coast|wiki=Serey Die
+26|Serey Dié|MF|Ivory Coast|wiki=Serey Dié
+27|Mart Ristl|MF|Germany|wiki=Mart Ristl
+28|Marvin Wanitzek|MF|Germany|wiki=Marvin Wanitzek
+31|Arianit Ferati|MF|Germany|wiki=Arianit Ferati
+32|Benjamin Uphoff|GK|Germany|wiki=Benjamin Uphoff
+33|Daniel Ginczek|FW|Germany|wiki=Daniel Ginczek
+34|Borys Tashchy|FW|Ukraine|wiki=Borys Tashchy
+37|Matthias Zimmermann|MF|Germany|wiki=Matthias Zimmermann (footballer, born 1992)
+39|Jan Kliment|FW|Czech Republic|wiki=Jan Kliment
+41|Stephen Sama|DF|Germany|wiki=Stephen Sama
+42|Jerome Kiesewetter|MF|United States|wiki=Jerome Kiesewetter
+44|Alexandru Maxim|MF|Romania|wiki=Alexandru Maxim
+[loaned-out]
+-|Marco Rojas|MF|New Zealand|wiki=Marco Rojas|club=Thun

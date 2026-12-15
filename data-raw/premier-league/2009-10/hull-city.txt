@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Hull_City_A.F.C._season
+# verified: false
+# captain: Ian Ashbee
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Boaz Myhill|GK|Wales|wiki=Boaz Myhill
+3|Andy Dawson|DF|England|wiki=Andy Dawson (footballer, born 1978)
+4|Ian Ashbee|MF|England|wiki=Ian Ashbee
+5|Anthony Gardner|DF|England|wiki=Anthony Gardner (footballer)
+6|Paul McShane|DF|Republic of Ireland|wiki=Paul McShane (Irish footballer)
+7|Craig Fagan|FW|England|wiki=Craig Fagan
+8|Nick Barmby|MF|England|wiki=Nick Barmby
+9|Jozy Altidore|FW|United States|wiki=Jozy Altidore|club=Villarreal CF
+10|Geovanni|MF|Brazil|wiki=Geovanni Deiberson Maurício
+11|Stephen Hunt|MF|Republic of Ireland|wiki=Stephen Hunt (footballer born 1981)
+12|Matt Duke|GK|England|wiki=Matt Duke
+13|Mark Cullen|FW|England|wiki=Mark Cullen (English footballer)
+14|Richard Garcia|MF|Australia|wiki=Richard Garcia
+15|Bernard Mendy|DF|France|wiki=Bernard Mendy
+16|Péter Halmosi|MF|Hungary|wiki=Péter Halmosi
+17|Kevin Kilbane|MF|Republic of Ireland|wiki=Kevin Kilbane
+18|Caleb Folan|FW|Republic of Ireland|wiki=Caleb Folan
+19|Steven Mouyokolo|DF|France|wiki=Steven Mouyokolo
+20|George Boateng|MF|Netherlands|wiki=George Boateng
+21|Jimmy Bullard|MF|England|wiki=Jimmy Bullard
+22|Dean Marney|MF|England|wiki=Dean Marney (footballer)
+23|Kamel Ghilas|MF|Algeria|wiki=Kamel Ghilas
+24|Kamil Zayatte|DF|Guinea|wiki=Kamil Zayatte
+25|Daniel Cousin|FW|Gabon|wiki=Daniel Cousin
+27|Nicky Featherstone|FW|England|wiki=Nicky Featherstone
+28|Ibrahima Sonko|DF|Senegal|wiki=Ibrahima Sonko|club=Stoke City
+29|Jan Vennegoor of Hesselink|FW|Netherlands|wiki=Jan Vennegoor of Hesselink
+31|Will Atkinson|MF|England|wiki=Will Atkinson
+34|Mark Oxley|GK|England|wiki=Mark Oxley
+35|Liam Cooper|DF|Scotland|wiki=Liam Cooper
+36|Jamie Devitt|MF|Republic of Ireland|wiki=Jamie Devitt
+39|Steve Gardner|DF|England
+44|Seyi Olofinjana|MF|Nigeria|wiki=Seyi Olofinjana
+45|Tom Cairney|MF|Scotland|wiki=Tom Cairney

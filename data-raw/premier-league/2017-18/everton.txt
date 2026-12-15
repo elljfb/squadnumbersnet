@@ -1,0 +1,54 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Everton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jordan Pickford|GK|England|wiki=Jordan Pickford
+2|Morgan Schneiderlin|MF|France|wiki=Morgan Schneiderlin
+3|Leighton Baines|DF|England|wiki=Leighton Baines
+4|Michael Keane|DF|England|wiki=Michael Keane (footballer, born 1993)
+5|Ashley Williams|DF|Wales|wiki=Ashley Williams (footballer)
+6|Phil Jagielka|DF|England|wiki=Phil Jagielka
+7|Yannick Bolasie|FW|DR Congo|wiki=Yannick Bolasie
+8|Ross Barkley|MF|England|wiki=Ross Barkley
+9|Sandro|FW|Spain|wiki=Sandro Ramirez
+10|Wayne Rooney|FW|England|wiki=Wayne Rooney
+11|Kevin Mirallas|FW|Belgium|wiki=Kevin Mirallas
+11|Theo Walcott|MF|England|wiki=Theo Walcott
+12|Aaron Lennon|MF|England|wiki=Aaron Lennon
+13|Eliaquim Mangala|DF|France|wiki=Eliaquim Mangala
+14|Cenk Tosun|FW|Turkey|wiki=Cenk Tosun
+15|Cuco Martina|DF|Curaçao|wiki=Cuco Martina
+16|James McCarthy|MF|Republic of Ireland|wiki=James McCarthy (footballer)
+17|Idrissa Gueye|MF|Senegal|wiki=Idrissa Gueye
+18|Gareth Barry|MF|England|wiki=Gareth Barry
+18|Gylfi Sigurðsson|MF|Iceland|wiki=Gylfi Sigurðsson
+19|Oumar Niasse|FW|Senegal|wiki=Oumar Niasse
+20|Davy Klaassen|MF|Netherlands|wiki=Davy Klaassen
+21|Muhamed Bešić|MF|Bosnia and Herzegovina|wiki=Muhamed Bešić
+22|Maarten Stekelenburg|GK|Netherlands|wiki=Maarten Stekelenburg
+23|Séamus Coleman|DF|Republic of Ireland|wiki=Séamus Coleman
+25|Ramiro Funes Mori|DF|Argentina|wiki=Ramiro Funes Mori
+26|Tom Davies|MF|England|wiki=Tom Davies (footballer, born 1998)
+27|Nikola Vlašić|FW|Croatia|wiki=Nikola Vlašić
+29|Dominic Calvert-Lewin|FW|England|wiki=Dominic Calvert-Lewin
+30|Mason Holgate|DF|England|wiki=Mason Holgate
+31|Ademola Lookman|FW|England|wiki=Ademola Lookman
+33|Joel Robles|GK|Spain|wiki=Joel Robles
+37|Harry Charsley|MF|Republic of Ireland|wiki=Harry Charsley
+43|Jonjoe Kenny|DF|England|wiki=Jonjoe Kenny
+48|Morgan Feeney|DF|England|wiki=Morgan Feeney
+54|Beni Baningime|MF|England|wiki=Beni Baningime
+55|Nathan Broadhead|MF|Wales|wiki=Nathan Broadhead
+61|Alex Denny|MF|England|wiki=Alex Denny
+67|Fraser Hornby|MF|Scotland|wiki=Fraser Hornby
+70|Anthony Gordon|FW|England|wiki=Anthony Gordon (footballer)
+[loaned-out]
+9|Sandro|FW|Spain|wiki=Sandro Ramírez|club=Sevilla
+28|Kieran Dowell|MF|England|wiki=Kieran Dowell|club=Nottingham Forest
+35|Callum Connolly|DF|England|wiki=Callum Connolly|club=Ipswich Town
+46|Joe Williams|MF|England|wiki=Joe Williams (footballer, born 1996)|club=Barnsley
+-|Antonee Robinson|DF|United States|wiki=Antonee Robinson|club=Bolton Wanderers
+-|Brendan Galloway|DF|England|wiki=Brendan Galloway|club=Sunderland
+-|Henry Onyekuru|FW|Nigeria|wiki=Henry Onyekuru|club=Anderlecht
+-|Matthew Pennington|DF|England|wiki=Matthew Pennington|club=Leeds United
+-|Tyias Browning|DF|England|wiki=Tyias Browning|club=Sunderland

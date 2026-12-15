@@ -1,0 +1,147 @@
+{
+  "season": "2026-27",
+  "competition": "la-liga",
+  "team": "real-madrid",
+  "source": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+  "verified": false,
+  "captain": "xcqjka",
+  "entries": [
+    {
+      "number": 1,
+      "player": "z7kc2t",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "34a4g9",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3vq9d8",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "d7zjqx",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "8nbmfq",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ptdyx4",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "a2ckx6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "xcqjka",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "89a4p5",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4hyrdc",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qdeycn",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "4rpmvn",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "wjqr6v",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "58mekm",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "qa94jt",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "jmsbnq",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "y6j2c4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dg72bh",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3a9nhs",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "m6rh7t",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "eefaw4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bpdszj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5pknw5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "qm6p4q",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "msst5q",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "tfppvv",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "y2xcr7",
+      "status": "loaned-out",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2015-2016_de_l'Athletic_Club
+# verified: false
+# captain: Carlos Gurpegi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Gorka Iraizoz|GK|Spain|wiki=Gorka Iraizoz
+2|Eneko Bóveda|DF|Spain|wiki=Eneko Bóveda
+3|Gorka Elustondo|DF|Spain|wiki=Gorka Elustondo
+4|Aymeric Laporte|DF|France|wiki=Aymeric Laporte
+5|Javier Eraso|MF|Spain|wiki=Javier Eraso
+6|Mikel San José|DF|Spain|wiki=Mikel San José
+7|Beñat Etxebarria|MF|Spain|wiki=Beñat Etxebarria
+8|Ander Iturraspe|MF|Spain|wiki=Ander Iturraspe
+9|Kike Sola|FW|Spain|wiki=Kike Sola
+10|Óscar de Marcos|MF|Spain|wiki=Óscar de Marcos
+11|Ibai Gómez|MF|Spain|wiki=Ibai Gómez
+13|Iago Herrerín|GK|Spain|wiki=Iago Herrerín
+14|Markel Susaeta|MF|Spain|wiki=Markel Susaeta
+15|Iñaki Williams|FW|Spain|wiki=Iñaki Williams
+16|Xabier Etxeita|DF|Spain|wiki=Xabier Etxeita
+17|Mikel Rico|MF|Spain|wiki=Mikel Rico
+18|Carlos Gurpegi|DF|Spain|wiki=Carlos Gurpegui
+19|Iker Muniain|MF|Spain|wiki=Iker Muniain
+20|Aritz Aduriz|FW|Spain|wiki=Aritz Aduriz
+21|Borja Viguera|FW|Spain|wiki=Borja Viguera
+22|Guillermo Fernández|FW|Spain|wiki=Guillermo Fernández (footballer, born 1993)
+23|Ager Aketxe|MF|Spain|wiki=Ager Aketxe
+24|Mikel Balenziaga|DF|Spain|wiki=Mikel Balenziaga
+27|Sabin Merino|FW|Spain|wiki=Sabin Merino
+28|Iñigo Ruiz de Galarreta|MF|Spain
+29|Unai López|MF|Spain
+30|Iñigo Lekue|DF|Spain|wiki=Iñigo Lekue
+[loaned-out]
+-|Erik Morán|MF|Spain
+-|Gorka Pérez|MF|Spain
+-|Jon Ander Amelibia|DF|Spain
+-|Jon Aurtenetxe|DF|Spain|wiki=Jon Aurtenetxe
+-|Kepa Arrizabalaga|GK|Spain|wiki=Kepa Arrizabalaga
+-|Unai Albizua|DF|Spain
+-|Yanis Rahmani|FW|France

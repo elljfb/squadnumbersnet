@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Swansea_City_A.F.C._season
+# verified: false
+# captain: Garry Monk
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Michel Vorm|GK|Netherlands|wiki=Michel Vorm
+2|Ashley Williams|DF|Wales|wiki=Ashley Williams (footballer)
+3|Neil Taylor|DF|Wales|wiki=Neil Taylor (footballer)
+5|Alan Tate|DF|England|wiki=Alan Tate
+6|Ferrie Bodde|MF|Netherlands|wiki=Ferrie Bodde
+7|Leon Britton|MF|England|wiki=Leon Britton
+8|Andrea Orlandi|MF|Spain|wiki=Andrea Orlandi
+10|Danny Graham|FW|England|wiki=Danny Graham (footballer)
+11|Scott Sinclair|MF|England|wiki=Scott Sinclair
+12|Nathan Dyer|MF|England|wiki=Nathan Dyer
+13|David Cornell|GK|Wales|wiki=David Cornell
+14|Stephen Dobbie|FW|Scotland|wiki=Stephen Dobbie
+15|Wayne Routledge|MF|England|wiki=Wayne Routledge
+16|Garry Monk|DF|England|wiki=Garry Monk
+18|Leroy Lita|FW|England|wiki=Leroy Lita
+19|Luke Moore|FW|England|wiki=Luke Moore
+20|Federico Bessone|DF|Argentina|wiki=Federico Bessone (footballer, born 1984)
+21|José Moreira|GK|Portugal|wiki=José Moreira
+22|Àngel Rangel|DF|Spain|wiki=Àngel Rangel
+23|Darnel Situ|DF|France|wiki=Darnel Situ
+24|Joe Allen|MF|Wales|wiki=Joe Allen (footballer born 1990)
+25|Gerhard Tremmel|GK|Germany|wiki=Gerhard Tremmel
+26|Kemy Agustien|MF|Netherlands|wiki=Kemy Agustien
+27|Mark Gower|MF|England|wiki=Mark Gower
+28|Curtis Obeng|DF|England
+29|Ashley Richards|MF|Wales|wiki=Ashley Richards
+30|Scott Donnelly|MF|England|wiki=Scott Donnelly (footballer)
+31|Lee Lucas|MF|Wales|wiki=Lee Lucas
+33|Ben Davies|DF|Wales|wiki=Ben Davies (footballer born 1993)
+34|Joe Walsh|DF|Wales|wiki=Joe Walsh (footballer, born 1992)
+35|Daniel Alfei|DF|Wales|wiki=Daniel Alfei
+36|Casey Thomas|FW|Wales|wiki=Casey Thomas
+37|Jordan Smith|MF|Wales
+38|Gwion Edwards|MF|Wales
+39|Kurtis March|MF|Wales
+41|Rory Donnelly|FW|Northern Ireland|wiki=Rory Donnelly
+[loaned-out]
+4|Steven Caulker|DF|England|wiki=Steven Caulker|club=Tottenham Hotspur
+17|Josh McEachran|MF|England|wiki=Josh McEachran|club=Chelsea
+42|Gylfi Sigurðsson|MF|Iceland|wiki=Gylfi Sigurðsson|club=1899 Hoffenheim

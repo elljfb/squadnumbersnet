@@ -1,0 +1,201 @@
+{
+  "season": "2025-26",
+  "competition": "premier-league",
+  "team": "wolverhampton-wanderers",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Wolverhampton_Wanderers_F.C._season",
+  "verified": false,
+  "captain": "4p7kge",
+  "entries": [
+    {
+      "number": 1,
+      "player": "4p7kge",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nswa3s",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cn9ccd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "jtwmr8",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "s48zqt",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ffkmhk",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "enrdjx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "sxw67q",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "e72zmm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "faw9jm",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3myhqg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "sg84mh",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "dw28mv",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "x4kbzh",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jrgbf7",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bc8trx",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "76at38",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "b6cn23",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "a72hge",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ryfr3z",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tc2pd3",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "pkkqj3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "7xw8np",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "3x6t7b",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "nnk4tb",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "pp7vq5",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "az7kah",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "3g2h39",
+      "status": "squad",
+      "otherClub": "Girona",
+      "otherTeam": "girona"
+    },
+    {
+      "number": 38,
+      "player": "5ghwpk",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "b7fdfj",
+      "status": "squad",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": 50,
+      "player": "p5pzv3",
+      "status": "squad"
+    },
+    {
+      "number": 74,
+      "player": "k9vf5b",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5664bz",
+      "status": "loaned-out",
+      "otherClub": "Metz",
+      "otherTeam": "metz"
+    },
+    {
+      "number": 20,
+      "player": "z3kf63",
+      "status": "loaned-out",
+      "otherClub": "Birmingham City",
+      "otherTeam": "birmingham-city"
+    },
+    {
+      "number": 33,
+      "player": "3vjfb8",
+      "status": "loaned-out",
+      "otherClub": "Luton Town",
+      "otherTeam": "luton-town"
+    },
+    {
+      "number": 34,
+      "player": "rfgybg",
+      "status": "loaned-out",
+      "otherClub": "Rangers"
+    }
+  ]
+}

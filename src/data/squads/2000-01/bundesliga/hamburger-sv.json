@@ -1,0 +1,195 @@
+{
+  "season": "2000-01",
+  "competition": "bundesliga",
+  "team": "hamburger-sv",
+  "source": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Hamburger_SV_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "pdwacb",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "bf76gt",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "t6e8hr",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "yx62yq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fdxs6j",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2sfhwc",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "kqgrjr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2sj67g",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "m5aakv",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "xk9s6t",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "apjy4z",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ep96wj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qy53xj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "m866v5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "wjsr6j",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2tjxpq",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "8jzg3s",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kf38h4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "586yj6",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2yrmry",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "n4xazs",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "6hx45s",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "vev5eg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "n672xx",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "8mtf53",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "cz7k4c",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "82md6s",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "g6gpxb",
+      "status": "squad",
+      "otherClub": "Schalke"
+    },
+    {
+      "number": 32,
+      "player": "rgwg2g",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "awvjaj",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "ax7rrt",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "naqjav",
+      "status": "left",
+      "otherClub": "Widzew Łódź"
+    },
+    {
+      "number": 21,
+      "player": "rhqbx5",
+      "status": "left",
+      "otherClub": "LR Ahlen"
+    },
+    {
+      "number": 29,
+      "player": "s4qmpa",
+      "status": "left"
+    },
+    {
+      "number": 30,
+      "player": "cf26r4",
+      "status": "left",
+      "otherClub": "Mainz 05",
+      "otherTeam": "mainz"
+    },
+    {
+      "number": 31,
+      "player": "5pfnxf",
+      "status": "left",
+      "otherClub": "OFK Beograd"
+    }
+  ]
+}

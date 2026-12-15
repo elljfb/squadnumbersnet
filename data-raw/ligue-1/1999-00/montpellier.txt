@@ -1,0 +1,35 @@
+# source: https://fr.wikipedia.org/wiki/Saison_1999-2000_du_Montpellier_H%C3%A9rault_Sport_Club
+# verified: false
+# captain: Franck Silvestre
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Stéphane Cassard|GK|France|wiki=Stéphane Cassard
+2|Pascal Baills|DF|France|wiki=Pascal Baills
+3|Manuel Dos Santos|DF|France|wiki=Manuel dos Santos (footballer)
+4|Franck Silvestre|DF|France|wiki=Franck Silvestre
+5|Pascal Fugier|DF|France|wiki=Pascal Fugier
+6|Nenad Džodić|DF|Serbie-et-Monténégro|wiki=Nenad Džodić
+7|Olivier Sorlin|MF|France|wiki=Olivier Sorlin
+8|Philippe Delaye|MF|France|wiki=Philippe Delaye
+9|Nicolas Ouédec|FW|France|wiki=Nicolas Ouédec
+10|Geoffrey Doumeng|MF|France|wiki=Geoffrey Doumeng
+11|Patrice Loko|FW|France|wiki=Patrice Loko
+13|Toifilou Maoulida|FW|France|wiki=Toifilou Maoulida
+14|Cédric Barbosa|MF|France|wiki=Cédric Barbosa
+15|Michel Rodriguez|DF|France|wiki=Michel Rodriguez
+18|Marc-Éric Gueï|FW|Ivory Coast|wiki=Marc-Éric Gueï
+19|Marcel Mahouvé|MF|Cameroon|wiki=Marcel Mahouvé
+20|Didier Thimothée|FW|France|wiki=Didier Thimothée
+21|Reynald Pedros|MF|France|wiki=Reynald Pedros
+22|Frédéric Garny|MF|France|wiki=Frédéric Garny
+23|Cyril Serredszum|MF|France|wiki=Cyril Serredszum
+24|Romain Ferrier|DF|France|wiki=Romain Ferrier
+25|Ahmed Madouni|DF|Algeria|wiki=Ahmed Madouni
+26|Grégory Carmona|MF|France|wiki=Grégory Carmona
+27|Éric Decroix|DF|France|wiki=Éric Decroix
+29|Mariano Herrón|DF|Argentina|wiki=Mariano Herrón
+30|Rémy Vercoutre|GK|France|wiki=Rémy Vercoutre
+31|Rui Pataca|FW|Portugal|wiki=Rui Pataca
+32|Antonio Gouveia|MF|Portugal|wiki=Filipe Gouveia
+34|Rudy Riou|GK|France|wiki=Rudy Riou

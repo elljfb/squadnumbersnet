@@ -1,0 +1,30 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Olympique_de_Marseille_season
+# verified: false
+# captain: Steve Mandanda
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gennaro Bracigliano|GK|France|wiki=Gennaro Bracigliano
+2|César Azpilicueta|DF|Spain|wiki=César Azpilicueta
+3|Nicolas Nkoulou|DF|Cameroon|wiki=Nicolas Nkoulou
+4|Alou Diarra|MF|France|wiki=Alou Diarra
+7|Benoît Cheyrou|MF|France|wiki=Benoît Cheyrou
+9|Brandão|FW|Brazil|wiki=Brandão (footballer, born 1980)
+10|André-Pierre Gignac|FW|France|wiki=André-Pierre Gignac
+11|Loïc Rémy|FW|France|wiki=Loïc Rémy
+12|Charles Kaboré|MF|Burkina Faso|wiki=Charles Kaboré
+13|Djimi Traoré|DF|Mali|wiki=Djimi Traoré
+15|Jérémy Morel|DF|France|wiki=Jérémy Morel
+16|Elinton Andrade|GK|Brazil|wiki=Elinton Andrade
+17|Stéphane Mbia|DF|Cameroon|wiki=Stéphane Mbia
+18|Morgan Amalfitano|MF|France|wiki=Morgan Amalfitano
+20|André Ayew|FW|Ghana|wiki=André Ayew
+21|Souleymane Diawara|DF|Senegal|wiki=Souleymane Diawara
+23|Jordan Ayew|FW|Ghana|wiki=Jordan Ayew
+24|Rod Fanni|DF|France|wiki=Rod Fanni
+25|Billel Omrani|FW|France|wiki=Billel Omrani
+26|Jean-Philippe Sabo|DF|France|wiki=Jean-Philippe Sabo
+28|Mathieu Valbuena|MF|France|wiki=Mathieu Valbuena
+29|Chris Gadi|FW|France|wiki=Chris Gadi
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda
+33|Gérard Roland|DF|France|wiki=Gérard Roland (footballer)
+40|Jules Goda|GK|Cameroon|wiki=Jules Goda

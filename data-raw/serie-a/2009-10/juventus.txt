@@ -1,0 +1,58 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Juventus_FC_season
+# verified: false
+# captain: Alessandro Del Piero
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gianluigi Buffon|GK|Italy|wiki=Gianluigi Buffon
+2|Martín Cáceres|DF|Uruguay|wiki=Martín Cáceres
+3|Giorgio Chiellini|DF|Italy|wiki=Giorgio Chiellini
+4|Felipe Melo|MF|Brazil|wiki=Felipe Melo
+5|Fabio Cannavaro|DF|Italy|wiki=Fabio Cannavaro
+6|Fabio Grosso|DF|Italy|wiki=Fabio Grosso
+7|Hasan Salihamidžić|MF|Bosnia and Herzegovina|wiki=Hasan Salihamidžić
+8|Claudio Marchisio|MF|Italy|wiki=Claudio Marchisio
+9|Vincenzo Iaquinta|FW|Italy|wiki=Vincenzo Iaquinta
+10|Alessandro Del Piero|FW|Italy|wiki=Alessandro Del Piero
+11|Amauri|FW|Brazil|wiki=Amauri
+12|Antonio Chimenti|GK|Italy|wiki=Antonio Chimenti
+13|Alex Manninger|GK|Austria|wiki=Alex Manninger
+13|Alexander Manninger|GK|Austria|wiki=Alexander Manninger
+15|Jonathan Zebina|DF|France|wiki=Jonathan Zebina
+16|Mauro Camoranesi|MF|Italy|wiki=Mauro Camoranesi
+17|David Trezeguet|FW|France|wiki=David Trezeguet
+18|Christian Poulsen|MF|Denmark|wiki=Christian Poulsen
+19|Cristian Molinaro|DF|Italy|wiki=Cristian Molinaro
+20|Sebastian Giovinco|MF|Italy|wiki=Sebastian Giovinco
+21|Zdeněk Grygera|DF|Czech Republic|wiki=Zdeněk Grygera
+22|Mohamed Sissoko|MF|Mali|wiki=Mohamed Sissoko
+23|Lorenzo Ariaudo|DF|Italy|wiki=Lorenzo Ariaudo
+26|Antonio Candreva|MF|Italy|wiki=Antonio Candreva|club=Udinese
+27|Michele Paolucci|FW|Italy|wiki=Michele Paolucci
+28|Diego|MF|Brazil|wiki=Diego (footballer, born 1985)
+29|Paolo De Ceglie|DF|Italy|wiki=Paolo De Ceglie
+30|Tiago|MF|Portugal|wiki=Tiago Mendes
+31|Mario Kirev|GK|Bulgaria|wiki=Mario Kirev
+33|Nicola Legrottaglie|DF|Italy|wiki=Nicola Legrottaglie
+36|Manuel Giandonato|MF|Italy|wiki=Manuel Giandonato
+39|Luca Marrone|MF|Italy|wiki=Luca Marrone
+40|Ciro Immobile|FW|Italy|wiki=Ciro Immobile
+45|Marco Bonassi EL B|GK|Italy
+-|Alex Tuninetti|MF|Italy
+-|Andrea Calarola|DF|Italy
+-|Andrea Gramaglia|MF|Italy
+-|Fabio Farella|MF|Italy
+-|Fabio Mirimin|FW|Italy
+-|Luca Arena|FW|Italy
+-|Luca Marangone|MF|Italy
+-|Luca Pramatton|MF|Italy
+-|Marco Schena|FW|Italy
+-|Matteo Busco|MF|Italy
+-|Mattia Petitti|GK|Italy
+-|Nicolò Bainotti|DF|Italy
+-|Petar Kostadinović|DF|Croatia|wiki=Petar Kostadinović
+-|Roberto Raimondo|DF|Italy
+-|Samuele De Miglio|GK|Italy
+-|Simone Di Dio|DF|Italy
+-|Stefano Alba|FW|Italy
+-|Umberto Germano|MF|Italy|wiki=Umberto Germano
+-|Vincenzo Visciglia|MF|Italy

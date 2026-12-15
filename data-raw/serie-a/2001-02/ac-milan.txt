@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_AC_Milan_season
+# verified: false
+# captain: Paolo Maldini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sebastiano Rossi|GK|Italy|wiki=Sebastiano Rossi
+2|Thomas Helveg|DF|Denmark|wiki=Thomas Helveg
+3|Paolo Maldini|DF|Italy|wiki=Paolo Maldini
+4|Demetrio Albertini|MF|Italy|wiki=Demetrio Albertini
+5|Alessandro Costacurta|DF|Italy|wiki=Alessandro Costacurta
+7|Andriy Shevchenko|FW|Ukraine|wiki=Andriy Shevchenko
+8|Gennaro Gattuso|MF|Italy|wiki=Gennaro Gattuso
+9|Filippo Inzaghi|FW|Italy|wiki=Filippo Inzaghi
+10|Rui Costa|MF|Portugal|wiki=Rui Costa
+12|Valerio Fiori|GK|Italy|wiki=Valerio Fiori
+13|Kakha Kaladze|DF|Georgia|wiki=Kakha Kaladze
+14|José Mari|FW|Spain|wiki=José Mari (footballer, born 1978)
+15|Massimo Donati|MF|Italy|wiki=Massimo Donati
+16|José Chamot|DF|Argentina|wiki=José Chamot
+18|Christian Abbiati|GK|Italy|wiki=Christian Abbiati
+19|Javi Moreno|FW|Spain|wiki=Javi Moreno (footballer, born 1974)
+20|Mohamed Sarr|DF|Senegal|wiki=Mohamed Sarr
+21|Andrea Pirlo|MF|Italy|wiki=Andrea Pirlo
+22|Cosmin Contra|DF|Romania|wiki=Cosmin Contra
+23|Massimo Ambrosini|MF|Italy|wiki=Massimo Ambrosini
+24|Martin Laursen|DF|Denmark|wiki=Martin Laursen
+25|Roque Júnior|DF|Brazil|wiki=Roque Júnior
+26|Vitaly Kutuzov|FW|Belarus|wiki=Vitaly Kutuzov
+27|Serginho|MF|Brazil|wiki=Serginho (footballer, born 1971)
+29|Ibrahim Ba|MF|France|wiki=Ibrahim Ba
+32|Cristian Brocchi|MF|Italy|wiki=Cristian Brocchi
+34|Ümit Davala|MF|Turkey|wiki=Ümit Davala
+55|Marco Donadel|MF|Italy|wiki=Marco Donadel
+69|Marco Simone|FW|Italy|wiki=Marco Simone
+77|Francesco Coco|MF|Italy|wiki=Francesco Coco
+83|Catilina Aubameyang|DF|Gabon|wiki=Catilina Aubameyang

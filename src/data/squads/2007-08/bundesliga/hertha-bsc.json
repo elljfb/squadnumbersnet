@@ -1,0 +1,169 @@
+{
+  "season": "2007-08",
+  "competition": "bundesliga",
+  "team": "hertha-bsc",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Hertha_BSC_season",
+  "verified": false,
+  "captain": "a9fspf",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ffyrv3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "a9fspf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "q4tbkt",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "cp7b64",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ammv8q",
+      "status": "squad",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 7,
+      "player": "yfjtfb",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bj8zsr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "d7wtxh",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "g7vd4h",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ypwdq9",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "shpb4h",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9rrbae",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xsp9yt",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ttmvg8",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "dzdcbm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ext5q7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "8572mf",
+      "status": "squad",
+      "otherClub": "Gimnàstic de Tarragona"
+    },
+    {
+      "number": 23,
+      "player": "vybct8",
+      "status": "squad",
+      "otherClub": "Levski Sofia"
+    },
+    {
+      "number": 24,
+      "player": "ysta8j",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "bs2mxm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "tqkmh7",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "kc3bx4",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "2bg24p",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "3eg3qp",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "zv26ac",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "yrmk34",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "bd2qv6",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "8ymzwb",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "y7pz46",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "n7f92v",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "6wzv5b",
+      "status": "squad"
+    }
+  ]
+}

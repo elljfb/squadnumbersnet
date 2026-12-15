@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Arsenal_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Wojciech Szczęsny|GK|Poland|wiki=Wojciech Szczęsny
+3|Bacary Sagna|DF|France|wiki=Bacary Sagna
+4|Per Mertesacker|DF|Germany|wiki=Per Mertesacker
+5|Thomas Vermaelen|DF|Belgium|wiki=Thomas Vermaelen
+6|Laurent Koscielny|DF|France|wiki=Laurent Koscielny
+7|Tomáš Rosický|MF|Czech Republic|wiki=Tomáš Rosický
+8|Mikel Arteta|MF|Spain|wiki=Mikel Arteta
+9|Lukas Podolski|FW|Germany|wiki=Lukas Podolski
+10|Jack Wilshere|MF|England|wiki=Jack Wilshere
+11|Mesut Özil|MF|Germany|wiki=Mesut Özil
+12|Olivier Giroud|FW|France|wiki=Olivier Giroud
+13|Emiliano Viviano|GK|Italy|wiki=Emiliano Viviano
+14|Theo Walcott|FW|England|wiki=Theo Walcott
+15|Alex Oxlade-Chamberlain|FW|England|wiki=Alex Oxlade-Chamberlain
+16|Aaron Ramsey|MF|Wales|wiki=Aaron Ramsey
+17|Nacho Monreal|DF|Spain|wiki=Nacho Monreal
+19|Santi Cazorla|MF|Spain|wiki=Santi Cazorla
+20|Mathieu Flamini|MF|France|wiki=Mathieu Flamini
+21|Łukasz Fabiański|GK|Poland|wiki=Łukasz Fabiański
+22|Yaya Sanogo|FW|France|wiki=Yaya Sanogo
+23|Nicklas Bendtner|FW|Denmark|wiki=Nicklas Bendtner
+24|Abou Diaby|MF|France|wiki=Abou Diaby
+25|Carl Jenkinson|DF|England|wiki=Carl Jenkinson
+28|Kieran Gibbs|DF|England|wiki=Kieran Gibbs
+29|Kim Källström|MF|Sweden|wiki=Kim Källström
+30|Park Chu-young|FW|South Korea|wiki=Park Chu-young
+31|Ryo Miyaichi|FW|Japan|wiki=Ryo Miyaichi
+37|Chuba Akpom|FW|England|wiki=Chuba Akpom
+40|Héctor Bellerín|DF|Spain|wiki=Héctor Bellerín
+42|Thomas Eisfeld|MF|Germany|wiki=Thomas Eisfeld
+44|Serge Gnabry|FW|Germany|wiki=Serge Gnabry
+45|Isaac Hayden|DF|England|wiki=Isaac Hayden
+53|Kristoffer Olsson|MF|Sweden|wiki=Kristoffer Olsson
+58|Gedion Zelalem|MF|Germany|wiki=Gedion Zelalem
+-|Francis Coquelin|MF|France|wiki=Francis Coquelin
+-|Joel Campbell|FW|Costa Rica|wiki=Joel Campbell
+-|Johan Djourou|DF|Switzerland|wiki=Johan Djourou

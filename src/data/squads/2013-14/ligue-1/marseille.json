@@ -1,0 +1,180 @@
+{
+  "season": "2013-14",
+  "competition": "ligue-1",
+  "team": "marseille",
+  "source": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Olympique_de_Marseille_season",
+  "verified": false,
+  "captain": "kmkgqv",
+  "entries": [
+    {
+      "number": 1,
+      "player": "8tfz6e",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "dmbbpx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "aqe3ey",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sd5y83",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "x77559",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xjg7zv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "gyzbkk",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "c6xf8y",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "nxab9e",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "7akpw3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "qtajgf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9bhc7f",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "samjag",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2qmgw5",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "vp3pcx",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "j92kr5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2r56hz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "85bz3e",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "km5y8d",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "t3wrh4",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "k8b282",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8nz7gw",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "k2488e",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kmkgqv",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "d8xv22",
+      "status": "loaned-out",
+      "otherClub": "AC Arles-Avignon"
+    },
+    {
+      "number": null,
+      "player": "b945rc",
+      "status": "loaned-out",
+      "otherClub": "SC Bastia"
+    },
+    {
+      "number": null,
+      "player": "zhjvaz",
+      "status": "loaned-out",
+      "otherClub": "Stade Rennais"
+    },
+    {
+      "number": null,
+      "player": "ykc3bs",
+      "status": "loaned-out",
+      "otherClub": "Sochaux",
+      "otherTeam": "sochaux"
+    },
+    {
+      "number": null,
+      "player": "skzk93",
+      "status": "loaned-out",
+      "otherClub": "FC Lorient"
+    },
+    {
+      "number": null,
+      "player": "gwezsq",
+      "status": "loaned-out",
+      "otherClub": "Evian TG"
+    },
+    {
+      "number": null,
+      "player": "6cfx4c",
+      "status": "loaned-out",
+      "otherClub": "West Bromwich Albion",
+      "otherTeam": "west-bromwich-albion"
+    },
+    {
+      "number": null,
+      "player": "apckb6",
+      "status": "loaned-out",
+      "otherClub": "US Luzenac"
+    }
+  ]
+}

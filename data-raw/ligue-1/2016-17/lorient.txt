@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_FC_Lorient_season
+# verified: false
+# captain: Benjamin Lecomte
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Anthony Lamonge|GK|France
+3|Bradley Mazikou|DF|France
+4|Mattéo Guendouzi|MF|France|wiki=Mattéo Guendouzi
+5|Zargo Touré|DF|Senegal|wiki=Zargo Touré
+6|François Bellugou|DF|France|wiki=François Bellugou
+7|Arnold Mvuemba|MF|DR Congo|wiki=Arnold Mvuemba
+8|Cafú|MF|Portugal|wiki=Cafú (footballer, born 1993)
+9|Abdul Majeed Waris|FW|Ghana|wiki=Abdul Majeed Waris
+10|Sylvain Marveaux|MF|France|wiki=Sylvain Marveaux
+12|Benjamin Moukandjo|FW|Cameroon|wiki=Benjamin Moukandjo
+13|Michaël Ciani|DF|France|wiki=Michaël Ciani
+14|Jérémie Aliadière|FW|France|wiki=Jérémie Aliadière
+15|Mathieu Peybernes|DF|France|wiki=Mathieu Peybernes
+16|Paul Delecroix|GK|France|wiki=Paul Delecroix
+17|Walid Mesloub|MF|Algeria|wiki=Walid Mesloub
+18|Alexis Claude-Maurice|FW|France
+19|Romain Philippoteaux|MF|France|wiki=Romain Philippoteaux
+20|Steven Moreira|DF|France|wiki=Steven Moreira
+21|Mohamed Mara|MF|Guinea|wiki=Mohamed Mara
+22|Benjamin Jeannot|FW|France|wiki=Benjamin Jeannot
+23|Alhassan Wakaso|MF|Ghana|wiki=Alhassan Wakaso
+24|Wesley Lautoa|DF|New Caledonia|wiki=Wesley Lautoa
+25|Vincent Le Goff|DF|France|wiki=Vincent Le Goff
+26|Issam Ben Khémis|MF|Tunisia|wiki=Issam Ben Khémis
+27|Jimmy Cabot|MF|France|wiki=Jimmy Cabot
+28|Maxime Barthelmé|MF|France|wiki=Maxime Barthelmé
+29|Pape Paye|DF|France|wiki=Pape Paye
+32|Ibrahima Conté|DF|Guinea
+34|Erwin Koffi|DF|Ivory Coast|wiki=Erwin Koffi
+40|Benjamin Lecomte|GK|France|wiki=Benjamin Lecomte
+[loaned-out]
+-|Denis Bouanga|MF|Gabon|wiki=Denis Bouanga|club=Tours
+-|Faïz Selemani|DF|France|wiki=Faïz Selemani|club=Tours
+-|Lindsay Rose|DF|France|wiki=Lindsay Rose|club=Bastia
+-|Marvin Gakpa|FW|France|wiki=Marvin Gakpa|club=Ajaccio
+-|Pierre Lavenant|MF|France|wiki=Pierre Lavenant|club=Avranches
+-|Valentin Lavigne|FW|France|wiki=Valentin Lavigne|club=Brest
+-|Yoann Wachter|DF|Gabon|wiki=Yoann Wachter|club=Sedan

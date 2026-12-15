@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Real_Sociedad_season
+# verified: false
+# captain: Asier Illarramendi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Álex Remiro|GK|Spain|wiki=Álex Remiro
+2|Joseba Zaldúa|DF|Spain|wiki=Joseba Zaldúa
+3|Diego Llorente|DF|Spain|wiki=Diego Llorente
+4|Asier Illarramendi|MF|Spain|wiki=Asier Illarramendi
+5|Igor Zubeldia|MF|Spain|wiki=Igor Zubeldia
+6|Aritz Elustondo|DF|Spain|wiki=Aritz Elustondo
+7|Portu|MF|Spain|wiki=Portu
+8|Mikel Merino|MF|Spain|wiki=Mikel Merino
+9|Carlos Fernández|FW|Spain|wiki=Carlos Fernández (footballer, born 1996)
+9|Willian José|FW|Brazil|wiki=Willian José
+10|Mikel Oyarzabal|MF|Spain|wiki=Mikel Oyarzabal
+11|Adnan Januzaj|MF|Belgium|wiki=Adnan Januzaj
+12|Aihen Muñoz|DF|Spain|wiki=Aihen Muñoz
+13|Miguel Ángel Moyá|GK|Spain|wiki=Miguel Ángel Moyá
+14|Rubén Pardo|MF|Spain|wiki=Rubén Pardo (footballer)
+15|Modibo Sagnan|DF|France|wiki=Modibo Sagnan
+16|Ander Guevara|MF|Spain|wiki=Ander Guevara
+17|David Zurutuza|MF|Spain|wiki=David Zurutuza
+18|Andoni Gorosabel|DF|Spain|wiki=Andoni Gorosabel
+19|Alexander Isak|FW|Sweden|wiki=Alexander Isak
+20|Kévin Rodrigues|DF|Portugal|wiki=Kévin Rodrigues
+20|Nacho Monreal|DF|Spain|wiki=Nacho Monreal
+21|David Silva|MF|Spain|wiki=David Silva
+21|Martin Ødegaard|MF|Norway|wiki=Martin Ødegaard|club=Real Madrid
+22|Ander Barrenetxea|FW|Spain|wiki=Ander Barrenetxea (footballer)
+23|Luca Sangalli|MF|Spain|wiki=Luca Sangalli
+24|Robin Le Normand|DF|France|wiki=Robin Le Normand
+26|Jon Pacheco|DF|Spain|wiki=Jon Pacheco
+28|Roberto López|FW|Spain|wiki=Roberto López Alcaide
+30|Andoni Zubiaurre|GK|Spain|wiki=Andoni Zubiaurre Dorronsoro
+30|Andoni Zubiaurre|GK|Spain
+31|Naïs Djouahra|MF|France|wiki=Naïs Djouahra
+36|Martín Zubimendi|MF|Spain|wiki=Martín Zubimendi
+[loaned-out]
+-|Álex Sola|DF|Spain|wiki=Álex Sola López-Ocaña|club=Numancia
+-|Gerónimo Rulli|GK|Argentina|wiki=Gerónimo Rulli|club=Montpellier
+-|Jon Bautista|FW|Spain|wiki=Jon Bautista|club=Eupen
+-|Jon Guridi|MF|Spain|wiki=Jon Guridi|club=Mirandés
+-|Martín Merquelanz|MF|Spain|wiki=Martín Merquelanz|club=Mirandés
+-|Raúl Navas|DF|Spain|wiki=Raúl Rodríguez Navas|club=Osasuna

@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Piacenza_Football_Club_1996-1997
+# verified: false
+# captain: Settimio Lucci
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Massimo Taibi|GK|Italy|wiki=Massimo Taibi
+2|Cleto Polonia|DF|Italy|wiki=Cleto Polonia
+4|Stefano Maccoppi|DF|Italy|wiki=Stefano Maccoppi
+5|Paolo Tramezzani|DF|Italy|wiki=Paolo Tramezzani
+6|Settimio Lucci|DF|Italy|wiki=Settimio Lucci
+7|Eusebio Di Francesco|MF|Italy|wiki=Eusebio Di Francesco
+8|Fabian Valtolina|FW|Italy|wiki=Fabian Valtolina
+9|Pasquale Luiso|FW|Italy|wiki=Pasquale Luiso
+10|Daniele Moretti|MF|Italy
+11|Gianpietro Piovani|FW|Italy|wiki=Gianpiero Piovani
+12|Sergio Marcon|GK|Italy|wiki=Sergio Marcon
+13|Fausto Pari|MF|Italy|wiki=Fausto Pari
+14|Mirko Conte|DF|Italy|wiki=Mirko Conte
+15|Gabriele Pin|MF|Italy|wiki=Gabriele Pin
+16|Giuseppe Scienza|MF|Italy|wiki=Giuseppe Scienza
+17|Aladino Valoti|MF|Italy
+18|Andrea Tentoni|FW|Italy
+19|Gabriele Ballotta|FW|Italy
+20|Umberto Colicchio|DF|Italy
+21|Gianluca Marchesini|GK|Italy
+22|Carlo Ballotta|MF|Italy
+23|Francesco Zerbini|FW|Italy
+24|Simone Corradi|DF|Italy
+25|Daniele Delli Carri|DF|Italy|wiki=Daniele Delli Carri
+26|Luca Matteassi|MF|Italy
+27|Alessandro Lucarelli|DF|Italy|wiki=Alessandro Lucarelli
+28|Daniele Cozzi|DF|Italy
+[left]
+3|Massimo Brioschi|DF|Italy

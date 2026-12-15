@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Deportivo_Alav%C3%A9s_season
+# verified: false
+# captain: Manu García
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Fernando Pacheco|GK|Spain|wiki=Fernando Pacheco Flores
+2|Carlos Vigaray|DF|Spain|wiki=Carlos Vigaray
+3|Rubén Duarte|DF|Spain|wiki=Rubén Duarte
+4|Rodrigo Ely|DF|Brazil|wiki=Rodrigo Ely
+5|Víctor Laguardia|DF|Spain|wiki=Víctor Laguardia
+6|Guillermo Maripán|DF|Chile|wiki=Guillermo Maripán
+7|Álex Blanco|FW|Spain|wiki=Alejandro Blanco Sánchez
+7|Rubén Sobrino|FW|Spain|wiki=Rubén Sobrino
+8|Tomás Pina|MF|Spain|wiki=Tomás Pina Isla
+9|Diego Rolán|FW|Uruguay|wiki=Diego Rolán
+10|John Guidetti|FW|Sweden|wiki=John Guidetti
+11|Ibai|MF|Spain|wiki=Ibai Gómez
+11|Takashi Inui|MF|Japan|wiki=Takashi Inui
+12|Jonathan Calleri|FW|Argentina|wiki=Jonathan Calleri|club=Deportivo Maldonado
+13|Antonio Sivera|GK|Spain|wiki=Antonio Sivera
+14|Burgui|MF|Spain|wiki=Burgui
+15|Ximo Navarro|DF|Spain|wiki=Ximo Navarro (footballer, born 1990)
+16|Daniel Torres|MF|Colombia|wiki=Daniel Alejandro Torres
+17|Adrián Marín|DF|Spain|wiki=Adrián Marín Gómez
+18|Borja Bastón|FW|Spain|wiki=Borja Bastón|club=Swansea City
+19|Manu García|MF|Spain|wiki=Manu García (footballer, born 1986)
+20|Darko Brašanac|MF|Serbia|wiki=Darko Brašanac|club=Real Betis
+21|Martín Aguirregabiria|DF|Spain|wiki=Martín Aguirregabiria
+22|Mubarak Wakaso|MF|Ghana|wiki=Mubarak Wakaso
+23|Jony|MF|Spain|wiki=Jony Rodríguez|club=Málaga
+24|Patrick Twumasi|MF|Ghana|wiki=Patrick Twumasi
+26|Adrián Diéguez|DF|Spain|wiki=Adrián Diéguez
+[loaned-out]
+-|Adrián Fuentes|FW|Spain|wiki=Adrián Fuentes González|club=Istra
+-|Anderson Emanuel|FW|Angola|wiki=Anderson Emanuel|club=Sochaux
+-|Antonio Cristian|DF|Spain|wiki=Antonio Cristian Glauder García|club=Fuenlabrada
+-|Aritz Castro|GK|Spain|wiki=Aritz Castro|club=San Ignacio
+-|Arturo Segado|MF|Spain|wiki=Arturo Segado|club=Istra
+-|Ato|MF|Spain|wiki=Alejandro Salvador Núñez|club=San Ignacio
+-|Dani Iglesias|FW|Spain|wiki=Dani Iglesias|club=Istra
+-|Einar Galilea|DF|Spain|wiki=Einar Galilea|club=Sochaux
+-|Eraldo Çinari|FW|Albania|wiki=Eraldo Çinari|club=Istra
+-|Ermedin Demirović|FW|Bosnia and Herzegovina|wiki=Ermedin Demirović|club=Sochaux
+-|Ioritz Landeta|GK|Spain|wiki=Ioritz Landeta|club=Istra
+-|Javi Muñoz|MF|Spain|wiki=Javier Muñoz (Spanish footballer)|club=Oviedo
+-|Lluis Llacer|DF|Spain|wiki=Lluis Llacer|club=San Ignacio
+-|Nando|MF|Spain|wiki=Fernando García Puchades|club=Sochaux
+-|Rafa Navarro|DF|Spain|wiki=Rafa Navarro (footballer, born 1994)|club=Sochaux
+-|Rafa Páez|DF|Spain|wiki=Rafael Páez|club=Sochaux
+-|Víctor López|DF|Spain|wiki=Víctor López Ibáñez|club=Logroñés

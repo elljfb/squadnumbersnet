@@ -1,0 +1,159 @@
+{
+  "season": "2020-21",
+  "competition": "premier-league",
+  "team": "liverpool",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Liverpool_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "w9ckms",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "q8txa6",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qcmfrg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "wcgkhf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "7kx2a3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6jk9gk",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "2vggc2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "m9vtsh",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6a24pk",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "tjecgh",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "rz5g29",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "d35k4k",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "je7swf",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "vk2af8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "64jtrt",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "chkz9b",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wqgh3y",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "676n3e",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "s2y2x5",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ptmrgs",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "b2w7qs",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "aqghv9",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "74x74g",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "vawgs3",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "gy7ded",
+      "status": "squad"
+    },
+    {
+      "number": 58,
+      "player": "2szemc",
+      "status": "squad"
+    },
+    {
+      "number": 62,
+      "player": "r7a7n2",
+      "status": "squad"
+    },
+    {
+      "number": 66,
+      "player": "4rpmvn",
+      "status": "squad"
+    },
+    {
+      "number": 76,
+      "player": "wfv6eh",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "ndgvyr",
+      "status": "squad"
+    }
+  ]
+}

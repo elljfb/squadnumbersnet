@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/1993%E2%80%9394_Norwich_City_F.C._season
+# verified: false
+# captain: Ian Butterworth
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Bryan Gunn|GK|Scotland|wiki=Bryan Gunn
+2|Mark Bowen|DF|Wales|wiki=Mark Bowen (footballer)
+3|Rob Newman|DF|England|wiki=Rob Newman (footballer)
+4|Ian Crook|MF|England|wiki=Ian Crook
+5|Ian Culverhouse|DF|England|wiki=Ian Culverhouse
+6|Neil Adams|MF|England|wiki=Neil Adams (footballer)
+7|Efan Ekoku|FW|Nigeria|wiki=Efan Ekoku
+8|Colin Woodthorpe|DF|England|wiki=Colin Woodthorpe
+9|Gary Megson|MF|England|wiki=Gary Megson
+10|John Polston|DF|England|wiki=John Polston
+11|Jeremy Goss|MF|Wales|wiki=Jeremy Goss
+12|Mark Robins|FW|England|wiki=Mark Robins
+13|Scott Howie|GK|Scotland|wiki=Scott Howie
+14|Ruel Fox|MF|England|wiki=Ruel Fox
+15|Daryl Sutch|DF|England|wiki=Daryl Sutch
+17|Ian Butterworth|DF|England|wiki=Ian Butterworth
+18|Robert Ullathorne|DF|England|wiki=Robert Ullathorne
+19|Andy Johnson|MF|England|wiki=Andy Johnson (Welsh footballer)
+20|Darren Eadie|MF|England|wiki=Darren Eadie
+21|David Smith|MF|England|wiki=David Smith (footballer, born 1970)
+22|Chris Sutton|FW|England|wiki=Chris Sutton
+23|Deryn Brace|DF|Wales|wiki=Deryn Brace
+24|Andy Marshall|GK|England|wiki=Andy Marshall
+25|Jamie Cureton|FW|England|wiki=Jamie Cureton
+26|Ade Akinbiyi|FW|England|wiki=Ade Akinbiyi
+27|Spencer Prior|DF|England|wiki=Spencer Prior
+[left]
+16|Lee Power|FW|Republic of Ireland|wiki=Lee Power|club=Bradford City
+28|Mark Walton|GK|Wales|wiki=Mark Walton (footballer)|club=Dundee United

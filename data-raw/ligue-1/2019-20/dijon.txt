@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Dijon_FCO_season
+# verified: false
+# captain: Júlio Tavares
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rúnar Alex Rúnarsson|GK|Iceland|wiki=Rúnar Alex Rúnarsson
+2|Mickaël Alphonse|DF|Guadeloupe|wiki=Mickaël Alphonse
+3|Ngonda Muzinga|DF|DR Congo|wiki=Ngonda Muzinga
+4|Nayef Aguerd|DF|Morocco|wiki=Nayef Aguerd
+5|Senou Coulibaly|DF|France|wiki=Senou Coulibaly
+6|Yassine Benzia|MF|Algeria|wiki=Yassine Benzia
+7|Frédéric Sammaritano|MF|France|wiki=Frédéric Sammaritano
+8|Bryan Soumaré|MF|France|wiki=Bryan Soumaré
+9|Stephy Mavididi|FW|England|wiki=Stephy Mavididi|club=Juventus
+11|Júlio Tavares|FW|Cape Verde|wiki=Júlio Tavares
+14|Jordan Marié|MF|France|wiki=Jordan Marié
+15|Florent Balmont|MF|France|wiki=Florent Balmont
+16|Alfred Gomis|GK|Senegal|wiki=Alfred Gomis
+17|Mama Baldé|MF|Guinea-Bissau|wiki=Mama Baldé
+19|Jhonder Cádiz|MF|Venezuela|wiki=Jhonder Cádiz|club=Benfica
+20|Romain Amalfitano|MF|France|wiki=Romain Amalfitano
+21|Mounir Chouiar|FW|France|wiki=Mounir Chouiar
+22|Didier Ndong|MF|Gabon|wiki=Didier Ndong
+24|Wesley Lautoa|DF|New Caledonia|wiki=Wesley Lautoa
+25|Bruno Ecuele Manga|DF|Gabon|wiki=Bruno Ecuele Manga
+26|Fouad Chafik|DF|Morocco|wiki=Fouad Chafik
+27|Hamza Mendyl|DF|Morocco|wiki=Hamza Mendyl|club=Schalke
+30|Lévi Ntumba|GK|France
+31|Rayan Philippe|FW|France|wiki=Rayan Philippe
+-|Théo Barbet|DF|France
+[loaned-out]
+12|Enzo Loiodice|MF|France|wiki=Enzo Loiodice|club=Wolves
+-|Aurélien Scheidler|FW|France|wiki=Aurélien Scheidler|club=US Orléans

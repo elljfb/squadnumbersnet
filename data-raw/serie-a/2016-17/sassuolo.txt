@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_US_Sassuolo_Calcio_season
+# verified: false
+# captain: Francesco Magnanelli
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alberto Pomini|GK|Italy|wiki=Alberto Pomini
+4|Francesco Magnanelli|MF|Italy|wiki=Francesco Magnanelli
+5|Luca Antei|DF|Italy|wiki=Luca Antei
+6|Lorenzo Pellegrini|MF|Italy|wiki=Lorenzo Pellegrini
+7|Simone Missiroli|MF|Italy|wiki=Simone Missiroli
+8|Davide Biondini|MF|Italy|wiki=Davide Biondini
+9|Diego Falcinelli|FW|Italy|wiki=Diego Falcinelli
+9|Pietro Iemmello|FW|Italy|wiki=Pietro Iemmello
+10|Alessandro Matri|FW|Italy|wiki=Alessandro Matri
+10|Nicola Sansone|FW|Italy|wiki=Nicola Sansone
+11|Grégoire Defrel|FW|France|wiki=Grégoire Defrel
+12|Stefano Sensi|MF|Italy|wiki=Stefano Sensi
+13|Federico Peluso|DF|Italy|wiki=Federico Peluso
+15|Francesco Acerbi|DF|Italy|wiki=Francesco Acerbi
+16|Matteo Politano|FW|Italy|wiki=Matteo Politano
+20|Pol Lirola|DF|Spain|wiki=Pol Lirola|club=Juventus
+21|Alberto Aquilani|MF|Italy|wiki=Alberto Aquilani
+22|Luca Mazzitelli|MF|Italy|wiki=Luca Mazzitelli
+23|Marcello Gazzola|DF|Italy|wiki=Marcello Gazzola
+25|Domenico Berardi|FW|Italy|wiki=Domenico Berardi
+26|Emanuele Terranova|DF|Italy|wiki=Emanuele Terranova
+27|Federico Ricci|FW|Italy|wiki=Federico Ricci (footballer)|club=Roma
+28|Paolo Cannavaro|DF|Italy|wiki=Paolo Cannavaro
+29|Marcello Trotta|FW|Italy|wiki=Marcello Trotta
+30|Bryan Costa|GK|Italy
+31|Simone Caputo|MF|Italy|wiki=Simone Caputo
+32|Alfred Duncan|MF|Ghana|wiki=Alfred Duncan
+33|Simone Franchini|FW|Italy|wiki=Simone Franchini
+39|Cristian Dell'Orco|DF|Italy|wiki=Cristian Dell'Orco
+47|Andrea Consigli|GK|Italy|wiki=Andrea Consigli
+55|Timo Letschert|DF|Netherlands|wiki=Timo Letschert
+79|Gianluca Pegolo|GK|Italy|wiki=Gianluca Pegolo
+90|Antonino Ragusa|MF|Italy|wiki=Antonino Ragusa
+97|Giacomo Zecca|FW|Italy|wiki=Giacomo Zecca
+98|Claud Adjapong|DF|Italy|wiki=Claud Adjapong

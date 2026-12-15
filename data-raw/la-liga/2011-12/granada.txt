@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Granada_CF_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|José Juan|GK|Spain|wiki=José Juan Figueras
+2|Allan Nyom|DF|Cameroon|wiki=Allan Nyom
+3|Noé Pamarot|DF|France|wiki=Noé Pamarot
+4|Fran Rico|MF|Spain|wiki=Fran Rico
+5|Diego Mainz|DF|Spain|wiki=Diego Mainz
+6|Guilherme Siqueira|DF|Brazil|wiki=Guilherme Siqueira
+7|Odion Ighalo|FW|Nigeria|wiki=Odion Ighalo
+8|Íñigo López|DF|Spain|wiki=Íñigo López Montaña
+9|Yohan Mollo|MF|France|wiki=Yohan Mollo
+10|Jaime Romero|MF|Spain|wiki=Jaime Romero
+11|Dani Benítez|FW|Spain|wiki=Dani Benítez
+12|Franco Jara|FW|Argentina|wiki=Franco Jara
+13|Roberto|GK|Spain|wiki=Roberto Fernández Alvarellos
+14|Mikel Rico|MF|Spain|wiki=Mikel Rico
+15|Pape Diakhaté|DF|Senegal|wiki=Pape Diakhaté
+16|Jorge Ribeiro|FW|Portugal|wiki=Jorge Ribeiro
+17|Carlos Martins|MF|Portugal|wiki=Carlos Martins (footballer)
+18|Manuel Lucena|DF|Spain|wiki=Manuel Lucena
+19|Hassan Yebda|MF|Algeria|wiki=Hassan Yebda
+20|Ikechukwu Uche|FW|Nigeria|wiki=Ikechukwu Uche
+21|David Cortés|DF|Spain|wiki=David Cortés Caballero
+22|Álex Geijo|FW|Switzerland|wiki=Alexandre Geijo
+23|Abel|MF|Spain|wiki=Abel Gómez Moreno
+24|Moisés Hurtado|MF|Spain|wiki=Moisés Hurtado
+25|Júlio César|GK|Brazil|wiki=Júlio César (footballer, born 1986)
+26|Richard Boateng|MF|Ghana|wiki=Richard Boateng (footballer, born 1992)
+[loaned-out]
+-|Álex Cruz|FW|Spain|wiki=Álex Cruz (footballer, born 1990)|club=Sabadell
+-|David de Coz|DF|Spain|wiki=David de Coz|club=Cádiz
+-|Fabián Orellana|FW|Chile|wiki=Fabián Orellana|club=Celta Vigo
+-|Goku|MF|Spain|wiki=Goku (footballer)|club=Burgos
+-|Ikechi Anya|FW|Scotland|wiki=Ikechi Anya|club=Cádiz
+-|Jeison Murillo|DF|Colombia|wiki=Jeison Murillo|club=Cádiz
+-|Juanjo|FW|Spain|wiki=Juan José Serrano Macías|club=Cádiz
+-|Kabiru Akinsola|FW|Nigeria|wiki=Kabiru Akinsola|club=Cádiz
+-|Pedro Barrancos|MF|Spain|wiki=Pedro Barrancos|club=Cádiz
+-|Toti|MF|Spain|wiki=Toti (footballer, born 1987)|club=Cádiz

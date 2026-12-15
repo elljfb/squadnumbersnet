@@ -1,0 +1,45 @@
+# source: https://it.wikipedia.org/wiki/Udinese_Calcio_2000-2001
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Luigi Turci|GK|Italy|wiki=Luigi Turci
+2|Régis Genaux|DF|Belgium|wiki=Régis Genaux
+3|Vittorio Micolucci|DF|Italy|wiki=Vittorio Micolucci
+4|Valerio Bertotto|DF|Italy|wiki=Valerio Bertotto
+5|Andrea Sottil|DF|Italy|wiki=Andrea Sottil
+6|Mohammed Gargo|DF|Ghana|wiki=Mohammed Gargo
+7|Johan Walem|MF|Belgium|wiki=Johan Walem
+8|Henry van der Vegt|MF|Netherlands|wiki=Henry van der Vegt
+9|Roberto Sosa|FW|Argentina|wiki=Roberto Sosa (Argentine footballer)
+10|Stefano Fiore|MF|Italy|wiki=Stefano Fiore
+11|Roberto Muzzi|FW|Italy|wiki=Roberto Muzzi
+12|Anthony Basso|GK|France|wiki=Anthony Basso
+12|Olivier Renard|GK|Belgium|wiki=Olivier Renard
+13|Luis Helguera|MF|Spain|wiki=Luis Helguera
+14|Giampiero Pinzi|MF|Italy|wiki=Giampiero Pinzi
+15|Vincenzo Iaquinta|FW|Italy|wiki=Vincenzo Iaquinta
+16|Giuliano Giannichedda|MF|Italy|wiki=Giuliano Giannichedda
+19|Martin Jørgensen|MF|Denmark|wiki=Martin Jørgensen
+20|Marco Zamboni|DF|Italy|wiki=Marco Zamboni
+21|Alberto|MF|Brazil|wiki=Alberto Valentim
+22|Morgan De Sanctis|GK|Italy|wiki=Morgan De Sanctis
+23|Morten Bisgaard|MF|Denmark|wiki=Morten Bisgaard
+26|Simone Mazzei|MF|Italy
+27|Thomas Manfredini|DF|Italy|wiki=Thomas Manfredini
+28|Julio Gutiérrez|FW|Chile|wiki=Julio Gutiérrez (footballer)
+28|Warley|FW|Brazil|wiki=Warley (footballer, born 1978)
+29|Massimo Margiotta|FW|Venezuela|wiki=Massimo Margiotta
+30|Cristian Díaz|MF|Argentina|wiki=Christian Díaz
+31|Zlatan Muslimović|FW|Bosnia and Herzegovina|wiki=Zlatan Muslimović
+32|Raffaele Merzek|MF|Italy
+33|Alejandro Da Silva|FW|Paraguay|wiki=Alejandro da Silva
+35|Renzo Nonis|MF|Italy
+66|Allan Gaarde|MF|Denmark|wiki=Allan Gaarde
+67|Adriano Bonaiuti|GK|Italy|wiki=Adriano Bonaiuti
+-|Fábio César Montezine|MF|Brazil|wiki=Fábio César
+[left]
+17|Maurizio Bedin|MF|Italy|wiki=Maurizio Bedin
+18|Mauro Esposito|FW|Italy|wiki=Mauro Esposito
+25|Mauricio Pineda|MF|Uruguay|wiki=Mauricio Pineda (footballer, born 1975)
+34|Cristiano Del Grosso|DF|Italy|wiki=Cristiano Del Grosso

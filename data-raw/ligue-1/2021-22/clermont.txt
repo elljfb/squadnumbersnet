@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Clermont_Foot_season
+# verified: false
+# captain: Florent Ogier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Arthur Desmas|GK|France|wiki=Arthur Desmas
+4|Cédric Hountondji|DF|Benin|wiki=Cédric Hountondji
+5|Jean-Claude Billong|DF|Cameroon|wiki=Jean-Claude Billong
+6|Saîf-Eddine Khaoui|MF|Tunisia|wiki=Saîf-Eddine Khaoui
+7|Yohann Magnin|MF|France|wiki=Yohann Magnin
+8|Jason Berthomier|MF|France|wiki=Jason Berthomier
+9|Grejohn Kyei|FW|France|wiki=Grejohn Kyei
+10|Lucas Da Cunha|FW|France|wiki=Lucas Da Cunha|club=OGC Nice
+11|Jim Allevinah|FW|Gabon|wiki=Jim Allevinah
+12|Vital N'Simba|DF|DR Congo|wiki=Vital N'Simba
+15|Arial Mendy|DF|Senegal|wiki=Arial Mendy
+16|Lucas Margueron|GK|France
+17|Josué Albert|DF|French Guiana|wiki=Josué Albert
+18|Elbasan Rashani|FW|Kosovo|wiki=Elbasan Rashani
+19|Salis Abdul Samed|MF|Ghana|wiki=Salis Abdul Samed
+20|Akim Zedadka|DF|France|wiki=Akim Zedadka
+21|Florent Ogier|DF|France|wiki=Florent Ogier
+22|Oriol Busquets|MF|Spain|wiki=Oriol Busquets
+23|Jérôme Phojo|DF|France|wiki=Jérôme Phojo
+24|Jodel Dossou|MF|Benin|wiki=Jodel Dossou
+25|Johan Gastien|MF|France|wiki=Johan Gastien
+26|Pierre-Yves Hamel|FW|France|wiki=Pierre-Yves Hamel|club=FC Lorient
+27|Mohamed Bayo|FW|Guinea|wiki=Mohamed Bayo
+29|Naël Jaby|MF|France|wiki=Naël Jaby
+36|Alidu Seidu|DF|Ghana|wiki=Alidu Seidu
+40|Ouparine Djoco|GK|France|wiki=Ouparine Djoco
+[loaned-out]
+-|Baïla Diallo|DF|France|wiki=Baïla Diallo|club=Orléans
+-|Blankson Anoff|MF|Ghana|club=Swift Hesperange
+-|Brandon Baiye|MF|Belgium|wiki=Brandon Baiye|club=Austria Lustenau
+-|Bryan Teixeira|MF|France|wiki=Bryan Teixeira|club=Austria Lustenau
+-|Cem Türkmen|MF|Turkey|wiki=Cem Türkmen|club=Austria Lustenau
+-|Julien Boyer|DF|France|wiki=Julien Boyer|club=SC Bastia
+-|Muhammed Cham|MF|Austria|wiki=Muhammed Cham|club=Austria Lustenau
+-|Sofyan Chader|MF|France|wiki=Sofyan Chader|club=Stade Lausanne Ouchy
+-|Till Cissokho|DF|France|wiki=Till Cissokho|club=Quevilly-Rouen

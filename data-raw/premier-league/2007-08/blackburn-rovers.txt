@@ -1,0 +1,30 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Blackburn_Rovers_F.C._season
+# verified: false
+# captain: Ryan Nelsen
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Brad Friedel|GK|United States|wiki=Brad Friedel
+2|André Ooijer|DF|Netherlands|wiki=André Ooijer
+3|Stephen Warnock|DF|England|wiki=Stephen Warnock
+4|Christopher Samba|DF|Congo|wiki=Christopher Samba
+5|Tugay Kerimoğlu|MF|Turkey|wiki=Tugay Kerimoğlu
+6|Ryan Nelsen|DF|New Zealand|wiki=Ryan Nelsen
+7|Brett Emerton|MF|Australia|wiki=Brett Emerton
+8|Johann Vogel|MF|Switzerland|wiki=Johann Vogel (footballer)
+8|Robbie Savage|MF|Wales|wiki=Robbie Savage
+9|Roque Santa Cruz|FW|Paraguay|wiki=Roque Santa Cruz
+10|Benni McCarthy|FW|South Africa|wiki=Benni McCarthy
+11|David Bentley|FW|England|wiki=David Bentley
+12|Morten Gamst Pedersen|MF|Norway|wiki=Morten Gamst Pedersen
+13|Zurab Khizanishvili|DF|Georgia|wiki=Zurab Khizanishvili
+14|Steven Reid|MF|Republic of Ireland|wiki=Steven Reid
+15|Aaron Mokoena|MF|South Africa|wiki=Aaron Mokoena
+17|Maceo Rigters|FW|Netherlands|wiki=Maceo Rigters
+19|David Dunn|MF|England|wiki=David Dunn
+20|Bruno Berner|DF|Switzerland|wiki=Bruno Berner
+22|Keith Treacy|MF|Republic of Ireland|wiki=Keith Treacy
+27|Matt Derbyshire|FW|England|wiki=Matt Derbyshire
+29|Martin Olsson|DF|Sweden|wiki=Martin Olsson
+30|Jason Roberts|FW|Grenada|wiki=Jason Roberts (footballer)
+[left]
+25|Andy Taylor|DF|England|wiki=Andy Taylor (footballer, born 1986)|club=Tranmere Rovers

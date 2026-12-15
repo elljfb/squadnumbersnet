@@ -1,0 +1,207 @@
+{
+  "season": "2020-21",
+  "competition": "la-liga",
+  "team": "granada",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Granada_CF_season",
+  "verified": false,
+  "captain": "z4r8t6",
+  "entries": [
+    {
+      "number": 1,
+      "player": "fdyrhp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ey2m5q",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "55fpyq",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 4,
+      "player": "tdh8hj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zdgdqx",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "3kpecx",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ycf7pg",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "g6bgg4",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "z4r8t6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fykt37",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "rnxqtr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "2488hr",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 12,
+      "player": "tfvn5g",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "gfwh7g",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "rdtbtf",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "yznmd2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "va9kvs",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "4xtyet",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5z3qew",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ak7gwy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "yz6yrr",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 21,
+      "player": "cjwqfs",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 22,
+      "player": "6bzeeg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4s6n3h",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xpmsjv",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 26,
+      "player": "pna2mp",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "y7979x",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8qy6j8",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "entm65",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "6szcfn",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "6d5cxv",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "ef5kjc",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "aaq8t7",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "87f2bn",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "5ecy48",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "d5qzep",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4nnrjn",
+      "status": "loaned-out",
+      "otherClub": "Rayo Vallecano",
+      "otherTeam": "rayo-vallecano"
+    }
+  ]
+}

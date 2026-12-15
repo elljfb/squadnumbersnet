@@ -1,0 +1,252 @@
+{
+  "season": "2000-01",
+  "competition": "premier-league",
+  "team": "manchester-city",
+  "source": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Manchester_City_F.C._season",
+  "verified": false,
+  "captain": "wcaz4h",
+  "entries": [
+    {
+      "number": 1,
+      "player": "n77kmt",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "a9dp9k",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "xcbbzb",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cj7phn",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "azzqjg",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "td8ajy",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nk7h83",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "74fsyj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "qa9yh4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "v326mm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "k86kza",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "xyqn5s",
+      "status": "squad",
+      "otherClub": "Rangers"
+    },
+    {
+      "number": 12,
+      "player": "5cjsfb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "q3jer4",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3e67cf",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wcaz4h",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mkqhwx",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "hr5r9b",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "fyhhd3",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "dzbmg5",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6yp8gd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8q75sa",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "h8nakc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "p3cmjy",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "gkpgvf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "t3ag9w",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ad4f5g",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "s4dy2z",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "gyvwsq",
+      "status": "squad",
+      "otherClub": "Blackburn Rovers",
+      "otherTeam": "blackburn-rovers"
+    },
+    {
+      "number": 28,
+      "player": "e3zx77",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "nmtqe4",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "htqvqr",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "99g84n",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "9qhe2e",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "n87473",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "xsky3q",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "dyhg4v",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "9rjh2b",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "vkavdy",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "qkv2sp",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "js956j",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "g2tcb4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mb5y3n",
+      "status": "left",
+      "otherClub": "Dunfermline Athletic"
+    },
+    {
+      "number": 21,
+      "player": "274xf7",
+      "status": "left",
+      "otherClub": "Notts County"
+    },
+    {
+      "number": 27,
+      "player": "vk3vwm",
+      "status": "left"
+    },
+    {
+      "number": 31,
+      "player": "zw572e",
+      "status": "left"
+    },
+    {
+      "number": 37,
+      "player": "qmq2gy",
+      "status": "left",
+      "otherClub": "Wolverhampton Wanderers",
+      "otherTeam": "wolverhampton-wanderers"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Thiago Silva
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Nicolas Douchez|GK|France|wiki=Nicolas Douchez
+2|Thiago Silva|DF|Brazil|wiki=Thiago Silva
+3|Presnel Kimpembe|DF|France|wiki=Presnel Kimpembe
+4|Benjamin Stambouli|MF|France|wiki=Benjamin Stambouli
+5|Marquinhos|DF|Brazil|wiki=Marquinhos
+6|Marco Verratti|MF|Italy|wiki=Marco Verratti
+7|Lucas Moura|MF|Brazil|wiki=Lucas Moura
+8|Thiago Motta|MF|Italy|wiki=Thiago Motta
+9|Edinson Cavani|FW|Uruguay|wiki=Edinson Cavani
+10|Zlatan Ibrahimović|FW|Sweden|wiki=Zlatan Ibrahimović
+11|Ángel Di María|MF|Argentina|wiki=Ángel Di María
+14|Blaise Matuidi|MF|France|wiki=Blaise Matuidi
+15|Jean-Christophe Bahebeck|FW|France|wiki=Jean-Christophe Bahebeck
+16|Kevin Trapp|GK|Germany|wiki=Kevin Trapp
+17|Maxwell|DF|Brazil|wiki=Maxwell (footballer, born 1981)
+19|Serge Aurier|DF|Ivory Coast|wiki=Serge Aurier
+20|Layvin Kurzawa|DF|France|wiki=Layvin Kurzawa
+22|Ezequiel Lavezzi|FW|Argentina|wiki=Ezequiel Lavezzi
+23|Gregory van der Wiel|DF|Netherlands|wiki=Gregory van der Wiel
+25|Adrien Rabiot|MF|France|wiki=Adrien Rabiot
+27|Javier Pastore|MF|Argentina|wiki=Javier Pastore
+29|Jean-Kévin Augustin|FW|France|wiki=Jean-Kévin Augustin
+30|Salvatore Sirigu|GK|Italy|wiki=Salvatore Sirigu
+31|Youssouf Sabaly|DF|France|wiki=Youssouf Sabaly
+32|David Luiz|DF|Brazil|wiki=David Luiz
+33|Christopher Nkunku|MF|France|wiki=Christopher Nkunku
+34|Kévin Rimane|DF|France|wiki=Kévin Rimane
+35|Hervin Ongenda|FW|DR Congo|wiki=Hervin Ongenda
+36|Timothée Taufflieb|MF|France|wiki=Timothée Taufflieb
+45|Yakou Méïté|MF|Ivory Coast|wiki=Yakou Méïté
+-|Gustavo Hebling|MF|Brazil|wiki=Gustavo Hebling
+-|Lucas Digne|DF|France|wiki=Lucas Digne
+-|Mike Maignan|GK|France|wiki=Mike Maignan
+-|Roli Pereira de Sa|FW|France|wiki=Roli Pereira de Sa
+[loaned-out]
+-|Alphonse Areola|GK|France|wiki=Alphonse Areola|club=Villarreal
+-|Jordan Ikoko|DF|France|wiki=Jordan Ikoko|club=Lens
+-|Romain Habran|MF|France|wiki=Romain Habran|club=Stade Lavallois

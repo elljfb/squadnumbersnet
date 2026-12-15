@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|José Francisco Molina|GK|Spain|wiki=José Francisco Molina
+2|Manuel Pablo|DF|Spain|wiki=Manuel Pablo
+3|Enrique Romero|DF|Spain|wiki=Enrique Romero
+4|Aldo Duscher|MF|Argentina|wiki=Aldo Duscher
+5|César Martín|DF|Spain|wiki=César Martín
+6|Julian de Guzman|MF|Canada|wiki=Julian de Guzman
+7|Sebastián Taborda|FW|Uruguay|wiki=Sebastián Taborda
+8|Sergio|MF|Spain|wiki=Sergio (footballer, born 1976)
+9|Diego Tristán|FW|Spain|wiki=Diego Tristán
+10|Javier Arizmendi|FW|Spain|wiki=Javier Arizmendi
+10|Momo|MF|Spain|wiki=Momo (Spanish footballer)
+11|Pedro Munitis|FW|Spain|wiki=Pedro Munitis
+12|Lionel Scaloni|MF|Argentina|wiki=Lionel Scaloni
+12|Paco Gallardo|MF|Spain|wiki=Paco Gallardo|club=Sevilla
+13|Gustavo Munúa|GK|Uruguay|wiki=Gustavo Munúa
+14|Jorge Andrade|DF|Portugal|wiki=Jorge Andrade
+15|Joan Capdevila|DF|Spain|wiki=Joan Capdevila
+16|Roberto Acuña|MF|Paraguay|wiki=Roberto Acuña
+17|Rubén Castro|FW|Spain|wiki=Rubén Castro
+18|Víctor Sánchez|MF|Spain|wiki=Víctor Sánchez (footballer, born 1976)
+19|Albert Luque|FW|Spain|wiki=Albert Luque
+19|Jesús Muñoz|MF|Spain|wiki=Jesús Muñoz (footballer)
+20|Pablo Amo|DF|Spain|wiki=Pablo Amo
+21|Juan Carlos Valerón|MF|Spain|wiki=Juan Carlos Valerón
+22|Juanma|DF|Spain|wiki=Juanma (footballer, born 1977)
+23|Fabricio Coloccini|DF|Argentina|wiki=Fabricio Coloccini
+24|Héctor|DF|Spain|wiki=Héctor Berenguel
+25|Dani Mallo|GK|Spain|wiki=Dani Mallo
+35|Iván Carril|MF|Spain|wiki=Iván Carril
+35|Rubén Rivera|FW|Spain|wiki=Rubén Rivera (footballer)
+36|Xisco|FW|Spain|wiki=Xisco (footballer, born 1986)
+40|Senel|FW|Spain|wiki=Senel
+41|Iago Iglesias|MF|Spain|wiki=Iago Iglesias
+-|Ian Mackay|GK|Spain|wiki=Ian Mackay (footballer)

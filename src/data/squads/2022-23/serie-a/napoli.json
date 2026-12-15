@@ -1,0 +1,170 @@
+{
+  "season": "2022-23",
+  "competition": "serie-a",
+  "team": "napoli",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_SSC_Napoli_season",
+  "verified": false,
+  "captain": "4s8g7z",
+  "entries": [
+    {
+      "number": 1,
+      "player": "4s8g7z",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "vb44wn",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "r7yfvk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "wpkf2n",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "pydhh5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "naj5p6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "kvsh6v",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zee3th",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "eqvkqe",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "r8xef7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "dqmhk5",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "aqwmew",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6q3hmk",
+      "status": "squad",
+      "otherClub": "Hellas Verona",
+      "otherTeam": "hellas-verona"
+    },
+    {
+      "number": 19,
+      "player": "renhnd",
+      "status": "squad",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": 20,
+      "player": "2smh6b",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ywk2jd",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "emrfxf",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "g553ge",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "jh5h97",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "xbgy8j",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "n5kxdv",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "avx5mt",
+      "status": "squad"
+    },
+    {
+      "number": 59,
+      "player": "vh6y3b",
+      "status": "squad"
+    },
+    {
+      "number": 68,
+      "player": "4fgz9z",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "v6xz22",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "kvykjr",
+      "status": "squad"
+    },
+    {
+      "number": 81,
+      "player": "5kwg46",
+      "status": "squad",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": 91,
+      "player": "ymx9hw",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 95,
+      "player": "mfzryn",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 99,
+      "player": "r2rfaf",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "season": "2007-08",
+  "competition": "premier-league",
+  "team": "fulham",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Fulham_F.C._season",
+  "verified": false,
+  "captain": "qfmvzm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "hnvcna",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "849wfx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "xz8k8h",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "c7az5c",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fv7bze",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vt23b4",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8x2jf6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qj7nyz",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "escaah",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jbk4bz",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2fe42f",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8g29nz",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7z5amt",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "q3pz48",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "adp6tq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "vk3dxv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "e6fqff",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 18,
+      "player": "5ktwfw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qfmvzm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "pv873b",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fy86cv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4yg6bc",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "zgqpyy",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4xvnh5",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "nyynrg",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "wq32s3",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "xqd2an",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "cajsgm",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "6f2vca",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "a8cjz7",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "jwh67y",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "jc3r9a",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "htn5rh",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "r8pzpz",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "rv5ghd",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "swfs3x",
+      "status": "loaned-out",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 30,
+      "player": "9nvsk5",
+      "status": "loaned-out",
+      "otherClub": "Brentford",
+      "otherTeam": "brentford"
+    },
+    {
+      "number": null,
+      "player": "ry93fb",
+      "status": "loaned-out",
+      "otherClub": "1. FC Kaiserslautern",
+      "otherTeam": "kaiserslautern"
+    },
+    {
+      "number": null,
+      "player": "65x9pk",
+      "status": "loaned-out",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": null,
+      "player": "4kkcxy",
+      "status": "loaned-out",
+      "otherClub": "Carshalton Athletic"
+    },
+    {
+      "number": null,
+      "player": "wggxr9",
+      "status": "loaned-out",
+      "otherClub": "Charlton Athletic",
+      "otherTeam": "charlton-athletic"
+    },
+    {
+      "number": null,
+      "player": "nsff8d",
+      "status": "loaned-out",
+      "otherClub": "Rangers"
+    },
+    {
+      "number": null,
+      "player": "3bk94d",
+      "status": "loaned-out",
+      "otherClub": "Bradford City",
+      "otherTeam": "bradford-city"
+    },
+    {
+      "number": 6,
+      "player": "5aahxv",
+      "status": "left",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 7,
+      "player": "rfmgnc",
+      "status": "left",
+      "otherClub": "Reading",
+      "otherTeam": "reading"
+    },
+    {
+      "number": 14,
+      "player": "bdg6bd",
+      "status": "left",
+      "otherClub": "Portsmouth",
+      "otherTeam": "portsmouth"
+    },
+    {
+      "number": 14,
+      "player": "ksktbh",
+      "status": "left",
+      "otherClub": "Crystal Palace",
+      "otherTeam": "crystal-palace"
+    },
+    {
+      "number": 15,
+      "player": "fsxce5",
+      "status": "left",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    }
+  ]
+}

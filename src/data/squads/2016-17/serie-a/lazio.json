@@ -1,0 +1,160 @@
+{
+  "season": "2016-17",
+  "competition": "serie-a",
+  "team": "lazio",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_SS_Lazio_season",
+  "verified": false,
+  "captain": "kd4ydj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "2fa7zq",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "6cf4wp",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "4gsf49",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vc8rzv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "75ysen",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jm6nqr",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sc89p5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dcgkme",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "kk24jf",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jx8y3c",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "n3ahzw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "5hkvkm",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6y5vcj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2nqbbg",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "hg725p",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "mv3zsq",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "sqajhs",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "zgr4h2",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "kd4ydj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "c34fw6",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7zdbw3",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "beps23",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "e56ryv",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ypn5np",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "redak2",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "bqtqna",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "3vf3h9",
+      "status": "squad"
+    },
+    {
+      "number": 71,
+      "player": "tm5trr",
+      "status": "squad"
+    },
+    {
+      "number": 96,
+      "player": "7589ay",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "xy2ttk",
+      "status": "squad"
+    }
+  ]
+}

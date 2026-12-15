@@ -1,0 +1,51 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_US_Citt%C3%A0_di_Palermo_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Samir Ujkani|GK|Kosovo|wiki=Samir Ujkani
+2|Roberto Vitiello|DF|Italy|wiki=Roberto Vitiello
+3|Andrea Rispoli|DF|Italy|wiki=Andrea Rispoli
+3|Eros Pisano|DF|Italy|wiki=Eros Pisano
+4|Siniša Anđelković|DF|Slovenia|wiki=Siniša Anđelković
+5|Milan Milanović|DF|Serbia|wiki=Milan Milanović
+6|Ezequiel Muñoz|DF|Argentina|wiki=Ezequiel Muñoz
+7|Achraf Lazaar|DF|Morocco|wiki=Achraf Lazaar
+8|Édgar Barreto|MF|Paraguay|wiki=Édgar Barreto
+9|Paulo Dybala|FW|Argentina|wiki=Paulo Dybala
+10|João Silva|FW|Portugal|wiki=João Pedro Pereira Silva
+11|Simon Makienok|FW|Denmark|wiki=Simon Makienok
+12|Giancarlo González|DF|Costa Rica|wiki=Giancarlo González
+13|Emerson Palmieri|DF|Brazil|wiki=Emerson Palmieri
+14|Francesco Della Rocca|MF|Italy|wiki=Francesco Della Rocca
+15|Francesco Bolzoni|MF|Italy|wiki=Francesco Bolzoni
+17|Granddi Ngoyi|MF|France|wiki=Granddi Ngoyi
+18|Ivaylo Chochev|MF|Bulgaria|wiki=Ivaylo Chochev
+19|Claudio Terzi|DF|Italy|wiki=Claudio Terzi
+20|Franco Vázquez|MF|Argentina|wiki=Franco Vázquez
+21|Robin Quaison|MF|Sweden|wiki=Robin Quaison
+22|Danilo Ortiz|DF|Paraguay|wiki=Danilo Ortiz
+22|Sol Bamba|DF|Ivory Coast|wiki=Sol Bamba
+23|Zouhair Feddal|DF|Morocco|wiki=Zouhair Feddal
+25|Enzo Maresca|MF|Italy|wiki=Enzo Maresca
+27|Luca Rigoni|MF|Italy|wiki=Luca Rigoni
+28|Mato Jajalo|MF|Croatia|wiki=Mato Jajalo
+33|Fabio Daprelà|DF|Switzerland|wiki=Fabio Daprelà
+43|Davide Monteleone|DF|Italy
+54|Antonino La Gumina|FW|Italy|wiki=Antonino La Gumina
+68|Andrea Fulignati|GK|Italy|wiki=Andrea Fulignati
+70|Stefano Sorrentino|GK|Italy|wiki=Stefano Sorrentino
+89|Michel Morganella|DF|Switzerland|wiki=Michel Morganella
+96|Accursio Bentivegna|FW|Italy|wiki=Accursio Bentivegna
+99|Andrea Belotti|FW|Italy|wiki=Andrea Belotti
+[loaned-out]
+-|Aljaž Struna|DF|Slovenia|wiki=Aljaž Struna|club=Carpi
+-|Carlos Apna Embaló|MF|Portugal|wiki=Carlos Apna Embaló|club=Carpi
+-|Carlos Embalo|MF|Portugal|wiki=Carlos Embalo|club=Carpi
+-|Cephas Malele|FW|Switzerland|wiki=Cephas Malele|club=Virtus Entella
+-|Davide Di Gennaro|MF|Italy|wiki=Davide Di Gennaro|club=Vicenza
+-|Davide Petermann|MF|Italy|club=Südtirol
+-|Emiliano Viviano|GK|Italy|wiki=Emiliano Viviano|club=Sampdoria
+-|Eric Lanini|MF|Italy|wiki=Eric Lanini|club=Virtus Entella
+-|Gennaro Troianiello|MF|Italy|wiki=Gennaro Troianiello|club=Bologna
+-|Ignacio Lores Varela|MF|Uruguay|wiki=Ignacio Lores Varela|club=Vicenza
+-|Jevrem Kosnić|FW|Serbia|wiki=Jevrem Kosnić|club=Budapest Honvéd FC

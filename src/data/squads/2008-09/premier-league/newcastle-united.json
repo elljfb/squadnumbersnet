@@ -1,0 +1,224 @@
+{
+  "season": "2008-09",
+  "competition": "premier-league",
+  "team": "newcastle-united",
+  "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Newcastle_United_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 2,
+      "player": "z4cfrm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pzg4kd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "j2bp66",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mkmxqr",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "bq6x5b",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c3dy9b",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "64wgdd",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qqz2kx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "hkzb6p",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "r8des3",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "bff7qk",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8nr7as",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 16,
+      "player": "3vjh38",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6jderg",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "sxybz3",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ytqqbc",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6mj5wc",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "5ccndc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "znpvpt",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "cqy7nm",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "tc6spq",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "hxd2cp",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ybm3jh",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "w6vzqn",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "28jdcb",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "nmpm6q",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "bbskqj",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "kr5qns",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "8b5m3v",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7kk9xp",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "75tbnf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "nt5cw8",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "fedqkx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "v2jce3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3e2bvf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "fgezap",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wxe28c",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "fg7gfd",
+      "status": "left",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 14,
+      "player": "7argdk",
+      "status": "left",
+      "otherClub": "Wigan Athletic",
+      "otherTeam": "wigan-athletic"
+    },
+    {
+      "number": 16,
+      "player": "6jk9gk",
+      "status": "left",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 29,
+      "player": "gra4ee",
+      "status": "left",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    }
+  ]
+}

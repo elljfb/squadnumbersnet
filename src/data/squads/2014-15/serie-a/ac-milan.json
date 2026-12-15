@@ -1,0 +1,160 @@
+{
+  "season": "2014-15",
+  "competition": "serie-a",
+  "team": "ac-milan",
+  "source": "https://en.wikipedia.org/wiki/2014%E2%80%9315_AC_Milan_season",
+  "verified": false,
+  "captain": "st4qsw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "capepa",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "6288be",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "q8vexb",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "agg7wr",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rdd5r5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5kgb2x",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mecp2s",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "y2cswa",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7w7f2p",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "csz7sp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "cfa9vw",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2wt26n",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "s6wfd3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "f873js",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "st4qsw",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "77tcfj",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "jfjx88",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "k7p4xy",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "27rjr2",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zhz6bg",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3fd43s",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "q4f8xx",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "deteaa",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "zvzych",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "zfsxsj",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "a9jhhe",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "cqac7q",
+      "status": "squad"
+    },
+    {
+      "number": 81,
+      "player": "6c8ajg",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "7kb9vs",
+      "status": "squad"
+    },
+    {
+      "number": 98,
+      "player": "zvn8n9",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Borussia_M%C3%B6nchengladbach_season
+# verified: false
+# captain: Lars Stindl
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Yann Sommer|GK|Switzerland|wiki=Yann Sommer
+3|Michael Lang|DF|Switzerland|wiki=Michael Lang (footballer, born 1991)
+4|Mamadou Doucouré|DF|France|wiki=Mamadou Doucouré
+6|Christoph Kramer|MF|Germany|wiki=Christoph Kramer
+7|Patrick Herrmann|MF|Germany|wiki=Patrick Herrmann
+8|Denis Zakaria|MF|Switzerland|wiki=Denis Zakaria
+10|Marcus Thuram|FW|France|wiki=Marcus Thuram
+11|Hannes Wolf|MF|Austria|wiki=Hannes Wolf (footballer)|club=RB Leipzig
+13|Lars Stindl|FW|Germany|wiki=Lars Stindl
+14|Alassane Pléa|FW|France|wiki=Alassane Pléa
+15|Jordan Beyer|DF|Germany|wiki=Jordan Beyer
+16|Ibrahima Traoré|MF|Guinea|wiki=Ibrahima Traoré
+17|Oscar Wendt|DF|Sweden|wiki=Oscar Wendt
+18|Stefan Lainer|DF|Austria|wiki=Stefan Lainer
+19|Valentino Lazaro|MF|Austria|wiki=Valentino Lazaro|club=Inter Milan
+20|Julio Villalba|FW|Paraguay|wiki=Julio Villalba
+21|Tobias Sippel|GK|Germany|wiki=Tobias Sippel
+22|László Bénes|MF|Slovakia|wiki=László Bénes
+23|Jonas Hofmann|MF|Germany|wiki=Jonas Hofmann
+24|Tony Jantschke|DF|Germany|wiki=Tony Jantschke
+25|Ramy Bensebaini|DF|Algeria|wiki=Ramy Bensebaini
+26|Torben Müsel|FW|Germany|wiki=Torben Müsel
+27|Famana Quizera|MF|Portugal|wiki=Famana Quizera
+28|Matthias Ginter|DF|Germany|wiki=Matthias Ginter
+29|Joe Scally|DF|United States|wiki=Joseph Scally
+30|Nico Elvedi|DF|Switzerland|wiki=Nico Elvedi
+31|Max Grün|GK|Germany|wiki=Max Grün
+32|Florian Neuhaus|MF|Germany|wiki=Florian Neuhaus
+33|Kaan Kurt|DF|Germany|wiki=Kaan Kurt
+36|Breel Embolo|FW|Switzerland|wiki=Breel Embolo
+37|Keanan Bennetts|MF|England|wiki=Keanan Bennetts
+40|Andreas Poulsen|DF|Denmark|wiki=Andreas Poulsen
+41|Jan Olschowsky|GK|Germany|wiki=Jan Olschowsky
+43|Rocco Reitz|MF|Germany|wiki=Rocco Reitz
+[left]
+-|Kouadio Koné|MF|France|wiki=Kouadio Koné|club=Toulouse
+-|Moritz Nicolas|GK|Germany|wiki=Moritz Nicolas|club=VfL Osnabrück

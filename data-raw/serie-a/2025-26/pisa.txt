@@ -1,0 +1,42 @@
+# source: https://it.wikipedia.org/wiki/Pisa_Sporting_Club_2025-2026
+# verified: false
+# captain: Antonio Caracciolo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Adrian Šemper|GK|Croatia|wiki=Adrian Šemper
+2|Rosen Božinov|DF|Bulgaria|wiki=Rosen Bozhinov
+3|Samuele Angori|DF|Italy|wiki=Samuele Angori
+4|Antonio Caracciolo|DF|Italy|wiki=Antonio Caracciolo
+5|Simone Canestrelli|DF|Italy|wiki=Simone Canestrelli
+7|Mehdi Léris|MF|Algeria|wiki=Mehdi Léris
+8|Malthe Højholt|MF|Denmark|wiki=Malthe Højholt
+9|Henrik Meister|FW|Denmark|wiki=Henrik Meister
+10|Matteo Tramoni|MF|France|wiki=Mattéo Tramoni
+11|Juan Cuadrado|MF|Colombia|wiki=Juan Cuadrado
+12|Nicolas|GK|Brazil|wiki=Nícolas (footballer, born 1988)
+14|Ebenezer Akinsanmiro|MF|Nigeria|wiki=Ebenezer Akinsanmiro
+15|Idrissa Touré|MF|Germany|wiki=Idrissa Touré
+17|Rafiu Durosinmi|FW|Nigeria|wiki=Rafiu Durosinmi
+19|Samuel Iling-Junior|DF|England|wiki=Samuel Iling-Junior
+20|Michel Aebischer|MF|Switzerland|wiki=Michel Aebischer
+21|İsak Vural|MF|Turkey|wiki=İsak Vural
+22|Simone Scuffet|GK|Italy|wiki=Simone Scuffet
+23|Calvin Stengs|MF|Netherlands|wiki=Calvin Stengs
+26|Francesco Coppola|DF|Italy|wiki=Francesco Coppola (footballer)
+32|Stefano Moreo|FW|Italy|wiki=Stefano Moreo
+33|Arturo Calabresi|DF|Italy|wiki=Arturo Calabresi
+35|Felipe Loyola|MF|Chile|wiki=Felipe Loyola
+36|Gabriele Piccinini|MF|Italy|wiki=Gabriele Piccinini
+39|Raúl Albiol|DF|Spain|wiki=Raúl Albiol
+44|Daniel Denoon|DF|Switzerland
+81|Filip Stojilković|FW|Switzerland|wiki=Filip Stojilković
+99|Lorran|MF|Brazil|wiki=Lorran (footballer, born 2006)
+[left]
+16|Louis Buffon|MF|Czech Republic
+18|M'Bala Nzola|FW|Angola|wiki=M'Bala Nzola
+19|Tomás Esteves|DF|Portugal|wiki=Tomás Esteves
+34|Ante Vuković|GK|Croatia
+45|Alexander Lind|FW|Denmark|wiki=Alexander Lind (footballer, born 2002)
+47|Mateus Lusuardi|DF|Brazil|wiki=Mateus Lusuardi
+94|Giovanni Bonfanti|DF|Italy|wiki=Giovanni Bonfanti

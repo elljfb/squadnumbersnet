@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_FC_Metz_season
+# verified: false
+# captain: John Boye
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Dylan Bronn|DF|Tunisia|wiki=Dylan Bronn
+3|Matthieu Udol|DF|France|wiki=Matthieu Udol
+4|Kévin N'Doram|MF|France|wiki=Kévin N'Doram
+5|Victorien Angban|MF|Ivory Coast|wiki=Victorien Angban
+6|Mamadou Fofana|MF|Mali|wiki=Mamadou Fofana (footballer, born 1998)
+7|Ibrahima Niane|FW|Senegal|wiki=Ibrahima Niane
+8|Boubacar Traoré|MF|Mali|wiki=Boubacar Traoré (footballer, born 2001)
+9|Thierry Ambrose|FW|France|wiki=Thierry Ambrose
+10|Farid Boulaya|MF|Algeria|wiki=Farid Boulaya
+11|Opa Nguette|MF|Senegal|wiki=Opa Nguette
+12|Warren Tchimbembé|MF|France|wiki=Warren Tchimbembé
+13|Lamine Gueye|FW|Senegal|wiki=Lamine Gueye (footballer)
+14|Vincent Pajot|MF|France|wiki=Vincent Pajot
+15|Pape Matar Sarr|MF|Senegal|wiki=Pape Matar Sarr
+16|Alexandre Oukidja|GK|Algeria|wiki=Alexandre Oukidja
+17|Thomas Delaine|DF|France|wiki=Thomas Delaine
+18|Fabien Centonze|DF|France|wiki=Fabien Centonze
+19|Habib Maïga|MF|Ivory Coast|wiki=Habib Maïga
+20|Ernest Boahene|DF|Ghana|wiki=Ernest Boahene
+21|John Boye|DF|Ghana|wiki=John Boye
+22|Youssef Maziz|MF|France|wiki=Youssef Maziz
+23|Boubakar Kouyaté|DF|Mali|wiki=Boubakar Kouyaté
+24|Aaron Leya Iseka|FW|Belgium|wiki=Aaron Leya Iseka|club=Toulouse
+26|Pape Ndiaga Yade|FW|Mauritania|wiki=Pape Ndiaga Yade
+27|Vagner Gonçalves|FW|Cape Verde|wiki=Vagner Gonçalves (Cape Verdean footballer)
+28|Manuel Cabit|DF|France|wiki=Manuel Cabit
+29|Lenny Lacroix|DF|France|wiki=Lenny Lacroix
+30|Marc-Aurèle Caillard|GK|France|wiki=Marc-Aurèle Caillard
+[loaned-out]
+-|Ababacar Lô|DF|Senegal|wiki=Ababacar Lô|club=Seraing
+-|Ablie Jallow|MF|Gambia|wiki=Ablie Jallow|club=Seraing
+-|Amadou Dia N'Diaye|FW|Senegal|wiki=Amadou Dia N'Diaye|club=Seraing
+-|Cheikh Sabaly|MF|Senegal|wiki=Cheikh Sabaly|club=Pau FC
+-|Georges Mikautadze|FW|France|wiki=Georges Mikautadze|club=Seraing
+-|Guillaume Dietsch|GK|France|wiki=Guillaume Dietsch|club=Seraing
+-|Rayan Djedje|DF|France|wiki=Rayan Djedje|club=Seraing
+-|Sami Lahssaini|MF|Belgium|wiki=Sami Lahssaini|club=Seraing
+-|Yann Godart|DF|France|wiki=Yann Godart|club=Seraing

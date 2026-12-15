@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_FC_Nantes_season
+# verified: false
+# captain: Léo Dubois
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Maxime Dupé|GK|France|wiki=Maxime Dupé
+2|David Alcibiade|DF|France|wiki=David Alcibiade
+3|Diego Carlos|DF|Brazil|wiki=Diego Carlos Santos Silva
+4|Nicolas Pallois|DF|France|wiki=Nicolas Pallois
+5|Koffi Djidji|DF|Ivory Coast|wiki=Koffi Djidji
+6|Lucas Lima|DF|Brazil|wiki=Lucas Pedro Alves de Lima
+7|Jules Iloki|MF|France|wiki=Jules Iloki
+8|Adrien Thomasson|MF|France|wiki=Adrien Thomasson
+9|Emiliano Sala|FW|Argentina|wiki=Emiliano Sala
+10|Yacine Bammou|FW|Morocco|wiki=Yacine Bammou
+11|Alexander Kačaniklić|MF|Sweden|wiki=Alexander Kačaniklić
+12|Chidozie Awaziem|DF|Nigeria|wiki=Chidozie Awaziem|club=Porto
+13|Wilfried Moimbé|DF|France|wiki=Wilfried Moimbé
+14|Yassine El Ghanassy|FW|Belgium|wiki=Yassine El Ghanassy
+15|Léo Dubois|DF|France|wiki=Léo Dubois
+16|Alexandre Olliero|GK|France
+17|Anthony Walongwa|DF|DR Congo|wiki=Anthony Walongwa
+18|Samuel Moutoussamy|MF|France|wiki=Samuel Moutoussamy
+19|Abdoulaye Touré|MF|France|wiki=Abdoulaye Touré (footballer)
+20|Andrei Girotto|MF|Brazil|wiki=Andrei Girotto
+21|Rene Krhin|MF|Slovenia|wiki=Rene Krhin|club=Granada
+22|Préjuce Nakoulma|FW|Burkina Faso|wiki=Préjuce Nakoulma
+23|Joris Kayembe|FW|Belgium|wiki=Joris Kayembe
+24|Alexis Alégué|MF|Cameroon|wiki=Alexis Alégué
+25|Enock Kwateng|DF|France|wiki=Enock Kwateng
+26|Kalifa Coulibaly|FW|Mali|wiki=Kalifa Coulibaly
+28|Valentin Rongier|MF|France|wiki=Valentin Rongier
+29|Najib Gandi|MF|France|wiki=Najib Gandi
+30|Ciprian Tătărușanu|GK|Romania|wiki=Ciprian Tătărușanu
+31|Kolbeinn Sigþórsson|FW|Iceland|wiki=Kolbeinn Sigþórsson
+33|Santy Ngom|FW|France|wiki=Santy Ngom
+40|Quentin Braat|GK|France|wiki=Quentin Braat
+[loaned-out]
+-|Mariusz Stępiński|FW|Poland|wiki=Mariusz Stępiński|club=Chievo Verona
+-|Queensy Menig|MF|Netherlands|wiki=Queensy Menig|club=Oldham Athletic

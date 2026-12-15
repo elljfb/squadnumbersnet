@@ -1,0 +1,36 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2009-2010_du_Valenciennes_FC
+# verified: false
+# captain: Milan Biševac
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Nicolas Penneteau|GK|France|wiki=Nicolas Penneteau
+2|David Ducourtioux|DF|France|wiki=David Ducourtioux
+3|Jacques Abardonado|DF|France|wiki=Jacques Abardonado
+4|Dianbobo Baldé|DF|Guinea|wiki=Bobo Baldé
+5|Rafael|DF|Brazil|wiki=Rafael Schmitz
+6|Milan Biševac|DF|Serbia|wiki=Milan Biševac
+7|Johan Audel|FW|France|wiki=Johan Audel
+8|Gaël Danic|MF|France|wiki=Gaël Danic
+9|Filip Šebo|FW|Slovakia|wiki=Filip Šebo
+10|Fahid Ben Khalfallah|MF|Tunisia|wiki=Fahid Ben Khalfallah
+12|Rémi Gomis|MF|France|wiki=Rémi Gomis
+13|Mody Traoré|DF|France|wiki=Mody Traoré
+14|Foued Kadir|MF|Algeria|wiki=Foued Kadir
+14|Luigi Pieroni|FW|Belgium|wiki=Luigi Pieroni
+15|Siaka Tiéné|DF|Ivory Coast|wiki=Siaka Tiéné
+16|Guy Roland Ndy Assembe|GK|Cameroon|wiki=Guy Ndy Assembé
+17|Carlos Sánchez|MF|Colombia|wiki=Carlos Sánchez (footballer, born 1986)
+18|Amara Bangoura|MF|Guinea|wiki=Amara Karba Bangoura
+19|Nam Tae-hee|MF|South Korea|wiki=Nam Tae-hee
+20|Dame Traoré|DF|France|wiki=Dame Traoré
+22|Jonathan Lacourt|MF|France|wiki=Jonathan Lacourt
+23|José Saez|MF|France|wiki=José Saez
+24|Gaëtan Bong|DF|Cameroon|wiki=Gaëtan Bong
+25|Rudy Mater|DF|France|wiki=Rudy Mater
+26|Renaud Cohade|MF|France|wiki=Renaud Cohade
+27|Mamadou Samassa|FW|Mali|wiki=Mamadou Samassa (footballer, born 1986)
+28|Grégory Pujol|FW|France|wiki=Grégory Pujol
+30|Jean-Louis Leca|GK|France|wiki=Jean-Louis Leca
+40|Grégory Wimbée|GK|France|wiki=Grégory Wimbée
+-|Benjamin Angoua|DF|Ivory Coast|wiki=Benjamin Angoua

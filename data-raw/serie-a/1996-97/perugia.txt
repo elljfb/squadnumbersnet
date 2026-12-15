@@ -1,0 +1,41 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Perugia_1996-1997
+# verified: false
+# captain: Federico Giunti
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Aleksandar Kocić|GK|Yugoslavia|wiki=Aleksandar Kocić
+2|Martino Traversa|DF|Italy|wiki=Martino Traversa (footballer)
+3|Alberto Di Chiara (II)|DF|Italy|wiki=Alberto Di Chiara
+4|Marcello Castellini|DF|Italy|wiki=Marcello Castellini
+5|Giacomo Dicara|DF|Italy|wiki=Giacomo Dicara
+7|Michel Kreek|MF|Netherlands|wiki=Michel Kreek
+8|Antonio Manicone|MF|Italy|wiki=Antonio Manicone
+9|Edoardo Artistico|FW|Italy|wiki=Edoardo Artistico
+10|Federico Giunti|MF|Italy|wiki=Federico Giunti
+11|Milan Rapaić|FW|Croatia|wiki=Milan Rapaić
+12|Gianpaolo Spagnulo|GK|Italy|wiki=Gianpaolo Spagnulo
+13|Marco Storari|GK|Italy|wiki=Marco Storari
+14|Salvatore Matrecano|DF|Italy|wiki=Salvatore Matrecano
+15|Gennaro Gattuso|MF|Italy|wiki=Gennaro Gattuso
+18|Marco Negri|FW|Italy|wiki=Marco Negri
+19|Carmine Gautieri|FW|Italy|wiki=Carmine Gautieri
+20|Massimiliano Allegri|MF|Italy|wiki=Massimiliano Allegri
+23|Pasquale Domenico Rocco|MF|Italy|wiki=Pasquale Rocco
+24|Roberto Goretti|MF|Italy|wiki=Roberto Goretti
+25|Rocco Pagano|MF|Italy
+26|Fausto Pizzi|MF|Italy|wiki=Fausto Pizzi
+27|Andrea Cottini|DF|Italy|wiki=Andrea Cottini
+28|Maurizio Baciocchi|FW|Italy
+29|Cataldo Montesanto|MF|Italy
+30|Emiliano Testini|MF|Italy|wiki=Emiliano Testini
+31|Giovanni Renna|MF|Italy
+32|Riccardo Gaucci|FW|Italy
+33|Paolo Guastalvino|DF|Italy|wiki=Paolo Guastalvino
+34|Müller|FW|Brazil|wiki=Müller (footballer, born 1966)
+35|Luca Bucci|GK|Italy|wiki=Luca Bucci
+36|Marco Materazzi|DF|Italy|wiki=Marco Materazzi
+37|Petter Rudi|MF|Norway|wiki=Petter Rudi
+38|Bratislav Mijalković|DF|Yugoslavia|wiki=Bratislav Mijalković
+[left]
+6|Pietro Vierchowod|DF|Italy|wiki=Pietro Vierchowod

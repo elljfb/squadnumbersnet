@@ -1,0 +1,198 @@
+{
+  "season": "2023-24",
+  "competition": "ligue-1",
+  "team": "le-havre",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Le_Havre_AC_season",
+  "verified": false,
+  "captain": "6mwz4z",
+  "entries": [
+    {
+      "number": 1,
+      "player": "t8hntd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "mhewfz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "brhkv7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "77t9p7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ng8ptg",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "2ks2ed",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zn7q6d",
+      "status": "squad",
+      "otherClub": "Lille",
+      "otherTeam": "lille"
+    },
+    {
+      "number": 10,
+      "player": "pjc4ys",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "5k8jm7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "75tmnt",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "bkevk8",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "hwxaee",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "bdge9n",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "dqsyx9",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "3nwdnf",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "zewrzh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3yvd77",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "nv253t",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "brywj6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "926t4r",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "mcmnqf",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "v58t6v",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "zrvwps",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "4jhzye",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "gyzbkk",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "mqw6ja",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "9c9mcv",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "yrnn39",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "dxg2jp",
+      "status": "squad"
+    },
+    {
+      "number": 93,
+      "player": "6mwz4z",
+      "status": "squad"
+    },
+    {
+      "number": 94,
+      "player": "xx9b8c",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "y79xta",
+      "status": "loaned-out",
+      "otherClub": "Villefranche"
+    },
+    {
+      "number": null,
+      "player": "nraqmc",
+      "status": "loaned-out",
+      "otherClub": "Auxerre",
+      "otherTeam": "auxerre"
+    },
+    {
+      "number": null,
+      "player": "gvndd6",
+      "status": "loaned-out",
+      "otherClub": "Concarneau"
+    },
+    {
+      "number": null,
+      "player": "rb6zy5",
+      "status": "loaned-out",
+      "otherClub": "Concarneau"
+    },
+    {
+      "number": null,
+      "player": "kjkraw",
+      "status": "loaned-out",
+      "otherClub": "Almere City"
+    }
+  ]
+}

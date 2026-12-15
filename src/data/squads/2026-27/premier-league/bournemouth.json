@@ -1,0 +1,171 @@
+{
+  "season": "2026-27",
+  "competition": "premier-league",
+  "team": "bournemouth",
+  "asOf": "2026-12-12",
+  "source": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
+  "verified": false,
+  "captain": "gpxr7s",
+  "entries": [
+    {
+      "number": 1,
+      "player": "qgfg6v",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "bmrnej",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "v5sb7r",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6ehjv5",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2qttv7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "g3t9wn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "3gazz5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gmkvq6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "kyff77",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "2ences",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "kxvnfg",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3sq8tr",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "58btdd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "gpxr7s",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "v6wbwa",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "v59wgm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "c39gnn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "aw393x",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "tdnkbp",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "fyr4nr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "nptekj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "sbtvqm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "nkkq66",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "6ydg4w",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "557bdc",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ev3vdd",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "89xhtg",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "kamyyf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "77bcfc",
+      "status": "loaned-out",
+      "otherClub": "Motherwell"
+    },
+    {
+      "number": null,
+      "player": "x6nzqz",
+      "status": "loaned-out",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": null,
+      "player": "ykc6ph",
+      "status": "loaned-out",
+      "otherClub": "Auxerre",
+      "otherTeam": "auxerre"
+    }
+  ]
+}

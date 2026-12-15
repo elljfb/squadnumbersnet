@@ -1,0 +1,151 @@
+{
+  "season": "2014-15",
+  "competition": "ligue-1",
+  "team": "nantes",
+  "source": "https://en.wikipedia.org/wiki/2014%E2%80%9315_FC_Nantes_season",
+  "verified": false,
+  "captain": "rfsrn9",
+  "entries": [
+    {
+      "number": 1,
+      "player": "xbwe8w",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "yv5c8h",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "66dm43",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "njq4t6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "rfsrn9",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5sazvf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "t93cm5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dqevyq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "kqbehn",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dxar7e",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "fmr9dn",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "xtrqgn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "2g2v6w",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dyxe82",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "wmphd3",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fst3jg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "8hyaeq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jdztny",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "dc8hgx",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ghz588",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "9cf5np",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6twfhk",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "gbkdyf",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "773qk9",
+      "status": "loaned-out",
+      "otherClub": "Philadelphia Union"
+    },
+    {
+      "number": null,
+      "player": "xx9b8c",
+      "status": "loaned-out",
+      "otherClub": "Le Poiré-sur-Vie"
+    },
+    {
+      "number": null,
+      "player": "9spdns",
+      "status": "loaned-out",
+      "otherClub": "Arles-Avignon",
+      "otherTeam": "arles-avignon"
+    },
+    {
+      "number": null,
+      "player": "xek3bt",
+      "status": "loaned-out",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    }
+  ]
+}

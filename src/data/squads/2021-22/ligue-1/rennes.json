@@ -1,0 +1,190 @@
+{
+  "season": "2021-22",
+  "competition": "ligue-1",
+  "team": "rennes",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Stade_Rennais_FC_season",
+  "verified": false,
+  "captain": "7f8p7k",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ccyjjj",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "v5sb7r",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "hbg3dv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bswnxf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ybky73",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "abrcnw",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "w6b5ft",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ptdyx4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "j2b473",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "dhgaf2",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dqcvec",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zgrfdz",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "6tmn5e",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "txtwzj",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6v7anc",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "anfveg",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wd8f48",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "7d7p8t",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "z3m8kv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "j2rby6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3q2pyg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "fszy45",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "c7ztp9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "vg75gy",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "7f8p7k",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "myp7ft",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "f6a9vd",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "afj9j2",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "4mhrmr",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "2t4g9j",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "vryn8f",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "eyrpnf",
+      "status": "loaned-out",
+      "otherClub": "Stade Briochin"
+    },
+    {
+      "number": null,
+      "player": "7kpdan",
+      "status": "loaned-out",
+      "otherClub": "Middlesbrough",
+      "otherTeam": "middlesbrough"
+    },
+    {
+      "number": null,
+      "player": "whkjm4",
+      "status": "loaned-out",
+      "otherClub": "FC Emmen"
+    },
+    {
+      "number": null,
+      "player": "27wrjg",
+      "status": "loaned-out",
+      "otherClub": "Vitesse"
+    }
+  ]
+}

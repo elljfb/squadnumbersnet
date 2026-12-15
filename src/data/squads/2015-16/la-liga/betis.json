@@ -1,0 +1,195 @@
+{
+  "season": "2015-16",
+  "competition": "la-liga",
+  "team": "betis",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Real_Betis_season",
+  "verified": false,
+  "captain": "4s6n3h",
+  "entries": [
+    {
+      "number": 1,
+      "player": "fbksxp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kfrgdk",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "vpdn6n",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cnsadd",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zhjvaz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "9kfye4",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "9bhf4d",
+      "status": "squad",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    },
+    {
+      "number": 10,
+      "player": "836waq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "nbgzss",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "edgkgd",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ft66r9",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "fk8542",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9vjnt3",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "sjgkg7",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "468wf6",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "pdrgwq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "4s6n3h",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "g3rbxg",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "7693qs",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "q8a6ve",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nq756a",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "pefgs9",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "babqbz",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "8kv7ce",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "esahfw",
+      "status": "squad"
+    },
+    {
+      "number": 52,
+      "player": "m53b2y",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9p5ffr",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": null,
+      "player": "hkm6ra",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "sqa2ae",
+      "status": "loaned-out",
+      "otherClub": "Numancia",
+      "otherTeam": "numancia"
+    },
+    {
+      "number": null,
+      "player": "tt4jnc",
+      "status": "loaned-out",
+      "otherClub": "Elche",
+      "otherTeam": "elche"
+    },
+    {
+      "number": null,
+      "player": "gzsrz5",
+      "status": "loaned-out",
+      "otherClub": "Grêmio"
+    },
+    {
+      "number": null,
+      "player": "pkkmr7",
+      "status": "loaned-out",
+      "otherClub": "Alavés",
+      "otherTeam": "alaves"
+    },
+    {
+      "number": null,
+      "player": "mg5tnn",
+      "status": "loaned-out",
+      "otherClub": "Elche",
+      "otherTeam": "elche"
+    },
+    {
+      "number": null,
+      "player": "tmh6b3",
+      "status": "loaned-out",
+      "otherClub": "Almería",
+      "otherTeam": "almeria"
+    }
+  ]
+}

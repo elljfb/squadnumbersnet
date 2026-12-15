@@ -1,0 +1,29 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Juventus_FC_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gianluigi Buffon|GK|Italy|wiki=Gianluigi Buffon
+2|Mattia De Sciglio|DF|Italy|wiki=Mattia De Sciglio
+3|Giorgio Chiellini|DF|Italy|wiki=Giorgio Chiellini
+4|Medhi Benatia|DF|Morocco|wiki=Medhi Benatia
+5|Miralem Pjanić|MF|Bosnia and Herzegovina|wiki=Miralem Pjanić
+6|Sami Khedira|MF|Germany|wiki=Sami Khedira
+7|Juan Cuadrado|FW|Colombia|wiki=Juan Cuadrado
+8|Claudio Marchisio|MF|Italy|wiki=Claudio Marchisio
+9|Gonzalo Higuaín|FW|Argentina|wiki=Gonzalo Higuaín
+10|Paulo Dybala|FW|Argentina|wiki=Paulo Dybala
+11|Douglas Costa|FW|Brazil|wiki=Douglas Costa
+12|Alex Sandro|DF|Brazil|wiki=Alex Sandro
+14|Blaise Matuidi|MF|France|wiki=Blaise Matuidi
+15|Andrea Barzagli|DF|Italy|wiki=Andrea Barzagli
+16|Carlo Pinsoglio|GK|Italy|wiki=Carlo Pinsoglio
+17|Mario Mandžukić|FW|Croatia|wiki=Mario Mandžukić
+21|Benedikt Höwedes|DF|Germany|wiki=Benedikt Höwedes
+22|Kwadwo Asamoah|MF|Ghana|wiki=Kwadwo Asamoah
+23|Wojciech Szczęsny|GK|Poland|wiki=Wojciech Szczęsny
+24|Daniele Rugani|DF|Italy|wiki=Daniele Rugani
+26|Stephan Lichtsteiner|DF|Switzerland|wiki=Stephan Lichtsteiner
+27|Stefano Sturaro|MF|Italy|wiki=Stefano Sturaro
+30|Rodrigo Bentancur|MF|Uruguay|wiki=Rodrigo Bentancur
+33|Federico Bernardeschi|FW|Italy|wiki=Federico Bernardeschi
+38|Fabrizio Caligara|MF|Italy|wiki=Fabrizio Caligara

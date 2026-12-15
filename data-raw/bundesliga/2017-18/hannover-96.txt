@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Hannover_96_season
+# verified: false
+# captain: Edgar Prib
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Philipp Tschauner|GK|Germany|wiki=Philipp Tschauner
+2|Josip Elez|DF|Croatia|wiki=Josip Elez|club=HNK Rijeka
+3|Miiko Albornoz|DF|Chile|wiki=Miiko Albornoz
+4|Julian Korb|DF|Germany|wiki=Julian Korb
+5|Felipe|DF|Brazil|wiki=Felipe Trevizan Martins
+6|Marvin Bakalorz|MF|Germany|wiki=Marvin Bakalorz
+7|Edgar Prib|MF|Germany|wiki=Edgar Prib
+8|Manuel Schmiedebach|MF|Germany|wiki=Manuel Schmiedebach
+9|Jonathas|FW|Brazil|wiki=Jonathas de Jesus
+10|Sebastian Maier|MF|Germany|wiki=Sebastian Maier
+11|Felix Klaus|MF|Germany|wiki=Felix Klaus
+13|Ihlas Bebou|FW|Togo|wiki=Ihlas Bebou
+14|Martin Harnik|FW|Austria|wiki=Martin Harnik
+15|Timo Hübers|DF|Germany|wiki=Timo Hübers
+16|Yousef Emghames|FW|Germany
+18|Iver Fossum|MF|Norway|wiki=Iver Fossum
+19|Florian Hübner|DF|Germany|wiki=Florian Hübner
+20|Salif Sané|MF|Senegal|wiki=Salif Sané
+22|Matthias Ostrzolek|DF|Germany|wiki=Matthias Ostrzolek
+23|Michael Esser|GK|Germany|wiki=Michael Esser
+24|Niclas Füllkrug|FW|Germany|wiki=Niclas Füllkrug
+25|Oliver Sorg|DF|Germany|wiki=Oliver Sorg
+26|Kenan Karaman|FW|Turkey|wiki=Kenan Karaman
+27|Pirmin Schwegler|MF|Switzerland|wiki=Pirmin Schwegler
+29|Mete Kaan Demir|FW|Turkey|wiki=Mete Kaan Demir
+30|Marlon Sündermann|GK|Germany|wiki=Marlon Sündermann
+31|Waldemar Anton|DF|Germany|wiki=Waldemar Anton
+33|Fynn Arkenberg|DF|Germany|wiki=Fynn Arkenberg
+35|Charlison Benschop|FW|Curaçao|wiki=Charlison Benschop
+37|Noah Sarenren Bazee|FW|Nigeria|wiki=Noah Sarenren Bazee
+38|Tom Baller|MF|Germany
+40|Linton Maina|MF|Germany|wiki=Linton Maina
+[loaned-out]
+17|Uffe Bech|FW|Denmark|wiki=Uffe Bech|club=Greuther Fürth
+21|Marius Wolf|FW|Germany|wiki=Marius Wolf|club=Eintracht Frankfurt
+28|Mike-Steven Bähre|MF|Germany|wiki=Mike-Steven Bähre|club=SV Meppen
+29|Babacar Guèye|FW|Senegal|wiki=Babacar Guèye|club=Sint-Truidense V.V.
+30|Samuel Şahin-Radlinger|GK|Austria|wiki=Samuel Şahin-Radlinger|club=SK Brann

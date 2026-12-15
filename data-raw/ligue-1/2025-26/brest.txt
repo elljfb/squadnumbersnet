@@ -1,0 +1,30 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2025-2026_du_Stade_brestois_29
+# verified: false
+# captain: Brendan Chardonnet
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Radosław Majecki|GK|Poland|wiki=Radosław Majecki
+2|Bradley Locko|DF|France|wiki=Bradley Locko
+4|Junior Diaz|DF|Ivory Coast|wiki=Junior Diaz (footballer, born 2003)
+5|Brendan Chardonnet|DF|France|wiki=Brendan Chardonnet
+7|Eric-Junior Dina-Ebimbe|MF|Cameroon|wiki=Junior Dina Ebimbe
+8|Hugo Magnetti|MF|France|wiki=Hugo Magnetti
+10|Romain Del Castillo|FW|France|wiki=Romain Del Castillo
+12|Luck Zogbé|DF|Ivory Coast|wiki=Luck Zogbé
+13|Joris Chotard|MF|France|wiki=Joris Chotard
+14|Rémy Labeau-Lascary|FW|France|wiki=Rémy Labeau Lascary
+17|Mama Baldé|FW|Guinea-Bissau|wiki=Mama Baldé
+19|Ludovic Ajorque|FW|France|wiki=Ludovic Ajorque
+21|Ibrahim Kanté|FW|France
+23|Kamory Doumbia|MF|Mali|wiki=Kamory Doumbia
+24|Lucas Tousart|MF|France|wiki=Lucas Tousart
+27|Daouda Guindo|DF|Mali|wiki=Daouda Guindo
+29|Serigne Saliou Diop|FW|Senegal
+30|Grégoire Coudert|GK|France
+33|Hamidou Makalou|MF|Mali|wiki=Hamidou Makalou
+44|Soumaïla Coulibaly|DF|France|wiki=Soumaïla Coulibaly (footballer, born 2003)
+50|Noah Jauny|GK|Republic of Ireland
+71|Raphaël Le Guen|DF|France|wiki=Raphaël Le Guen
+77|Kenny Lala|DF|France|wiki=Kenny Lala
+99|Pathé Mboup|FW|Senegal|wiki=Pathé Mboup

@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Crystal_Palace_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Julián Speroni|GK|Argentina|wiki=Julián Speroni
+2|Joel Ward|DF|England|wiki=Joel Ward (footballer)
+3|Adrian Mariappa|DF|Jamaica|wiki=Adrian Mariappa
+4|Brede Hangeland|DF|Norway|wiki=Brede Hangeland
+6|Scott Dann|DF|England|wiki=Scott Dann
+7|Yohan Cabaye|MF|France|wiki=Yohan Cabaye
+8|Patrick Bamford|FW|England|wiki=Patrick Bamford
+9|Fraizer Campbell|FW|England|wiki=Fraizer Campbell
+10|Yannick Bolasie|MF|DR Congo|wiki=Yannick Bolasie
+11|Wilfried Zaha|MF|England|wiki=Wilfried Zaha
+12|Alex McCarthy|GK|England|wiki=Alex McCarthy
+13|Wayne Hennessey|GK|Wales|wiki=Wayne Hennessey
+14|Lee Chung-yong|MF|South Korea|wiki=Lee Chung-yong
+15|Mile Jedinak|MF|Australia|wiki=Mile Jedinak
+16|Dwight Gayle|FW|England|wiki=Dwight Gayle
+17|Glenn Murray|FW|England|wiki=Glenn Murray
+18|James McArthur|MF|Scotland|wiki=James McArthur
+20|Jonny Williams|MF|Wales|wiki=Jonny Williams
+21|Connor Wickham|FW|England|wiki=Connor Wickham
+22|Jordon Mutch|MF|England|wiki=Jordon Mutch
+23|Pape Souaré|DF|Senegal|wiki=Pape Souaré
+25|Emmanuel Adebayor|FW|Togo|wiki=Emmanuel Adebayor
+26|Bakary Sako|MF|Mali|wiki=Bakary Sako
+27|Damien Delaney|DF|Republic of Ireland|wiki=Damien Delaney
+28|Joe Ledley|MF|Wales|wiki=Joe Ledley
+29|Marouane Chamakh|FW|Morocco|wiki=Marouane Chamakh
+34|Martin Kelly|DF|England|wiki=Martin Kelly (footballer)
+38|Hiram Boateng|MF|England|wiki=Hiram Boateng
+42|Jason Puncheon|MF|England|wiki=Jason Puncheon
+43|Sullay Kaikai|MF|England|wiki=Sullay Kaikai

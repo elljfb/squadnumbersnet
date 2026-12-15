@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Montpellier_HSC_season
+# verified: false
+# captain: Téji Savanier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jonas Omlin|GK|Switzerland|wiki=Jonas Omlin
+2|Arnaud Souquet|DF|France|wiki=Arnaud Souquet
+3|Mamadou Sakho|DF|France|wiki=Mamadou Sakho
+5|Pedro Mendes|DF|Portugal|wiki=Pedro Mendes (footballer, born October 1990)
+6|Junior Sambia|MF|France|wiki=Junior Sambia
+7|Mihailo Ristić|DF|Serbia|wiki=Mihailo Ristić (footballer)
+8|Ambroise Oyongo|DF|Cameroon|wiki=Ambroise Oyongo
+9|Andy Delort|FW|Algeria|wiki=Andy Delort
+9|Valère Germain|FW|France|wiki=Valère Germain
+10|Gaëtan Laborde|FW|France|wiki=Gaëtan Laborde
+10|Stephy Mavididi|FW|England|wiki=Stephy Mavididi
+11|Téji Savanier|MF|France|wiki=Téji Savanier
+12|Jordan Ferri|MF|France|wiki=Jordan Ferri
+13|Joris Chotard|MF|France|wiki=Joris Chotard
+14|Maxime Estève|DF|France|wiki=Maxime Estève
+15|Gabriel Barès|MF|Switzerland|wiki=Gabriel Barès
+16|Dimitry Bertaud|GK|France|wiki=Dimitry Bertaud
+17|Thibault Tamas|DF|France|wiki=Thibault Tamas
+18|Léo Leroy|MF|France|wiki=Léo Leroy
+20|Yanis Guermouche|FW|France|wiki=Yanis Guermouche
+21|Elye Wahi|FW|France|wiki=Elye Wahi
+22|Mathías Suárez|DF|Uruguay|wiki=Mathías Suárez
+22|Rémy Cabella|MF|France|wiki=Rémy Cabella
+23|Nicholas Gioacchini|FW|United States|wiki=Nicholas Gioacchini|club=Caen
+25|Florent Mollet|MF|France|wiki=Florent Mollet
+26|Matheus Thuler|DF|Brazil|wiki=Matheus Thuler|club=Flamengo
+28|Béni Makouana|FW|Congo|wiki=Béni Makouana
+30|Matis Carvalho|GK|France|wiki=Matis Carvalho
+31|Nicolas Cozza|DF|France|wiki=Nicolas Cozza
+32|Petar Škuletić|FW|Serbia|wiki=Petar Škuletić
+34|Redouane Halhal|DF|France
+34|Sacha Delaye|MF|France|wiki=Sacha Delaye
+35|Enzo Tchato|DF|Cameroon|wiki=Enzo Tchato
+[loaned-out]
+-|Clément Vidal|DF|France|wiki=Clément Vidal|club=Ajaccio

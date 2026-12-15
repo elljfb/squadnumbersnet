@@ -1,0 +1,33 @@
+# source: https://it.wikipedia.org/wiki/Empoli_Football_Club_2005-2006
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Sebastián Cejas|GK|Argentina|wiki=Sebastián Cejas
+3|Stefano Lucchini|DF|Italia|wiki=Stefano Lucchini
+4|Sergio Bernardo Almirón|MF|Argentina|wiki=Sergio Almirón (footballer, born 1980)
+5|Davide Moro|MF|Italia|wiki=Davide Moro
+6|Andrea Coda|DF|Italia|wiki=Andrea Coda
+7|Nicola Pozzi|FW|Italia|wiki=Nicola Pozzi
+9|Vittorio Tosto|DF|Italia|wiki=Vittorio Tosto
+10|Francesco Tavano|FW|Italia|wiki=Francesco Tavano
+15|Richard Vanigli|DF|Italia|wiki=Richard Vanigli
+17|Éder|FW|Brazil|wiki=Éder (footballer, born 1986)
+18|Matteo Serafini|FW|Italia|wiki=Matteo Serafini
+20|Daniele Buzzegoli|MF|Italia|wiki=Daniele Buzzegoli
+21|Francesco Lodi|MF|Italia|wiki=Francesco Lodi
+23|Daniele Balli|GK|Italia|wiki=Daniele Balli
+24|Antonio Buscè|MF|Italia|wiki=Antonio Buscè
+27|Fabrizio Ficini|MF|Italia|wiki=Fabrizio Ficini
+33|Paolo Zanetti|MF|Italia|wiki=Paolo Zanetti
+36|Nicola Ascoli|DF|Italia|wiki=Nicola Ascoli
+37|Renato Dossena|GK|Italia
+46|Andrea Raggi|DF|Italia|wiki=Andrea Raggi
+50|Francesco Pratali|DF|Italia|wiki=Francesco Pratali
+80|Ighli Vannucchi|MF|Italia|wiki=Ighli Vannucchi
+99|Christian Riganò|FW|Italia|wiki=Christian Riganò
+-|Maxwell|DF|Brazil|wiki=Maxwell (footballer, born 1981)
+[left]
+1|Gianluca Berti|GK|Italia|wiki=Gianluca Berti
+8|Riccardo Bonetto|DF|Italia|wiki=Riccardo Bonetto
+9|Mirco Gasparetto|FW|Italia|wiki=Mirco Gasparetto

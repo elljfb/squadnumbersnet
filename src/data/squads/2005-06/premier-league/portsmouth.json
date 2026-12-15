@@ -1,0 +1,248 @@
+{
+  "season": "2005-06",
+  "competition": "premier-league",
+  "team": "portsmouth",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Portsmouth_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 2,
+      "player": "nsjzcx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "vt23b4",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "3dt6xm",
+      "status": "squad",
+      "otherClub": "Wolfsburg"
+    },
+    {
+      "number": 5,
+      "player": "vba884",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6wh42v",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "23zpqa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dy8zec",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 9,
+      "player": "g4rxyc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "zjqyyr",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "t2npqk",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "x4zjm6",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ccr6yg",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "443z6s",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wcy6ck",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "b377kr",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bdwfvx",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xwcntk",
+      "status": "squad",
+      "otherClub": "FC Terek Grozny"
+    },
+    {
+      "number": 21,
+      "player": "5jqfjh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bjv8kb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "vrns92",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "qwrva2",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 25,
+      "player": "7epkw2",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "7me4jq",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "3hrfe9",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "59ctk5",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "tkhxvr",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "tv4wy7",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "3xqf6y",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "3qs4at",
+      "status": "squad",
+      "otherClub": "Liverpool",
+      "otherTeam": "liverpool"
+    },
+    {
+      "number": 43,
+      "player": "q97gxn",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "kk3ryp",
+      "status": "left",
+      "otherClub": "Everton",
+      "otherTeam": "everton"
+    },
+    {
+      "number": 4,
+      "player": "bx26wv",
+      "status": "left",
+      "otherClub": "Real Sociedad",
+      "otherTeam": "real-sociedad"
+    },
+    {
+      "number": 11,
+      "player": "f3pcxh",
+      "status": "left",
+      "otherClub": "Newcastle United",
+      "otherTeam": "newcastle-united"
+    },
+    {
+      "number": 20,
+      "player": "ze7hjp",
+      "status": "left",
+      "otherClub": "Egaleo"
+    },
+    {
+      "number": 24,
+      "player": "h2karv",
+      "status": "left",
+      "otherClub": "Coventry City",
+      "otherTeam": "coventry-city"
+    },
+    {
+      "number": 27,
+      "player": "b23bgy",
+      "status": "left",
+      "otherClub": "Kayserispor"
+    },
+    {
+      "number": 31,
+      "player": "574qew",
+      "status": "left"
+    },
+    {
+      "number": 33,
+      "player": "vjgqc9",
+      "status": "left",
+      "otherClub": "Real Murcia"
+    },
+    {
+      "number": 34,
+      "player": "2ck22a",
+      "status": "left",
+      "otherClub": "GAIS"
+    },
+    {
+      "number": 35,
+      "player": "vytwns",
+      "status": "left",
+      "otherClub": "Boston United"
+    },
+    {
+      "number": 38,
+      "player": "7wdtd9",
+      "status": "left",
+      "otherClub": "Shakhtar Donetsk"
+    },
+    {
+      "number": null,
+      "player": "7y7xs7",
+      "status": "left",
+      "otherClub": "Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": null,
+      "player": "2g8w4w",
+      "status": "left",
+      "otherClub": "Yeovil Town"
+    }
+  ]
+}

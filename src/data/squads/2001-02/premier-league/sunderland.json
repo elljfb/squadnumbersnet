@@ -1,0 +1,167 @@
+{
+  "season": "2001-02",
+  "competition": "premier-league",
+  "team": "sunderland",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Sunderland_A.F.C._season",
+  "verified": false,
+  "captain": "gmbdvd",
+  "entries": [
+    {
+      "number": 1,
+      "player": "xjn9k9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "4vcj6s",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "gmbdvd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "7eh4d3",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "gsb7dw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "bbytec",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bjyprp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "esxfqv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rnbhcq",
+      "status": "squad",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": 8,
+      "player": "95b5c8",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wp8drn",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "k7h9vj",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8pqpz3",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "mzcehf",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dasv6y",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8a8wnk",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "88hrfk",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "a7w3yn",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "efs38j",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ah8q8x",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kzmfyh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "m5rsam",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8wjx95",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "mwwsfd",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "4qat6j",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "qdzsvb",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "pem7wv",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "q6vrsj",
+      "status": "left",
+      "otherClub": "West Bromwich Albion",
+      "otherTeam": "west-bromwich-albion"
+    },
+    {
+      "number": 23,
+      "player": "sgmwsh",
+      "status": "left",
+      "otherClub": "Barnsley",
+      "otherTeam": "barnsley"
+    },
+    {
+      "number": 37,
+      "player": "97vc76",
+      "status": "left",
+      "otherClub": "Darlington"
+    }
+  ]
+}

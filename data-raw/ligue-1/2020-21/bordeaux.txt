@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_FC_Girondins_de_Bordeaux_season
+# verified: false
+# captain: Laurent Koscielny
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Benoît Costil|GK|France|wiki=Benoît Costil
+4|Mexer|DF|Mozambique|wiki=Mexer
+5|Otávio|MF|Brazil|wiki=Otávio Henrique Santos
+6|Laurent Koscielny|DF|France|wiki=Laurent Koscielny
+7|Jimmy Briand|FW|France|wiki=Jimmy Briand
+8|Hatem Ben Arfa|FW|France|wiki=Hatem Ben Arfa
+10|Samuel Kalu|FW|Nigeria|wiki=Samuel Kalu
+12|Nicolas de Préville|FW|France|wiki=Nicolas de Préville
+14|Vukašin Jovanović|DF|Serbia|wiki=Vukašin Jovanović (footballer, born 1996)
+15|Jean Michaël Seri|MF|Ivory Coast|wiki=Jean Michaël Seri|club=Fulham
+16|Gaëtan Poussin|GK|France|wiki=Gaëtan Poussin
+17|Mehdi Zerkane|MF|Algeria|wiki=Mehdi Zerkane
+18|Hwang Ui-jo|FW|South Korea|wiki=Hwang Ui-jo
+19|Yacine Adli|MF|France|wiki=Yacine Adli
+20|Youssouf Sabaly|DF|Senegal|wiki=Youssouf Sabaly
+23|Loris Benito|DF|Switzerland|wiki=Loris Benito
+24|Paul Baysse|DF|France|wiki=Paul Baysse
+25|Enock Kwateng|DF|France|wiki=Enock Kwateng
+26|Toma Bašić|MF|Croatia|wiki=Toma Bašić
+28|Rémi Oudin|FW|France|wiki=Rémi Oudin
+29|Maxime Poundjé|DF|France|wiki=Maxime Poundjé
+30|Darren Lima Semedo|GK|France
+31|Amadou Traoré|FW|France|wiki=Amadou Traoré
+32|Dilane Bakwa|FW|France|wiki=Dilane Bakwa
+-|Loïc Bessilé|DF|Togo|wiki=Loïc Bessilé
+[loaned-out]
+-|Abdel Medioub|DF|Algeria|wiki=Abdel Medioub|club=Tondela
+-|Alexandre Lauray|DF|France|wiki=Alexandre Lauray|club=Villefranche
+-|Josh Maja|FW|Nigeria|wiki=Josh Maja|club=Fulham
+-|Over Mandanda|GK|France|club=Stade Laval
+-|Raoul Bellanova|DF|Italy|wiki=Raoul Bellanova|club=Pescara
+-|Rubén Pardo|MF|Spain|wiki=Rubén Pardo (footballer)|club=Leganés

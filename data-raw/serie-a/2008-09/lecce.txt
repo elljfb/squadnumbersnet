@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_US_Lecce_season
+# verified: false
+# captain: Andrea Zanchetta
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Antonio Rosati|GK|Italy|wiki=Antonio Rosati
+2|Guglielmo Stendardo|DF|Italy|wiki=Guglielmo Stendardo|club=Lazio
+3|Tiziano Polenghi|DF|Italy|wiki=Tiziano Polenghi
+4|Edinho|MF|Brazil|wiki=Edimo Ferreira Campos
+6|Ângelo|DF|Brazil|wiki=Ângelo Mariano de Almeida
+7|Andrea Zanchetta|MF|Italy|wiki=Andrea Zanchetta
+8|Gianni Munari|MF|Italy|wiki=Gianni Munari
+9|Daniele Cacia|FW|Italy|wiki=Daniele Cacia
+10|Fabio Caserta|MF|Italy|wiki=Fabio Caserta
+11|José Ignacio Castillo|FW|Argentina|wiki=José Ignacio Castillo
+14|Fabiano|DF|Brazil|wiki=Fabiano Medina da Silva
+15|Hemza Mihoubi|DF|France|wiki=Hemza Mihoubi
+16|Andrea Esposito|DF|Italy|wiki=Andrea Esposito
+18|Guillermo Giacomazzi|MF|Uruguay|wiki=Guillermo Giacomazzi
+19|Luca Ariatti|MF|Italy|wiki=Luca Ariatti
+20|Giuseppe Vives|MF|Italy|wiki=Giuseppe Vives
+21|Andrea Ardito|MF|Italy|wiki=Andrea Ardito
+22|Davide Petrachi|GK|Italy|wiki=Davide Petrachi
+23|Raffaele Schiavi|DF|Italy|wiki=Raffaele Schiavi
+24|Daniel Raschle|MF|Paraguay
+25|Axel Cédric Konan|FW|Ivory Coast|wiki=Axel Cédric Konan
+26|Mario Janvier|FW|France|wiki=Mario Janvier
+27|Cristian Agnelli|MF|Italy|wiki=Cristian Agnelli
+28|André Möllestam|DF|Sweden|wiki=André Möllestam
+30|Vitorino Antunes|DF|Portugal|wiki=Vitorino Antunes|club=Roma
+35|Papa Waigo|FW|Senegal|wiki=Papa Waigo N'Diayè|club=Fiorentina
+37|Jorge Ortega|FW|Paraguay
+40|Alberto Giuliatto|DF|Italy
+41|Gianmarco Ingrosso|DF|Italy
+77|Dušan Basta|MF|Serbia|wiki=Dušan Basta
+81|Dimitrios Papadopoulos|FW|Greece|wiki=Dimitrios Papadopoulos (footballer, born 1981)
+90|Simone Tiribocchi|FW|Italy|wiki=Simone Tiribocchi
+99|Francesco Benussi|GK|Italy|wiki=Francesco Benussi
+-|Gianluca Frontino|MF|Switzerland|wiki=Gianluca Frontino|club=Grasshopper

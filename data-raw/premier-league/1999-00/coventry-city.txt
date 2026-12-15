@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_Coventry_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Magnus Hedman|GK|Sweden|wiki=Magnus Hedman
+2|Marc Edworthy|DF|England|wiki=Marc Edworthy
+3|David Burrows|DF|England|wiki=David Burrows (footballer)
+4|Paul Williams|DF|England|wiki=Paul Williams (footballer born 1971)
+4|Paul Williams|DF|England|wiki=Paul Williams (footballer, born 1971)
+5|Richard Shaw|DF|England|wiki=Richard Shaw (footballer)
+6|Muhamed Konjić|DF|Bosnia and Herzegovina|wiki=Muhamed Konjić
+7|Darren Huckerby|FW|England|wiki=Darren Huckerby
+7|Robbie Keane|FW|Republic of Ireland|wiki=Robbie Keane
+8|Noel Whelan|FW|England|wiki=Noel Whelan (footballer)
+9|John Aloisi|FW|Australia|wiki=John Aloisi
+10|Gary McAllister|MF|Scotland|wiki=Gary McAllister
+11|Mustapha Hadji|MF|Morocco|wiki=Mustapha Hadji
+12|Paul Telfer|DF|Scotland|wiki=Paul Telfer (footballer)
+14|Carlton Palmer|MF|England|wiki=Carlton Palmer
+15|Laurent Delorge|MF|Belgium|wiki=Laurent Delorge
+16|Steve Froggatt|MF|England|wiki=Steve Froggatt
+17|Gary Breen|DF|Republic of Ireland|wiki=Gary Breen
+18|Youssef Chippo|MF|Morocco|wiki=Youssef Chippo
+19|Marcus Hall|DF|England|wiki=Marcus Hall
+20|Runar Normann|MF|Norway|wiki=Runar Normann
+21|Gavin Strachan|MF|Scotland|wiki=Gavin Strachan
+22|Barry Quinn|DF|Republic of Ireland|wiki=Barry Quinn
+23|Raffaele Nuzzo|GK|Italy|wiki=Raffaele Nuzzo
+23|Walter Zevallos|DF|Peru|wiki=Walter Zevallos
+24|John Eustace|MF|England|wiki=John Eustace
+26|Steve Ogrizovic|GK|England|wiki=Steve Ogrizovic
+28|Gary McSheffrey|FW|England|wiki=Gary McSheffrey
+29|Paul Hall|FW|Jamaica|wiki=Paul Hall (footballer)
+31|Cedric Roussel|FW|Belgium|wiki=Cedric Roussel
+31|Cédric Roussel|FW|Belgium|wiki=Cédric Roussel
+32|Tomas Gustafsson|DF|Sweden|wiki=Tomas Antonelius
+33|Chris Kirkland|GK|England|wiki=Chris Kirkland
+34|Ysrael Zúñiga|FW|Peru|wiki=Ysrael Zúñiga
+35|Colin Hendry|DF|Scotland|wiki=Colin Hendry
+38|Robert Betts|MF|England|wiki=Robert Betts
+[left]
+14|Trond Egil Soltvedt|MF|Norway|wiki=Trond Egil Soltvedt|club=Southampton

@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC
+# verified: false
+# captain: Marquinhos
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+2|Achraf Hakimi|DF|Morocco|wiki=Achraf Hakimi
+4|Lucas Beraldo|DF|Brazil|wiki=Lucas Beraldo
+5|Marquinhos|DF|Brazil|wiki=Marquinhos
+6|Illia Zabarnyi|DF|Ukraine|wiki=Illia Zabarnyi
+7|Khvicha Kvaratskhelia|FW|Georgia|wiki=Khvicha Kvaratskhelia
+8|Fabián Ruiz|MF|Spain|wiki=Fabián Ruiz
+9|Ferran Torres|FW|Spain|wiki=Ferran Torres
+10|Ousmane Dembélé|FW|France|wiki=Ousmane Dembélé
+11|Maghnes Akliouche|MF|France|wiki=Maghnes Akliouche
+12|Lucas Digne|DF|France|wiki=Lucas Digne
+14|Désiré Doué|FW|France|wiki=Désiré Doué
+16|Alessandro Longoni|GK|Italy|wiki=Alessandro Longoni
+17|Vitinha|MF|Portugal|wiki=Vitinha
+21|Lucas Hernandez|DF|France|wiki=Lucas Hernandez
+22|Mika Godts|FW|Belgium|wiki=Mika Godts
+24|Senny Mayulu|MF|France|wiki=Senny Mayulu
+25|Nuno Mendes|DF|Portugal|wiki=Nuno Mendes (footballer, born 2002)
+27|Dro Fernández|MF|Spain|wiki=Dro Fernández
+30|Lucas Chevalier|GK|France|wiki=Lucas Chevalier
+33|Warren Zaïre-Emery|MF|France|wiki=Warren Zaïre-Emery
+39|Matvey Safonov|GK|Russia|wiki=Matvey Safonov
+47|Quentin Ndjantou|FW|France|wiki=Quentin Ndjantou
+51|Willian Pacho|DF|Ecuador|wiki=Willian Pacho
+87|João Neves|MF|Portugal|wiki=João Neves
+[loaned-out]
+-|Gabriel Moscardo|MF|Brazil|wiki=Gabriel Moscardo|club=Espanyol
+-|Khalil Ayari|FW|Tunisia|wiki=Khalil Ayari|club=Dunkerque
+-|Naoufel El Hannach|DF|Morocco|wiki=Naoufel El Hannach|club=Montpellier
+-|Renato Marin|GK|Italy|wiki=Renato Marin|club=CD Nacional
+-|Yoram Zague|DF|France|wiki=Yoram Zague|club=Pafos

@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_AC_Milan_season
+# verified: false
+# captain: Paolo Maldini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Dida|GK|Brazil|wiki=Dida (footballer, born 1973)
+2|Cafu|DF|Brazil|wiki=Cafu
+3|Paolo Maldini|DF|Italy|wiki=Paolo Maldini
+4|Kakha Kaladze|DF|Georgia|wiki=Kakha Kaladze
+5|Alessandro Costacurta|DF|Italy|wiki=Alessandro Costacurta
+7|Andriy Shevchenko|FW|Ukraine|wiki=Andriy Shevchenko
+8|Gennaro Gattuso|MF|Italy|wiki=Gennaro Gattuso
+9|Filippo Inzaghi|FW|Italy|wiki=Filippo Inzaghi
+10|Rui Costa|MF|Portugal|wiki=Rui Costa
+11|Alberto Gilardino|FW|Italy|wiki=Alberto Gilardino
+12|Valerio Fiori|GK|Italy|wiki=Valerio Fiori
+13|Alessandro Nesta|DF|Italy|wiki=Alessandro Nesta
+14|Johann Vogel|MF|Switzerland|wiki=Johann Vogel (footballer)
+16|Zeljko Kalac|GK|Australia|wiki=Zeljko Kalac
+17|Dario Šimić|DF|Croatia|wiki=Dario Šimić
+18|Marek Jankulovski|MF|Czech Republic|wiki=Marek Jankulovski
+20|Clarence Seedorf|MF|Netherlands|wiki=Clarence Seedorf
+21|Andrea Pirlo|MF|Italy|wiki=Andrea Pirlo
+22|Kaká|MF|Brazil|wiki=Kaká
+23|Massimo Ambrosini|MF|Italy|wiki=Massimo Ambrosini
+27|Serginho|MF|Brazil|wiki=Serginho (footballer, born 1971)
+31|Jaap Stam|DF|Netherlands|wiki=Jaap Stam
+32|Vieri|FW|Italy|wiki=Christian Vieri
+37|Márcio Amoroso|FW|Brazil|wiki=Márcio Amoroso
+41|Ardemagni|FW|Italy|wiki=Matteo Ardemagni
+46|Marzoratti|DF|Italy|wiki=Lino Marzoratti
+-|Favaretto|GK|Italy
+[left]
+33|Dimitrios Eleftheropoulos|GK|Greece|wiki=Dimitrios Eleftheropoulos|club=Roma
+-|Andrea Amato|MF|Italy|club=Biellese
+-|Roberto Massaro|FW|Italy|wiki=Roberto Massaro|club=Olbia

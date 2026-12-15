@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Brad Jones|GK|Australia|wiki=Brad Jones (footballer)
+2|Glen Johnson|DF|England|wiki=Glen Johnson (English footballer)
+3|José Enrique|DF|Spain|wiki=José Enrique (footballer, born 1986)
+5|Daniel Agger|DF|Denmark|wiki=Daniel Agger
+7|Luis Suárez|FW|Uruguay|wiki=Luis Suárez (Uruguayan footballer)
+8|Steven Gerrard|MF|England|wiki=Steven Gerrard
+10|Philippe Coutinho|MF|Brazil|wiki=Philippe Coutinho
+11|Oussama Assaidi|FW|Morocco|wiki=Oussama Assaidi
+14|Jordan Henderson|MF|England|wiki=Jordan Henderson
+15|Daniel Sturridge|FW|England|wiki=Daniel Sturridge
+16|Sebastián Coates|DF|Uruguay|wiki=Sebastián Coates
+19|Stewart Downing|FW|England|wiki=Stewart Downing
+21|Lucas|MF|Brazil|wiki=Lucas Leiva
+23|Jamie Carragher|DF|England|wiki=Jamie Carragher
+24|Joe Allen|MF|Wales|wiki=Joe Allen
+25|Pepe Reina|GK|Spain|wiki=Pepe Reina
+29|Fabio Borini|FW|Italy|wiki=Fabio Borini
+30|Suso|MF|Spain|wiki=Suso (footballer)
+31|Raheem Sterling|FW|England|wiki=Raheem Sterling
+33|Jonjo Shelvey|MF|England|wiki=Jonjo Shelvey
+34|Martin Kelly|DF|England|wiki=Martin Kelly (footballer)
+35|Conor Coady|MF|England|wiki=Conor Coady
+36|Samed Yeşil|FW|Germany|wiki=Samed Yeşil
+37|Martin Škrtel|DF|Slovakia|wiki=Martin Škrtel
+38|Jon Flanagan|DF|England|wiki=Jon Flanagan
+42|Péter Gulácsi|GK|Hungary|wiki=Péter Gulácsi
+44|Jordon Ibe|FW|England|wiki=Jordon Ibe
+47|Andre Wisdom|DF|England|wiki=Andre Wisdom
+48|Jerome Sinclair|FW|England|wiki=Jerome Sinclair
+50|Adam Morgan|FW|England|wiki=Adam Morgan (English footballer)

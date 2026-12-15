@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Southampton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Alex McCarthy|GK|England|wiki=Alex McCarthy
+2|Cédric Soares|DF|Portugal|wiki=Cédric Soares
+3|Maya Yoshida|DF|Japan|wiki=Maya Yoshida
+4|Jannik Vestergaard|DF|Denmark|wiki=Jannik Vestergaard
+5|Jack Stephens|DF|England|wiki=Jack Stephens (footballer)
+6|Wesley Hoedt|DF|Netherlands|wiki=Wesley Hoedt
+7|Shane Long|FW|Republic of Ireland|wiki=Shane Long
+8|Steven Davis|MF|Northern Ireland|wiki=Steven Davis
+9|Danny Ings|FW|England|wiki=Danny Ings
+10|Charlie Austin|FW|England|wiki=Charlie Austin
+11|Mohamed Elyounoussi|MF|Norway|wiki=Mohamed Elyounoussi
+14|Oriol Romeu|MF|Spain|wiki=Oriol Romeu
+15|Sam Gallagher|FW|England|wiki=Sam Gallagher (footballer, born 1995)
+16|James Ward-Prowse|MF|England|wiki=James Ward-Prowse
+17|Stuart Armstrong|MF|Scotland|wiki=Stuart Armstrong
+18|Mario Lemina|MF|Gabon|wiki=Mario Lemina
+20|Manolo Gabbiadini|FW|Italy|wiki=Manolo Gabbiadini
+21|Ryan Bertrand|DF|England|wiki=Ryan Bertrand
+22|Nathan Redmond|MF|England|wiki=Nathan Redmond
+23|Pierre-Emile Højbjerg|MF|Denmark|wiki=Pierre-Emile Højbjerg
+28|Angus Gunn|GK|England|wiki=Angus Gunn
+32|Alfie Jones|DF|England|wiki=Alfie Jones
+33|Matt Targett|DF|England|wiki=Matt Targett (footballer)
+35|Jan Bednarek|DF|Poland|wiki=Jan Bednarek (footballer)
+39|Josh Sims|MF|England|wiki=Josh Sims (footballer)
+41|Harry Lewis|GK|England|wiki=Harry Lewis (footballer, born 1997)
+43|Yan Valery|DF|France|wiki=Yan Valery
+44|Fraser Forster|GK|England|wiki=Fraser Forster
+51|Tyreke Johnson|MF|England|wiki=Tyreke Johnson
+55|Callum Slattery|MF|England|wiki=Callum Slattery
+61|Michael Obafemi|FW|Republic of Ireland|wiki=Michael Obafemi
+65|Marcus Barnes|FW|England|wiki=Marcus Barnes
+66|Kayne Ramsay|DF|England|wiki=Kayne Ramsay

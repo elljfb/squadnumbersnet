@@ -1,0 +1,198 @@
+{
+  "season": "2022-23",
+  "competition": "bundesliga",
+  "team": "werder-bremen",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_SV_Werder_Bremen_season",
+  "verified": false,
+  "captain": "ts93tv",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jbby38",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "rkdntf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "b29s67",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "eczp5m",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "fytjzp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "svggbn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5k3ndr",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6mdkjj",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "rgwbmc",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "v9g5cm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "me8zpm",
+      "status": "squad",
+      "otherClub": "VfL Wolfsburg",
+      "otherTeam": "wolfsburg"
+    },
+    {
+      "number": 19,
+      "player": "46q9hf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "jyxpy5",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vy9jpq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "xtyqry",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "6qeer7",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "52qdrq",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7vqj8r",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "c6hcc9",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ts93tv",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "nps5w8",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "fkr354",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "yhmyb3",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "37rhqm",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "6knvbz",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "zbtvmw",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "j9msyy",
+      "status": "left",
+      "otherClub": "Heracles Almelo"
+    },
+    {
+      "number": null,
+      "player": "bpc6g3",
+      "status": "left",
+      "otherClub": "1. FC Saarbrücken"
+    },
+    {
+      "number": null,
+      "player": "ebffrm",
+      "status": "left",
+      "otherClub": "Borussia Dortmund II"
+    },
+    {
+      "number": null,
+      "player": "23zf6m",
+      "status": "left",
+      "otherClub": "SV Elversberg",
+      "otherTeam": "elversberg"
+    },
+    {
+      "number": null,
+      "player": "785eyy",
+      "status": "left",
+      "otherClub": "1. FC Kaiserslautern",
+      "otherTeam": "kaiserslautern"
+    },
+    {
+      "number": null,
+      "player": "ccptrw",
+      "status": "left",
+      "otherClub": "Millwall"
+    },
+    {
+      "number": null,
+      "player": "ejzmyt",
+      "status": "left",
+      "otherClub": "Jahn Regensburg"
+    },
+    {
+      "number": null,
+      "player": "dxykep",
+      "status": "left",
+      "otherClub": "Dynamo Dresden"
+    },
+    {
+      "number": null,
+      "player": "wq947p",
+      "status": "left",
+      "otherClub": "SC Freiburg II"
+    }
+  ]
+}

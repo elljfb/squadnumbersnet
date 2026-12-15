@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_FC_Nantes_season
+# verified: false
+# captain: Pedro Chirivella
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alban Lafont|GK|France|wiki=Alban Lafont
+2|Jean-Kévin Duverne|DF|Haiti|wiki=Jean-Kévin Duverne
+3|Nicolas Cozza|DF|France|wiki=Nicolas Cozza|club=VfL Wolfsburg
+4|Nicolas Pallois|DF|France|wiki=Nicolas Pallois
+5|Pedro Chirivella|MF|Spain|wiki=Pedro Chirivella
+6|Douglas Augusto|MF|Brazil|wiki=Douglas Augusto
+7|Ignatius Ganago|FW|Cameroon|wiki=Ignatius Ganago
+8|Samuel Moutoussamy|MF|DR Congo|wiki=Samuel Moutoussamy
+11|Marcus Coco|MF|Guadeloupe|wiki=Marcus Coco
+12|Kader Bamba|FW|France|wiki=Kader Bamba
+15|Tino Kadewere|FW|Zimbabwe|wiki=Tino Kadewere|club=Lyon
+16|Rémy Descamps|GK|France|wiki=Rémy Descamps
+17|Moussa Sissoko|MF|France|wiki=Moussa Sissoko
+19|Mohamed Achi|MF|France|wiki=Mohamed Achi
+21|Jean-Charles Castelletto|DF|Cameroon|wiki=Jean-Charles Castelletto
+22|Yannis M'Bemba|DF|France|wiki=Yannis M'Bemba
+23|Stredair Appuah|MF|France|wiki=Stredair Appuah
+24|Eray Cömert|DF|Switzerland|wiki=Eray Cömert|club=Valencia
+25|Florent Mollet|MF|France|wiki=Florent Mollet
+27|Moses Simon|MF|Nigeria|wiki=Moses Simon
+30|Denis Petrić|GK|Slovenia|wiki=Denis Petrić
+31|Mostafa Mohamed|FW|Egypt|wiki=Mostafa Mohamed (footballer)
+39|Matthis Abline|FW|France|wiki=Matthis Abline|club=Rennes
+44|Nathan Zézé|DF|France|wiki=Nathan Zézé
+71|Hugo Boutsingkham|DF|France|wiki=Hugo Boutsingkham
+77|Bénie Traoré|FW|Ivory Coast|wiki=Bénie Traoré|club=Sheffield United
+98|Kelvin Amian|DF|France|wiki=Kelvin Amian

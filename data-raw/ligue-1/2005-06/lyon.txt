@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Olympique_Lyonnais_season
+# verified: false
+# captain: Caçapa
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Grégory Coupet|GK|France|wiki=Grégory Coupet
+2|Abdullah Bidav|DF|France|wiki=Abdullah Bidav
+3|Cris|DF|Brazil|wiki=Cris (footballer, born 1977)
+4|Patrick Müller|DF|Switzerland|wiki=Patrick Müller (footballer)
+5|Caçapa|DF|Brazil|wiki=Cláudio Caçapa
+6|Jeremy Clement|DF|France|wiki=Jeremy Clement
+6|Jérémy Clément|MF|France|wiki=Jérémy Clément
+7|Mahamadou Diarra|MF|Mali|wiki=Mahamadou Diarra
+8|Juninho Pernambucano|MF|Brazil|wiki=Juninho Pernambucano
+9|John Carew|FW|Norway|wiki=John Carew
+10|Florent Malouda|MF|France|wiki=Florent Malouda
+11|Fred|FW|Brazil|wiki=Fred (footballer, born 1983)
+12|Anthony Réveillère|DF|France|wiki=Anthony Réveillère
+13|Pierre-Alain Frau|FW|France|wiki=Pierre-Alain Frau
+14|Sidney Govou|MF|France|wiki=Sidney Govou
+15|Lamine Diatta|DF|Senegal|wiki=Lamine Diatta
+18|Hatem Ben Arfa|MF|France|wiki=Hatem Ben Arfa
+19|Karim Benzema|FW|France|wiki=Karim Benzema
+20|Eric Abidal|DF|France|wiki=Eric Abidal
+21|Tiago|MF|Portugal|wiki=Tiago Mendes
+22|Grégory Bettiol|FW|France|wiki=Grégory Bettiol
+22|Sylvain Wiltord|FW|France|wiki=Sylvain Wiltord
+23|Jérémy Berthod|DF|France|wiki=Jérémy Berthod
+24|Sylvain Monsoreau|DF|France|wiki=Sylvain Monsoreau
+25|Joan Hartock|GK|France|wiki=Joan Hartock
+26|Benoît Pedretti|MF|France|wiki=Benoît Pedretti
+30|Rémy Vercoutre|GK|France|wiki=Rémy Vercoutre
+31|François Clerc|DF|France|wiki=François Clerc
+32|Romain Beynié|MF|France|wiki=Romain Beynié
+35|Rémy Riou|GK|France|wiki=Rémy Riou
+37|Sandy Paillot|DF|France|wiki=Sandy Paillot
+38|Mourad Benhamida|DF|France|wiki=Mourad Benhamida
+39|Aurelien Brugniaud|MF|France|wiki=Aurelien Brugniaud
+40|Anthony Mounier|MF|France|wiki=Anthony Mounier
+-|Nilmar|FW|Brazil|wiki=Nilmar
+[left]
+27|Johann Truchet|DF|France|wiki=Johann Truchet|club=Reims
+34|Julien Viale|FW|France|wiki=Julien Viale|club=Istres
+36|Alexis Genet|DF|France|wiki=Alexis Genet|club=Saarbrücken

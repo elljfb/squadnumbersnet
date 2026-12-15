@@ -1,0 +1,27 @@
+{
+  "name": "squadnumbers",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "deploy": "astro build && wrangler deploy",
+    "import": "node scripts/import-raw.mjs",
+    "collect:pl": "node scripts/collect-premier-league.mjs",
+    "badges:footylogos": "node scripts/fetch-badges-footylogos.mjs",
+    "collect:current": "node scripts/collect-current-season.mjs",
+    "collect:history": "node scripts/collect-history.mjs",
+    "wiki:resolve": "node scripts/resolve-wiki-titles.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3"
+  }
+}

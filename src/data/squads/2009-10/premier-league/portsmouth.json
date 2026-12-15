@@ -1,0 +1,255 @@
+{
+  "season": "2009-10",
+  "competition": "premier-league",
+  "team": "portsmouth",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Portsmouth_F.C._season",
+  "verified": false,
+  "captain": "nfhvsz",
+  "entries": [
+    {
+      "number": 1,
+      "player": "nfhvsz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "amfptx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "gwqk6j",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "8vc4mf",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 6,
+      "player": "3n7pax",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ff7q8r",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bdg6bd",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "vgyfeq",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 11,
+      "player": "mm4v3c",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "cajsgm",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "hrhdpz",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "5xakkz",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "3tbcr8",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 19,
+      "player": "msj4bb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mzxq45",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ccr6yg",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bjv8kb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "y9qmva",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "44d3ky",
+      "status": "squad",
+      "otherClub": "Lens",
+      "otherTeam": "lens"
+    },
+    {
+      "number": 26,
+      "player": "hjfkwj",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "dpqzhx",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "n683dw",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "2j7s6c",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 33,
+      "player": "hwawgk",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "2g8w4w",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "c4cv2q",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "3r5s8g",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "b29h68",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "scf3ba",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "tpx6s4",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "dty67w",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "58fek6",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "hzhzpx",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "4mbfy8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nsjzcx",
+      "status": "left"
+    },
+    {
+      "number": 3,
+      "player": "gypbg3",
+      "status": "left",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 10,
+      "player": "bwkyzh",
+      "status": "left",
+      "otherClub": "Burnley",
+      "otherTeam": "burnley"
+    },
+    {
+      "number": 14,
+      "player": "wph9rq",
+      "status": "left",
+      "otherClub": "Newcastle United",
+      "otherTeam": "newcastle-united"
+    },
+    {
+      "number": 14,
+      "player": "mrys74",
+      "status": "left",
+      "otherClub": "Spartak Moscow"
+    },
+    {
+      "number": 15,
+      "player": "4sqm58",
+      "status": "left",
+      "otherClub": "Everton",
+      "otherTeam": "everton"
+    },
+    {
+      "number": 19,
+      "player": "tf8642",
+      "status": "left",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 25,
+      "player": "xy62vf",
+      "status": "left",
+      "otherClub": "Queen's Park Rangers"
+    },
+    {
+      "number": 31,
+      "player": "9kvf5w",
+      "status": "left",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 42,
+      "player": "zdmggs",
+      "status": "left",
+      "otherClub": "Bastia",
+      "otherTeam": "bastia"
+    }
+  ]
+}

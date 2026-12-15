@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_VfL_Wolfsburg_season
+# verified: false
+# captain: Koen Casteels
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Koen Casteels|GK|Belgium|wiki=Koen Casteels
+2|William|DF|Brazil|wiki=William de Asevedo Furtado
+3|Sebastiaan Bornauw|DF|Belgium|wiki=Sebastiaan Bornauw
+4|Maxence Lacroix|DF|France|wiki=Maxence Lacroix
+5|Micky van de Ven|DF|Netherlands|wiki=Micky van de Ven
+6|Paulo Otávio|DF|Brazil|wiki=Paulo Otávio
+7|Josip Brekalo|MF|Croatia|wiki=Josip Brekalo
+7|Luca Waldschmidt|FW|Germany|wiki=Luca Waldschmidt
+8|Aster Vranckx|MF|Belgium|wiki=Aster Vranckx
+9|Max Kruse|FW|Germany|wiki=Max Kruse
+9|Wout Weghorst|FW|Netherlands|wiki=Wout Weghorst
+10|Lukas Nmecha|FW|Germany|wiki=Lukas Nmecha
+11|Renato Steffen|MF|Switzerland|wiki=Renato Steffen
+12|Pavao Pervan|GK|Austria|wiki=Pavao Pervan
+14|Admir Mehmedi|MF|Switzerland|wiki=Admir Mehmedi
+15|Jérôme Roussillon|DF|France|wiki=Jérôme Roussillon
+17|Maximilian Philipp|FW|Germany|wiki=Maximilian Philipp
+18|Anselmo García McNulty|DF|Republic of Ireland
+19|Kevin Mbabu|DF|Switzerland|wiki=Kevin Mbabu
+20|Ridle Baku|MF|Germany|wiki=Ridle Baku
+21|Bartosz Białek|FW|Poland|wiki=Bartosz Białek
+22|Felix Nmecha|MF|England|wiki=Felix Nmecha
+23|Jonas Wind|FW|Denmark|wiki=Jonas Wind
+23|Josuha Guilavogui|MF|France|wiki=Josuha Guilavogui
+24|Xaver Schlager|MF|Austria|wiki=Xaver Schlager
+25|John Brooks|DF|United States|wiki=John Brooks (soccer, born 1993)
+27|Maximilian Arnold|MF|Germany|wiki=Maximilian Arnold
+28|Dodi Lukebakio|FW|Belgium|wiki=Dodi Lukebakio|club=Hertha BSC
+29|Omar Marmoush|FW|Egypt|wiki=Omar Marmoush
+30|Niklas Klinger|GK|Germany
+31|Yannick Gerhardt|MF|Germany|wiki=Yannick Gerhardt
+33|Daniel Ginczek|FW|Germany|wiki=Daniel Ginczek
+35|Philipp Schulze|GK|Germany
+40|Kevin Paredes|DF|United States|wiki=Kevin Paredes
+[left]
+26|Ulysses Llanez|FW|United States|wiki=Ulysses Llanez|club=SKN St. Pölten
+34|Marin Pongračić|DF|Croatia|wiki=Marin Pongračić|club=Borussia Dortmund
+35|Lino Kasten|GK|Germany|wiki=Lino Kasten|club=SKN St. Pölten
+37|Elvis Rexhbeçaj|MF|Germany|wiki=Elvis Rexhbeçaj|club=VfL Bochum
+39|Tim Siersleben|DF|Germany|wiki=Tim Siersleben|club=1. FC Heidenheim
+-|Bryang Kayo|MF|United States|wiki=Bryang Kayo|club=Nürnberg II
+-|Hong Yun-sang|FW|South Korea|wiki=Hong Yun-sang|club=SKN St. Pölten

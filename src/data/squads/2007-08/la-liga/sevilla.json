@@ -1,0 +1,167 @@
+{
+  "season": "2007-08",
+  "competition": "la-liga",
+  "team": "sevilla",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Sevilla_FC_season",
+  "verified": false,
+  "captain": "r2zvtx",
+  "entries": [
+    {
+      "number": 1,
+      "player": "67cmz9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "r2zvtx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "nnv9dd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9c5jnr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qfpq4k",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "3engfk",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ccwdkr",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "q2e8n4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "a4a754",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "j6xry3",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hfe3c9",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "98f4fa",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "yx8mp9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "zrc3e8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "eg866q",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bw4xkj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5hrw27",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "89g8dn",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "4ex8jq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "zbzbcm",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rveesn",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 25,
+      "player": "wrkvnm",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "dqg622",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "jzc7v6",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "fehahn",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "93djvb",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "35fy7n",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "jnxfb9",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "7pksgq",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "ex5yxj",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "mje8nx",
+      "status": "squad"
+    }
+  ]
+}

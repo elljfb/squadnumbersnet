@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Chelsea_F.C._season
+# verified: false
+# captain: John Terry
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Petr Čech|GK|Czech Republic|wiki=Petr Čech
+2|Branislav Ivanović|DF|Serbia|wiki=Branislav Ivanović
+3|Ashley Cole|DF|England|wiki=Ashley Cole
+5|Michael Essien|MF|Ghana|wiki=Michael Essien
+6|Ricardo Carvalho|DF|Portugal|wiki=Ricardo Carvalho
+7|Andriy Shevchenko|FW|Ukraine|wiki=Andriy Shevchenko
+8|Frank Lampard|MF|England|wiki=Frank Lampard
+10|Joe Cole|MF|England|wiki=Joe Cole
+11|Didier Drogba|FW|Ivory Coast|wiki=Didier Drogba
+12|Mikel John Obi|MF|Nigeria|wiki=Mikel John Obi
+13|Michael Ballack|MF|Germany|wiki=Michael Ballack
+15|Florent Malouda|MF|France|wiki=Florent Malouda
+17|José Bosingwa|DF|Portugal|wiki=José Bosingwa
+18|Yuri Zhirkov|MF|Russia|wiki=Yuri Zhirkov
+19|Paulo Ferreira|DF|Portugal|wiki=Paulo Ferreira
+20|Deco|MF|Portugal|wiki=Deco
+21|Salomon Kalou|FW|Ivory Coast|wiki=Salomon Kalou
+22|Ross Turnbull|GK|England|wiki=Ross Turnbull
+23|Daniel Sturridge|FW|England|wiki=Daniel Sturridge
+24|Nemanja Matić|MF|Serbia|wiki=Nemanja Matić
+26|John Terry|DF|England|wiki=John Terry
+33|Alex|DF|Brazil|wiki=Alex (footballer, born June 1982)
+35|Juliano Belletti|DF|Brazil|wiki=Juliano Belletti
+39|Nicolas Anelka|FW|France|wiki=Nicolas Anelka
+40|Henrique Hilário|GK|Portugal|wiki=Henrique Hilário
+41|Sam Hutchinson|DF|England|wiki=Sam Hutchinson
+43|Jeffrey Bruma|DF|Netherlands|wiki=Jeffrey Bruma
+44|Gaël Kakuta|FW|France|wiki=Gaël Kakuta
+45|Fabio Borini|FW|Italy|wiki=Fabio Borini
+46|Jacopo Sala|MF|Italy|wiki=Jacopo Sala
+47|Nikki Ahamed|DF|Sri Lanka|wiki=Nikki Ahamed
+48|Danny Philliskirk|MF|England|wiki=Danny Philliskirk
+50|Jan Šebek|GK|Czech Republic|wiki=Jan Šebek
+52|Patrick van Aanholt|DF|Netherlands|wiki=Patrick van Aanholt

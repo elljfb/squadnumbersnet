@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Stade_Malherbe_Caen_season
+# verified: false
+# captain: Julien Féret
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rémy Vercoutre|GK|France|wiki=Rémy Vercoutre
+3|Florian Le Joncour|DF|France
+4|Ismaël Diomandé|MF|Ivory Coast|wiki=Ismaël Diomandé (footballer, born 1992)
+5|Baïssama Sankoh|MF|Guinea|wiki=Baïssama Sankoh
+6|Jonathan Delaplace|MF|France|wiki=Jonathan Delaplace
+7|Timo Stavitski|FW|Finland|wiki=Timo Stavitski
+8|Stef Peeters|MF|Belgium|wiki=Stef Peeters
+9|Jan Repas|MF|Slovenia|wiki=Jan Repas
+10|Youssef Aït Bennasser|MF|Morocco|wiki=Youssef Aït Bennasser|club=Monaco
+11|Vincent Bessat|MF|France|wiki=Vincent Bessat
+12|Ronny Rodelin|FW|France|wiki=Ronny Rodelin
+13|Christian Kouakou|FW|Ivory Coast|wiki=Christian Kouakou
+14|Jeff Louis|MF|Haiti|wiki=Jeff Louis
+15|Emmanuel Imorou|DF|Benin|wiki=Emmanuel Imorou
+17|Jordan Nkololo|MF|DR Congo|wiki=Jordan Nkololo
+18|Durel Avounou|MF|Congo|wiki=Durel Avounou
+19|Jordan Leborgne|MF|France|wiki=Jordan Leborgne
+20|Hervé Bazile|FW|France|wiki=Hervé Bazile
+21|Frédéric Guilbert|DF|France|wiki=Frédéric Guilbert
+22|Adama Mbengue|DF|Senegal|wiki=Adama Mbengue
+23|Mouhamadou Dabo|DF|France|wiki=Mouhamadou Dabo
+24|Alexander Djiku|DF|France|wiki=Alexander Djiku
+25|Julien Féret|MF|France|wiki=Julien Féret
+26|Ivan Santini|FW|Croatia|wiki=Ivan Santini
+27|Enzo Crivelli|FW|France|wiki=Enzo Crivelli|club=Angers
+28|Damien Da Silva|DF|France|wiki=Damien Da Silva
+29|Romain Genevois|DF|Haiti|wiki=Romain Genevois
+30|Brice Samba|GK|Congo|wiki=Brice Samba
+32|Jessy Deminguet|MF|France|wiki=Jessy Deminguet
+33|Yoël Armougom|DF|France|wiki=Yoël Armougom
+40|Matthieu Dreyer|GK|France|wiki=Matthieu Dreyer
+[loaned-out]
+-|Chaker Alhadhur|DF|Comoros|wiki=Chaker Alhadhur|club=Châteauroux
+-|Pape Sané|FW|Senegal|wiki=Pape Sané|club=Auxerre
+-|Paul Reulet|GK|France|wiki=Paul Reulet|club=Boulogne
+-|Valentin Voisin|MF|France|club=Avranches
+-|Yann Karamoh|FW|France|wiki=Yann Karamoh|club=Inter Milan

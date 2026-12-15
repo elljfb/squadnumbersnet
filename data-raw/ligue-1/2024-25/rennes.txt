@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Stade_Rennais_FC_season
+# verified: false
+# captain: Adrien Truffert
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Brice Samba|GK|France|wiki=Brice Samba
+3|Adrien Truffert|DF|France|wiki=Adrien Truffert
+4|Christopher Wooh|DF|Cameroon|wiki=Christopher Wooh
+5|Lilian Brassier|DF|France|wiki=Lilian Brassier|club=Brest
+6|Azor Matusiwa|MF|Netherlands|wiki=Azor Matusiwa
+7|Kyōgo Furuhashi|FW|Japan|wiki=Kyōgo Furuhashi
+8|Seko Fofana|MF|Ivory Coast|wiki=Seko Fofana
+9|Arnaud Kalimuendo|FW|France|wiki=Arnaud Kalimuendo
+10|Ludovic Blas|FW|France|wiki=Ludovic Blas
+11|Musa Al-Taamari|FW|Jordan|wiki=Musa Al-Taamari
+15|Mikayil Faye|DF|Senegal|wiki=Mikayil Faye
+17|Jordan James|MF|Wales|wiki=Jordan James (footballer, born 2004)
+18|Aboubakar Nagida|DF|Cameroon|wiki=Aboubakar Nagida
+19|Kazeem Olaigbe|FW|Belgium|wiki=Kazeem Olaigbe
+20|Andrés Gómez|FW|Colombia|wiki=Andrés Gómez (footballer)
+22|Lorenz Assignon|DF|France|wiki=Lorenz Assignon
+23|Gauthier Gallon|GK|France|wiki=Gauthier Gallon
+24|Anthony Rouault|DF|France|wiki=Anthony Rouault
+28|Ayanda Sishuba|MF|Belgium|wiki=Ayanda Sishuba
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda
+32|Naouirou Ahamada|MF|France|wiki=Naouirou Ahamada|club=Crystal Palace
+33|Hans Hateboer|DF|Netherlands|wiki=Hans Hateboer
+36|Alidu Seidu|DF|Ghana|wiki=Alidu Seidu
+38|Djaoui Cissé|MF|France|wiki=Djaoui Cissé
+40|Geoffrey Lembet|GK|Central African Republic|wiki=Geoffrey Lembet
+42|Jérémy Jacquet|DF|France|wiki=Jérémy Jacquet
+48|Abdelhamid Aït Boudlal|DF|Morocco|wiki=Abdelhamid Aït Boudlal
+80|Doğan Alemdar|GK|Turkey|wiki=Doğan Alemdar
+90|Ismaël Koné|MF|Canada|wiki=Ismaël Koné|club=Marseille
+[loaned-out]
+-|Alan Do Marcolino|FW|Gabon|wiki=Alan Do Marcolino|club=Orléans
+-|Albert Grønbæk|MF|Denmark|wiki=Albert Grønbæk|club=Southampton
+-|Baptiste Santamaria|MF|France|wiki=Baptiste Santamaria|club=Nice
+-|Bertuğ Yıldırım|FW|Turkey|wiki=Bertuğ Yıldırım|club=Getafe
+-|Fabian Rieder|MF|Switzerland|wiki=Fabian Rieder|club=VfB Stuttgart
+-|Glen Kamara|MF|Finland|wiki=Glen Kamara|club=Al Shabab
+-|Henrik Meister|FW|Denmark|wiki=Henrik Meister|club=Pisa
+-|Ibrahim Salah|FW|Morocco|wiki=Ibrahim Salah (footballer, born 2001)|club=Brest
+-|Leo Østigård|DF|Norway|wiki=Leo Skiri Østigård|club=TSG Hoffenheim
+-|Mohamed Jaouab|DF|Morocco|wiki=Mohamed Jaouab|club=Amiens
+-|Warmed Omari|DF|Comoros|wiki=Warmed Omari|club=Lyon

@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/Paris_FC
+# verified: false
+# captain: Pierre Lees-Melou
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Kevin Trapp|GK|Germany|wiki=Kevin Trapp
+3|Emmanuel Mbemba|DF|France
+4|Vincent Marchetti|MF|France|wiki=Vincent Marchetti
+5|Moustapha Mbow|DF|Senegal|wiki=Moustapha Mbow
+6|Otávio|DF|Brazil|wiki=Otávio (footballer, born 2002)
+7|Pablo Pagis|MF|France|wiki=Pablo Pagis
+8|Patrick Zabi|MF|Ivory Coast|wiki=Patrick Zabi
+9|Lassine Sinayoko|FW|Mali|wiki=Lassine Sinayoko
+10|Ilan Kebbal|MF|Algeria|wiki=Ilan Kebbal
+11|Jean-Philippe Krasso|FW|Ivory Coast|wiki=Jean-Philippe Krasso
+14|Hamari Traoré|DF|Mali|wiki=Hamari Traoré
+15|Luca Koleosho|FW|Italy|wiki=Luca Koleosho
+16|Obed Nkambadio|GK|France|wiki=Obed Nkambadio
+17|Adama Camara|MF|Mali|wiki=Adama Camara
+18|Omar Sissoko|FW|France|wiki=Omar Sissoko
+19|Nhoa Sangui|DF|France|wiki=Nhoa Sangui
+21|Maxime Lopez|MF|France|wiki=Maxime Lopez
+23|Rudy Matondo|MF|France|wiki=Rudy Matondo
+25|Yoan Koré|DF|France|wiki=Yoan Koré
+27|Moses Simon|FW|Nigeria|wiki=Moses Simon
+28|Thibault De Smet|DF|Belgium|wiki=Thibault De Smet
+31|Samir Chergui|DF|Algeria|wiki=Samir Chergui
+33|Pierre Lees-Melou|MF|France|wiki=Pierre Lees-Melou
+42|Diego Coppola|DF|Italy|wiki=Diego Coppola
+93|Jonathan Ikoné|FW|France|wiki=Jonathan Ikoné
+[loaned-out]
+-|Anis Fatahine|DF|Algeria|club=Le Puy
+-|Christ Okou|FW|France|club=Clermont
+-|El Hadary Raheriniaina|FW|Madagascar|wiki=El Hadary Raheriniaina|club=Nancy

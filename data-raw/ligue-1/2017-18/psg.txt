@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Thiago Silva
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kevin Trapp|GK|Germany|wiki=Kevin Trapp
+2|Thiago Silva|DF|Brazil|wiki=Thiago Silva
+3|Presnel Kimpembe|DF|France|wiki=Presnel Kimpembe
+5|Marquinhos|DF|Brazil|wiki=Marquinhos
+6|Marco Verratti|MF|Italy|wiki=Marco Verratti
+7|Lucas Moura|FW|Brazil|wiki=Lucas Moura
+8|Thiago Motta|MF|Italy|wiki=Thiago Motta
+9|Edinson Cavani|FW|Uruguay|wiki=Edinson Cavani
+10|Neymar|FW|Brazil|wiki=Neymar
+11|Ángel Di María|MF|Argentina|wiki=Ángel Di María
+12|Thomas Meunier|DF|Belgium|wiki=Thomas Meunier
+14|Blaise Matuidi|MF|France|wiki=Blaise Matuidi
+15|Gonçalo Guedes|FW|Portugal|wiki=Gonçalo Guedes
+16|Alphonse Areola|GK|France|wiki=Alphonse Areola
+17|Yuri Berchiche|DF|Spain|wiki=Yuri Berchiche
+18|Giovani Lo Celso|MF|Argentina|wiki=Giovani Lo Celso
+19|Lassana Diarra|MF|France|wiki=Lassana Diarra
+20|Layvin Kurzawa|DF|France|wiki=Layvin Kurzawa
+21|Hatem Ben Arfa|FW|France|wiki=Hatem Ben Arfa
+23|Julian Draxler|MF|Germany|wiki=Julian Draxler
+24|Christopher Nkunku|MF|France|wiki=Christopher Nkunku
+25|Adrien Rabiot|MF|France|wiki=Adrien Rabiot
+27|Javier Pastore|MF|Argentina|wiki=Javier Pastore
+29|Kylian Mbappé|FW|France|wiki=Kylian Mbappé|club=Monaco
+31|Alec Georgen|DF|France|wiki=Alec Georgen
+32|Dani Alves|DF|Brazil|wiki=Dani Alves
+33|Kévin Rimane|DF|France|wiki=Kévin Rimane
+37|Timothy Weah|FW|United States|wiki=Timothy Weah
+38|Stanley N'Soki|DF|France|wiki=Stanley N'Soki
+38|Yacine Adli|MF|France|wiki=Yacine Adli
+40|Rémy Descamps|GK|France|wiki=Rémy Descamps
+40|Sébastien Cibois|GK|France|wiki=Sébastien Cibois

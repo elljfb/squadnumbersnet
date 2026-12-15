@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Middlesbrough_F.C._season
+# verified: false
+# captain: Nigel Pearson
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Alan Miller|GK|England|wiki=Alan Miller (footballer)
+2|Neil Cox|DF|England|wiki=Neil Cox (footballer)
+3|Derek Whyte|DF|Scotland|wiki=Derek Whyte
+4|Steve Vickers|DF|England|wiki=Steve Vickers (footballer)
+5|Nigel Pearson|DF|England|wiki=Nigel Pearson
+6|Emerson|MF|Brazil|wiki=Emerson Moisés Costa
+6|Emerson|MF|Brazil|wiki=Emerson (footballer, born 1972)
+7|Nick Barmby|MF|England|wiki=Nick Barmby
+7|Vladimír Kinder|DF|Slovakia|wiki=Vladimír Kinder
+8|Robbie Mustoe|MF|England|wiki=Robbie Mustoe
+9|Mikkel Beck|FW|Denmark|wiki=Mikkel Beck
+10|Juninho|MF|Brazil|wiki=Juninho Paulista
+11|Fabrizio Ravanelli|FW|Italy|wiki=Fabrizio Ravanelli
+12|Alan Moore|MF|Republic of Ireland|wiki=Alan Moore (footballer)
+13|Gary Walsh|GK|England|wiki=Gary Walsh
+14|Curtis Fleming|DF|Republic of Ireland|wiki=Curtis Fleming
+15|Phil Whelan|DF|England|wiki=Phil Whelan
+16|Bryan Robson|MF|England|wiki=Bryan Robson
+17|Clayton Blackmore|DF|Wales|wiki=Clayton Blackmore
+18|Gianluca Festa|DF|Italy|wiki=Gianluca Festa
+19|John Hendrie|FW|Scotland|wiki=John Hendrie (Scottish footballer)
+19|Mark Schwarzer|GK|Australia|wiki=Mark Schwarzer
+20|Phil Stamp|MF|England|wiki=Phil Stamp
+21|Craig Hignett|MF|England|wiki=Craig Hignett
+22|Craig Liddle|DF|England|wiki=Craig Liddle
+23|Jan-Åge Fjørtoft|FW|Norway|wiki=Jan-Åge Fjørtoft
+24|Chris Freestone|FW|England|wiki=Chris Freestone
+25|Ben Roberts|GK|England|wiki=Ben Roberts (footballer)
+26|Chris Morris|DF|Republic of Ireland|wiki=Chris Morris (footballer)
+27|Michael Barron|DF|England|wiki=Michael Barron
+28|Viv Anderson|DF|England|wiki=Viv Anderson
+30|Branco|DF|Brazil|wiki=Branco (footballer)
+31|Alan White|DF|England|wiki=Alan White (English footballer)
+32|Andy Campbell|FW|England|wiki=Andy Campbell
+33|Mark Summerbell|MF|England|wiki=Mark Summerbell
+34|Keith O'Halloran|MF|Republic of Ireland|wiki=Keith O'Halloran
+35|Anthony Ormerod|MF|England|wiki=Anthony Ormerod
+69|Antony Cottrell|DF|England|wiki=Antony Cottrell
+[left]
+18|Graham Kavanagh|MF|Republic of Ireland|wiki=Graham Kavanagh|club=Stoke City
+29|Jamie Pollock|MF|England|wiki=Jamie Pollock|club=Bolton Wanderers

@@ -1,0 +1,29 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Frosinone_Calcio_season
+# verified: false
+# captain: Alessandro Frara
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Massimo Zappino|GK|Brazil|wiki=Massimo Zappino
+3|Roberto Crivello|DF|Italy|wiki=Roberto Crivello
+4|Adriano Russo|DF|Italy|wiki=Adriano Russo
+5|Mirko Gori|MF|Italy|wiki=Mirko Gori
+6|Leonardo Blanchard|DF|Italy|wiki=Leonardo Blanchard
+7|Alessandro Frara|MF|Italy|wiki=Alessandro Frara
+8|Robert Gucher|MF|Austria|wiki=Robert Gucher
+9|Daniel Ciofani|FW|Italy|wiki=Daniel Ciofani
+10|Danilo Soddimo|MF|Italy|wiki=Danilo Soddimo
+11|Oliver Kragl|MF|Germany|wiki=Oliver Kragl
+12|Samuele Longo|FW|Italy|wiki=Samuele Longo|club=Inter Milan
+13|Matteo Ciofani|DF|Italy|wiki=Matteo Ciofani
+17|Luca Paganini|FW|Italy|wiki=Luca Paganini
+18|Federico Dionisi|FW|Italy|wiki=Federico Dionisi
+19|Aleksandar Tonev|MF|Bulgaria|wiki=Aleksandar Tonev
+20|Daniel Pavlović|DF|Switzerland|wiki=Daniel Pavlović|club=Grasshopper
+21|Paolo Sammarco|MF|Italy|wiki=Paolo Sammarco
+22|Raman Chibsah|MF|Ghana|wiki=Yussif Raman Chibsah|club=Sassuolo
+25|Francesco Bardi|GK|Italy|wiki=Francesco Bardi|club=Inter Milan
+28|Aleandro Rosi|DF|Italy|wiki=Aleandro Rosi|club=Genoa
+29|Massimiliano Carlini|FW|Italy|wiki=Massimiliano Carlini
+33|Nicola Leali|GK|Italy|wiki=Nicola Leali|club=Juventus
+44|Vasyl Pryima|DF|Ukraine|wiki=Vasyl Pryima|club=Torino
+93|Arlind Ajeti|DF|Albania|wiki=Arlind Ajeti

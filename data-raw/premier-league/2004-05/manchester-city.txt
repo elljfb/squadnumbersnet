@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David James|GK|England|wiki=David James (footballer, born 1970)
+2|David Sommeil|DF|France|wiki=David Sommeil
+3|Ben Thatcher|DF|Wales|wiki=Ben Thatcher
+5|Sylvain Distin|DF|France|wiki=Sylvain Distin
+6|Claudio Reyna|MF|United States|wiki=Claudio Reyna
+8|Robbie Fowler|FW|England|wiki=Robbie Fowler
+10|Antoine Sibierski|MF|France|wiki=Antoine Sibierski
+11|Jon Macken|FW|Republic of Ireland|wiki=Jon Macken
+12|Nicky Weaver|GK|England|wiki=Nicky Weaver
+14|Kiki Musampa|MF|Netherlands|wiki=Kiki Musampa|club=Atlético Madrid
+16|Nedum Onuoha|DF|England|wiki=Nedum Onuoha
+17|Sun Jihai|DF|China|wiki=Sun Jihai
+18|Danny Mills|DF|England|wiki=Danny Mills
+20|Steve McManaman|MF|England|wiki=Steve McManaman
+22|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne
+24|Joey Barton|MF|England|wiki=Joey Barton
+25|Geert De Vlieger|GK|Belgium|wiki=Geert De Vlieger
+26|Paul Bosvelt|MF|Netherlands|wiki=Paul Bosvelt
+27|Mikkel Bischoff|DF|Denmark|wiki=Mikkel Bischoff
+28|Trevor Sinclair|MF|England|wiki=Trevor Sinclair
+29|Shaun Wright-Phillips|MF|England|wiki=Shaun Wright-Phillips
+30|Christian Negouai|MF|France|wiki=Christian Negouai
+31|Jonathan D'Laryea|DF|England|wiki=Jonathan D'Laryea
+32|Kevin Stuhr-Ellegaard|GK|Denmark|wiki=Kevin Stuhr-Ellegaard
+33|Kasper Schmeichel|GK|Denmark|wiki=Kasper Schmeichel
+38|Stephen Ireland|MF|Republic of Ireland|wiki=Stephen Ireland
+40|Lee Croft|MF|England|wiki=Lee Croft
+41|Stephen Jordan|DF|England|wiki=Stephen Jordan (footballer)
+42|Bradley Wright-Phillips|FW|England|wiki=Bradley Wright-Phillips
+44|Willo Flood|MF|Republic of Ireland|wiki=Willo Flood
+[left]
+9|Paulo Wanchope|FW|Costa Rica|wiki=Paulo Wanchope|club=Málaga
+21|Ronald Waterreus|GK|Netherlands|wiki=Ronald Waterreus|club=Rangers
+39|Nicolas Anelka|FW|France|wiki=Nicolas Anelka|club=Fenerbahçe
+43|Paddy McCarthy|MF|Republic of Ireland|wiki=Paddy McCarthy|club=Leicester City

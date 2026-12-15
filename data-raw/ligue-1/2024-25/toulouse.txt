@@ -1,0 +1,40 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2024-2025_du_Toulouse_Football_Club
+# verified: false
+# captain: Vincent Sierro
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+2|Rasmus Nicolaisen|DF|Denmark|wiki=Rasmus Nicolaisen
+3|Mark McKenzie|DF|United States|wiki=Mark McKenzie (soccer, born 1999)
+4|Charlie Cresswell|DF|England|wiki=Charlie Cresswell
+6|Ümit Akdağ|DF|Romania
+7|Zakaria Aboukhlal|FW|Morocco|wiki=Zakaria Aboukhlal
+8|Vincent Sierro|MF|Switzerland|wiki=Vincent Sierro
+9|Frank Magri|FW|Cameroon|wiki=Frank Magri
+10|Ibrahim Cissoko|FW|Netherlands|wiki=Ibrahim Cissoko
+10|Yann Gboho|FW|France|wiki=Yann Gboho
+11|César Gelabert|MF|Spain|wiki=César Gelabert
+12|Warren Kamanzi|DF|Norway|wiki=Warren Kamanzi
+13|Joshua King|FW|Norway|wiki=Joshua King (footballer, born 1992)
+15|Aron Dønnum|FW|Norway|wiki=Aron Dønnum
+16|Kjetil Haug|GK|Norway|wiki=Kjetil Haug
+17|Gabriel Suazo|DF|Chile|wiki=Gabriel Suazo
+19|Djibril Sidibé|DF|France|wiki=Djibril Sidibé (footballer, born 1992)
+20|Niklas Schmidt|MF|Germany|wiki=Niklas Schmidt
+21|Miha Zajc|MF|Slovenia|wiki=Miha Zajc
+22|Rafik Messali|MF|Algeria|wiki=Rafik Messali
+23|Cristian Cásseres Jr.|MF|Venezuela|wiki=Cristian Cásseres Jr.
+24|Dayann Methalie|DF|France
+26|Ylies Aradj|DF|France
+27|Nicolas Wasbauer|DF|France
+29|Jaydee Canvot|DF|France|wiki=Jaydee Canvot
+29|Saïd Hamulić|FW|Bosnia and Herzegovina|wiki=Said Hamulić
+30|Álex Domínguez|GK|Spain|wiki=Álex Domínguez
+31|Noah Edjouma|FW|France
+34|Noah Lahmadi|MF|France
+37|Edhy Zuliani|FW|Algeria
+39|Mathis Saka|MF|France
+40|Justin Lacombe|GK|France
+50|Guillaume Restes|GK|France|wiki=Guillaume Restes
+60|Mathys Niflore|GK|France|wiki=Mathys Niflore
+80|Shavy Babicka|FW|Gabon|wiki=Shavy Babicka

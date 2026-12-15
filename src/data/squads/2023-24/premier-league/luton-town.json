@@ -1,0 +1,159 @@
+{
+  "season": "2023-24",
+  "competition": "premier-league",
+  "team": "luton-town",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Luton_Town_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "pgt9yx",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "8qcp4f",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "2knvkq",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8489dw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "8gnj5a",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "n55nk6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rrgnk2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ze4ent",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "h3bxrg",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wsa9h5",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "3d58ch",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "d8zbhp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ayjg9g",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "y49sqy",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ragdsq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "xsxwft",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "k46dw5",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5gtyyn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "dny3qw",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "baesyt",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "xgpeyv",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "avdcm7",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "hf52b3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xbnvd9",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "jdqsfr",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "dkznet",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "pv5vma",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "ce7xng",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "kecqv9",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "5m2nc4",
+      "status": "squad"
+    }
+  ]
+}

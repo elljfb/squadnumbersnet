@@ -1,0 +1,244 @@
+{
+  "season": "2010-11",
+  "competition": "premier-league",
+  "team": "aston-villa",
+  "source": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Aston_Villa_F.C._season",
+  "verified": false,
+  "captain": "7a42a8",
+  "entries": [
+    {
+      "number": 1,
+      "player": "wjxg24",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "w2gy65",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "24xpn6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "p3cmjy",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "dzrtcp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gms82e",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "z894jw",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2vw56y",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8vcwte",
+      "status": "squad",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 11,
+      "player": "2gqft3",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "87rr6f",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "a4wr4m",
+      "status": "squad",
+      "otherClub": "Borussia Mönchengladbach",
+      "otherTeam": "borussia-monchengladbach"
+    },
+    {
+      "number": 14,
+      "player": "gw5p89",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "68xbp3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "h2wjjz",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "83n68n",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7a42a8",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6wp2my",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dazbkh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "j3kc5s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5ccndc",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "dyqn89",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "fdh54m",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9mc2wc",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "9qrwyf",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "bnckm7",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "tjfgz3",
+      "status": "squad",
+      "otherClub": "Leeds United",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": 31,
+      "player": "nc4mzh",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "js892p",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "4wzaq6",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "8b4ann",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "hjdtyf",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "3xmbhk",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 37,
+      "player": "qsh66d",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "7wx7wp",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "p5x4ca",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "ja9vkf",
+      "status": "squad"
+    },
+    {
+      "number": 51,
+      "player": "62ggye",
+      "status": "squad"
+    },
+    {
+      "number": 53,
+      "player": "p7v854",
+      "status": "squad"
+    },
+    {
+      "number": 54,
+      "player": "9kpbpw",
+      "status": "squad",
+      "otherClub": "Kettering Town"
+    },
+    {
+      "number": 55,
+      "player": "p8d3wz",
+      "status": "squad"
+    },
+    {
+      "number": 56,
+      "player": "fnr9w5",
+      "status": "squad"
+    },
+    {
+      "number": 57,
+      "player": "5mccpw",
+      "status": "squad"
+    },
+    {
+      "number": 58,
+      "player": "x9643s",
+      "status": "squad"
+    },
+    {
+      "number": 59,
+      "player": "4z52gn",
+      "status": "squad"
+    }
+  ]
+}

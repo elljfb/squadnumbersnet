@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Schalke_04_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oliver Reck|GK|Germany|wiki=Oliver Reck
+2|Nico Van Kerckhoven|DF|Belgium|wiki=Nico Van Kerckhoven
+3|Radoslav Látal|MF|Czech Republic|wiki=Radoslav Látal
+4|Yves Eigenrauch|DF|Germany|wiki=Yves Eigenrauch
+5|Sven Kmetsch|MF|Germany|wiki=Sven Kmetsch
+6|Andreas Müller|MF|Germany|wiki=Andreas Müller (footballer, born 1962)
+8|Thorsten Legat|MF|Germany|wiki=Thorsten Legat
+9|Youri Mulder|FW|Netherlands|wiki=Youri Mulder
+10|Olaf Thon|DF|Germany|wiki=Olaf Thon
+11|Ebbe Sand|FW|Denmark|wiki=Ebbe Sand
+12|Marco van Hoogdalem|DF|Netherlands|wiki=Marco van Hoogdalem
+13|Frode Grodås|GK|Norway|wiki=Frode Grodås
+14|Gerald Asamoah|MF|Germany|wiki=Gerald Asamoah
+15|Tomasz Wałdoch|DF|Poland|wiki=Tomasz Wałdoch
+16|Oliver Held|MF|Germany|wiki=Oliver Held
+17|Ünal Alpuğan|MF|Germany|wiki=Ünal Alpuğan
+18|Niels Oude Kamphuis|MF|Netherlands|wiki=Niels Oude Kamphuis
+20|Jiří Němec|MF|Czech Republic|wiki=Jiří Němec
+21|Émile Mpenza|FW|Belgium|wiki=Émile Mpenza
+22|Mathias Schober|GK|Germany|wiki=Mathias Schober
+23|Markus Happe|DF|Germany|wiki=Markus Happe
+24|Marc Wilmots|MF|Belgium|wiki=Marc Wilmots
+25|Johan de Kock|DF|Netherlands|wiki=Johan de Kock
+28|Markus Kaya|MF|Germany|wiki=Markus Kaya
+29|Toni Tapalović|GK|Germany|wiki=Toni Tapalović
+30|Tamás Hajnal|MF|Hungary|wiki=Tamás Hajnal
+31|Sérgio Pinto|MF|Portugal|wiki=Sérgio Pinto (footballer, born 1980)
+32|Krisztián Szollár|DF|Hungary|wiki=Krisztián Szollár
+[left]
+7|Michaël Goossens|FW|Belgium|wiki=Michaël Goossens|club=Standard Liège
+8|Ingo Anderbrügge|MF|Germany|wiki=Ingo Anderbrügge|club=Sportfreunde Siegen
+19|Mike Büskens|MF|Germany|wiki=Mike Büskens|club=MSV Duisburg

@@ -1,0 +1,172 @@
+{
+  "season": "2008-09",
+  "competition": "premier-league",
+  "team": "chelsea",
+  "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Chelsea_F.C._season",
+  "verified": false,
+  "captain": "5edn4h",
+  "entries": [
+    {
+      "number": 1,
+      "player": "23kp29",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "rmh5ea",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hxamdc",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2wt26n",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ngwh4r",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "mgt7eg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rxchyk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "9wyb7j",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ba56gj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ryw7b8",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "gbb2dv",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wta9em",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "j85vtt",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "f9r2sd",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cd2y48",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 18,
+      "player": "n8p9rz",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "d99k28",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mx5vw8",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "r6peak",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dq94cj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "nmtqe4",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "5edn4h",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "yfjtfb",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "eqqser",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "a9jhhe",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "sdvvmq",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "2234ga",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "4s44n8",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "2xmbqm",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "wrqtmw",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "xndnqf",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "cfqgva",
+      "status": "squad"
+    }
+  ]
+}

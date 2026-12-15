@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_West_Ham_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David James|GK|England|wiki=David James (footballer, born 1970)
+2|Tomáš Řepka|DF|Czech Republic|wiki=Tomáš Řepka
+3|Nigel Winterburn|DF|England|wiki=Nigel Winterburn
+4|Don Hutchison|MF|Scotland|wiki=Don Hutchison
+5|Vladimír Labant|DF|Slovakia|wiki=Vladimír Labant
+6|Hayden Foxe|DF|Australia|wiki=Hayden Foxe
+7|Christian Dailly|DF|Scotland|wiki=Christian Dailly
+8|Trevor Sinclair|MF|England|wiki=Trevor Sinclair
+10|Paolo Di Canio|FW|Italy|wiki=Paolo Di Canio
+11|Steve Lomas|MF|Northern Ireland|wiki=Steve Lomas
+12|Paul Kitson|FW|England|wiki=Paul Kitson
+14|Frédéric Kanouté|FW|France|wiki=Frédéric Kanouté
+15|Rigobert Song|DF|Cameroon|wiki=Rigobert Song
+16|John Moncur|MF|England|wiki=John Moncur
+17|Shaka Hislop|GK|Trinidad and Tobago|wiki=Shaka Hislop
+18|Svetoslav Todorov|FW|Bulgaria|wiki=Svetoslav Todorov
+19|Ian Pearce|DF|England|wiki=Ian Pearce (footballer)
+20|Scott Minto|DF|England|wiki=Scott Minto
+21|Michael Carrick|MF|England|wiki=Michael Carrick
+24|Ragnvald Soma|DF|Norway|wiki=Ragnvald Soma
+25|Jermain Defoe|FW|England|wiki=Jermain Defoe
+26|Joe Cole|MF|England|wiki=Joe Cole
+27|Shaun Byrne|DF|Republic of Ireland|wiki=Shaun Byrne (footballer, born 1981)
+28|Laurent Courtois|MF|France|wiki=Laurent Courtois
+29|Titi Camara|FW|Guinea|wiki=Titi Camara
+30|Sebastian Schemmel|DF|France|wiki=Sebastian Schemmel
+30|Sébastien Schemmel|DF|France|wiki=Sébastien Schemmel
+33|Richard Garcia|MF|Australia|wiki=Richard Garcia
+34|Grant McCann|MF|Northern Ireland|wiki=Grant McCann
+[left]
+36|Adam Newton|MF|England|wiki=Adam Newton|club=Peterborough United
+38|Steven Clark|MF|England|wiki=Steven Clark (English footballer)|club=Southend United
+39|Anwar Uddin|DF|England|wiki=Anwar Uddin|club=Sheffield Wednesday
+40|Steve Laurie|DF|Australia|wiki=Steve Laurie|club=Peterborough United
+-|Emmanuel Cascione|MF|Italy|wiki=Emmanuel Cascione|club=Pistoiese

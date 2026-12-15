@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_1._FC_Heidenheim_season
+# verified: false
+# captain: Marnon Busch
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kevin Müller|GK|Germany|wiki=Kevin Müller (footballer)
+2|Marnon Busch|DF|Germany|wiki=Marnon Busch
+3|Jan Schöppner|MF|Germany|wiki=Jan Schöppner
+4|Tim Siersleben|DF|Germany|wiki=Tim Siersleben
+5|Benedikt Gimber|MF|Germany|wiki=Benedikt Gimber
+6|Patrick Mainka|DF|Germany|wiki=Patrick Mainka
+8|Léo Scienza|FW|Brazil|wiki=Léo Scienza
+9|Stefan Schimmer|FW|Germany|wiki=Stefan Schimmer
+10|Paul Wanner|MF|Germany|wiki=Paul Wanner|club=Bayern Munich
+12|Budu Zivzivadze|FW|Georgia|wiki=Budu Zivzivadze
+13|Frans Krätzig|DF|Germany|wiki=Frans Krätzig|club=Bayern Munich
+14|Maximilian Breunig|FW|Germany|wiki=Maximilian Breunig
+16|Julian Niehues|MF|Germany|wiki=Julian Niehues
+17|Mathias Honsak|MF|Austria|wiki=Mathias Honsak
+18|Marvin Pieringer|FW|Germany|wiki=Marvin Pieringer
+19|Jonas Föhrenbach|DF|Germany|wiki=Jonas Föhrenbach
+20|Luca Kerber|MF|Germany|wiki=Luca Kerber
+21|Adrian Beck|MF|Germany|wiki=Adrian Beck
+22|Vitus Eicher|GK|Germany|wiki=Vitus Eicher
+23|Omar Haktab Traoré|DF|Germany|wiki=Omar Haktab Traoré
+25|Christopher Negele|FW|Germany
+27|Thomas Keller|DF|Germany|wiki=Thomas Keller (footballer)
+30|Norman Theuerkauf|MF|Germany|wiki=Norman Theuerkauf
+31|Sirlord Conteh|FW|Germany|wiki=Sirlord Conteh
+34|Paul Tschernuth|GK|Austria
+36|Luka Janes|MF|Germany
+39|Niklas Dorsch|MF|Germany|wiki=Niklas Dorsch
+[loaned-out]
+-|Mikkel Kaufmann|FW|Denmark|wiki=Mikkel Kaufmann|club=Karlsruher SC

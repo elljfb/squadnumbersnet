@@ -1,0 +1,134 @@
+{
+  "season": "2012-13",
+  "competition": "ligue-1",
+  "team": "toulouse",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Toulouse_FC_season",
+  "verified": false,
+  "captain": "mptnav",
+  "entries": [
+    {
+      "number": 1,
+      "player": "try9hf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5q4vg5",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "hnfcvt",
+      "status": "squad",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 7,
+      "player": "q2xtk7",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "j8kzmc",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "bcj6db",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "zyc7ah",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mptnav",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "m5srdz",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "twpkyr",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jmh3ke",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "hexp8s",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "tx3qt4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "rrgz73",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7yznsm",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "damwkj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pnxbqr",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "hk7txa",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "c25p4w",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "p3s6b4",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "p7kvda",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "2rsrwp",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "2vgc7g",
+      "status": "loaned-out",
+      "otherClub": "Luzenac"
+    },
+    {
+      "number": null,
+      "player": "vd9awp",
+      "status": "loaned-out",
+      "otherClub": "Galatasaray"
+    }
+  ]
+}

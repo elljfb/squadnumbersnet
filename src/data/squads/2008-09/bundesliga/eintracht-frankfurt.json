@@ -1,0 +1,173 @@
+{
+  "season": "2008-09",
+  "competition": "bundesliga",
+  "team": "eintracht-frankfurt",
+  "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Eintracht_Frankfurt_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "nb8r97",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "c6gjjs",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "sp862m",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5gfsvx",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7bttqw",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bdw69h",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fmwbze",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "rk2m3e",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "9qzw8v",
+      "status": "squad",
+      "otherClub": "DAC 1904"
+    },
+    {
+      "number": 10,
+      "player": "enqhwa",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ktrqa5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "gkgx8d",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zkbhd4",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "m866v5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "yhhy9b",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8hzn6k",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "qknfjj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "emjsjb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7dhwjv",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "g6y2ee",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "6cfvxd",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "jqyhvf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "7k67z9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "kbap99",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "h7kgk6",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "pgpeet",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "9xsfts",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xahbsa",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ewdc6y",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "6pjj6j",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6jb5wx",
+      "status": "left",
+      "otherClub": "Guadalajara"
+    },
+    {
+      "number": 9,
+      "player": "3raa35",
+      "status": "left",
+      "otherClub": "MSV Duisburg",
+      "otherTeam": "msv-duisburg"
+    }
+  ]
+}

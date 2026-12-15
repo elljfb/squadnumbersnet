@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_SV_Werder_Bremen_season
+# verified: false
+# captain: Niklas Moisander
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jiří Pavlenka|GK|Czech Republic|wiki=Jiří Pavlenka
+5|Ludwig Augustinsson|DF|Sweden|wiki=Ludwig Augustinsson
+6|Kevin Möhwald|MF|Germany|wiki=Kevin Möhwald
+7|Milot Rashica|MF|Kosovo|wiki=Milot Rashica
+8|Yuya Osako|FW|Japan|wiki=Yuya Osako
+9|Davie Selke|FW|Germany|wiki=Davie Selke|club=Hertha BSC
+10|Leonardo Bittencourt|MF|Germany|wiki=Leonardo Bittencourt
+11|Niclas Füllkrug|FW|Germany|wiki=Niclas Füllkrug
+13|Miloš Veljković|DF|Serbia|wiki=Miloš Veljković
+16|Oscar Schönfelder|MF|Germany|wiki=Oscar Schönfelder
+17|Felix Agu|DF|Germany|wiki=Felix Agu
+18|Niklas Moisander|DF|Finland|wiki=Niklas Moisander
+19|Josh Sargent|FW|United States|wiki=Josh Sargent
+20|Romano Schmid|MF|Austria|wiki=Romano Schmid
+21|Ömer Toprak|DF|Turkey|wiki=Ömer Toprak
+22|Tahith Chong|MF|Netherlands|wiki=Tahith Chong
+23|Theodor Gebre Selassie|DF|Czech Republic|wiki=Theodor Gebre Selassie
+24|Johannes Eggestein|FW|Germany|wiki=Johannes Eggestein
+27|Stefanos Kapino|GK|Greece|wiki=Stefanos Kapino
+28|Ilia Gruev|MF|Bulgaria|wiki=Ilia Gruev (footballer, born 2000)
+29|Patrick Erras|MF|Germany|wiki=Patrick Erras
+30|Davy Klaassen|MF|Netherlands|wiki=Davy Klaassen
+30|Michael Zetterer|GK|Germany|wiki=Michael Zetterer
+32|Marco Friedl|DF|Austria|wiki=Marco Friedl
+34|Jean-Manuel Mbom|MF|Germany|wiki=Jean-Manuel Mbom
+35|Maximilian Eggestein|MF|Germany|wiki=Maximilian Eggestein
+36|Christian Groß|DF|Germany|wiki=Christian Groß
+38|Eduardo Dos Santos Haesler|GK|Germany|wiki=Eduardo Dos Santos Haesler
+41|Nick Woltemade|FW|Germany|wiki=Nick Woltemade
+43|Eren Dinkçi|FW|Germany|wiki=Eren Dinkçi
+[left]
+-|Benjamin Goller|MF|Germany|wiki=Benjamin Goller|club=Karlsruher SC
+-|David Philipp|FW|Germany|wiki=David Philipp (footballer)|club=ADO Den Haag
+-|Jan-Niklas Beste|DF|Germany|wiki=Jan-Niklas Beste|club=Jahn Regensburg
+-|Jannes Vollert|DF|Germany|wiki=Jannes Vollert|club=Hallescher FC
+-|Jonah Osabutey|FW|Ghana|wiki=Jonah Osabutey|club=Oud-Heverlee Leuven
+-|Luc Ihorst|FW|Germany|wiki=Luc Ihorst|club=VfL Osnabrück
+-|Niklas Schmidt|MF|Germany|wiki=Niklas Schmidt|club=VfL Osnabrück
+-|Ole Käuper|MF|Germany|wiki=Ole Käuper|club=FC Nitra
+-|Thore Jacobsen|MF|Germany|wiki=Thore Jacobsen|club=Magdeburg

@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# captain: Fran
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jacques Songo'o|GK|Cameroon|wiki=Jacques Songo'o
+2|Manuel Pablo|DF|Spain|wiki=Manuel Pablo
+3|Enrique Romero|DF|Spain|wiki=Enrique Romero
+4|Noureddine Naybet|DF|Morocco|wiki=Noureddine Naybet
+5|César Martín|DF|Spain|wiki=César Martín
+6|Mauro Silva|MF|Brazil|wiki=Mauro Silva
+7|Roy Makaay|FW|Netherlands|wiki=Roy Makaay
+8|Djalminha|MF|Brazil|wiki=Djalminha
+9|Diego Tristán|FW|Spain|wiki=Diego Tristán
+9|Pauleta|FW|Portugal|wiki=Pauleta
+10|Fran|MF|Spain|wiki=Fran (footballer, born 1969)
+11|Turu Flores|FW|Argentina|wiki=José Oscar Flores
+12|Lionel Scaloni|MF|Argentina|wiki=Lionel Scaloni
+13|José Francisco Molina|GK|Spain|wiki=José Francisco Molina
+14|Emerson|MF|Brazil|wiki=Emerson (footballer, born 1972)
+15|Joan Capdevila|DF|Spain|wiki=Joan Capdevila
+16|César Sampaio|MF|Brazil|wiki=César Sampaio
+17|Walter Pandiani|FW|Uruguay|wiki=Walter Pandiani
+18|Víctor Sánchez|MF|Spain|wiki=Víctor Sánchez (footballer, born 1976)
+19|Salaheddine Bassir|FW|Morocco|wiki=Salaheddine Bassir
+20|Donato|MF|Spain|wiki=Donato (footballer)
+21|Juan Carlos Valerón|MF|Spain|wiki=Juan Carlos Valerón
+22|Hélder|DF|Portugal|wiki=Hélder (footballer, born 1971)
+23|Aldo Duscher|MF|Argentina|wiki=Aldo Duscher
+24|Slaviša Jokanović|MF|FR Yugoslavia|wiki=Slaviša Jokanović
+25|Fernando|MF|Spain|wiki=Fernando Sánchez Cipitria
+28|Dani Mallo|GK|Spain|wiki=Dani Mallo
+31|Petr Kouba|GK|Czech Republic|wiki=Petr Kouba
+-|Iván Pérez|FW|Spain|wiki=Iván Pérez (footballer, born 1976)
+-|Luis Miguel Ramis|DF|Spain|wiki=Luis Miguel Ramis
+-|Renaldo|FW|Brazil|wiki=Renaldo Lopes da Cruz
+[loaned-out]
+-|Changui|FW|Spain|wiki=Changui (footballer)|club=Elche
+-|Jaime|MF|Spain|wiki=Jaime Sánchez Fernández|club=Racing Santander
+-|José Manuel|MF|Spain|wiki=José Manuel Colmenero Crespo|club=Numancia
+-|Manel|DF|Spain|wiki=Manel (footballer, born 1971)|club=Numancia
+-|Nuno Espírito Santo|GK|Portugal|wiki=Nuno Espírito Santo|club=Osasuna
+-|Sebastian Abreu|FW|Uruguay|wiki=Sebastian Abreu|club=San Lorenzo

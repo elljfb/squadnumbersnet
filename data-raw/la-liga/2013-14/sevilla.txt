@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Sevilla_FC_season
+# verified: false
+# captain: Ivan Rakitić
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Javi Varas|GK|Spain|wiki=Javi Varas
+2|Federico Fazio|DF|Argentina|wiki=Federico Fazio
+3|Fernando Navarro|DF|Spain|wiki=Fernando Navarro (Spanish footballer)
+4|Cala|DF|Spain|wiki=Cala (footballer, born 1989)
+5|Diogo Figueiras|DF|Portugal|wiki=Diogo Figueiras
+6|Daniel Carriço|DF|Portugal|wiki=Daniel Carriço|club=Reading
+7|Marko Marin|MF|Germany|wiki=Marko Marin|club=Chelsea
+8|Sebastián Cristóforo|MF|Uruguay|wiki=Sebastián Cristóforo
+9|Carlos Bacca|FW|Colombia|wiki=Carlos Bacca
+10|Diego Perotti|MF|Argentina|wiki=Diego Perotti
+11|Ivan Rakitić|MF|Croatia|wiki=Ivan Rakitić
+12|Hedwiges Maduro|MF|Netherlands|wiki=Hedwiges Maduro
+12|Vicente Iborra|MF|Spain|wiki=Vicente Iborra
+13|Beto|GK|Portugal|wiki=Beto (footballer, born 1982)
+14|Bryan Rabello|MF|Chile|wiki=Bryan Rabello
+15|Piotr Trochowski|MF|Germany|wiki=Piotr Trochowski
+16|Denis Cheryshev|FW|Russia|wiki=Denis Cheryshev|club=Real Madrid
+17|Jairo Samperio|MF|Spain|wiki=Jairo Samperio
+18|Geoffrey Kondogbia|DF|France|wiki=Geoffrey Kondogbia
+19|José Antonio Reyes|MF|Spain|wiki=José Antonio Reyes
+20|Vitolo|MF|Spain|wiki=Vitolo (footballer, born 1989)
+21|Nicolás Pareja|DF|Argentina|wiki=Nicolás Pareja|club=Spartak Moscow
+22|Stéphane Mbia|MF|Cameroon|wiki=Stéphane Mbia|club=Queens Park Rangers
+23|Coke|DF|Spain|wiki=Coke (footballer)
+24|Raul Rusescu|FW|Romania|wiki=Raul Rusescu
+25|Julián Cuesta|GK|Spain|wiki=Julián Cuesta
+27|Antonio Cotán|MF|Spain|wiki=Antonio Cotán
+30|Israel Puerto|DF|Spain|wiki=Israel Puerto
+31|Moi|DF|Spain|wiki=Moi (footballer)
+32|Alberto Moreno|DF|Spain|wiki=Alberto Moreno (footballer)
+32|Alberto Moreno|DF|Spain|wiki=Alberto Moreno
+33|Carlos Fernández|FW|Spain|wiki=Carlos Fernández (footballer, born 1996)
+-|Kevin Gameiro|FW|France|wiki=Kevin Gameiro

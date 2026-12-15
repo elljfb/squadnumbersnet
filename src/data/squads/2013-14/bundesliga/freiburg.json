@@ -1,0 +1,118 @@
+{
+  "season": "2013-14",
+  "competition": "bundesliga",
+  "team": "freiburg",
+  "source": "https://en.wikipedia.org/wiki/2013%E2%80%9314_SC_Freiburg_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 4,
+      "player": "vbxpsv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fmben8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "cqrydq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nv8ds2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "s7dqcq",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jej2pq",
+      "status": "squad",
+      "otherClub": "VfL Wolfsburg",
+      "otherTeam": "wolfsburg"
+    },
+    {
+      "number": 9,
+      "player": "b7p7cn",
+      "status": "squad",
+      "otherClub": "Zadar"
+    },
+    {
+      "number": 9,
+      "player": "3fvbvz",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "gn3ssz",
+      "status": "squad",
+      "otherClub": "Erzgebirge Aue"
+    },
+    {
+      "number": 14,
+      "player": "acdk35",
+      "status": "squad",
+      "otherClub": "Dynamo Kyiv"
+    },
+    {
+      "number": 18,
+      "player": "avv6rv",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3mpsy7",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 20,
+      "player": "jq9cvp",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "k67k7m",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "c85q8z",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "j2rpah",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "5d6hra",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "brfyjd",
+      "status": "squad",
+      "otherClub": "FC Sion"
+    },
+    {
+      "number": null,
+      "player": "4h3msa",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "gpq652",
+      "status": "squad",
+      "otherClub": "FC Rot-Weiß Erfurt"
+    }
+  ]
+}

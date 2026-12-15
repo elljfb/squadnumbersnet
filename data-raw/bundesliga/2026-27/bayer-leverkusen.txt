@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/Bayer_04_Leverkusen
+# verified: false
+# captain: Edmond Tapsoba
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Mark Flekken|GK|Netherlands|wiki=Mark Flekken
+2|Facundo Medina|DF|Argentina|wiki=Facundo Medina
+3|Miguel Gutiérrez|DF|Spain|wiki=Miguel Gutiérrez (footballer, born 2001)
+4|Jarell Quansah|DF|England|wiki=Jarell Quansah
+5|Loïc Badé|DF|France|wiki=Loïc Badé
+6|Equi Fernández|MF|Argentina|wiki=Equi Fernández
+7|Jonas Hofmann|MF|Germany|wiki=Jonas Hofmann
+8|Robert Andrich|MF|Germany|wiki=Robert Andrich
+9|Afonso Moreira|FW|Portugal|wiki=Afonso Moreira
+10|Malik Tillman|FW|United States|wiki=Malik Tillman
+11|Martin Terrier|FW|France|wiki=Martin Terrier
+12|Edmond Tapsoba|DF|Burkina Faso|wiki=Edmond Tapsoba
+14|Patrik Schick|FW|Czech Republic|wiki=Patrik Schick
+15|Tim Oermann|DF|Germany|wiki=Tim Oermann
+17|Lucas Vázquez|FW|Spain|wiki=Lucas Vázquez
+18|Kennet Eichhorn|MF|Germany|wiki=Kennet Eichhorn
+19|Moussa Diaby|FW|France|wiki=Moussa Diaby
+20|Guéla Doué|DF|Ivory Coast|wiki=Guéla Doué
+22|Victor Boniface|FW|Nigeria|wiki=Victor Boniface
+23|Nathan Tella|FW|Nigeria|wiki=Nathan Tella
+24|Aleix García|MF|Spain|wiki=Aleix García
+28|Janis Blaswich|GK|Germany|wiki=Janis Blaswich
+29|Eliesse Ben Seghir|FW|Morocco|wiki=Eliesse Ben Seghir
+30|Ibrahim Maza|MF|Algeria|wiki=Ibrahim Maza
+35|Christian Kofane|FW|Cameroon|wiki=Christian Kofane
+36|Niklas Lomb|GK|Germany|wiki=Niklas Lomb
+42|Montrell Culbreath|MF|Germany|wiki=Montrell Culbreath
+[left]
+-|Abdoulaye Faye|DF|Senegal|wiki=Abdoulaye Faye (footballer, born 2004)|club=Celta Vigo
+-|Artem Stepanov|FW|Ukraine|wiki=Artem Stepanov|club=Utrecht
+-|Arthur|DF|Brazil|wiki=Arthur (footballer, born 2003)|club=Werder Bremen
+-|Axel Tape|DF|France|wiki=Axel Tape|club=Levante
+-|Ernest Poku|FW|Netherlands|wiki=Ernest Poku|club=Beşiktaş
+-|Farid Alfa-Ruprecht|FW|Germany|wiki=Farid Alfa-Ruprecht|club=Hertha BSC
+-|Francis Onyeka|MF|Germany|wiki=Francis Onyeka|club=SV Elversberg
+-|Issa Traoré|DF|Mali|wiki=Issa Traoré (footballer, born 2007)|club=Trenčín
+-|Jeanuël Belocian|DF|France|wiki=Jeanuël Belocian|club=Racing Santander
+-|Jeremiah Mensah|MF|Germany|wiki=Jeremiah Mensah|club=Roda JC
+-|Luca Erlein|DF|Germany|wiki=Luca Erlein|club=Energie Cottbus
+-|Noah Mbamba|MF|DR Congo|wiki=Noah Mbamba|club=Lorient

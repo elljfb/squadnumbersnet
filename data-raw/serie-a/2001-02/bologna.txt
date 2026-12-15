@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Bologna_FC_1909_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gianluca Pagliuca|GK|Italy|wiki=Gianluca Pagliuca
+2|Cristian Zaccardo|DF|Italy|wiki=Cristian Zaccardo
+3|Pierre Womé|DF|Cameroon|wiki=Pierre Womé
+4|Renato Olive|MF|Italy|wiki=Renato Olive
+5|Marcello Castellini|DF|Italy|wiki=Marcello Castellini
+6|Emanuele Brioschi|DF|Italy|wiki=Emanuele Brioschi
+7|Carlo Nervo|DF|Italy|wiki=Carlo Nervo
+8|Salvatore Fresi|DF|Italy|wiki=Salvatore Fresi
+9|Julio Cruz|FW|Argentina|wiki=Julio Ricardo Cruz
+10|Giuseppe Signori|FW|Italy|wiki=Giuseppe Signori
+11|Claudio Bellucci|FW|Italy|wiki=Claudio Bellucci
+12|Ferdinando Coppola|GK|Italy|wiki=Ferdinando Coppola
+13|Fabio Macellari|DF|Italy|wiki=Fabio Macellari
+14|Roberto Goretti|MF|Italy|wiki=Roberto Goretti
+15|Claiton|DF|Brazil|wiki=:pt:Claiton dos Santos Machado
+15|Fabio Firmani|MF|Italy|wiki=Fabio Firmani
+16|Alessandro Gamberini|DF|Italy|wiki=Alessandro Gamberini
+17|Mourad Meghni|MF|Algeria|wiki=Mourad Meghni
+18|Giacomo Cipriani|FW|Italy|wiki=Giacomo Cipriani
+19|Giulio Falcone|DF|Italy|wiki=Giulio Falcone
+20|Tomas Locatelli|MF|Italy|wiki=Tomas Locatelli
+21|Björn Runström|FW|Sweden|wiki=Björn Runström
+23|Massimo Tarantino|DF|Italy|wiki=Massimo Tarantino
+24|Fabio Pecchia|DF|Italy|wiki=Fabio Pecchia
+25|Matteo Brighi|MF|Italy|wiki=Matteo Brighi
+26|Terzi|DF|Italy|wiki=:it:Claudio Terzi
+28|Momoh Bangura|MF|Sierra Leone|wiki=Momoh Bangura
+30|Lamberto Zauli|MF|Italy|wiki=Lamberto Zauli
+32|Luigi Della Rocca|FW|Italy|wiki=Luigi Della Rocca
+34|Vlado Šmit|DF|FR Yugoslavia|wiki=Vlado Šmit
+38|Marco Negri|FW|Italy|wiki=Marco Negri
+-|Mahamet Diagouraga|DF|Mali|wiki=Mahamet Diagouraga
+-|Michael Fabre|GK|Algeria|wiki=Michael Fabre

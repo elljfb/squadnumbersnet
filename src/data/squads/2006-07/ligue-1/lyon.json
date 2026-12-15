@@ -1,0 +1,200 @@
+{
+  "season": "2006-07",
+  "competition": "ligue-1",
+  "team": "lyon",
+  "source": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Olympique_Lyonnais_season",
+  "verified": false,
+  "captain": "mkmxqr",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ewxckf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ck7qwj",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wjv7qx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vxtzxa",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mkmxqr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "8z3pqx",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "yw42jm",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ey4b2n",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "8vcwte",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wta9em",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "k4dgka",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "2642j8",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "q894mq",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "t4gyhm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2es2vv",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "48trmt",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "rd77sz",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mvp43f",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2rb74g",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9pxwf5",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "849dsq",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "hxa4kq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "k5st96",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "d7daft",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "4dbfcs",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "5n4w89",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "6ybtrm",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "ng64k4",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "d3y8d4",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "qtjfkv",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "2tfsph",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "pe2h2k",
+      "status": "left",
+      "otherClub": "Saint-Étienne",
+      "otherTeam": "saint-etienne"
+    },
+    {
+      "number": 26,
+      "player": "ejbrgg",
+      "status": "left",
+      "otherClub": "Auxerre",
+      "otherTeam": "auxerre"
+    },
+    {
+      "number": 26,
+      "player": "b29h68",
+      "status": "left",
+      "otherClub": "Sedan",
+      "otherTeam": "sedan"
+    },
+    {
+      "number": 31,
+      "player": "xgqzfd",
+      "status": "left",
+      "otherClub": "Nice",
+      "otherTeam": "nice"
+    },
+    {
+      "number": 35,
+      "player": "xbwe8w",
+      "status": "left",
+      "otherClub": "Lorient",
+      "otherTeam": "lorient"
+    }
+  ]
+}

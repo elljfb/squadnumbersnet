@@ -1,0 +1,193 @@
+{
+  "season": "2008-09",
+  "competition": "bundesliga",
+  "team": "stuttgart",
+  "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_VfB_Stuttgart_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "qqbkbm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "22yd2y",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rveesn",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3vag34",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bfnvmw",
+      "status": "squad",
+      "otherClub": "Bayern Munich II"
+    },
+    {
+      "number": 7,
+      "player": "jk7gkj",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "a5vmr2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "d9n3wy",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "96rw9d",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "a2mtgz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "rr8wwv",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zeddzs",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "w4f2vj",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "669dz3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "fbfdk4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "724nz5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "j4m85d",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "fh76sk",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "kyafpp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "v2mk7w",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "kvec2h",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "rkvqvb",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "df4rzf",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "zsm38p",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "kpwtge",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "x7k28y",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "msvwj5",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "cpdkrk",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "tmzpqa",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "7pdpqg",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "rggcmy",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "nkvsfh",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "fafyvp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "84scsr",
+      "status": "left",
+      "otherClub": "América"
+    },
+    {
+      "number": 23,
+      "player": "qx8faf",
+      "status": "left",
+      "otherClub": "TuS Koblenz"
+    },
+    {
+      "number": 31,
+      "player": "a5823r",
+      "status": "left",
+      "otherClub": "Kickers Offenbach"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_ES_Troyes_AC_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Matthieu Dreyer|GK|France|wiki=Matthieu Dreyer
+2|Johan Martial|DF|France|wiki=Johan Martial
+3|Chris Mavinga|DF|DR Congo|wiki=Chris Mavinga|club=Rubin Kazan
+5|Matthieu Saunier|DF|France|wiki=Matthieu Saunier
+7|Yoann Court|MF|France|wiki=Yoann Court
+8|Stéphane Darbion|MF|France|wiki=Stéphane Darbion
+9|Babacar Guèye|FW|Senegal|wiki=Babacar Guèye
+10|Benjamin Nivet|MF|France|wiki=Benjamin Nivet
+11|Rincón|DF|Brazil|wiki=Rincón (footballer, born 1987)
+12|Henri Bienvenu|FW|Cameroon|wiki=Henri Bienvenu
+13|Brayan Perea|FW|Colombia|wiki=Brayan Perea|club=Lazio
+14|Thiago Xavier|MF|Brazil|wiki=Thiago Xavier Rodrigues Corrêa
+16|Franck Grandel|GK|Guadeloupe|wiki=Franck Grandel
+17|Guillaume Lacour|DF|France|wiki=Guillaume Lacour
+18|Chaouki Ben Saada|MF|Tunisia|wiki=Chaouki Ben Saada
+19|Karim Azamoum|MF|France|wiki=Karim Azamoum
+20|Mahamadou N'Diaye|DF|Mali|wiki=Mahamadou N'Diaye
+22|Mory Koné|DF|France|wiki=Mory Koné
+23|Fabien Camus|MF|Tunisia|wiki=Fabien Camus
+24|Lossémy Karaboué|MF|France|wiki=Lossémy Karaboué
+25|Jessy Pi|MF|France|wiki=Jessy Pi|club=Monaco
+26|Deniz Hümmet|FW|Turkey|wiki=Deniz Hümmet
+27|Corentin Jean|FW|France|wiki=Corentin Jean|club=Monaco
+28|Charles Traoré|DF|France
+29|Quentin Othon|MF|France|wiki=Quentin Othon
+31|Anele Ngcongca|DF|South Africa|wiki=Anele Ngcongca|club=Genk
+32|Dušan Veškovac|DF|Serbia|wiki=Dušan Veškovac|club=Toulouse
+33|Carlens Arcus|DF|Haiti|wiki=Carlens Arcus
+34|Alois Confais|MF|France|wiki=Alois Confais
+35|Mouhamadou Dabo|DF|France|wiki=Mouhamadou Dabo
+[loaned-out]
+-|Christian Bekamenga|FW|Cameroon|wiki=Christian Bekamenga|club=Metz
+-|Paul Bernardoni|GK|France|wiki=Paul Bernardoni|club=Bordeaux

@@ -1,0 +1,128 @@
+{
+  "season": "2012-13",
+  "competition": "la-liga",
+  "team": "valladolid",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Real_Valladolid_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "xrzrt7",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "r6shjc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "68qdhq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "p6pn3s",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 6,
+      "player": "ee5nab",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "p4hrzr",
+      "status": "squad",
+      "otherClub": "Lanús"
+    },
+    {
+      "number": 8,
+      "player": "cy8ej9",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "fmbj3e",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "reah4q",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "gd6spn",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "rfh9v8",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "q53bpn",
+      "status": "squad",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": 15,
+      "player": "mqb23z",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "93hnv4",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "47afjc",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kyjkrf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "dzdcbm",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "f56ezv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dey39j",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "tjq4wz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ss2byy",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9erjrk",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "pw5xt2",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "season": "2021-22",
+  "competition": "ligue-1",
+  "team": "saint-etienne",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_AS_Saint-%C3%89tienne_season",
+  "verified": false,
+  "captain": "cgepft",
+  "entries": [
+    {
+      "number": 2,
+      "player": "fn8neh",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3rm3pr",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "ey8nqb",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "97cqfa",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "4ccmz4",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5rvxj6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5deeew",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "yy4qzz",
+      "status": "squad",
+      "otherClub": "Angers",
+      "otherTeam": "angers"
+    },
+    {
+      "number": 10,
+      "player": "cgepft",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "t4pxj8",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "xx9nfn",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "9bwqrh",
+      "status": "squad",
+      "otherClub": "Vitória S.C."
+    },
+    {
+      "number": 15,
+      "player": "wceb9g",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "x9kwcn",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ejmd7x",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "gadayg",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "556asa",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "j56x5a",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "g486dp",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "k3gdfb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5h27hw",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xgz9x5",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "rdvdnk",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "qkrbny",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "3kbjk7",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "tx7ytk",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "c6nbax",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "xz7yzr",
+      "status": "squad",
+      "otherClub": "İstanbul Başakşehir"
+    },
+    {
+      "number": 40,
+      "player": "dkmgq3",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "6fv7e4",
+      "status": "squad",
+      "otherClub": "Angers",
+      "otherTeam": "angers"
+    },
+    {
+      "number": null,
+      "player": "qj5jjd",
+      "status": "loaned-out",
+      "otherClub": "Guingamp",
+      "otherTeam": "guingamp"
+    },
+    {
+      "number": null,
+      "player": "jm4p4b",
+      "status": "loaned-out",
+      "otherClub": "AC Ajaccio"
+    },
+    {
+      "number": null,
+      "player": "mv22gk",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    }
+  ]
+}

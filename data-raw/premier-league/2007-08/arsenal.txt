@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Arsenal_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jens Lehmann|GK|Germany|wiki=Jens Lehmann
+2|Abou Diaby|MF|France|wiki=Abou Diaby
+3|Bacary Sagna|DF|France|wiki=Bacary Sagna
+4|Cesc Fàbregas|MF|Spain|wiki=Cesc Fàbregas
+5|Kolo Touré|DF|Ivory Coast|wiki=Kolo Touré
+6|Philippe Senderos|DF|Switzerland|wiki=Philippe Senderos
+7|Tomáš Rosický|MF|Czech Republic|wiki=Tomáš Rosický
+8|Lassana Diarra|MF|France|wiki=Lassana Diarra
+9|Eduardo|FW|Croatia|wiki=Eduardo da Silva
+10|William Gallas|DF|France|wiki=William Gallas
+11|Robin van Persie|FW|Netherlands|wiki=Robin van Persie
+13|Alexander Hleb|MF|Belarus|wiki=Alexander Hleb
+15|Denílson|MF|Brazil|wiki=Denílson Pereira Neves
+16|Mathieu Flamini|MF|France|wiki=Mathieu Flamini
+17|Alex Song|MF|Cameroon|wiki=Alex Song
+19|Gilberto Silva|MF|Brazil|wiki=Gilberto Silva
+20|Johan Djourou|DF|Switzerland|wiki=Johan Djourou
+21|Łukasz Fabiański|GK|Poland|wiki=Łukasz Fabiański
+22|Gaël Clichy|DF|France|wiki=Gaël Clichy
+24|Manuel Almunia|GK|Spain|wiki=Manuel Almunia
+25|Emmanuel Adebayor|FW|Togo|wiki=Emmanuel Adebayor
+26|Nicklas Bendtner|FW|Denmark|wiki=Nicklas Bendtner
+27|Emmanuel Eboué|DF|Ivory Coast|wiki=Emmanuel Eboué
+30|Armand Traoré|DF|France|wiki=Armand Traoré
+31|Justin Hoyte|DF|England|wiki=Justin Hoyte
+32|Theo Walcott|FW|England|wiki=Theo Walcott
+33|Matthew Connolly|DF|England|wiki=Matthew Connolly
+34|Kieran Gibbs|DF|England|wiki=Kieran Gibbs
+36|Mark Randall|MF|England|wiki=Mark Randall (footballer)
+39|Henri Lansbury|MF|England|wiki=Henri Lansbury
+40|Vito Mannone|GK|Italy|wiki=Vito Mannone
+42|Fran Mérida|MF|Spain|wiki=Fran Mérida
+43|Nacer Barazite|MF|Netherlands|wiki=Nacer Barazite
+46|Kerrea Gilbert|DF|England|wiki=Kerrea Gilbert

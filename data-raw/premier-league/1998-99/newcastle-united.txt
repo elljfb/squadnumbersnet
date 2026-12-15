@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_Newcastle_United_F.C._season
+# verified: false
+# captain: Alan Shearer
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+2|Warren Barton|DF|England|wiki=Warren Barton
+3|Stuart Pearce|DF|England|wiki=Stuart Pearce
+4|Didier Domi|DF|France|wiki=Didier Domi
+5|Alessandro Pistone|DF|Italy|wiki=Alessandro Pistone
+6|Steve Howey|DF|England|wiki=Steve Howey (footballer)
+7|Rob Lee|MF|England|wiki=Rob Lee
+9|Alan Shearer|FW|England|wiki=Alan Shearer
+10|Silvio Marić|MF|Croatia|wiki=Silvio Marić
+11|Gary Speed|MF|Wales|wiki=Gary Speed
+12|Dietmar Hamann|MF|Germany|wiki=Dietmar Hamann
+13|Steve Harper|GK|England|wiki=Steve Harper
+14|Temur Ketsbaia|MF|Georgia|wiki=Temur Ketsbaia
+15|Georgios Georgiadis|MF|Greece|wiki=Georgios Georgiadis (footballer, born 1972)
+16|Laurent Charvet|DF|France|wiki=Laurent Charvet
+17|Stephen Glass|MF|Scotland|wiki=Stephen Glass (footballer)
+18|Louis Saha|FW|France|wiki=Louis Saha
+20|Duncan Ferguson|FW|Scotland|wiki=Duncan Ferguson
+21|Carl Serrant|DF|England|wiki=Carl Serrant
+24|Nolberto Solano|MF|Peru|wiki=Nolberto Solano
+25|Paul Dalglish|FW|Scotland|wiki=Paul Dalglish
+27|Philippe Albert|DF|Belgium|wiki=Philippe Albert
+28|Aaron Hughes|DF|Northern Ireland|wiki=Aaron Hughes
+29|Garry Brady|MF|Scotland|wiki=Garry Brady
+33|David Beharall|DF|England|wiki=David Beharall
+34|Nikos Dabizas|DF|Greece|wiki=Nikos Dabizas
+36|Jamie McClen|MF|England|wiki=Jamie McClen
+38|Andy Griffin|DF|England|wiki=Andy Griffin
+40|Andreas Andersson|FW|Sweden|wiki=Andreas Andersson (footballer, born 1974)
+-|Juan Carlos Martin|GK|Unknown|wiki=Juan Carlos Martin (footballer)
+-|Marc Ziegler|GK|Germany|wiki=Marc Ziegler
+-|Miguel Aguilar|MF|Unknown
+[left]
+4|David Batty|MF|England|wiki=David Batty|club=Leeds United
+8|Stéphane Guivarc'h|FW|France|wiki=Stéphane Guivarc'h|club=Rangers
+10|John Barnes|MF|England|wiki=John Barnes (footballer)|club=Charlton Athletic
+18|Keith Gillespie|MF|Northern Ireland|wiki=Keith Gillespie|club=Blackburn Rovers
+19|Steve Watson|DF|England|wiki=Steve Watson|club=Aston Villa
+-|Bjarni Guðjónsson|MF|Iceland|wiki=Bjarni Guðjónsson
+-|David Terrier|DF|France|wiki=David Terrier|club=Nice

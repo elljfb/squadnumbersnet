@@ -1,0 +1,45 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Cesena_2010-2011
+# verified: false
+# captain: Giuseppe Colucci
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Francesco Antonioli|GK|Italy|wiki=Francesco Antonioli
+3|Maximiliano Pellegrino|DF|Argentina|wiki=Maximiliano Pellegrino
+4|Stephen Appiah|MF|Ghana|wiki=Stephen Appiah
+5|Felipe Dalbelo|DF|Brazil|wiki=Felipe (footballer, born July 1984)
+6|Maurizio Lauro|DF|Italy|wiki=Maurizio Lauro
+7|Roope Riski|FW|Finland|wiki=Roope Riski
+8|Fabio Caserta|MF|Italy|wiki=Fabio Caserta
+9|Gabriele Paonessa|MF|Italy|wiki=Gabriele Paonessa
+10|Luis Antonio Jiménez|MF|Chile|wiki=Luis Jiménez (footballer, born 1984)
+11|Igor Budan|FW|Croatia|wiki=Igor Budan
+13|Ivan Fatić|DF|Montenegro|wiki=Ivan Fatić
+14|Giuseppe Colucci|MF|Italy|wiki=Giuseppe Colucci (footballer)
+15|Yohan Benalouane|DF|Tunisia|wiki=Yohan Benalouane
+17|Dominique Malonga|FW|France|wiki=Dominique Malonga (footballer)
+18|Marco Parolo|MF|Italy|wiki=Marco Parolo
+19|Nicolás Gorobsov|MF|Argentina|wiki=Nicolás Gorobsov
+20|David Meza Colli|MF|Paraguay|wiki=David Meza (footballer)
+22|Jusu Karvonen|MF|Finland
+23|Emanuele Giaccherini|FW|Italy|wiki=Emanuele Giaccherini
+24|Paolo Sammarco|MF|Italy|wiki=Paolo Sammarco
+25|Steve von Bergen|DF|Switzerland|wiki=Steve von Bergen
+29|Hernan Dellafiore|DF|Italy|wiki=Paolo Dellafiore
+30|Alejandro Rodríguez|FW|Spain|wiki=Alejandro Rodríguez (footballer, born 1991)
+31|Emanuele Fonte|DF|Italy
+33|Alex Calderoni|GK|Italy|wiki=Alex Calderoni
+44|Luigi Piangerelli|MF|Italy|wiki=Luigi Piangerelli
+46|Davide Santon|DF|Italy|wiki=Davide Santon
+70|Erjon Bogdani|FW|Albania|wiki=Erjon Bogdani
+77|Luca Ceccarelli|DF|Italy|wiki=Luca Ceccarelli (footballer, born 24 March 1983)
+84|Alessandro Rosina|FW|Italy|wiki=Alessandro Rosina
+86|Aldo Simoncini|GK|San Marino|wiki=Aldo Junior Simoncini
+92|Matteo Grandi|GK|Italy|wiki=Matteo Grandi
+[left]
+5|Yūto Nagatomo|DF|Japan|wiki=Yūto Nagatomo
+7|Ezequiel Schelotto|FW|Italy|wiki=Ezequiel Schelotto
+16|Odion Ighalo|FW|Nigeria|wiki=Odion Ighalo
+22|Franco Chiavarini|FW|Argentina|wiki=Franco Chiavarini
+27|Martin Petráš|DF|Slovakia|wiki=Martin Petráš
+28|Diego Cavalieri|GK|Brazil|wiki=Diego Cavalieri

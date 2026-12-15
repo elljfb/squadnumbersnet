@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import TeamMark from '../../../components/TeamMark.astro';
+import SquadView from '../../../components/SquadView.astro';
+import { squadsFor, url, type Squad } from '../../../lib/data';
+
+export async function getStaticPaths() {
+  const squads = await squadsFor({});
+  // A team plays in one league per season, so (team, season) is unique.
+  return squads.map((squad) => ({ params: { team: squad.team.id, season: squad.season.id }, props: { squad } }));
+}
+
+const { squad } = Astro.props as { squad: Squad };
+const { team, season } = squad;
+---
+<BaseLayout
+  title={`${team.name} squad numbers ${season.label}`}
+  description={`${team.name} ${season.label} squad numbers: every first-team shirt number in the ${squad.competition.name}, plus players out on loan.`}
+>
+  <div class="wrap">
+    <header class="page-head">
+      <Breadcrumbs items={[
+        { label: squad.competition.name, href: url.league(squad.competition) },
+        { label: season.label, href: url.leagueSeason(squad.competition, season) },
+        { label: team.name },
+      ]} />
+      <div style="display:flex;align-items:center;gap:1rem">
+        <TeamMark team={team} size="lg" />
+        <h1 style="margin:0">{team.name} squad numbers {season.label}</h1>
+      </div>
+    </header>
+    <SquadView squad={squad} />
+    <p style="margin-top:2rem"><a href={url.team(team)}>{team.name} overview</a> · <a href={url.leagueSeason(squad.competition, season)}>All {squad.competition.name} {season.label} squads →</a></p>
+  </div>
+</BaseLayout>

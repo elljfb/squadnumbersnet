@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Udinese_Calcio_season
+# verified: false
+# captain: Antonio Di Natale
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Željko Brkić|GK|Serbia|wiki=Željko Brkić
+3|Allan|MF|Brazil|wiki=Allan (footballer, born 1991)
+4|Gabriele Angella|DF|Italy|wiki=Gabriele Angella
+5|Danilo|DF|Brazil|wiki=Danilo Larangeira
+6|Marco Faraoni|DF|Italy|wiki=Marco Davide Faraoni
+7|Emmanuel Agyemang-Badu|MF|Ghana|wiki=Emmanuel Agyemang-Badu
+8|Dušan Basta|DF|Serbia|wiki=Dušan Basta
+9|Barreto|FW|Brazil|wiki=Paulo Vitor Barreto
+10|Antonio Di Natale|FW|Italy|wiki=Antonio Di Natale
+11|Maurizio Domizzi|DF|Italy|wiki=Maurizio Domizzi
+13|Mathias Ranégie|FW|Sweden|wiki=Mathias Ranégie
+13|Neuton|DF|Brazil|wiki=Neuton
+15|Diego Rodríguez|MF|Uruguay|wiki=Diego Martín Rodríguez
+16|Andrea Coda|DF|Italy|wiki=Andrea Coda
+17|Medhi Benatia|DF|Morocco|wiki=Medhi Benatia
+18|Cristian Battocchio|MF|Italy|wiki=Cristian Battocchio
+21|Andrea Lazzari|MF|Italy|wiki=Andrea Lazzari (footballer)
+22|Orestis Karnezis|GK|Greece|wiki=Orestis Karnezis
+22|Rafael Romo|GK|Venezuela|wiki=Rafael Romo
+23|Matías Campos|MF|Chile|wiki=Matías Campos Toro
+24|Luis Muriel|FW|Colombia|wiki=Luis Muriel
+25|Daniele Padelli|GK|Italy|wiki=Daniele Padelli
+26|Giovanni Pasquale|DF|Italy|wiki=Giovanni Pasquale
+27|Pablo Armero|DF|Colombia|wiki=Pablo Armero
+31|Diego Fabbrini|FW|Italy|wiki=Diego Fabbrini
+34|Gabriel Silva|DF|Brazil|wiki=Gabriel Silva (footballer, born 1991)
+37|Roberto Pereyra|MF|Argentina|wiki=Roberto Pereyra
+52|Alexander Merkel|MF|Germany|wiki=Alexander Merkel
+66|Giampiero Pinzi|MF|Italy|wiki=Giampiero Pinzi
+75|Thomas Heurtaux|DF|France|wiki=Thomas Heurtaux
+77|Maicosuel|MF|Brazil|wiki=Maicosuel
+88|Willians|MF|Brazil|wiki=Willians Domingos Fernandes
+93|Wojciech Pawłowski|GK|Poland|wiki=Wojciech Pawłowski
+94|Piotr Zieliński|DF|Poland|wiki=Piotr Zieliński

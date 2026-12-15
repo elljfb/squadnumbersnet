@@ -1,0 +1,149 @@
+{
+  "season": "1999-00",
+  "competition": "ligue-1",
+  "team": "bastia",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_SC_Bastia_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "2vq84m",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "aw9fd6",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8xjff5",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5zha5x",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "w9jedj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "v428hk",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "stb78e",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "9by4pr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "t69hv6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "v25qg9",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "tpckc8",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "2j6xy3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3f8e5p",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "c46wdx",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "23msg8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "rk93x7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "v4kmst",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "zdwdvn",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rt8s5y",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "st7tpb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bam8xa",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "8vz9g9",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tst7vh",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "5zd6z9",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "79dmpa",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "4ek7bc",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "vy85yx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "nakrcf",
+      "status": "squad"
+    }
+  ]
+}

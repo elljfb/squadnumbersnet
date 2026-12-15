@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Valencia_CF_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jaume Doménech|GK|Spain|wiki=Jaume Doménech
+2|Maxi Caufriez|DF|Belgium|wiki=Maximiliano Caufriez
+3|Cristhian Mosquera|DF|Spain|wiki=Cristhian Mosquera
+4|Mouctar Diakhaby|DF|Guinea|wiki=Mouctar Diakhaby
+5|Enzo Barrenechea|MF|Argentina|wiki=Enzo Barrenechea
+6|Hugo Guillamón|MF|Spain|wiki=Hugo Guillamón
+7|Sergi Canós|FW|Spain|wiki=Sergi Canós
+8|Javi Guerra|MF|Spain|wiki=Javier Guerra Moreno
+9|Hugo Duro|FW|Spain|wiki=Hugo Duro
+10|André Almeida|MF|Portugal|wiki=André Almeida (footballer, born 2000)
+11|Rafa Mir|FW|Spain|wiki=Rafa Mir
+12|Thierry Correia|DF|Portugal|wiki=Thierry Correia
+13|Stole Dimitrievski|GK|North Macedonia|wiki=Stole Dimitrievski
+14|José Gayà|DF|Spain|wiki=José Gayà
+15|César Tárrega|DF|Spain|wiki=César Tárrega
+16|Diego López|MF|Spain|wiki=Diego López (footballer, born May 2002)
+17|Dani Gómez|FW|Spain|wiki=Dani Gómez (footballer, born 1998)
+18|Pepelu|MF|Spain|wiki=Pepelu
+20|Dimitri Foulquier|DF|Guadeloupe|wiki=Dimitri Foulquier
+21|Jesús Vázquez|DF|Spain|wiki=Jesús Vázquez (footballer, born 2003)
+22|Luis Rioja|FW|Spain|wiki=Luis Rioja
+23|Fran Pérez|MF|Spain|wiki=Fran Pérez (footballer, born 2002)
+24|Yarek|DF|Spain|wiki=Yarek Gąsiorowski
+25|Giorgi Mamardashvili|GK|Georgia|wiki=Giorgi Mamardashvili
+30|Germán Valera|FW|Spain|wiki=Germán Valera
+[loaned-out]
+-|Alberto Marí|FW|Spain|wiki=Alberto Marí|club=Zaragoza
+-|Cenk Özkacar|DF|Turkey|wiki=Cenk Özkacar|club=Valladolid
+-|Cristian Rivero|GK|Spain|wiki=Cristian Rivero (footballer)|club=Albacete
+-|Eray Cömert|DF|Switzerland|wiki=Eray Cömert|club=Valladolid
+-|Hugo González|FW|Spain|wiki=Hugo González (Spanish footballer)|club=Cartagena

@@ -1,0 +1,58 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_US_Sassuolo_Calcio_season
+# verified: false
+# captain: Gian Marco Ferrari
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+3|Riccardo Marchizza|DF|Italy|wiki=Riccardo Marchizza
+6|Rogério|DF|Brazil|wiki=Rogério (footballer, born 1998)
+7|Matheus Henrique|MF|Brazil|wiki=Matheus Henrique
+8|Abdou Harroui|MF|Morocco|wiki=Abdou Harroui
+9|Andrea Pinamonti|FW|Italy|wiki=Andrea Pinamonti|club=Inter Milan
+10|Domenico Berardi|FW|Italy|wiki=Domenico Berardi
+11|Agustín Álvarez|FW|Uruguay|wiki=Agustín Álvarez (footballer, born May 2001)
+13|Gian Marco Ferrari|DF|Italy|wiki=Gian Marco Ferrari
+14|Pedro Obiang|MF|Equatorial Guinea|wiki=Pedro Obiang
+15|Emil Konradsen Ceide|FW|Norway|wiki=Emil Konradsen Ceide
+16|Davide Frattesi|MF|Italy|wiki=Davide Frattesi
+17|Mert Müldür|DF|Turkey|wiki=Mert Müldür
+19|Filippo Romagna|DF|Italy|wiki=Filippo Romagna
+20|Nedim Bajrami|MF|Albania|wiki=Nedim Bajrami|club=Empoli
+21|Nadir Zortea|DF|Italy|wiki=Nadir Zortea|club=Atalanta
+22|Jeremy Toljan|DF|Germany|wiki=Jeremy Toljan
+25|Gianluca Pegolo|GK|Italy|wiki=Gianluca Pegolo
+27|Maxime Lopez|MF|France|wiki=Maxime Lopez
+28|Martin Erlić|DF|Croatia|wiki=Martin Erlić
+30|Gioele Zacchi|GK|Italy|wiki=Gioele Zacchi
+35|Luca D'Andrea|MF|Italy|wiki=Luca D'Andrea
+42|Kristian Thorstvedt|MF|Norway|wiki=Kristian Thorstvedt
+44|Ruan|DF|Brazil|wiki=Ruan Tressoldi
+45|Armand Laurienté|FW|France|wiki=Armand Laurienté
+47|Andrea Consigli|GK|Italy|wiki=Andrea Consigli
+64|Alessandro Russo|GK|Italy|wiki=Alessandro Russo (footballer, born 2001)
+92|Grégoire Defrel|FW|France|wiki=Grégoire Defrel
+[loaned-out]
+-|Alessandro Mercati|MF|Italy|wiki=Alessandro Mercati|club=Carrarese
+-|Andrea Ghion|MF|Italy|wiki=Andrea Ghion|club=Catanzaro
+-|Andrei Mărginean|MF|Romania|wiki=Andrei Mărginean|club=Novara
+-|Federico Artioli|MF|Italy|wiki=Federico Artioli|club=Pergolettese
+-|Giacomo Manzari|FW|Italy|wiki=Giacomo Manzari|club=Frosinone
+-|Giacomo Raspadori|FW|Italy|wiki=Giacomo Raspadori|club=Napoli
+-|Giacomo Satalino|GK|Italy|wiki=Giacomo Satalino|club=Carrarese
+-|Giorgos Kyriakopoulos|DF|Greece|wiki=Giorgos Kyriakopoulos|club=Bologna
+-|Hamed Traorè|MF|Ivory Coast|wiki=Hamed Traorè|club=Bournemouth
+-|Jacopo Pellegrini|FW|Italy|wiki=Jacopo Pellegrini|club=Reggiana
+-|Janis Antiste|FW|France|wiki=Janis Antiste|club=Amiens
+-|Kaan Ayhan|DF|Turkey|wiki=Kaan Ayhan|club=Galatasaray
+-|Luca Moro|FW|Italy|wiki=Luca Moro (footballer)|club=Frosinone
+-|Luigi Samele|FW|Italy|wiki=Luigi Samele (footballer)|club=Audace Cerignola
+-|Manuel Locatelli|MF|Italy|wiki=Manuel Locatelli|club=Juventus
+-|Marco Sala|MF|Italy|wiki=Marco Sala (footballer, born 1999)|club=Palermo
+-|Matteo Campani|GK|Italy|wiki=Matteo Campani|club=Vis Pesaro
+-|Matteo Pinelli|DF|Italy|wiki=Matteo Pinelli|club=Fidelis Andria
+-|Matteo Saccani|DF|Italy|wiki=Matteo Saccani|club=Pergolettese
+-|Riccardo Ciervo|FW|Italy|wiki=Riccardo Ciervo|club=Venezia
+-|Ryan Flamingo|DF|Netherlands|wiki=Ryan Flamingo|club=Vitesse
+-|Samuele Vitale|GK|Italy|wiki=Samuele Vitale|club=Gelbison
+-|Stefano Piccinini|DF|Italy|wiki=Stefano Piccinini|club=Pergolettese
+-|Stefano Turati|GK|Italy|wiki=Stefano Turati|club=Frosinone
+-|Yeferson Paz|DF|Colombia|wiki=Yeferson Paz|club=Perugia

@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_Chelsea_F.C._season
+# verified: false
+# captain: Dennis Wise
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ed de Goey|GK|Netherlands|wiki=Ed de Goey
+2|Dan Petrescu|DF|Romania|wiki=Dan Petrescu
+3|Celestine Babayaro|DF|Nigeria|wiki=Celestine Babayaro
+4|Jes Høgh|DF|Denmark|wiki=Jes Høgh
+5|Frank Leboeuf|DF|France|wiki=Frank Leboeuf
+6|Marcel Desailly|DF|France|wiki=Marcel Desailly
+7|Didier Deschamps|MF|France|wiki=Didier Deschamps
+8|Gus Poyet|MF|Uruguay|wiki=Gus Poyet
+9|Chris Sutton|FW|England|wiki=Chris Sutton
+11|Dennis Wise|MF|England|wiki=Dennis Wise
+12|Bjarne Goldbæk|MF|Denmark|wiki=Bjarne Goldbæk
+13|Kevin Hitchcock|GK|England|wiki=Kevin Hitchcock
+14|Graeme Le Saux|DF|England|wiki=Graeme Le Saux
+15|Mario Melchiot|DF|Netherlands|wiki=Mario Melchiot
+16|Roberto Di Matteo|MF|Italy|wiki=Roberto Di Matteo
+17|Albert Ferrer|DF|Spain|wiki=Albert Ferrer
+18|Gabriele Ambrosetti|MF|Italy|wiki=Gabriele Ambrosetti
+19|Tore Andre Flo|FW|Norway|wiki=Tore Andre Flo
+19|Tore André Flo|FW|Norway|wiki=Tore André Flo
+20|Jody Morris|MF|England|wiki=Jody Morris
+21|Bernard Lambourde|DF|France|wiki=Bernard Lambourde
+22|Mark Nicholls|FW|England|wiki=Mark Nicholls (footballer)
+24|Samuele Dalla Bona|MF|Italy|wiki=Samuele Dalla Bona
+25|Gianfranco Zola|FW|Italy|wiki=Gianfranco Zola
+26|John Terry|DF|England|wiki=John Terry
+28|Rob Wolleaston|MF|England|wiki=Rob Wolleaston
+29|Neil Clement|DF|England|wiki=Neil Clement
+30|Emerson Thome|DF|Brazil|wiki=Emerson Thome
+31|George Weah|FW|Liberia|wiki=George Weah|club=Milan
+32|Mikael Forssell|FW|Finland|wiki=Mikael Forssell
+33|Luca Percassi|DF|Italy|wiki=Luca Percassi
+34|Jon Harley|DF|England|wiki=Jon Harley
+36|Leon Knight|FW|England|wiki=Leon Knight

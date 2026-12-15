@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Villarreal_CF_season
+# verified: false
+# captain: Marcos Senna
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sebastián Viera|GK|Uruguay|wiki=Sebastián Viera
+2|Gonzalo Rodríguez|DF|Argentina|wiki=Gonzalo Javier Rodríguez
+4|Diego Godín|DF|Uruguay|wiki=Diego Godín
+5|Joan Capdevila|DF|Spain|wiki=Joan Capdevila
+6|Sebastián Eguren|MF|Uruguay|wiki=Sebastián Eguren
+7|Robert Pires|MF|France|wiki=Robert Pires
+8|Santi Cazorla|MF|Spain|wiki=Santi Cazorla
+9|Guillermo Franco|FW|Mexico|wiki=Guillermo Franco
+10|Cani|MF|Spain|wiki=Rubén Gracia
+11|Ariel Ibagaza|MF|Argentina|wiki=Ariel Ibagaza
+12|Pascal Cygan|DF|France|wiki=Pascal Cygan
+13|Diego López|GK|Spain|wiki=Diego López Rodríguez
+14|Mati Fernández|MF|Chile|wiki=Matías Fernández (footballer, born 1986)
+15|Nihat|FW|Turkey|wiki=Nihat Kahveci
+16|Joseba Llorente|FW|Spain|wiki=Joseba Llorente
+17|Javi Venta|DF|Spain|wiki=Javier Rodríguez Venta
+18|Ángel|DF|Spain|wiki=Ángel López (footballer, born 1981)
+19|Marcos Senna|MF|Spain|wiki=Marcos Senna
+20|Fabricio Fuentes|DF|Argentina|wiki=Fabricio Fuentes
+21|Bruno Soriano|MF|Spain|wiki=Bruno Soriano Llido
+22|Giuseppe Rossi|FW|Italy|wiki=Giuseppe Rossi
+26|Juan Carlos|GK|Spain|wiki=Juan Carlos Sánchez Martínez
+27|Jordi Pablo|MF|Spain|wiki=Jordi Pablo Ripollés
+29|Mario Gaspar|DF|Spain|wiki=Mario Gaspar
+30|Joan Tomás|FW|Spain|wiki=Joan Tomás Campasol
+36|Kiko|DF|Spain|wiki=Francisco José Olivas Alba
+-|Jefferson Montero|MF|Ecuador|wiki=Jefferson Montero
+[loaned-out]
+-|Damián Escudero|MF|Argentina|wiki=Damián Escudero|club=Real Valladolid
+-|Jonathan Pereira|FW|Spain|wiki=Jonathan Pereira Rodríguez|club=Racing de Santander
+-|Jozy Altidore|FW|United States|wiki=Jozy Altidore|club=Xerez
+-|Marco Ruben|FW|Argentina|wiki=Marco Ruben|club=Huelva
+-|Marquitos|MF|Spain|wiki=Marcos García Barreno|club=Real Sociedad
+-|Mathias Vidangossy|FW|Chile|wiki=Mathias Vidangossy|club=Everton Viña del Mar
+-|Robert Flores|FW|Uruguay|wiki=Robert Mario Flores|club=River Plate

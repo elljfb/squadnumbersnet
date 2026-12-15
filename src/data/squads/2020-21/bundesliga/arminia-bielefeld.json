@@ -1,0 +1,195 @@
+{
+  "season": "2020-21",
+  "competition": "bundesliga",
+  "team": "arminia-bielefeld",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Arminia_Bielefeld_season",
+  "verified": false,
+  "captain": "h8v27a",
+  "entries": [
+    {
+      "number": 1,
+      "player": "kshgaf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "eczp5m",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "eg75cs",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2s7b2h",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5wy48e",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "cg5r57",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "pbxdwz",
+      "status": "squad",
+      "otherClub": "PSV"
+    },
+    {
+      "number": 9,
+      "player": "h8v27a",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fy5zn4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "63td62",
+      "status": "squad",
+      "otherClub": "RB Salzburg"
+    },
+    {
+      "number": 14,
+      "player": "8gydrs",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "mkj78j",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "w5y6ba",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kv37s7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "keq7vk",
+      "status": "squad",
+      "otherClub": "Augsburg"
+    },
+    {
+      "number": 19,
+      "player": "c73jsx",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "k5xzxy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "tqhbm2",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "w6gkny",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zqxk83",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ctv92c",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "vxzy9a",
+      "status": "squad",
+      "otherClub": "Anderlecht"
+    },
+    {
+      "number": 30,
+      "player": "7gnes8",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "djh4g6",
+      "status": "squad",
+      "otherClub": "Hertha BSC",
+      "otherTeam": "hertha-bsc"
+    },
+    {
+      "number": 33,
+      "player": "3vztcg",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "rdn8zj",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "kyafpp",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "w527pm",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "fw2tqm",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "gfag4f",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "m9krxp",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "98avrt",
+      "status": "loaned-out",
+      "otherClub": "Næstved Boldklub"
+    },
+    {
+      "number": null,
+      "player": "wqnfvn",
+      "status": "loaned-out",
+      "otherClub": "Wuppertaler SV"
+    },
+    {
+      "number": null,
+      "player": "ajg63z",
+      "status": "loaned-out",
+      "otherClub": "SV Lippstadt 08"
+    },
+    {
+      "number": null,
+      "player": "f3kvhq",
+      "status": "loaned-out",
+      "otherClub": "VfL Osnabrück"
+    }
+  ]
+}

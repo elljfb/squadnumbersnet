@@ -1,0 +1,210 @@
+{
+  "season": "2015-16",
+  "competition": "ligue-1",
+  "team": "marseille",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Olympique_de_Marseille_season",
+  "verified": false,
+  "captain": "kmkgqv",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9bhc7f",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ma3442",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 3,
+      "player": "dmbbpx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "55csan",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "gaaanj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "pej296",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "tkbqwt",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5z2ewn",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 10,
+      "player": "ed6rwv",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "hmk294",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "bn28jh",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "fmr9dn",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "dc5q27",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "feyjja",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xq9jp7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "935jxh",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 19,
+      "player": "z9w4jt",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "vp3pcx",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ng6qyn",
+      "status": "squad",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": 22,
+      "player": "cjf3me",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "85bz3e",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "7akpw3",
+      "status": "squad",
+      "otherClub": "Newcastle United",
+      "otherTeam": "newcastle-united"
+    },
+    {
+      "number": 25,
+      "player": "5g7at9",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 26,
+      "player": "k8b282",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "yhh8tc",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "g79qf5",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "r2rfaf",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kmkgqv",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "4dmxdq",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "d8xv22",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "dsgrza",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "a2x9x7",
+      "status": "loaned-out",
+      "otherClub": "Valenciennes",
+      "otherTeam": "valenciennes"
+    },
+    {
+      "number": null,
+      "player": "2r56hz",
+      "status": "loaned-out",
+      "otherClub": "Strasbourg",
+      "otherTeam": "strasbourg"
+    },
+    {
+      "number": null,
+      "player": "ttx8mx",
+      "status": "loaned-out",
+      "otherClub": "Dijon",
+      "otherTeam": "dijon"
+    },
+    {
+      "number": null,
+      "player": "wegvev",
+      "status": "loaned-out",
+      "otherClub": "Bourg-en-Bresse"
+    },
+    {
+      "number": null,
+      "player": "k2488e",
+      "status": "loaned-out",
+      "otherClub": "Club Africain"
+    }
+  ]
+}

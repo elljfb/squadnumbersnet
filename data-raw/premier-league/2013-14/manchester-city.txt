@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Joe Hart|GK|England|wiki=Joe Hart
+2|Micah Richards|DF|England|wiki=Micah Richards
+4|Vincent Kompany|DF|Belgium|wiki=Vincent Kompany
+5|Pablo Zabaleta|DF|Argentina|wiki=Pablo Zabaleta
+6|Joleon Lescott|DF|England|wiki=Joleon Lescott
+7|James Milner|MF|England|wiki=James Milner
+8|Samir Nasri|MF|France|wiki=Samir Nasri
+9|Álvaro Negredo|FW|Spain|wiki=Álvaro Negredo
+10|Edin Džeko|FW|Bosnia and Herzegovina|wiki=Edin Džeko
+11|Scott Sinclair|FW|England|wiki=Scott Sinclair
+13|Aleksandar Kolarov|DF|Serbia|wiki=Aleksandar Kolarov
+14|Javi García|MF|Spain|wiki=Javi García
+15|Jesús Navas|FW|Spain|wiki=Jesús Navas
+16|Sergio Agüero|FW|Argentina|wiki=Sergio Agüero
+17|Jack Rodwell|MF|England|wiki=Jack Rodwell
+18|Gareth Barry|MF|England|wiki=Gareth Barry
+21|David Silva|MF|Spain|wiki=David Silva
+22|Gaël Clichy|DF|France|wiki=Gaël Clichy
+25|Fernandinho|MF|Brazil|wiki=Fernandinho (footballer, born May 1985)
+26|Martín Demichelis|DF|Argentina|wiki=Martín Demichelis
+29|Richard Wright|GK|England|wiki=Richard Wright (footballer)
+30|Costel Pantilimon|GK|Romania|wiki=Costel Pantilimon
+33|Matija Nastasić|DF|Serbia|wiki=Matija Nastasić
+35|Stevan Jovetić|FW|Montenegro|wiki=Stevan Jovetić
+38|Dedryck Boyata|DF|Belgium|wiki=Dedryck Boyata
+42|Yaya Touré|MF|Ivory Coast|wiki=Yaya Touré
+52|Emyr Huws|MF|Wales|wiki=Emyr Huws
+60|John Guidetti|FW|Sweden|wiki=John Guidetti
+64|Marcos Lopes|FW|Portugal|wiki=Marcos Lopes

@@ -1,0 +1,234 @@
+{
+  "season": "2020-21",
+  "competition": "la-liga",
+  "team": "alaves",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Deportivo_Alav%C3%A9s_season",
+  "verified": false,
+  "captain": "fb778z",
+  "entries": [
+    {
+      "number": 1,
+      "player": "fb778z",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "g8hrbz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yxmaph",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "m5mhxh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7m5579",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "9k6k8p",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 7,
+      "player": "5nb2y5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "39vk7k",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "x3zzas",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4s54gq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "bys9j9",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "3m3bbw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "5qvzws",
+      "status": "squad",
+      "otherClub": "Palmeiras"
+    },
+    {
+      "number": 15,
+      "player": "wyftdh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ncr3ag",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "5z3qew",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "g6f28v",
+      "status": "squad",
+      "otherClub": "Athletic Bilbao",
+      "otherTeam": "athletic-bilbao"
+    },
+    {
+      "number": 18,
+      "player": "5x54bx",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wg2dh7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "fq5y63",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "263nvw",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "87f7nd",
+      "status": "squad",
+      "otherClub": "Newcastle United",
+      "otherTeam": "newcastle-united"
+    },
+    {
+      "number": 23,
+      "player": "b34b9w",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "9eybzw",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "j26thb",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9p49zn",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "gnbe6k",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "by4dgh",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "p39y45",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "5wywr8",
+      "status": "squad",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    },
+    {
+      "number": 37,
+      "player": "cdq9pd",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "jb8tcf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "q234xw",
+      "status": "loaned-out",
+      "otherClub": "Istra 1961"
+    },
+    {
+      "number": null,
+      "player": "bx77nw",
+      "status": "loaned-out",
+      "otherClub": "Albacete",
+      "otherTeam": "albacete"
+    },
+    {
+      "number": null,
+      "player": "gaetkj",
+      "status": "loaned-out",
+      "otherClub": "Istra 1961"
+    },
+    {
+      "number": null,
+      "player": "6nymhp",
+      "status": "loaned-out",
+      "otherClub": "Lugo"
+    },
+    {
+      "number": null,
+      "player": "dx6szf",
+      "status": "loaned-out",
+      "otherClub": "Ludogorets Razgrad"
+    },
+    {
+      "number": null,
+      "player": "g5x534",
+      "status": "loaned-out",
+      "otherClub": "Istra 1961"
+    },
+    {
+      "number": null,
+      "player": "evdwx4",
+      "status": "loaned-out",
+      "otherClub": "Istra 1961"
+    },
+    {
+      "number": null,
+      "player": "gp2ktn",
+      "status": "loaned-out",
+      "otherClub": "Osijek"
+    },
+    {
+      "number": null,
+      "player": "vz5ynb",
+      "status": "loaned-out",
+      "otherClub": "Sporting Gijón",
+      "otherTeam": "sporting-gijon"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "season": "2005-06",
+  "competition": "premier-league",
+  "team": "manchester-city",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Manchester_City_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "nfhvsz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gsw785",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "g2avk5",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "d8wj8s",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4sqm58",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "7eh4d3",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bq6x5b",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "y69p8j",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "e9xn9f",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4bq669",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "n77kmt",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qaswfh",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 16,
+      "player": "dv6jh2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "d7sq9k",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "pge6pm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "d5rprv",
+      "status": "squad",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": 20,
+      "player": "gbgky3",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "p3cmjy",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wzb5gm",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "cesgdm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "6s4f66",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "njcd8a",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "c757x6",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "pfb7ea",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "7e8hwp",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "2vw56y",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "j35hky",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "wdxgp6",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "kxjams",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "p8wv3w",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "8y8eh4",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "q7erkm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "h5yztb",
+      "status": "left",
+      "otherClub": "Liverpool",
+      "otherTeam": "liverpool"
+    },
+    {
+      "number": 20,
+      "player": "g9eyhd",
+      "status": "left"
+    },
+    {
+      "number": 31,
+      "player": "47dypa",
+      "status": "left",
+      "otherClub": "Mansfield Town"
+    }
+  ]
+}

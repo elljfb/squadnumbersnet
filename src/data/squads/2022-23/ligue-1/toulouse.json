@@ -1,0 +1,207 @@
+{
+  "season": "2022-23",
+  "competition": "ligue-1",
+  "team": "toulouse",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Toulouse_FC_season",
+  "verified": false,
+  "captain": "gsrf8v",
+  "entries": [
+    {
+      "number": 1,
+      "player": "dmpbqp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ee9zqj",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zhtc85",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rw77jq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ky78q6",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "3tk4qt",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qb9mtp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "nf5vv7",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wfg4zr",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "gsrf8v",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qnn4cp",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8vbftg",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "qs9pm5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "sn4g9e",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "vmefyf",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "fj8q7m",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "a7fqpe",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "5pyr5v",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "v4s7zq",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6dftcj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "c39gnn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5pwanf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "bdmf6n",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hv2bjn",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9t6n7p",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "cbtmtb",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "erkb5e",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "gswzyz",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "yayr79",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "a44y44",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "d4vg8s",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ed9g3m",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6twfhk",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "qzz52c",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "4qywwx",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "9sjd68",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zf5xhg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "v5wc74",
+      "status": "loaned-out",
+      "otherClub": "Quevilly-Rouen"
+    },
+    {
+      "number": null,
+      "player": "ksbty5",
+      "status": "loaned-out",
+      "otherClub": "Laval"
+    }
+  ]
+}

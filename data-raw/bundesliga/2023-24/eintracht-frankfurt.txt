@@ -1,0 +1,56 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Eintracht_Frankfurt_season
+# verified: false
+# captain: Sebastian Rode
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kevin Trapp|GK|Germany|wiki=Kevin Trapp
+3|Willian Pacho|DF|Ecuador|wiki=Willian Pacho
+4|Robin Koch|DF|Germany|wiki=Robin Koch|club=Leeds United
+5|Hrvoje Smolčić|DF|Croatia|wiki=Hrvoje Smolčić
+6|Kristijan Jakić|MF|Croatia|wiki=Kristijan Jakić
+7|Omar Marmoush|FW|Egypt|wiki=Omar Marmoush
+8|Farès Chaïbi|MF|Algeria|wiki=Farès Chaïbi
+9|Randal Kolo Muani|FW|France|wiki=Randal Kolo Muani
+9|Saša Kalajdžić|FW|Austria|wiki=Saša Kalajdžić|club=Wolverhampton Wanderers
+11|Faride Alidou|FW|Germany|wiki=Faride Alidou
+11|Hugo Ekitike|FW|France|wiki=Hugo Ekitike|club=Paris Saint-Germain
+15|Ellyes Skhiri|MF|Tunisia|wiki=Ellyes Skhiri
+16|Hugo Larsson|MF|Sweden|wiki=Hugo Larsson (footballer)
+17|Sebastian Rode|MF|Germany|wiki=Sebastian Rode
+18|Jessic Ngankam|FW|Germany|wiki=Jessic Ngankam
+19|Jean-Mattéo Bahoya|FW|France|wiki=Jean-Mattéo Bahoya
+19|Rafael Santos Borré|FW|Colombia|wiki=Rafael Santos Borré
+20|Makoto Hasebe|MF|Japan|wiki=Makoto Hasebe
+21|Lucas Alario|FW|Argentina|wiki=Lucas Alario
+22|Timothy Chandler|DF|United States|wiki=Timothy Chandler
+23|Jens Petter Hauge|MF|Norway|wiki=Jens Petter Hauge
+24|Aurélio Buta|DF|Portugal|wiki=Aurélio Buta
+25|Christopher Lenz|DF|Germany|wiki=Christopher Lenz
+25|Donny van de Beek|MF|Netherlands|wiki=Donny van de Beek|club=Manchester United
+26|Éric Junior Dina Ebimbe|MF|France|wiki=Éric Junior Dina Ebimbe
+27|Mario Götze|FW|Germany|wiki=Mario Götze
+28|Marcel Wenig|MF|Germany|wiki=Marcel Wenig
+29|Jesper Lindstrøm|MF|Denmark|wiki=Jesper Lindstrøm
+29|Niels Nkounkou|DF|France|wiki=Niels Nkounkou
+30|Paxten Aaronson|MF|United States|wiki=Paxten Aaronson
+31|Philipp Max|DF|Germany|wiki=Philipp Max
+32|Marko Mladenović|MF|Serbia
+33|Jens Grahl|GK|Germany|wiki=Jens Grahl
+34|Nnamdi Collins|DF|Germany|wiki=Nnamdi Collins
+35|Tuta|DF|Brazil|wiki=Tuta (footballer, born 1999)
+36|Ansgar Knauff|MF|Germany|wiki=Ansgar Knauff
+37|Sidney Raebiger|MF|Germany|wiki=Sidney Raebiger
+40|Kauã Santos|GK|Brazil
+41|Simon Simoni|GK|Albania|wiki=Simon Simoni
+42|Igor Matanović|FW|Croatia|wiki=Igor Matanović
+43|Noel Futkeu|FW|Germany
+44|Davis Bautista|DF|Ecuador
+45|Mehdi Loune|MF|Germany
+46|Dario Gebuhr|DF|Germany|wiki=Dario Gebuhr
+47|Elias Baum|DF|Germany|wiki=Elias Baum
+48|Nacho Ferri|FW|Spain|wiki=Nacho Ferri
+49|Harpreet Ghotra|MF|Germany
+[left]
+-|Antonio Foti|MF|Cyprus|wiki=Antonio Foti|club=Hannover 96
+-|Jérôme Onguéné|DF|Cameroon|wiki=Jérôme Onguéné|club=Servette
+-|Nathaniel Brown|DF|Germany|wiki=Nathaniel Brown (footballer)|club=1. FC Nürnberg

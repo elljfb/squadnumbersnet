@@ -1,0 +1,46 @@
+# source: https://it.wikipedia.org/wiki/Torino_Calcio_2001-2002
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Luca Bucci|GK|Italy|wiki=Luca Bucci
+2|Luigi Garzya|DF|Italy|wiki=Luigi Garzya
+3|Gianluca Comotto|DF|Italy|wiki=Gianluca Comotto
+4|Giorgio Venturin|MF|Italy|wiki=Giorgio Venturin
+5|Daniele Delli Carri|DF|Italy|wiki=Daniele Delli Carri
+6|Giovanni Lopez|DF|Italy|wiki=Giovanni Lopez
+7|José Franco|FW|Uruguay|wiki=José María Franco
+8|Alessio Scarchilli|MF|Italy|wiki=Alessio Scarchilli
+9|Cristiano Lucarelli|FW|Italy|wiki=Cristiano Lucarelli
+10|Massimo Brambilla|MF|Italy|wiki=Massimo Brambilla
+13|Antonino Asta|MF|Italy|wiki=Antonino Asta
+14|Luca Mezzano|DF|Italy|wiki=Luca Mezzano
+15|Simone Vergassola|MF|Italy|wiki=Simone Vergassola
+16|Stefano Sorrentino|GK|Italy|wiki=Stefano Sorrentino
+18|Fabio Quagliarella|FW|Italy|wiki=Fabio Quagliarella
+19|Paolo Rossi|FW|Italy
+20|Fabio Galante|DF|Italy|wiki=Fabio Galante
+22|Gabriele Paoletti|GK|Italy|wiki=Gabriele Paoletti
+23|Ronaldo Vanin|DF|Brazil|wiki=Ronaldo Vanin
+24|Akeem Omolade|FW|Nigeria|wiki=Akeem Omolade
+25|Benoît Cauet|MF|France|wiki=Benoît Cauet
+26|Alessandro Cibocchi|DF|Italy
+27|Daniele Martinelli|DF|Italy|wiki=Daniele Martinelli
+28|Riccardo Maspero|MF|Italy|wiki=Riccardo Maspero
+31|Paolo Castellini|DF|Italy|wiki=Paolo Castellini
+35|Stefano Fattori|DF|Italy|wiki=Stefano Fattori
+51|Diego De Ascentis|MF|Italy|wiki=Diego De Ascentis
+94|Marco Ferrante|FW|Italy|wiki=Marco Ferrante
+-|Abdullah Fusseini|MF|Ghana
+-|Alessandro Caparco|GK|Italy|wiki=Alessandro Caparco
+-|Riccardo Pagliuchi|DF|Italy
+[left]
+7|Pinga|FW|Brazil|wiki=Pinga (footballer, born 1981)
+11|Yksel Osmanovski|FW|Sweden|wiki=Yksel Osmanovski
+17|Riccardo Fissore|DF|Italy|wiki=Riccardo Fissore
+19|Franco Semioli|MF|Italy|wiki=Franco Semioli
+21|Simone Tiribocchi|FW|Italy|wiki=Simone Tiribocchi
+23|Mirko Cudini|DF|Italy|wiki=Mirko Cudini
+30|Emanuele Calaiò|FW|Italy|wiki=Emanuele Calaiò
+-|Gustavo Méndez|DF|Uruguay|wiki=Gustavo Méndez
+-|Krunoslav Jurčić|MF|Yugoslavia|wiki=Krunoslav Jurčić

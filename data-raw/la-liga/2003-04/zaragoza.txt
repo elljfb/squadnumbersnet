@@ -1,0 +1,36 @@
+# source: https://it.wikipedia.org/wiki/Real_Zaragoza_2003-2004
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|César Láinez|GK|Spain|wiki=César Láinez
+2|Jordi Ferrón|DF|Spain|wiki=Jordi Ferrón
+3|Miguel Rebosio|DF|Peru|wiki=Miguel Rebosio
+4|Luis Cuartero|DF|Spain|wiki=Luis Cuartero
+5|Álvaro|DF|Brazil|wiki=Álvaro (footballer, born 1977)
+6|Gabriel Milito|DF|Argentina|wiki=Gabriel Milito
+7|Luciano Galletti|FW|Argentina|wiki=Luciano Galletti
+8|Cani|MF|Spain|wiki=Cani (Spanish footballer)
+9|Yordi|FW|Spain|wiki=Yordi
+10|Sávio|MF|Brazil|wiki=Sávio (footballer, born 1974)
+11|Martín Vellisca|MF|Spain|wiki=Martín Vellisca
+12|Delio Toledo|DF|Paraguay|wiki=Delio Toledo
+13|Juanele|FW|Spain|wiki=Juanele
+14|Leonardo Ponzio|MF|Argentina|wiki=Leonardo Ponzio
+15|Corona|MF|Spain|wiki=Corona (footballer)
+16|Pablo Díaz|MF|Spain|wiki=Pablo Díaz (footballer, born 1971)
+17|José María Movilla|MF|Spain|wiki=José María Movilla
+18|Goran Drulić|FW|Serbia and Montenegro|wiki=Goran Drulić
+19|Jesús Muñoz|MF|Spain|wiki=Jesús Muñoz (footballer)
+20|David Villa|FW|Spain|wiki=David Villa
+21|David Almazán Abril|MF|Spain|wiki=David Pirri
+22|Iñaki Hurtado|FW|Spain|wiki=Iñaki Hurtado
+23|Daniel García Lara|FW|Spain|wiki=Dani García (footballer, born 1974)
+23|Francisco Jémez Martín|FW|Spain|wiki=Paco Jémez
+24|Fernando Soriano|MF|Spain|wiki=Fernando Soriano
+25|Raúl Valbuena|GK|Spain|wiki=Raúl Valbuena
+27|David Generelo|MF|Spain|wiki=David Generelo
+30|Jorge Zaparaín|GK|Spain
+32|Manuel Borja Calbar Simón|DF|Spain|wiki=Capi (footballer, born 1981)
+[left]
+17|Ibán Espadas|FW|Spain|wiki=Ibán Espadas

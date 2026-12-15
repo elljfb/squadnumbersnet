@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Stade_Rennais_FC_season
+# verified: false
+# captain: Damien Da Silva
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Romain Salin|GK|France|wiki=Romain Salin
+3|Damien Da Silva|DF|France|wiki=Damien Da Silva
+4|Gerzino Nyamsi|DF|France|wiki=Gerzino Nyamsi
+5|Souleyman Doumbia|DF|Ivory Coast|wiki=Souleyman Doumbia
+6|Jakob Johansson|MF|Sweden|wiki=Jakob Johansson
+7|Raphinha|MF|Brazil|wiki=Raphinha (footballer, born 1996)
+8|Clément Grenier|MF|France|wiki=Clément Grenier
+9|Jordan Siebatcheu|FW|France|wiki=Theoson Siebatcheu
+10|Rafik Guitane|MF|France|wiki=Rafik Guitane
+11|M'Baye Niang|FW|Senegal|wiki=M'Baye Niang
+12|James Léa Siliki|MF|France|wiki=James Léa Siliki
+14|Benjamin Bourigeaud|MF|France|wiki=Benjamin Bourigeaud
+15|Jérémy Morel|DF|Madagascar|wiki=Jérémy Morel
+16|Édouard Mendy|GK|Senegal|wiki=Édouard Mendy
+17|Faitout Maouassa|DF|France|wiki=Faitout Maouassa
+18|Eduardo Camavinga|MF|France|wiki=Eduardo Camavinga
+19|Metehan Güçlü|FW|Turkey|wiki=Metehan Güçlü
+20|Flavien Tait|MF|France|wiki=Flavien Tait
+21|Joris Gnagnon|DF|France|wiki=Joris Gnagnon|club=Sevilla
+22|Romain Del Castillo|FW|France|wiki=Romain Del Castillo
+23|Adrien Hunou|MF|France|wiki=Adrien Hunou
+25|Steven Nzonzi|MF|France|wiki=Steven Nzonzi|club=Roma
+26|Jérémy Gelin|DF|France|wiki=Jérémy Gelin
+27|Hamari Traoré|DF|Mali|wiki=Hamari Traoré
+28|Jonas Martin|MF|France|wiki=Jonas Martin
+30|Pépé Bonet|GK|DR Congo|wiki=Pépé Bonet
+31|Sacha Boey|DF|France|wiki=Sacha Boey
+32|Lucas Da Cunha|FW|France|wiki=Lucas Da Cunha
+34|Yann Gboho|MF|France|wiki=Yann Gboho
+40|Tomáš Koubek|GK|Czech Republic|wiki=Tomáš Koubek
+-|Riffi Mandanda|GK|DR Congo|wiki=Riffi Mandanda
+[loaned-out]
+-|Armand Laurienté|FW|France|wiki=Armand Laurienté|club=Lorient
+-|Denis-Will Poha|MF|France|wiki=Denis-Will Poha|club=Vitória SC
+-|Jordan Tell|FW|France|wiki=Jordan Tell|club=Caen
+-|Lilian Brassier|DF|France|wiki=Lilian Brassier|club=Valenciennes
+-|Namakoro Diallo|DF|France|wiki=Namakoro Diallo|club=Avranches

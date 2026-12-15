@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/RB_Leipzig
+# verified: false
+# captain: David Raum
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Ørjan Nyland|GK|Norway|wiki=Ørjan Nyland
+2|Abdoul Koné|DF|France|wiki=Abdoul Koné
+3|Maxime Estève|DF|France|wiki=Maxime Estève
+4|Willi Orbán|DF|Hungary|wiki=Willi Orbán
+6|Ezechiel Banzuzi|MF|DR Congo|wiki=Ezechiel Banzuzi
+7|Antonio Nusa|FW|Norway|wiki=Antonio Nusa
+8|Assan Ouédraogo|MF|Germany|wiki=Assan Ouédraogo
+9|Marc Guiu|FW|Spain|wiki=Marc Guiu
+10|Brajan Gruda|MF|Germany|wiki=Brajan Gruda|club=Brighton & Hove Albion
+11|Johan Bakayoko|FW|Belgium|wiki=Johan Bakayoko
+13|Nicolas Seiwald|MF|Austria|wiki=Nicolas Seiwald
+14|Christoph Baumgartner|MF|Austria|wiki=Christoph Baumgartner
+16|Lukas Klostermann|DF|Germany|wiki=Lukas Klostermann
+17|Ridle Baku|DF|Germany|wiki=Ridle Baku
+20|Rocco Reitz|MF|Germany|wiki=Rocco Reitz
+21|Neil El Aynaoui|MF|Morocco|wiki=Neil El Aynaoui|club=Roma
+22|David Raum|DF|Germany|wiki=David Raum
+23|Castello Lukeba|DF|France|wiki=Castello Lukeba
+25|Leopold Zingerle|GK|Germany|wiki=Leopold Zingerle
+26|Maarten Vandevoordt|GK|Belgium|wiki=Maarten Vandevoordt
+27|Tidiam Gomis|FW|France|wiki=Tidiam Gomis
+28|Christopher Nkunku|FW|France|wiki=Christopher Nkunku|club=AC Milan
+30|Andrija Maksimović|MF|Serbia|wiki=Andrija Maksimović
+35|Max Finkgräfe|DF|Germany|wiki=Max Finkgräfe
+37|Benno Kaltefleiter|MF|Germany|wiki=Benno Kaltefleiter
+39|Benjamin Henrichs|DF|Germany|wiki=Benjamin Henrichs
+40|Rômulo|FW|Brazil|wiki=Rômulo Cardoso
+45|Samba Konaté|FW|France|wiki=Samba Konaté
+47|Viggo Gebel|MF|Germany|wiki=Viggo Gebel
+[loaned-out]
+-|Arthur Vermeeren|MF|Belgium|wiki=Arthur Vermeeren|club=Royal Antwerp
+-|Conrad Harder|FW|Denmark|wiki=Conrad Harder|club=Strasbourg
+-|El Chadaille Bitshiabu|DF|France|wiki=El Chadaille Bitshiabu|club=Galatasaray
+-|Eljif Elmas|MF|North Macedonia|wiki=Eljif Elmas|club=Atalanta
+-|Joyeux Masanka Bungi|DF|Belgium|wiki=Joyeux Masanka Bungi|club=VfB Stuttgart II
+-|Lutsharel Geertruida|DF|Netherlands|wiki=Lutsharel Geertruida|club=PSV
+-|Ota Yamamoto|FW|Japan|wiki=Ota Yamamoto|club=Omiya Ardija

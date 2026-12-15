@@ -1,0 +1,196 @@
+{
+  "season": "2018-19",
+  "competition": "bundesliga",
+  "team": "fortuna-dusseldorf",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Fortuna_D%C3%BCsseldorf_season",
+  "verified": false,
+  "captain": "b3jdq5",
+  "entries": [
+    {
+      "number": 1,
+      "player": "xb9z3n",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "skew9f",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fpwghz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "s3gk8s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "b3jdq5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "agasft",
+      "status": "squad",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 9,
+      "player": "wv575j",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "svggbn",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "eybhk6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "c28tcv",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6f5bs5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "pyrrjs",
+      "status": "squad",
+      "otherClub": "Brighton and Hove Albion"
+    },
+    {
+      "number": 16,
+      "player": "x45tb6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ffyrv3",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "b9n3rr",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "8cy9se",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 21,
+      "player": "9p6n9j",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "g2abwb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "tjngs5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "6ptwxz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xwxh5t",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "cmwdzp",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "83s8hq",
+      "status": "squad",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": 28,
+      "player": "w2grx8",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "x6nyxm",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "6kvjqv",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "m333c9",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "zkgqgy",
+      "status": "squad",
+      "otherClub": "Augsburg"
+    },
+    {
+      "number": 35,
+      "player": "eb6mne",
+      "status": "squad",
+      "otherClub": "VfB Stuttgart",
+      "otherTeam": "stuttgart"
+    },
+    {
+      "number": 38,
+      "player": "xpc6wa",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "t9vd4q",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "sne8e5",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "33nng9",
+      "status": "left",
+      "otherClub": "Wehen Wiesbaden"
+    },
+    {
+      "number": 27,
+      "player": "6hfwpy",
+      "status": "left"
+    },
+    {
+      "number": 36,
+      "player": "zqxk83",
+      "status": "left"
+    }
+  ]
+}

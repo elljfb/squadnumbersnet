@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_SSC_Napoli_season
+# verified: false
+# captain: Marek Hamšík
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rafael|GK|Brazil|wiki=Rafael Cabral
+2|Elseid Hysaj|DF|Albania|wiki=Elseid Hysaj
+3|Ivan Strinić|DF|Croatia|wiki=Ivan Strinić
+5|Allan|MF|Brazil|wiki=Allan (footballer, born 1991)
+6|Mirko Valdifiori|MF|Italy|wiki=Mirko Valdifiori
+7|José Callejón|FW|Spain|wiki=José Callejón
+8|Jorginho|MF|Italy|wiki=Jorginho (footballer, born December 1991)
+9|Gonzalo Higuaín|FW|Argentina|wiki=Gonzalo Higuaín
+11|Christian Maggio|DF|Italy|wiki=Christian Maggio
+14|Dries Mertens|FW|Belgium|wiki=Dries Mertens
+17|Marek Hamšík|MF|Slovakia|wiki=Marek Hamšík
+18|Vasco Regini|DF|Italy|wiki=Vasco Regini
+19|David López|MF|Spain|wiki=David López (footballer, born 1989)
+20|Jacopo Dezi|MF|Italy|wiki=Jacopo Dezi
+21|Vlad Chiricheș|DF|Romania|wiki=Vlad Chiricheș
+22|Gabriel|GK|Brazil|wiki=Gabriel (footballer, born September 1992)|club=Milan
+23|Manolo Gabbiadini|FW|Italy|wiki=Manolo Gabbiadini
+24|Lorenzo Insigne|FW|Italy|wiki=Lorenzo Insigne
+25|Pepe Reina|GK|Spain|wiki=Pepe Reina
+26|Kalidou Koulibaly|DF|Senegal|wiki=Kalidou Koulibaly
+31|Faouzi Ghoulam|DF|Algeria|wiki=Faouzi Ghoulam
+33|Raúl Albiol|DF|Spain|wiki=Raúl Albiol
+77|Omar El Kaddouri|MF|Morocco|wiki=Omar El Kaddouri
+88|Alberto Grassi|MF|Italy|wiki=Alberto Grassi
+94|Nathaniel Chalobah|MF|England|wiki=Nathaniel Chalobah|club=Chelsea
+96|Sebastiano Luperto|DF|Italy|wiki=Sebastiano Luperto

@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_West_Bromwich_Albion_F.C._season
+# verified: false
+# captain: Chris Brunt
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Scott Carson|GK|England|wiki=Scott Carson
+2|Joe Mattock|DF|England|wiki=Joe Mattock
+3|Jonas Olsson|DF|Sweden|wiki=Jonas Olsson (footballer, born 1983)
+4|Marek Čech|DF|Slovakia|wiki=Marek Čech (Slovak footballer)
+5|Somen Tchoyi|MF|Cameroon|wiki=Somen Tchoyi
+6|Pablo|DF|Spain|wiki=Pablo Ibáñez
+7|James Morrison|MF|Scotland|wiki=James Morrison (footballer)
+8|Giles Barnes|MF|England|wiki=Giles Barnes
+9|Roman Bednář|FW|Czech Republic|wiki=Roman Bednář
+10|Ishmael Miller|FW|England|wiki=Ishmael Miller
+11|Chris Brunt|MF|Northern Ireland|wiki=Chris Brunt
+12|Steven Reid|MF|Republic of Ireland|wiki=Steven Reid
+13|Boaz Myhill|GK|Wales|wiki=Boaz Myhill
+14|Jerome Thomas|MF|England|wiki=Jerome Thomas
+15|Chris Wood|FW|New Zealand|wiki=Chris Wood (footballer, born 1991)
+16|Luke Moore|FW|England|wiki=Luke Moore
+17|Graham Dorrans|MF|Scotland|wiki=Graham Dorrans
+18|Carlos Vela|FW|Mexico|wiki=Carlos Vela|club=Arsenal
+19|Luke Daniels|GK|England|wiki=Luke Daniels
+20|Nicky Shorey|DF|England|wiki=Nicky Shorey
+21|Youssouf Mulumbu|MF|DR Congo|wiki=Youssouf Mulumbu
+22|Gianni Zuiverloon|DF|Netherlands|wiki=Gianni Zuiverloon
+23|Abdoulaye Méïté|DF|Ivory Coast|wiki=Abdoulaye Méïté
+24|Peter Odemwingie|FW|Nigeria|wiki=Peter Odemwingie
+25|Leon Barnett|DF|England|wiki=Leon Barnett
+26|James Hurst|DF|England|wiki=James Hurst (footballer)
+27|Sam Mantom|MF|England|wiki=Sam Mantom
+28|Marc-Antoine Fortuné|FW|French Guiana|wiki=Marc-Antoine Fortuné
+29|George Thorne|MF|England|wiki=George Thorne (footballer)
+30|Gabriel Tamaș|DF|Romania|wiki=Gabriel Tamaș
+31|Simon Cox|FW|Republic of Ireland|wiki=Simon Cox (footballer, born 1987)
+32|Lateef Elford-Alliyu|FW|England|wiki=Lateef Elford-Alliyu
+33|Paul Scharner|MF|Austria|wiki=Paul Scharner
+34|Paul Downing|DF|England|wiki=Paul Downing (footballer)
+35|Romaine Sawyers|MF|England|wiki=Romaine Sawyers
+36|Gonzalo Jara|MF|Chile|wiki=Gonzalo Jara (footballer, born 1985)
+37|Kayleden Brown|FW|Wales|wiki=Kayleden Brown
+38|Saido Berahino|FW|England|wiki=Saido Berahino
+39|Ryan Allsop|GK|England|wiki=Ryan Allsop
+40|Dean Kiely|GK|Republic of Ireland|wiki=Dean Kiely
+[left]
+18|Reuben Reid|FW|England|wiki=Reuben Reid|club=Oldham Athletic

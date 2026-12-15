@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/1997%E2%80%9398_Bayer_04_Leverkusen_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rüdiger Vollborn|GK|Germany|wiki=Rüdiger Vollborn
+2|Robert Kovač|DF|Croatia|wiki=Robert Kovač
+3|Markus Happe|DF|Germany|wiki=Markus Happe
+4|Christian Wörns|DF|Germany|wiki=Christian Wörns
+5|Jens Nowotny|DF|Germany|wiki=Jens Nowotny
+6|Boris Živković|DF|Croatia|wiki=Boris Živković
+7|Niko Kovač|MF|Croatia|wiki=Niko Kovač
+9|Ulf Kirsten|FW|Germany|wiki=Ulf Kirsten
+10|Emerson|MF|Brazil|wiki=Emerson (footballer, born 1976)
+11|Erik Meijer|FW|Netherlands|wiki=Erik Meijer (footballer)
+12|Adam Ledwoń|MF|Poland|wiki=Adam Ledwoń
+14|Markus Feldhoff|FW|Germany|wiki=Markus Feldhoff
+15|Paulo Rink|FW|Brazil|wiki=Paulo Rink
+16|Martin Frýdek|MF|Czech Republic|wiki=Martin Frýdek
+17|Hans-Peter Lehnhoff|MF|Germany|wiki=Hans-Peter Lehnhoff
+19|Jan Heintze|DF|Denmark|wiki=Jan Heintze
+20|Dirk Lottner|MF|Germany|wiki=Dirk Lottner
+22|Stefan Beinlich|MF|Germany|wiki=Stefan Beinlich
+23|Dirk Heinen|GK|Germany|wiki=Dirk Heinen
+24|Sebastian Helbig|FW|Germany|wiki=Sebastian Helbig
+25|Thorsten Nehrbauer|MF|Germany|wiki=Thorsten Nehrbauer
+28|Carsten Ramelow|DF|Germany|wiki=Carsten Ramelow
+30|Manuel Cardoni|MF|Luxembourg|wiki=Manuel Cardoni
+31|Jörg Schmadtke|GK|Germany|wiki=Jörg Schmadtke
+-|Bent Skammelsrud|MF|Norway|wiki=Bent Skammelsrud
+[left]
+8|René Rydlewicz|MF|Germany|wiki=René Rydlewicz|club=Arminia Bielefeld
+21|Andreas Neuendorf|MF|Germany|wiki=Andreas Neuendorf|club=Hertha
+-|Claudio Reyna|MF|United States|wiki=Claudio Reyna|club=Wolfsburg

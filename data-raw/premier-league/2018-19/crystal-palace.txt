@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Crystal_Palace_F.C._season
+# verified: false
+# captain: Luka Milivojević
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Julián Speroni|GK|Argentina|wiki=Julián Speroni
+2|Joel Ward|DF|England|wiki=Joel Ward (footballer)
+3|Patrick van Aanholt|DF|Netherlands|wiki=Patrick van Aanholt
+4|Luka Milivojević|MF|Serbia|wiki=Luka Milivojević
+5|James Tomkins|DF|England|wiki=James Tomkins (footballer)
+6|Scott Dann|DF|England|wiki=Scott Dann
+7|Max Meyer|MF|Germany|wiki=Max Meyer (footballer)
+8|Cheikhou Kouyaté|MF|Senegal|wiki=Cheikhou Kouyaté
+9|Alexander Sørloth|FW|Norway|wiki=Alexander Sørloth
+10|Andros Townsend|MF|England|wiki=Andros Townsend
+11|Wilfried Zaha|FW|Ivory Coast|wiki=Wilfried Zaha
+12|Mamadou Sakho|DF|France|wiki=Mamadou Sakho
+13|Wayne Hennessey|GK|Wales|wiki=Wayne Hennessey
+14|Jordan Ayew|FW|Ghana|wiki=Jordan Ayew|club=Swansea City
+15|Jeffrey Schlupp|DF|Ghana|wiki=Jeffrey Schlupp
+17|Christian Benteke|FW|Belgium|wiki=Christian Benteke
+18|James McArthur|MF|Scotland|wiki=James McArthur
+20|Jonny Williams|MF|Wales|wiki=Jonny Williams
+21|Connor Wickham|FW|England|wiki=Connor Wickham
+22|Lucas Perri|GK|Brazil|club=São Paulo
+23|Michy Batshuayi|FW|Belgium|wiki=Michy Batshuayi|club=Chelsea
+25|Sullay Kaikai|MF|England|wiki=Sullay Kaikai
+26|Bakary Sako|MF|Mali|wiki=Bakary Sako
+27|Pape Souaré|DF|Senegal|wiki=Pape Souaré
+28|Luke Dreher|MF|England|wiki=Luke Dreher
+29|Aaron Wan-Bissaka|DF|England|wiki=Aaron Wan-Bissaka
+31|Vicente Guaita|GK|Spain|wiki=Vicente Guaita
+33|Ryan Inniss|DF|England|wiki=Ryan Inniss
+34|Martin Kelly|DF|England|wiki=Martin Kelly (footballer)
+35|Sam Woods|DF|England|wiki=Sam Woods (footballer)
+42|Jason Puncheon|MF|England|wiki=Jason Puncheon
+44|Jaïro Riedewald|MF|Netherlands|wiki=Jaïro Riedewald

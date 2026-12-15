@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Everton_F.C._season
+# verified: false
+# captain: Phil Neville
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ján Mucha|GK|Slovakia|wiki=Ján Mucha
+2|Tony Hibbert|DF|England|wiki=Tony Hibbert
+3|Leighton Baines|DF|England|wiki=Leighton Baines
+4|Darron Gibson|MF|Republic of Ireland|wiki=Darron Gibson
+5|John Heitinga|DF|Netherlands|wiki=John Heitinga
+6|Phil Jagielka|DF|England|wiki=Phil Jagielka
+7|Diniyar Bilyaletdinov|MF|Russia|wiki=Diniyar Bilyaletdinov
+7|Nikica Jelavić|FW|Croatia|wiki=Nikica Jelavić
+8|Louis Saha|FW|France|wiki=Louis Saha
+9|Landon Donovan|FW|United States|wiki=Landon Donovan
+10|Mikel Arteta|MF|Spain|wiki=Mikel Arteta
+10|Royston Drenthe|MF|Netherlands|wiki=Royston Drenthe|club=Real Madrid
+11|Denis Stracqualursi|FW|Argentina|wiki=Denis Stracqualursi|club=Tigre
+12|Marcus Hahnemann|GK|United States|wiki=Marcus Hahnemann
+14|James McFadden|FW|Scotland|wiki=James McFadden
+15|Sylvain Distin|DF|France|wiki=Sylvain Distin
+16|Jermaine Beckford|FW|England|wiki=Jermaine Beckford
+17|Tim Cahill|MF|Australia|wiki=Tim Cahill
+18|Phil Neville|DF|England|wiki=Phil Neville
+19|Magaye Gueye|FW|France|wiki=Magaye Gueye
+20|Ross Barkley|MF|England|wiki=Ross Barkley
+21|Leon Osman|MF|England|wiki=Leon Osman
+22|Steven Pienaar|MF|South Africa|wiki=Steven Pienaar|club=Tottenham Hotspur
+23|Séamus Coleman|DF|Republic of Ireland|wiki=Séamus Coleman
+24|Tim Howard|GK|United States|wiki=Tim Howard
+25|Marouane Fellaini|MF|Belgium|wiki=Marouane Fellaini
+26|Jack Rodwell|MF|England|wiki=Jack Rodwell
+27|Apostolos Vellios|FW|Greece|wiki=Apostolos Vellios
+28|Victor Anichebe|FW|Nigeria|wiki=Victor Anichebe
+29|João Silva|FW|Portugal|wiki=João Pedro Pereira Silva
+30|Francisco Júnior|MF|Portugal|wiki=Francisco Júnior
+31|Adam Forshaw|MF|England|wiki=Adam Forshaw
+34|Shane Duffy|DF|Republic of Ireland|wiki=Shane Duffy
+37|Jose Baxter|MF|England|wiki=Jose Baxter
+38|James Wallace|MF|England|wiki=James Wallace (footballer, born 1991)
+43|Conor McAleny|FW|England|wiki=Conor McAleny
+[loaned-out]
+6|Joseph Yobo|DF|Nigeria|wiki=Joseph Yobo|club=Fenerbahçe
+70|Araz Abdullayev|MF|Azerbaijan|wiki=Araz Abdullayev|club=Panionios

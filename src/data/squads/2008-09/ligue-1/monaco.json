@@ -1,0 +1,239 @@
+{
+  "season": "2008-09",
+  "competition": "ligue-1",
+  "team": "monaco",
+  "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_AS_Monaco_FC_season",
+  "verified": false,
+  "captain": "7pvmbh",
+  "entries": [
+    {
+      "number": 1,
+      "player": "x5pm27",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vk8fkx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "dmbbpx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "88eb96",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3t5rch",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "nxn83j",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vxtzxa",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ds3wqe",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "rdd5r5",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "d9zfyh",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "rxws8a",
+      "status": "squad",
+      "otherClub": "on loan"
+    },
+    {
+      "number": 11,
+      "player": "ase58c",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "w3pe9f",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "pdvsmp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "dgzve5",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8aak5e",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fzfgrd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dxar7e",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "c8wzve",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "565623",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "9yrz9d",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "jcm547",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "qbztjn",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "84mqm5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "bwg4c6",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "sncb6t",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4p3ngg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "amqx2k",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "brnded",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "qaca4n",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "pdd3c7",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "7pvmbh",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "3vn7ht",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "9kvfd4",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "ww7eyv",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "4zjh59",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "fhzddw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "kg9y6h",
+      "status": "loaned-out",
+      "otherClub": "Nimes"
+    },
+    {
+      "number": 22,
+      "player": "q9c6ke",
+      "status": "loaned-out",
+      "otherClub": "Internacional"
+    },
+    {
+      "number": 26,
+      "player": "pp44dj",
+      "status": "loaned-out",
+      "otherClub": "Le Havre",
+      "otherTeam": "le-havre"
+    },
+    {
+      "number": 27,
+      "player": "6fvbv7",
+      "status": "loaned-out",
+      "otherClub": "Rodez"
+    },
+    {
+      "number": 34,
+      "player": "c3p4p6",
+      "status": "loaned-out",
+      "otherClub": "Charleroi"
+    },
+    {
+      "number": null,
+      "player": "msanmh",
+      "status": "loaned-out",
+      "otherClub": "Atlas"
+    },
+    {
+      "number": null,
+      "player": "qzms9f",
+      "status": "loaned-out",
+      "otherClub": "Tubize"
+    }
+  ]
+}

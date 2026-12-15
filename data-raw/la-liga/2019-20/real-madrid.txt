@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Real_Madrid_CF_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alphonse Areola|GK|France|wiki=Alphonse Areola
+2|Dani Carvajal|DF|Spain|wiki=Dani Carvajal
+3|Éder Militão|DF|Brazil|wiki=Éder Militão
+4|Sergio Ramos|DF|Spain|wiki=Sergio Ramos
+5|Raphaël Varane|DF|France|wiki=Raphaël Varane
+6|Nacho|DF|Spain|wiki=Nacho (footballer, born 1990)
+7|Eden Hazard|FW|Belgium|wiki=Eden Hazard
+8|Toni Kroos|MF|Germany|wiki=Toni Kroos
+9|Karim Benzema|FW|France|wiki=Karim Benzema
+10|Luka Modrić|MF|Croatia|wiki=Luka Modrić
+11|Gareth Bale|FW|Wales|wiki=Gareth Bale
+12|Marcelo|DF|Brazil|wiki=Marcelo (footballer, born 1988)
+13|Thibaut Courtois|GK|Belgium|wiki=Thibaut Courtois
+14|Casemiro|MF|Brazil|wiki=Casemiro
+15|Federico Valverde|MF|Uruguay|wiki=Federico Valverde
+16|James Rodríguez|MF|Colombia|wiki=James Rodríguez
+17|Lucas Vázquez|FW|Spain|wiki=Lucas Vázquez
+18|Luka Jović|FW|Serbia|wiki=Luka Jović
+20|Marco Asensio|FW|Spain|wiki=Marco Asensio
+21|Brahim Díaz|FW|Morocco|wiki=Brahim Díaz
+22|Isco|MF|Spain|wiki=Isco
+23|Ferland Mendy|DF|France|wiki=Ferland Mendy
+24|Mariano|FW|Dominican Republic|wiki=Mariano Díaz
+25|Vinícius Júnior|FW|Brazil|wiki=Vinícius Júnior
+27|Rodrygo|FW|Brazil|wiki=Rodrygo
+-|Álvaro Odriozola|DF|Spain|wiki=Álvaro Odriozola
+-|Keylor Navas|GK|Costa Rica|wiki=Keylor Navas

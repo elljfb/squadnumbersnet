@@ -1,0 +1,174 @@
+{
+  "season": "2020-21",
+  "competition": "la-liga",
+  "team": "eibar",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_SD_Eibar_season",
+  "verified": false,
+  "captain": "6tn5pc",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mne9rp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "9hfbcm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ma5b2r",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "edfrky",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "47y6j5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "f4634y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8r6n2p",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6tn5pc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "grtbew",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mt3dyq",
+      "status": "squad",
+      "otherClub": "Vitória de Guimarães"
+    },
+    {
+      "number": 12,
+      "player": "6e47md",
+      "status": "squad",
+      "otherClub": "Newcastle United",
+      "otherTeam": "newcastle-united"
+    },
+    {
+      "number": 13,
+      "player": "qfh3fa",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "pab4nz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "chqfhw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dqrkgp",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "r4v347",
+      "status": "squad",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": 19,
+      "player": "h9r95g",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "tftp5a",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "kcjnxx",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "nc5z8q",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 23,
+      "player": "4wsxpg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "qxzr79",
+      "status": "squad",
+      "otherClub": "Real Sociedad",
+      "otherTeam": "real-sociedad"
+    },
+    {
+      "number": 25,
+      "player": "r979sa",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": null,
+      "player": "xh9je2",
+      "status": "loaned-out",
+      "otherClub": "Zaragoza",
+      "otherTeam": "zaragoza"
+    },
+    {
+      "number": null,
+      "player": "qywggh",
+      "status": "loaned-out",
+      "otherClub": "Numancia",
+      "otherTeam": "numancia"
+    },
+    {
+      "number": null,
+      "player": "xmbc2j",
+      "status": "loaned-out",
+      "otherClub": "Alanyaspor"
+    },
+    {
+      "number": null,
+      "player": "w3wsxe",
+      "status": "loaned-out",
+      "otherClub": "Real Unión"
+    },
+    {
+      "number": null,
+      "player": "xm78g9",
+      "status": "loaned-out",
+      "otherClub": "Orihuela"
+    },
+    {
+      "number": null,
+      "player": "f38yxm",
+      "status": "loaned-out",
+      "otherClub": "Tondela"
+    }
+  ]
+}

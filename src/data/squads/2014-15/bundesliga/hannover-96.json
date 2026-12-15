@@ -1,0 +1,181 @@
+{
+  "season": "2014-15",
+  "competition": "bundesliga",
+  "team": "hannover-96",
+  "source": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Hannover_96_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "xratt2",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nyynrg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "z7b3n2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "xctjzf",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "8fz4qy",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bcc3hf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jad9t2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dwhtdg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "nf2dt2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4vt5m6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "x3zzas",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "k55q2p",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jbhj5g",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "skew9f",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ca89na",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kfwffg",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bd26t7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qkdem3",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "x5zhyn",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "skawns",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "mzep9m",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "eybhk6",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "y78bqm",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "5ekn27",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "fvhms9",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "6mdkjj",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "5raerb",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "5hty79",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "kjgrd6",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "y863vk",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "yay4q5",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "bheqmg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "sg7ch8",
+      "status": "left",
+      "otherClub": "Young Boys"
+    },
+    {
+      "number": null,
+      "player": "35yt2x",
+      "status": "left",
+      "otherClub": "Figueirense"
+    }
+  ]
+}

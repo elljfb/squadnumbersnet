@@ -1,0 +1,164 @@
+{
+  "season": "2023-24",
+  "competition": "bundesliga",
+  "team": "freiburg",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_SC_Freiburg_season",
+  "verified": false,
+  "captain": "etmbfm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "4y6saa",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "w224xy",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "bmqak6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "peaxdd",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "pqbv9q",
+      "status": "squad",
+      "otherClub": "TSG Hoffenheim",
+      "otherTeam": "hoffenheim"
+    },
+    {
+      "number": 7,
+      "player": "fjn3ed",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "n2x6tr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xz2ysw",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "atjksm",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3phvsh",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "zysbwt",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "avwmm9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "6sh32d",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rxphk6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pmkb7s",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "shvftz",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "me8zpm",
+      "status": "squad",
+      "otherClub": "VfL Wolfsburg",
+      "otherTeam": "wolfsburg"
+    },
+    {
+      "number": 27,
+      "player": "gn3ssz",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "e78pk3",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "etmbfm",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "mvqsdf",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "aydhm7",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "6dwxw7",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "qtm4pd",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "rbw6ht",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "jmdq7p",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "7mce5p",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "qq7529",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "pbxdwz",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "me3pb9",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Stoke_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Asmir Begović|GK|Bosnia and Herzegovina|wiki=Asmir Begović
+3|Erik Pieters|DF|Netherlands|wiki=Erik Pieters
+4|Robert Huth|DF|Germany|wiki=Robert Huth
+5|Marc Muniesa|DF|Spain|wiki=Marc Muniesa
+6|Glenn Whelan|MF|Republic of Ireland|wiki=Glenn Whelan
+7|Jermaine Pennant|MF|England|wiki=Jermaine Pennant
+8|Wilson Palacios|MF|Honduras|wiki=Wilson Palacios
+9|Kenwyne Jones|FW|Trinidad and Tobago|wiki=Kenwyne Jones
+9|Peter Odemwingie|FW|Nigeria|wiki=Peter Odemwingie
+10|Marko Arnautović|FW|Austria|wiki=Marko Arnautović
+11|Brek Shea|MF|United States|wiki=Brek Shea
+12|Marc Wilson|MF|Republic of Ireland|wiki=Marc Wilson (Irish footballer)
+13|Maurice Edu|MF|United States|wiki=Maurice Edu
+14|Jamie Ness|MF|Scotland|wiki=Jamie Ness
+15|Steven Nzonzi|MF|France|wiki=Steven Nzonzi
+16|Charlie Adam|MF|Scotland|wiki=Charlie Adam
+17|Ryan Shawcross|DF|England|wiki=Ryan Shawcross
+19|Jonathan Walters|FW|Republic of Ireland|wiki=Jonathan Walters
+20|Geoff Cameron|DF|United States|wiki=Geoff Cameron
+22|Jack Butland|GK|England|wiki=Jack Butland
+23|John Guidetti|FW|Sweden|wiki=John Guidetti
+24|Oussama Assaidi|MF|Morocco|wiki=Oussama Assaidi
+25|Peter Crouch|FW|England|wiki=Peter Crouch
+26|Matthew Etherington|MF|England|wiki=Matthew Etherington
+28|Andy Wilkinson|DF|England|wiki=Andy Wilkinson
+29|Thomas Sørensen|GK|Denmark|wiki=Thomas Sørensen
+30|Ryan Shotton|DF|England|wiki=Ryan Shotton
+31|Charlie Ward|MF|England|wiki=Charlie Ward (footballer)
+32|Stephen Ireland|MF|Republic of Ireland|wiki=Stephen Ireland
+33|Cameron Jerome|FW|England|wiki=Cameron Jerome
+35|Daniel Bachmann|GK|Austria|wiki=Daniel Bachmann

@@ -1,0 +1,34 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2012-2013_du_FC_Lorient
+# verified: false
+# captain: Bruno Ecuele Manga
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Benjamin Lecomte|GK|France|wiki=Benjamin Lecomte
+2|Lamine Koné|DF|Ivory Coast|wiki=Lamine Koné
+3|Pedrinho|DF|Portugal|wiki=Pedrinho (footballer, born 1985)
+5|Bruno Ecuele Manga|DF|Gabon|wiki=Bruno Ecuele Manga
+6|Grégory Bourillon|DF|France|wiki=Grégory Bourillon
+7|Benjamin Corgnet|MF|France|wiki=Benjamin Corgnet
+8|Yann Jouffre|MF|France|wiki=Yann Jouffre
+9|Innocent Emeghara|FW|Switzerland|wiki=Innocent Emeghara
+10|Mathieu Coutadeur|MF|France|wiki=Mathieu Coutadeur
+11|Jérémie Aliadière|FW|France|wiki=Jérémie Aliadière
+12|Lucas Mareque|DF|Argentina|wiki=Lucas Mareque
+14|Arnaud Le Lan|DF|France|wiki=Arnaud Le Lan
+15|Fabien Robert|FW|France|wiki=Fabien Robert
+16|Fabien Audard|GK|France|wiki=Fabien Audard
+17|Maxime Baca|DF|France|wiki=Maxime Baca
+18|Gilles Sunu|FW|France|wiki=Gilles Sunu
+19|Ludovic Giuly|FW|France|wiki=Ludovic Giuly
+20|Julien Quercia|FW|France|wiki=Julien Quercia
+21|Alain Traoré|MF|Burkina Faso|wiki=Alain Traoré
+22|Kévin Monnet-Paquet|MF|France|wiki=Kévin Monnet-Paquet
+23|Mathias Autret|MF|France|wiki=Mathias Autret
+24|Wesley Lautoa|DF|Nouvelle-Calédonie|wiki=Wesley Lautoa
+25|Lamine Gassama|DF|Senegal|wiki=Lamine Gassama
+26|Rémi Mulumba|MF|DR Congo|wiki=Rémi Mulumba
+27|Enzo Reale|MF|France|wiki=Enzo Reale
+28|Maxime Barthelmé|MF|France|wiki=Maxime Barthelmé
+29|Cheick Touré|DF|Ivory Coast
+30|Florent Chaigneau|GK|France|wiki=Florent Chaigneau

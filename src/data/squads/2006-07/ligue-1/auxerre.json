@@ -1,0 +1,188 @@
+{
+  "season": "2006-07",
+  "competition": "ligue-1",
+  "team": "auxerre",
+  "source": "https://en.wikipedia.org/wiki/2006%E2%80%9307_AJ_Auxerre_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "r9khz4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "b9wxz3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "7h4phv",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "xybnpn",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ejbrgg",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sd5y83",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "m8w5yg",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "73akbg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jf8cvd",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "m7dvkq",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "9s3mas",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2hkr82",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "t8hh9h",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "grabb9",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "a6gnjr",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7zbmnd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ksjqje",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "pjssbe",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fz4ddp",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "gypbg3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xm8bnz",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "wmpqxp",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "h3ze96",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "njekrv",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "genw5t",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "zdpp2v",
+      "status": "squad"
+    },
+    {
+      "number": 53,
+      "player": "ffhjpz",
+      "status": "squad"
+    },
+    {
+      "number": 54,
+      "player": "6da9gc",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7f3kbj",
+      "status": "left",
+      "otherClub": "Baník Ostrava"
+    },
+    {
+      "number": 9,
+      "player": "j84rnb",
+      "status": "left",
+      "otherClub": "Nantes",
+      "otherTeam": "nantes"
+    },
+    {
+      "number": 17,
+      "player": "2j7s6c",
+      "status": "left",
+      "otherClub": "Le Mans",
+      "otherTeam": "le-mans"
+    },
+    {
+      "number": 23,
+      "player": "kcypbn",
+      "status": "left",
+      "otherClub": "Motherwell"
+    },
+    {
+      "number": 24,
+      "player": "4pxzkt",
+      "status": "left",
+      "otherClub": "Lorient",
+      "otherTeam": "lorient"
+    },
+    {
+      "number": 25,
+      "player": "7e76g5",
+      "status": "left",
+      "otherClub": "Manisaspor"
+    }
+  ]
+}

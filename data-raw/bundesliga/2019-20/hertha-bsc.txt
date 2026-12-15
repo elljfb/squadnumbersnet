@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Hertha_BSC_season
+# verified: false
+# captain: Karim Rekik
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Thomas Kraft|GK|Germany|wiki=Thomas Kraft
+2|Peter Pekarík|DF|Slovakia|wiki=Peter Pekarík
+3|Per Ciljan Skjelbred|MF|Norway|wiki=Per Ciljan Skjelbred
+4|Karim Rekik|DF|Netherlands|wiki=Karim Rekik
+5|Niklas Stark|DF|Germany|wiki=Niklas Stark
+6|Vladimír Darida|MF|Czech Republic|wiki=Vladimír Darida
+7|Eduard Löwen|MF|Germany|wiki=Eduard Löwen
+7|Krzysztof Piątek|FW|Poland|wiki=Krzysztof Piątek
+8|Salomon Kalou|FW|Ivory Coast|wiki=Salomon Kalou
+9|Alexander Esswein|FW|Germany|wiki=Alexander Esswein
+10|Ondrej Duda|MF|Slovakia|wiki=Ondrej Duda
+11|Mathew Leckie|MF|Australia|wiki=Mathew Leckie
+12|Dennis Smarsch|GK|Germany|wiki=Dennis Smarsch
+13|Lukas Klünter|DF|Germany|wiki=Lukas Klünter
+14|Pascal Köpke|FW|Germany|wiki=Pascal Köpke
+15|Marko Grujić|MF|Serbia|wiki=Marko Grujić|club=Liverpool
+16|Javairô Dilrosun|MF|Netherlands|wiki=Javairô Dilrosun
+17|Maximilian Mittelstädt|DF|Germany|wiki=Maximilian Mittelstädt
+18|Santiago Ascacíbar|MF|Argentina|wiki=Santiago Ascacíbar
+19|Vedad Ibišević|FW|Bosnia and Herzegovina|wiki=Vedad Ibišević
+20|Dedryck Boyata|DF|Belgium|wiki=Dedryck Boyata
+21|Marvin Plattenhardt|DF|Germany|wiki=Marvin Plattenhardt
+22|Rune Jarstein|GK|Norway|wiki=Rune Jarstein
+23|Arne Maier|MF|Germany|wiki=Arne Maier
+24|Palkó Dárdai|FW|Germany|wiki=Palkó Dárdai
+25|Jordan Torunarigha|DF|Germany|wiki=Jordan Torunarigha
+26|Matheus Cunha|FW|Brazil|wiki=Matheus Cunha
+27|Davie Selke|FW|Germany|wiki=Davie Selke
+28|Dodi Lukebakio|FW|Belgium|wiki=Dodi Lukebakio
+29|Florian Baak|DF|Germany|wiki=Florian Baak
+30|Marius Wolf|FW|Germany|wiki=Marius Wolf|club=Borussia Dortmund
+32|Dennis Jastrzembski|FW|Germany|wiki=Dennis Jastrzembski
+33|Daishawn Redan|FW|Netherlands|wiki=Daishawn Redan
+33|Jessic Ngankam|FW|Germany|wiki=Jessic Ngankam
+36|Muhammed Kiprit|FW|Turkey|wiki=Muhammed Kiprit
+39|Julian Albrecht|MF|Germany
+40|Lazar Samardžić|MF|Germany|wiki=Lazar Samardžić
+[left]
+-|Lucas Tousart|MF|France|wiki=Lucas Tousart|club=Lyon
+-|Maurice Covic|MF|Germany|club=Ascoli Calcio
+-|Nils Körber|GK|Germany|wiki=Nils Körber|club=VfL Osnabrück

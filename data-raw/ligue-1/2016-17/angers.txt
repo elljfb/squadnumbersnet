@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Angers_SCO_season
+# verified: false
+# captain: Cheikh N'Doye
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Denis Petrić|GK|Serbia|wiki=Denis Petrić
+2|Kévin Bérigaud|FW|France|wiki=Kévin Bérigaud|club=Montpellier
+3|Yoann Andreu|DF|France|wiki=Yoann Andreu
+4|Mateo Pavlović|DF|Croatia|wiki=Mateo Pavlović
+5|Thomas Mangani|MF|France|wiki=Thomas Mangani
+6|Grégory Bourillon|DF|France|wiki=Grégory Bourillon
+7|Karl Toko Ekambi|FW|Cameroon|wiki=Karl Toko Ekambi
+8|Ismaël Traoré|MF|Ivory Coast|wiki=Ismaël Traoré
+9|Famara Diédhiou|FW|Senegal|wiki=Famara Diédhiou
+10|Gilles Sunu|FW|France|wiki=Gilles Sunu
+11|Dickson Nwakaeme|FW|Nigeria|wiki=Dickson Nwakaeme
+14|Billy Ketkeophomphone|FW|France|wiki=Billy Ketkeophomphone
+15|Pierrick Capelle|MF|France|wiki=Pierrick Capelle
+16|Mathieu Michel|GK|France|wiki=Mathieu Michel (footballer)
+17|Cheikh N'Doye|MF|Senegal|wiki=Cheikh N'Doye
+18|Baptiste Santamaria|MF|France|wiki=Baptiste Santamaria
+19|Nicolas Pépé|FW|Ivory Coast|wiki=Nicolas Pépé
+20|Flavien Tait|MF|France|wiki=Flavien Tait
+21|Pablo Martinez|DF|France|wiki=Pablo Martinez (footballer)
+22|Jonathan Bamba|FW|France|wiki=Jonathan Bamba|club=St-Étienne
+23|Jamel Saihi|MF|Tunisia|wiki=Jamel Saihi
+24|Romain Thomas|DF|France|wiki=Romain Thomas
+25|Abdoulaye Bamba|DF|Ivory Coast|wiki=Abdoulaye Bamba
+26|Mehdi Tahrat|MF|Algeria|wiki=Mehdi Tahrat
+27|Férébory Doré|FW|Congo|wiki=Férébory Doré
+28|Issa Cissokho|DF|Senegal|wiki=Issa Cissokho (footballer)
+29|Vincent Manceau|DF|France|wiki=Vincent Manceau
+30|Alexandre Letellier|GK|France|wiki=Alexandre Letellier
+-|Mathias Serin|MF|France|wiki=Mathias Serin
+[loaned-out]
+-|Aïssa Laïdouni|MF|France|wiki=Aïssa Laïdouni|club=Les Herbiers
+-|Gabriel Mutombo|DF|France|wiki=Gabriel Mutombo|club=CA Bastia
+-|Goran Karanović|FW|Switzerland|wiki=Goran Karanović|club=Sochaux
+-|Yoane Wissa|FW|France|wiki=Yoane Wissa|club=Laval

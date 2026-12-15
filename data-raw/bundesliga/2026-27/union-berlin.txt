@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/1._FC_Union_Berlin
+# verified: false
+# captain: Christopher Trimmel
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Frederik Rønnow|GK|Denmark|wiki=Frederik Rønnow
+2|Felix Uduokhai|DF|Germany|wiki=Felix Uduokhai
+3|Andrik Markgraf|DF|Germany|wiki=Andrik Markgraf
+4|Zeno Van Den Bosch|DF|Belgium|wiki=Zeno Van Den Bosch
+5|Marvin Friedrich|DF|Germany|wiki=Marvin Friedrich
+6|Aljoscha Kemlein|MF|Germany|wiki=Aljoscha Kemlein
+7|Oliver Burke|FW|Scotland|wiki=Oliver Burke
+8|Rani Khedira|MF|Tunisia|wiki=Rani Khedira
+9|Livan Burcu|FW|Turkey|wiki=Livan Burcu
+11|Jeong Woo-yeong|MF|South Korea|wiki=Jeong Woo-yeong
+13|András Schäfer|MF|Hungary|wiki=András Schäfer
+14|Leopold Querfeld|DF|Austria|wiki=Leopold Querfeld
+15|Tom Rothe|DF|Germany|wiki=Tom Rothe
+17|Derrick Köhn|DF|Ghana|wiki=Derrick Köhn
+18|Josip Juranović|DF|Croatia|wiki=Josip Juranović
+19|Janik Haberer|MF|Germany|wiki=Janik Haberer
+20|Michel Aebischer|MF|Switzerland|wiki=Michel Aebischer
+21|Tim Skarke|MF|Germany|wiki=Tim Skarke
+23|Andrej Ilić|FW|Serbia|wiki=Andrej Ilić
+24|Robert Skov|MF|Denmark|wiki=Robert Skov
+25|Carl Klaus|GK|Germany|wiki=Carl Klaus
+27|Marin Ljubičić|FW|Croatia|wiki=Marin Ljubičić (footballer, born 2002)
+28|Christopher Trimmel|DF|Austria|wiki=Christopher Trimmel
+29|Emmanuel Latte Lath|FW|Ivory Coast|wiki=Emmanuel Latte Lath|club=Atlanta United
+30|Kastriot Imeri|MF|Switzerland|wiki=Kastriot Imeri
+31|Matheo Raab|GK|Germany|wiki=Matheo Raab
+32|Mekhi Gray|FW|Jamaica|wiki=Mekhi Gray
+34|Stanley Nsoki|DF|France|wiki=Stanley Nsoki
+38|Julien Friedrich|FW|Germany|wiki=Julien Friedrich
+49|Linus Güther|MF|Germany|wiki=Linus Güther
+[loaned-out]
+-|Dmytro Bohdanov|FW|Ukraine|wiki=Dmytro Bohdanov|club=Energie Cottbus
+-|Leon Prosche|DF|Germany|wiki=Leon Prosche|club=Erzgebirge Aue
+-|Oluwaseun Ogbemudia|DF|Germany|wiki=Oluwaseun Ogbemudia|club=Waldhof Mannheim
+-|Tim Blaszczak|MF|Germany|wiki=Tim Blaszczak|club=FSV 63 Luckenwalde

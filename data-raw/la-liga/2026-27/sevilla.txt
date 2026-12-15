@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/Sevilla_FC
+# verified: false
+# captain: Lucien Agoumé
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Odysseas Vlachodimos|GK|Greece|wiki=Odysseas Vlachodimos|club=Newcastle
+2|Juan Iglesias|DF|Spain|wiki=Juan Iglesias
+3|Julio Díaz|DF|Spain|wiki=Julio Díaz (footballer, born 2005)
+4|Kike Salas|DF|Spain|wiki=Kike Salas
+5|Andrés Castrín|DF|Spain|wiki=Andrés Castrín
+6|Lucien Agoumé|MF|France|wiki=Lucien Agoumé
+7|Alfon González|FW|Spain|wiki=Alfon González
+8|Giorgi Kochorashvili|MF|Georgia|wiki=Giorgi Kochorashvili
+9|Robbie Ure|FW|Scotland|wiki=Robbie Ure
+10|Peque Fernández|MF|Spain|wiki=Peque Fernández
+11|Rubén Vargas|FW|Switzerland|wiki=Rubén Vargas
+12|Arouna Sangante|DF|Senegal|wiki=Arouna Sangante
+13|Fran González|GK|Spain|wiki=Fran González (footballer, born 2005)
+14|Manu Bueno|MF|Spain|wiki=Manu Bueno
+15|Fábio Cardoso|DF|Portugal|wiki=Fábio Cardoso
+16|Isaac Romero|FW|Spain|wiki=Isaac Romero
+17|Gabriel Suazo|DF|Chile|wiki=Gabriel Suazo
+18|Jon Guridi|MF|Spain|wiki=Jon Guridi
+19|Lucas Stassin|FW|Belgium|wiki=Lucas Stassin|club=Saint-Étienne
+20|Félix Correia|FW|Portugal|wiki=Félix Correia|club=Lille
+21|Chidera Ejuke|FW|Nigeria|wiki=Chidera Ejuke
+22|José Ángel Carmona|DF|Spain|wiki=José Ángel Carmona
+23|Marcão|DF|Brazil|wiki=Marcão (footballer, born 1996)
+24|Youssouf Fofana|MF|France|wiki=Youssouf Fofana (footballer, born 1999)|club=Milan
+30|Miguel Sierra|FW|Spain|wiki=Miguel Sierra (footballer)
+33|Rafa Romero|GK|Spain|wiki=Rafael Romero Morilla
+[loaned-out]
+-|Adrià Pedrosa|DF|Spain|wiki=Adrià Pedrosa|club=Rayo Vallecano
+-|Rafa Mir|FW|Spain|wiki=Rafa Mir|club=Aris

@@ -1,0 +1,41 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Siena_2008-2009
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Dimitrios Eleftheropoulos|GK|Greece|wiki=Dimitrios Eleftheropoulos
+2|Juan Camilo Zúñiga|DF|Colombia|wiki=Juan Camilo Zúñiga
+5|Paul Codrea|MF|Romania|wiki=Paul Codrea
+6|Ahmed Apimah Barusso|MF|Ghana|wiki=Ahmed Barusso
+7|Mario Frick|FW|Liechtenstein|wiki=Mario Frick (footballer)
+8|Simone Vergassola|MF|Italy|wiki=Simone Vergassola
+9|Marcelo Larrondo|FW|Argentina|wiki=Marcelo Larrondo
+10|Houssine Kharja|MF|France|wiki=Houssine Kharja
+11|Emanuele Calaiò|FW|Italy|wiki=Emanuele Calaiò
+13|Luca Rossettini|DF|Italy|wiki=Luca Rossettini
+14|Daniele Galloppa|MF|Italy|wiki=Daniele Galloppa
+15|Gonçalo Jardim Brandão|DF|Portugal|wiki=Gonçalo Brandão
+17|Nicola Amoruso|FW|Italy|wiki=Nicola Amoruso
+18|Abdel Kader Ghezzal|FW|Algeria|wiki=Abdelkader Ghezzal
+19|Lorenzo Del Prete|DF|Italy|wiki=Lorenzo Del Prete
+20|Daniele Ficagna|DF|Italy|wiki=Daniele Ficagna
+21|Andrea Rossi|DF|Italy|wiki=Andrea Rossi (footballer)
+23|Lukáš Jarolím|MF|Czech Republic|wiki=Lukáš Jarolím
+24|Nicola Belmonte|DF|Italy|wiki=Nicola Belmonte
+30|Cristiano Del Grosso|DF|Italy|wiki=Cristiano Del Grosso
+31|Douglas Ricardo Packer|MF|Brazil|wiki=Douglas Packer
+32|Massimo Maccarone|FW|Italy|wiki=Massimo Maccarone
+33|Antonio Zito|MF|Italy|wiki=Antonio Zito
+46|Emanuele Manitta|GK|Italy|wiki=Emanuele Manitta
+55|Manuel Coppola|MF|Italy|wiki=Manuel Coppola
+57|Mariano Romano|MF|Italy
+83|Manuel Mancini|MF|Italy|wiki=Manuel Mancini (footballer)
+85|Gianluca Curci|GK|Italy|wiki=Gianluca Curci
+87|Gianluca Sansone|MF|Italy|wiki=Gianluca Sansone
+89|Mihail Ivanov|GK|Italy|wiki=Mihail Ivanov
+90|Daniele Portanova|DF|Italy|wiki=Daniele Portanova
+[left]
+16|Cosmin Moți|DF|Romania|wiki=Cosmin Moți
+17|Fernando Forestieri|FW|Italy|wiki=Fernando Forestieri
+22|Maximiliano Ré|MF|Argentina
+50|Anssi Jaakkola|GK|Finland|wiki=Anssi Jaakkola

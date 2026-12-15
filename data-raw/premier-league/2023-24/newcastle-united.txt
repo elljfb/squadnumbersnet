@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Newcastle_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Martin Dúbravka|GK|Slovakia|wiki=Martin Dúbravka
+2|Kieran Trippier|DF|England|wiki=Kieran Trippier
+3|Paul Dummett|DF|Wales|wiki=Paul Dummett
+4|Sven Botman|DF|Netherlands|wiki=Sven Botman
+5|Fabian Schär|DF|Switzerland|wiki=Fabian Schär
+6|Jamaal Lascelles|DF|England|wiki=Jamaal Lascelles
+7|Joelinton|MF|Brazil|wiki=Joelinton
+8|Sandro Tonali|MF|Italy|wiki=Sandro Tonali
+9|Callum Wilson|FW|England|wiki=Callum Wilson
+10|Anthony Gordon|MF|England|wiki=Anthony Gordon (footballer)
+11|Matt Ritchie|MF|Scotland|wiki=Matt Ritchie
+13|Matt Targett|DF|England|wiki=Matt Targett
+14|Alexander Isak|FW|Sweden|wiki=Alexander Isak
+15|Harvey Barnes|MF|England|wiki=Harvey Barnes
+17|Emil Krafth|DF|Sweden|wiki=Emil Krafth
+18|Loris Karius|GK|Germany|wiki=Loris Karius
+20|Lewis Hall|DF|England|wiki=Lewis Hall (footballer)
+21|Tino Livramento|DF|England|wiki=Tino Livramento
+22|Nick Pope|GK|England|wiki=Nick Pope (footballer)
+23|Jacob Murphy|MF|England|wiki=Jacob Murphy
+24|Miguel Almirón|MF|Paraguay|wiki=Miguel Almirón
+28|Joe Willock|MF|England|wiki=Joe Willock
+32|Elliot Anderson|MF|Scotland|wiki=Elliot Anderson (footballer)
+33|Dan Burn|DF|England|wiki=Dan Burn
+36|Sean Longstaff|MF|England|wiki=Sean Longstaff
+39|Bruno Guimarães|MF|Brazil|wiki=Bruno Guimarães
+40|Joe White|MF|England|wiki=Joe White (midfielder, born 2002)
+49|Amadou Diallo|MF|England|wiki=Amadou Diallo (footballer, born 2003)
+54|Alex Murphy|DF|Republic of Ireland|wiki=Alex Murphy (footballer)
+55|Michael Ndiweni|FW|England|wiki=Michael Ndiweni
+63|Ben Parkinson|FW|England|wiki=Ben Parkinson (footballer)
+67|Lewis Miley|MF|England|wiki=Lewis Miley

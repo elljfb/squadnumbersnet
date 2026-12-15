@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Cagliari_Calcio_season
+# verified: false
+# captain: Daniele Conti
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Simone Colombi|GK|Italy|wiki=Simone Colombi
+2|Alejandro González|DF|Uruguay|wiki=Alejandro González (Uruguayan footballer)
+2|Marco Capuano|DF|Italy|wiki=Marco Capuano|club=Pescara
+3|Nicola Murru|DF|Italy|wiki=Nicola Murru
+4|Lorenzo Crisetig|MF|Italy|wiki=Lorenzo Crisetig|club=Inter
+5|Daniele Conti|MF|Italy|wiki=Daniele Conti
+7|Andrea Cossu|MF|Italy|wiki=Andrea Cossu (footballer, born 1980)
+8|Danilo Avelar|DF|Brazil|wiki=Danilo Fernando Avelar
+8|Danilo Avelar|DF|Brazil|wiki=Danilo Avelar
+9|Samuele Longo|FW|Italy|wiki=Samuele Longo|club=Internazionale
+10|Adryan|FW|Brazil|wiki=Adryan Oliveira Tavares|club=Flamengo
+10|João Pedro|FW|Brazil|wiki=João Pedro (footballer, born 1992)
+12|Alessandro Capello|MF|Italy
+13|Caio Rangel|FW|Brazil
+14|Francesco Pisano|DF|Italy|wiki=Francesco Pisano
+15|Luca Rossettini|DF|Italy|wiki=Luca Rossettini
+16|Daniele Dessena|MF|Italy|wiki=Daniele Dessena
+17|Diego Farias|FW|Brazil|wiki=Diego Farias|club=Chievo
+18|Nicolò Barella|MF|Italy|wiki=Nicolò Barella
+19|Antonio Loi|FW|Italy
+20|Albin Ekdal|MF|Sweden|wiki=Albin Ekdal
+21|Antonio Balzano|DF|Italy|wiki=Antonio Balzano
+22|Josef Hušbauer|MF|Czech Republic|wiki=Josef Hušbauer
+22|Matías Cabrera|MF|Uruguay|wiki=Matías Cabrera
+23|Víctor Ibarbo|FW|Colombia|wiki=Víctor Ibarbo
+24|Simone Benedetti|DF|Italy|wiki=Simone Benedetti
+25|Marco Sau|FW|Italy|wiki=Marco Sau
+26|Sebastian Eriksson|MF|Sweden|wiki=Sebastian Eriksson
+27|Alessio Cragno|GK|Italy|wiki=Alessio Cragno
+28|Werther Carboni|GK|Italy
+29|Mattia Muroni|MF|Italy
+30|Godfred Donsah|MF|Ghana|wiki=Godfred Donsah
+37|Modibo Diakité|DF|France|wiki=Modibo Diakité
+40|Paul-José M'Poku|MF|DR Congo|wiki=Paul-José M'Poku
+44|Željko Brkić|GK|Serbia|wiki=Željko Brkić
+90|Duje Čop|FW|Croatia|wiki=Duje Čop
+-|Luca Ceppitelli|DF|Italy|wiki=Luca Ceppitelli
+-|Marco Piredda|MF|Italy|wiki=Marco Piredda

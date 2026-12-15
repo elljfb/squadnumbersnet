@@ -1,0 +1,32 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2010-2011_de_l'AS_Saint-%C3%89tienne
+# verified: false
+# captain: Loïc Perrin
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Pape Abdoulaye Coulibaly|GK|Senegal
+3|Carlos Bocanegra|DF|United States|wiki=Carlos Bocanegra
+5|Sylvain Marchal|DF|France|wiki=Sylvain Marchal
+6|Sylvain Monsoreau|DF|France|wiki=Sylvain Monsoreau
+7|Dimitri Payet|MF|France|wiki=Dimitri Payet
+8|Alejandro Alonso|MF|Argentina|wiki=Alejandro Alonso (footballer)
+9|Pierre-Emerick Aubameyang|FW|Gabon|wiki=Pierre-Emerick Aubameyang
+10|Laurent Batlles|MF|France|wiki=Laurent Batlles
+11|Bakary Sako|MF|France|wiki=Bakary Sako
+12|Blaise Matuidi|MF|France|wiki=Blaise Matuidi
+15|Yoann Andreu|DF|France|wiki=Yoann Andreu
+16|Jérémie Janot|GK|France|wiki=Jérémie Janot
+18|Boubacar Sanogo|FW|Ivory Coast|wiki=Boubacar Sanogo
+19|Christophe Landrin|MF|France|wiki=Christophe Landrin
+20|Boubacar Mansaly|MF|Senegal|wiki=Boubacar Mansaly
+21|Yoric Ravet|FW|France|wiki=Yoric Ravet
+22|Albin Ebondo|DF|France|wiki=Albin Ebondo
+23|Josua Guilavogui|MF|France|wiki=Josuha Guilavogui
+24|Loïc Perrin|MF|France|wiki=Loïc Perrin
+25|Sidy Sagna|MF|Senegal|wiki=Sidy Sagna
+26|Moustapha Bayal Sall|DF|Senegal|wiki=Moustapha Bayal Sall
+27|Loris Néry|DF|France|wiki=Loris Néry
+29|Emmanuel Rivière|FW|France|wiki=Emmanuel Rivière
+30|Jessy Moulin|GK|France|wiki=Jessy Moulin
+31|Faouzi Ghoulam|MF|France|wiki=Faouzi Ghoulam
+33|Idriss Saadi|FW|France|wiki=Idriss Saadi

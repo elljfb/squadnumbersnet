@@ -1,0 +1,262 @@
+{
+  "season": "2019-20",
+  "competition": "la-liga",
+  "team": "leganes",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_CD_Legan%C3%A9s_season",
+  "verified": false,
+  "captain": "t2b6vc",
+  "entries": [
+    {
+      "number": 1,
+      "player": "skn8p9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "emyf43",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 3,
+      "player": "t2b6vc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6rk9dk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "c2bc8h",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6vt5ee",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 7,
+      "player": "vvjct5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "r4v347",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zvdjxr",
+      "status": "squad",
+      "otherClub": "Olympiacos"
+    },
+    {
+      "number": 9,
+      "player": "tqmdpx",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ggdkkm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6ztyj6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "bt8qdy",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 13,
+      "player": "5bt983",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 14,
+      "player": "ttahn9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "qnq3en",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "y6h93s",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2n4jbg",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kxm4gq",
+      "status": "squad",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 19,
+      "player": "46fk52",
+      "status": "squad",
+      "otherClub": "Real Betis",
+      "otherTeam": "betis"
+    },
+    {
+      "number": 20,
+      "player": "mhtnqk",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "n48t2f",
+      "status": "squad",
+      "otherClub": "Young Boys"
+    },
+    {
+      "number": 21,
+      "player": "a8cmj5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "nkz8xq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "xqqfmf",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 23,
+      "player": "b42x68",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "qxzr79",
+      "status": "squad",
+      "otherClub": "Real Sociedad",
+      "otherTeam": "real-sociedad"
+    },
+    {
+      "number": 26,
+      "player": "r979sa",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 26,
+      "player": "fytkk4",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "n5bj2j",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 29,
+      "player": "h78wby",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "bttwmn",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "f6wfvw",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "9qqze6",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "n6dgsz",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qmdg8b",
+      "status": "loaned-out",
+      "otherClub": "Cartagena"
+    },
+    {
+      "number": null,
+      "player": "5b6h4p",
+      "status": "loaned-out",
+      "otherClub": "Albacete",
+      "otherTeam": "albacete"
+    },
+    {
+      "number": null,
+      "player": "7sjd5c",
+      "status": "loaned-out",
+      "otherClub": "AEK Larnaca"
+    },
+    {
+      "number": null,
+      "player": "45xbfg",
+      "status": "loaned-out",
+      "otherClub": "Pontevedra"
+    },
+    {
+      "number": null,
+      "player": "2hrdc2",
+      "status": "loaned-out",
+      "otherClub": "Atlético Madrid B"
+    },
+    {
+      "number": null,
+      "player": "nq5v7q",
+      "status": "loaned-out",
+      "otherClub": "Almería",
+      "otherTeam": "almeria"
+    },
+    {
+      "number": null,
+      "player": "jzz89g",
+      "status": "loaned-out",
+      "otherClub": "Recreativo"
+    },
+    {
+      "number": null,
+      "player": "czh4tz",
+      "status": "loaned-out",
+      "otherClub": "Deportivo La Coruña"
+    },
+    {
+      "number": null,
+      "player": "2wt35t",
+      "status": "loaned-out",
+      "otherClub": "Cartagena"
+    }
+  ]
+}

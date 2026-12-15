@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Getafe_CF_season
+# verified: false
+# captain: Jorge Molina
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Leandro Chichizola|GK|Argentina|wiki=Leandro Chichizola
+2|Djené|DF|Togo|wiki=Djené Dakonam
+3|Vitorino Antunes|DF|Portugal|wiki=Vitorino Antunes
+4|Bruno|DF|Spain|wiki=Bruno González
+5|Markel Bergara|MF|Spain|wiki=Markel Bergara
+6|Leandro Cabrera|DF|Uruguay|wiki=Leandro Cabrera
+7|Jaime Mata|FW|Spain|wiki=Jaime Mata
+8|Francisco Portillo|MF|Spain|wiki=Francisco Portillo (footballer, born 1990)
+9|Ángel|FW|Spain|wiki=Ángel Rodríguez (footballer, born 1987)
+10|Gaku Shibasaki|MF|Japan|wiki=Gaku Shibasaki
+11|Amath|FW|Senegal|wiki=Amath Ndiaye
+11|Samuel Sáiz|MF|Spain|wiki=Samuel Sáiz
+13|David Soria|GK|Spain|wiki=David Soria
+14|Sergi Guardiola|FW|Spain|wiki=Sergi Guardiola|club=Córdoba
+15|Sebastián Cristóforo|MF|Uruguay|wiki=Sebastián Cristóforo|club=Fiorentina
+16|Mathieu Flamini|MF|France|wiki=Mathieu Flamini
+17|Mathías Olivera|DF|Uruguay|wiki=Mathías Olivera
+17|Rober|MF|Spain|wiki=Robert Ibáñez
+18|Mauro Arambarri|MF|Uruguay|wiki=Mauro Arambarri
+19|Jorge Molina|FW|Spain|wiki=Jorge Molina Vidal
+20|Nemanja Maksimović|MF|Serbia|wiki=Nemanja Maksimović
+21|Ignasi Miquel|DF|Spain|wiki=Ignasi Miquel
+22|Damián Suárez|DF|Uruguay|wiki=Damián Suárez
+23|Iván Alejo|MF|Spain|wiki=Iván Alejo
+24|Dimitri Foulquier|DF|France|wiki=Dimitri Foulquier|club=Watford
+25|Rubén Yáñez|GK|Spain|wiki=Rubén Yáñez
+27|Hugo Duro|FW|Spain|wiki=Hugo Duro
+[loaned-out]
+-|Álvaro Jiménez|MF|Spain|wiki=Álvaro Jiménez (Spanish footballer)|club=Sporting Gijón
+-|Chuli|FW|Spain|wiki=Chuli|club=Extremadura
+-|Filip Manojlović|GK|Serbia|wiki=Filip Manojlović|club=Panionios
+-|José Carlos Lazo|MF|Spain|wiki=José Carlos Lazo|club=Lugo
+-|Merveil Ndockyt|MF|Congo|wiki=Merveil Ndockyt|club=Mallorca

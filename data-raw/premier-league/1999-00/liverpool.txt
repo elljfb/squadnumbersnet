@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Sander Westerveld|GK|Netherlands|wiki=Sander Westerveld
+2|Stéphane Henchoz|DF|Switzerland|wiki=Stéphane Henchoz
+4|Rigobert Song|DF|Cameroon|wiki=Rigobert Song
+5|Steve Staunton|DF|Republic of Ireland|wiki=Steve Staunton
+7|Vladimír Šmicer|MF|Czech Republic|wiki=Vladimír Šmicer
+8|Emile Heskey|FW|England|wiki=Emile Heskey
+9|Robbie Fowler|FW|England|wiki=Robbie Fowler
+10|Michael Owen|FW|England|wiki=Michael Owen
+11|Jamie Redknapp|MF|England|wiki=Jamie Redknapp
+12|Sami Hyypiä|DF|Finland|wiki=Sami Hyypiä
+13|Karl-Heinz Riedle|FW|Germany|wiki=Karl-Heinz Riedle
+14|Vegard Heggem|MF|Norway|wiki=Vegard Heggem
+15|Patrik Berger|MF|Czech Republic|wiki=Patrik Berger
+16|Dietmar Hamann|MF|Germany|wiki=Dietmar Hamann
+18|Erik Meijer|FW|Netherlands|wiki=Erik Meijer (footballer)
+19|Brad Friedel|GK|United States|wiki=Brad Friedel
+21|Dominic Matteo|DF|England|wiki=Dominic Matteo
+22|Titi Camara|FW|Guinea|wiki=Titi Camara
+23|Jamie Carragher|DF|England|wiki=Jamie Carragher
+24|Danny Murphy|MF|England|wiki=Danny Murphy (footballer, born 1977)
+25|David Thompson|MF|England|wiki=David Thompson (footballer, born 1977)
+28|Steven Gerrard|MF|England|wiki=Steven Gerrard
+30|Djimi Traoré|DF|France|wiki=Djimi Traoré
+31|Frode Kippe|DF|Norway|wiki=Frode Kippe
+33|Jon Newby|FW|England|wiki=Jon Newby
+34|Leyton Maxwell|MF|Wales|wiki=Leyton Maxwell
+[left]
+3|Bjørn Tore Kvarme|DF|Norway|wiki=Bjørn Tore Kvarme|club=Saint-Étienne

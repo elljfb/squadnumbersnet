@@ -1,0 +1,205 @@
+{
+  "season": "1996-97",
+  "competition": "premier-league",
+  "team": "tottenham-hotspur",
+  "source": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Tottenham_Hotspur_F.C._season",
+  "verified": false,
+  "captain": "htw9tc",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mxn852",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "bafz5r",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "2rwjzm",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "h9rhj4",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "z33vxw",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "htw9tc",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rf2a3j",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8gt775",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "3c5nbe",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wf5gmg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "45jmer",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "dzgjrv",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "cx5h27",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "24gx6b",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "twn774",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "z8c4qv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "cwtnj2",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "wdybkx",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kysa8s",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "26q84r",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "4ky3m2",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "v5r9vh",
+      "status": "squad",
+      "otherClub": "Swindon Town",
+      "otherTeam": "swindon-town"
+    },
+    {
+      "number": 23,
+      "player": "3fbr7c",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "eg82wt",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "dd52gq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "2nccm6",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "gamkda",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "jt55w2",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "fqe6v4",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "dhwa5t",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "f5wsbm",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "smsgc8",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "xj28tq",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "q882rb",
+      "status": "left",
+      "otherClub": "Portsmouth",
+      "otherTeam": "portsmouth"
+    },
+    {
+      "number": 18,
+      "player": "svty5s",
+      "status": "left",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 19,
+      "player": "k39w7r",
+      "status": "left",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    },
+    {
+      "number": 24,
+      "player": "tjkpwn",
+      "status": "left",
+      "otherClub": "Ipswich Town",
+      "otherTeam": "ipswich-town"
+    }
+  ]
+}

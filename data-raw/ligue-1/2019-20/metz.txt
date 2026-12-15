@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_FC_Metz_season
+# verified: false
+# captain: Renaud Cohade
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Paul Delecroix|GK|France|wiki=Paul Delecroix
+2|Dylan Bronn|DF|Tunisia|wiki=Dylan Bronn
+3|Matthieu Udol|DF|France|wiki=Matthieu Udol
+4|Kévin N'Doram|MF|France|wiki=Kévin N'Doram|club=Monaco
+5|Victorien Angban|MF|Ivory Coast|wiki=Victorien Angban
+6|Mamadou Fofana|MF|Mali|wiki=Mamadou Fofana (footballer, born 1998)
+7|Ibrahima Niane|FW|Senegal|wiki=Ibrahima Niane
+8|Boubacar Traoré|MF|Mali|wiki=Boubacar Traoré (footballer, born 2001)
+9|Thierry Ambrose|FW|France|wiki=Thierry Ambrose|club=Manchester City
+10|Marvin Gakpa|MF|France|wiki=Marvin Gakpa
+11|Opa Nguette|MF|Senegal|wiki=Opa Nguette
+13|Stoppila Sunzu|DF|Zambia|wiki=Stoppila Sunzu
+14|Vincent Pajot|MF|France|wiki=Vincent Pajot|club=Angers
+15|Ababacar Lô|DF|Senegal|wiki=Ababacar Lô
+16|Alexandre Oukidja|GK|Algeria|wiki=Alexandre Oukidja
+17|Thomas Delaine|DF|France|wiki=Thomas Delaine
+18|Fabien Centonze|DF|France|wiki=Fabien Centonze
+19|Habib Maïga|MF|Ivory Coast|wiki=Habib Maïga
+20|Habib Diallo|FW|Senegal|wiki=Habib Diallo
+21|John Boye|DF|Ghana|wiki=John Boye
+22|Sami Lahssaini|MF|Belgium|wiki=Sami Lahssaini
+23|Amadou Dia N'Diaye|FW|Senegal|wiki=Amadou Dia N'Diaye
+24|Renaud Cohade|MF|France|wiki=Renaud Cohade
+25|Adama Noss Traoré|MF|Mali|wiki=Adama Traoré (footballer, born 28 June 1995)|club=Monaco
+26|Pape Ndiaga Yade|FW|Mauritania|wiki=Pape Ndiaga Yade
+27|Farid Boulaya|MF|Algeria|wiki=Farid Boulaya
+28|Manuel Cabit|DF|France|wiki=Manuel Cabit
+29|Lenny Lacroix|DF|France|wiki=Lenny Lacroix
+30|Guillaume Dietsch|GK|France|wiki=Guillaume Dietsch
+[loaned-out]
+-|Ablie Jallow|MF|Gambia|wiki=Ablie Jallow|club=Ajaccio
+-|Cheikh Sabaly|MF|Senegal|wiki=Cheikh Sabaly|club=Pau
+-|Gauthier Hein|MF|France|wiki=Gauthier Hein|club=Valenciennes
+-|Laurent Jans|DF|Luxembourg|wiki=Laurent Jans|club=Paderborn
+-|Leverton Pierre|FW|Haiti|wiki=Leverton Pierre|club=Dunkerque
+-|Mohamed Kane|DF|Senegal|club=Bastia-Borgo
+-|Raouf Mroivili|MF|France|wiki=Raouf Mroivili|club=Seraing United
+-|Vincent Thill|MF|Luxembourg|wiki=Vincent Thill|club=Orléans
+-|Youssef Maziz|MF|France|wiki=Youssef Maziz|club=Le Mans

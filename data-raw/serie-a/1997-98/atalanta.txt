@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Atalanta_Bergamasca_Calcio_1997-1998
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Alberto Fontana|GK|Italy|wiki=Alberto Fontana (footballer, born 1967)
+2|Valter Bonacina|MF|Italy|wiki=Valter Bonacina
+3|Andrea Sottil|DF|Italy|wiki=Andrea Sottil
+4|Massimo Carrera|DF|Italy|wiki=Massimo Carrera
+5|Zoran Mirković|DF|Yugoslavia|wiki=Zoran Mirković
+6|Ljubiša Dunđerski|MF|Yugoslavia|wiki=Ljubiša Dunđerski
+7|Paolo Foglio|DF|Italy|wiki=Paolo Foglio
+8|Fabio Gallo|MF|Italy|wiki=Fabio Gallo
+9|Cristiano Lucarelli|FW|Italy|wiki=Cristiano Lucarelli
+10|Marco Sgrò|MF|Italy
+11|Nicola Caccia|FW|Italy|wiki=Nicola Caccia
+12|Davide Pinato|GK|Italy|wiki=Davide Pinato
+13|Nicola Boselli|DF|Italy|wiki=Nicola Boselli
+15|Angelo Carbone|MF|Italy|wiki=Angelo Carbone
+16|Robert Englaro|DF|Slovenia|wiki=Robert Englaro
+17|Liam Ardigò|GK|Italy
+18|Federico Magallanes|FW|Uruguay|wiki=Federico Magallanes
+19|Massimo Orlando|MF|Italy|wiki=Massimo Orlando
+22|Fabio Rustico|DF|Italy
+24|Gianluca Gibellini|DF|Italy
+25|Massimo Mutarelli|MF|Italy|wiki=Massimo Mutarelli
+27|Fausto Rossini|FW|Italy|wiki=Fausto Rossini
+28|Cristian Zenoni|MF|Italy|wiki=Cristian Zenoni
+29|Corrado Colombo|FW|Italy|wiki=Corrado Colombo
+30|Filippo Carobbio|MF|Italy|wiki=Filippo Carobbio
+32|Nicola Zanini|FW|Italy|wiki=Nicola Zanini
+33|Giovanni Piacentini|MF|Italy|wiki=Giovanni Piacentini
+34|Massimiliano Cappioli|MF|Italy|wiki=Massimiliano Cappioli
+35|Cesare Natali|DF|Italy|wiki=Cesare Natali
+[left]
+20|Joakim Persson|MF|Sweden|wiki=Joakim Persson (footballer, born 1975)
+21|Stefano Rossini|MF|Italy|wiki=Stefano Rossini
+23|Vincenzo Chianese|FW|Italy|wiki=Vincenzo Chianese

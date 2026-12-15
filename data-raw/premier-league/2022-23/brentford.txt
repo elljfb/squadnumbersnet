@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Brentford_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David Raya|GK|Spain|wiki=David Raya
+2|Aaron Hickey|DF|Scotland|wiki=Aaron Hickey
+3|Rico Henry|DF|Jamaica|wiki=Rico Henry
+4|Charlie Goode|DF|England|wiki=Charlie Goode
+5|Ethan Pinnock|DF|Jamaica|wiki=Ethan Pinnock
+6|Christian Nørgaard|MF|Denmark|wiki=Christian Nørgaard
+7|Sergi Canós|FW|Spain|wiki=Sergi Canós
+8|Mathias Jensen|MF|Denmark|wiki=Mathias Jensen
+9|Kevin Schade|FW|Germany|wiki=Kevin Schade
+10|Josh Dasilva|MF|England|wiki=Josh Dasilva
+11|Yoane Wissa|FW|DR Congo|wiki=Yoane Wissa
+13|Mathias Jørgensen|DF|Denmark|wiki=Mathias Jørgensen
+14|Saman Ghoddos|MF|Iran|wiki=Saman Ghoddos
+15|Frank Onyeka|MF|Nigeria|wiki=Frank Onyeka
+16|Ben Mee|DF|England|wiki=Ben Mee
+17|Ivan Toney|FW|England|wiki=Ivan Toney
+18|Pontus Jansson|DF|Sweden|wiki=Pontus Jansson
+19|Bryan Mbeumo|FW|Cameroon|wiki=Bryan Mbeumo
+20|Kristoffer Ajer|DF|Norway|wiki=Kristoffer Ajer
+21|Halil Dervişoğlu|FW|Turkey|wiki=Halil Dervişoğlu
+22|Thomas Strakosha|GK|Albania|wiki=Thomas Strakosha
+23|Keane Lewis-Potter|FW|England|wiki=Keane Lewis-Potter
+24|Mikkel Damsgaard|MF|Denmark|wiki=Mikkel Damsgaard
+25|Myles Peart-Harris|MF|England|wiki=Myles Peart-Harris
+26|Shandon Baptiste|MF|Grenada|wiki=Shandon Baptiste
+27|Vitaly Janelt|MF|Germany|wiki=Vitaly Janelt
+28|Mads Bidstrup|MF|Denmark|wiki=Mads Bidstrup
+29|Mads Bech Sørensen|DF|Denmark|wiki=Mads Bech Sørensen
+30|Mads Roerslev|DF|Denmark|wiki=Mads Roerslev
+32|Tristan Crama|DF|France|wiki=Tristan Crama
+33|Fin Stevens|DF|Wales|wiki=Fin Stevens
+34|Matthew Cox|GK|England|wiki=Matthew Cox (footballer)
+35|Ryan Trevitt|MF|England|wiki=Ryan Trevitt
+36|Yehor Yarmolyuk|MF|Ukraine|wiki=Yehor Yarmolyuk
+37|Alex Gilbert|MF|Republic of Ireland|wiki=Alex Gilbert (footballer)
+38|Michael Olakigbe|FW|England|wiki=Michael Olakigbe
+-|Ellery Balcombe|GK|England|wiki=Ellery Balcombe
+-|Joel Valencia|FW|Ecuador|wiki=Joel Valencia
+-|Luka Racic|DF|Denmark|wiki=Luka Racic
+-|Paris Maghoma|MF|England|wiki=Paris Maghoma
+-|Tariqe Fosu|FW|Ghana|wiki=Tariqe Fosu

@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_AS_Monaco_FC_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Yohann Thuram-Ulien|GK|France|wiki=Yohann Thuram-Ulien
+2|Cédric Mongongu|DF|DR Congo|wiki=Cédric Mongongu
+3|Nicolas N'Koulou|DF|Cameroon|wiki=Nicolas N'Koulou
+4|François Modesto|DF|France|wiki=François Modesto
+5|Diego Pérez|MF|Uruguay|wiki=Diego Pérez (footballer)
+6|Eduardo Costa|MF|Brazil|wiki=Eduardo Costa
+7|Jean-Jacques Gosso|MF|Ivory Coast|wiki=Jean-Jacques Gosso
+8|Alejandro Alonso|MF|Argentina|wiki=Alejandro Alonso (footballer)
+9|Eiður Guðjohnsen|FW|Iceland|wiki=Eiður Guðjohnsen
+10|Park Chu-Young|FW|South Korea|wiki=Park Chu-Young
+11|Nenê|FW|Brazil|wiki=Nenê (footballer, born 1981)
+12|Adriano|DF|Brazil|wiki=Adriano Pereira da Silva
+13|Vincent Muratori|DF|France|wiki=Vincent Muratori
+15|Thomas Mangani|MF|France|wiki=Thomas Mangani
+16|Stéphane Ruffier|GK|France|wiki=Stéphane Ruffier
+17|Serge Gakpé|FW|Togo|wiki=Serge Gakpé
+18|Djimi Traoré|DF|Mali|wiki=Djimi Traoré
+20|Juan Pablo Pino|FW|Colombia|wiki=Juan Pablo Pino
+22|Mathieu Coutadeur|MF|France|wiki=Mathieu Coutadeur
+23|Jerko Leko|MF|Croatia|wiki=Jerko Leko
+24|Yannick Sagbo|FW|Ivory Coast|wiki=Yannick Sagbo
+25|Lukman Haruna|MF|Nigeria|wiki=Lukman Haruna
+26|Yohan Mollo|FW|France|wiki=Yohan Mollo
+27|Frédéric Nimani|FW|France|wiki=Frédéric Nimani
+28|Sébastien Puygrenier|DF|France|wiki=Sébastien Puygrenier|club=Zenit St.Petersburg
+29|Distel Zola|MF|France|wiki=Distel Zola
+31|Djamel Bakar|FW|France|wiki=Djamel Bakar
+31|Moussa Maâzou|FW|Niger|wiki=Moussa Maâzou|club=CSKA Moscow
+32|Igor Lolo|DF|Ivory Coast|wiki=Igor Lolo
+[loaned-out]
+-|Kévin Diaz|MF|France|wiki=Kévin Diaz (footballer born 1988)|club=Ajaccio
+-|Massamba Sambou|DF|Senegal|wiki=Massamba Sambou|club=Nantes

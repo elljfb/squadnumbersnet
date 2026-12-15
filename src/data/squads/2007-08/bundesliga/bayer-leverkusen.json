@@ -1,0 +1,170 @@
+{
+  "season": "2007-08",
+  "competition": "bundesliga",
+  "team": "bayer-leverkusen",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Bayer_04_Leverkusen_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "hpvb4m",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "63dkh7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "hjmcd3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "pd9w5w",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "4wjj74",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "eq5ka5",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5p5prh",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8f4prq",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "tjzcmd",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2mcy8y",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6s663p",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bvhraa",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6zv8yp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "j8z9cp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "pxdkx7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "hp5sny",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pt53h8",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "45kd85",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "fqnkap",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "98gsdr",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "j57r3z",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "nhgk7c",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "cmh6qd",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "9gsrgc",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "qy53xj",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "whgc9v",
+      "status": "squad"
+    },
+    {
+      "number": 53,
+      "player": "yb364t",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "x9ng9h",
+      "status": "left",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 24,
+      "player": "ss7dm8",
+      "status": "left",
+      "otherClub": "VfL Osnabrück"
+    },
+    {
+      "number": 26,
+      "player": "sssxav",
+      "status": "left",
+      "otherClub": "Energie Cottbus",
+      "otherTeam": "energie-cottbus"
+    },
+    {
+      "number": 30,
+      "player": "jdebxc",
+      "status": "left",
+      "otherClub": "Wehen Wiesbaden"
+    }
+  ]
+}

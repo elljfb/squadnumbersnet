@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Piacenza_Football_Club_1999-2000
+# verified: false
+# captain: Alessandro Mazzola
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Flavio Roma|GK|Italy|wiki=Flavio Roma
+2|Gianluca Lamacchi|DF|Italy|wiki=Gianluca Lamacchi
+3|Cleto Polonia|DF|Italy|wiki=Cleto Polonia
+4|Alessandro Mazzola|MF|Italy|wiki=Alessandro Mazzola (footballer, born 1969)
+5|Pietro Vierchowod|DF|Italy|wiki=Pietro Vierchowod
+6|Alessandro Lucarelli|DF|Italy|wiki=Alessandro Lucarelli
+7|Massimo Rastelli|FW|Italy|wiki=Massimo Rastelli
+8|Paolo Cristallini|MF|Italy|wiki=Paolo Cristallini
+11|Ruggero Rizzitelli|FW|Italy|wiki=Ruggiero Rizzitelli
+12|Michele Nicoletti|GK|Italy
+13|Alberto Gilardino|FW|Italy|wiki=Alberto Gilardino
+14|Renato Buso|MF|Italy|wiki=Renato Buso
+15|Daniele Delli Carri|DF|Italy|wiki=Daniele Delli Carri
+16|Giordano Caini|DF|Italy|wiki=Giordano Caini
+17|Stefano Morrone|MF|Italy|wiki=Stefano Morrone
+18|Stefano Sacchetti|DF|Italy|wiki=Stefano Sacchetti
+20|Gianpietro Piovani|FW|Italy|wiki=Gianpiero Piovani
+21|Gian Paolo Manighetti|DF|Italy|wiki=Gian Paolo Manighetti
+22|Davide Bagnacani|GK|Italy
+23|Arturo Di Napoli|FW|Italy|wiki=Arturo Di Napoli
+24|Andrea Maccagni|DF|Italy
+25|Andrea Tagliaferri|MF|Italy
+26|Francesco Statuto|MF|Italy|wiki=Francesco Statuto
+27|Carmine Gautieri|MF|Italy|wiki=Carmine Gautieri
+28|Francesco Zitolo|MF|Italy
+29|Luigi Forlini|FW|Italy
+30|Matteo Savioni|DF|Italy
+31|Matteo Giovagnoli|GK|Italy
+[left]
+9|Davide Dionigi|FW|Italy|wiki=Davide Dionigi
+10|Giovanni Stroppa|MF|Italy|wiki=Giovanni Stroppa
+19|Francesco Zerbini|FW|Italy

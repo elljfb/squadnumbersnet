@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Torino_FC_season
+# verified: false
+# captain: Duván Zapata
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alberto Paleari|GK|Italy|wiki=Alberto Paleari
+3|Perr Schuurs|DF|Netherlands|wiki=Perr Schuurs
+4|Sebastian Walukiewicz|DF|Poland|wiki=Sebastian Walukiewicz
+5|Adam Masina|DF|Morocco|wiki=Adam Masina
+7|Yann Karamoh|FW|France|wiki=Yann Karamoh
+8|Ivan Ilić|MF|Serbia|wiki=Ivan Ilić (footballer, born 2001)
+9|Antonio Sanabria|FW|Paraguay|wiki=Antonio Sanabria
+10|Nikola Vlašić|MF|Croatia|wiki=Nikola Vlašić
+11|Eljif Elmas|FW|North Macedonia|wiki=Eljif Elmas|club=RB Leipzig
+13|Guillermo Maripán|DF|Chile|wiki=Guillermo Maripán
+15|Amine Salama|FW|France|wiki=Amine Salama|club=Reims
+16|Marcus Pedersen|MF|Norway|wiki=Marcus Holmgren Pedersen|club=Feyenoord
+17|Antonio Donnarumma|GK|Italy|wiki=Antonio Donnarumma
+18|Ché Adams|FW|Scotland|wiki=Ché Adams
+20|Valentino Lazaro|MF|Austria|wiki=Valentino Lazaro
+21|Ali Dembélé|MF|France|wiki=Ali Dembélé
+22|Cesare Casadei|MF|Italy|wiki=Cesare Casadei
+23|Saúl Coco|DF|Equatorial Guinea|wiki=Saúl Coco
+24|Borna Sosa|MF|Croatia|wiki=Borna Sosa|club=Ajax
+26|Emirhan İlkhan|MF|Turkey|wiki=Emirhan İlkhan
+28|Samuele Ricci|MF|Italy|wiki=Samuele Ricci
+32|Vanja Milinković-Savić|GK|Serbia|wiki=Vanja Milinković-Savić
+34|Cristiano Biraghi|DF|Italy|wiki=Cristiano Biraghi|club=Fiorentina
+61|Adrien Tameze|MF|France|wiki=Adrien Tameze
+66|Gvidas Gineitis|MF|Lithuania|wiki=Gvidas Gineitis
+77|Karol Linetty|MF|Poland|wiki=Karol Linetty
+79|Zanos Savva|FW|Cyprus|wiki=Zanos Savva
+91|Duván Zapata|FW|Colombia|wiki=Duván Zapata
+92|Alieu Njie|FW|Sweden|wiki=Alieu Njie (footballer, born 2005)

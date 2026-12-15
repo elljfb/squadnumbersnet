@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_RC_Lens_season
+# verified: false
+# captain: Yannick Cahuzac
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Didier Desprez|GK|France|wiki=Didier Desprez
+3|Issiaga Sylla|DF|Guinea|wiki=Issiaga Sylla|club=Toulouse
+4|Loïc Badé|DF|France|wiki=Loïc Badé
+5|Zakaria Diallo|DF|France|wiki=Zakaria Diallo
+6|Manuel Perez|MF|France|wiki=Manuel Perez (footballer, born 1991)
+7|Florian Sotoca|FW|France|wiki=Florian Sotoca
+8|Seko Fofana|MF|Ivory Coast|wiki=Seko Fofana
+9|Gaëtan Robail|FW|France|wiki=Gaëtan Robail
+9|Ignatius Ganago|FW|Cameroon|wiki=Ignatius Ganago
+10|Gaël Kakuta|MF|DR Congo|wiki=Gaël Kakuta|club=Amiens
+11|Jonathan Clauss|DF|France|wiki=Jonathan Clauss
+13|Clément Michelin|DF|France|wiki=Clément Michelin
+14|Facundo Medina|DF|Argentina|wiki=Facundo Medina
+15|Steven Fortès|DF|Cape Verde|wiki=Steven Fortès
+16|Jean-Louis Leca|GK|France|wiki=Jean-Louis Leca
+18|Yannick Cahuzac|MF|France|wiki=Yannick Cahuzac
+19|Charles Boli|MF|Scotland|wiki=Charles Boli
+19|Ismael Boura|DF|France
+20|Cheick Traoré|DF|Mali|wiki=Cheick Traoré
+21|Massadio Haïdara|DF|Mali|wiki=Massadio Haïdara
+22|Tony Mauricio|MF|France|wiki=Tony Mauricio
+23|Simon Banza|FW|France|wiki=Simon Banza
+24|Jonathan Gradit|DF|France|wiki=Jonathan Gradit
+25|Corentin Jean|FW|France|wiki=Corentin Jean
+26|Aleksandar Radovanović|DF|Serbia|wiki=Aleksandar Radovanović
+28|Cheick Doucouré|MF|Mali|wiki=Cheick Doucouré
+29|Arnaud Kalimuendo|FW|France|wiki=Arnaud Kalimuendo|club=PSG
+30|Wuilker Faríñez|GK|Venezuela|wiki=Wuilker Faríñez|club=Millonarios
+31|Cyrille Bayala|FW|Burkina Faso|wiki=Cyrille Bayala
+34|David Costa|MF|Portugal|wiki=David Da Costa (footballer, born 2001)
+35|Adrien Louveau|DF|France|wiki=Adrien Louveau
+35|Ismaël Boura|DF|France|wiki=Ismaël Boura
+-|Adam Oudjani|MF|France
+[loaned-out]
+-|Jules Keita|FW|Guinea|wiki=Jules Keita|club=CSKA Sofia
+-|Thomas Vincensini|GK|France|wiki=Thomas Vincensini|club=Bastia
+-|Tom Ducrocq|MF|France|wiki=Tom Ducrocq|club=Bastia
+-|Valentin Belon|GK|France|wiki=Valentin Belon|club=Laval

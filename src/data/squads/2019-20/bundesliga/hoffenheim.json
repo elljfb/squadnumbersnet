@@ -1,0 +1,249 @@
+{
+  "season": "2019-20",
+  "competition": "bundesliga",
+  "team": "hoffenheim",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_TSG_1899_Hoffenheim_season",
+  "verified": false,
+  "captain": "k2c9b8",
+  "entries": [
+    {
+      "number": 1,
+      "player": "22ky9c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nztttc",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8jetsf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "dhvcnz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2shj8k",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "wrpvmq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "xt2tbg",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "9qsfma",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jjf2ny",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "fpsnyh",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "kvpqkq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "feftb9",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "mvyes4",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wrs4kk",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "669dz3",
+      "status": "squad",
+      "otherClub": "Schalke 04",
+      "otherTeam": "schalke-04"
+    },
+    {
+      "number": 17,
+      "player": "cj9nc5",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "m3y48f",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6966pm",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gzvz8b",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "k2c9b8",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "c6yrzm",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qaj78e",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rqpy69",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "hh2eaa",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "s55tfd",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "qxeb24",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "f56673",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6q3tc8",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "h3h8dv",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "zy75z5",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "6dwxw7",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rr8wwv",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "c6ddz8",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "qx7se4",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "etg5kf",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "dp2n9m",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "bkqs6v",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "nt53q8",
+      "status": "left",
+      "otherClub": "Eintracht Braunschweig",
+      "otherTeam": "eintracht-braunschweig"
+    },
+    {
+      "number": null,
+      "player": "5jgy27",
+      "status": "left",
+      "otherClub": "Botafogo"
+    },
+    {
+      "number": null,
+      "player": "jzk4kt",
+      "status": "left",
+      "otherClub": "Heidenheim"
+    },
+    {
+      "number": null,
+      "player": "p2z7hy",
+      "status": "left",
+      "otherClub": "NK Bravo"
+    },
+    {
+      "number": null,
+      "player": "z7pra9",
+      "status": "left",
+      "otherClub": "VfB Stuttgart",
+      "otherTeam": "stuttgart"
+    },
+    {
+      "number": null,
+      "player": "rnhmxh",
+      "status": "left",
+      "otherClub": "FC Utrecht"
+    },
+    {
+      "number": null,
+      "player": "xfycwn",
+      "status": "left",
+      "otherClub": "Fortuna Düsseldorf",
+      "otherTeam": "fortuna-dusseldorf"
+    },
+    {
+      "number": null,
+      "player": "6mdkjj",
+      "status": "left",
+      "otherClub": "Werder Bremen",
+      "otherTeam": "werder-bremen"
+    }
+  ]
+}

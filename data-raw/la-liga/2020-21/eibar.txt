@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_SD_Eibar_season
+# verified: false
+# captain: Sergi Enrich
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marko Dmitrović|GK|Serbia|wiki=Marko Dmitrović
+2|Esteban Burgos|DF|Argentina|wiki=Esteban Burgos
+3|Pedro Bigas|DF|Spain|wiki=Pedro Bigas
+4|Paulo Oliveira|DF|Portugal|wiki=Paulo Oliveira
+6|Sergio Álvarez|MF|Spain|wiki=Sergio Álvarez (footballer, born 1992)
+7|Quique González|FW|Spain|wiki=Enrique González Casín
+8|Pape Diop|MF|Senegal|wiki=Papakouli Diop
+9|Sergi Enrich|FW|Spain|wiki=Sergi Enrich
+10|Edu Expósito|MF|Spain|wiki=Edu Expósito
+11|Rafa Soares|DF|Portugal|wiki=Rafa Soares|club=Vitória de Guimarães
+12|Yoshinori Muto|FW|Japan|wiki=Yoshinori Muto|club=Newcastle United
+13|Yoel|GK|Spain|wiki=Yoel Rodríguez
+14|Takashi Inui|MF|Japan|wiki=Takashi Inui
+15|José Ángel|DF|Spain|wiki=José Ángel Valdés
+17|Kike|FW|Spain|wiki=Kike (footballer, born November 1989)
+18|Recio|MF|Spain|wiki=Recio (footballer)|club=Leganés
+19|Aleix García|MF|Spain|wiki=Aleix García
+20|Rober Correa|DF|Spain|wiki=Rober Correa
+21|Pedro León|MF|Spain|wiki=Pedro León
+22|Alejandro Pozo|DF|Spain|wiki=Alejandro Pozo|club=Sevilla
+23|Anaitz Arbilla|DF|Spain|wiki=Anaitz Arbilla
+24|Kévin Rodrigues|DF|Portugal|wiki=Kévin Rodrigues|club=Real Sociedad
+25|Bryan Gil|FW|Spain|wiki=Bryan Gil|club=Sevilla
+[loaned-out]
+-|Álvaro Tejero|DF|Spain|wiki=Álvaro Tejero|club=Zaragoza
+-|Asier Benito|FW|Spain|wiki=Asier Benito|club=Numancia
+-|Damian Kądzior|MF|Poland|wiki=Damian Kądzior|club=Alanyaspor
+-|Ekhi Bravo|MF|Spain|wiki=Ekhi Bravo|club=Real Unión
+-|Miguel Marí|MF|Spain|wiki=Miguel Marí Sánchez|club=Orihuela
+-|Roberto Olabe|MF|Spain|wiki=Roberto Olabe (footballer, born 1996)|club=Tondela

@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Borussia_Dortmund_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jens Lehmann|GK|Germany|wiki=Jens Lehmann
+2|Evanílson|DF|Brazil|wiki=Evanílson (footballer, born 1975)
+3|Juan Fernández|MF|Argentina|wiki=Juan Fernández (footballer, born 1980)
+4|Christian Wörns|DF|Germany|wiki=Christian Wörns
+5|Sebastian Kehl|MF|Germany|wiki=Sebastian Kehl
+6|Jörg Heinrich|MF|Germany|wiki=Jörg Heinrich
+7|Stefan Reuter|DF|Germany|wiki=Stefan Reuter
+8|Torsten Frings|MF|Germany|wiki=Torsten Frings
+9|Jan Koller|FW|Czech Republic|wiki=Jan Koller
+10|Tomáš Rosický|MF|Czech Republic|wiki=Tomáš Rosický
+11|Heiko Herrlich|FW|Germany|wiki=Heiko Herrlich
+12|Ewerthon|FW|Brazil|wiki=Ewerthon
+13|Giuseppe Reina|FW|Germany|wiki=Giuseppe Reina
+14|Guy Demel|DF|France|wiki=Guy Demel
+17|Dedê|DF|Brazil|wiki=Dedê
+18|Lars Ricken|MF|Germany|wiki=Lars Ricken
+19|Otto Addo|MF|Ghana|wiki=Otto Addo
+21|Christoph Metzelder|DF|Germany|wiki=Christoph Metzelder
+22|Márcio Amoroso|FW|Brazil|wiki=Márcio Amoroso
+23|Ahmed Reda Madouni|DF|Morocco|wiki=Ahmed Reda Madouni
+24|David Odonkor|MF|Germany|wiki=David Odonkor
+26|Roman Weidenfeller|GK|Germany|wiki=Roman Weidenfeller
+27|Deniz Sahin|DF|Germany|wiki=Deniz Sahin
+28|Francis Bugri|MF|Germany|wiki=Francis Bugri
+30|Michael Ratajczak|GK|Germany|wiki=Michael Ratajczak
+34|Sahr Senesie|FW|Germany|wiki=Sahr Senesie
+38|Florian Thorwart|MF|Germany|wiki=Florian Thorwart
+41|Timo Achenbach|DF|Germany|wiki=Timo Achenbach
+43|Leandro|MF|Brazil|wiki=Leandro de Deus Santos|club=Atlético Mineiro
+[left]
+15|Sunday Oliseh|MF|Nigeria|wiki=Sunday Oliseh|club=VfL Bochum
+16|Fredi Bobic|FW|Germany|wiki=Fredi Bobic|club=Hanover 96
+20|Philipp Laux|GK|Germany|wiki=Philipp Laux|club=Eintracht Braunschweig
+29|Jan-Derek Sørensen|MF|Norway|wiki=Jan-Derek Sørensen|club=FK Lyn
+31|Emmanuel Krontiris|FW|Germany|wiki=Emmanuel Krontiris|club=Alemannia Aachen
+-|Florian Kringe|MF|Germany|wiki=Florian Kringe|club=1. FC Köln

@@ -1,0 +1,42 @@
+# source: https://it.wikipedia.org/wiki/Olympique_de_Marseille_2000-2001
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Stéphane Trevisan|GK|France
+2|Patrick Blondeau|DF|France|wiki=Patrick Blondeau
+3|Manuel Dos Santos|DF|Cape Verde|wiki=Manuel dos Santos (footballer)
+4|Lucas Bernardi|MF|Argentina|wiki=Lucas Bernardi
+4|Pierre Issa|MF|South Africa|wiki=Pierre Issa
+5|Bruno N'Gotty|DF|France|wiki=Bruno Ngotty
+6|Brahim Hemdani|MF|Algeria|wiki=Brahim Hemdani
+6|Klas Ingesson|MF|Sweden|wiki=Klas Ingesson
+7|Alen Škoro|FW|Bosnia and Herzegovina|wiki=Alen Škoro
+7|Marcelinho Paraíba|MF|Brazil|wiki=Marcelinho Paraíba
+8|Frédéric Brando|MF|France|wiki=Frédéric Brando
+9|Florian Maurice|FW|France|wiki=Florian Maurice
+10|Adriano Gabiru|MF|Brazil|wiki=Adriano Gabiru
+10|Jovan Stanković|MF|Yugoslavia|wiki=Jovan Stanković
+11|Cyrille Pouget|FW|France|wiki=Cyrille Pouget
+12|Karim Dahou|FW|France
+13|Jérôme Leroy|MF|France|wiki=Jérôme Leroy (footballer)
+14|Cédric Mouret|MF|France|wiki=Cédric Mouret
+15|Sébastien Pérez|DF|France|wiki=Sébastien Pérez
+16|Damien Grégorini|GK|France|wiki=Damien Gregorini
+17|Jean-Christophe Marquet|MF|France|wiki=Jean-Christophe Marquet
+18|Abdoulaye Méïté|DF|Ivory Coast|wiki=Abdoulaye Méïté
+19|Djamel Belmadi|MF|Algeria|wiki=Djamel Belmadi
+20|Zoumana Camara|DF|France|wiki=Zoumana Camara
+21|Dramane Coulibaly|FW|Mali|wiki=Dramane Coulibaly
+22|André Luiz|MF|Brazil|wiki=André Luiz (footballer, born 1974)
+23|William Gallas|DF|France|wiki=William Gallas
+24|Pablo Calandria|MF|Argentina|wiki=Pablo Calandria
+25|Mickaël Marsiglia|MF|France|wiki=Mickaël Marsiglia
+26|Benjamin Gavanon|MF|France|wiki=Benjamin Gavanon
+27|Jacques Abardonado|DF|France|wiki=Jacques Abardonado
+28|Ibrahima Bakayoko|FW|Ivory Coast|wiki=Ibrahima Bakayoko
+29|George Weah|FW|Liberia|wiki=George Weah
+30|Cédric Carrasso|GK|France|wiki=Cédric Carrasso
+31|Steeve Elana|GK|France|wiki=Steeve Elana
+35|Sébastien Gregori|MF|France
+-|Lilian Martin|DF|France|wiki=Lilian Martin

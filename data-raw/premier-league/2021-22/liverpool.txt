@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Alisson Becker|GK|Brazil|wiki=Alisson Becker
+3|Fabinho|MF|Brazil|wiki=Fabinho (footballer, born 1993)
+4|Virgil van Dijk|DF|Netherlands|wiki=Virgil van Dijk
+5|Ibrahima Konaté|DF|France|wiki=Ibrahima Konaté
+6|Thiago|MF|Spain|wiki=Thiago Alcântara
+7|James Milner|MF|England|wiki=James Milner
+8|Naby Keïta|MF|Guinea|wiki=Naby Keïta
+9|Roberto Firmino|FW|Brazil|wiki=Roberto Firmino
+10|Sadio Mané|FW|Senegal|wiki=Sadio Mané
+11|Mohamed Salah|FW|Egypt|wiki=Mohamed Salah
+12|Joe Gomez|DF|England|wiki=Joe Gomez
+13|Adrián|GK|Spain|wiki=Adrián (footballer)
+14|Jordan Henderson|MF|England|wiki=Jordan Henderson
+15|Alex Oxlade-Chamberlain|MF|England|wiki=Alex Oxlade-Chamberlain
+17|Curtis Jones|MF|England|wiki=Curtis Jones (footballer, born 2001)
+18|Takumi Minamino|FW|Japan|wiki=Takumi Minamino
+20|Diogo Jota|FW|Portugal|wiki=Diogo Jota
+21|Kostas Tsimikas|DF|Greece|wiki=Kostas Tsimikas
+22|Loris Karius|GK|Germany|wiki=Loris Karius
+23|Luis Díaz|FW|Colombia|wiki=Luis Díaz (footballer, born 1997)
+26|Andy Robertson|DF|Scotland|wiki=Andy Robertson
+27|Divock Origi|FW|Belgium|wiki=Divock Origi
+32|Joël Matip|DF|Cameroon|wiki=Joël Matip
+46|Rhys Williams|DF|England|wiki=Rhys Williams (footballer, born 2001)
+62|Caoimhín Kelleher|GK|Republic of Ireland|wiki=Caoimhín Kelleher
+66|Trent Alexander-Arnold|DF|England|wiki=Trent Alexander-Arnold
+67|Harvey Elliott|FW|England|wiki=Harvey Elliott
+97|Marcelo Pitaluga|GK|Brazil|wiki=Marcelo Pitaluga

@@ -1,0 +1,140 @@
+{
+  "season": "2001-02",
+  "competition": "ligue-1",
+  "team": "lens",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_RC_Lens_season",
+  "verified": false,
+  "captain": "3ekpp8",
+  "entries": [
+    {
+      "number": 1,
+      "player": "3ekpp8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "x5n83n",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "mawjth",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6fpsqr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "r5nh32",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "awyf5h",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nkner5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "p23nyg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "tk8kwv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "45rjyw",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fyq9vj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "e7ks4n",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "e4zer2",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "qn4x86",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9axzsp",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "sfkrm8",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "yf8jkc",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "e9xn9f",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "c6t88s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ns2m32",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "nwnp38",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "h5gs7g",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "hc9by2",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "9e47j8",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "2qv8tf",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "cw5qwk",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_CA_Osasuna_season
+# verified: false
+# captain: David García
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Herrera|GK|Spain|wiki=Sergio Herrera (footballer, born 1993)
+2|Nacho Vidal|DF|Spain|wiki=Nacho Vidal (footballer)
+3|Juan Cruz|DF|Spain|wiki=Juan Cruz (footballer, born 1992)
+4|Unai García|DF|Spain|wiki=Unai García
+5|David García|DF|Spain|wiki=David García (footballer, born 1994)
+6|Oier|MF|Spain|wiki=Oier Sanjurjo
+7|Jon Moncayola|MF|Spain|wiki=Jon Moncayola
+8|Darko Brašanac|MF|Serbia|wiki=Darko Brašanac
+9|Chimy Ávila|FW|Argentina|wiki=Ezequiel Ávila
+9|Chimy Ávila|FW|Argentina|wiki=Chimy Ávila
+10|Roberto Torres|MF|Spain|wiki=Roberto Torres (footballer, born 1989)
+11|Kike Barja|MF|Spain|wiki=Kike Barja
+12|Jaume Grau|MF|Spain|wiki=Jaume Grau
+13|Juan Pérez|GK|Spain|wiki=Juan Pérez (footballer, born 1996)
+14|Rubén García|MF|Spain|wiki=Rubén García (footballer, born 1993)
+15|Jonás Ramalho|DF|Angola|wiki=Jonás Ramalho
+16|Cote|DF|Spain|wiki=José Ángel (footballer, born September 1989)
+17|Ante Budimir|FW|Croatia|wiki=Ante Budimir
+18|Kike García|FW|Spain|wiki=Kike García (Spanish footballer)
+19|Javier Ontiveros|MF|Spain|wiki=Javier Ontiveros
+20|Iván Barbero|FW|Spain|wiki=Iván Barbero
+21|Iñigo Pérez|MF|Spain|wiki=Iñigo Pérez
+22|Robert Ibáñez|MF|Spain|wiki=Robert Ibáñez
+23|Aridane|DF|Spain|wiki=Aridane Hernández
+24|Lucas Torró|MF|Spain|wiki=Lucas Torró
+28|Javi Martínez|MF|Spain|wiki=Javi Martínez (footballer, born 1999)
+31|Unai Dufur|DF|Spain|wiki=Unai Dufur
+32|Jesús Areso|DF|Spain|wiki=Jesús Areso
+33|Iker Benito|FW|Spain|wiki=Iker Benito
+36|Darío|GK|Spain|wiki=Darío Ramos Pinazo
+39|Manu Sánchez|DF|Spain|wiki=Manu Sánchez (footballer, born 2000)|club=Atlético Madrid
+[loaned-out]
+-|Antonio Otegui|MF|Spain|wiki=Antonio Otegui|club=Badajoz
+-|Iván Martínez|GK|Spain|wiki=Iván Martínez Marqués|club=Castellón
+-|Jorge Herrando|DF|Spain|wiki=Jorge Herrando|club=Logroñés
+-|Kike Saverio|MF|Ecuador|wiki=Kike Saverio|club=Ponferradina
+-|Marc Cardona|FW|Spain|wiki=Marc Cardona|club=Go Ahead Eagles

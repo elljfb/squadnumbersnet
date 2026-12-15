@@ -1,0 +1,25 @@
+# source: https://it.wikipedia.org/wiki/Fu%C3%9Fball-Club_Bayern_M%C3%BCnchen_1995-1996
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Oliver Kahn|GK|Germany|wiki=Oliver Kahn
+2|Markus Babbel|DF|Germany|wiki=Markus Babbel
+3|Dieter Frey|MF|Germany|wiki=Dieter Frey
+4|Oliver Kreuzer|DF|Germany|wiki=Oliver Kreuzer
+5|Thomas Helmer|DF|Germany|wiki=Thomas Helmer
+6|Christian Nerlinger|MF|Germany|wiki=Christian Nerlinger
+7|Mehmet Scholl|MF|Germany|wiki=Mehmet Scholl
+8|Thomas Strunz|MF|Germany|wiki=Thomas Strunz
+9|Jean-Pierre Papin|FW|France|wiki=Jean-Pierre Papin
+10|Lothar Matthäus|DF|Germany|wiki=Lothar Matthäus
+11|Marcel Witeczek|FW|Germany|wiki=Marcel Witeczek
+12|Sven Scheuer|GK|Germany|wiki=Sven Scheuer
+14|Ciriaco Sforza|MF|Switzerland|wiki=Ciriaco Sforza
+16|Dietmar Hamann|MF|Germany|wiki=Dietmar Hamann
+17|Christian Ziege|MF|Germany|wiki=Christian Ziege
+18|Jürgen Klinsmann|FW|Germany|wiki=Jürgen Klinsmann
+19|Emil Kostadinov|FW|Bulgaria|wiki=Emil Kostadinov
+21|Alexander Zickler|FW|Germany|wiki=Alexander Zickler
+23|Michael Probst|GK|Germany
+26|Roman Grill|DF|Germany

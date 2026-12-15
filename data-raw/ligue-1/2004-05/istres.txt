@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_FC_Istres_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Laurent Weber|GK|France|wiki=Laurent Weber
+2|Leandro Amaral|FW|Brazil|wiki=Leandro Amaral
+3|Christophe Dumolin|DF|France|wiki=Christophe Dumolin
+4|Brahim Thiam|DF|Mali|wiki=Brahim Thiam
+5|Bruno Savry|DF|France|wiki=Bruno Savry
+7|Laurent Mohellebi|MF|France|wiki=Laurent Mohellebi
+8|Niša Saveljić|DF|Serbia and Montenegro|wiki=Niša Saveljić
+9|Abdoulaye Faye|DF|Senegal|wiki=Abdoulaye Faye|club=Lens
+10|Rafik Saïfi|FW|Algeria|wiki=Rafik Saïfi
+11|Víctor Montaño|FW|Colombia|wiki=Víctor Montaño
+12|Fiston Kuku|FW|DR Congo|wiki=Fiston Kuku
+13|Philippe Delaye|MF|France|wiki=Philippe Delaye
+14|Romain Trouche|DF|France|wiki=Romain Trouche
+15|Dejan Ilić|MF|Serbia and Montenegro|wiki=Dejan Ilić
+16|Rudy Riou|GK|France|wiki=Rudy Riou
+17|Azzeddine Ourahou|MF|Morocco|wiki=Azzeddine Ourahou
+18|Sébastien Pérez|MF|France|wiki=Sébastien Pérez
+19|Ibrahima Bakayoko|FW|Ivory Coast|wiki=Ibrahima Bakayoko
+20|Franck Chaussidière|MF|France|wiki=Franck Chaussidière
+21|Amor Kehiha|MF|France|wiki=Amor Kehiha
+22|Moussa N'Diaye|MF|Senegal|wiki=Moussa N'Diaye (footballer, born 1979)
+23|David Hamed|DF|France|wiki=David Hamed
+24|Patrick Leugueun|DF|Cameroon|wiki=Patrick Leugueun
+25|Luka Žinko|MF|Slovenia|wiki=Luka Žinko
+26|Noureddine Kacemi|DF|Morocco|wiki=Noureddine Kacemi
+27|Steven Pelé|DF|France|wiki=Steven Pelé
+28|Adel Chedli|MF|Tunisia|wiki=Adel Chedli
+29|Laurent Courtois|MF|France|wiki=Laurent Courtois
+33|Cedric Gimenez|MF|France|wiki=Cedric Gimenez
+34|Anthony Sichi|MF|France|wiki=Anthony Sichi
+-|Benoît Aureille|GK|France|wiki=Benoît Aureille
+-|Christophe Caldeirinha|FW|France|wiki=Christophe Caldeirinha
+-|Julien Mondillon|GK|France|wiki=Julien Mondillon
+[left]
+6|Gérald Forschelet|MF|Tahiti|wiki=Gérald Forschelet|club=Neuchâtel Xamax
+18|Florian Maurice|FW|France|wiki=Florian Maurice|club=Châteauroux
+19|Steeve Theophile|FW|France|wiki=Steeve Theophile|club=Charleroi

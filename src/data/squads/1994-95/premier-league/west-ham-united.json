@@ -1,0 +1,175 @@
+{
+  "season": "1994-95",
+  "competition": "premier-league",
+  "team": "west-ham-united",
+  "source": "https://en.wikipedia.org/wiki/1994%E2%80%9395_West_Ham_United_F.C._season",
+  "verified": false,
+  "captain": "bh3m3h",
+  "entries": [
+    {
+      "number": 1,
+      "player": "w9dnn2",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "e3ew7d",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "9nz8hr",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "bh3m3h",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vqwsc5",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qajhj6",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "n79hab",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "74fsyj",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "zx6znf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "66k6g6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "y2pzzx",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "2zzfk2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "5t7a22",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "nq3z8z",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "vdsbpc",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "tavp4a",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "8ekyrt",
+      "status": "squad",
+      "otherClub": "Schalke"
+    },
+    {
+      "number": 16,
+      "player": "j6rr6c",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "whtcpb",
+      "status": "squad",
+      "otherClub": "Strasbourg",
+      "otherTeam": "strasbourg"
+    },
+    {
+      "number": 17,
+      "player": "9x7vdp",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "gypdd6",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fchnce",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "b79mnc",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "bzm38z",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "6rymka",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "hjbkka",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "3wkn5j",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xe3dsc",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "gsb7dw",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "fezgy8",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ctxk3y",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "z5rma3",
+      "status": "left",
+      "otherClub": "Bournemouth",
+      "otherTeam": "bournemouth"
+    }
+  ]
+}

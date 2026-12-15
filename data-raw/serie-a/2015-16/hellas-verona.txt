@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Hellas_Verona_FC_season
+# verified: false
+# captain: Luca Toni
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rafael|GK|Brazil|wiki=Rafael (football goalkeeper, born 1982)
+2|Rômulo|MF|Italy|wiki=Rômulo (footballer, born 1987)
+3|Eros Pisano|DF|Italy|wiki=Eros Pisano
+4|Rafael Márquez|DF|Mexico|wiki=Rafael Márquez
+4|Samir|DF|Brazil|wiki=Samir Santos|club=Udinese
+5|Filip Helander|DF|Sweden|wiki=Filip Helander
+6|Michelangelo Albertazzi|DF|Italy|wiki=Michelangelo Albertazzi
+7|Boško Janković|MF|Serbia|wiki=Boško Janković
+8|Luca Marrone|MF|Italy|wiki=Luca Marrone|club=Juventus
+9|Luca Toni|FW|Italy|wiki=Luca Toni
+10|Emil Hallfreðsson|MF|Iceland|wiki=Emil Hallfreðsson
+11|Giampaolo Pazzini|FW|Italy|wiki=Giampaolo Pazzini
+12|Gilberto|DF|Brazil|wiki=Gilberto Moraes Júnior|club=Fiorentina
+13|Paweł Wszołek|MF|Poland|wiki=Paweł Wszołek|club=Sampdoria
+14|Dominik Furman|MF|Poland|wiki=Dominik Furman|club=Toulouse
+16|Luca Siligardi|FW|Italy|wiki=Luca Siligardi
+18|Vangelis Moras|DF|Greece|wiki=Vangelis Moras
+19|Leandro Greco|MF|Italy|wiki=Leandro Greco
+20|Mattia Zaccagni|MF|Italy|wiki=Mattia Zaccagni
+21|Juanito|FW|Argentina|wiki=Juanito (footballer, born 1985)
+22|Matteo Bianchetti|DF|Italy|wiki=Matteo Bianchetti
+23|Artur Ioniță|MF|Moldova|wiki=Artur Ioniță
+24|Federico Viviani|MF|Italy|wiki=Federico Viviani (footballer, born 1992)
+26|Jacopo Sala|MF|Italy|wiki=Jacopo Sala
+27|Ante Rebić|FW|Croatia|wiki=Ante Rebić|club=Fiorentina
+27|Matuzalém|MF|Brazil|wiki=Matuzalém
+28|Urby Emanuelson|MF|Netherlands|wiki=Urby Emanuelson
+32|Enrico Vencato|GK|Italy
+35|Ľubomír Tupta|FW|Slovakia|wiki=Ľubomír Tupta
+37|Ferdinando Coppola|GK|Italy|wiki=Ferdinando Coppola
+40|Andrea Badan|DF|Italy
+41|Cláudio Winck|DF|Brazil|wiki=Cláudio Winck
+69|Samuel Souprayen|DF|France|wiki=Samuel Souprayen
+93|Mohamed Fares|FW|Algeria|wiki=Mohamed Fares
+95|Pierluigi Gollini|GK|Italy|wiki=Pierluigi Gollini
+97|Luca Checchin|MF|Italy|wiki=Luca Checchin

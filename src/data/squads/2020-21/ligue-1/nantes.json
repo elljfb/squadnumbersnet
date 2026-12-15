@@ -1,0 +1,179 @@
+{
+  "season": "2020-21",
+  "competition": "ligue-1",
+  "team": "nantes",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_FC_Nantes_season",
+  "verified": false,
+  "captain": "v4zzdg",
+  "entries": [
+    {
+      "number": 1,
+      "player": "cfnhj4",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 2,
+      "player": "d6nkqc",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "sk4jag",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "v4zzdg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "dq6dz7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "md9a4t",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fxchcx",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "z5jesb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ne3ge2",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "adkk8a",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "nwtj7a",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "sz52da",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "398dnz",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xx9b8c",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7djs9v",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8jkffn",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "xnwzy2",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dn34dp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ndz37t",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "apm8ks",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bdpz5m",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "zq4a32",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "svcnsv",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "zdpp2v",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "t2y85n",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "h29tjc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "mhb67m",
+      "status": "left",
+      "otherClub": "Juventus U23"
+    },
+    {
+      "number": null,
+      "player": "ys6hqj",
+      "status": "left",
+      "otherClub": "Cosenza"
+    },
+    {
+      "number": null,
+      "player": "yyrf82",
+      "status": "left",
+      "otherClub": "St. Gallen"
+    },
+    {
+      "number": null,
+      "player": "yxzeck",
+      "status": "left",
+      "otherClub": "Red Bull Bragantino"
+    },
+    {
+      "number": null,
+      "player": "txxder",
+      "status": "left",
+      "otherClub": "Amiens",
+      "otherTeam": "amiens"
+    },
+    {
+      "number": null,
+      "player": "xd9cgk",
+      "status": "left",
+      "otherClub": "Fortuna Sittard"
+    }
+  ]
+}

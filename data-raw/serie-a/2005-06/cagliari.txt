@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Cagliari_Calcio_2005-2006
+# verified: false
+# captain: Diego López
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Fabián Carini|GK|Uruguay|wiki=Fabián Carini
+2|Joe Bizera|DF|Uruguay|wiki=Joe Bizera
+3|Michele Canini|DF|Italy|wiki=Michele Canini
+4|Francesco Bega|DF|Italy|wiki=Francesco Bega
+5|Daniele Conti|MF|Italy|wiki=Daniele Conti
+6|Diego López|DF|Uruguay|wiki=Diego López (footballer, born August 1974)
+7|Mauro Esposito|FW|Italy|wiki=Mauro Esposito
+8|Massimo Gobbi|MF|Italy|wiki=Massimo Gobbi
+9|David Suazo|FW|Honduras|wiki=David Suazo
+12|Andrea Campagnolo|GK|Italy|wiki=Andrea Campagnolo
+13|Fabio Vignati|DF|Italy
+14|Francesco Pisano|DF|Italy|wiki=Francesco Pisano
+16|Alessandro Budel|MF|Italy|wiki=Alessandro Budel
+18|Nelson Abeijón|MF|Uruguay|wiki=Nelson Abeijón
+19|Andrea Cocco|FW|Italy|wiki=Andrea Cocco
+20|Claudio Pani|MF|Italy|wiki=Claudio Pani
+21|Andrea Capone|FW|Italy|wiki=Andrea Capone
+23|Antonio Langella|FW|Italy|wiki=Antonio Langella
+24|Alessandro Conticchio|MF|Italy|wiki=Alessandro Conticchio
+25|Antonio Chimenti|GK|Italy|wiki=Antonio Chimenti
+26|Andrea Peana|DF|Italy
+27|Andrea Cossu|MF|Italy|wiki=Andrea Cossu (footballer, born 1980)
+28|Nicola Lai|MF|Italy
+29|Michele Ferri|DF|Italy|wiki=Michele Ferri
+31|Alessandro Agostini|DF|Italy|wiki=Alessandro Agostini
+33|Roberto Puddu|FW|Italy
+35|Marco Mancosu|MF|Italy|wiki=Marco Mancosu
+-|Giacomo Garau|DF|Italy
+-|Salvatore Burrai|MF|Italy|wiki=Salvatore Burrai
+-|Simone Aresti|GK|Italy|wiki=Simone Aresti
+[left]
+22|Luca Tomasig|GK|Italy|wiki=Luca Tomasig
+30|Claudio Ferrarese|MF|Italy|wiki=Claudio Ferrarese

@@ -1,0 +1,225 @@
+{
+  "season": "2005-06",
+  "competition": "premier-league",
+  "team": "charlton-athletic",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Charlton_Athletic_F.C._season",
+  "verified": false,
+  "captain": "z5rma3",
+  "entries": [
+    {
+      "number": 2,
+      "player": "w2gy65",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ff7q8r",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "j85tfn",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 5,
+      "player": "hcavd3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "8qnss9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "kvg59t",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "z5rma3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "p8q635",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "7wx7wp",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jqppns",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "t9hvbr",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "r64hxp",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "5qqk73",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jpyvxs",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "zcscc6",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "4dwadf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ygr9pe",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "d7hp8z",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6qne7t",
+      "status": "squad",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    },
+    {
+      "number": 24,
+      "player": "q4tj37",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "4ttvaa",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "yw3f5x",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "hvecjx",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "3zw87e",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "s3gpta",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "mn8sra",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "vcgfpy",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "kpny5y",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "rv5ghd",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "42cpap",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "9hss9r",
+      "status": "squad",
+      "otherClub": "Belenenses"
+    },
+    {
+      "number": 38,
+      "player": "7fmq9n",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "yxw4bn",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "3xqf6y",
+      "status": "left",
+      "otherClub": "Portsmouth",
+      "otherTeam": "portsmouth"
+    },
+    {
+      "number": 6,
+      "player": "g89bvw",
+      "status": "left"
+    },
+    {
+      "number": 13,
+      "player": "wq32s3",
+      "status": "left",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 15,
+      "player": "p3c2st",
+      "status": "left",
+      "otherClub": "Al Gharafa"
+    },
+    {
+      "number": 21,
+      "player": "vk4cbs",
+      "status": "left",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    },
+    {
+      "number": 25,
+      "player": "qj7nyz",
+      "status": "left",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 27,
+      "player": "23r484",
+      "status": "left",
+      "otherClub": "Accrington Stanley"
+    }
+  ]
+}

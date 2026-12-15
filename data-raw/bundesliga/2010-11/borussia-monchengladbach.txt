@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Borussia_Verein_f%C3%BCr_Leibes%C3%BCbungen_1900_M%C3%B6nchengladbach_2010-2011
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Christofer Heimeroth|GK|Germany|wiki=Christofer Heimeroth
+2|Sebastian Schachten|DF|Germany|wiki=Sebastian Schachten
+3|Filip Daems|DF|Belgium|wiki=Filip Daems
+4|Roel Brouwers|DF|Netherlands|wiki=Roel Brouwers
+5|Anderson Bamba|DF|Brazil|wiki=Anderson Bamba
+6|Michael Fink|MF|Germany|wiki=Michael Fink (footballer)
+7|Paul Stalteri|MF|Canada|wiki=Paul Stalteri
+10|Igor de Camargo|FW|Belgium|wiki=Igor de Camargo
+11|Marco Reus|FW|Germany|wiki=Marco Reus
+13|Roman Neustädter|MF|Russia|wiki=Roman Neustädter
+14|Thorben Marx|MF|Germany|wiki=Thorben Marx
+15|Patrick Herrmann|MF|Germany|wiki=Patrick Herrmann
+16|Håvard Nordtveit|MF|Norway|wiki=Håvard Nordtveit
+17|Bernhard Janeczek|DF|Austria|wiki=Bernhard Janeczek
+18|Juan Arango|MF|Venezuela|wiki=Juan Arango
+19|Mike Hanke|FW|Germany|wiki=Mike Hanke
+20|Jean-Sébastien Jaurés|DF|France
+21|Marc-André ter Stegen|GK|Germany|wiki=Marc-André ter Stegen
+22|Tobias Levels|DF|Germany|wiki=Tobias Levels
+23|Christian Dorda|DF|Germany|wiki=Christian Dorda
+24|Tony Jantschke|MF|Germany|wiki=Tony Jantschke
+25|Mohamadou Idrissou|FW|Cameroon|wiki=Mohamadou Idrissou
+27|Jens Wissing|DF|Germany|wiki=Jens Wissing
+29|Fabian Bäcker|FW|Germany
+30|Logan Bailly|GK|Belgium|wiki=Logan Bailly
+31|Dante Bonfim Costa Santos|DF|Brazil|wiki=Dante (footballer)
+32|Elias Kachunga|FW|DR Congo|wiki=Elias Kachunga
+39|Martin Stranzl|DF|Austria|wiki=Martin Stranzl
+40|Karim Matmour|FW|Algeria|wiki=Karim Matmour
+-|Michael Stuckmann|DF|Germany

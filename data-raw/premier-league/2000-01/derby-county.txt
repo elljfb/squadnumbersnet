@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Derby_County_F.C._season
+# verified: false
+# captain: Darryl Powell
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mart Poom|GK|Estonia|wiki=Mart Poom
+2|Horacio Carbonari|DF|Argentina|wiki=Horacio Carbonari
+3|Brian O'Neil|DF|Scotland|wiki=Brian O'Neil (footballer, born 1972)
+4|Darryl Powell|MF|Jamaica|wiki=Darryl Powell
+5|Rory Delap|MF|Republic of Ireland|wiki=Rory Delap
+6|Craig Burley|MF|Scotland|wiki=Craig Burley
+7|Seth Johnson|MF|England|wiki=Seth Johnson (footballer)
+9|Deon Burton|FW|Jamaica|wiki=Deon Burton
+10|Georgi Kinkladze|MF|Georgia|wiki=Georgi Kinkladze
+11|Lee Morris|MF|England|wiki=Lee Morris (footballer)
+12|Malcolm Christie|FW|England|wiki=Malcolm Christie
+14|Þórður Guðjónsson|MF|Iceland|wiki=Þórður Guðjónsson|club=Las Palmas
+15|Danny Higginbotham|DF|England|wiki=Danny Higginbotham
+16|Lilian Martin|DF|France|wiki=Lilian Martin|club=Marseille
+17|Youl Mawéné|DF|France|wiki=Youl Mawéné
+18|Richard Jackson|DF|England|wiki=Richard Jackson (footballer, born 1980)
+19|Steve Elliott|DF|England|wiki=Steve Elliott (footballer, born 1978)
+20|Stefano Eranio|MF|Italy|wiki=Stefano Eranio
+21|Chris Riggott|DF|England|wiki=Chris Riggott
+22|Bjørn Otto Bragstad|DF|Norway|wiki=Bjørn Otto Bragstad
+23|Paul Boertien|DF|England|wiki=Paul Boertien
+24|Andy Oakes|GK|England|wiki=Andy Oakes (footballer)
+25|Branko Strupar|FW|Belgium|wiki=Branko Strupar
+26|Marvin Robinson|FW|England|wiki=Marvin Robinson (footballer)
+27|Con Blatsis|DF|Australia|wiki=Con Blatsis
+28|Simo Valakari|MF|Finland|wiki=Simo Valakari
+29|Ian Evatt|DF|England|wiki=Ian Evatt
+30|Adam Murray|MF|England|wiki=Adam Murray
+31|Adam Bolder|MF|England|wiki=Adam Bolder
+32|Lee Grant|GK|England|wiki=Lee Grant (footballer, born 1983)
+33|Lewis Hunt|MF|England|wiki=Lewis Hunt
+34|Taribo West|DF|Nigeria|wiki=Taribo West|club=AC Milan
+35|Fiachra McArdle|MF|Republic of Ireland|wiki=Fiachra McArdle
+[left]
+3|Stefan Schnoor|DF|Germany|wiki=Stefan Schnoor|club=Wolfsburg
+8|Dean Sturridge|FW|England|wiki=Dean Sturridge|club=Leicester City
+14|Lars Bohinen|MF|Norway|wiki=Lars Bohinen|club=Lyngby Boldklub
+16|Jacob Laursen|DF|Denmark|wiki=Jacob Laursen|club=København

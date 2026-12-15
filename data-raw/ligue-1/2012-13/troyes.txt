@@ -1,0 +1,28 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2012-2013_de_l'ES_Troyes_AC
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Matthieu Dreyer|GK|France|wiki=Matthieu Dreyer
+2|Sébastien Grax|FW|France|wiki=Sébastien Grax
+3|Stephen Drouin|DF|France|wiki=Stéphen Drouin
+4|Stéphane Darbion|MF|France|wiki=Stéphane Darbion
+5|Matthieu Saunier|DF|France|wiki=Matthieu Saunier
+6|Eloge Enza-Yamissi|MF|Central African Republic|wiki=Eloge Enza Yamissi
+7|Benjamin Psaume|FW|France|wiki=Benjamin Psaume
+8|Mounir Obbadi|MF|France|wiki=Mounir Obbadi
+9|Marcos|FW|Brazil|wiki=Marcos (footballer, born 1979)
+10|Benjamin Nivet|MF|France|wiki=Benjamin Nivet
+11|Rincón|DF|Brazil|wiki=Rincón (footballer, born 1987)
+14|Thiago|MF|Brazil|wiki=Thiago Xavier (footballer, born 1983)
+15|Florian Jarjat|DF|France|wiki=Florian Jarjat
+16|Yohann Thuram|GK|France|wiki=Yohann Thuram-Ulien
+17|Mohamed Camara|FW|Guinea
+18|Georges Gope-Fenepej|FW|Nouvelle-Calédonie|wiki=Georges Gope-Fenepej
+20|Granddi Ngoyi|MF|DR Congo|wiki=Granddi Ngoyi
+21|Fabrice N'Sakala|DF|France|wiki=Fabrice Nsakala
+26|Julien Outrebon|DF|France|wiki=Julien Outrebon
+27|Julien Faussurier|MF|France|wiki=Julien Faussurier
+28|Grégory Bettiol|FW|France|wiki=Grégory Bettiol
+29|Quentin Othon|MF|France|wiki=Quentin Othon
+-|Jérémie Bréchet|DF|France|wiki=Jérémie Bréchet

@@ -1,0 +1,54 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Chelsea_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Robert Sánchez|GK|Spain|wiki=Robert Sánchez
+3|Marc Cucurella|DF|Spain|wiki=Marc Cucurella
+4|Tosin Adarabioyo|DF|England|wiki=Tosin Adarabioyo
+5|Benoît Badiashile|DF|France|wiki=Benoît Badiashile
+6|Levi Colwill|DF|England|wiki=Levi Colwill
+7|Pedro Neto|FW|Portugal|wiki=Pedro Neto
+8|Enzo Fernández|MF|Argentina|wiki=Enzo Fernández
+9|Liam Delap|FW|England|wiki=Liam Delap
+10|Cole Palmer|MF|England|wiki=Cole Palmer
+11|Noni Madueke|FW|England|wiki=Noni Madueke
+12|Filip Jörgensen|GK|Denmark|wiki=Filip Jörgensen
+13|Marcus Bettinelli|GK|England|wiki=Marcus Bettinelli
+14|Dário Essugo|MF|Portugal|wiki=Dário Essugo
+15|Nicolas Jackson|FW|Senegal|wiki=Nicolas Jackson
+17|Andrey Santos|MF|Brazil|wiki=Andrey Santos
+18|Christopher Nkunku|FW|France|wiki=Christopher Nkunku
+19|Mamadou Sarr|DF|France|wiki=Mamadou Sarr
+20|João Pedro|FW|Brazil|wiki=João Pedro (footballer, born 2001)
+22|Kiernan Dewsbury-Hall|MF|England|wiki=Kiernan Dewsbury-Hall
+23|Trevoh Chalobah|DF|England|wiki=Trevoh Chalobah
+24|Reece James|DF|England|wiki=Reece James
+25|Moisés Caicedo|MF|Ecuador|wiki=Moisés Caicedo
+27|Malo Gusto|DF|France|wiki=Malo Gusto
+29|Wesley Fofana|DF|France|wiki=Wesley Fofana (footballer)
+30|Aarón Anselmino|DF|Argentina|wiki=Aarón Anselmino
+32|Tyrique George|MF|England|wiki=Tyrique George
+33|Kiano Dyer|MF|England|wiki=Kiano Dyer
+34|Josh Acheampong|DF|England|wiki=Josh Acheampong
+37|Omari Kellyman|MF|England|wiki=Omari Kellyman
+38|Marc Guiu|FW|Spain|wiki=Marc Guiu
+39|Mike Penders|GK|Belgium|wiki=Mike Penders
+44|Gabriel Slonina|GK|United States|wiki=Gabriel Slonina
+45|Roméo Lavia|MF|Belgium|wiki=Roméo Lavia
+47|Lucas Bergström|GK|Finland|wiki=Lucas Bergström
+51|Samuel Rak-Sakyi|MF|England|wiki=Samuel Rak-Sakyi
+55|Ato Ampah|FW|England|wiki=Ato Ampah
+59|Harrison Murray-Campbell|DF|England|wiki=Harrison Murray-Campbell
+64|Genesis Antwi|DF|Sweden|wiki=Genesis Antwi
+76|Shim Mheuka|FW|England|wiki=Shim Mheuka
+81|Reggie Walsh|MF|England|wiki=Reggie Walsh
+-|Axel Disasi|DF|France|wiki=Axel Disasi
+-|Ben Chilwell|DF|England|wiki=Ben Chilwell
+-|Carney Chukwuemeka|MF|England|wiki=Carney Chukwuemeka
+-|Cesare Casadei|MF|Italy|wiki=Cesare Casadei
+-|Harvey Vale|MF|England|wiki=Harvey Vale
+-|Jadon Sancho|FW|England|wiki=Jadon Sancho
+-|João Félix|MF|Portugal|wiki=João Félix
+-|Mathis Amougou|MF|France|wiki=Mathis Amougou
+-|Mykhailo Mudryk|FW|Ukraine|wiki=Mykhailo Mudryk
+-|Renato Veiga|DF|Portugal|wiki=Renato Veiga

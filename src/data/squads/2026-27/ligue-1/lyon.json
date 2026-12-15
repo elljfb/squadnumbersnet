@@ -1,0 +1,176 @@
+{
+  "season": "2026-27",
+  "competition": "ligue-1",
+  "team": "lyon",
+  "source": "https://en.wikipedia.org/wiki/Olympique_Lyonnais",
+  "verified": false,
+  "captain": "xde762",
+  "entries": [
+    {
+      "number": 1,
+      "player": "5xjpc3",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "dvcg6e",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "xde762",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "agxk38",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "tjwkq2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "yqqn8r",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fxbf45",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "5cgr34",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "mwwdpb",
+      "status": "squad",
+      "otherClub": "AC Milan",
+      "otherTeam": "ac-milan"
+    },
+    {
+      "number": 16,
+      "player": "qqys8p",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dmmmdm",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 18,
+      "player": "rzmvtj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6kav72",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "9z84zx",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "gqv9be",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rjtxrx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4a2hyv",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "w7daej",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "42mahe",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "y6yc3h",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "rar352",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "mqdc8w",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "d6j3tn",
+      "status": "squad"
+    },
+    {
+      "number": 76,
+      "player": "2xv2sy",
+      "status": "squad"
+    },
+    {
+      "number": 85,
+      "player": "76rz5t",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "y4xykq",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "evwc2h",
+      "status": "loaned-out",
+      "otherClub": "Montpellier",
+      "otherTeam": "montpellier"
+    },
+    {
+      "number": null,
+      "player": "svtb5h",
+      "status": "loaned-out",
+      "otherClub": "Lausanne-Sport"
+    },
+    {
+      "number": null,
+      "player": "fw8e5z",
+      "status": "loaned-out",
+      "otherClub": "Red Star"
+    },
+    {
+      "number": null,
+      "player": "tzzy3n",
+      "status": "loaned-out",
+      "otherClub": "New England Revolution"
+    },
+    {
+      "number": null,
+      "player": "k8ent3",
+      "status": "loaned-out",
+      "otherClub": "Getafe",
+      "otherTeam": "getafe"
+    }
+  ]
+}

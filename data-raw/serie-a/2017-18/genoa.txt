@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Genoa_CFC_season
+# verified: false
+# captain: Mattia Perin
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mattia Perin|GK|Italy|wiki=Mattia Perin
+2|Nicolás Spolli|DF|Argentina|wiki=Nicolás Spolli
+3|Santiago Gentiletti|DF|Argentina|wiki=Santiago Gentiletti
+4|Isaac Cofie|MF|Ghana|wiki=Isaac Cofie
+5|Armando Izzo|DF|Italy|wiki=Armando Izzo
+8|Andrea Bertolacci|MF|Italy|wiki=Andrea Bertolacci|club=Milan
+9|Giovanni Simeone|FW|Argentina|wiki=Giovanni Simeone
+9|Ricardo Centurión|FW|Argentina|wiki=Ricardo Centurión
+10|Gianluca Lapadula|FW|Italy|wiki=Gianluca Lapadula|club=Milan
+11|Adel Taarabt|MF|Morocco|wiki=Adel Taarabt|club=Benfica
+13|Davide Biraschi|DF|Italy|wiki=Davide Biraschi
+13|Luca Rossettini|DF|Italy|wiki=Luca Rossettini
+15|Oscar Hiljemark|MF|Sweden|wiki=Oscar Hiljemark
+16|Andrey Galabinov|FW|Bulgaria|wiki=Andrey Galabinov
+17|Raffaele Palladino|FW|Italy|wiki=Raffaele Palladino
+18|Francesco Migliore|DF|Italy|wiki=Francesco Migliore
+19|Goran Pandev|FW|North Macedonia|wiki=Goran Pandev
+20|Aleandro Rosi|DF|Italy|wiki=Aleandro Rosi
+21|Petar Brlek|MF|Croatia|wiki=Petar Brlek
+22|Darko Lazović|MF|Serbia|wiki=Darko Lazović
+23|Eugenio Lamanna|GK|Italy|wiki=Eugenio Lamanna
+25|Thomas Rodríguez|MF|Chile|wiki=Thomas Rodríguez
+27|Federico Ricci|FW|Italy|wiki=Federico Ricci (footballer)
+30|Luca Rigoni|MF|Italy|wiki=Luca Rigoni
+33|Loïck Landre|DF|France|wiki=Loïck Landre
+38|Lukas Zima|GK|Czech Republic|wiki=Lukas Zima
+38|Lukáš Zima|GK|Czech Republic|wiki=Lukáš Zima
+40|Stéphane Oméonga|MF|Belgium|wiki=Stéphane Oméonga
+44|Miguel Veloso|MF|Portugal|wiki=Miguel Veloso
+45|Iuri Medeiros|FW|Portugal|wiki=Iuri Medeiros|club=Sporting CP
+49|Giuseppe Rossi|FW|Italy|wiki=Giuseppe Rossi
+64|Pietro Pellegri|FW|Italy|wiki=Pietro Pellegri
+74|Eddie Salcedo|FW|Italy|wiki=Eddie Salcedo
+87|Ervin Zukanović|DF|Bosnia and Herzegovina|wiki=Ervin Zukanović|club=Roma
+93|Diego Laxalt|MF|Uruguay|wiki=Diego Laxalt
+99|Nikola Ninković|MF|Serbia|wiki=Nikola Ninković
+-|Antonio Candela|DF|Italy|wiki=Antonio Candela
+-|Daniel Bessa|MF|Italy|wiki=Daniel Bessa|club=Verona
+-|Jawad El Yamiq|DF|Morocco|wiki=Jawad El Yamiq
+-|Pedro Pereira|DF|Portugal|wiki=Pedro Pereira (footballer, born 1998)|club=Benfica

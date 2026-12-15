@@ -1,0 +1,192 @@
+{
+  "season": "2026-27",
+  "competition": "la-liga",
+  "team": "elche",
+  "source": "https://en.wikipedia.org/wiki/Elche_CF",
+  "verified": false,
+  "captain": "ma5b2r",
+  "entries": [
+    {
+      "number": 1,
+      "player": "82tzvv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "excr6r",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8f6qaw",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "479xdj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "hk4y7b",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ma5b2r",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "aqxpdf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "nj3d97",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "sg699g",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qfv345",
+      "status": "squad",
+      "otherClub": "Brighton & Hove Albion",
+      "otherTeam": "brighton"
+    },
+    {
+      "number": 11,
+      "player": "atm8fb",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "pq4nrj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "skcgdk",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "h8xfq6",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "kxaa47",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "aymj5k",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "geper7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2dfe4t",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 19,
+      "player": "vew53z",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xnxkm7",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "daytre",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "n8939g",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "v5gvr4",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "zr2k7g",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "mhpzq9",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "sytcwe",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "npthcm",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "p6jagk",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "frzb3t",
+      "status": "loaned-out",
+      "otherClub": "Rosario Central"
+    },
+    {
+      "number": null,
+      "player": "g2rkh6",
+      "status": "loaned-out",
+      "otherClub": "Mallorca",
+      "otherTeam": "mallorca"
+    },
+    {
+      "number": null,
+      "player": "yk7fcc",
+      "status": "loaned-out",
+      "otherClub": "Extremadura",
+      "otherTeam": "extremadura"
+    },
+    {
+      "number": null,
+      "player": "xqp5ty",
+      "status": "loaned-out",
+      "otherClub": "Teruel"
+    },
+    {
+      "number": null,
+      "player": "b7rg7q",
+      "status": "loaned-out",
+      "otherClub": "Defensa y Justicia"
+    },
+    {
+      "number": null,
+      "player": "tv2g9b",
+      "status": "loaned-out",
+      "otherClub": "Ceuta"
+    }
+  ]
+}

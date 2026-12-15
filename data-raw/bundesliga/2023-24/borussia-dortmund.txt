@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Borussia_Dortmund_season
+# verified: false
+# captain: Emre Can
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gregor Kobel|GK|Switzerland|wiki=Gregor Kobel
+2|Mateu Morey|DF|Spain|wiki=Mateu Morey
+4|Nico Schlotterbeck|DF|Germany|wiki=Nico Schlotterbeck
+5|Ramy Bensebaini|DF|Algeria|wiki=Ramy Bensebaini
+6|Salih Özcan|MF|Turkey|wiki=Salih Özcan
+7|Giovanni Reyna|MF|United States|wiki=Giovanni Reyna
+8|Felix Nmecha|MF|Germany|wiki=Felix Nmecha
+9|Sébastien Haller|FW|Ivory Coast|wiki=Sébastien Haller
+10|Jadon Sancho|FW|England|wiki=Jadon Sancho|club=Manchester United
+10|Thorgan Hazard|MF|Belgium|wiki=Thorgan Hazard
+11|Marco Reus|FW|Germany|wiki=Marco Reus
+14|Niclas Füllkrug|FW|Germany|wiki=Niclas Füllkrug
+15|Mats Hummels|DF|Germany|wiki=Mats Hummels
+16|Julien Duranville|FW|Belgium|wiki=Julien Duranville
+17|Marius Wolf|MF|Germany|wiki=Marius Wolf
+18|Youssoufa Moukoko|FW|Germany|wiki=Youssoufa Moukoko
+19|Julian Brandt|MF|Germany|wiki=Julian Brandt
+20|Marcel Sabitzer|MF|Austria|wiki=Marcel Sabitzer
+21|Donyell Malen|FW|Netherlands|wiki=Donyell Malen
+22|Ian Maatsen|DF|Netherlands|wiki=Ian Maatsen|club=Chelsea
+23|Emre Can|MF|Germany|wiki=Emre Can
+24|Thomas Meunier|DF|Belgium|wiki=Thomas Meunier
+25|Niklas Süle|DF|Germany|wiki=Niklas Süle
+26|Julian Ryerson|DF|Norway|wiki=Julian Ryerson
+27|Karim Adeyemi|FW|Germany|wiki=Karim Adeyemi
+30|Ole Pohlmann|MF|Germany|wiki=Ole Pohlmann
+31|Silas Ostrzinski|GK|Germany|wiki=Silas Ostrzinski
+32|Abdoulaye Kamara|MF|Guinea|wiki=Abdoulaye Kamara
+33|Alexander Meyer|GK|Germany|wiki=Alexander Meyer (footballer, born 1991)
+35|Marcel Lotka|GK|Poland|wiki=Marcel Lotka
+38|Kjell Wätjen|MF|Germany|wiki=Kjell Wätjen
+42|Hendry Blank|DF|Germany|wiki=Hendry Blank
+43|Jamie Bynoe-Gittens|MF|England|wiki=Jamie Bynoe-Gittens
+47|Antonios Papadopoulos|DF|Germany|wiki=Antonios Papadopoulos (footballer)
+48|Samuel Bamba|FW|Germany|wiki=Samuel Bamba
+[loaned-out]
+36|Tom Rothe|MF|Germany|wiki=Tom Rothe|club=Holstein Kiel
+44|Soumaila Coulibaly|DF|France|wiki=Soumaïla Coulibaly (footballer, born 2003)|club=Royal Antwerp

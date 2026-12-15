@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Ipswich_Town_F.C._season
+# verified: false
+# captain: Matt Holland
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Andy Marshall|GK|England|wiki=Andy Marshall
+2|Fabian Wilnis|DF|Netherlands|wiki=Fabian Wilnis
+3|Jamie Clapham|MF|England|wiki=Jamie Clapham
+4|John McGreal|DF|England|wiki=John McGreal
+5|Hermann Hreiðarsson|DF|Iceland|wiki=Hermann Hreiðarsson
+6|Mark Venus|DF|England|wiki=Mark Venus
+7|Jim Magilton|MF|Northern Ireland|wiki=Jim Magilton
+8|Matt Holland|MF|Republic of Ireland|wiki=Matt Holland
+9|Pablo Couñago|FW|Spain|wiki=Pablo Couñago
+10|Alun Armstrong|FW|England|wiki=Alun Armstrong (footballer)
+11|Marcus Stewart|FW|England|wiki=Marcus Stewart
+12|Richard Naylor|FW|England|wiki=Richard Naylor
+14|Jermaine Wright|MF|England|wiki=Jermaine Wright
+15|Chris Makin|DF|England|wiki=Chris Makin
+17|Wayne Brown|DF|England|wiki=Wayne Brown (footballer, born August 1977)
+18|Darren Bent|FW|England|wiki=Darren Bent
+19|Titus Bramble|DF|England|wiki=Titus Bramble
+21|Keith Branagan|GK|Republic of Ireland|wiki=Keith Branagan
+22|Tommy Miller|MF|England|wiki=Tommy Miller
+30|Martijn Reuser|MF|Netherlands|wiki=Martijn Reuser
+32|Darren Ambrose|MF|England|wiki=Darren Ambrose
+33|Finidi George|MF|Nigeria|wiki=Finidi George
+34|Matteo Sereni|GK|Italy|wiki=Matteo Sereni
+35|Sixto Peralta|MF|Argentina|wiki=Sixto Peralta|club=Inter Milan
+36|Thomas Gaardsøe|DF|Denmark|wiki=Thomas Gaardsøe
+37|Ulrich Le Pen|MF|France|wiki=Ulrich Le Pen
+38|Marcus Bent|FW|England|wiki=Marcus Bent
+[left]
+23|Guillermo Graaven|FW|Netherlands|wiki=Guillermo Graaven
+31|Amir Karić|DF|Slovenia|wiki=Amir Karić|club=NK Maribor
+-|Sean Friars|FW|Northern Ireland|wiki=Sean Friars|club=Carlisle United

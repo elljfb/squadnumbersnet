@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Udinese_Calcio_season
+# verified: false
+# captain: Bram Nuytinck
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marco Silvestri|GK|Italy|wiki=Marco Silvestri
+2|Nehuén Pérez|DF|Argentina|wiki=Nehuén Pérez|club=Atlético Madrid
+3|Samir|DF|Brazil|wiki=Samir (footballer, born 1994)
+4|Marvin Zeegelaar|DF|Netherlands|wiki=Marvin Zeegelaar
+5|Tolgay Arslan|MF|Germany|wiki=Tolgay Arslan
+6|Jean-Victor Makengo|MF|France|wiki=Jean-Victor Makengo
+7|Isaac Success|FW|Nigeria|wiki=Isaac Success
+7|Stefano Okaka|FW|Italy|wiki=Stefano Okaka
+8|Mato Jajalo|MF|Bosnia and Herzegovina|wiki=Mato Jajalo
+9|Beto|FW|Portugal|wiki=Beto (footballer, born 1998)|club=Portimonense
+9|Cristo González|FW|Spain|wiki=Cristo González
+10|Gerard Deulofeu|FW|Spain|wiki=Gerard Deulofeu
+11|Walace|MF|Brazil|wiki=Walace (footballer, born 1995)
+13|Destiny Udogie|DF|Italy|wiki=Destiny Udogie|club=Hellas Verona
+16|Nahuel Molina|DF|Argentina|wiki=Nahuel Molina
+17|Bram Nuytinck|DF|Netherlands|wiki=Bram Nuytinck
+19|Jens Stryger Larsen|DF|Denmark|wiki=Jens Stryger Larsen
+20|Daniele Padelli|GK|Italy|wiki=Daniele Padelli
+22|Pablo Marí|DF|Spain|wiki=Pablo Marí|club=Arsenal
+23|Ignacio Pussetto|FW|Argentina|wiki=Ignacio Pussetto|club=Watford
+24|Lazar Samardzic|MF|Germany|wiki=Lazar Samardzic
+24|Lazar Samardžić|MF|Germany|wiki=Lazar Samardžić
+28|Filip Benković|DF|Croatia|wiki=Filip Benković
+29|Antonio Santurro|GK|Dominican Republic|wiki=Antonio Santurro
+30|Ilija Nestorovski|FW|North Macedonia|wiki=Ilija Nestorovski
+37|Roberto Pereyra|MF|Argentina|wiki=Roberto Pereyra
+45|Fernando Forestieri|MF|Argentina|wiki=Fernando Forestieri
+50|Rodrigo Becão|DF|Brazil|wiki=Rodrigo Becão
+75|Riccardo Pinzi|MF|Italy|wiki=Riccardo Pinzi
+80|Simone Pafundi|MF|Italy|wiki=Simone Pafundi
+87|Sebastien De Maio|DF|France|wiki=Sebastien De Maio
+93|Brandon Soppy|DF|France|wiki=Brandon Soppy
+[loaned-out]
+-|Felipe Vizeu|FW|Brazil|wiki=Felipe Vizeu|club=Yokohama FC
+-|James Abankwah|DF|Republic of Ireland|wiki=James Abankwah|club=St Patrick's Athletic
+-|Kevin Lasagna|FW|Italy|wiki=Kevin Lasagna|club=Hellas Verona
+-|Mamadou Coulibaly|MF|Senegal|wiki=Mamadou Coulibaly (footballer, born 1999)|club=Salernitana
+-|Manuel Gasparini|GK|Italy|wiki=Manuel Gasparini|club=Legnago Salus
+-|Marco Ballarini|MF|Italy|wiki=Marco Ballarini|club=Foggia
+-|Martin Palumbo|MF|Norway|wiki=Martin Palumbo|club=Juventus U23
+-|Riad Bajić|FW|Bosnia and Herzegovina|wiki=Riad Bajić|club=Brescia
+-|Ryder Matos|FW|Brazil|wiki=Ryder Matos|club=Perugia
+-|Thomas Battistella|MF|Italy|wiki=Thomas Battistella|club=Carrarese

@@ -1,0 +1,192 @@
+{
+  "season": "2026-27",
+  "competition": "premier-league",
+  "team": "manchester-united",
+  "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+  "verified": false,
+  "captain": "h4bwmj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "wcmmjw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "4ps67g",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3634fz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "78fn9n",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nybgjf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "d3md27",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "2np2rx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "h4bwmj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mgrv4q",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4wwc63",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "b47qmn",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "e756w7",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7pb83k",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "3nf4zf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "3bpdx6",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "w4yhdc",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "vab9cm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "b6ahyc",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gp4vsk",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "nncphe",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "tyxjgr",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4fzzf8",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "tpebzj",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "x9k98z",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "7mak37",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "dkqq37",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "bx786g",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "pghyc8",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "h64nms",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "j8ct65",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "hj47s3",
+      "status": "loaned-out",
+      "otherClub": "Trabzonspor"
+    },
+    {
+      "number": null,
+      "player": "2bqdjx",
+      "status": "loaned-out",
+      "otherClub": "Celta Vigo",
+      "otherTeam": "celta-vigo"
+    },
+    {
+      "number": 32,
+      "player": "kjnhj6",
+      "status": "loaned-out",
+      "otherClub": "Willem II"
+    },
+    {
+      "number": 36,
+      "player": "pjpr7q",
+      "status": "loaned-out",
+      "otherClub": "Lincoln City"
+    },
+    {
+      "number": 44,
+      "player": "m65ers",
+      "status": "loaned-out",
+      "otherClub": "Luton Town",
+      "otherTeam": "luton-town"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "season": "2006-07",
+  "competition": "premier-league",
+  "team": "west-ham-united",
+  "source": "https://en.wikipedia.org/wiki/2006%E2%80%9307_West_Ham_United_F.C._season",
+  "verified": false,
+  "captain": "6wp2my",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jrdw5m",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kjn4qj",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "g6yv5f",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "c7az5c",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "r94adp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mb7fgm",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mwwsfd",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ktnp83",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "wf5gmg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "nrzt5a",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "bdahb3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7bvhkj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3b53t6",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "hvbpmb",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ejyfq5",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "epye2e",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "n9dqq8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "3n7pax",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6qne7t",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bnckm7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6wp2my",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "wh9f72",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "29jaxy",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nfkj9y",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "mxs8rx",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "z9ba3q",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "8vvxzc",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "kcgm9z",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "xfqy4z",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "98pevj",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "r3ydez",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "wmcpeh",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "69949p",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "fm2dpm",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "aaxkev",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "kpnyh3",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 13,
+      "player": "y9rmdr",
+      "status": "left",
+      "otherClub": "Crystal Palace",
+      "otherTeam": "crystal-palace"
+    },
+    {
+      "number": 13,
+      "player": "2rtkcq",
+      "status": "left",
+      "otherClub": "Derby County",
+      "otherTeam": "derby-county"
+    },
+    {
+      "number": 27,
+      "player": "e48rg9",
+      "status": "left",
+      "otherClub": "Colchester United"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Stade_Rennais_FC_season
+# verified: false
+# captain: Hamari Traoré
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Doğan Alemdar|GK|Turkey|wiki=Doğan Alemdar
+2|Joe Rodon|DF|Wales|wiki=Joe Rodon|club=Tottenham Hotspur
+3|Adrien Truffert|DF|France|wiki=Adrien Truffert
+5|Arthur Theate|DF|Belgium|wiki=Arthur Theate
+6|Lesley Ugochukwu|MF|France|wiki=Lesley Ugochukwu
+7|Martin Terrier|FW|France|wiki=Martin Terrier
+8|Baptiste Santamaria|MF|France|wiki=Baptiste Santamaria
+9|Arnaud Kalimuendo|FW|France|wiki=Arnaud Kalimuendo
+9|Serhou Guirassy|FW|Guinea|wiki=Serhou Guirassy
+10|Jérémy Doku|FW|Belgium|wiki=Jérémy Doku
+10|Kamaldeen Sulemana|MF|Ghana|wiki=Kamaldeen Sulemana
+14|Benjamin Bourigeaud|MF|France|wiki=Benjamin Bourigeaud
+15|Christopher Wooh|DF|Cameroon|wiki=Christopher Wooh
+17|Karl Toko Ekambi|FW|Cameroon|wiki=Karl Toko Ekambi|club=Lyon
+18|Jeanuël Belocian|DF|France|wiki=Jeanuël Belocian
+19|Amine Gouiri|FW|France|wiki=Amine Gouiri
+20|Flavien Tait|MF|France|wiki=Flavien Tait
+21|Lovro Majer|MF|Croatia|wiki=Lovro Majer
+22|Lorenz Assignon|DF|France|wiki=Lorenz Assignon
+23|Warmed Omari|DF|France|wiki=Warmed Omari
+25|Birger Meling|DF|Norway|wiki=Birger Meling
+27|Hamari Traoré|DF|Mali|wiki=Hamari Traoré
+28|Matthis Abline|FW|France|wiki=Matthis Abline
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda
+31|Guéla Doué|DF|Ivory Coast|wiki=Guéla Doué
+33|Désiré Doué|MF|France|wiki=Désiré Doué
+34|Ibrahim Salah|FW|Morocco|wiki=Ibrahim Salah (footballer, born 2001)
+35|Noah Françoise|MF|France|wiki=Noah Françoise
+39|Elias Damergy|GK|Tunisia
+41|Alan Do Marcolino|FW|Gabon|wiki=Alan Do Marcolino
+80|Xeka|MF|Portugal|wiki=Xeka
+89|Romain Salin|GK|France|wiki=Romain Salin
+90|Djed Spence|DF|England|wiki=Djed Spence|club=Tottenham Hotspur
+[loaned-out]
+-|Alfred Gomis|GK|Senegal|wiki=Alfred Gomis|club=Como
+-|Andy Diouf|FW|France|wiki=Andy Diouf|club=Basel
+-|Junior Kadile|FW|France|wiki=Junior Kadile|club=Famalicão
+-|Loïc Badé|DF|France|wiki=Loïc Badé|club=Sevilla
+-|Loum Tchaouna|FW|France|wiki=Loum Tchaouna|club=Dijon

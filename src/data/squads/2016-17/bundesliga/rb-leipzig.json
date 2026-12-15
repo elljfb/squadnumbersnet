@@ -1,0 +1,211 @@
+{
+  "season": "2016-17",
+  "competition": "bundesliga",
+  "team": "rb-leipzig",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_RB_Leipzig_season",
+  "verified": false,
+  "captain": "fhr2b3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "7wpsb8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "96f6kd",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "rkdntf",
+      "status": "squad",
+      "otherClub": "FC Ingolstadt",
+      "otherTeam": "ingolstadt"
+    },
+    {
+      "number": 3,
+      "player": "cpxz9f",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "87mxxt",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "pq6wqt",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "f4vsnf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "tqpws9",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "2vggc2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "eez86d",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "kwhay2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "bzq5pw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "hrbt8j",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "g8r6c6",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "3f7qkc",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "b8jppm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "66bgjf",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wch22s",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ags4sj",
+      "status": "squad",
+      "otherClub": "VfL Bochum",
+      "otherTeam": "bochum"
+    },
+    {
+      "number": 18,
+      "player": "phkahw",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ccptrw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "sb9kcx",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "n4zcsm",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "z6fzdx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6rz2jq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "fhr2b3",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "mfg7a7",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wrg7bj",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "88t96h",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "5gxs5d",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "r7yfvk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "e7p33d",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "73mt8a",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "55wt45",
+      "status": "squad",
+      "otherClub": "FSV Frankfurt"
+    },
+    {
+      "number": 36,
+      "player": "ba2vzd",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "x2334n",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "2mfzma",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "hvnqj3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zf72sw",
+      "status": "squad",
+      "otherClub": "Maccabi Haifa"
+    }
+  ]
+}

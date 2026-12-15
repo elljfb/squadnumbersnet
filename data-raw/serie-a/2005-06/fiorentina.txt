@@ -1,0 +1,44 @@
+# source: https://it.wikipedia.org/wiki/ACF_Fiorentina_2005-2006
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Sébastien Frey|GK|France|wiki=Sébastien Frey
+2|Per Krøldrup|DF|Denmark|wiki=Per Krøldrup
+3|Dario Dainelli|DF|Italy|wiki=Dario Dainelli
+4|Marco Donadel|MF|Italy|wiki=Marco Donadel
+5|Alessandro Gamberini|DF|Italy|wiki=Alessandro Gamberini
+6|Andrea Paolucci|MF|Italy|wiki=Andrea Paolucci
+7|Guilherme Do Prado|MF|Brazil|wiki=Guly do Prado
+8|Valeri Božinov|FW|Bulgaria|wiki=Valeri Bojinov
+10|Stefano Fiore|MF|Italy|wiki=Stefano Fiore
+11|Christian Maggio|DF|Italy|wiki=Christian Maggio
+11|Samuel Di Carmine|FW|Italy|wiki=Samuel Di Carmine
+12|Cristián Sebastián Cejas|GK|Argentina|wiki=Sebastián Cejas
+13|Marco Roccati|GK|Italy|wiki=Marco Roccati
+14|Davide Brivio|DF|Italy|wiki=Davide Brivio
+15|Zīsīs Vryzas|FW|Greece|wiki=Zisis Vryzas
+16|David Enrique Mateo|DF|Brazil
+17|Michele Pazienza|MF|Italy|wiki=Michele Pazienza
+18|Riccardo Montolivo|MF|Italy|wiki=Riccardo Montolivo
+19|Antonio Luis Jiménez|MF|Chile|wiki=Luis Jiménez (footballer, born 1984)
+20|Martin Jørgensen|MF|Denmark|wiki=Martin Jørgensen
+21|Tomáš Ujfaluši|DF|Czech Republic|wiki=Tomáš Ujfaluši
+22|Bogdan Lobonț|GK|Romania|wiki=Bogdan Lobonț
+23|Manuel Pasqual|DF|Italy|wiki=Manuel Pasqual
+24|Danilo D'Ambrosio|MF|Italy|wiki=Danilo D'Ambrosio
+24|Matthieu Bochu|MF|France
+25|Gianni Guigou|MF|Uruguay|wiki=Gianni Guigou
+26|Giuseppe Pancaro|DF|Italy|wiki=Giuseppe Pancaro
+27|Marco Di Loreto|DF|Italy|wiki=Marco Di Loreto
+28|Andrea De Falco|MF|Italy|wiki=Andrea De Falco
+29|Giampaolo Pazzini|FW|Italy|wiki=Giampaolo Pazzini
+30|Luca Toni|FW|Italy|wiki=Luca Toni
+32|Cristian Brocchi|MF|Italy|wiki=Cristian Brocchi
+33|Nicolò Manfredini|GK|Italy|wiki=Nicolò Manfredini
+76|Enrico Fantini|FW|Italy|wiki=Enrico Fantini
+99|Gianluca Berti|GK|Italy|wiki=Gianluca Berti
+-|Alessandro Turchetta|MF|Italy
+-|Riccardo Lattanzio|FW|Italy
+-|Stefano Del Sante|FW|Italy
+-|Thomas Cortese|MF|Italy

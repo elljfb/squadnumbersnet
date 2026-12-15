@@ -1,0 +1,30 @@
+# source: https://it.wikipedia.org/wiki/Real_Zaragoza_2010-2011
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Toni Doblas|GK|Spain|wiki=Toni Doblas
+2|Carlos Diogo|DF|Uruguay|wiki=Carlos Diogo
+3|Javier Paredes|DF|Spain|wiki=Javier Paredes
+4|Matteo Contini|DF|Italy|wiki=Matteo Contini
+5|Edmílson|MF|Brazil|wiki=Edmílson
+6|Maurizio Lanzaro|DF|Italy|wiki=Maurizio Lanzaro
+7|Jorge López|MF|Spain|wiki=Jorge López (footballer, born 1978)
+8|Ander Herrera|MF|Spain|wiki=Ander Herrera
+9|Ikechukwu Uche|FW|Nigeria|wiki=Ikechukwu Uche
+10|Nicolás Bertolo|MF|Argentina|wiki=Nicolás Bertolo
+11|Florent Sinama-Pongolle|FW|France|wiki=Florent Sinama Pongolle
+14|Gabi|MF|Spain|wiki=Gabi (footballer, born 1983)
+16|Braulio Nóbrega|FW|Spain|wiki=Braulio Nóbrega
+17|Ángel Lafita|MF|Spain|wiki=Ángel Lafita
+18|Marco Pérez|FW|Colombia|wiki=Marco Pérez (Colombian footballer)
+20|Saïd Boutahar|MF|Netherlands|wiki=Saïd Boutahar
+21|Jiří Jarošík|MF|Czech Republic|wiki=Jiří Jarošík
+22|Ádám Pintér|MF|Hungary|wiki=Ádám Pintér
+23|Leonardo Ponzio|MF|Argentina|wiki=Leonardo Ponzio
+24|Ivan Obradović|DF|Serbia|wiki=Ivan Obradović
+25|Leo Franco|GK|Argentina|wiki=Leo Franco
+26|Víctor Laguardia|DF|Spain|wiki=Víctor Laguardia
+[loaned-out]
+-|Pablo de Barros|DF|Brazil|wiki=Pablo Barros
+-|Raúl Goni|DF|Spain|wiki=Raúl Goni

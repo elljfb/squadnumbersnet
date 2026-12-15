@@ -1,0 +1,187 @@
+{
+  "season": "2018-19",
+  "competition": "premier-league",
+  "team": "brighton",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Brighton_%26_Hove_Albion_F.C._season",
+  "verified": false,
+  "captain": "jtkzv4",
+  "entries": [
+    {
+      "number": 1,
+      "player": "tertf8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jtkzv4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wd6m8k",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9jf862",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "vr5czk",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "n5b2kh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sz6582",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "zebaqc",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "qx7se4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3zc34r",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "asae9k",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2kwd5s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gmnmxk",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "kwwe9y",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kj5yea",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7z3jee",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "sa93gd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "znjafr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9frfjx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "f8t36q",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "g4rzgb",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "kfy3cm",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "pyrrjs",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "cpxz9f",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "j73779",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "wxt5a2",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "keadsq",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "af5mmj",
+      "status": "squad"
+    },
+    {
+      "number": 58,
+      "player": "d8r9v9",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "28tcdn",
+      "status": "loaned-out",
+      "otherClub": "Queens Park Rangers",
+      "otherTeam": "queens-park-rangers"
+    },
+    {
+      "number": 26,
+      "player": "4bcfaw",
+      "status": "loaned-out",
+      "otherClub": "Saint-Gilloise"
+    },
+    {
+      "number": 31,
+      "player": "qawqqc",
+      "status": "loaned-out",
+      "otherClub": "Wigan Athletic",
+      "otherTeam": "wigan-athletic"
+    },
+    {
+      "number": 36,
+      "player": "zrytw8",
+      "status": "loaned-out",
+      "otherClub": "Rotherham United"
+    },
+    {
+      "number": null,
+      "player": "98n9ed",
+      "status": "loaned-out",
+      "otherClub": "Argentinos Juniors"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/1994%E2%80%9395_Nottingham_Forest_F.C._season
+# verified: false
+# captain: Stuart Pearce
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Crossley|GK|Wales|wiki=Mark Crossley
+2|Des Lyttle|DF|England|wiki=Des Lyttle
+3|Stuart Pearce|DF|England|wiki=Stuart Pearce
+4|Colin Cooper|DF|England|wiki=Colin Cooper
+5|Steve Chettle|DF|England|wiki=Steve Chettle
+6|Carl Tiler|DF|England|wiki=Carl Tiler
+7|David Phillips|MF|Wales|wiki=David Phillips (footballer)
+8|Scot Gemmill|MF|Scotland|wiki=Scot Gemmill
+9|Lars Bohinen|MF|Norway|wiki=Lars Bohinen
+10|Stan Collymore|FW|England|wiki=Stan Collymore
+11|Steve Stone|MF|England|wiki=Steve Stone (footballer)
+12|Jason Lee|FW|England|wiki=Jason Lee (footballer)
+13|Tommy Wright|GK|Northern Ireland|wiki=Tommy Wright (footballer, born 1963)
+14|Ian Woan|MF|England|wiki=Ian Woan
+15|Robert Rosario|FW|England|wiki=Robert Rosario
+16|Neil Webb|MF|England|wiki=Neil Webb
+17|Kingsley Black|MF|Northern Ireland|wiki=Kingsley Black
+18|Alf-Inge Haaland|DF|Norway|wiki=Alf-Inge Haaland
+19|Bobby Howe|MF|England|wiki=Bobby Howe (footballer, born 1973)
+19|Brian Laws|DF|England|wiki=Brian Laws
+20|Gary Crosby|MF|England|wiki=Gary Crosby (footballer)
+20|Paul McGregor|FW|England|wiki=Paul McGregor (footballer)
+21|Gary Bull|FW|England|wiki=Gary Bull
+22|Bryan Roy|FW|Netherlands|wiki=Bryan Roy
+23|Malcolm Rigby|GK|England
+24|Vance Warner|DF|England|wiki=Vance Warner
+30|Billy Mercer|GK|England|wiki=Billy Mercer (footballer, born 1969)|club=Sheffield United
+30|John Filan|GK|Australia|wiki=John Filan

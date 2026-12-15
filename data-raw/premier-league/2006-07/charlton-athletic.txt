@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Charlton_Athletic_F.C._season
+# verified: false
+# captain: Luke Young
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Luke Young|DF|England|wiki=Luke Young (footballer, born 1979)
+3|Hermann Hreiðarsson|DF|Iceland|wiki=Hermann Hreiðarsson
+4|Amdy Faye|MF|Senegal|wiki=Amdy Faye
+5|Andy Reid|MF|Republic of Ireland|wiki=Andy Reid (Irish footballer)
+6|Radostin Kishishev|DF|Bulgaria|wiki=Radostin Kishishev
+7|Marcus Bent|FW|England|wiki=Marcus Bent
+8|Matt Holland|MF|Republic of Ireland|wiki=Matt Holland
+9|Zheng Zhi|MF|China|wiki=Zheng Zhi|club=Shandong Luneng
+10|Darren Bent|FW|England|wiki=Darren Bent
+11|Darren Ambrose|MF|England|wiki=Darren Ambrose
+12|Kevin Lisbie|FW|Jamaica|wiki=Kevin Lisbie
+13|Omar Pouso|MF|Uruguay|wiki=Omar Pouso
+14|Jerome Thomas|MF|England|wiki=Jerome Thomas
+15|Talal El Karkouri|DF|Morocco|wiki=Talal El Karkouri
+16|Alex Song|MF|Cameroon|wiki=Alex Song|club=Arsenal
+18|Jimmy Floyd Hasselbaink|FW|Netherlands|wiki=Jimmy Floyd Hasselbaink
+19|Dennis Rommedahl|MF|Denmark|wiki=Dennis Rommedahl
+20|Bryan Hughes|MF|England|wiki=Bryan Hughes
+22|Djimi Traoré|DF|Mali|wiki=Djimi Traoré
+22|Madjid Bougherra|DF|Algeria|wiki=Madjid Bougherra
+23|Souleymane Diawara|DF|Senegal|wiki=Souleymane Diawara
+24|Jonathan Fortune|DF|England|wiki=Jonathan Fortune
+25|Gonzalo Sorondo|DF|Uruguay|wiki=Gonzalo Sorondo
+28|Osei Sankofa|DF|England|wiki=Osei Sankofa
+29|Lloyd Sam|MF|England|wiki=Lloyd Sam
+32|Ben Thatcher|DF|Wales|wiki=Ben Thatcher
+33|Darren Randolph|GK|Republic of Ireland|wiki=Darren Randolph
+35|Nathan Ashton|DF|England|wiki=Nathan Ashton
+36|Thomas Myhre|GK|Norway|wiki=Thomas Myhre
+38|Scott Carson|GK|England|wiki=Scott Carson|club=Liverpool
+-|Chris Konopka|GK|United States|wiki=Chris Konopka
+[left]
+9|Jason Euell|FW|Jamaica|wiki=Jason Euell|club=Middlesbrough
+16|Stephan Andersen|GK|Denmark|wiki=Stephan Andersen|club=Brøndby
+32|Michael Carvill|FW|Northern Ireland|wiki=Michael Carvill

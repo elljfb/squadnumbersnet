@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/RC_Celta_de_Vigo
+# verified: false
+# captain: Iago Aspas
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Altay Bayındır|GK|Turkey|wiki=Altay Bayındır|club=Manchester United
+2|Carl Starfelt|DF|Sweden|wiki=Carl Starfelt
+3|Marcos Alonso|DF|Spain|wiki=Marcos Alonso (footballer, born 1990)
+4|Abdoulaye Faye|DF|Senegal|wiki=Abdoulaye Faye (footballer, born 2004)|club=Bayer Leverkusen
+5|Sergio Carreira|DF|Spain|wiki=Sergio Carreira
+6|Ilaix Moriba|MF|Guinea|wiki=Ilaix Moriba
+7|Borja Iglesias|FW|Spain|wiki=Borja Iglesias
+8|Miguel Román|MF|Spain|wiki=Miguel Román (footballer)
+9|Ferran Jutglà|FW|Spain|wiki=Ferran Jutglà
+10|Iago Aspas|FW|Spain|wiki=Iago Aspas
+11|Pablo Durán|FW|Spain|wiki=Pablo Durán
+13|Ionuț Radu|GK|Romania|wiki=Ionuț Radu
+14|Aleix Febas|MF|Spain|wiki=Aleix Febas
+15|Álvaro Núñez|DF|Spain|wiki=Álvaro Núñez (footballer, born 2000)
+16|Hugo González|FW|Spain|wiki=Hugo González (Spanish footballer)
+17|Javi Rueda|DF|Spain|wiki=Javi Rueda
+18|Yoel Lago|DF|Spain|wiki=Yoel Lago
+19|Williot Swedberg|FW|Sweden|wiki=Williot Swedberg
+20|Javi Rodríguez|DF|Spain|wiki=Javi Rodríguez (footballer)
+21|Sebastián Cáceres|DF|Uruguay|wiki=Sebastián Cáceres
+22|Javi Galán|DF|Spain|wiki=Javi Galán
+23|Hugo Álvarez|FW|Spain|wiki=Hugo Álvarez (footballer, born 2003)
+24|Couhaib Driouech|FW|Morocco|wiki=Couhaib Driouech
+25|Iván Villar|GK|Spain|wiki=Iván Villar
+39|Jones El-Abdellaoui|FW|Morocco|wiki=Jones El-Abdellaoui
+[loaned-out]
+-|Carlos Domínguez|DF|Spain|wiki=Carlos Domínguez (Spanish footballer)|club=Oviedo
+-|Carlos Dotor|MF|Spain|wiki=Carlos Dotor|club=Málaga
+-|Damián Rodríguez|MF|Spain|wiki=Damián Rodríguez (footballer, born 2003)|club=Cádiz
+-|Hugo Sotelo|MF|Spain|wiki=Hugo Sotelo|club=Levante
+-|Manu Sánchez|DF|Spain|wiki=Manu Sánchez (footballer, born 2000)|club=Levante
+-|Unai Núñez|DF|Spain|wiki=Unai Núñez|club=Espanyol

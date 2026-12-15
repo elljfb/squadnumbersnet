@@ -1,0 +1,179 @@
+{
+  "season": "2025-26",
+  "competition": "bundesliga",
+  "team": "heidenheim",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_1._FC_Heidenheim_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 2,
+      "player": "nk6e23",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "adqyww",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6mbpan",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3adwjc",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "rvaaqy",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vy9jpq",
+      "status": "squad",
+      "otherClub": "SC Freiburg",
+      "otherTeam": "freiburg"
+    },
+    {
+      "number": 9,
+      "player": "2fb9p4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "pz5qw6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "a7gk6h",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fpchky",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "5ynkhw",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9fnz29",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8hfa5t",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "74wtct",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ae94rf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2nywmn",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 23,
+      "player": "zvg6ne",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "yckbwq",
+      "status": "squad",
+      "otherClub": "VfB Stuttgart",
+      "otherTeam": "stuttgart"
+    },
+    {
+      "number": 26,
+      "player": "z8nndw",
+      "status": "squad",
+      "otherClub": "TSG Hoffenheim",
+      "otherTeam": "hoffenheim"
+    },
+    {
+      "number": 28,
+      "player": "5kkm2r",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "g22ktp",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "84t5af",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "bdc4ab",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "cy9abc",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "4tprak",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "ha9q7z",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "s3cfp4",
+      "status": "squad",
+      "otherClub": "Borussia Dortmund",
+      "otherTeam": "borussia-dortmund"
+    },
+    {
+      "number": null,
+      "player": "5e4qtj",
+      "status": "loaned-out",
+      "otherClub": "Schalke 04",
+      "otherTeam": "schalke-04"
+    },
+    {
+      "number": null,
+      "player": "cvred2",
+      "status": "loaned-out",
+      "otherClub": "Sonnenhof Großaspach"
+    },
+    {
+      "number": null,
+      "player": "me3pb9",
+      "status": "loaned-out",
+      "otherClub": "1. FC Magdeburg"
+    },
+    {
+      "number": null,
+      "player": "86dbdn",
+      "status": "loaned-out",
+      "otherClub": "Dynamo Dresden"
+    }
+  ]
+}

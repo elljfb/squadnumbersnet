@@ -1,0 +1,187 @@
+{
+  "season": "2006-07",
+  "competition": "serie-a",
+  "team": "parma",
+  "source": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Parma_FC_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 3,
+      "player": "hf2yy2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zvs5ff",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "x4qjns",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "9an9t6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "4weg8n",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "sk5hcy",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xj7nv9",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6s7yq5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ggzpzj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wxwqye",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "vkjjs5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "qpraxj",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "e5wxc4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "hf2jbs",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gfyrq2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "agbfr4",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4hrx4m",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "t8d859",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ccmzdz",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "hasewv",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9fccch",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "wkt8ph",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "sqbr38",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "e4zer2",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "g2hrzm",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "tc6svw",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "hpd687",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "swg4xj",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "mcdhfc",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jcqqqy",
+      "status": "left",
+      "otherClub": "Modena",
+      "otherTeam": "modena"
+    },
+    {
+      "number": 25,
+      "player": "7bcrwx",
+      "status": "left",
+      "otherClub": "Grosseto"
+    },
+    {
+      "number": 29,
+      "player": "ev6w2p",
+      "status": "left",
+      "otherClub": "Frosinone",
+      "otherTeam": "frosinone"
+    },
+    {
+      "number": 41,
+      "player": "xt4kgr",
+      "status": "left",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": null,
+      "player": "eegtvv",
+      "status": "left",
+      "otherClub": "AlbinoLeffe"
+    }
+  ]
+}

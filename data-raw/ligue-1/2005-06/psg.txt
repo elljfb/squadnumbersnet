@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Pauleta
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Lionel Letizi|GK|France|wiki=Lionel Letizi
+2|Stéphane Pichot|DF|France|wiki=Stéphane Pichot
+3|Jean-Michel Badiane|DF|France|wiki=Jean-Michel Badiane
+4|David Rozehnal|DF|Czech Republic|wiki=David Rozehnal
+5|Bernard Mendy|DF|France|wiki=Bernard Mendy
+6|Mario Yepes|DF|Colombia|wiki=Mario Yepes
+7|Fabrice Pancrate|MF|France|wiki=Fabrice Pancrate
+8|Édouard Cissé|MF|France|wiki=Édouard Cissé
+9|Pauleta|FW|Portugal|wiki=Pauleta
+10|Vikash Dhorasoo|MF|France|wiki=Vikash Dhorasoo
+12|Cristian Rodríguez|MF|Uruguay|wiki=Cristian Rodríguez
+13|Hocine Ragued|MF|France|wiki=Hocine Ragued
+14|Rudy Haddad|MF|France|wiki=Rudy Haddad
+15|Bonaventure Kalou|MF|Ivory Coast|wiki=Bonaventure Kalou
+16|Jérôme Alonzo|GK|France|wiki=Jérôme Alonzo
+17|Jean-Hugues Ateba|DF|Cameroon|wiki=Jean-Hugues Ateba
+18|Carlos Bueno|FW|Uruguay|wiki=Carlos Bueno
+22|Sylvain Armand|DF|France|wiki=Sylvain Armand
+23|Modeste M'bami|MF|Cameroon|wiki=Modeste M'bami
+24|Christophe Landrin|MF|France|wiki=Christophe Landrin
+25|Jérôme Rothen|MF|France|wiki=Jérôme Rothen
+26|Boukary Dramé|DF|Senegal|wiki=Boukary Dramé
+28|Paulo César|DF|Brazil|wiki=Paulo César Arruda Parente
+30|Mohamed Benhamou|GK|France|wiki=Mohamed Benhamou
+31|Samuel Piètre|MF|France|wiki=Samuel Piètre
+32|Ahmed Kantari|DF|Morocco|wiki=Ahmed Kantari
+33|Nicolas Cousin|GK|France|wiki=Nicolas Cousin
+34|Franck Dja Djédjé|FW|Ivory Coast|wiki=Franck Dja Djédjé
+-|David Ngog|FW|France|wiki=David Ngog
+-|Sol Bamba|DF|Ivory Coast|wiki=Sol Bamba
+[left]
+11|Sergei Semak|MF|Russia|wiki=Sergei Semak|club=FC Moscow
+19|Lorik Cana|MF|Albania|wiki=Lorik Cana|club=Marseille
+20|Branko Bošković|MF|Serbia and Montenegro|wiki=Branko Bošković|club=Troyes
+21|Filipe Teixeira|MF|Portugal|wiki=Filipe Teixeira|club=Académica
+27|Alioune Touré|FW|France|wiki=Alioune Touré|club=Leiria
+28|Danijel Ljuboja|FW|Serbia and Montenegro|wiki=Danijel Ljuboja|club=Stuttgart
+29|Bartholomew Ogbeche|FW|Nigeria|wiki=Bartholomew Ogbeche|club=Al-Jazira

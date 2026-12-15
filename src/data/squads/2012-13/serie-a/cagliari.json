@@ -1,0 +1,190 @@
+{
+  "season": "2012-13",
+  "competition": "serie-a",
+  "team": "cagliari",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Cagliari_Calcio_season",
+  "verified": false,
+  "captain": "83pgvf",
+  "entries": [
+    {
+      "number": 1,
+      "player": "capepa",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "z5tmrk",
+      "status": "squad",
+      "otherClub": "Reggina",
+      "otherTeam": "reggina"
+    },
+    {
+      "number": 3,
+      "player": "kwesr4",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "e7sr76",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "83pgvf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nt2g7m",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "e92kcb",
+      "status": "squad",
+      "otherClub": "Karpaty Lviv"
+    },
+    {
+      "number": 9,
+      "player": "spt9xg",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "tnhjed",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "aqqdvx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wgqjq2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zazprf",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "n4sdzc",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "cfs3gn",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "c8ah74",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "zvs5ff",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "d7hctg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6yjcfd",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "yed5e4",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "9t2eg2",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "bmxwmc",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "jzm5ch",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "n6hvd7",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "g5ppg5",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "egd2km",
+      "status": "squad",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": 33,
+      "player": "gnr765",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "jkthmj",
+      "status": "squad"
+    },
+    {
+      "number": 51,
+      "player": "tp5yh4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "gqdmfp",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qajgs6",
+      "status": "loaned-out",
+      "otherClub": "Lumezzane"
+    },
+    {
+      "number": null,
+      "player": "f3d3tw",
+      "status": "loaned-out",
+      "otherClub": "Sant'Elia"
+    },
+    {
+      "number": null,
+      "player": "yxe3xw",
+      "status": "loaned-out",
+      "otherClub": "Casale"
+    },
+    {
+      "number": null,
+      "player": "wbqavm",
+      "status": "loaned-out",
+      "otherClub": "Savona"
+    },
+    {
+      "number": null,
+      "player": "99jpey",
+      "status": "loaned-out",
+      "otherClub": "Lumezzane"
+    }
+  ]
+}

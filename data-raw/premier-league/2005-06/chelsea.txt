@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Chelsea_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Petr Čech|GK|Czech Republic|wiki=Petr Čech
+2|Glen Johnson|DF|England|wiki=Glen Johnson (English footballer)
+3|Asier del Horno|DF|Spain|wiki=Asier del Horno
+4|Claude Makélélé|DF|France|wiki=Claude Makélélé
+5|Michael Essien|MF|Ghana|wiki=Michael Essien
+6|Ricardo Carvalho|DF|Portugal|wiki=Ricardo Carvalho
+7|Maniche|MF|Portugal|wiki=Maniche|club=Dynamo Moscow
+8|Frank Lampard|MF|England|wiki=Frank Lampard
+9|Hernán Crespo|FW|Argentina|wiki=Hernán Crespo
+10|Joe Cole|MF|England|wiki=Joe Cole
+11|Damien Duff|MF|Republic of Ireland|wiki=Damien Duff
+12|Carlton Cole|FW|England|wiki=Carlton Cole
+13|William Gallas|DF|France|wiki=William Gallas
+14|Geremi|MF|Cameroon|wiki=Geremi Njitap
+15|Didier Drogba|FW|Ivory Coast|wiki=Didier Drogba
+16|Arjen Robben|MF|Netherlands|wiki=Arjen Robben
+18|Wayne Bridge|DF|England|wiki=Wayne Bridge
+19|Lassana Diarra|MF|France|wiki=Lassana Diarra
+20|Paulo Ferreira|DF|Portugal|wiki=Paulo Ferreira
+22|Eiður Guðjohnsen|FW|Iceland|wiki=Eiður Guðjohnsen
+23|Carlo Cudicini|GK|Italy|wiki=Carlo Cudicini
+24|Shaun Wright-Phillips|MF|England|wiki=Shaun Wright-Phillips
+26|John Terry|DF|England|wiki=John Terry
+29|Robert Huth|DF|Germany|wiki=Robert Huth
+31|Scott Sinclair|FW|England|wiki=Scott Sinclair
+40|Lenny Pidgeley|GK|England|wiki=Lenny Pidgeley
+41|Yves Ma-Kalambay|GK|Belgium|wiki=Yves Ma-Kalambay
+42|Anthony Grant|MF|England|wiki=Anthony Grant (English footballer)
+43|Jonas Elmer|DF|Switzerland|wiki=Jonas Elmer
+44|Michael Mancienne|DF|England|wiki=Michael Mancienne
+45|Filipe Morais|MF|Portugal|wiki=Filipe Morais
+46|Jimmy Smith|MF|England|wiki=Jimmy Smith (footballer, born 1987)
+[left]
+27|Jiří Jarošík|MF|Czech Republic|wiki=Jiří Jarošík|club=Birmingham City
+30|Tiago|MF|Portugal|wiki=Tiago Mendes|club=Lyon
+32|Steven Watt|DF|Scotland|wiki=Steven Watt (footballer)|club=Swansea City
+-|Alexei Smertin|MF|Russia|wiki=Alexei Smertin|club=Dynamo Moscow
+-|Joe Keenan|MF|England|wiki=Joe Keenan (footballer)|club=Willem II

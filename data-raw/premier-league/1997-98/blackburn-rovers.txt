@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/1997%E2%80%9398_Blackburn_Rovers_F.C._season
+# verified: false
+# captain: Tim Sherwood
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tim Flowers|GK|England|wiki=Tim Flowers
+2|Callum Davidson|DF|Scotland|wiki=Callum Davidson
+3|Jeff Kenna|DF|Republic of Ireland|wiki=Jeff Kenna
+4|Tim Sherwood|MF|England|wiki=Tim Sherwood
+5|Colin Hendry|DF|Scotland|wiki=Colin Hendry
+6|Tore Pedersen|DF|Norway|wiki=Tore Pedersen
+7|Stuart Ripley|MF|England|wiki=Stuart Ripley
+8|Kevin Gallacher|FW|Scotland|wiki=Kevin Gallacher
+9|Chris Sutton|FW|England|wiki=Chris Sutton
+10|Martin Dahlin|FW|Sweden|wiki=Martin Dahlin
+11|Jason Wilcox|MF|England|wiki=Jason Wilcox
+13|John Filan|GK|Australia|wiki=John Filan
+14|Anders Andersson|FW|Sweden|wiki=Anders Andersson (footballer)
+15|Garry Flitcroft|MF|England|wiki=Garry Flitcroft
+16|Per Pedersen|FW|Denmark|wiki=Per Pedersen (footballer)
+17|Billy McKinlay|MF|Scotland|wiki=Billy McKinlay
+20|Gary Croft|DF|England|wiki=Gary Croft
+22|Patrick Valéry|DF|France|wiki=Patrick Valéry
+24|Stéphane Henchoz|DF|Switzerland|wiki=Stéphane Henchoz
+25|Damien Duff|MF|Republic of Ireland|wiki=Damien Duff
+26|Marlon Broomes|DF|England|wiki=Marlon Broomes
+32|Anthony Williams|GK|Wales|wiki=Anthony Williams (Welsh footballer)
+33|Alan Fettis|GK|Northern Ireland|wiki=Alan Fettis
+34|James Beattie|FW|England|wiki=James Beattie (footballer)
+35|Damien Johnson|MF|Northern Ireland|wiki=Damien Johnson
+36|Wayne Gill|MF|England|wiki=Wayne Gill
+37|Adam Reed|DF|England|wiki=Adam Reed (footballer born 1975)
+[left]
+12|Lars Bohinen|MF|Norway|wiki=Lars Bohinen|club=Derby County
+18|Ian Pearce|DF|England|wiki=Ian Pearce (footballer)|club=West Ham United
+19|Chris Coleman|DF|Wales|wiki=Chris Coleman (footballer)|club=Fulham
+21|Georgios Donis|MF|Greece|wiki=Georgios Donis|club=AEK Athens

@@ -1,0 +1,158 @@
+{
+  "season": "2026-27",
+  "competition": "la-liga",
+  "team": "racing-santander",
+  "source": "https://en.wikipedia.org/wiki/Racing_de_Santander",
+  "verified": false,
+  "captain": "v8y8wa",
+  "entries": [
+    {
+      "number": 1,
+      "player": "h2znzv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "76r24s",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "87agme",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "pe568f",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "gw2b5t",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "v8y8wa",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "9rphpp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "tfc6nm",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 9,
+      "player": "vgrgpb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "9kpdsz",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "3v5sn8",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "6qjryy",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "v2f48k",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "caq5xc",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "tzr4hn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "qtyp84",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8bxe28",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tsv3qt",
+      "status": "squad",
+      "otherClub": "Cagliari",
+      "otherTeam": "cagliari"
+    },
+    {
+      "number": 19,
+      "player": "tan8cq",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "a6keeg",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9z4wfc",
+      "status": "squad",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    },
+    {
+      "number": 22,
+      "player": "n5xtjy",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "j2vg7k",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "4mhrmr",
+      "status": "squad",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": null,
+      "player": "7rfy7e",
+      "status": "loaned-out",
+      "otherClub": "Oviedo",
+      "otherTeam": "oviedo"
+    },
+    {
+      "number": null,
+      "player": "kbk2av",
+      "status": "loaned-out",
+      "otherClub": "Andorra"
+    },
+    {
+      "number": null,
+      "player": "55z97j",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    }
+  ]
+}

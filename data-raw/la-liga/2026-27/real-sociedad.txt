@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/Real_Sociedad
+# verified: false
+# captain: Mikel Oyarzabal
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Álex Remiro|GK|Spain|wiki=Álex Remiro
+2|Jon Aramburu|DF|Venezuela|wiki=Jon Aramburu
+3|Aihen Muñoz|DF|Spain|wiki=Aihen Muñoz
+4|Jon Gorrotxategi|MF|Spain|wiki=Jon Gorrotxategi
+5|Igor Zubeldia|DF|Spain|wiki=Igor Zubeldia
+6|Jon Martín|DF|Spain|wiki=Jon Martín
+7|Ander Barrenetxea|FW|Spain|wiki=Ander Barrenetxea (footballer)
+8|Beñat Turrientes|MF|Spain|wiki=Beñat Turrientes
+9|Orri Óskarsson|FW|Iceland|wiki=Orri Óskarsson
+10|Mikel Oyarzabal|FW|Spain|wiki=Mikel Oyarzabal
+11|Gonçalo Guedes|FW|Portugal|wiki=Gonçalo Guedes
+12|Job Ochieng|FW|Kenya|wiki=Job Ochieng
+13|Unai Marrero|GK|Spain|wiki=Unai Marrero
+14|Takefusa Kubo|MF|Japan|wiki=Takefusa Kubo
+15|Pablo Marín|MF|Spain|wiki=Pablo Marín (footballer, born 2003)
+16|Jon Pacheco|DF|Spain|wiki=Jon Pacheco
+17|Sergio Gómez|MF|Spain|wiki=Sergio Gómez (footballer, born 2000)
+18|Carlos Soler|MF|Spain|wiki=Carlos Soler
+19|Mamadou Sarr|DF|Senegal|wiki=Mamadou Sarr|club=Chelsea
+20|Álvaro Odriozola|DF|Spain|wiki=Álvaro Odriozola
+21|Yangel Herrera|MF|Venezuela|wiki=Yangel Herrera
+22|Héctor Fort|DF|Spain|wiki=Héctor Fort
+23|Arsen Zakharyan|MF|Russia|wiki=Arsen Zakharyan
+24|Luka Sučić|MF|Croatia|wiki=Luka Sučić
+[loaned-out]
+-|Javi López|DF|Spain|wiki=Javi López (footballer, born 2002)|club=Feyenoord
+-|Mikel Goti|MF|Spain|wiki=Mikel Goti|club=Oviedo

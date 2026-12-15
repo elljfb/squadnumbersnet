@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Brad Jones|GK|Australia|wiki=Brad Jones (footballer)
+2|Glen Johnson|DF|England|wiki=Glen Johnson (English footballer)
+3|José Enrique|DF|Spain|wiki=José Enrique (footballer, born 1986)
+4|Kolo Touré|DF|Ivory Coast|wiki=Kolo Touré
+5|Daniel Agger|DF|Denmark|wiki=Daniel Agger
+6|Luis Alberto|MF|Spain|wiki=Luis Alberto (footballer, born 1992)
+7|Luis Suárez|FW|Uruguay|wiki=Luis Suárez (Uruguayan footballer)
+8|Steven Gerrard|MF|England|wiki=Steven Gerrard
+9|Iago Aspas|FW|Spain|wiki=Iago Aspas
+10|Philippe Coutinho|MF|Brazil|wiki=Philippe Coutinho
+12|Victor Moses|FW|Nigeria|wiki=Victor Moses
+14|Jordan Henderson|MF|England|wiki=Jordan Henderson
+15|Daniel Sturridge|FW|England|wiki=Daniel Sturridge
+17|Mamadou Sakho|DF|France|wiki=Mamadou Sakho
+20|Aly Cissokho|DF|France|wiki=Aly Cissokho
+21|Lucas|MF|Brazil|wiki=Lucas Leiva
+22|Simon Mignolet|GK|Belgium|wiki=Simon Mignolet
+24|Joe Allen|MF|Wales|wiki=Joe Allen
+31|Raheem Sterling|FW|England|wiki=Raheem Sterling
+33|Jordon Ibe|FW|England|wiki=Jordon Ibe
+34|Martin Kelly|DF|England|wiki=Martin Kelly (footballer)
+37|Martin Škrtel|DF|Slovakia|wiki=Martin Škrtel
+38|Jon Flanagan|DF|England|wiki=Jon Flanagan
+44|Brad Smith|DF|Australia|wiki=Brad Smith (footballer, born 1994)
+47|Andre Wisdom|DF|England|wiki=Andre Wisdom
+52|Danny Ward|GK|Wales|wiki=Danny Ward (footballer, born 1993)
+53|João Carlos Teixeira|MF|Portugal|wiki=João Carlos Teixeira

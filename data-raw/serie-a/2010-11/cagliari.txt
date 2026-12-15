@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Cagliari_Calcio_2010-2011
+# verified: false
+# captain: Daniele Conti
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Michael Agazzi|GK|Italy|wiki=Michael Agazzi
+3|Lorenzo Ariaudo|DF|Italy|wiki=Lorenzo Ariaudo
+4|Radja Nainggolan|MF|Belgium|wiki=Radja Nainggolan
+5|Daniele Conti|MF|Italy|wiki=Daniele Conti
+7|Andrea Cossu|MF|Italy|wiki=Andrea Cossu (footballer, born 1980)
+8|Davide Biondini|MF|Italy|wiki=Davide Biondini
+9|Robert Acquafresca|FW|Italy|wiki=Robert Acquafresca
+10|Andrea Lazzari|MF|Italy|wiki=Andrea Lazzari (footballer)
+13|Davide Astori|DF|Italy|wiki=Davide Astori
+14|Francesco Pisano|DF|Italy|wiki=Francesco Pisano
+15|Daniele Giorico|MF|Italy
+18|Nenê|FW|Brazil|wiki=Nenê (footballer, born 1983)
+20|Simon Laner|MF|Italy|wiki=Simon Laner
+21|Michele Canini|DF|Italy|wiki=Michele Canini
+22|Federico Marchetti|GK|Italy|wiki=Federico Marchetti
+23|Simone Missiroli|MF|Italy|wiki=Simone Missiroli
+24|Gabriele Perico|DF|Italy|wiki=Gabriele Perico
+25|Ivan Pelizzoli|GK|Italy|wiki=Ivan Pelizzoli
+26|Paolo Dametto|DF|Italy
+27|Mattia Gallon|FW|Italy
+28|Daniele Magliocchetti|DF|Italy|wiki=Daniele Magliocchetti
+29|Bruno Martignoni|DF|Switzerland|wiki=Bruno Martignoni
+30|Daniele Ragatzu|FW|Italy|wiki=Daniele Ragatzu
+31|Alessandro Agostini|DF|Italy|wiki=Alessandro Agostini
+32|Pablo Ceppelini|MF|Uruguay|wiki=Pablo Ceppelini
+33|Ignazio Carta|DF|Italy
+[left]
+2|Dario Biasi|DF|Italy|wiki=Dario Biasi
+16|Michail Sivakoŭ|MF|Belarus|wiki=Mikhail Sivakow
+23|Alex Pinardi|MF|Italy|wiki=Alex Pinardi
+32|Alessandro Matri|FW|Italy|wiki=Alessandro Matri

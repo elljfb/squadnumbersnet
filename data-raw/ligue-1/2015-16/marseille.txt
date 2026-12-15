@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Olympique_de_Marseille_season
+# verified: false
+# captain: Steve Mandanda
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Brice Samba|GK|France|wiki=Brice Samba
+2|Javier Manquillo|DF|Spain|wiki=Javier Manquillo|club=Atlético Madrid
+3|Nicolas Nkoulou|DF|Cameroon|wiki=Nicolas Nkoulou
+4|Karim Rekik|DF|Netherlands|wiki=Karim Rekik
+5|Abou Diaby|MF|France|wiki=Abou Diaby
+6|Rolando|DF|Portugal|wiki=Rolando (footballer)
+7|Lucas Ocampos|FW|Argentina|wiki=Lucas Ocampos
+8|Lucas Silva|MF|Brazil|wiki=Lucas Silva (footballer, born 1993)|club=Real Madrid
+10|Lassana Diarra|MF|France|wiki=Lassana Diarra
+11|Romain Alessandrini|MF|France|wiki=Romain Alessandrini
+13|Rémy Cabella|MF|France|wiki=Rémy Cabella
+14|Georges-Kévin Nkoudou|MF|France|wiki=Georges-Kévin Nkoudou
+15|Stéphane Sparagna|DF|France|wiki=Stéphane Sparagna
+16|Yohann Pelé|GK|France|wiki=Yohann Pelé
+17|Bouna Sarr|DF|Senegal|wiki=Bouna Sarr
+18|Mauricio Isla|MF|Chile|wiki=Mauricio Isla|club=Juventus
+19|Abdelaziz Barrada|MF|Morocco|wiki=Abdelaziz Barrada
+20|Alaixys Romao|MF|Togo|wiki=Alaixys Romao
+21|Steven Fletcher|FW|Scotland|wiki=Steven Fletcher (footballer)|club=Sunderland
+22|Michy Batshuayi|FW|Belgium|wiki=Michy Batshuayi
+23|Benjamin Mendy|DF|France|wiki=Benjamin Mendy
+24|Florian Thauvin|FW|France|wiki=Florian Thauvin|club=Newcastle United
+25|Paolo De Ceglie|DF|Italy|wiki=Paolo De Ceglie|club=Juventus
+26|Brice Dja Djédjé|DF|Ivory Coast|wiki=Brice Dja Djédjé
+27|Maxime Lopez|MF|France|wiki=Maxime Lopez
+28|Antoine Rabillard|FW|France|wiki=Antoine Rabillard
+29|André-Frank Zambo Anguissa|MF|Cameroon|wiki=André-Frank Zambo Anguissa
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda
+32|Dória|DF|Brazil|wiki=Dória
+33|Billel Omrani|FW|France|wiki=Billel Omrani
+38|Jérémie Porsan-Clemente|FW|France|wiki=Jérémie Porsan-Clemente
+[loaned-out]
+-|Baptiste Aloé|DF|France|wiki=Baptiste Aloé|club=Valenciennes
+-|Bill Tuiloma|MF|New Zealand|wiki=Bill Tuiloma|club=Strasbourg
+-|Gaël Andonian|DF|Armenia|wiki=Gaël Andonian|club=Dijon
+-|Julien Fabri|GK|France|wiki=Julien Fabri|club=Bourg-en-Bresse
+-|Saber Khalifa|FW|Tunisia|wiki=Saber Khalifa|club=Club Africain

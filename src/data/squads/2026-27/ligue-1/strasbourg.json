@@ -1,0 +1,219 @@
+{
+  "season": "2026-27",
+  "competition": "ligue-1",
+  "team": "strasbourg",
+  "source": "https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "7jz94n",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 4,
+      "player": "g8xs5t",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "qxcns6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "s4gnn7",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "hts6pq",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hha42y",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "bm7tr9",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fvv3j9",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ytrg3w",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8m5kgh",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 15,
+      "player": "9has6h",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "s4qfxt",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 19,
+      "player": "8pykzy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "52e5sf",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "jrdghz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "yqcrxw",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "4vf9ar",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "aat872",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "6bfekh",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "7vbm69",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "nm3f7t",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "kwh2wx",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "vg3ak8",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "g8jpgz",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "nzpc8g",
+      "status": "squad",
+      "otherClub": "RB Leipzig",
+      "otherTeam": "rb-leipzig"
+    },
+    {
+      "number": 42,
+      "player": "y3n7wx",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "dk5n2x",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "savbx3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "b7mgaj",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "krtyrg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zj5g5f",
+      "status": "loaned-out",
+      "otherClub": "Anderlecht"
+    },
+    {
+      "number": null,
+      "player": "qptpta",
+      "status": "loaned-out",
+      "otherClub": "Red Star"
+    },
+    {
+      "number": null,
+      "player": "kvhprp",
+      "status": "loaned-out",
+      "otherClub": "Toulouse",
+      "otherTeam": "toulouse"
+    },
+    {
+      "number": null,
+      "player": "msya34",
+      "status": "loaned-out",
+      "otherClub": "1. FC Kaiserslautern",
+      "otherTeam": "kaiserslautern"
+    },
+    {
+      "number": null,
+      "player": "pkep7v",
+      "status": "loaned-out",
+      "otherClub": "Al-Ettifaq"
+    },
+    {
+      "number": null,
+      "player": "ey8nqb",
+      "status": "loaned-out",
+      "otherClub": "Nantes",
+      "otherTeam": "nantes"
+    },
+    {
+      "number": null,
+      "player": "xwvyzp",
+      "status": "loaned-out",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": null,
+      "player": "yrnn39",
+      "status": "loaned-out",
+      "otherClub": "Beveren"
+    }
+  ]
+}

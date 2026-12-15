@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/CA_Osasuna
+# verified: false
+# captain: Sergio Herrera
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Sergio Herrera|GK|Spain|wiki=Sergio Herrera (footballer, born 1993)
+5|Jorge Herrando|DF|Spain|wiki=Jorge Herrando
+6|Lucas Torró|MF|Spain|wiki=Lucas Torró
+7|Jon Moncayola|MF|Spain|wiki=Jon Moncayola
+8|Iker Muñoz|MF|Spain|wiki=Iker Muñoz
+9|Raúl García|FW|Spain|wiki=Raúl García (footballer, born 2000)
+10|Aimar Oroz|MF|Spain|wiki=Aimar Oroz
+11|Kike Barja|FW|Spain|wiki=Kike Barja
+13|Aitor Fernández|GK|Spain|wiki=Aitor Fernández (footballer, born 1991)
+14|Rubén García|MF|Spain|wiki=Rubén García (footballer, born 1993)
+15|Diego Rico|DF|Spain|wiki=Diego Rico
+16|Moi Gómez|MF|Spain|wiki=Moi Gómez
+17|Ante Budimir|FW|Croatia|wiki=Ante Budimir
+18|Raúl Moro|FW|Spain|wiki=Raúl Moro
+19|Valentin Rosier|DF|France|wiki=Valentin Rosier
+20|Romain Del Castillo|FW|France|wiki=Romain Del Castillo
+21|Jonathan Dubasin|MF|Belgium|wiki=Jonathan Dubasin
+22|Enzo Boyomo|DF|Cameroon|wiki=Flavien Enzo Boyomo
+23|Abel Bretones|DF|Spain|wiki=Abel Bretones
+24|Alejandro Catena|DF|Spain|wiki=Alejandro Catena
+26|Mauro Echegoyen|MF|Spain|wiki=Mauro Echegoyen Berrozpe
+27|Iñigo Arguibide|DF|Spain|wiki=Iñigo Arguibide
+29|Asier Osambela|MF|Spain|wiki=Asier Osambela
+48|Rockson Yeboah|DF|Ghana|wiki=Rockson Yeboah
+[loaned-out]
+-|Anai Morales|MF|Spain|wiki=Anai Morales Piudo|club=UD Logroñés
+-|Dimitrios Stamatakis|GK|Greece|wiki=Dimitrios Stamatakis|club=Ibiza
+-|Miguel Auría|MF|Spain|wiki=Miguel Auría Olazábal|club=Mirandés

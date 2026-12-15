@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_1._FSV_Mainz_05_season
+# verified: false
+# captain: Niko Bungert
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jonas Lössl|GK|Denmark|wiki=Jonas Lössl
+2|Giulio Donati|DF|Italy|wiki=Giulio Donati
+3|Leon Balogun|DF|Nigeria|wiki=Leon Balogun
+5|José Rodríguez|MF|Spain|wiki=José Rodríguez Martínez
+6|Danny Latza|MF|Germany|wiki=Danny Latza
+7|Robin Quaison|MF|Sweden|wiki=Robin Quaison
+8|Levin Öztunalı|MF|Germany|wiki=Levin Öztunalı
+9|Yoshinori Muto|FW|Japan|wiki=Yoshinori Muto
+10|Bojan Krkić|FW|Spain|wiki=Bojan Krkić|club=Stoke City
+10|Yunus Mallı|MF|Turkey|wiki=Yunus Mallı
+11|Emil Berggreen|FW|Denmark|wiki=Emil Berggreen
+15|Jhon Córdoba|FW|Colombia|wiki=Jhon Córdoba
+16|Stefan Bell|DF|Germany|wiki=Stefan Bell
+17|Jairo Samperio|MF|Spain|wiki=Jairo Samperio
+18|Daniel Brosinski|DF|Germany|wiki=Daniel Brosinski
+19|Marin Šverko|DF|Croatia|wiki=Marin Šverko
+20|Fabian Frei|MF|Switzerland|wiki=Fabian Frei
+21|Karim Onisiwo|FW|Austria|wiki=Karim Onisiwo
+22|André Ramalho|DF|Brazil|wiki=André Ramalho Silva|club=Bayer Leverkusen
+23|Gianluca Curci|GK|Italy|wiki=Gianluca Curci
+24|Gaëtan Bussmann|DF|France|wiki=Gaëtan Bussmann
+25|Jean-Philippe Gbamin|MF|Ivory Coast|wiki=Jean-Philippe Gbamin
+26|Niko Bungert|DF|Germany|wiki=Niko Bungert
+27|Christian Clemens|MF|Germany|wiki=Christian Clemens
+29|Devante Parker|MF|Germany|wiki=Devante Parker
+30|Besar Halimi|MF|Kosovo|wiki=Besar Halimi
+32|Pablo de Blasis|FW|Argentina|wiki=Pablo de Blasis
+33|Jannik Huth|GK|Germany|wiki=Jannik Huth
+36|Aaron Seydel|FW|Germany|wiki=Aaron Seydel
+38|Gerrit Holtmann|MF|Germany|wiki=Gerrit Holtmann
+41|Mounir Bouziane|FW|France|wiki=Mounir Bouziane
+42|Alexander Hack|DF|Germany|wiki=Alexander Hack
+45|Suat Serdar|MF|Germany|wiki=Suat Serdar
+46|Florian Müller|GK|Germany|wiki=Florian Müller (footballer, born 1997)
+47|Philipp Klement|MF|Germany|wiki=Philipp Klement
+-|Maximilian Beister|MF|Germany|wiki=Maximilian Beister

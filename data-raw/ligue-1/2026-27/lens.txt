@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/RC_Lens
+# verified: false
+# captain: Florian Thauvin
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Régis Gurtner|GK|France|wiki=Régis Gurtner
+2|Ruben Aguilar|DF|France|wiki=Ruben Aguilar
+3|Maik Nawrocki|DF|Poland|wiki=Maik Nawrocki
+4|Nidal Čelik|DF|Bosnia and Herzegovina|wiki=Nidal Čelik
+5|Andrija Bulatović|MF|Montenegro|wiki=Andrija Bulatović
+6|Samson Baidoo|DF|Austria|wiki=Samson Baidoo
+7|Florian Sotoca|FW|France|wiki=Florian Sotoca
+8|Yacine Titraoui|MF|Algeria|wiki=Yacine Titraoui
+9|Thorgan Hazard|FW|Belgium|wiki=Thorgan Hazard
+10|Florian Thauvin|MF|France|wiki=Florian Thauvin
+11|Odsonne Édouard|FW|France|wiki=Odsonne Édouard
+13|Jhoanner Chávez|DF|Ecuador|wiki=Jhoanner Chávez
+14|Matthieu Udol|DF|France|wiki=Matthieu Udol
+16|Mathieu Gorgelin|GK|France|wiki=Mathieu Gorgelin
+19|Abdallah Sima|FW|Senegal|wiki=Abdallah Sima
+20|Jean-Clair Todibo|DF|France|wiki=Jean-Clair Todibo|club=West Ham United
+21|Amadou Haidara|MF|Mali|wiki=Amadou Haidara
+22|Michał Skóraś|MF|Poland|wiki=Michał Skóraś
+23|Saud Abdulhamid|DF|Saudi Arabia|wiki=Saud Abdulhamid
+24|Jonathan Gradit|DF|France|wiki=Jonathan Gradit
+25|Ismaëlo Ganiou|DF|France|wiki=Ismaëlo Ganiou
+27|Michaël Cuisance|MF|France|wiki=Michaël Cuisance
+28|Junior Kadile|FW|DR Congo|wiki=Junior Kadile|club=Servette
+29|Franjo Ivanović|FW|Croatia|wiki=Franjo Ivanović|club=Benfica
+31|Souleymane Sagnan|DF|Mali|wiki=Souleymane Sagnan
+32|Kyllian Antonio|DF|France|wiki=Kyllian Antonio
+38|Mezian Mesloub|MF|Portugal|wiki=Mezian Mesloub
+40|Robin Risser|GK|France|wiki=Robin Risser
+60|Ilan Jourdren|GK|France
+[loaned-out]
+-|Anthony Bermont|FW|France|wiki=Anthony Bermont|club=Angers
+-|Gabin Capuano|FW|France|wiki=Gabin Capuano|club=Quevilly-Rouen
+-|Goduine Koyalipou|FW|Central African Republic|wiki=Goduine Koyalipou|club=Kortrijk
+-|Hervé Koffi|GK|Burkina Faso|wiki=Hervé Koffi|club=Union SG
+-|Ilan Ducourtioux|MF|France|club=Le Puy
+-|Jeremy Agbonifo|FW|Sweden|wiki=Jeremy Agbonifo|club=Jagiellonia Białystok
+-|Mattia Fortin|GK|Italy|wiki=Mattia Fortin|club=Palermo
+-|Rayan Fofana|FW|Ivory Coast|wiki=Rayan Fofana|club=Le Havre
+-|Rémy Labeau Lascary|FW|Guadeloupe|wiki=Rémy Labeau Lascary|club=Auxerre
+-|Samuel Dié|FW|France|club=Cannes

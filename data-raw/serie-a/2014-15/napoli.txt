@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_SSC_Napoli_season
+# verified: false
+# captain: Marek Hamšík
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rafael|GK|Brazil|wiki=Rafael Cabral
+3|Ivan Strinić|DF|Croatia|wiki=Ivan Strinić
+4|Henrique|DF|Brazil|wiki=Henrique (footballer, born October 1986)
+5|Miguel Britos|DF|Uruguay|wiki=Miguel Britos
+6|Jonathan de Guzmán|MF|Netherlands|wiki=Jonathan de Guzmán
+7|José Callejón|FW|Spain|wiki=José Callejón
+8|Jorginho|MF|Brazil|wiki=Jorginho (footballer, born December 1991)
+9|Gonzalo Higuaín|FW|Argentina|wiki=Gonzalo Higuaín
+11|Christian Maggio|DF|Italy|wiki=Christian Maggio
+14|Dries Mertens|FW|Belgium|wiki=Dries Mertens
+15|Roberto Colombo|GK|Italy|wiki=Roberto Colombo (footballer)
+16|Giandomenico Mesto|DF|Italy|wiki=Giandomenico Mesto
+17|Marek Hamšík|MF|Slovakia|wiki=Marek Hamšík
+18|Juan Zúñiga|DF|Colombia|wiki=Juan Camilo Zúñiga
+19|David López|MF|Spain|wiki=David López (footballer, born 1989)
+20|Blerim Džemaili|MF|Switzerland|wiki=Blerim Džemaili
+21|Michu|FW|Spain|wiki=Michu|club=Swansea City
+22|Josip Radošević|MF|Croatia|wiki=Josip Radošević
+23|Manolo Gabbiadini|FW|Italy|wiki=Manolo Gabbiadini
+24|Lorenzo Insigne|FW|Italy|wiki=Lorenzo Insigne
+26|Kalidou Koulibaly|DF|Senegal|wiki=Kalidou Koulibaly
+31|Faouzi Ghoulam|DF|Algeria|wiki=Faouzi Ghoulam
+33|Raúl Albiol|DF|Spain|wiki=Raúl Albiol
+45|Mariano Andújar|GK|Argentina|wiki=Mariano Andújar
+77|Walter Gargano|MF|Uruguay|wiki=Walter Gargano
+83|Antonio Rosati|GK|Italy|wiki=Antonio Rosati
+88|Gökhan Inler|MF|Switzerland|wiki=Gökhan Inler
+91|Duván Zapata|FW|Colombia|wiki=Duván Zapata
+96|Sebastiano Luperto|DF|Italy|wiki=Sebastiano Luperto

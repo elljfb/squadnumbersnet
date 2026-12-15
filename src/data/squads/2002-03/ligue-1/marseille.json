@@ -1,0 +1,173 @@
+{
+  "season": "2002-03",
+  "competition": "ligue-1",
+  "team": "marseille",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Olympique_de_Marseille_season",
+  "verified": false,
+  "captain": "gv2nv7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "5bqcjf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "sm932d",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "p78vpd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8egt3z",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "299hwj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "evjnwz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5ypkn9",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "gq2fzc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "das6rx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "vckcmf",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "thd39x",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "tk8kwv",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "bd2t8g",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "z24hyx",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zsvfxd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dmfsyp",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "gv2nv7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3zspzy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "zrxxa4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "a394v6",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tsvgwb",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "5466ee",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "hwqern",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "gnywbq",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "22nkdk",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rrbjje",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "stb78e",
+      "status": "left",
+      "otherClub": "Birmingham City",
+      "otherTeam": "birmingham-city"
+    },
+    {
+      "number": 19,
+      "player": "83aqvc",
+      "status": "left",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 23,
+      "player": "qzdkdx",
+      "status": "left",
+      "otherClub": "Créteil"
+    },
+    {
+      "number": 24,
+      "player": "jqb3h7",
+      "status": "left",
+      "otherClub": "Racing Ferrol"
+    },
+    {
+      "number": 26,
+      "player": "cfsaxh",
+      "status": "left",
+      "otherClub": "Nottingham Forest",
+      "otherTeam": "nottingham-forest"
+    }
+  ]
+}

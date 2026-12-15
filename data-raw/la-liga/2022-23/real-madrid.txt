@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Real_Madrid_CF_season
+# verified: false
+# captain: Dani Carvajal
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Thibaut Courtois|GK|Belgium|wiki=Thibaut Courtois
+2|Dani Carvajal|DF|Spain|wiki=Dani Carvajal
+3|Éder Militão|DF|Brazil|wiki=Éder Militão
+4|David Alaba|DF|Austria|wiki=David Alaba
+5|Jesús Vallejo|DF|Spain|wiki=Jesús Vallejo
+6|Nacho|DF|Spain|wiki=Nacho (footballer, born 1990)
+7|Eden Hazard|FW|Belgium|wiki=Eden Hazard
+8|Toni Kroos|MF|Germany|wiki=Toni Kroos
+9|Karim Benzema|FW|France|wiki=Karim Benzema
+10|Luka Modrić|MF|Croatia|wiki=Luka Modrić
+11|Marco Asensio|FW|Spain|wiki=Marco Asensio
+12|Eduardo Camavinga|MF|France|wiki=Eduardo Camavinga
+13|Andriy Lunin|GK|Ukraine|wiki=Andriy Lunin
+14|Casemiro|MF|Brazil|wiki=Casemiro
+15|Federico Valverde|MF|Uruguay|wiki=Federico Valverde
+16|Álvaro Odriozola|DF|Spain|wiki=Álvaro Odriozola
+17|Lucas Vázquez|DF|Spain|wiki=Lucas Vázquez
+18|Aurélien Tchouaméni|MF|France|wiki=Aurélien Tchouaméni
+19|Dani Ceballos|MF|Spain|wiki=Dani Ceballos
+20|Vinícius Júnior|FW|Brazil|wiki=Vinícius Júnior
+21|Rodrygo|FW|Brazil|wiki=Rodrygo
+22|Antonio Rüdiger|DF|Germany|wiki=Antonio Rüdiger
+23|Ferland Mendy|DF|France|wiki=Ferland Mendy
+24|Mariano Díaz|FW|Dominican Republic|wiki=Mariano Díaz
+31|Mario Martín|MF|Spain|wiki=Mario Martín
+33|Sergio Arribas|MF|Spain|wiki=Sergio Arribas (footballer, born 2001)
+39|Álvaro Rodríguez|FW|Uruguay|wiki=Álvaro Rodríguez (footballer, born 2004)

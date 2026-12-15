@@ -1,0 +1,48 @@
+# source: https://it.wikipedia.org/wiki/Torino_Calcio_1999-2000
+# verified: false
+# captain: Gianluigi Lentini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Luca Pastine|GK|Italy
+2|Gustavo Méndez|DF|Uruguay|wiki=Gustavo Méndez
+3|Francesco Coco|DF|Italy|wiki=Francesco Coco
+4|Alessandro Grandoni|DF|Italy|wiki=Alessandro Grandoni
+5|Roberto Maltagliati|DF|Italy|wiki=Roberto Maltagliati
+6|Mauro Bonomi|DF|Italy|wiki=Mauro Bonomi
+7|Alejandro Escalona|DF|Chile|wiki=Alejandro Escalona
+8|Gianluigi Lentini|MF|Italy|wiki=Gianluigi Lentini
+9|Marco Ferrante|FW|Italy|wiki=Marco Ferrante
+10|Massimo Brambilla|MF|Italy|wiki=Massimo Brambilla
+11|Edoardo Artistico|FW|Italy|wiki=Edoardo Artistico
+13|Fabio Pecchia|MF|Italy|wiki=Fabio Pecchia
+14|Alessio Scarchilli|MF|Italy|wiki=Alessio Scarchilli
+15|Fabio Tricarico|MF|Italy
+16|Massimo Ficcadenti|MF|Italy|wiki=Massimo Ficcadenti
+17|Abdullah Fusseini|MF|Ghana
+17|Franco Semioli|MF|Italy|wiki=Franco Semioli
+18|Massimo Crippa|MF|Italy|wiki=Massimo Crippa
+19|Vincenzo Sommese|MF|Italy|wiki=Vincenzo Sommese
+20|Fabio Galante|DF|Italy|wiki=Fabio Galante
+20|Marco Sanna|MF|Italy
+21|Ilija Ivić|FW|Serbia and Montenegro|wiki=Ilija Ivić
+22|Alessandro Nista|GK|Italy|wiki=Alessandro Nista
+23|Andrea Silenzi|FW|Italy|wiki=Andrea Silenzi
+24|Gianluca Comotto|DF|Italy|wiki=Gianluca Comotto
+24|Pinga|FW|Brazil|wiki=Pinga (footballer, born 1981)
+25|Luca Bucci|GK|Italy|wiki=Luca Bucci
+26|Krunoslav Jurčić|MF|Croatia|wiki=Krunoslav Jurčić
+27|Djibril Diawara|DF|Senegal|wiki=Djibril Diawara
+28|Jacopo Mariani|DF|Italy
+29|Gennaro Scarlato|MF|Italy|wiki=Gennaro Scarlato
+30|Lorenzo Minotti|DF|Italy|wiki=Lorenzo Minotti
+31|Luigi Panarelli|DF|Italy|wiki=Luigi Panarelli
+32|Fabio Quagliarella|FW|Italy|wiki=Fabio Quagliarella
+33|Emanuele Calaiò|FW|Italy|wiki=Emanuele Calaiò
+[left]
+4|André Cruz|DF|Brazil|wiki=André Cruz
+7|Antonino Asta|MF|Italy|wiki=Antonino Asta
+26|Mirko Cudini|DF|Italy|wiki=Mirko Cudini
+28|Marcus Lantz|MF|Sweden|wiki=Marcus Lantz
+29|Erik Edman|DF|Sweden|wiki=Erik Edman
+32|Andrea Citterio|DF|Italy

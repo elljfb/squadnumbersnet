@@ -1,0 +1,187 @@
+{
+  "season": "2021-22",
+  "competition": "ligue-1",
+  "team": "strasbourg",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_RC_Strasbourg_Alsace_season",
+  "verified": false,
+  "captain": "je9ssf",
+  "entries": [
+    {
+      "number": 1,
+      "player": "v3fbmz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "7yv55p",
+      "status": "squad",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 4,
+      "player": "xw6g9g",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "v329zn",
+      "status": "squad",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": 6,
+      "player": "msc6hz",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 8,
+      "player": "c2f9a2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "bsazj4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "rptmv6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "je9ssf",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gy64py",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ewfznh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "az4q43",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "7xw8np",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "p82hnd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "v62r5j",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "jnyz7c",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "2bafjb",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "3k4tef",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "kkkgtf",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "52v5ef",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "qxcns6",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "h4vkbq",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "b58rtt",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "j6ksvt",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "62q3hq",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qdfkch",
+      "status": "loaned-out",
+      "otherClub": "Annecy"
+    },
+    {
+      "number": null,
+      "player": "epv2vj",
+      "status": "loaned-out",
+      "otherClub": "R. Charleroi"
+    },
+    {
+      "number": null,
+      "player": "v868wy",
+      "status": "loaned-out",
+      "otherClub": "Troyes",
+      "otherTeam": "troyes"
+    },
+    {
+      "number": null,
+      "player": "p7raka",
+      "status": "loaned-out",
+      "otherClub": "Paris FC",
+      "otherTeam": "paris-fc"
+    },
+    {
+      "number": null,
+      "player": "j8n8g9",
+      "status": "loaned-out",
+      "otherClub": "Sochaux",
+      "otherTeam": "sochaux"
+    },
+    {
+      "number": null,
+      "player": "4dj5a9",
+      "status": "loaned-out",
+      "otherClub": "Annecy"
+    },
+    {
+      "number": null,
+      "player": "k5z4qm",
+      "status": "loaned-out",
+      "otherClub": "Caen",
+      "otherTeam": "caen"
+    }
+  ]
+}

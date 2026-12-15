@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Bayer_04_Leverkusen_season
+# verified: false
+# captain: Charles Aránguiz
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Lukas Hradecky|GK|Finland|wiki=Lukas Hradecky
+2|Santiago Arias|DF|Colombia|wiki=Santiago Arias|club=Atlético Madrid
+3|Panagiotis Retsos|DF|Greece|wiki=Panagiotis Retsos
+4|Jonathan Tah|DF|Germany|wiki=Jonathan Tah
+5|Sven Bender|MF|Germany|wiki=Sven Bender
+6|Aleksandar Dragović|DF|Austria|wiki=Aleksandar Dragović
+7|Paulinho|FW|Brazil|wiki=Paulinho (footballer, born July 2000)
+8|Lars Bender|MF|Germany|wiki=Lars Bender
+9|Leon Bailey|FW|Jamaica|wiki=Leon Bailey
+10|Kerem Demirbay|MF|Germany|wiki=Kerem Demirbay
+11|Nadiem Amiri|MF|Germany|wiki=Nadiem Amiri
+12|Edmond Tapsoba|DF|Burkina Faso|wiki=Edmond Tapsoba
+13|Lucas Alario|FW|Argentina|wiki=Lucas Alario
+14|Patrik Schick|FW|Czech Republic|wiki=Patrik Schick
+15|Julian Baumgartlinger|MF|Austria|wiki=Julian Baumgartlinger
+16|Tin Jedvaj|DF|Croatia|wiki=Tin Jedvaj
+17|Joel Pohjanpalo|FW|Finland|wiki=Joel Pohjanpalo
+18|Wendell|DF|Brazil|wiki=Wendell (footballer, born 1993)
+19|Moussa Diaby|FW|France|wiki=Moussa Diaby
+20|Charles Aránguiz|MF|Chile|wiki=Charles Aránguiz
+21|Lennart Grill|GK|Germany|wiki=Lennart Grill
+22|Daley Sinkgraven|DF|Netherlands|wiki=Daley Sinkgraven
+23|Mitchell Weiser|DF|Germany|wiki=Mitchell Weiser
+24|Timothy Fosu-Mensah|DF|Netherlands|wiki=Timothy Fosu-Mensah
+25|Exequiel Palacios|MF|Argentina|wiki=Exequiel Palacios
+27|Florian Wirtz|MF|Germany|wiki=Florian Wirtz
+28|Demarai Gray|FW|England|wiki=Demarai Gray
+30|Jeremie Frimpong|MF|Netherlands|wiki=Jeremie Frimpong
+32|Samed Onur|FW|Turkey|wiki=Samed Onur
+36|Niklas Lomb|GK|Germany|wiki=Niklas Lomb
+37|Emrehan Gedikli|FW|Germany|wiki=Emrehan Gedikli
+38|Karim Bellarabi|MF|Germany|wiki=Karim Bellarabi
+39|Cem Türkmen|MF|Turkey|wiki=Cem Türkmen
+[left]
+-|Ayman Azhil|MF|Morocco|wiki=Ayman Azhil|club=RKC Waalwijk

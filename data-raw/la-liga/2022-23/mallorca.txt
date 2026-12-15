@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_RCD_Mallorca_season
+# verified: false
+# captain: Antonio Raíllo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Predrag Rajković|GK|Serbia|wiki=Predrag Rajković
+2|Matija Nastasić|DF|Serbia|wiki=Matija Nastasić
+4|Iñigo Ruiz de Galarreta|MF|Spain|wiki=Iñigo Ruiz de Galarreta
+5|Dennis Hadžikadunić|DF|Bosnia and Herzegovina|wiki=Dennis Hadžikadunić|club=Rostov
+6|José Manuel Copete|DF|Spain|wiki=José Manuel Copete
+7|Vedat Muriqi|FW|Kosovo|wiki=Vedat Muriqi
+8|Clément Grenier|MF|France|wiki=Clément Grenier
+9|Abdón|FW|Spain|wiki=Abdón Prats
+10|Antonio Sánchez|MF|Spain|wiki=Antonio Sánchez (footballer, born 1997)
+11|Manu Morlanes|MF|Spain|wiki=Manu Morlanes|club=Villarreal
+12|Iddrisu Baba|MF|Ghana|wiki=Iddrisu Baba
+13|Dominik Greif|GK|Slovakia|wiki=Dominik Greif
+14|Dani Rodríguez|MF|Spain|wiki=Dani Rodríguez (footballer, born 1988)
+15|Pablo Maffeo|DF|Spain|wiki=Pablo Maffeo
+16|Rodrigo Battaglia|MF|Argentina|wiki=Rodrigo Battaglia
+17|Tino Kadewere|FW|Zimbabwe|wiki=Tino Kadewere|club=Lyon
+18|Jaume Costa|DF|Spain|wiki=Jaume Costa
+19|Lee Kang-in|MF|South Korea|wiki=Lee Kang-in
+20|Giovanni González|DF|Uruguay|wiki=Giovanni González
+21|Antonio Raíllo|DF|Spain|wiki=Antonio Raíllo
+22|Ángel|FW|Spain|wiki=Ángel Rodríguez (footballer, born 1987)
+23|Amath Ndiaye|MF|Senegal|wiki=Amath Ndiaye
+24|Martin Valjent|DF|Slovakia|wiki=Martin Valjent
+29|Josep Gayá|DF|Spain|wiki=Josep Gayá
+31|Leo Román|GK|Spain|wiki=Leo Román
+-|Daniel Luna|MF|Colombia|wiki=Daniel Luna|club=Deportivo Cali
+-|Ludwig Augustinsson|DF|Sweden|wiki=Ludwig Augustinsson|club=Sevilla
+[loaned-out]
+-|Braian Cufré|DF|Argentina|wiki=Braian Cufré|club=New York City
+-|Javi Llabrés|FW|Spain|wiki=Javier Llabrés|club=Mirandés
+-|Jordi Mboula|FW|Spain|wiki=Jordi Mboula|club=Racing Santander

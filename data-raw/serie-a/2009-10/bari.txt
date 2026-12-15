@@ -1,0 +1,44 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Sportiva_Bari_2009-2010
+# verified: false
+# captain: Jean François Gillet
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Jean François Gillet|GK|Belgium|wiki=Jean-François Gillet
+2|Antonio Caracciolo|DF|Italy|wiki=Antonio Caracciolo
+3|Souleymane Diamoutene|DF|Mali|wiki=Souleymane Diamouténé
+4|Sergio Bernardo Almirón|MF|Argentina|wiki=Sergio Almirón (footballer, born 1980)
+5|Andrea Masiello|DF|Italy|wiki=Andrea Masiello
+6|Ignacio Castillo|MF|Argentina|wiki=José Ignacio Castillo
+7|Emanuel Rivas|MF|Argentina|wiki=Emanuel Rivas
+8|András Gosztonyi|MF|Hungary|wiki=András Gosztonyi
+9|Daniele De Vezze|MF|Italy|wiki=Daniele De Vezze
+10|Paulo Vitor Barreto|FW|Brazil|wiki=Barreto (footballer, born 1985)
+11|Vladimir Koman|MF|Hungary|wiki=Vladimir Koman
+12|Ilario Lamberti|GK|Italy
+13|Andrea Ranocchia|DF|Italy|wiki=Andrea Ranocchia
+14|Alessandro Gazzi|MF|Italy|wiki=Alessandro Gazzi
+15|Nicola Belmonte|DF|Italy|wiki=Nicola Belmonte
+16|Massimo Donati|MF|Italy|wiki=Massimo Donati
+17|Salvatore Masiello|MF|Italy|wiki=Salvatore Masiello
+19|Leonardo Bonucci|DF|Italy|wiki=Leonardo Bonucci
+20|Vitali Kutuzaŭ|FW|Belarus|wiki=Vitali Kutuzov
+21|Alessandro Parisi|DF|Italy|wiki=Alessandro Parisi (footballer, born 1977)
+22|Mariano Donda|MF|Argentina|wiki=Mariano Donda
+23|Antonio Langella|FW|Italy|wiki=Antonio Langella
+25|Daniele Padelli|GK|Italy|wiki=Daniele Padelli
+26|Marco Pisano|DF|Italy|wiki=Marco Pisano
+27|Cristian Stellini|DF|Italy|wiki=Cristian Stellini
+30|Riccardo Allegretti|MF|Italy|wiki=Riccardo Allegretti
+35|Marco Crimi|MF|Italy|wiki=Marco Crimi
+69|Riccardo Meggiorini|FW|Italy|wiki=Riccardo Meggiorini
+77|Alessio Sestu|MF|Italy|wiki=Alessio Sestu
+88|Pedro Kamata|MF|DR Congo|wiki=Pedro Kamata
+89|Armando Visconti|FW|Italy
+90|Edgar Álvarez|MF|Honduras|wiki=Édgar Álvarez
+99|Ferdinando Sforzini|FW|Italy|wiki=Ferdinando Sforzini
+[left]
+6|Iago Falqué|MF|Spain|wiki=Iago Falque
+8|Filippo Antonelli Agomeri|MF|Italy|wiki=Filippo Antonelli
+18|Giuseppe Greco|FW|Italy|wiki=Giuseppe Greco (footballer, born 1983)
+37|Matteo Paro|MF|Italy|wiki=Matteo Paro

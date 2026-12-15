@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Fulham_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Schwarzer|GK|Australia|wiki=Mark Schwarzer
+2|Moritz Volz|DF|Germany|wiki=Moritz Volz
+3|Paul Konchesky|DF|England|wiki=Paul Konchesky
+4|John Pantsil|DF|Ghana|wiki=John Pantsil
+5|Brede Hangeland|DF|Norway|wiki=Brede Hangeland
+6|Andranik Teymourian|MF|Iran|wiki=Andranik Teymourian
+7|Giles Barnes|MF|England|wiki=Giles Barnes
+7|Seol Ki-hyeon|MF|South Korea|wiki=Seol Ki-hyeon
+8|Andrew Johnson|FW|England|wiki=Andrew Johnson (English footballer)
+9|Bobby Zamora|FW|England|wiki=Bobby Zamora
+10|Erik Nevland|FW|Norway|wiki=Erik Nevland
+11|Zoltán Gera|MF|Hungary|wiki=Zoltán Gera
+12|David Stockdale|GK|England|wiki=David Stockdale
+13|Danny Murphy|MF|England|wiki=Danny Murphy (footballer, born 1977)
+14|Eddie Johnson|FW|United States|wiki=Eddie Johnson (American soccer)
+15|Diomansy Kamara|FW|Senegal|wiki=Diomansy Kamara
+16|Olivier Dacourt|MF|France|wiki=Olivier Dacourt
+17|Julian Gray|MF|England|wiki=Julian Gray
+18|Aaron Hughes|DF|Northern Ireland|wiki=Aaron Hughes
+19|Pascal Zuberbühler|GK|Switzerland|wiki=Pascal Zuberbühler
+20|Dickson Etuhu|MF|Nigeria|wiki=Dickson Etuhu
+21|Elliot Omozusi|DF|England|wiki=Elliot Omozusi
+21|Jimmy Bullard|MF|England|wiki=Jimmy Bullard
+22|Fredrik Stoor|DF|Sweden|wiki=Fredrik Stoor
+23|Clint Dempsey|MF|United States|wiki=Clint Dempsey
+24|Matthew Saunders|MF|England|wiki=Matthew Saunders
+25|Simon Davies|MF|Wales|wiki=Simon Davies (footballer, born 1979)
+26|Leon Andreasen|MF|Denmark|wiki=Leon Andreasen
+27|Adrian Leijer|DF|Australia|wiki=Adrian Leijer
+28|Rob Milsom|MF|England|wiki=Rob Milsom
+30|Wayne Brown|MF|England|wiki=Wayne Brown (footballer, born 1988)
+33|Toni Kallio|DF|Finland|wiki=Toni Kallio
+34|Chris Baird|DF|Northern Ireland|wiki=Chris Baird
+37|Chris Smalling|DF|England|wiki=Chris Smalling
+38|Neil Etheridge|GK|England|wiki=Neil Etheridge
+-|Adam Watts|DF|England|wiki=Adam Watts (footballer)
+-|Collins John|FW|Netherlands|wiki=Collins John
+-|Gabriel Zakuani|DF|DR Congo|wiki=Gabriel Zakuani
+-|Hamer Bouazza|MF|Algeria|wiki=Hamer Bouazza
+-|Joe Anderson|DF|England|wiki=Joe Anderson (footballer, born 1989)
+-|Jordan Wilson|MF|England|wiki=Jordan Wilson
+-|Rico|FW|Brazil|wiki=Rico (footballer)
+-|TJ Moncur|DF|England|wiki=TJ Moncur

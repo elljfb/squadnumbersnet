@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Brighton_%26_Hove_Albion_F.C._season
+# verified: false
+# captain: Lewis Dunk
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Bart Verbruggen|GK|Netherlands|wiki=Bart Verbruggen
+3|Igor Julio|DF|Brazil|wiki=Igor Julio
+4|Adam Webster|DF|England|wiki=Adam Webster (footballer, born 1995)
+5|Lewis Dunk|DF|England|wiki=Lewis Dunk
+6|Jan Paul van Hecke|DF|Netherlands|wiki=Jan Paul van Hecke
+7|Solly March|MF|England|wiki=Solly March
+8|Brajan Gruda|MF|Germany|wiki=Brajan Gruda
+9|Stefanos Tzimas|FW|Greece|wiki=Stefanos Tzimas
+10|Georginio Rutter|FW|France|wiki=Georginio Rutter
+11|Yankuba Minteh|MF|Gambia|wiki=Yankuba Minteh
+13|Jack Hinshelwood|MF|England|wiki=Jack Hinshelwood
+14|Tom Watson|MF|England|wiki=Tom Watson (footballer, born 2006)
+17|Carlos Baleba|MF|Cameroon|wiki=Carlos Baleba
+18|Danny Welbeck|FW|England|wiki=Danny Welbeck
+19|Charalampos Kostoulas|FW|Greece|wiki=Charalampos Kostoulas
+20|James Milner|MF|England|wiki=James Milner
+21|Olivier Boscagli|DF|France|wiki=Olivier Boscagli
+22|Kaoru Mitoma|MF|Japan|wiki=Kaoru Mitoma
+23|Jason Steele|GK|England|wiki=Jason Steele (footballer)
+24|Ferdi Kadıoğlu|DF|Turkey|wiki=Ferdi Kadıoğlu
+25|Diego Gómez|MF|Paraguay|wiki=Diego Gómez (Paraguayan footballer)
+26|Yasin Ayari|MF|Sweden|wiki=Yasin Ayari
+27|Mats Wieffer|MF|Netherlands|wiki=Mats Wieffer
+29|Maxim De Cuyper|DF|Belgium|wiki=Maxim De Cuyper
+30|Pascal Groß|MF|Germany|wiki=Pascal Groß
+33|Matt O'Riley|MF|Denmark|wiki=Matt O'Riley
+34|Joël Veltman|DF|Netherlands|wiki=Joël Veltman
+38|Tom McGill|GK|Canada|wiki=Tom McGill
+42|Diego Coppola|DF|Italy|wiki=Diego Coppola
+49|Joe Knight|MF|England
+51|Charlie Tasker|DF|England|wiki=Charlie Tasker
+53|Harry Howell|MF|England|wiki=Harry Howell (footballer)
+58|Nehemiah Oriola|MF|Nigeria|wiki=Nehemiah Oriola

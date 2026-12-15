@@ -1,0 +1,176 @@
+{
+  "season": "2020-21",
+  "competition": "ligue-1",
+  "team": "dijon",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Dijon_FCO_season",
+  "verified": false,
+  "captain": "vbfctj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "s9tbzk",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vnmvm8",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "2y96t5",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "74trrx",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "pyn3fh",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "qyvje2",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 7,
+      "player": "mfn62r",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "mj9zxt",
+      "status": "squad",
+      "otherClub": "PSG"
+    },
+    {
+      "number": 9,
+      "player": "gavpbt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "9bkgj4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "h2r9vb",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ax29gs",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 13,
+      "player": "ttn4cj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "q5eycn",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "n48t2f",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "8befws",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "3z4wap",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "e6sjme",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "97pvg3",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8sttv2",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ch5h9h",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "nn9xa8",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "vbfctj",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "n4z6b2",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "qbhhz6",
+      "status": "squad",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    },
+    {
+      "number": 29,
+      "player": "rxvwdy",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "49fhnj",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zkrymq",
+      "status": "loaned-out",
+      "otherClub": "AS Nancy"
+    },
+    {
+      "number": null,
+      "player": "cyhsn4",
+      "status": "loaned-out",
+      "otherClub": "Sochaux-Montbéliard"
+    },
+    {
+      "number": null,
+      "player": "5r7jve",
+      "status": "loaned-out",
+      "otherClub": "AS Nancy"
+    },
+    {
+      "number": null,
+      "player": "35wzt7",
+      "status": "loaned-out",
+      "otherClub": "Bastia-Borgo"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David de Gea|GK|Spain|wiki=David de Gea
+3|Patrice Evra|DF|France|wiki=Patrice Evra
+4|Phil Jones|DF|England|wiki=Phil Jones (footballer, born 1992)
+5|Rio Ferdinand|DF|England|wiki=Rio Ferdinand
+6|Jonny Evans|DF|Northern Ireland|wiki=Jonny Evans
+7|Michael Owen|FW|England|wiki=Michael Owen
+8|Anderson|MF|Brazil|wiki=Anderson (footballer, born 1988)
+9|Dimitar Berbatov|FW|Bulgaria|wiki=Dimitar Berbatov
+10|Wayne Rooney|FW|England|wiki=Wayne Rooney
+11|Ryan Giggs|MF|Wales|wiki=Ryan Giggs
+12|Chris Smalling|DF|England|wiki=Chris Smalling
+13|Park Ji-sung|MF|South Korea|wiki=Park Ji-sung
+14|Javier Hernández|FW|Mexico|wiki=Javier Hernández
+15|Nemanja Vidić|DF|Serbia|wiki=Nemanja Vidić
+16|Michael Carrick|MF|England|wiki=Michael Carrick
+17|Nani|MF|Portugal|wiki=Nani (footballer)
+18|Ashley Young|MF|England|wiki=Ashley Young
+19|Danny Welbeck|FW|England|wiki=Danny Welbeck
+20|Fábio|DF|Brazil|wiki=Fábio Pereira da Silva
+21|Rafael|DF|Brazil|wiki=Rafael (footballer, born 1990)
+22|Paul Scholes|MF|England|wiki=Paul Scholes
+23|Tom Cleverley|MF|England|wiki=Tom Cleverley
+24|Darren Fletcher|MF|Scotland|wiki=Darren Fletcher
+25|Antonio Valencia|MF|Ecuador|wiki=Antonio Valencia
+26|Gabriel Obertan|MF|France|wiki=Gabriel Obertan
+27|Federico Macheda|FW|Italy|wiki=Federico Macheda
+28|Darron Gibson|MF|Republic of Ireland|wiki=Darron Gibson
+29|Tomasz Kuszczak|GK|Poland|wiki=Tomasz Kuszczak
+30|Ritchie De Laet|DF|Belgium|wiki=Ritchie De Laet
+32|Mame Biram Diouf|FW|Senegal|wiki=Mame Biram Diouf
+33|Bebé|FW|Portugal|wiki=Bebé
+34|Anders Lindegaard|GK|Denmark|wiki=Anders Lindegaard
+35|Reece Brown|DF|England|wiki=Reece Brown (footballer, born 1991)
+36|Marnick Vermijl|DF|Belgium|wiki=Marnick Vermijl
+37|Robbie Brady|MF|Republic of Ireland|wiki=Robbie Brady
+38|Michael Keane|DF|Republic of Ireland|wiki=Michael Keane (footballer, born 1993)
+39|Tom Thorpe|DF|England|wiki=Tom Thorpe
+40|Ben Amos|GK|England|wiki=Ben Amos
+41|Joshua King|FW|Norway|wiki=Joshua King (footballer, born 1992)
+42|Paul Pogba|MF|France|wiki=Paul Pogba
+43|Matty James|MF|England|wiki=Matty James
+44|Sean McGinty|DF|Republic of Ireland|wiki=Sean McGinty
+45|Davide Petrucci|MF|Italy|wiki=Davide Petrucci
+46|Ryan Tunnicliffe|MF|England|wiki=Ryan Tunnicliffe
+47|Oliver Norwood|MF|Northern Ireland|wiki=Oliver Norwood
+48|Will Keane|FW|England|wiki=Will Keane
+49|Ravel Morrison|MF|England|wiki=Ravel Morrison
+50|Sam Johnstone|GK|England|wiki=Sam Johnstone
+51|Zeki Fryers|DF|England|wiki=Zeki Fryers
+52|Larnell Cole|MF|England|wiki=Larnell Cole
+53|Jesse Lingard|MF|England|wiki=Jesse Lingard

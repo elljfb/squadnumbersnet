@@ -1,0 +1,179 @@
+{
+  "season": "2003-04",
+  "competition": "premier-league",
+  "team": "fulham",
+  "source": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Fulham_F.C._season",
+  "verified": false,
+  "captain": "ztn75a",
+  "entries": [
+    {
+      "number": 1,
+      "player": "kchmw6",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "849wfx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "53vnjg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "sg5h7z",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "s832t9",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "7dhwjv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "eakwhw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "2xndfw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qfmvzm",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "9admwy",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "kmc4x2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ztn75a",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "hvbpmb",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "cbck8a",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jk7874",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "32rbwn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "5aahxv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "cmn52p",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ghrh35",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "m52jem",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3hrfe9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "rx7vnq",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "eymhej",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "v32bft",
+      "status": "squad",
+      "otherClub": "Celtic"
+    },
+    {
+      "number": 27,
+      "player": "c55tc2",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "q2exgn",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "n9cggd",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "jwvk23",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "xz8k8h",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "swfs3x",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "fsxce5",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "hhvmwn",
+      "status": "left",
+      "otherClub": "Peterborough United"
+    },
+    {
+      "number": null,
+      "player": "8m2x7n",
+      "status": "left",
+      "otherClub": "Birmingham City",
+      "otherTeam": "birmingham-city"
+    }
+  ]
+}

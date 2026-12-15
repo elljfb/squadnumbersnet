@@ -1,0 +1,162 @@
+{
+  "season": "2012-13",
+  "competition": "la-liga",
+  "team": "deportivo-a-coruna",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Deportivo_de_La_Coru%C3%B1a_season",
+  "verified": false,
+  "captain": "hd229t",
+  "entries": [
+    {
+      "number": 1,
+      "player": "j4c2nh",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hd229t",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "9ryxnn",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 4,
+      "player": "vkxy9f",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4rczr8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "se8sf6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "aefdy2",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 9,
+      "player": "t89s57",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 10,
+      "player": "j5hkym",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "hht2bh",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ttgcjb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "mbv23s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "884xyz",
+      "status": "squad",
+      "otherClub": "Hércules",
+      "otherTeam": "hercules"
+    },
+    {
+      "number": 15,
+      "player": "avhky5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "s9t4eb",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "h7em6p",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tvfgz6",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 19,
+      "player": "h4cygq",
+      "status": "squad",
+      "otherClub": "Atlético"
+    },
+    {
+      "number": 20,
+      "player": "339vem",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2ptsmv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "38qwz7",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 23,
+      "player": "2bfz5y",
+      "status": "squad",
+      "otherClub": "Videoton"
+    },
+    {
+      "number": 24,
+      "player": "3rw8gv",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "vdsfpa",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": null,
+      "player": "xh75hf",
+      "status": "loaned-out",
+      "otherClub": "Hapoel Tel Aviv"
+    },
+    {
+      "number": null,
+      "player": "m4v6bw",
+      "status": "loaned-out",
+      "otherClub": "Córdoba",
+      "otherTeam": "cordoba"
+    },
+    {
+      "number": null,
+      "player": "na3yad",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    }
+  ]
+}

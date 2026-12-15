@@ -1,0 +1,216 @@
+{
+  "season": "2020-21",
+  "competition": "bundesliga",
+  "team": "mainz",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_1._FSV_Mainz_05_season",
+  "verified": false,
+  "captain": "qxfvpn",
+  "entries": [
+    {
+      "number": 3,
+      "player": "87agme",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kg2ze2",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "vxkkz8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "qxfvpn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "2nr64y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "mcwew3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rbjsav",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "madhxb",
+      "status": "squad",
+      "otherClub": "Cardiff City",
+      "otherTeam": "cardiff-city"
+    },
+    {
+      "number": 11,
+      "player": "8zt5ky",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "kzagjp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "w8nqat",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "664nv4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mw9dff",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "g2abwb",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "keec35",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6kav72",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "927kxg",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "e35y3r",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "sknda3",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "5b2q9t",
+      "status": "squad",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 23,
+      "player": "54n48j",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "vweemg",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wkf9ec",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "cr9qw8",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "nfwxf7",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "s55tfd",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "x9jcaz",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "52ra5x",
+      "status": "squad",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 33,
+      "player": "xwx4f2",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "zs37zm",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "k7wq4e",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "28hc8z",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "sqq239",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "xsc7tv",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "ph3x9v",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "dkyfvw",
+      "status": "loaned-out",
+      "otherClub": "SV Wehen Wiesbaden"
+    },
+    {
+      "number": null,
+      "player": "6sh32d",
+      "status": "loaned-out",
+      "otherClub": "SC Freiburg",
+      "otherTeam": "freiburg"
+    },
+    {
+      "number": null,
+      "player": "h3kcyv",
+      "status": "loaned-out",
+      "otherClub": "Dynamo Dresden"
+    },
+    {
+      "number": null,
+      "player": "f5rnw7",
+      "status": "loaned-out",
+      "otherClub": "Stade Brestois 29"
+    }
+  ]
+}

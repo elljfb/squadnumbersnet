@@ -1,0 +1,200 @@
+{
+  "season": "2007-08",
+  "competition": "premier-league",
+  "team": "west-ham-united",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_West_Ham_United_F.C._season",
+  "verified": false,
+  "captain": "kjn4qj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "wh9f72",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kjn4qj",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "mwwsfd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "r94adp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mb7fgm",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "aaxkev",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jee62w",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "rp2z4x",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "nrzt5a",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "km66vq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7bvhkj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3b53t6",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ejyfq5",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "rv5qgq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mxs8rx",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "3n7pax",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6qne7t",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bnckm7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "r9hx3j",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "4j34bg",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "29jaxy",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nfkj9y",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "z9ba3q",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "fm2dpm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "kcgm9z",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "xfqy4z",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "98pevj",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "r3ydez",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "t6ky97",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "wmcpeh",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "hvbpmb",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "zn2xvc",
+      "status": "squad",
+      "otherClub": "Wigan Athletic",
+      "otherTeam": "wigan-athletic"
+    },
+    {
+      "number": 39,
+      "player": "2gf832",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "pdm6z7",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "fnxxzm",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ktnp83",
+      "status": "left",
+      "otherClub": "Rangers"
+    },
+    {
+      "number": 31,
+      "player": "e48rg9",
+      "status": "left",
+      "otherClub": "Queens Park Rangers",
+      "otherTeam": "queens-park-rangers"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Edwin van der Sar|GK|Netherlands|wiki=Edwin van der Sar
+2|Gary Neville|DF|England|wiki=Gary Neville
+3|Patrice Evra|DF|France|wiki=Patrice Evra
+4|Gabriel Heinze|DF|Argentina|wiki=Gabriel Heinze
+5|Rio Ferdinand|DF|England|wiki=Rio Ferdinand
+6|Wes Brown|DF|England|wiki=Wes Brown
+7|Cristiano Ronaldo|MF|Portugal|wiki=Cristiano Ronaldo
+8|Wayne Rooney|FW|England|wiki=Wayne Rooney
+9|Louis Saha|FW|France|wiki=Louis Saha
+11|Ryan Giggs|MF|Wales|wiki=Ryan Giggs
+13|Park Ji-sung|MF|South Korea|wiki=Park Ji-sung
+14|Alan Smith|FW|England|wiki=Alan Smith (footballer, born 1980)
+15|Nemanja Vidić|DF|Serbia|wiki=Nemanja Vidić
+16|Michael Carrick|MF|England|wiki=Michael Carrick
+17|Henrik Larsson|FW|Sweden|wiki=Henrik Larsson
+18|Paul Scholes|MF|England|wiki=Paul Scholes
+20|Ole Gunnar Solskjær|FW|Norway|wiki=Ole Gunnar Solskjær
+21|Dong Fangzhuo|FW|China|wiki=Dong Fangzhuo
+22|John O'Shea|DF|Republic of Ireland|wiki=John O'Shea
+23|Kieran Richardson|MF|England|wiki=Kieran Richardson
+24|Darren Fletcher|MF|Scotland|wiki=Darren Fletcher
+25|David Jones|MF|England|wiki=David Jones (footballer, born 1984)
+27|Mikaël Silvestre|DF|France|wiki=Mikaël Silvestre
+29|Tomasz Kuszczak|GK|Poland|wiki=Tomasz Kuszczak
+33|Chris Eagles|MF|England|wiki=Chris Eagles
+34|Ryan Shawcross|DF|Wales|wiki=Ryan Shawcross
+35|Kieran Lee|DF|England|wiki=Kieran Lee
+36|David Gray|DF|Scotland|wiki=David Gray (footballer, born 1988)
+41|Phil Marsh|FW|England|wiki=Phil Marsh
+42|Michael Barnes|MF|England|wiki=Michael Barnes (footballer)
+49|Ritchie Jones|MF|England|wiki=Ritchie Jones

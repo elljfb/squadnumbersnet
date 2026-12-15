@@ -1,0 +1,58 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Aston_Villa_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Emiliano Martínez|GK|Argentina|wiki=Emiliano Martínez
+2|Matty Cash|DF|Poland|wiki=Matty Cash
+3|Diego Carlos|DF|Brazil|wiki=Diego Carlos (footballer, born 1993)
+4|Ezri Konsa|DF|England|wiki=Ezri Konsa
+5|Tyrone Mings|DF|England|wiki=Tyrone Mings
+6|Douglas Luiz|MF|Brazil|wiki=Douglas Luiz
+7|John McGinn|MF|Scotland|wiki=John McGinn
+8|Youri Tielemans|MF|Belgium|wiki=Youri Tielemans
+10|Emiliano Buendía|MF|Argentina|wiki=Emiliano Buendía
+11|Ollie Watkins|FW|England|wiki=Ollie Watkins
+12|Lucas Digne|DF|France|wiki=Lucas Digne
+14|Pau Torres|DF|Spain|wiki=Pau Torres
+15|Àlex Moreno|DF|Spain|wiki=Àlex Moreno
+16|Calum Chambers|DF|England|wiki=Calum Chambers
+17|Clément Lenglet|DF|France|wiki=Clément Lenglet
+18|Joe Gauci|GK|Australia|wiki=Joe Gauci
+19|Moussa Diaby|FW|France|wiki=Moussa Diaby
+20|Morgan Sanson|MF|France|wiki=Morgan Sanson
+22|Nicolò Zaniolo|MF|Italy|wiki=Nicolò Zaniolo
+23|Philippe Coutinho|FW|Brazil|wiki=Philippe Coutinho
+24|Jhon Durán|FW|Colombia|wiki=Jhon Durán
+25|Robin Olsen|GK|Sweden|wiki=Robin Olsen
+27|Morgan Rogers|FW|England|wiki=Morgan Rogers
+29|Kaine Kesler-Hayden|DF|England|wiki=Kaine Kesler-Hayden
+30|Kortney Hause|DF|England|wiki=Kortney Hause
+31|Leon Bailey|FW|Jamaica|wiki=Leon Bailey
+32|Leander Dendoncker|MF|Belgium|wiki=Leander Dendoncker
+35|Louie Barry|FW|England|wiki=Louie Barry
+38|Viljami Sinisalo|GK|Finland|wiki=Viljami Sinisalo
+41|Jacob Ramsey|MF|England|wiki=Jacob Ramsey
+42|Filip Marschall|GK|England|wiki=Filip Marschall
+44|Boubacar Kamara|MF|France|wiki=Boubacar Kamara
+45|Ben Chrisene|DF|England|wiki=Ben Chrisene
+46|Rico Richards|MF|England|wiki=Rico Richards
+47|Tim Iroegbunam|MF|England|wiki=Tim Iroegbunam
+48|Oliwier Zych|GK|Poland|wiki=Oliwier Zych
+50|Sil Swinkels|DF|Netherlands|wiki=Sil Swinkels
+51|Edward Rowe|MF|England|wiki=Edward Rowe (footballer)
+52|Lamare Bogarde|MF|Netherlands|wiki=Lamare Bogarde
+55|Lander Emery|GK|Spain
+56|Sebastian Revan|DF|England|wiki=Sebastian Revan
+57|Ajani Burchall|FW|Bermuda|wiki=Ajani Burchall
+58|Tommi O'Reilly|MF|England|wiki=Tommi O'Reilly
+59|Josh Feeney|DF|England|wiki=Josh Feeney
+62|Chisom Afoka|FW|England|wiki=Chisom Afoka
+63|Kerr Smith|DF|Scotland|wiki=Kerr Smith (footballer)
+64|James Wright|GK|England|wiki=James Wright (footballer)
+65|Rory Wilson|FW|Scotland|wiki=Rory Wilson
+69|Finley Munroe|DF|England|wiki=Finley Munroe
+71|Omari Kellyman|FW|England|wiki=Omari Kellyman
+72|Kadan Young|FW|England|wiki=Kadan Young
+78|Sam Proctor|GK|England
+-|Kosta Nedeljković|DF|Serbia|wiki=Kosta Nedeljković
+-|Lino Sousa|DF|England|wiki=Lino Sousa

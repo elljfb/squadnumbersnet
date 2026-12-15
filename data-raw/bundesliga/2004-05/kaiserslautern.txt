@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_1._FC_Kaiserslautern_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Tim Wiese|GK|Germany|wiki=Tim Wiese
+2|Nzelo Hervé Lembi|DF|DR Congo|wiki=Nzelo Hervé Lembi
+3|Bill Tchato|DF|Cameroon|wiki=Bill Tchato
+4|Timo Wenzel|DF|Germany|wiki=Timo Wenzel
+5|Ingo Hertzsch|DF|Germany|wiki=Ingo Hertzsch
+6|Christian Nerlinger|MF|Germany|wiki=Christian Nerlinger
+7|Hany Ramzy|DF|Egypt|wiki=Hany Ramzy
+9|Carsten Jancker|FW|Germany|wiki=Carsten Jancker
+10|Ferydoon Zandi|MF|Iran|wiki=Ferydoon Zandi
+11|Ioannis Amanatidis|FW|Greece|wiki=Ioannis Amanatidis
+13|Ciriaco Sforza|MF|Switzerland|wiki=Ciriaco Sforza
+14|Mihael Mikić|MF|Croatia|wiki=Mihael Mikić
+15|Jürgen Macho|GK|Austria|wiki=Jürgen Macho
+16|Stefan Blank|DF|Germany|wiki=Stefan Blank
+17|Jochen Seitz|MF|Germany|wiki=Jochen Seitz
+18|Jürgen Gjasula|MF|Albania|wiki=Jürgen Gjasula
+19|Halil Altıntop|MF|Turkey|wiki=Halil Altıntop
+20|Marco Engelhardt|MF|Germany|wiki=Marco Engelhardt
+21|Thomas Ernst|GK|Germany|wiki=Thomas Ernst
+23|Thomas Riedl|MF|Germany|wiki=Thomas Riedl
+24|Mika Nurmela|MF|Finland|wiki=Mika Nurmela
+25|Michael Lehmann|MF|Germany|wiki=Michael Lehmann (footballer)
+27|Florian Fromlowitz|GK|Germany|wiki=Florian Fromlowitz
+30|Kamil Kosowski|MF|Poland|wiki=Kamil Kosowski|club=Wisła Kraków
+32|Lucien Mettomo|DF|Cameroon|wiki=Lucien Mettomo
+33|Patrick Wittich|MF|Germany|wiki=Patrick Wittich
+34|Matthias Henn|DF|Germany|wiki=Matthias Henn
+35|Daniel Damm|MF|Germany|wiki=Daniel Damm
+[left]
+8|Dimitrios Grammozis|MF|Greece|wiki=Dimitrios Grammozis
+22|Christian Timm|FW|Germany|wiki=Christian Timm|club=Greuther Fürth
+28|Stefan Malz|MF|Germany|wiki=Stefan Malz|club=Arminia Ludwigshafen
+29|Selim Teber|MF|Germany|wiki=Selim Teber
+37|Thomas Drescher|DF|Germany|wiki=Thomas Drescher|club=Wacker Burghausen
+-|Torsten Reuter|MF|Germany|wiki=Torsten Reuter|club=1. FC Saarbrücken

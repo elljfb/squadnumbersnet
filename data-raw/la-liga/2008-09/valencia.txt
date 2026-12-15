@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Valencia_CF_season
+# verified: false
+# captain: Carlos Marchena
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|César Sánchez|GK|Spain|wiki=César Sánchez
+2|Curro Torres|DF|Spain|wiki=Curro Torres
+3|Hedwiges Maduro|MF|Netherlands|wiki=Hedwiges Maduro
+4|Raúl Albiol|DF|Spain|wiki=Raúl Albiol
+5|Carlos Marchena|DF|Spain|wiki=Carlos Marchena
+6|David Albelda|MF|Spain|wiki=David Albelda
+7|David Villa|FW|Spain|wiki=David Villa
+8|Rubén Baraja|MF|Spain|wiki=Rubén Baraja
+9|Fernando Morientes|FW|Spain|wiki=Fernando Morientes
+10|Miguel Ángel Angulo|FW|Spain|wiki=Miguel Ángel Angulo
+11|Asier del Horno|DF|Spain|wiki=Asier del Horno
+12|Nikola Žigić|FW|Serbia|wiki=Nikola Žigić
+13|Renan Brito|GK|Brazil|wiki=Renan Brito Soares
+14|Vicente|MF|Spain|wiki=Vicente Rodríguez
+15|Carleto|DF|Brazil|wiki=Thiago Carleto
+15|Iván Helguera|DF|Spain|wiki=Iván Helguera
+16|Juan Mata|FW|Spain|wiki=Juan Mata
+17|Joaquín|MF|Spain|wiki=Joaquín (footballer, born 1981)
+18|Manuel Fernandes|MF|Portugal|wiki=Manuel Fernandes (footballer, born 1986)
+19|Pablo Hernández|MF|Spain|wiki=Pablo Hernández (footballer, born 1985)
+20|Alexis|DF|Spain|wiki=Alexis (footballer, born 1985)
+21|David Silva|MF|Spain|wiki=David Silva
+22|Edu|MF|Brazil|wiki=Edu (footballer, born 1978)
+23|Miguel|DF|Portugal|wiki=Miguel Monteiro
+24|Emiliano Moretti|DF|Italy|wiki=Emiliano Moretti
+25|Hugo Viana|MF|Portugal|wiki=Hugo Viana
+26|David Lombán|DF|Spain|wiki=David Lombán
+27|Carles Martínez|MF|Spain|wiki=Carles Martínez
+28|Daniel Olcina|FW|Spain|wiki=Daniel Olcina
+29|Arturo|DF|Spain|wiki=Arturo Navarro García
+30|Míchel|FW|Spain|wiki=Miguel Ángel Herrero
+30|Míchel|FW|Spain|wiki=Miguel Alfonso Herrero
+31|Ximo Navarro|MF|Spain|wiki=Ximo Navarro
+32|Tímor|MF|Spain|wiki=David Tímor Copoví
+33|Vicente Guaita|GK|Spain|wiki=Vicente Guaita
+34|Sergio Garabato|GK|Spain|wiki=Sergio Garabato
+35|Salva|GK|Spain|wiki=Salvador De la Cruz
+36|Jaume Costa|DF|Spain|wiki=Jaume Costa
+37|B team|DF|Spain|wiki=Valencia CF Mestalla
+39|Morgado|FW|Spain|wiki=Pablo Morgado Blanco
+40|Ximo|MF|Spain|wiki=Ximo Forner

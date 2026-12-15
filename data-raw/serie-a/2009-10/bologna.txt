@@ -1,0 +1,42 @@
+# source: https://it.wikipedia.org/wiki/Bologna_Football_Club_1909_2009-2010
+# verified: false
+# captain: Marco Di Vaio
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Emiliano Viviano|GK|Italy|wiki=Emiliano Viviano
+3|Rafael Santos|DF|Brazil|wiki=Rafael Santos (footballer, born 1984)
+4|Stephen Appiah|MF|Ghana|wiki=Stephen Appiah
+5|Massimo Mutarelli|MF|Italy|wiki=Massimo Mutarelli
+6|Miguel Britos|DF|Uruguay|wiki=Miguel Britos
+7|Andrea Pisanu|MF|Italy|wiki=Andrea Pisanu
+8|Nicola Mingazzini|MF|Italy|wiki=Nicola Mingazzini
+9|Marco Di Vaio|FW|Italy|wiki=Marco Di Vaio
+11|Davide Succi|FW|Italy|wiki=Davide Succi
+13|Daniele Portanova|DF|Italy|wiki=Daniele Portanova
+14|Roberto Guana|MF|Italy|wiki=Roberto Guana
+15|Roberto Colombo|GK|Italy|wiki=Roberto Colombo (footballer)
+18|Vaggelīs Moras|DF|Greece|wiki=Vangelis Moras
+20|Henry Giménez|FW|Uruguay|wiki=Henry Giménez
+21|Cristian Zenoni|DF|Italy|wiki=Cristian Zenoni
+23|Salvatore Lanna|DF|Italy|wiki=Salvatore Lanna
+24|Antonio Buscè|MF|Italy|wiki=Antonio Buscè
+25|Marcelo Zalayeta|FW|Uruguay|wiki=Marcelo Zalayeta
+26|Gaby Mudingayi|MF|Belgium|wiki=Gaby Mudingayi
+28|Filippo Spitoni|GK|Italy
+30|Francesco Modesto|MF|Italy|wiki=Francesco Modesto
+32|Federico Casarini|MF|Italy|wiki=Federico Casarini
+33|Giacomo Venturi|GK|Italy
+41|Massimo Marazzina|FW|Italy|wiki=Massimo Marazzina
+50|Alessandro Bassoli|DF|Italy|wiki=Alessandro Bassoli
+74|Luigi Lavecchia|MF|Italy|wiki=Luigi Lavecchia
+84|Andrea Raggi|DF|Italy|wiki=Andrea Raggi
+85|Adaílton|FW|Brazil|wiki=Adaílton (footballer, born 1977)
+89|Savio Nsereko|MF|Germany|wiki=Savio Nsereko
+[left]
+7|Francesco Valiani|MF|Italy|wiki=Francesco Valiani
+10|Davide Bombardini|MF|Italy|wiki=Davide Bombardini
+11|Luca Vigiani|MF|Italy|wiki=Luca Vigiani
+19|Giacomo Tedesco|MF|Italy|wiki=Giacomo Tedesco
+22|Daniel Osvaldo|FW|Italy|wiki=Dani Osvaldo
+90|Riccardo Pasi|MF|Italy

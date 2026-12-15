@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Arsenal_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Wojciech Szczęsny|GK|Unknown|wiki=Wojciech Szczęsny
+2|Mathieu Debuchy|DF|Unknown|wiki=Mathieu Debuchy
+3|Kieran Gibbs|DF|Unknown|wiki=Kieran Gibbs
+4|Per Mertesacker|DF|Unknown|wiki=Per Mertesacker
+5|Gabriel Paulista|DF|Unknown|wiki=Gabriel Paulista
+6|Laurent Koscielny|DF|Unknown|wiki=Laurent Koscielny
+7|Tomáš Rosický|MF|Unknown|wiki=Tomáš Rosický
+8|Mikel Arteta|MF|Unknown|wiki=Mikel Arteta
+9|Lukas Podolski †|FW|Unknown
+10|Jack Wilshere|MF|Unknown|wiki=Jack Wilshere
+11|Mesut Özil|MF|Unknown|wiki=Mesut Özil
+12|Olivier Giroud|FW|Unknown|wiki=Olivier Giroud
+13|David Ospina|GK|Unknown|wiki=David Ospina
+14|Theo Walcott|FW|Unknown|wiki=Theo Walcott
+15|Alex Oxlade-Chamberlain|MF|Unknown|wiki=Alex Oxlade-Chamberlain
+16|Aaron Ramsey|MF|Unknown|wiki=Aaron Ramsey
+17|Alexis Sánchez|FW|Unknown|wiki=Alexis Sánchez
+18|Nacho Monreal|DF|Unknown|wiki=Nacho Monreal
+19|Santi Cazorla|MF|Unknown|wiki=Santi Cazorla
+20|Mathieu Flamini|MF|Unknown|wiki=Mathieu Flamini
+21|Calum Chambers|DF|Unknown|wiki=Calum Chambers
+22|Yaya Sanogo †|FW|Unknown
+23|Danny Welbeck|FW|Unknown|wiki=Danny Welbeck
+24|Abou Diaby|MF|Unknown|wiki=Abou Diaby
+26|Emiliano Martínez †|GK|Unknown
+28|Joel Campbell †|FW|Unknown
+34|Francis Coquelin †|MF|Unknown
+35|Gedion Zelalem|MF|Unknown|wiki=Gedion Zelalem
+38|Chuba Akpom †|FW|Unknown
+39|Héctor Bellerín|DF|Unknown|wiki=Héctor Bellerín
+42|Isaac Hayden|DF|Unknown|wiki=Isaac Hayden
+70|Ainsley Maitland-Niles|MF|Unknown|wiki=Ainsley Maitland-Niles
+73|Stefan O'Connor|DF|Unknown|wiki=Stefan O'Connor

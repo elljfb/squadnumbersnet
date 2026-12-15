@@ -1,0 +1,189 @@
+{
+  "season": "2025-26",
+  "competition": "bundesliga",
+  "team": "borussia-dortmund",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season",
+  "verified": false,
+  "captain": "bsv5pg",
+  "entries": [
+    {
+      "number": 1,
+      "player": "z7pra9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "fgay73",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hr9zs5",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "nkd53z",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ed7gsg",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "8ryqe6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jtxqrc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "h3fcdp",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "w6b5ft",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "bsv5pg",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2kwd5s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "c6ddz8",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "w7daej",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "c9ynjr",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "tqpws9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "tdfv43",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "bm7tr9",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4wyejt",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "va7584",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "t4demh",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "9an725",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "jhc7k7",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "rbfyea",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "heqy3m",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "ycgyea",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "wjxmr8",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "3yhcph",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "p8zca5",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "mpd2rg",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "8cyncy",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "r4mp37",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "g23akc",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "2etkqx",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "7jpwbx",
+      "status": "loaned-out",
+      "otherClub": "VfL Bochum",
+      "otherTeam": "bochum"
+    },
+    {
+      "number": null,
+      "player": "s3cfp4",
+      "status": "loaned-out",
+      "otherClub": "1. FC Heidenheim",
+      "otherTeam": "heidenheim"
+    }
+  ]
+}

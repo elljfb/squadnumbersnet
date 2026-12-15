@@ -1,0 +1,52 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Perugia_2001-2002
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Michele Tardioli|GK|Italy|wiki=Michele Tardioli
+2|Zé Maria|DF|Brazil|wiki=Zé Maria (footballer, born 1973)
+3|Mauro Milanese|DF|Italy|wiki=Mauro Milanese
+4|Giovanni Tedesco|MF|Italy|wiki=Giovanni Tedesco
+6|Sean Sogliano|DF|Italy|wiki=Sean Sogliano
+8|Manuele Blasi|MF|Italy|wiki=Manuele Blasi
+9|Fabio Bazzani|FW|Italy|wiki=Fabio Bazzani
+10|Ahn Jung-hwan|FW|South Korea|wiki=Ahn Jung-hwan
+11|Fabio Grosso|DF|Italy|wiki=Fabio Grosso
+12|Nicolás Cinalli|GK|Argentina
+14|Hilário|DF|Portugal|wiki=Hilário Leal
+15|Zīsīs Vryzas|FW|Greece|wiki=Zisis Vryzas
+16|Salvatore Monaco|DF|Italy
+17|Davide Baiocco|MF|Italy|wiki=Davide Baiocco
+18|Ali Samereh|FW|Iran|wiki=Ali Samereh
+19|Massimiliano Fusani|MF|Italy|wiki=Massimiliano Fusani
+20|Andrea Soncin|FW|Italy|wiki=Andrea Soncin
+21|Daniele Cacciaglia|MF|Italy
+22|Marco Di Loreto|DF|Italy|wiki=Marco Di Loreto
+24|Rahman Rezaei|DF|Iran|wiki=Rahman Rezaei
+25|José da Silva Meira Samuel|DF|Brazil
+26|Fabián O'Neill|MF|Uruguay|wiki=Fabián O'Neill
+27|Donovan Maury|DF|Belgium
+28|Claudio Paris|MF|Argentina|wiki=Claudio Paris
+29|Emanuele Berrettoni|FW|Italy|wiki=Emanuele Berrettoni
+30|Christian Obodo|MF|Nigeria|wiki=Christian Obodo
+31|Traïanos Dellas|DF|Greece|wiki=Traianos Dellas
+32|Óscar Córdoba|GK|Colombia|wiki=Óscar Córdoba
+35|Andrea Mazzantini|GK|Italy|wiki=Andrea Mazzantini
+44|Fabio Gatti|MF|Italy|wiki=Fabio Gatti
+-|Alessio Tombesi|DF|Italy
+-|Daniele Daino|DF|Italy|wiki=Daniele Daino
+-|Denis André Dasoul|MF|Belgium|wiki=Denis Dasoul
+-|Emiliano Testini|MF|Italy|wiki=Emiliano Testini
+-|Fabian Michel Jacquemin|MF|Belgium
+-|Giovanni Proietti|GK|Italy
+-|Juan Turchi|FW|Argentina
+-|Lorenzo Cerbella|FW|Italy
+-|Paolo Sciubba|FW|Italy
+-|Raphael Galeri|FW|Belgium
+[left]
+5|Nicolás Córdova|MF|Chile|wiki=Nicolás Córdova
+7|Silvio Reinaldo Spann|FW|Trinidad and Tobago|wiki=Silvio Spann
+13|Zlatan Muslimović|FW|Bosnia and Herzegovina|wiki=Zlatan Muslimović
+20|Fabio Liverani|MF|Italy|wiki=Fabio Liverani
+29|Cristian Bucchi|FW|Italy|wiki=Cristian Bucchi
+-|Dīmītrīs Nalitzīs|FW|Greece|wiki=Dimitris Nalitzis

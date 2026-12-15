@@ -1,0 +1,169 @@
+{
+  "season": "2015-16",
+  "competition": "la-liga",
+  "team": "real-sociedad",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Real_Sociedad_season",
+  "verified": false,
+  "captain": "pn2ja7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r9ms5a",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hw3qvt",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wm52xc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "bzm68x",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "5jvd38",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "cxjgfg",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ychr9s",
+      "status": "squad",
+      "otherClub": "Galatasaray"
+    },
+    {
+      "number": 8,
+      "player": "wj8b2n",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "cqvsnq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "pn2ja7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "aysz75",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ex7bgh",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "cm7pvc",
+      "status": "squad",
+      "otherClub": "Granada",
+      "otherTeam": "granada"
+    },
+    {
+      "number": 14,
+      "player": "watn33",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4eh92e",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "a6keeg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "j626ec",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dpmztw",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "jn6yd8",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "2eed5c",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "v3nsrs",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7tfs6z",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qtf7fa",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 24,
+      "player": "pdf8hq",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "5986yq",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "zk2c5h",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "qjd8w7",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "35n2x7",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "hmn65q",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "3wggw3",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "atqpx3",
+      "status": "squad"
+    }
+  ]
+}

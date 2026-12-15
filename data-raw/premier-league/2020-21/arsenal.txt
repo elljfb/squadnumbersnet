@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Arsenal_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Bernd Leno|GK|Germany|wiki=Bernd Leno
+2|Héctor Bellerín|DF|Spain|wiki=Héctor Bellerín
+3|Kieran Tierney|DF|Scotland|wiki=Kieran Tierney
+4|William Saliba|DF|France|wiki=William Saliba
+6|Gabriel|DF|Brazil|wiki=Gabriel Magalhães
+7|Bukayo Saka|FW|England|wiki=Bukayo Saka
+8|Dani Ceballos|MF|Spain|wiki=Dani Ceballos
+9|Alexandre Lacazette|FW|France|wiki=Alexandre Lacazette
+11|Lucas Torreira|MF|Uruguay|wiki=Lucas Torreira
+11|Martin Ødegaard|MF|Norway|wiki=Martin Ødegaard
+12|Willian|FW|Brazil|wiki=Willian (footballer, born 1988)
+13|Rúnar Alex Rúnarsson|GK|Iceland|wiki=Rúnar Alex Rúnarsson
+14|Pierre-Emerick Aubameyang|FW|Gabon|wiki=Pierre-Emerick Aubameyang
+15|Ainsley Maitland-Niles|DF|England|wiki=Ainsley Maitland-Niles
+16|Rob Holding|DF|England|wiki=Rob Holding
+17|Cédric Soares|DF|Portugal|wiki=Cédric Soares
+18|Thomas Partey|MF|Ghana|wiki=Thomas Partey
+19|Nicolas Pépé|FW|Ivory Coast|wiki=Nicolas Pépé
+21|Calum Chambers|DF|England|wiki=Calum Chambers
+22|Pablo Marí|DF|Spain|wiki=Pablo Marí
+23|David Luiz|DF|Brazil|wiki=David Luiz
+24|Reiss Nelson|FW|England|wiki=Reiss Nelson
+25|Mohamed Elneny|MF|Egypt|wiki=Mohamed Elneny
+27|Konstantinos Mavropanos|DF|Greece|wiki=Konstantinos Mavropanos
+28|Joe Willock|MF|England|wiki=Joe Willock
+29|Matteo Guendouzi|MF|France|wiki=Matteo Guendouzi
+30|Eddie Nketiah|FW|England|wiki=Eddie Nketiah
+31|Sead Kolašinac|DF|Bosnia and Herzegovina|wiki=Sead Kolašinac
+32|Emile Smith Rowe|MF|England|wiki=Emile Smith Rowe
+33|Mathew Ryan|GK|Australia|wiki=Mathew Ryan
+34|Granit Xhaka|MF|Switzerland|wiki=Granit Xhaka
+35|Gabriel Martinelli|FW|Brazil|wiki=Gabriel Martinelli

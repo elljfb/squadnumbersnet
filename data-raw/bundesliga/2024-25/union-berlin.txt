@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/1._Fu%C3%9Fballclub_Union_Berlin_2024-2025
+# verified: false
+# captain: Christopher Trimmel
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Frederik Rønnow|GK|Denmark|wiki=Frederik Rønnow
+2|Kevin Vogt|DF|Germany|wiki=Kevin Vogt
+4|Diogo Leite|DF|Portugal|wiki=Diogo Leite (footballer, born 1999)
+5|Danilho Doekhi|DF|Netherlands|wiki=Danilho Doekhi
+8|Rani Khedira|MF|Germany|wiki=Rani Khedira
+9|Ivan Prtajin|FW|Croatia|wiki=Ivan Prtajin
+10|Kevin Volland|FW|Germany|wiki=Kevin Volland
+11|Jeong Woo-yeong|FW|South Korea|wiki=Jeong Woo-yeong
+13|András Schäfer|MF|Hungary|wiki=András Schäfer
+14|Leopold Querfeld|DF|Austria|wiki=Leopold Querfeld
+15|Tom Rothe|DF|Germany|wiki=Tom Rothe
+16|Benedict Hollerbach|FW|Germany|wiki=Benedict Hollerbach
+18|Josip Juranović|DF|Croatia|wiki=Josip Juranović
+19|Janik Haberer|MF|Germany|wiki=Janik Haberer
+20|László Bénes|MF|Slovakia|wiki=László Bénes
+21|Tim Skarke|FW|Germany|wiki=Tim Skarke
+23|Andrej Ilić|FW|Serbia|wiki=Andrej Ilić
+24|Robert Skov|MF|Denmark|wiki=Robert Skov
+25|Carl Klaus|GK|Germany
+26|Jérôme Roussillon|MF|France|wiki=Jérôme Roussillon
+27|Marin Ljubičić|FW|Croatia|wiki=Marin Ljubičić (footballer, born 2002)
+28|Christopher Trimmel|FW|Austria|wiki=Christopher Trimmel
+29|Lucas Tousart|MF|France|wiki=Lucas Tousart
+36|Aljoscha Kemlein|MF|Germany
+37|Alexander Schwolow|GK|Germany|wiki=Alexander Schwolow
+39|Yannic Stein|GK|Germany
+41|Oluwaseun Ogbemudia|DF|Germany
+45|David Preu|FW|Germany|wiki=David Preu
+[left]
+3|Paul Jaeckel|DF|Germany|wiki=Paul Jaeckel
+6|Robin Gosens|MF|Germany|wiki=Robin Gosens
+7|Yorbe Vertessen|FW|Belgium|wiki=Yorbe Vertessen
+17|Jordan Siebatcheu|FW|United States|wiki=Jordan Pefok

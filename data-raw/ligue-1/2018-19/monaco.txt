@@ -1,0 +1,68 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_AS_Monaco_FC_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Danijel Subašić|GK|Croatia|wiki=Danijel Subašić
+2|Fodé Ballo-Touré|DF|France|wiki=Fodé Ballo-Touré
+3|Antonio Barreca|DF|Italy|wiki=Antonio Barreca
+4|Jean-Eudes Aholou|MF|Ivory Coast|wiki=Jean-Eudes Aholou
+5|Jemerson|DF|Brazil|wiki=Jemerson
+6|Kévin N'Doram|MF|France|wiki=Kévin N'Doram
+7|Rony Lopes|MF|Portugal|wiki=Rony Lopes
+8|Youri Tielemans|MF|Belgium|wiki=Youri Tielemans
+9|Radamel Falcao|FW|Colombia|wiki=Radamel Falcao
+10|Stevan Jovetić|FW|Montenegro|wiki=Stevan Jovetić
+11|Adama Traoré|MF|Mali|wiki=Adama Traoré (footballer, born 28 June 1995)
+11|Carlos Vinícius|FW|Brazil|wiki=Carlos Vinícius
+12|William Vainqueur|MF|France|wiki=William Vainqueur
+13|Willem Geubbels|FW|France|wiki=Willem Geubbels
+14|Georges-Kévin Nkoudou|FW|France|wiki=Georges-Kévin Nkoudou
+14|Keita Baldé|FW|Senegal|wiki=Keita Baldé
+15|Adrien Silva|MF|Portugal|wiki=Adrien Silva
+15|Youssef Aït Bennasser|MF|Morocco|wiki=Youssef Aït Bennasser
+16|Diego Benaglio|GK|Switzerland|wiki=Diego Benaglio
+17|Aleksandr Golovin|MF|Russia|wiki=Aleksandr Golovin (footballer)
+18|Ronaël Pierre-Gabriel|DF|France|wiki=Ronaël Pierre-Gabriel
+19|Djibril Sidibé|DF|France|wiki=Djibril Sidibé (footballer, born 1992)
+20|Nacer Chadli|MF|Belgium|wiki=Nacer Chadli
+21|Julien Serrano|DF|France|wiki=Julien Serrano
+22|Jordi Mboula|FW|Spain|wiki=Jordi Mboula
+23|Pietro Pellegri|FW|Italy|wiki=Pietro Pellegri
+24|Andrea Raggi|DF|Italy|wiki=Andrea Raggi
+25|Kamil Glik|DF|Poland|wiki=Kamil Glik
+26|Robert Navarro|MF|Spain|wiki=Robert Navarro (footballer)
+27|Naldo|DF|Brazil|wiki=Naldo (footballer, born 1982)
+28|Pelé|MF|Guinea|wiki=Pelé (footballer, born 1991)
+29|Gelson Martins|MF|Portugal|wiki=Gelson Martins
+29|Samuel Grandsir|FW|France|wiki=Samuel Grandsir
+30|Seydou Sy|GK|Senegal|wiki=Seydou Sy
+31|Romain Faivre|MF|France|wiki=Romain Faivre
+32|Benoît Badiashile|DF|France|wiki=Benoît Badiashile
+34|Moussa Sylla|FW|France|wiki=Moussa Sylla (footballer, born 1999)
+35|Wilson Isidor|FW|France|wiki=Wilson Isidor
+36|Sofiane Diop|MF|France|wiki=Sofiane Diop
+37|Jonathan Panzo|DF|England|wiki=Jonathan Panzo
+38|Almamy Touré|DF|Mali|wiki=Almamy Touré
+39|Benjamin Henrichs|DF|Germany|wiki=Benjamin Henrichs
+40|Loïc Badiashile|GK|France|wiki=Loïc Badiashile
+41|Gobé Gouano|FW|France|wiki=Gobé Gouano
+42|Han-Noah Massengo|FW|France|wiki=Han-Noah Massengo
+43|Khéphren Thuram|MF|France|wiki=Khéphren Thuram
+44|Cesc Fàbregas|MF|Spain|wiki=Cesc Fàbregas
+46|Giulian Biancone|DF|France|wiki=Giulian Biancone
+[loaned-out]
+-|Adrien Bongiovanni|MF|Belgium|wiki=Adrien Bongiovanni|club=Cercle Brugge
+-|Álvaro Fernández|GK|Spain|wiki=Álvaro Fernández (footballer, born 1998)|club=Extremadura
+-|Boschilia|MF|Brazil|wiki=Gabriel Boschilia|club=Nantes
+-|Dinis Almeida|DF|Portugal|wiki=Dinis Almeida|club=Xanthi
+-|Gil Dias|MF|Portugal|wiki=Gil Dias|club=Olympiacos
+-|Guevin Tormin|MF|France|wiki=Guevin Tormin|club=Cercle Brugge
+-|Ibrahima Diallo|MF|France|wiki=Ibrahima Diallo (footballer, born 1999)|club=Brest
+-|Irvin Cardona|FW|France|wiki=Irvin Cardona|club=Cercle Brugge
+-|Jonathan Mexique|MF|France|wiki=Jonathan Mexique|club=Cholet
+-|Jorge|DF|Brazil|wiki=Jorge (footballer, born 1996)|club=Porto
+-|Kévin Appin|MF|France|wiki=Kévin Appin|club=Cercle Brugge
+-|Nabil Alioui|FW|France|wiki=Nabil Alioui|club=Cercle Brugge
+-|Paul Nardi|GK|France|wiki=Paul Nardi|club=Cercle Brugge
+-|Pierre-Daniel N'Guinda|DF|Cameroon|wiki=Pierre-Daniel N'Guinda|club=Cercle Brugge
+-|Yoann Etienne|DF|France|wiki=Yoann Etienne|club=Cercle Brugge

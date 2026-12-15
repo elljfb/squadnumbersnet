@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_VfB_Stuttgart_season
+# verified: false
+# captain: Serdar Tasci
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sven Ulreich|GK|Germany|wiki=Sven Ulreich
+2|Gōtoku Sakai|DF|Japan|wiki=Gōtoku Sakai|club=Albirex Niigata
+3|Cristian Molinaro|DF|Italy|wiki=Cristian Molinaro
+4|William Kvist|MF|Denmark|wiki=William Kvist
+5|Serdar Tasci|DF|Germany|wiki=Serdar Tasci
+6|Georg Niedermeier|DF|Germany|wiki=Georg Niedermeier
+7|Martin Harnik|MF|Austria|wiki=Martin Harnik
+8|Zdravko Kuzmanović|MF|Serbia|wiki=Zdravko Kuzmanović
+9|Vedad Ibišević|FW|Bosnia and Herzegovina|wiki=Vedad Ibišević
+11|Johan Audel|FW|France|wiki=Johan Audel
+13|Timo Gebhart|MF|Germany|wiki=Timo Gebhart
+14|Francisco Javier Rodríguez|DF|Mexico|wiki=Francisco Javier Rodríguez
+15|Arthur Boka|DF|Ivory Coast|wiki=Arthur Boka
+16|Ibrahima Traoré|MF|Guinea|wiki=Ibrahima Traoré
+17|Matthieu Delpierre|DF|France|wiki=Matthieu Delpierre
+18|Cacau|FW|Germany|wiki=Cacau
+20|Christian Gentner|MF|Germany|wiki=Christian Gentner
+21|Khalid Boulahrouz|DF|Netherlands|wiki=Khalid Boulahrouz
+22|Marc Ziegler|GK|Germany|wiki=Marc Ziegler
+23|Julian Schieber|FW|Germany|wiki=Julian Schieber
+24|Mamadou Bah|MF|Guinea|wiki=Mamadou Bah
+26|Raphael Holzhauser|MF|Austria|wiki=Raphael Holzhauser
+27|Stefano Celozzi|DF|Germany|wiki=Stefano Celozzi
+28|Tamás Hajnal|MF|Hungary|wiki=Tamás Hajnal
+30|Antonio Rüdiger|DF|Germany|wiki=Antonio Rüdiger
+31|Shinji Okazaki|FW|Japan|wiki=Shinji Okazaki
+34|Patrick Bauer|DF|Germany|wiki=Patrick Bauer (footballer)
+35|André Weis|GK|Germany|wiki=André Weis
+36|Christoph Hemlein|MF|Germany|wiki=Christoph Hemlein
+[left]
+29|Pavel Pogrebnyak|FW|Russia|wiki=Pavel Pogrebnyak|club=Fulham
+30|Bernd Leno|GK|Germany|wiki=Bernd Leno|club=Bayer Leverkusen
+38|Ermin Bičakčić|DF|Bosnia and Herzegovina|wiki=Ermin Bičakčić|club=Eintracht Braunschweig

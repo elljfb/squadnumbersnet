@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Everton_F.C._season
+# verified: false
+# captain: Séamus Coleman
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jordan Pickford|GK|England|wiki=Jordan Pickford
+2|Jonjoe Kenny|DF|England|wiki=Jonjoe Kenny
+3|Nathan Patterson|DF|Scotland|wiki=Nathan Patterson (footballer)
+4|Mason Holgate|DF|England|wiki=Mason Holgate
+5|Michael Keane|DF|England|wiki=Michael Keane (footballer, born 1993)
+6|Allan|MF|Brazil|wiki=Allan (footballer, born 1991)
+7|Richarlison|FW|Brazil|wiki=Richarlison
+8|Fabian Delph|MF|England|wiki=Fabian Delph
+9|Dominic Calvert-Lewin|FW|England|wiki=Dominic Calvert-Lewin
+10|Gylfi Sigurðsson|MF|Iceland|wiki=Gylfi Sigurðsson
+11|Demarai Gray|FW|England|wiki=Demarai Gray
+12|Lucas Digne|DF|France|wiki=Lucas Digne
+13|Yerry Mina|DF|Colombia|wiki=Yerry Mina
+14|Andros Townsend|FW|England|wiki=Andros Townsend
+15|Asmir Begović|GK|Bosnia and Herzegovina|wiki=Asmir Begović
+16|Abdoulaye Doucouré|MF|Mali|wiki=Abdoulaye Doucouré
+17|Alex Iwobi|FW|Nigeria|wiki=Alex Iwobi
+18|Niels Nkounkou|DF|France|wiki=Niels Nkounkou
+19|James Rodríguez|FW|Colombia|wiki=James Rodríguez
+19|Vitaliy Mykolenko|DF|Ukraine|wiki=Vitaliy Mykolenko
+21|André Gomes|MF|Portugal|wiki=André Gomes
+22|Ben Godfrey|DF|England|wiki=Ben Godfrey
+23|Séamus Coleman|DF|Republic of Ireland|wiki=Séamus Coleman
+24|Anthony Gordon|FW|England|wiki=Anthony Gordon (footballer)
+25|Jean-Philippe Gbamin|MF|Ivory Coast|wiki=Jean-Philippe Gbamin
+26|Tom Davies|MF|England|wiki=Tom Davies (footballer, born 1998)
+27|Moise Kean|FW|Italy|wiki=Moise Kean
+28|Cenk Tosun|FW|Turkey|wiki=Cenk Tosun
+30|Donny van de Beek|MF|HOL|wiki=Donny van de Beek
+31|Andy Lonergan|GK|England|wiki=Andy Lonergan
+31|João Virgínia|GK|Portugal|wiki=João Virgínia
+32|Jarrad Branthwaite|DF|England|wiki=Jarrad Branthwaite
+33|Salomón Rondón|FW|Venezuela|wiki=Salomón Rondón
+34|Anwar El Ghazi|FW|Netherlands|wiki=Anwar El Ghazi
+34|Nathan Broadhead|FW|Wales|wiki=Nathan Broadhead
+36|Dele Alli|FW|England|wiki=Dele Alli
+50|Ellis Simms|FW|England|wiki=Ellis Simms
+60|Isaac Price|MF|England|wiki=Isaac Price
+61|Lewis Dobbin|FW|England|wiki=Lewis Dobbin
+62|Tyler Onyango|MF|England|wiki=Tyler Onyango
+64|Reece Welch|DF|England|wiki=Reece Welch

@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_Derby_County_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Russell Hoult|GK|England|wiki=Russell Hoult
+2|Horacio Carbonari|DF|Argentina|wiki=Horacio Carbonari
+3|Stefan Schnoor|DF|Germany|wiki=Stefan Schnoor
+4|Darryl Powell|MF|Jamaica|wiki=Darryl Powell
+5|Tony Dorigo|DF|England|wiki=Tony Dorigo
+6|Igor Štimac|DF|Croatia|wiki=Igor Štimac
+7|Brian Launders|MF|Republic of Ireland|wiki=Brian Launders
+8|Dean Sturridge|FW|England|wiki=Dean Sturridge
+9|Paulo Wanchope|FW|Costa Rica|wiki=Paulo Wanchope
+10|Rory Delap|MF|Republic of Ireland|wiki=Rory Delap
+11|Kevin Harper|MF|Scotland|wiki=Kevin Harper
+12|Malcolm Christie|FW|England|wiki=Malcolm Christie
+14|Lars Bohinen|MF|Norway|wiki=Lars Bohinen
+15|Marc Bridge-Wilkinson|MF|England|wiki=Marc Bridge-Wilkinson
+16|Jacob Laursen|DF|Denmark|wiki=Jacob Laursen
+17|Spencer Prior|DF|England|wiki=Spencer Prior
+18|Richard Jackson|DF|England|wiki=Richard Jackson (footballer, born 1980)
+19|Steve Elliott|DF|England|wiki=Steve Elliott (footballer, born 1978)
+20|Stefano Eranio|MF|Italy|wiki=Stefano Eranio
+21|Mart Poom|GK|Estonia|wiki=Mart Poom
+22|Vassilios Borbokis|DF|Greece|wiki=Vassilios Borbokis
+23|Paul Boertien|MF|England|wiki=Paul Boertien
+24|Deon Burton|FW|Jamaica|wiki=Deon Burton
+25|Mikkel Beck|FW|Denmark|wiki=Mikkel Beck
+26|Marvin Robinson|FW|England|wiki=Marvin Robinson (footballer)
+27|Francesco Baiano|FW|Italy|wiki=Francesco Baiano
+28|Adam Murray|MF|England|wiki=Adam Murray
+29|Richard Knight|GK|England|wiki=Richard Knight (footballer)
+[left]
+18|Lee Carsley|MF|Republic of Ireland|wiki=Lee Carsley|club=Blackburn Rovers
+22|Christian Dailly|DF|Scotland|wiki=Christian Dailly|club=Blackburn Rovers
+25|Rob Kozluk|DF|England|wiki=Rob Kozluk|club=Sheffield United
+26|Jonathan Hunt|MF|England|wiki=Jonathan Hunt (footballer)|club=Sheffield United

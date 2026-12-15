@@ -1,0 +1,52 @@
+---
+// A–Z player list with an instant filter box. Fine for one league season (hundreds of players);
+// for the whole site use the lazy-loaded search on /players/ instead.
+import PlayerLink from './PlayerLink.astro';
+import type { Assignment } from '../lib/data';
+
+interface Props {
+  rows: Assignment[];
+}
+const { rows } = Astro.props;
+
+const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const letterOf = (name: string) => {
+  const c = fold(name)[0]?.toUpperCase() ?? '#';
+  return /[A-Z]/.test(c) ? c : '#';
+};
+const groups = new Map<string, Assignment[]>();
+for (const r of rows) {
+  const k = letterOf(r.player.name);
+  groups.set(k, [...(groups.get(k) ?? []), r]);
+}
+---
+<input class="search az-filter" type="search" placeholder="Filter by player or club…" aria-label="Filter players" autocomplete="off" />
+<div class="az">
+  {[...groups.entries()].map(([letter, list]) => (
+    <section data-group>
+      <h2>{letter}</h2>
+      <ul>
+        {list.map((a) => (
+          <li data-search={fold(`${a.player.name} ${a.team.name} ${a.team.shortName}`)}>
+            <PlayerLink player={a.player} />{' '}
+            <span class="muted">{a.number !== null ? `#${a.number} ` : ''}{a.team.shortName}{a.status === 'loaned-out' ? ' (out on loan)' : a.status === 'left' ? ' (left)' : ''}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</div>
+
+<script>
+  const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+  for (const input of document.querySelectorAll<HTMLInputElement>('.az-filter')) {
+    const list = input.nextElementSibling as HTMLElement;
+    const items = [...list.querySelectorAll<HTMLLIElement>('li')];
+    const groups = [...list.querySelectorAll<HTMLElement>('[data-group]')];
+    input.addEventListener('input', () => {
+      const q = fold(input.value);
+      for (const li of items) li.hidden = !!q && !li.dataset.search!.includes(q);
+      for (const g of groups) g.hidden = !g.querySelector('li:not([hidden])');
+    });
+  }
+</script>

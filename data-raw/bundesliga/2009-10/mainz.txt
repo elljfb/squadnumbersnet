@@ -1,0 +1,40 @@
+# source: https://it.wikipedia.org/wiki/1._Fu%C3%9Fball-_und_Sportverein_Mainz_05_2009-2010
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Dimo Wache|GK|Germany
+2|Bo Svensson|DF|Denmark|wiki=Bo Svensson
+3|Malik Fathi|DF|Germany|wiki=Malik Fathi
+4|Nikolče Noveski|DF|North Macedonia|wiki=Nikolče Noveski
+5|Eugen Gopko|DF|Germany
+6|Tim Hoogland|DF|Germany|wiki=Tim Hoogland
+7|Eugen Polanski|MF|Poland|wiki=Eugen Polanski
+8|Radoslav Zabavník|DF|Slovakia|wiki=Radoslav Zabavník
+9|Félix Borja|FW|Ecuador|wiki=Félix Borja
+10|Jan Šimák|MF|Czech Republic|wiki=Jan Šimák
+11|Filip Trojan|MF|Czech Republic|wiki=Filip Trojan
+14|André Schürrle|FW|Germany|wiki=André Schürrle
+15|Jan Kirchhoff|DF|Germany|wiki=Jan Kirchhoff
+16|Florian Heller|MF|Germany|wiki=Florian Heller
+17|Marco Rose|DF|Germany|wiki=Marco Rose
+18|Jahmir Hyka|MF|Albania|wiki=Jahmir Hyka
+19|Elkin Soto|MF|Colombia|wiki=Elkin Soto
+20|Jared Jeffrey|MF|United States|wiki=Jared Jeffrey
+21|Miroslav Karhan|MF|Slovakia|wiki=Miroslav Karhan
+22|Chadli Amri|MF|Algeria|wiki=Chadli Amri
+23|Aristide Bancé|FW|Burkina Faso|wiki=Aristide Bancé
+24|Zsolt Lőw|DF|Hungary|wiki=Zsolt Lőw
+25|Andreas Ivanschitz|MF|Austria|wiki=Andreas Ivanschitz
+26|Niko Bungert|DF|Germany|wiki=Niko Bungert
+28|Ádám Szalai|FW|Hungary|wiki=Ádám Szalai
+29|Christian Wetklo|GK|Germany|wiki=Christian Wetklo
+30|Pierre Kleinheider|GK|Germany
+31|Aleksandar Petreski|FW|Germany
+32|Dragan Bogavac|FW|Montenegro|wiki=Dragan Bogavac
+33|Heinz Müller|GK|Germany|wiki=Heinz Müller (footballer, born 1978)
+34|Stefan Bell|DF|Germany|wiki=Stefan Bell
+35|Petar Slišković|FW|Croatia|wiki=Petar Slišković
+35|Viktor Riske|MF|Germany
+43|Adriano Grimaldi|FW|Germany|wiki=Adriano Grimaldi
+-|Steven Kröner|MF|Germany

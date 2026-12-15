@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Cagliari_Calcio_season
+# verified: false
+# captain: Daniele Dessena
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rafael|GK|Brazil|wiki=Rafael (football goalkeeper, born 1982)
+2|Bruno Alves|DF|Portugal|wiki=Bruno Alves
+3|Mauricio Isla|DF|Chile|wiki=Mauricio Isla
+4|Daniele Dessena|MF|Italy|wiki=Daniele Dessena
+8|Davide Di Gennaro|MF|Italy|wiki=Davide Di Gennaro
+9|Federico Melchiorri|FW|Italy|wiki=Federico Melchiorri
+10|João Pedro|MF|Brazil|wiki=João Pedro (footballer, born 1992)
+12|Senna Miangue|DF|Belgium|wiki=Senna Miangue|club=Internazionale
+13|Roberto Colombo|GK|Italy|wiki=Roberto Colombo (footballer)
+15|Vasco Oliveira|DF|Portugal
+16|Gianni Munari|MF|Italy|wiki=Gianni Munari
+16|Paolo Faragò|MF|Italy|wiki=Paolo Faragò
+17|Diego Farias|FW|Brazil|wiki=Diego Farias
+18|Nicolò Barella|MF|Italy|wiki=Nicolò Barella
+19|Fabio Pisacane|DF|Italy|wiki=Fabio Pisacane
+20|Simone Padoin|MF|Italy|wiki=Simone Padoin
+21|Artur Ioniță|MF|Moldova|wiki=Artur Ioniță
+22|Marco Borriello|FW|Italy|wiki=Marco Borriello
+23|Luca Ceppitelli|DF|Italy|wiki=Luca Ceppitelli
+24|Marco Capuano|DF|Italy|wiki=Marco Capuano
+25|Marco Sau|FW|Italy|wiki=Marco Sau
+26|Luca Bittante|DF|Italy|wiki=Luca Bittante
+26|Luca Crosta|GK|Italy|wiki=Luca Crosta
+27|Illia Briukhov|DF|Ukraine
+28|Gabriel|GK|Brazil|wiki=Gabriel (footballer, born September 1992)|club=Milan
+29|Nicola Murru|DF|Italy|wiki=Nicola Murru
+30|Alessandro Deiola|MF|Italy|wiki=Alessandro Deiola
+30|Marco Storari|GK|Italy|wiki=Marco Storari
+32|Han Kwang-song|FW|PRK|wiki=Han Kwang-song
+32|Niccolò Giannetti|FW|Italy|wiki=Niccolò Giannetti
+32|Víctor Ibarbo|FW|Colombia|wiki=Víctor Ibarbo
+33|Marko Pajač|MF|Croatia|wiki=Marko Pajač
+33|Roberto Biancu|MF|Italy
+34|Matias Antonini Lui|MF|Brazil
+35|Bartosz Salamon|DF|Poland|wiki=Bartosz Salamon
+36|Andrea Mastino|DF|Italy|wiki=Andrea Mastino
+38|Federico Serra|MF|Italy|wiki=Federico Serra
+77|Panagiotis Tachtsidis|MF|Greece|wiki=Panagiotis Tachtsidis|club=Torino

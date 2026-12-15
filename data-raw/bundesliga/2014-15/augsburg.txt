@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_FC_Augsburg_season
+# verified: false
+# captain: Paul Verhaegh
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alex Manninger|GK|Austria|wiki=Alex Manninger
+2|Paul Verhaegh|DF|Netherlands|wiki=Paul Verhaegh
+3|Ronny Philp|DF|Germany|wiki=Ronny Philp
+4|Dominik Reinhardt|DF|Germany|wiki=Dominik Reinhardt
+5|Ragnar Klavan|DF|Estonia|wiki=Ragnar Klavan
+7|Halil Altıntop|MF|Turkey|wiki=Halil Altıntop
+8|Markus Feulner|MF|Germany|wiki=Markus Feulner
+9|Shawn Parker|FW|Germany|wiki=Shawn Parker
+10|Daniel Baier|MF|Germany|wiki=Daniel Baier
+11|Alexander Esswein|MF|Germany|wiki=Alexander Esswein
+12|Abdul Rahman Baba|DF|Ghana|wiki=Baba Rahman
+13|Tobias Werner|MF|Germany|wiki=Tobias Werner
+14|Jan Morávek|MF|Czech Republic|wiki=Jan Morávek
+17|Marcel de Jong|DF|Canada|wiki=Marcel de Jong
+18|Jan-Ingwer Callsen-Bracker|DF|Germany|wiki=Jan-Ingwer Callsen-Bracker
+20|Hong Jeong-ho|DF|South Korea|wiki=Hong Jeong-ho
+21|Dominik Kohr|MF|Germany|wiki=Dominik Kohr|club=Bayer Leverkusen
+23|Tim Matavž|FW|Slovenia|wiki=Tim Matavž
+25|Raúl Bobadilla|FW|Argentina|wiki=Raúl Bobadilla
+26|Erik Thommy|MF|Germany|wiki=Erik Thommy
+29|Marco Schuster|MF|Germany|wiki=Marco Schuster
+30|Caiuby|FW|Brazil|wiki=Caiuby
+31|Arif Ekin|FW|Turkey
+32|Raphael Framberger|DF|Germany|wiki=Raphael Framberger
+33|Sascha Mölders|FW|Germany|wiki=Sascha Mölders
+34|Nikola Đurđić|FW|Serbia|wiki=Nikola Đurđić
+35|Marwin Hitz|GK|Switzerland|wiki=Marwin Hitz
+36|Max Reinthaler|MF|Italy|wiki=Max Reinthaler
+37|Ioannis Gelios|GK|Greece|wiki=Ioannis Gelios
+39|Maik Uhde|DF|Germany
+40|Tim Rieder|DF|Germany|wiki=Tim Rieder
+[loaned-out]
+-|Mathias Fetsch|FW|Germany|wiki=Mathias Fetsch|club=Dynamo Dresden

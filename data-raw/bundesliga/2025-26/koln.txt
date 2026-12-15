@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_1._FC_K%C3%B6ln_season
+# verified: false
+# captain: Marvin Schwäbe
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marvin Schwäbe|GK|Germany|wiki=Marvin Schwäbe
+2|Joël Schmied|DF|Switzerland|wiki=Joël Schmied
+3|Dominique Heintz|DF|Germany|wiki=Dominique Heintz
+4|Timo Hübers|DF|Germany|wiki=Timo Hübers
+5|Tom Krauß|MF|Germany|wiki=Tom Krauß|club=Mainz 05
+6|Eric Martel|MF|Germany|wiki=Eric Martel
+7|Luca Waldschmidt|FW|Germany|wiki=Luca Waldschmidt
+8|Denis Huseinbašić|MF|Bosnia and Herzegovina|wiki=Denis Huseinbašić
+9|Ragnar Ache|FW|Germany|wiki=Ragnar Ache
+11|Florian Kainz|MF|Austria|wiki=Florian Kainz
+13|Said El Mala|MF|Germany|wiki=Said El Mala
+15|Luca Kilian|DF|Germany|wiki=Luca Kilian
+16|Jakub Kamiński|FW|Poland|wiki=Jakub Kamiński|club=VfL Wolfsburg
+17|Alessio Castro-Montes|MF|Belgium|wiki=Alessio Castro-Montes
+18|Ísak Bergmann Jóhannesson|MF|Iceland|wiki=Ísak Bergmann Jóhannesson
+19|Malek El Mala|FW|Germany|wiki=Malek El Mala
+20|Ron-Robert Zieler|GK|Germany|wiki=Ron-Robert Zieler
+21|Steffen Tigges|FW|Germany|wiki=Steffen Tigges
+22|Jahmai Simpson-Pusey|DF|England|wiki=Jahmai Simpson-Pusey
+23|Sargis Adamyan|FW|Armenia|wiki=Sargis Adamyan
+24|Julian Pauli|DF|Germany|wiki=Julian Pauli
+25|Jusuf Gazibegović|DF|Bosnia and Herzegovina|wiki=Jusuf Gazibegović
+27|Felipe Chávez|MF|Peru|wiki=Felipe Chávez
+28|Sebastian Sebulonsen|DF|Norway|wiki=Sebastian Sebulonsen
+29|Jan Thielmann|FW|Germany|wiki=Jan Thielmann
+30|Marius Bülter|FW|Germany|wiki=Marius Bülter
+32|Kristoffer Lund|DF|United States|wiki=Kristoffer Lund|club=Palermo
+33|Rav van den Berg|DF|Netherlands|wiki=Rav van den Berg
+34|Fayssal Harchaoui|MF|Germany
+35|Max Finkgräfe|DF|Germany|wiki=Max Finkgräfe
+36|Cenny Neumann|DF|Germany|wiki=Cenny Neumann
+37|Linton Maina|MF|Germany|wiki=Linton Maina
+38|Youssoupha Niang|FW|Germany|wiki=Youssoupha Niang
+39|Cenk Özkacar|DF|Turkey|wiki=Cenk Özkacar|club=Valencia
+40|Fynn Schenten|FW|Germany|wiki=Fynn Schenten
+44|Matthias Köbbing|GK|Germany
+46|Emin Kujović|MF|Bosnia and Herzegovina
+-|Imad Rondić|FW|Bosnia and Herzegovina|wiki=Imad Rondić

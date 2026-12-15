@@ -1,0 +1,299 @@
+{
+  "season": "2008-09",
+  "competition": "premier-league",
+  "team": "sunderland",
+  "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Sunderland_A.F.C._season",
+  "verified": false,
+  "captain": "anrfhf",
+  "entries": [
+    {
+      "number": 1,
+      "player": "3zcf3x",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "9spz6q",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "mwwsfd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "bwm6sz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "gkf5sc",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "anrfhf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "z764gg",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jk7874",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "fcb7fv",
+      "status": "squad",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": 10,
+      "player": "qwfmsp",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fyq9vj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "c6xwjk",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hjfkwj",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 13,
+      "player": "p265gk",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "frddqt",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "xyby59",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ewj7xc",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "gdmztc",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "j3rxq7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "4cw6yg",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rjgeg4",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "kcgm9z",
+      "status": "squad",
+      "otherClub": "West Ham United",
+      "otherTeam": "west-ham-united"
+    },
+    {
+      "number": 21,
+      "player": "z9njwt",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "pr97ck",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "escaah",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "dk8bz8",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "a6n8wb",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "mb7fgm",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "azydb4",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "y7pcxe",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "nhxz9g",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "yqrp5a",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "55aman",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "fsgy95",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "jbs3kc",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "ydbg3f",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "gfbqfr",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "4f6zb6",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "wr9jxv",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "7w4h25",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "je7swf",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "d44ktb",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "9vef2y",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "xw3agy",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "fdxwrm",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "js956j",
+      "status": "left",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    },
+    {
+      "number": 27,
+      "player": "kkbsmb",
+      "status": "left",
+      "otherClub": "Burnley",
+      "otherTeam": "burnley"
+    },
+    {
+      "number": 28,
+      "player": "an59rf",
+      "status": "left",
+      "otherClub": "Carlisle United"
+    },
+    {
+      "number": 33,
+      "player": "d4b3yj",
+      "status": "left",
+      "otherClub": "Carlisle United"
+    },
+    {
+      "number": 45,
+      "player": "575dxx",
+      "status": "left",
+      "otherClub": "Rosenborg"
+    },
+    {
+      "number": null,
+      "player": "6jetj7",
+      "status": "left",
+      "otherClub": "Falkirk"
+    },
+    {
+      "number": null,
+      "player": "f62nqe",
+      "status": "left",
+      "otherClub": "Sheffield United",
+      "otherTeam": "sheffield-united"
+    },
+    {
+      "number": null,
+      "player": "hwjn5c",
+      "status": "left",
+      "otherClub": "Preston North End"
+    },
+    {
+      "number": null,
+      "player": "h5ax3t",
+      "status": "left",
+      "otherClub": "Blackpool",
+      "otherTeam": "blackpool"
+    }
+  ]
+}

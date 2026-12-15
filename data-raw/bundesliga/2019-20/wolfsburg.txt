@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_VfL_Wolfsburg_season
+# verified: false
+# captain: Josuha Guilavogui
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Koen Casteels|GK|Belgium|wiki=Koen Casteels
+2|William|DF|Brazil|wiki=William de Asevedo Furtado
+3|Jeffrey Bruma|DF|Netherlands|wiki=Jeffrey Bruma
+4|Ignacio Camacho|MF|Spain|wiki=Ignacio Camacho
+6|Paulo Otávio|DF|Brazil|wiki=Paulo Otávio
+7|Josip Brekalo|MF|Croatia|wiki=Josip Brekalo
+8|Renato Steffen|MF|Switzerland|wiki=Renato Steffen
+9|Wout Weghorst|FW|Netherlands|wiki=Wout Weghorst
+10|Yunus Mallı|MF|Turkey|wiki=Yunus Mallı
+11|Felix Klaus|MF|Germany|wiki=Felix Klaus
+12|Pavao Pervan|GK|Austria|wiki=Pavao Pervan
+13|Yannick Gerhardt|MF|Germany|wiki=Yannick Gerhardt
+14|Admir Mehmedi|FW|Switzerland|wiki=Admir Mehmedi
+15|Jérôme Roussillon|DF|France|wiki=Jérôme Roussillon
+17|Ohis Felix Uduokhai|DF|Germany|wiki=Ohis Felix Uduokhai
+19|Kevin Mbabu|DF|Switzerland|wiki=Kevin Mbabu
+20|Luca Horn|MF|Germany|wiki=Luca Horn
+21|Paul-Georges Ntep|MF|Cameroon|wiki=Paul-Georges Ntep
+22|Lukas Nmecha|FW|Germany|wiki=Lukas Nmecha
+22|Marin Pongračić|DF|Croatia|wiki=Marin Pongračić
+23|Josuha Guilavogui|MF|France|wiki=Josuha Guilavogui
+24|Xaver Schlager|MF|Austria|wiki=Xaver Schlager
+25|John Brooks|DF|United States|wiki=John Brooks (soccer, born 1993)
+27|Maximilian Arnold|MF|Germany|wiki=Maximilian Arnold
+29|John Yeboah|MF|Germany|wiki=John Yeboah
+29|Omar Marmoush|FW|Egypt|wiki=Omar Marmoush
+30|Niklas Klinger|GK|Germany
+31|Robin Knoche|DF|Germany|wiki=Robin Knoche
+32|Marcel Tisserand|DF|DR Congo|wiki=Marcel Tisserand
+33|Daniel Ginczek|FW|Germany|wiki=Daniel Ginczek
+36|Phillip Menzel|GK|Germany|wiki=Phillip Menzel
+37|Elvis Rexhbeçaj|MF|Germany|wiki=Elvis Rexhbeçaj
+37|Mamoudou Karamoko|FW|France|wiki=Mamoudou Karamoko
+38|Ismail Azzaoui|MF|Belgium|wiki=Ismail Azzaoui
+40|João Victor|FW|Brazil|wiki=João Victor (footballer, born 1994)
+[left]
+17|Felix Uduokhai|DF|Germany|wiki=Felix Uduokhai|club=FC Augsburg
+34|Marvin Stefaniak|MF|Germany|wiki=Marvin Stefaniak|club=Greuther Fürth

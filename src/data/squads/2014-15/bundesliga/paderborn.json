@@ -1,0 +1,175 @@
+{
+  "season": "2014-15",
+  "competition": "bundesliga",
+  "team": "paderborn",
+  "source": "https://en.wikipedia.org/wiki/2014%E2%80%9315_SC_Paderborn_07_season",
+  "verified": false,
+  "captain": "r2khfg",
+  "entries": [
+    {
+      "number": 1,
+      "player": "npwqph",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "r2khfg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hzg8n6",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9qsfma",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "acg9xm",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "zk4n6y",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "frjz9s",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4ndk4k",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "sng6v3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3gr7mz",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8krhhr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "pxp4q5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "nr89h7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "yrw62j",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "29e4sg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "9675b3",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "rrjmcx",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7be2p5",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "trn3rw",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "96awt7",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dnphfx",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "dk2239",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "asqd4r",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "6jvkyg",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "dgh2xt",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "p9jfw7",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kvtwg6",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "k2newf",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "svggbn",
+      "status": "squad",
+      "otherClub": "Dortmund"
+    },
+    {
+      "number": 29,
+      "player": "58w3cw",
+      "status": "left",
+      "otherClub": "FC Dordrecht"
+    },
+    {
+      "number": 31,
+      "player": "4gakp3",
+      "status": "left",
+      "otherClub": "Holstein Kiel",
+      "otherTeam": "holstein-kiel"
+    },
+    {
+      "number": null,
+      "player": "27ajbe",
+      "status": "left",
+      "otherClub": "SC Verl"
+    }
+  ]
+}

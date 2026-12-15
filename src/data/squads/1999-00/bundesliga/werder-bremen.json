@@ -1,0 +1,185 @@
+{
+  "season": "1999-00",
+  "competition": "bundesliga",
+  "team": "werder-bremen",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_SV_Werder_Bremen_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "kxa7s4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cmmtjd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "2g7apw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7ssxdr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2majsc",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "dzaqcr",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "2qc7e6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "taxw6q",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xakdvm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "63xt7m",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "t55gmh",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dz4fcg",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "arca5d",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "6nm66m",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "eekwsy",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "c6gck5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "39bbgb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wse7kp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "xkdg52",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "s6gsp6",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "2rwd76",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "84wzy3",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "6pngtm",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "23w8n7",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "mr4ykh",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "5qtsdg",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "e6fqff",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "v6468h",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "n5t8d5",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "22k3az",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "xszwrv",
+      "status": "left",
+      "otherClub": "FC Aarau"
+    },
+    {
+      "number": 20,
+      "player": "gt9tez",
+      "status": "left",
+      "otherClub": "Eintracht Braunschweig",
+      "otherTeam": "eintracht-braunschweig"
+    },
+    {
+      "number": 24,
+      "player": "xj498e",
+      "status": "left",
+      "otherClub": "Hansa Rostock",
+      "otherTeam": "hansa-rostock"
+    },
+    {
+      "number": 30,
+      "player": "d6kaaw",
+      "status": "left",
+      "otherClub": "Legia Warsaw"
+    }
+  ]
+}

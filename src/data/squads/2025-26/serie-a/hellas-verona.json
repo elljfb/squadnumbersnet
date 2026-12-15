@@ -1,0 +1,167 @@
+{
+  "season": "2025-26",
+  "competition": "serie-a",
+  "team": "hellas-verona",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Hellas_Verona_FC_season",
+  "verified": false,
+  "captain": "qbpegz",
+  "entries": [
+    {
+      "number": 1,
+      "player": "5946zt",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "7hw9ae",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "d23q5g",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6bzn2w",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 5,
+      "player": "vsy4vs",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "kajpvp",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 7,
+      "player": "c9deb2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qbpegz",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "h9q7y2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "x2x2rf",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "5q4vg5",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "prrw44",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "gqkcvm",
+      "status": "squad",
+      "otherClub": "Galatasaray"
+    },
+    {
+      "number": 16,
+      "player": "8sz8cm",
+      "status": "squad",
+      "otherClub": "Hoffenheim"
+    },
+    {
+      "number": 18,
+      "player": "c9g7we",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2cdjkt",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "q95kpe",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "vfnb6f",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "85b4xx",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "czm6wm",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "ey2sbn",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "4s2855",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "62ph6q",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "kvejgm",
+      "status": "squad"
+    },
+    {
+      "number": 63,
+      "player": "epmvyp",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "6rbcwq",
+      "status": "squad"
+    },
+    {
+      "number": 72,
+      "player": "zs3wpz",
+      "status": "squad"
+    },
+    {
+      "number": 73,
+      "player": "8wcn6t",
+      "status": "squad",
+      "otherClub": "Beşiktaş"
+    },
+    {
+      "number": 90,
+      "player": "mwcpzf",
+      "status": "squad"
+    },
+    {
+      "number": 94,
+      "player": "bz5vx6",
+      "status": "squad"
+    }
+  ]
+}

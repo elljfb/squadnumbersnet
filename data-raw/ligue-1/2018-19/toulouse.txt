@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Toulouse_FC_season
+# verified: false
+# captain: Max-Alain Gradel
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mauro Goicoechea|GK|Uruguay|wiki=Mauro Goicoechea
+2|Kelvin Amian|DF|France|wiki=Kelvin Amian
+4|Yannick Cahuzac|MF|France|wiki=Yannick Cahuzac
+5|Steven Moreira|DF|France|wiki=Steven Moreira
+6|Christopher Jullien|DF|France|wiki=Christopher Jullien
+7|Max-Alain Gradel|MF|Ivory Coast|wiki=Max-Alain Gradel
+8|Corentin Jean|FW|France|wiki=Corentin Jean
+9|Yaya Sanogo|FW|France|wiki=Yaya Sanogo
+10|Aaron Leya Iseka|FW|Belgium|wiki=Aaron Leya Iseka
+12|Issiaga Sylla|DF|Guinea|wiki=Issiaga Sylla
+14|Mathieu Dossevi|MF|Togo|wiki=Mathieu Dossevi
+15|John Bostock|MF|Trinidad and Tobago|wiki=John Bostock
+16|Marc Vidal|GK|France|wiki=Marc Vidal (footballer, born 1991)
+17|Ibrahim Sangaré|MF|Ivory Coast|wiki=Ibrahim Sangaré (footballer, born 1997)
+18|Steven Fortès|DF|Cape Verde|wiki=Steven Fortès
+20|Steeve Yago|DF|Burkina Faso|wiki=Steeve Yago
+21|Jimmy Durmaz|MF|Sweden|wiki=Jimmy Durmaz
+22|Manu García|MF|Spain|wiki=Manu García (footballer, born 1998)|club=Manchester City
+23|Yann Bodiger|MF|France|wiki=Yann Bodiger
+24|Firmin Ndombe Mubele|FW|DR Congo|wiki=Firmin Ndombe Mubele
+25|Stéphane Mbia|DF|Cameroon|wiki=Stéphane Mbia
+26|Kalidou Sidibé|MF|France|wiki=Kalidou Sidibé
+28|Hakim El Mokeddem|FW|France|wiki=Hakim El Mokeddem
+29|François Moubandje|DF|Switzerland|wiki=François Moubandje
+30|Baptiste Reynet|GK|France|wiki=Baptiste Reynet
+31|Derick Oseï Yaw|FW|France
+33|Jean-Clair Todibo|MF|France|wiki=Jean-Clair Todibo
+-|Adil Taoui|FW|France
+-|Gen Shoji|DF|Japan|wiki=Gen Shoji
+-|Mathieu Goncalves|DF|France
+[loaned-out]
+-|Alexis Blin|MF|France|wiki=Alexis Blin|club=Amiens
+-|Andy Delort|FW|France|wiki=Andy Delort|club=Montpellier
+-|Clément Michelin|DF|France|wiki=Clément Michelin|club=Ajaccio
+-|Jessy Pi|MF|France|wiki=Jessy Pi|club=Brest
+-|Quentin Boisgard|MF|France|wiki=Quentin Boisgard|club=Pau

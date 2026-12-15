@@ -1,0 +1,34 @@
+# source: https://it.wikipedia.org/wiki/Piacenza_Football_Club_1997-1998
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Matteo Sereni|GK|Italy|wiki=Matteo Sereni
+2|Cleto Polonia|DF|Italy|wiki=Cleto Polonia
+3|Paolo Tramezzani|DF|Italy|wiki=Paolo Tramezzani
+4|Roberto Bordin|MF|Italy|wiki=Roberto Bordin
+6|Daniele Delli Carri|DF|Italy|wiki=Daniele Delli Carri
+7|Massimo Rastelli|FW|Italy|wiki=Massimo Rastelli
+8|Fabian Valtolina|FW|Italy|wiki=Fabian Valtolina
+9|Roberto Murgita|FW|Italy|wiki=Roberto Murgita
+10|Giovanni Stroppa|MF|Italy|wiki=Giovanni Stroppa
+11|Gianpietro Piovani|FW|Italy|wiki=Gianpiero Piovani
+12|Gianluca Marchesini|GK|Italy
+13|Stefano Sacchetti|DF|Italy|wiki=Stefano Sacchetti
+14|Marco Rossi|DF|Italy|wiki=Marco Rossi (footballer, born 1964)
+15|Marco Piovanelli|MF|Italy
+16|Giuseppe Scienza|MF|Italy|wiki=Giuseppe Scienza
+17|Aladino Valoti|MF|Italy
+18|Alessandro Mazzola|MF|Italy|wiki=Alessandro Mazzola (footballer, born 1969)
+20|Daniele Cozzi|DF|Italy
+21|Andrea Tagliaferri|MF|Italy
+22|Sergio Marcon|GK|Italy|wiki=Sergio Marcon
+23|Luca Matteassi|MF|Italy
+24|Francesco Zerbini|FW|Italy
+25|Gabriele Ballotta|FW|Italy
+26|Pietro Vierchowod|DF|Italy|wiki=Pietro Vierchowod
+27|Renato Buso|MF|Italy|wiki=Renato Buso
+28|Davide Dionigi|FW|Italy|wiki=Davide Dionigi
+[left]
+5|Mirko Conte|DF|Italy|wiki=Mirko Conte
+19|Simone Inzaghi|FW|Italy|wiki=Simone Inzaghi

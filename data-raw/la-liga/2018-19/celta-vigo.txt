@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Celta_de_Vigo_season
+# verified: false
+# captain: Hugo Mallo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio|GK|Spain|wiki=Sergio Álvarez (footballer, born 1986)
+1|Sergio|GK|Spain|wiki=Sergio Álvarez Conde
+2|Hugo Mallo|DF|Spain|wiki=Hugo Mallo
+3|David Costas|DF|Spain|wiki=David Costas
+4|Néstor Araujo|DF|Mexico|wiki=Néstor Araujo
+5|Okay Yokuşlu|MF|Turkey|wiki=Okay Yokuşlu
+6|Nemanja Radoja|MF|Serbia|wiki=Nemanja Radoja
+7|Emre Mor|MF|Turkey|wiki=Emre Mor
+8|Fran Beltrán|MF|Spain|wiki=Fran Beltrán
+9|Maxi Gómez|FW|Uruguay|wiki=Maxi Gómez
+10|Iago Aspas|FW|Spain|wiki=Iago Aspas
+11|Pione Sisto|MF|Denmark|wiki=Pione Sisto
+12|Wesley Hoedt|DF|Netherlands|wiki=Wesley Hoedt
+13|Rubén Blanco|GK|Spain|wiki=Rubén Blanco
+14|Stanislav Lobotka|MF|Slovakia|wiki=Stanislav Lobotka
+15|Lucas Olaza|DF|Uruguay|wiki=Lucas Olaza
+15|Róbert Mazáň|DF|Slovakia|wiki=Róbert Mazáň
+16|Andrew Hjulsager|MF|Denmark|wiki=Andrew Hjulsager
+17|David Juncà|DF|Spain|wiki=David Juncà
+18|Mathias Jensen|MF|Denmark|wiki=Mathias Jensen
+19|Sofiane Boufal|MF|Morocco|wiki=Sofiane Boufal|club=Southampton
+20|Kevin Vázquez|DF|Spain|wiki=Kevin Vázquez Comesaña
+21|Jozabed|MF|Spain|wiki=Jozabed
+22|Gustavo Cabral|DF|Argentina|wiki=Gustavo Cabral
+23|Brais Méndez|MF|Spain|wiki=Brais Méndez
+24|Facundo Roncaglia|DF|Argentina|wiki=Facundo Roncaglia
+24|Ryad Boudebouz|MF|Algeria|wiki=Ryad Boudebouz
+25|Júnior Alonso|DF|Paraguay|wiki=Júnior Alonso
+29|Emmanuel Apeh|FW|Nigeria|wiki=Emmanuel Apeh
+32|Dennis Eckert|FW|Germany|wiki=Dennis Eckert
+[loaned-out]
+-|Claudio Beauvue|FW|Guadeloupe|wiki=Claudio Beauvue|club=Caen
+-|Juan Hernández|FW|Spain|wiki=Juan Hernández García|club=Cádiz

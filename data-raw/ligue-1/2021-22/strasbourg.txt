@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_RC_Strasbourg_Alsace_season
+# verified: false
+# captain: Dimitri Liénard
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Matz Sels|GK|Belgium|wiki=Matz Sels
+2|Frédéric Guilbert|DF|France|wiki=Frédéric Guilbert|club=Aston Villa
+4|Karol Fila|DF|Poland|wiki=Karol Fila
+5|Lucas Perrin|DF|France|wiki=Lucas Perrin|club=Marseille
+6|Jean-Eudes Aholou|MF|Ivory Coast|wiki=Jean-Eudes Aholou|club=Monaco
+8|Abdul Majeed Waris|FW|Ghana|wiki=Abdul Majeed Waris
+9|Kevin Gameiro|FW|France|wiki=Kevin Gameiro
+10|Adrien Thomasson|MF|France|wiki=Adrien Thomasson
+11|Dimitri Liénard|MF|France|wiki=Dimitri Liénard
+14|Sanjin Prcić|MF|Bosnia and Herzegovina|wiki=Sanjin Prcić
+15|Moïse Sahi|FW|Ivory Coast|wiki=Moïse Sahi
+16|Eiji Kawashima|GK|Japan|wiki=Eiji Kawashima
+17|Jean-Ricner Bellegarde|MF|France|wiki=Jean-Ricner Bellegarde
+19|Anthony Caci|MF|France|wiki=Anthony Caci
+20|Habib Diallo|FW|Senegal|wiki=Habib Diallo
+22|Gerzino Nyamsi|DF|France|wiki=Gerzino Nyamsi
+23|Maxime Le Marchand|DF|France|wiki=Maxime Le Marchand
+24|Alexander Djiku|DF|Ghana|wiki=Alexander Djiku
+25|Ludovic Ajorque|FW|France|wiki=Ludovic Ajorque
+27|Ibrahima Sissoko|MF|France|wiki=Ibrahima Sissoko
+29|Ismaël Doukouré|DF|France|wiki=Ismaël Doukouré
+35|Nordine Kandil|MF|France|wiki=Nordine Kandil
+36|Alaa Bellaarouch|GK|Morocco
+37|Aymeric Ahmed|MF|Comoros|wiki=Aymeric Ahmed
+38|Habib Diarra|MF|France|wiki=Habib Diarra
+[loaned-out]
+-|Alexandre Pierre|GK|Haiti|wiki=Alexandre Pierre|club=Annecy
+-|Bingourou Kamara|GK|Senegal|wiki=Bingourou Kamara|club=R. Charleroi
+-|Lebo Mothiba|FW|South Africa|wiki=Lebo Mothiba|club=Troyes
+-|Mahamé Siby|MF|France|wiki=Mahamé Siby|club=Paris FC
+-|Marvin Senaya|DF|France|wiki=Marvin Senaya|club=Sochaux
+-|Maxime Bastian|DF|France|wiki=Maxime Bastian|club=Annecy
+-|Mehdi Chahiri|MF|France|wiki=Mehdi Chahiri|club=Caen

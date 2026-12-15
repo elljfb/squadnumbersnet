@@ -1,0 +1,199 @@
+{
+  "season": "2015-16",
+  "competition": "bundesliga",
+  "team": "stuttgart",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_VfB_Stuttgart_season",
+  "verified": false,
+  "captain": "cvg92a",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ratjrh",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "yz32e3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "f8fz7n",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "yxsfj7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "wn3sh3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bfnvmw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jfcztd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "9qsfma",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "4e7q5q",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "3j2pa2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "prmg5q",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8yjn2b",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "e7pc2k",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "r4mgtj",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bhdapy",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dnyj9e",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "37nkhm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bzq5pw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "cvg92a",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "verrhm",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "8x573n",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5vh2bb",
+      "status": "squad",
+      "otherClub": "Dynamo Kyiv"
+    },
+    {
+      "number": 24,
+      "player": "bpdszj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "a4bhjf",
+      "status": "squad",
+      "otherClub": "Empoli",
+      "otherTeam": "empoli"
+    },
+    {
+      "number": 26,
+      "player": "yz6qym",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "zw2ssv",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "d23f3r",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "93kykw",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "mvqsdf",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "jtgx7q",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "b3cvt5",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "xwxh5t",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "b935ym",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "t7wvcw",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "ws8428",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "zmj6ks",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4f3c2m",
+      "status": "loaned-out",
+      "otherClub": "Thun"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_RCD_Espanyol_season
+# verified: false
+# captain: Víctor Álvarez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Giedrius Arlauskis|GK|Lithuania|wiki=Giedrius Arlauskis|club=Watford
+2|Rober|DF|Spain|wiki=Rober Correa
+3|Rubén Duarte|DF|Spain|wiki=Rubén Duarte
+4|Víctor Sánchez|MF|Spain|wiki=Víctor Sánchez (footballer, born 1987)
+5|Víctor Álvarez|MF|Spain|wiki=Víctor Álvarez (footballer)
+6|Enzo Roco|DF|Chile|wiki=Enzo Roco
+7|Gerard|FW|Spain|wiki=Gerard Moreno (footballer)
+8|Salva Sevilla|MF|Spain|wiki=Salva Sevilla
+9|Burgui|MF|Spain|wiki=Burgui|club=Real Madrid
+10|Abraham|MF|Spain|wiki=Abraham González (footballer)
+11|Paco Montañés|MF|Spain|wiki=Francisco Montañés
+12|Pape Diop|MF|Senegal|wiki=Papakouli Diop
+13|Pau|GK|Spain|wiki=Pau López
+14|José Cañas|MF|Spain|wiki=José Cañas
+15|Michaël Ciani|DF|France|wiki=Michaël Ciani
+16|Javi López|MF|Spain|wiki=Javi López (footballer, born 1986)
+17|Hernán Pérez|MF|Paraguay|wiki=Hernán Pérez (footballer, born 1989)
+18|Juan Fuentes|DF|Spain|wiki=Juan Rafael Fuentes
+19|Joan Jordán|MF|Spain|wiki=Joan Jordán
+20|Felipe Caicedo|FW|Ecuador|wiki=Felipe Caicedo
+22|Álvaro|DF|Spain|wiki=Álvaro González Soberón
+23|Anaitz Arbilla|DF|Spain|wiki=Anaitz Arbilla
+24|Óscar Duarte|DF|Costa Rica|wiki=Óscar Duarte (Costa Rican footballer)
+25|Marco Asensio|MF|Spain|wiki=Marco Asensio|club=Real Madrid
+28|Mamadou Sylla|FW|Senegal|wiki=Mamadou Sylla Diallo
+[loaned-out]
+-|Álex Fernández|MF|Spain|wiki=Álex Fernández (footballer, born 1992)|club=Reading
+-|Antonio Raillo|DF|Spain|wiki=Antonio Raillo|club=Ponferradina
+-|Carlos Clerc|DF|Spain|wiki=Carlos Clerc|club=Girona
+-|Germán Parreño|GK|Spain|wiki=Germán Parreño|club=Girona
+-|Jairo Morillas|FW|Spain|wiki=Jairo Morillas|club=Girona
+-|Lauren Egea|FW|Spain|wiki=Lauren Egea|club=Cornellà
+-|Marc Caballé|MF|Spain|wiki=Marc Caballé|club=Lugo
+-|Thievy Bifouma|FW|Congo|wiki=Thievy Bifouma|club=Reims

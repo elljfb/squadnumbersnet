@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Stade_de_Reims_season
+# verified: false
+# captain: Mickaël Tacalfred
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sacha Bastien|GK|France
+2|Mohamed Fofana|DF|Mali|wiki=Mohamed Fofana (footballer, born March 1985)
+3|Franck Signorino|DF|France|wiki=Franck Signorino
+4|Valentin Roberge|DF|France|wiki=Valentin Roberge|club=Sunderland
+5|Grégory Bourillon|DF|France|wiki=Grégory Bourillon
+6|Antoine Devaux|MF|France|wiki=Antoine Devaux
+7|Odaïr Fortes|FW|Cape Verde|wiki=Odaïr Fortes
+8|Prince Oniangue|MF|Congo|wiki=Prince Oniangue
+10|Gaëtan Charbonnier|FW|France|wiki=Gaëtan Charbonnier
+11|Diego|FW|Brazil|wiki=Diego Rigonato Rodrigues
+12|Nicolas de Préville|FW|France|wiki=Nicolas de Préville
+14|Benjamin Moukandjo|FW|Cameroon|wiki=Benjamin Moukandjo
+15|Chris Mavinga|DF|DR Congo|wiki=Chris Mavinga|club=Rubin Kazan
+16|Kossi Agassa|GK|Togo|wiki=Kossi Agassa
+17|Mads Albæk|MF|Denmark|wiki=Mads Albæk
+19|Alexi Peuget|MF|France|wiki=Alexi Peuget
+20|Yann Benedick|MF|France
+22|Mickaël Tacalfred|DF|Guadeloupe|wiki=Mickaël Tacalfred
+23|Aïssa Mandi|DF|Algeria|wiki=Aïssa Mandi
+24|David Ngog|FW|France|wiki=David Ngog
+25|Anthony Weber|DF|France|wiki=Anthony Weber
+26|Omenuke Mfulu|MF|France|wiki=Omenuke Mfulu
+27|Christopher Glombard|DF|Martinique|wiki=Christopher Glombard
+28|Antoine Conte|DF|France|wiki=Antoine Conte
+29|Grejohn Kyei|FW|France
+30|Johny Placide|GK|Haiti|wiki=Johny Placide
+[loaned-out]
+18|Gaëtan Courtet|FW|France|wiki=Gaëtan Courtet|club=Brest
+20|Atila Turan|DF|Turkey|wiki=Atila Turan|club=Kasımpaşa

@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Norwich_City_F.C._season
+# verified: false
+# captain: Craig Fleming
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Robert Green|GK|England|wiki=Robert Green
+3|Adam Drury|DF|England|wiki=Adam Drury (footballer, born 1978)
+4|Graham Stuart|MF|England|wiki=Graham Stuart (footballer)
+5|Craig Fleming|DF|England|wiki=Craig Fleming
+6|Darren Huckerby|FW|England|wiki=Darren Huckerby
+7|Philip Mulryne|MF|Northern Ireland|wiki=Philip Mulryne
+8|Gary Holt|MF|Scotland|wiki=Gary Holt (footballer)
+9|Mattias Jonson|MF|Sweden|wiki=Mattias Jonson
+10|David Bentley|FW|England|wiki=David Bentley|club=Arsenal
+11|Jim Brennan|DF|Canada|wiki=Jim Brennan
+14|Leon McKenzie|FW|England|wiki=Leon McKenzie
+15|Youssef Safri|MF|Morocco|wiki=Youssef Safri
+16|Simon Charlton|DF|England|wiki=Simon Charlton
+17|Marc Edworthy|DF|England|wiki=Marc Edworthy
+18|Paul McVeigh|FW|Northern Ireland|wiki=Paul McVeigh
+19|Mathias Svensson|FW|Sweden|wiki=Mathias Svensson
+20|Damien Francis|MF|Jamaica|wiki=Damien Francis
+21|Darren Ward|GK|Wales|wiki=Darren Ward (footballer, born 1974)
+22|Ian Henderson|MF|England|wiki=Ian Henderson (footballer)
+23|Ryan Jarvis|FW|England|wiki=Ryan Jarvis
+24|Jason Shackell|DF|England|wiki=Jason Shackell
+26|Thomas Helveg|DF|Denmark|wiki=Thomas Helveg
+27|Gary Doherty|DF|Republic of Ireland|wiki=Gary Doherty
+30|Joe Lewis|GK|England|wiki=Joe Lewis (footballer, born 1987)
+36|Dean Ashton|FW|England|wiki=Dean Ashton
+[loaned-out]
+12|Paul Gallacher|GK|Scotland|wiki=Paul Gallacher|club=Sheffield Wednesday
+28|Danny Crow|FW|England|wiki=Danny Crow|club=Northampton Town
+[left]
+2|Keith Briggs|DF|England|wiki=Keith Briggs (footballer)|club=Stockport County
+4|Malky Mackay|DF|Scotland|wiki=Malky Mackay|club=West Ham United
+25|Zema Abbey|FW|England|wiki=Zema Abbey|club=Wycombe Wanderers
+-|Lee Blackburn|MF|England|wiki=Lee Blackburn|club=Cambridge United

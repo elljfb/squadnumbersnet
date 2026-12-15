@@ -1,0 +1,57 @@
+# source: https://en.wikipedia.org/wiki/Bologna_FC_1909
+# verified: false
+# captain: Riccardo Orsolini
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Łukasz Skorupski|GK|Poland|wiki=Łukasz Skorupski
+2|Emil Holm|DF|Sweden|wiki=Emil Holm (footballer)
+3|Arthur Theate|DF|Belgium|wiki=Arthur Theate|club=Eintracht Frankfurt
+4|Tommaso Pobega|MF|Italy|wiki=Tommaso Pobega
+5|Eivind Helland|DF|Norway|wiki=Eivind Helland
+6|Nikola Moro|MF|Croatia|wiki=Nikola Moro
+7|Riccardo Orsolini|FW|Italy|wiki=Riccardo Orsolini
+8|Mikel Amondarain|MF|Argentina|wiki=Mikel Amondarain
+9|Artem Dovbyk|FW|Ukraine|wiki=Artem Dovbyk|club=Roma
+10|Federico Bernardeschi|MF|Italy|wiki=Federico Bernardeschi
+11|Samuel Mbangula|FW|Belgium|wiki=Samuel Mbangula|club=Werder Bremen
+14|Torbjørn Heggem|DF|Norway|wiki=Torbjørn Heggem
+16|Nicolò Casale|DF|Italy|wiki=Nicolò Casale
+17|Oussama El Azzouzi|MF|Morocco|wiki=Oussama El Azzouzi
+18|Marco Libra|MF|Venezuela|wiki=Marco Libra
+19|Lewis Ferguson|MF|Scotland|wiki=Lewis Ferguson
+20|Nadir Zortea|DF|Italy|wiki=Nadir Zortea
+21|Jens Odgaard|MF|Denmark|wiki=Jens Odgaard
+22|Jay Enem|FW|Netherlands|wiki=Jay Enem
+23|Rahim Alhassane|DF|Niger|wiki=Rahim Alhassane
+25|Massimo Pessina|GK|Italy|wiki=Massimo Pessina
+28|Nicolò Cambiaghi|FW|Italy|wiki=Nicolò Cambiaghi
+29|Lorenzo De Silvestri|DF|Italy|wiki=Lorenzo De Silvestri
+33|Juan Miranda|DF|Spain|wiki=Juan Miranda (footballer)
+36|Matteo Darmian|DF|Italy|wiki=Matteo Darmian
+41|Martin Vitík|DF|Czech Republic|wiki=Martin Vitík
+77|Ukko Happonen|GK|Finland|wiki=Ukko Happonen
+91|Roberto Piccoli|FW|Italy|wiki=Roberto Piccoli|club=Fiorentina
+[loaned-out]
+-|Antoine N'Diaye|MF|Canada|wiki=Antoine N'Diaye|club=Casarano
+-|Antonio Raimondo|FW|Italy|wiki=Antonio Raimondo|club=Frosinone
+-|Benja Domínguez|FW|Argentina|wiki=Benja Domínguez|club=Sassuolo
+-|Bodin Tomašević|DF|Montenegro|wiki=Bodin Tomašević|club=Mantova
+-|Dimitar Papazov|DF|Bulgaria|wiki=Dimitar Papazov|club=Perugia
+-|Federico Cassa|MF|Italy|wiki=Federico Cassa|club=Catanzaro
+-|Flavio Ferrari|FW|Italy|wiki=Flavio Ferrari|club=Ostiamare
+-|Francesco Raffaelli|GK|Italy|wiki=Francesco Raffaelli|club=Alcione Milano
+-|Gennaro Anatriello|FW|Italy|wiki=Gennaro Anatriello|club=Lumezzane
+-|Jesper Karlsson|FW|Sweden|wiki=Jesper Karlsson|club=Servette
+-|Joaquín Sosa|DF|Uruguay|wiki=Joaquín Sosa|club=Colo-Colo
+-|Jonathan Rowe|FW|England|wiki=Jonathan Rowe (footballer, born 2003)|club=Atalanta
+-|Lorenzo Menegazzo|MF|Italy|wiki=Lorenzo Menegazzo|club=Lumezzane
+-|Luigi Caccavo|FW|Italy|wiki=Luigi Caccavo|club=Juve Stabia
+-|Mihajlo Ilić|DF|Serbia|wiki=Mihajlo Ilić|club=Cesena
+-|Nicola Bagnolini|GK|Italy|wiki=Nicola Bagnolini|club=Gubbio
+-|Niklas Pyyhtiä|MF|Finland|wiki=Niklas Pyyhtiä|club=Sudtirol
+-|Riccardo Stivanello|DF|Italy|wiki=Riccardo Stivanello|club=Südtirol
+-|Thijs Dallinga|FW|Netherlands|wiki=Thijs Dallinga|club=1. FC Köln
+-|Thomas Gillier|GK|Chile|wiki=Thomas Gillier|club=CF Montréal
+-|Tommaso Corazza|DF|Italy|wiki=Tommaso Corazza|club=Vicenza
+-|Tommaso Ebone|FW|Italy|wiki=Tommaso Ebone|club=Lumezzane
+-|Wisdom Amey|DF|Italy|wiki=Wisdom Amey|club=Frosinone

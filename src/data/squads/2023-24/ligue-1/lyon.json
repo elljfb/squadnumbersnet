@@ -1,0 +1,221 @@
+{
+  "season": "2023-24",
+  "competition": "ligue-1",
+  "team": "lyon",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Olympique_Lyonnais_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "mt73dy",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "qjnze9",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "xde762",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "bpd98g",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nb3e4v",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "a5d6sh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "h9q7y2",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "3z4wap",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "yqqn8r",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "8sz8cm",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ahm7wm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "nzrjcn",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jm3wzg",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "y7nwke",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "22b2aa",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "874mja",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "gjs2gy",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xbwe8w",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2wrbjh",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "rsnrvt",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "rxrz6s",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5zksmv",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "xp3vfc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rjtxrx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pkzqrk",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "k936fz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "k8ent3",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "24y4hh",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "dc6jdg",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "42mahe",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "xx3jac",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "5qt7mj",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "fw8e5z",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "tjwkq2",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "qdt35r",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "sa2we4",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "4fdb55",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "9h3wsh",
+      "status": "squad"
+    },
+    {
+      "number": 84,
+      "player": "z8gpmq",
+      "status": "squad"
+    },
+    {
+      "number": 98,
+      "player": "pbneq3",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "sh89sx",
+      "status": "loaned-out",
+      "otherClub": "Molenbeek"
+    },
+    {
+      "number": 31,
+      "player": "s3paf4",
+      "status": "loaned-out",
+      "otherClub": "Laval"
+    }
+  ]
+}

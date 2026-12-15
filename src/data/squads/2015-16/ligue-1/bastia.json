@@ -1,0 +1,150 @@
+{
+  "season": "2015-16",
+  "competition": "ligue-1",
+  "team": "bastia",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_SC_Bastia_season",
+  "verified": false,
+  "captain": "r5rtqn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9n5tzf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "cvra4a",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4dbfcs",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6mgk4x",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 7,
+      "player": "4n3zaa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "t59vnb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "b945rc",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6ze2f5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "jnsw6g",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "kjsy55",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ht9es9",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bgqm83",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kf68es",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "r5rtqn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "sw52xa",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "88eb96",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9dh5sy",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3k4tef",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wdx7bd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "8jtfjb",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "d6dhy3",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "aczps9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "p3tb6j",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "2mj5m8",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "evzfaj",
+      "status": "loaned-out",
+      "otherClub": "Samsunspor"
+    },
+    {
+      "number": null,
+      "player": "ksq7hb",
+      "status": "loaned-out",
+      "otherClub": "CA Bastia"
+    },
+    {
+      "number": null,
+      "player": "jpsetg",
+      "status": "loaned-out",
+      "otherClub": "Belfort"
+    }
+  ]
+}

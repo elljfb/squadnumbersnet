@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Celta_de_Vigo_season
+# verified: false
+# captain: Hugo Mallo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Álvarez|GK|Spain|wiki=Sergio Álvarez Conde
+2|Hugo Mallo|DF|Spain|wiki=Hugo Mallo
+3|Andreu Fontàs|DF|Spain|wiki=Andreu Fontàs
+4|David Costas|DF|Spain|wiki=David Costas
+5|Pape Cheikh Diop|MF|Spain|wiki=Pape Cheikh Diop
+6|Nemanja Radoja|MF|Serbia|wiki=Nemanja Radoja
+7|Maxi Gómez|FW|Uruguay|wiki=Maximiliano Gómez González
+8|Pablo Hernández|MF|Chile|wiki=Pedro Pablo Hernández
+9|John Guidetti|FW|Sweden|wiki=John Guidetti
+9|Lucas Boyé|FW|Argentina|wiki=Lucas Boyé
+10|Iago Aspas|FW|Spain|wiki=Iago Aspas
+11|Pione Sisto|MF|Denmark|wiki=Pione Sisto
+12|Claudio Beauvue|FW|Guadeloupe|wiki=Claudio Beauvue
+13|Rubén Blanco|GK|Spain|wiki=Rubén Blanco
+14|Stanislav Lobotka|MF|Slovakia|wiki=Stanislav Lobotka
+15|Róbert Mazáň|DF|Slovakia|wiki=Róbert Mazáň
+16|Jozabed|MF|Spain|wiki=Jozabed
+17|Andrew Hjulsager|MF|Denmark|wiki=Andrew Hjulsager
+18|Daniel Wass|MF|Denmark|wiki=Daniel Wass
+19|Jonny|DF|Spain|wiki=Jonathan Castro Otto
+20|Sergi Gómez|DF|Spain|wiki=Sergi Gómez
+21|Emre Mor|FW|Turkey|wiki=Emre Mor
+22|Gustavo Cabral|DF|Argentina|wiki=Gustavo Cabral
+24|Facundo Roncaglia|DF|Argentina|wiki=Facundo Roncaglia
+25|Iván Villar|GK|Spain|wiki=Iván Villar Martínez
+26|Brais Méndez|MF|Spain|wiki=Brais Méndez
+-|Dejan Dražić|MF|Serbia|wiki=Dejan Dražić

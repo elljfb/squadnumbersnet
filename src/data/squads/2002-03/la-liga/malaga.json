@@ -1,0 +1,153 @@
+{
+  "season": "2002-03",
+  "competition": "la-liga",
+  "team": "malaga",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_M%C3%A1laga_CF_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "8pygft",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "tcsn5t",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "fc26cm",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "z5skt7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "eaxj3b",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ck3t7x",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "2nyp6y",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "574qew",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qaswfh",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "tsx5v9",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "e3pw98",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "p573f4",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "q6pkw9",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jbdsq3",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "sgwnpc",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "jv6jgb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "vcd83s",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "5dd5dp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5cpa8t",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "q7rc3c",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "h5xasr",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "p7qysd",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xqc5j9",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "5sj577",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "vc29hk",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "7npay5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "snx472",
+      "status": "left",
+      "otherClub": "Córdoba",
+      "otherTeam": "cordoba"
+    },
+    {
+      "number": 10,
+      "player": "ykahdv",
+      "status": "left",
+      "otherClub": "Getafe",
+      "otherTeam": "getafe"
+    }
+  ]
+}

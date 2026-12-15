@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Ipswich_Town_F.C._season
+# verified: false
+# captain: Matt Holland
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Richard Wright|GK|England|wiki=Richard Wright (footballer)
+2|Fabian Wilnis|DF|Netherlands|wiki=Fabian Wilnis
+3|Jamie Clapham|DF|England|wiki=Jamie Clapham
+4|John McGreal|DF|England|wiki=John McGreal
+6|Mark Venus|DF|England|wiki=Mark Venus
+7|Jim Magilton|MF|Northern Ireland|wiki=Jim Magilton
+8|Matt Holland|MF|Republic of Ireland|wiki=Matt Holland
+9|David Johnson|FW|Jamaica|wiki=David Johnson (footballer, born 1976)
+10|James Scowcroft|FW|England|wiki=James Scowcroft
+11|Marcus Stewart|FW|England|wiki=Marcus Stewart
+12|Richard Naylor|FW|England|wiki=Richard Naylor
+14|Jermaine Wright|MF|England|wiki=Jermaine Wright
+15|John Scales|DF|England|wiki=John Scales
+16|Gary Croft|DF|England|wiki=Gary Croft
+17|Wayne Brown|DF|England|wiki=Wayne Brown (defender)
+19|Titus Bramble|DF|England|wiki=Titus Bramble
+20|Richard Logan|FW|England|wiki=Richard Logan (footballer, born 1982)
+21|Keith Branagan|GK|Republic of Ireland|wiki=Keith Branagan
+28|Nabil Abidallah|MF|Netherlands|wiki=Nabil Abidallah
+30|Martijn Reuser|MF|Netherlands|wiki=Martijn Reuser
+32|Hermann Hreiðarsson|DF|Iceland|wiki=Hermann Hreiðarsson
+33|Amir Karić|DF|Slovenia|wiki=Amir Karić
+34|Alun Armstrong|FW|England|wiki=Alun Armstrong (footballer)
+35|Mark Burchill|FW|Scotland|wiki=Mark Burchill|club=Celtic
+36|Chris Makin|DF|England|wiki=Chris Makin
+[left]
+17|Wayne Brown|DF|England|wiki=Wayne Brown (footballer, born August 1977)|club=Queens Park Rangers
+18|Jean-Manuel Thetis|DF|France|wiki=Jean-Manuel Thetis
+22|Stuart Niven|MF|Scotland|wiki=Stuart Niven|club=Barnet
+24|Neil Midgley|FW|England|wiki=Neil Midgley (footballer)|club=Barnet

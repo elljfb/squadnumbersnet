@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Aston_Villa_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Brad Guzan|GK|United States|wiki=Brad Guzan
+2|Nathan Baker|DF|England|wiki=Nathan Baker (footballer)
+3|Joe Bennett|DF|England|wiki=Joe Bennett (footballer)
+4|Ron Vlaar|DF|Netherlands|wiki=Ron Vlaar
+5|Jores Okore|DF|Denmark|wiki=Jores Okore
+6|Ciaran Clark|DF|Republic of Ireland|wiki=Ciaran Clark
+7|Leandro Bacuna|MF|Curaçao|wiki=Leandro Bacuna
+8|Tom Cleverley|MF|England|wiki=Tom Cleverley
+9|Scott Sinclair|FW|England|wiki=Scott Sinclair
+10|Andreas Weimann|FW|Austria|wiki=Andreas Weimann
+11|Gabriel Agbonlahor|FW|England|wiki=Gabriel Agbonlahor
+12|Joe Cole|MF|England|wiki=Joe Cole
+13|Jed Steer|GK|England|wiki=Jed Steer
+14|Philippe Senderos|DF|Switzerland|wiki=Philippe Senderos
+15|Ashley Westwood|MF|England|wiki=Ashley Westwood (footballer, born 1990)
+16|Fabian Delph|MF|England|wiki=Fabian Delph
+17|Chris Herd|MF|Australia|wiki=Chris Herd
+18|Kieran Richardson|FW|England|wiki=Kieran Richardson
+19|Darren Bent|FW|England|wiki=Darren Bent
+20|Christian Benteke|FW|Belgium|wiki=Christian Benteke
+21|Alan Hutton|DF|Scotland|wiki=Alan Hutton
+22|Gary Gardner|MF|England|wiki=Gary Gardner
+23|Aly Cissokho|DF|France|wiki=Aly Cissokho
+24|Carlos Sánchez|MF|Colombia|wiki=Carlos Sánchez Moreno
+25|Carles Gil|MF|Spain|wiki=Carles Gil
+27|Libor Kozák|FW|Czech Republic|wiki=Libor Kozák
+28|Charles N'Zogbia|FW|France|wiki=Charles N'Zogbia
+29|Rushian Hepburn-Murphy|FW|England|wiki=Rushian Hepburn-Murphy
+31|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+32|Janoi Donacien|DF|Saint Lucia|wiki=Janoi Donacien
+34|Matthew Lowton|DF|England|wiki=Matthew Lowton
+35|Enda Stevens|DF|Republic of Ireland|wiki=Enda Stevens
+37|Callum Robinson|FW|England|wiki=Callum Robinson
+38|Graham Burke|FW|Republic of Ireland|wiki=Graham Burke
+39|Riccardo Calder|FW|England|wiki=Riccardo Calder
+40|Jack Grealish|FW|England|wiki=Jack Grealish
+-|Aleksandar Tonev|FW|Bulgaria|wiki=Aleksandar Tonev
+-|Antonio Luna|DF|Spain|wiki=Antonio Luna (footballer)
+-|Nicklas Helenius|FW|Denmark|wiki=Nicklas Helenius
+-|Yacouba Sylla|MF|Mali|wiki=Yacouba Sylla

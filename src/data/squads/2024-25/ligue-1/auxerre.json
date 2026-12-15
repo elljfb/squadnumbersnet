@@ -1,0 +1,155 @@
+{
+  "season": "2024-25",
+  "competition": "ligue-1",
+  "team": "auxerre",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_AJ_Auxerre_season",
+  "verified": false,
+  "captain": "82ntay",
+  "entries": [
+    {
+      "number": 3,
+      "player": "8qcp4f",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "82ntay",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "v42b7b",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6djsng",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "z2he6h",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zfdt2f",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5c8tpv",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "tj369f",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8q95vh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "xvangk",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ar38ff",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "xgz9x5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "sbkcac",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qjnze9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "fpq9sp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pkkqj3",
+      "status": "squad",
+      "otherClub": "Wolverhampton Wanderers",
+      "otherTeam": "wolverhampton-wanderers"
+    },
+    {
+      "number": 24,
+      "player": "h5cxee",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "bs234f",
+      "status": "squad",
+      "otherClub": "Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": 26,
+      "player": "vmv6pz",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "7cn8hk",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "jrmnan",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "yfjsr6",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "7mv8c9",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "3gtvt5",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "qb9mtp",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "n4snnw",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "a4yg84",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "r3775k",
+      "status": "loaned-out",
+      "otherClub": "Annecy"
+    }
+  ]
+}

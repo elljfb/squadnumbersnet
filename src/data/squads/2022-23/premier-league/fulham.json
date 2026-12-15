@@ -1,0 +1,224 @@
+{
+  "season": "2022-23",
+  "competition": "premier-league",
+  "team": "fulham",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Fulham_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "bf9fa5",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vtd8g2",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pqy8em",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "q32bd2",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "9jf862",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ehkcpw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "k7kt5q",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "9ckq53",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6whx7t",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "c5nef6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "q9srde",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "7qsg8e",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "pascc2",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "swvs5c",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "pfy576",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "grp7a6",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tgfp68",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8vk2g2",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "9xdq3b",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "yy66g4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "hp33jx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "th76z7",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tx84af",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ax8zph",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9kqwyx",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "d7jpkf",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "7gt6mb",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "xb9zt6",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "jvcg93",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "7xqc3z",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "7wwap6",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "9yy79q",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "z4apbx",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "kbw9hx",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "kszmy6",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "g5gnnc",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "5dfyqj",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "rcjpqg",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "f6869r",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "bpxw9p",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "52e5sf",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "7hf9jc",
+      "status": "squad"
+    },
+    {
+      "number": 65,
+      "player": "w4bdhk",
+      "status": "squad"
+    }
+  ]
+}

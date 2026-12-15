@@ -1,0 +1,204 @@
+{
+  "season": "2004-05",
+  "competition": "la-liga",
+  "team": "albacete",
+  "source": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Albacete_Balompi%C3%A9_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "ejaavz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "7dsjhj",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kfqd39",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "gg5zcw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "8zsnyj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "g7jb6v",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 7,
+      "player": "jcgyt9",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "g4kb44",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "74hxne",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 9,
+      "player": "pefgs9",
+      "status": "squad",
+      "otherClub": "Deportivo La Coruña"
+    },
+    {
+      "number": 10,
+      "player": "64x3x6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "r8fera",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "x7xtsq",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "pcf7w4",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "9dyfbr",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "69geqe",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ms2ej5",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "9q8y66",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kyjkrf",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "gk2e24",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "jr8xcr",
+      "status": "squad",
+      "otherClub": "Internazionale"
+    },
+    {
+      "number": 21,
+      "player": "t5p2fx",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wwe254",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "46tmwh",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "fg6fhv",
+      "status": "squad",
+      "otherClub": "Deportivo La Coruña"
+    },
+    {
+      "number": 25,
+      "player": "bp5ftm",
+      "status": "squad",
+      "otherClub": "Real Zaragoza"
+    },
+    {
+      "number": 26,
+      "player": "kcc3wy",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "32y6am",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "arrq93",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "pzjxn5",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "zf24mm",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "twn2d7",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "2wahx6",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "kh3x24",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "2zacc4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "vgt9vb",
+      "status": "squad",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": null,
+      "player": "kc6vcc",
+      "status": "squad"
+    }
+  ]
+}

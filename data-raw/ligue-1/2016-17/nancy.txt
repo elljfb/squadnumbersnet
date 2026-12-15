@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_AS_Nancy_Lorraine_season
+# verified: false
+# captain: Youssouf Hadji
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Syarhey Chernik|GK|Belarus|wiki=Syarhey Chernik
+2|Clément Lenglet|DF|France|wiki=Clément Lenglet
+3|Tobias Badila|DF|France|wiki=Tobias Badila
+4|Modou Diagne|DF|Senegal|wiki=Modou Diagne
+5|Alou Diarra|MF|France|wiki=Alou Diarra
+6|Youssef Aït Bennasser|MF|Morocco|wiki=Youssef Aït Bennasser|club=Monaco
+7|Antony Robic|MF|France|wiki=Antony Robic
+8|Vincent Marchetti|MF|France|wiki=Vincent Marchetti
+9|Maurice Dalé|FW|France|wiki=Maurice Dalé
+10|Issiar Dia|FW|Senegal|wiki=Issiar Dia
+11|Karim Coulibaly|MF|France|wiki=Karim Coulibaly (footballer, born 1993)
+12|Christophe Mandanne|FW|France|wiki=Christophe Mandanne
+13|Serge N'Guessan|MF|Ivory Coast|wiki=Serge N'Guessan
+14|Joffrey Cuffaut|DF|France|wiki=Joffrey Cuffaut
+15|Youssouf Hadji|FW|Morocco|wiki=Youssouf Hadji
+16|Guy N'dy Assembé|GK|Cameroon|wiki=Guy N'dy Assembé
+17|Faitout Maouassa|DF|France|wiki=Faitout Maouassa
+18|Dialo Guidileye|MF|Mauritania|wiki=Diallo Guidileye
+19|Loïc Puyo|MF|France|wiki=Loïc Puyo
+20|Michaël Chrétien|DF|Morocco|wiki=Michaël Chrétien Basser
+22|Yann Mabella|FW|France|wiki=Yann Mabella
+23|Anthony Koura|FW|France|wiki=Anthony Koura
+24|Erick Cabaco|DF|Uruguay|wiki=Erick Cabaco|club=Nacional
+25|Benoît Pedretti|MF|France|wiki=Benoît Pedretti
+26|Vincent Muratori|DF|France|wiki=Vincent Muratori
+28|Julien Cétout|DF|France|wiki=Julien Cétout
+30|Alexandre Menay|GK|France
+-|Arnaud Lusamba|MF|France|wiki=Arnaud Lusamba
+-|Quentin Beunardeau|GK|France|wiki=Quentin Beunardeau|club=Tubize
+[loaned-out]
+-|Alexis Busin|FW|France|wiki=Alexis Busin|club=Clermont

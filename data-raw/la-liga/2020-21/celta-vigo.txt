@@ -1,0 +1,52 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_RC_Celta_de_Vigo_season
+# verified: false
+# captain: Hugo Mallo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Iván Villar|GK|Spain|wiki=Iván Villar
+2|Hugo Mallo|DF|Spain|wiki=Hugo Mallo
+3|David Costas|DF|Spain|wiki=David Costas
+4|Néstor Araujo|DF|Mexico|wiki=Néstor Araujo
+5|Okay Yokuşlu|MF|Turkey|wiki=Okay Yokuşlu
+6|Denis Suárez|MF|Spain|wiki=Denis Suárez
+8|Fran Beltrán|MF|Spain|wiki=Fran Beltrán
+9|Nolito|FW|Spain|wiki=Nolito
+10|Iago Aspas|FW|Spain|wiki=Iago Aspas
+11|Emre Mor|FW|Turkey|wiki=Emre Mor
+12|Facundo Ferreyra|FW|Argentina|wiki=Facundo Ferreyra
+13|Rubén Blanco|GK|Spain|wiki=Rubén Blanco
+14|Renato Tapia|MF|Peru|wiki=Renato Tapia
+15|Lucas Olaza|DF|Uruguay|wiki=Lucas Olaza|club=Boca Juniors
+16|Jorge Sáenz|DF|Spain|wiki=Jorge Sáenz|club=Valencia
+16|Jorge Sáenz|DF|Spain|wiki=Jorge Sáenz de Miera Colmeiro
+17|David Juncà|DF|Spain|wiki=David Juncà
+18|Joseph Aidoo|DF|Ghana|wiki=Joseph Aidoo (Ghanaian footballer)
+19|Aarón Martín|DF|Spain|wiki=Aarón Martín (footballer, born 1997)|club=Mainz 05
+20|Kevin|DF|Spain|wiki=Kevin Vázquez Comesaña
+21|Augusto Solari|MF|Argentina|wiki=Augusto Solari
+22|Santi Mina|FW|Spain|wiki=Santi Mina
+23|Brais Méndez|MF|Spain|wiki=Brais Méndez
+24|Jeison Murillo|DF|Colombia|wiki=Jeison Murillo|club=Sampdoria
+25|Sergio|GK|Spain|wiki=Sergio Álvarez (footballer, born 1986)
+25|Sergio|GK|Spain|wiki=Sergio Álvarez Conde
+26|Iago Domínguez|GK|Spain|wiki=Iago Domínguez Rodríguez
+27|Miguel Baeza|MF|Spain|wiki=Miguel Baeza (footballer)
+28|Diego Pampín|DF|Spain|wiki=Diego Pampín
+29|José Fontán|DF|Spain|wiki=José Fontán
+31|Gabri Veiga|MF|Spain|wiki=Gabri Veiga
+32|Miguel Rodríguez|FW|Spain|wiki=Miguel Rodríguez (footballer, born April 2003)
+34|Sergio Carreira|DF|Spain|wiki=Sergio Carreira
+35|Raúl Blanco|MF|Spain|wiki=Raúl Blanco Juncal
+36|Alfon|FW|Spain|wiki=Alfonso González Martínez|club=Albacete
+36|Alfon|FW|Spain|wiki=Alfon (footballer)
+38|Lautaro De León|FW|Uruguay|wiki=Lautaro De León
+39|Jordan Holsgrove|MF|Scotland|wiki=Jordan Holsgrove
+40|Carlos Domínguez|DF|Spain|wiki=Carlos Domínguez Cáceres
+40|Carlos Domínguez|DF|Spain
+44|Hugo Sotelo|MF|Spain|wiki=Hugo Sotelo
+[loaned-out]
+-|Álvaro Vadillo|FW|Spain|wiki=Álvaro Vadillo|club=Espanyol
+-|Gabriel Fernández|FW|Uruguay|wiki=Gabriel Fernández (footballer, born 1994)|club=Zaragoza
+-|Jozabed|MF|Spain|wiki=Jozabed|club=Málaga
+-|Juan Hernández|FW|Spain|wiki=Juan Hernández García|club=Sabadell
+-|Ruly|GK|Spain|wiki=Raúl García González|club=Unionistas

@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# captain: Fran
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|José Francisco Molina|GK|Spain|wiki=José Francisco Molina
+2|Manuel Pablo|DF|Spain|wiki=Manuel Pablo
+3|Enrique Romero|DF|Spain|wiki=Enrique Romero
+4|Noureddine Naybet|DF|Morocco|wiki=Noureddine Naybet
+5|César Martín|DF|Spain|wiki=César Martín
+6|Mauro Silva|MF|Brazil|wiki=Mauro Silva
+7|Roy Makaay|FW|Netherlands|wiki=Roy Makaay
+8|Djalminha|MF|Brazil|wiki=Djalminha
+9|Diego Tristán|FW|Spain|wiki=Diego Tristán
+10|Fran|MF|Spain|wiki=Fran (footballer, born 1969)
+11|José Amavisca|MF|Spain|wiki=José Amavisca
+12|Lionel Scaloni|MF|Argentina|wiki=Lionel Scaloni
+13|Nuno Espírito Santo|GK|Portugal|wiki=Nuno Espírito Santo
+14|Emerson|MF|Brazil|wiki=Emerson (footballer, born 1972)
+15|Joan Capdevila|DF|Spain|wiki=Joan Capdevila
+16|Sergio|MF|Spain|wiki=Sergio (footballer, born 1976)
+17|Walter Pandiani|FW|Uruguay|wiki=Walter Pandiani
+18|Víctor Sánchez|MF|Spain|wiki=Víctor Sánchez (footballer, born 1976)
+19|Goran Đorović|DF|FR Yugoslavia|wiki=Goran Đorović
+20|Donato|MF|Spain|wiki=Donato (footballer)
+21|Juan Carlos Valerón|MF|Spain|wiki=Juan Carlos Valerón
+22|Hélder|DF|Portugal|wiki=Hélder (footballer, born 1971)
+23|Aldo Duscher|MF|Argentina|wiki=Aldo Duscher
+24|Héctor|DF|Spain|wiki=Héctor Berenguel
+25|José Manuel|MF|Spain|wiki=José Manuel Colmenero Crespo
+26|Dani Mallo|GK|Spain|wiki=Dani Mallo
+-|César Sampaio|MF|Brazil|wiki=César Sampaio
+-|Changui|FW|Spain|wiki=Changui (footballer)
+[loaned-out]
+-|Fernando|MF|Spain|wiki=Fernando Sánchez Cipitria|club=Osasuna
+-|Iván Pérez|FW|Spain|wiki=Iván Pérez (footballer, born 1976)|club=Leganés
+-|Jaime|MF|Spain|wiki=Jaime Sánchez Fernández|club=Tenerife
+-|Manel|DF|Spain|wiki=Manel (footballer, born 1971)|club=Tenerife
+-|Sebastian Abreu|FW|Uruguay|wiki=Sebastian Abreu|club=Cruz Azul
+-|Turu Flores|FW|Argentina|wiki=José Oscar Flores|club=Real Valladolid
+[left]
+-|Sebastian Abreu|FW|Uruguay|wiki=Sebastian Abreu|club=Nacional

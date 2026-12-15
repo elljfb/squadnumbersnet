@@ -1,0 +1,42 @@
+# source: https://it.wikipedia.org/wiki/Fu%C3%9Fball-Club_St._Pauli_von_1910_2024-2025
+# verified: false
+# captain: Jackson Irvine
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Ben Voll|GK|Germany
+2|Manōlīs Saliakas|DF|Greece|wiki=Manolis Saliakas
+3|Karol Mets|DF|Estonia|wiki=Karol Mets
+4|David Nemeth|DF|Austria|wiki=David Nemeth
+5|Hauke Wahl|DF|Germany|wiki=Hauke Wahl
+6|James Sands|MF|United States|wiki=James Sands
+7|Jackson Irvine|MF|Australia|wiki=Jackson Irvine
+8|Eric Smith|MF|Sweden|wiki=Eric Smith (Swedish footballer)
+9|Abdoulie Ceesay|FW|Gambia|wiki=Abdoulie Ceesay
+10|Danel Sinani|FW|Luxembourg|wiki=Danel Sinani
+11|Johannes Eggestein|FW|Germany|wiki=Johannes Eggestein
+13|Noah Weisshaupt|FW|Germany|wiki=Noah Weißhaupt
+14|Fin Stevens|DF|Wales
+16|Carlo Boukhalfa|MF|Germany|wiki=Carlo Boukhalfa
+17|Dapo Afolayan|FW|England|wiki=Dapo Afolayan
+18|Scott Banks|FW|Scotland|wiki=Scott Banks
+19|Andreas Albers|FW|Denmark|wiki=Andreas Albers
+20|Erik Ahlstrand|MF|Sweden|wiki=Erik Ahlstrand
+21|Lars Ritzka|DF|Germany|wiki=Lars Ritzka
+22|Nikola Vasilj|GK|Bosnia and Herzegovina|wiki=Nikola Vasilj
+23|Philipp Treu|DF|Germany|wiki=Philipp Treu
+24|Connor Metcalfe|MF|Australia|wiki=Connor Metcalfe
+25|Adam Dźwigała|DF|Poland|wiki=Adam Dźwigała
+26|Elias Saad|FW|Germany|wiki=Elias Saad
+27|Simon Zoller|FW|Germany|wiki=Simon Zoller
+28|Sören Ahlers|GK|Germany
+29|Morgan Guilavogui|FW|Guinea|wiki=Morgan Guilavogui
+30|Sascha Burchert|GK|Germany|wiki=Sascha Burchert
+32|Eric Oelschlägel|GK|Germany|wiki=Eric Oelschlägel
+34|Muhammad Dahaba|DF|Germany
+38|Romeo Aigbekaen|FW|Germany
+39|Robert Wagner|MF|Germany|wiki=Robert Wagner (footballer)
+42|Marwin Schmitz|MF|Germany
+44|Siebe Van der Heyden|DF|Belgium|wiki=Siebe Van der Heyden
+[left]
+33|Maurides|FW|Brazil|wiki=Maurides

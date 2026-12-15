@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_US_Sassuolo_Calcio_season
+# verified: false
+# captain: Francesco Magnanelli
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alberto Pomini|GK|Italy|wiki=Alberto Pomini
+3|Alessandro Longhi|DF|Italy|wiki=Alessandro Longhi (footballer)
+4|Francesco Magnanelli|MF|Italy|wiki=Francesco Magnanelli
+5|Luca Antei|DF|Italy|wiki=Luca Antei
+6|Raman Chibsah|MF|Ghana|wiki=Yussif Raman Chibsah
+7|Simone Missiroli|MF|Italy|wiki=Simone Missiroli
+8|Davide Biondini|MF|Italy|wiki=Davide Biondini
+10|Simone Zaza|FW|Italy|wiki=Simone Zaza
+11|Šime Vrsaljko|DF|Croatia|wiki=Šime Vrsaljko
+13|Lorenzo Ariaudo|DF|Italy|wiki=Lorenzo Ariaudo
+14|Anastasios Donis|FW|Greece|wiki=Anastasios Donis
+14|Leonardo Pavoletti|FW|Italy|wiki=Leonardo Pavoletti
+15|Francesco Acerbi|DF|Italy|wiki=Francesco Acerbi
+16|Ciro Polito|GK|Italy|wiki=Ciro Polito
+17|Nicola Sansone|FW|Italy|wiki=Nicola Sansone
+19|Saphir Taïder|MF|Algeria|wiki=Saphir Taïder|club=Internazionale
+20|Paolo Bianco|DF|Italy|wiki=Paolo Bianco
+21|Leonardo Fontanesi|DF|Italy|wiki=Leonardo Fontanesi
+21|Thomas Manfredini|DF|Italy|wiki=Thomas Manfredini
+23|Marcello Gazzola|DF|Italy|wiki=Marcello Gazzola
+25|Domenico Berardi|FW|Italy|wiki=Domenico Berardi|club=Juventus
+26|Emanuele Terranova|DF|Italy|wiki=Emanuele Terranova
+28|Paolo Cannavaro|DF|Italy|wiki=Paolo Cannavaro
+30|Dejan Lazarević|FW|Slovenia|wiki=Dejan Lazarević (footballer)|club=Chievo
+31|Federico Peluso|DF|Italy|wiki=Federico Peluso
+32|Cesare Natali|DF|Italy|wiki=Cesare Natali
+33|Matteo Brighi|MF|Italy|wiki=Matteo Brighi
+47|Andrea Consigli|GK|Italy|wiki=Andrea Consigli
+79|Gianluca Pegolo|GK|Italy|wiki=Gianluca Pegolo
+83|Antonio Floro Flores|FW|Italy|wiki=Antonio Floro Flores
+95|Ettore Gliozzi|FW|Italy|wiki=Ettore Gliozzi
+99|Sergio Floccari|FW|Italy|wiki=Sergio Floccari

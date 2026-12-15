@@ -1,0 +1,193 @@
+{
+  "season": "2009-10",
+  "competition": "premier-league",
+  "team": "burnley",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Burnley_F.C._season",
+  "verified": false,
+  "captain": "p7zw3c",
+  "entries": [
+    {
+      "number": 1,
+      "player": "rzd6fv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "n7a7xn",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "wftnc7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ca65k8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "p7zw3c",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "d4p2tm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ng6qyn",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mqrw7f",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2fazwk",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "cw9fea",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "g6yv5f",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ybm3jh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "rfpw3f",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xnyy83",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "yz3t3d",
+      "status": "squad",
+      "otherClub": "Barnsley",
+      "otherTeam": "barnsley"
+    },
+    {
+      "number": 20,
+      "player": "gjxrs2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "edpngk",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bwkyzh",
+      "status": "squad",
+      "otherClub": "Portsmouth",
+      "otherTeam": "portsmouth"
+    },
+    {
+      "number": 23,
+      "player": "wdxgp6",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xhaszp",
+      "status": "squad",
+      "otherClub": "Hamilton Academical"
+    },
+    {
+      "number": 25,
+      "player": "r9mgmg",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "85z4kv",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8s3d8d",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "brnded",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "zvcpf9",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "n77kmt",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "tzbhvs",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "js84pz",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "f96agp",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "54qseh",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "gvzn57",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "daj3qa",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "zgf4ay",
+      "status": "squad",
+      "otherClub": "Grimsby Town"
+    },
+    {
+      "number": 40,
+      "player": "twbxg3",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "cm7nax",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    }
+  ]
+}

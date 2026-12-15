@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Aston_Villa_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Bosnich|GK|Australia|wiki=Mark Bosnich
+2|Gary Charles|DF|England|wiki=Gary Charles
+3|Steve Staunton|DF|Republic of Ireland|wiki=Steve Staunton
+4|Gareth Southgate|DF|England|wiki=Gareth Southgate
+5|Paul McGrath|DF|Republic of Ireland|wiki=Paul McGrath (footballer)
+6|Andy Townsend|MF|Republic of Ireland|wiki=Andy Townsend
+7|Ian Taylor|MF|England|wiki=Ian Taylor (footballer, born 1968)
+8|Mark Draper|MF|England|wiki=Mark Draper
+9|Savo Milošević|FW|FR Yugoslavia|wiki=Savo Milošević
+10|Dwight Yorke|FW|Trinidad and Tobago|wiki=Dwight Yorke
+11|Tommy Johnson|FW|England|wiki=Tommy Johnson (footballer, born 1971)
+12|Julian Joachim|FW|England|wiki=Julian Joachim
+13|Michael Oakes|GK|England|wiki=Michael Oakes
+14|Alan Wright|DF|England|wiki=Alan Wright
+15|Fernando Nélson|DF|Portugal|wiki=Fernando Nélson
+16|Ugo Ehiogu|DF|England|wiki=Ugo Ehiogu
+17|Lee Hendrie|MF|England|wiki=Lee Hendrie
+18|Carl Tiler|DF|England|wiki=Carl Tiler
+19|Gareth Farrelly|MF|Republic of Ireland|wiki=Gareth Farrelly
+20|Riccardo Scimeca|DF|England|wiki=Riccardo Scimeca
+22|Phil King|DF|England|wiki=Phil King (footballer)
+23|Neil Davis|FW|England|wiki=Neil Davis (footballer)
+24|Scott Murray|MF|Scotland|wiki=Scott Murray (footballer, born 1974)
+26|Saša Ćurčić|MF|FR Yugoslavia|wiki=Saša Ćurčić
+27|David Hughes|DF|Wales|wiki=David Hughes (footballer, born 1978)
+30|Adam Rachel|GK|England|wiki=Adam Rachel
+31|Stuart Brock|GK|England|wiki=Stuart Brock
+-|Franz Carr|FW|England|wiki=Franz Carr

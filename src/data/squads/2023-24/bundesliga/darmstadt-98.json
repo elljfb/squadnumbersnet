@@ -1,0 +1,192 @@
+{
+  "season": "2023-24",
+  "competition": "bundesliga",
+  "team": "darmstadt-98",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_SV_Darmstadt_98_season",
+  "verified": false,
+  "captain": "gmrqdg",
+  "entries": [
+    {
+      "number": 1,
+      "player": "gmrqdg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "2ehhbh",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5s48bx",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "cvd942",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "56pwtq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jbjapw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "b9erf4",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5whdcc",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "3rxef5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "8yp4yn",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "58y2cp",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "pdz5my",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "pwqmwk",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "s5s3rf",
+      "status": "squad",
+      "otherClub": "Hoffenheim"
+    },
+    {
+      "number": 18,
+      "player": "5ynkhw",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "eeq3ns",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "84m2wf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "sthnqh",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "8rzewq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "p5kbbb",
+      "status": "squad",
+      "otherClub": "Stuttgart"
+    },
+    {
+      "number": 25,
+      "player": "87tvs6",
+      "status": "squad",
+      "otherClub": "Bochum"
+    },
+    {
+      "number": 26,
+      "player": "7h6rh8",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "vmcsrz",
+      "status": "squad",
+      "otherClub": "Union Berlin",
+      "otherTeam": "union-berlin"
+    },
+    {
+      "number": 28,
+      "player": "vcxnpz",
+      "status": "squad",
+      "otherClub": "Wolfsburg"
+    },
+    {
+      "number": 29,
+      "player": "bqcxgs",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "sqadcr",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "3g9pcb",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "mfpw4e",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "h5x5fs",
+      "status": "squad",
+      "otherClub": "Schalke 04",
+      "otherTeam": "schalke-04"
+    },
+    {
+      "number": 42,
+      "player": "6erxe6",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "jxsbme",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4x94p3",
+      "status": "loaned-out",
+      "otherClub": "1. FC Kaiserslautern",
+      "otherTeam": "kaiserslautern"
+    },
+    {
+      "number": null,
+      "player": "v8x7d7",
+      "status": "loaned-out",
+      "otherClub": "Hallescher FC"
+    },
+    {
+      "number": null,
+      "player": "j4kkmg",
+      "status": "loaned-out",
+      "otherClub": "Union Titus Pétange"
+    }
+  ]
+}

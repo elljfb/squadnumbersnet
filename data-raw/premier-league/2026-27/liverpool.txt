@@ -1,0 +1,41 @@
+# asOf: 2026-09-01
+# source: https://en.wikipedia.org/wiki/Liverpool_F.C.
+# verified: false
+# captain: Virgil van Dijk
+[squad]
+1|Alisson Becker|GK|Brazil
+2|Joe Gomez|DF|England
+3|Wataru Endo|MF|Japan
+4|Virgil van Dijk|DF|Netherlands
+5|Jérémy Jacquet|DF|France
+6|Milos Kerkez|DF|Hungary
+7|Florian Wirtz|MF|Germany
+8|Dominik Szoboszlai|MF|Hungary
+9|Alexander Isak|FW|Sweden
+10|Alexis Mac Allister|MF|Argentina
+12|Conor Bradley|DF|Northern Ireland
+14|Federico Chiesa|FW|Italy
+15|Giovanni Leoni|DF|Italy
+18|Cody Gakpo|FW|Netherlands
+21|Kostas Tsimikas|DF|Greece
+22|Hugo Ekitike|FW|France
+23|Víctor Muñoz|FW|Spain
+25|Giorgi Mamardashvili|GK|Georgia
+28|Freddie Woodman|GK|England
+29|Bradley Barcola|FW|France
+30|Jeremie Frimpong|DF|Netherlands
+33|Ronald Araújo|DF|Uruguay|loan=Barcelona
+38|Ryan Gravenberch|MF|Netherlands
+42|Trey Nyoni|MF|England
+44|Luke Chambers|DF|England
+53|James McConnell|MF|England
+56|Vítězslav Jaroš|GK|Czech Republic
+67|Lewis Koumas|FW|Wales
+73|Rio Ngumoha|FW|England
+76|Jayden Danns|FW|England
+95|Harvey Davies|GK|England
+[loaned-out]
+19|Harvey Elliott|MF|England|loan=Valencia
+41|Ármin Pécsi|GK|Hungary|loan=TSV Hartberg
+47|Calvin Ramsay|DF|Scotland|loan=St Mirren
+83|Ifeanyi Ndukwe|DF|Austria|loan=Levante

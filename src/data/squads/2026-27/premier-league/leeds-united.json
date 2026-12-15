@@ -1,0 +1,161 @@
+{
+  "season": "2026-27",
+  "competition": "premier-league",
+  "team": "leeds-united",
+  "asOf": "2026-09-02",
+  "source": "https://en.wikipedia.org/wiki/Leeds_United_F.C.",
+  "verified": false,
+  "captain": "fsy3d3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "7kcngh",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "yrc5mh",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3aasv2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "fsy3d3",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nqvbe4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "wqzfv3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "yy66g4",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "hx9vb3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "825qqh",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "9ckq53",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "nc9y2k",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "d6kws3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jyjsep",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "c6hcc9",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "3qg5z8",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "9r4vhy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "z2bqxc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "mdyxxq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "x75tqd",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "3834ga",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "csqmqc",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "syyjt4",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "7vqj8r",
+      "status": "squad"
+    },
+    {
+      "number": 65,
+      "player": "cgh2en",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "vdcn92",
+      "status": "loaned-out"
+    },
+    {
+      "number": 33,
+      "player": "4skapn",
+      "status": "loaned-out"
+    },
+    {
+      "number": 42,
+      "player": "4bav8c",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "pkzqrk",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "jmt9gg",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "9gz27m",
+      "status": "loaned-out"
+    }
+  ]
+}

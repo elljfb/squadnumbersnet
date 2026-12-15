@@ -1,0 +1,198 @@
+{
+  "season": "2021-22",
+  "competition": "la-liga",
+  "team": "granada",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Granada_CF_season",
+  "verified": false,
+  "captain": "va9kvs",
+  "entries": [
+    {
+      "number": 1,
+      "player": "997x2c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "mgsjzd",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 3,
+      "player": "y39jxh",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tdh8hj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zdgdqx",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "3kpecx",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "pna2mp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "g6bgg4",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ycf7pg",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fykt37",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "rnxqtr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "rv5r9t",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "gfwh7g",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "c698v8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "yznmd2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "va9kvs",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "4xtyet",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ahjexp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ak7gwy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "66cjaj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "5egveq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "6bzeeg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4s6n3h",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "db4s6c",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4s47sq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "entm65",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "d5qzep",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "gzsz7y",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": null,
+      "player": "8g4zg4",
+      "status": "loaned-out",
+      "otherClub": "Paços Ferreira"
+    },
+    {
+      "number": null,
+      "player": "5z3qew",
+      "status": "loaned-out",
+      "otherClub": "Famalicão"
+    },
+    {
+      "number": null,
+      "player": "d5gtz7",
+      "status": "loaned-out",
+      "otherClub": "Barcelona B"
+    },
+    {
+      "number": null,
+      "player": "4nnrjn",
+      "status": "loaned-out",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    },
+    {
+      "number": null,
+      "player": "8th3xb",
+      "status": "loaned-out",
+      "otherClub": "Cruz Azul"
+    },
+    {
+      "number": null,
+      "player": "cfcc2a",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": null,
+      "player": "58nc3h",
+      "status": "loaned-out",
+      "otherClub": "Lugo"
+    }
+  ]
+}

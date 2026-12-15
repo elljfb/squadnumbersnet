@@ -1,0 +1,37 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2003-2004_du_Montpellier_H%C3%A9rault_Sport_Club
+# verified: false
+# captain: Bruno Carotti
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Rudy Riou|GK|France|wiki=Rudy Riou
+2|Sébastien Michalowski|DF|France|wiki=Sébastien Michalowski
+3|Serge Blanc|DF|France|wiki=Serge Blanc (footballer)
+4|Thierry Gathuessi|DF|France|wiki=Thierry Gathuessi
+5|Mansour Assoumani|DF|Mali|wiki=Mansour Assoumani
+6|Nenad Džodić|DF|Serbia|wiki=Nenad Džodić
+7|Geoffrey Doumeng|MF|France|wiki=Geoffrey Doumeng
+8|Pierre Laigle|MF|France|wiki=Pierre Laigle
+9|Jean-Mathieu Descamps|MF|France|wiki=Jean-Mathieu Descamps
+10|Bertrand Robert|MF|France|wiki=Bertrand Robert
+11|Fodé Mansaré|FW|Guinea|wiki=Fodé Mansaré
+12|Abdoulaye Cissé|FW|Burkina Faso|wiki=Abdoulaye Cissé (footballer, born 1983)
+13|Fatih Atik|MF|France|wiki=Fatih Atik
+14|Nozomi Hiroyama|MF|Japan|wiki=Nozomi Hiroyama
+15|Jérôme Lafourcade|FW|France|wiki=Jérôme Lafourcade
+16|Jody Viviani|GK|France|wiki=Jody Viviani
+17|Bruno Carotti|DF|France|wiki=Bruno Carotti
+18|Habib Bamogo|FW|Burkina Faso|wiki=Habib Bamogo
+20|Fabien Lefèvre|MF|France
+21|Guillaume Moullec|DF|France|wiki=Guillaume Moullec
+22|Julio Colombo|DF|France|wiki=Julio Colombo
+23|Stéphane Darbion|MF|France|wiki=Stéphane Darbion
+24|Jean-Christophe Rouvière|MF|France|wiki=Jean-Christophe Rouvière
+26|Rui Pataca|FW|Portugal|wiki=Rui Pataca
+27|Cyril Ramond|DF|France|wiki=Cyril Ramond
+28|Nicolas Godemeche|MF|France|wiki=Nicolas Godemèche
+29|Jimmy Mainfroi|DF|France|wiki=Jimmy Mainfroi
+30|Laurent Pionnier|GK|France|wiki=Laurent Pionnier
+-|Mathieu Lafon|MF|France|wiki=Mathieu Lafon
+-|Samir Yachir|MF|France|wiki=Ali Sami Yachir
+-|Valery Mezague|MF|Cameroon|wiki=Valéry Mézague

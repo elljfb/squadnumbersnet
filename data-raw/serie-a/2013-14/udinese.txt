@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Udinese_Calcio_season
+# verified: false
+# captain: Antonio Di Natale
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Željko Brkić|GK|Serbia|wiki=Željko Brkić
+2|Neuton|DF|Brazil|wiki=Neuton
+3|Allan|MF|Brazil|wiki=Allan (footballer, born 1991)
+4|Naldo|DF|Brazil|wiki=Naldo (footballer, born 1988)
+5|Danilo|DF|Brazil|wiki=Danilo Larangera
+6|Igor Bubnjić|DF|Croatia|wiki=Igor Bubnjić
+7|Emmanuel Agyemang-Badu|MF|Ghana|wiki=Emmanuel Agyemang-Badu
+8|Dušan Basta|DF|Serbia|wiki=Dušan Basta
+9|Luis Muriel|FW|Colombia|wiki=Luis Muriel
+10|Antonio Di Natale|FW|Italy|wiki=Antonio Di Natale
+11|Maurizio Domizzi|DF|Italy|wiki=Maurizio Domizzi
+14|Frano Mlinar|MF|Croatia|wiki=Frano Mlinar
+17|Nicolás López|FW|Uruguay|wiki=Nicolás López (footballer, born 1993)
+18|Jadson|MF|Brazil|wiki=Jadson Alves dos Santos
+19|Douglas Santos|DF|Brazil|wiki=Douglas Santos (footballer, born 1994)|club=Granada
+20|Hassan Yebda|MF|Algeria|wiki=Hassan Yebda|club=Granada
+21|Andrea Lazzari|MF|Italy|wiki=Andrea Lazzari (footballer)|club=Fiorentina
+22|Simone Scuffet|GK|Italy|wiki=Simone Scuffet
+27|Silvan Widmer|MF|Switzerland|wiki=Silvan Widmer
+30|Ivan Kelava|GK|Croatia|wiki=Ivan Kelava
+32|Bruno Fernandes|MF|Portugal|wiki=Bruno Fernandes (footballer, born 1994)
+34|Gabriel Silva|DF|Brazil|wiki=Gabriel Silva (footballer, born 1991)
+37|Roberto Pereyra|MF|Argentina|wiki=Roberto Pereyra
+66|Giampiero Pinzi|MF|Italy|wiki=Giampiero Pinzi
+70|Maicosuel|MF|Brazil|wiki=Maicosuel
+75|Thomas Heurtaux|DF|France|wiki=Thomas Heurtaux
+94|Piotr Zieliński|MF|Poland|wiki=Piotr Zieliński
+99|Francesco Benussi|GK|Italy|wiki=Francesco Benussi
+-|Emanuele Rovini|FW|Italy|wiki=Emanuele Rovini

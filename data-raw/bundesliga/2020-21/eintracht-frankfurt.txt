@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Eintracht_Frankfurt_season
+# verified: false
+# captain: Makoto Hasebe
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kevin Trapp|GK|Germany|wiki=Kevin Trapp
+2|Evan Ndicka|DF|France|wiki=Evan Ndicka
+3|Stefan Ilsanker|MF|Austria|wiki=Stefan Ilsanker
+4|Ante Rebić|FW|Croatia|wiki=Ante Rebić
+6|Simon Falette|DF|Guinea|wiki=Simon Falette
+7|Ajdin Hrustic|MF|Australia|wiki=Ajdin Hrustic
+7|Dejan Joveljić|FW|Serbia|wiki=Dejan Joveljić
+8|Djibril Sow|MF|Switzerland|wiki=Djibril Sow
+9|Bas Dost|FW|Netherlands|wiki=Bas Dost
+9|Luka Jović|FW|Serbia|wiki=Luka Jović|club=Real Madrid
+10|Filip Kostić|MF|Serbia|wiki=Filip Kostić
+11|Steven Zuber|MF|Switzerland|wiki=Steven Zuber
+13|Martin Hinteregger|DF|Austria|wiki=Martin Hinteregger
+15|Daichi Kamada|MF|Japan|wiki=Daichi Kamada
+17|Sebastian Rode|MF|Germany|wiki=Sebastian Rode
+18|Almamy Touré|DF|France|wiki=Almamy Touré
+19|David Abraham|DF|Argentina|wiki=David Abraham (footballer)
+20|Makoto Hasebe|MF|Japan|wiki=Makoto Hasebe
+21|Ragnar Ache|FW|Germany|wiki=Ragnar Ache
+22|Timothy Chandler|DF|United States|wiki=Timothy Chandler
+23|Markus Schubert|GK|Germany|wiki=Markus Schubert|club=Schalke 04
+24|Danny da Costa|DF|Germany|wiki=Danny da Costa
+25|Erik Durm|DF|Germany|wiki=Erik Durm
+26|Nils Stendera|MF|Germany
+27|Aymen Barkok|MF|Morocco|wiki=Aymen Barkok
+28|Dominik Kohr|MF|Germany|wiki=Dominik Kohr
+29|Felix Wiedwald|GK|Germany|wiki=Felix Wiedwald
+30|Jetro Willems|DF|Netherlands|wiki=Jetro Willems
+31|Fynn Otto|DF|Germany|wiki=Fynn Otto
+32|Amin Younes|MF|Germany|wiki=Amin Younes|club=Napoli
+32|Frederik Rønnow|GK|Denmark|wiki=Frederik Rønnow
+33|André Silva|FW|Portugal|wiki=André Silva (footballer, born 1995)
+34|Jabez Makanda|FW|Angola|wiki=Jabez Makanda
+35|Tuta|DF|Brazil|wiki=Tuta (footballer, born 1999)
+36|Lukas Fahrnberger|MF|Austria|wiki=Lukas Fahrnberger
+38|Yannick Brugger|DF|Germany|wiki=Yannick Brugger
+39|Gonçalo Paciência|FW|Portugal|wiki=Gonçalo Paciência
+40|Elias Bördner|GK|Germany|wiki=Elias Bördner
+42|Marijan Ćavar|MF|Bosnia and Herzegovina|wiki=Marijan Ćavar
+[left]
+-|Rodrigo Zalazar|MF|Uruguay|wiki=Rodrigo Zalazar|club=FC St. Pauli

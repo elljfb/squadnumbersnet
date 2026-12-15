@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_AFC_Bournemouth_season
+# verified: false
+# captain: Simon Francis
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Artur Boruc|GK|Poland|wiki=Artur Boruc
+2|Simon Francis|DF|England|wiki=Simon Francis (footballer)
+3|Steve Cook|DF|England|wiki=Steve Cook
+3|Steve Cook|DF|England|wiki=Steve Cook (footballer)
+4|Dan Gosling|MF|England|wiki=Dan Gosling
+5|Nathan Aké|DF|Netherlands|wiki=Nathan Aké
+6|Andrew Surman|MF|England|wiki=Andrew Surman
+7|Joshua King|FW|Norway|wiki=Joshua King (footballer, born 1992)
+8|Jefferson Lerma|MF|Colombia|wiki=Jefferson Lerma
+9|Dominic Solanke|FW|England|wiki=Dominic Solanke
+10|Jordon Ibe|MF|England|wiki=Jordon Ibe
+11|Charlie Daniels|DF|England|wiki=Charlie Daniels (footballer)
+12|Aaron Ramsdale|GK|England|wiki=Aaron Ramsdale
+13|Callum Wilson|FW|England|wiki=Callum Wilson (English footballer)
+14|Arnaut Danjuma|MF|Netherlands|wiki=Arnaut Danjuma
+15|Adam Smith|DF|England|wiki=Adam Smith (footballer, born 1991)
+16|Lewis Cook|MF|England|wiki=Lewis Cook (footballer, born 1997)
+17|Jack Stacey|DF|England|wiki=Jack Stacey
+19|Junior Stanislas|MF|England|wiki=Junior Stanislas
+20|David Brooks|MF|Wales|wiki=David Brooks (footballer)
+21|Diego Rico|DF|Spain|wiki=Diego Rico
+22|Harry Wilson|MF|Wales|wiki=Harry Wilson (footballer, born 1997)|club=Liverpool
+24|Ryan Fraser|MF|Scotland|wiki=Ryan Fraser
+25|Jack Simpson|DF|England|wiki=Jack Simpson (footballer)
+26|Lloyd Kelly|DF|England|wiki=Lloyd Kelly
+28|Kyle Taylor|MF|England|wiki=Kyle Taylor
+29|Philip Billing|MF|Denmark|wiki=Philip Billing
+33|Chris Mepham|DF|Wales|wiki=Chris Mepham
+36|Matt Butcher|MF|England|wiki=Matt Butcher (footballer)
+38|Nnamdi Ofoborh|MF|Nigeria
+42|Mark Travers|GK|Republic of Ireland|wiki=Mark Travers
+44|Sam Surridge|FW|England|wiki=Sam Surridge
+53|Gavin Kilkenny|MF|Republic of Ireland
+54|Alex Dobre|FW|Romania|wiki=Alex Dobre

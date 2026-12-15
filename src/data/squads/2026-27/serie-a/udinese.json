@@ -1,0 +1,215 @@
+{
+  "season": "2026-27",
+  "competition": "serie-a",
+  "team": "udinese",
+  "source": "https://en.wikipedia.org/wiki/Udinese_Calcio",
+  "verified": false,
+  "captain": "6mf5cq",
+  "entries": [
+    {
+      "number": 4,
+      "player": "6bzn2w",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "z8e7xy",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "xxkrv2",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "z3e6p6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "6mf5cq",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "22ebvz",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qhby4k",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "e27t4e",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "pwdm3m",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "z8sjex",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "dg7gtm",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mpenfg",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "awgfng",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "cb2dw4",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "g97pbd",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "pdsapp",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "hckbyv",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6cees9",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "3xkec4",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "48v9pk",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "h74cwx",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "xqgyq6",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "c46yk8",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "xfpypt",
+      "status": "squad"
+    },
+    {
+      "number": 59,
+      "player": "vh6y3b",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "357yca",
+      "status": "squad"
+    },
+    {
+      "number": 91,
+      "player": "6bvk2a",
+      "status": "squad"
+    },
+    {
+      "number": 93,
+      "player": "nr8twp",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "kbrcsa",
+      "status": "loaned-out",
+      "otherClub": "Ajax"
+    },
+    {
+      "number": null,
+      "player": "ccvv4v",
+      "status": "loaned-out",
+      "otherClub": "Mallorca",
+      "otherTeam": "mallorca"
+    },
+    {
+      "number": null,
+      "player": "34nkzc",
+      "status": "loaned-out",
+      "otherClub": "Arezzo"
+    },
+    {
+      "number": null,
+      "player": "mdkr3z",
+      "status": "loaned-out",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": null,
+      "player": "s76pt6",
+      "status": "loaned-out",
+      "otherClub": "Audax Italiano"
+    },
+    {
+      "number": null,
+      "player": "42fw58",
+      "status": "loaned-out",
+      "otherClub": "Koper"
+    },
+    {
+      "number": null,
+      "player": "eazgj4",
+      "status": "loaned-out",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": null,
+      "player": "4v9z3p",
+      "status": "loaned-out",
+      "otherClub": "Monza",
+      "otherTeam": "monza"
+    },
+    {
+      "number": null,
+      "player": "yxpjtj",
+      "status": "loaned-out",
+      "otherClub": "Catanzaro"
+    },
+    {
+      "number": null,
+      "player": "h7g8tq",
+      "status": "loaned-out",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    }
+  ]
+}

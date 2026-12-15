@@ -1,0 +1,185 @@
+{
+  "season": "2006-07",
+  "competition": "bundesliga",
+  "team": "stuttgart",
+  "source": "https://en.wikipedia.org/wiki/2006%E2%80%9307_VfB_Stuttgart_season",
+  "verified": false,
+  "captain": "73yb87",
+  "entries": [
+    {
+      "number": 1,
+      "player": "f9n37c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "mtq78e",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "22yd2y",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "amfxbg",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "73yb87",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "e6f5j8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ft2m4m",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "k78bj8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wkjh7m",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "a2mtgz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "sc5fre",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "84scsr",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "x4cmdj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "w4f2vj",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "npt4vp",
+      "status": "squad",
+      "otherClub": "Hamburger SV",
+      "otherTeam": "hamburger-sv"
+    },
+    {
+      "number": 17,
+      "player": "fbfdk4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "724nz5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "j4m85d",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "fh76sk",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "cvg92a",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qexqpp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qx8faf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "3jk443",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "nszaq9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "rkvqvb",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "mzkh4y",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "df4rzf",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "87tmdw",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "rr8wwv",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "kpwtge",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "3vag34",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "kat9fk",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "485hps",
+      "status": "left",
+      "otherClub": "Hajduk Split"
+    },
+    {
+      "number": 38,
+      "player": "tmzpqa",
+      "status": "left",
+      "otherClub": "Hamburger SV",
+      "otherTeam": "hamburger-sv"
+    }
+  ]
+}

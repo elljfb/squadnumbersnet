@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Borussia_Dortmund_season
+# verified: false
+# captain: Marco Reus
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Roman Bürki|GK|Switzerland|wiki=Roman Bürki
+2|Dan-Axel Zagadou|DF|France|wiki=Dan-Axel Zagadou
+4|Abdou Diallo|DF|France|wiki=Abdou Diallo
+5|Achraf Hakimi|DF|Morocco|wiki=Achraf Hakimi|club=Real Madrid
+6|Thomas Delaney|MF|Denmark|wiki=Thomas Delaney
+7|Jadon Sancho|MF|England|wiki=Jadon Sancho
+8|Nuri Şahin|MF|Turkey|wiki=Nuri Şahin
+9|Paco Alcácer|FW|Spain|wiki=Paco Alcácer
+10|Mario Götze|MF|Germany|wiki=Mario Götze
+11|Marco Reus|FW|Germany|wiki=Marco Reus
+13|Raphaël Guerreiro|DF|Portugal|wiki=Raphaël Guerreiro
+14|Alexander Isak|FW|Sweden|wiki=Alexander Isak
+15|Jeremy Toljan|DF|Germany|wiki=Jeremy Toljan
+16|Manuel Akanji|DF|Switzerland|wiki=Manuel Akanji
+17|Sergio Gómez|MF|Spain|wiki=Sergio Gómez Martín
+18|Leonardo Balerdi|DF|Argentina|wiki=Leonardo Balerdi
+18|Sebastian Rode|MF|Germany|wiki=Sebastian Rode
+19|Mahmoud Dahoud|MF|Germany|wiki=Mahmoud Dahoud
+20|Maximilian Philipp|FW|Germany|wiki=Maximilian Philipp
+21|André Schürrle|FW|Germany|wiki=André Schürrle
+22|Christian Pulisic|MF|United States|wiki=Christian Pulisic|club=Chelsea
+23|Shinji Kagawa|MF|Japan|wiki=Shinji Kagawa
+25|Luca Unbehaun|GK|Germany
+26|Łukasz Piszczek|DF|Poland|wiki=Łukasz Piszczek
+27|Marius Wolf|FW|Germany|wiki=Marius Wolf
+28|Axel Witsel|MF|Belgium|wiki=Axel Witsel
+29|Marcel Schmelzer|DF|Germany|wiki=Marcel Schmelzer
+31|Patrick Osterhage|MF|Germany|wiki=Patrick Osterhage
+32|Dženis Burnić|MF|Germany|wiki=Dženis Burnić
+33|Julian Weigl|MF|Germany|wiki=Julian Weigl
+34|Jacob Bruun Larsen|FW|Denmark|wiki=Jacob Bruun Larsen
+35|Marwin Hitz|GK|Switzerland|wiki=Marwin Hitz
+36|Ömer Toprak|DF|Turkey|wiki=Ömer Toprak
+37|Tobias Raschl|MF|Germany
+40|Eric Oelschlägel|GK|Germany|wiki=Eric Oelschlägel

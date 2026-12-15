@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Borussia_Dortmund_season
+# verified: false
+# captain: Nico Schlotterbeck
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gregor Kobel|GK|Switzerland|wiki=Gregor Kobel
+2|Yan Couto|DF|Brazil|wiki=Yan Couto|club=Manchester City
+3|Waldemar Anton|DF|Germany|wiki=Waldemar Anton
+4|Nico Schlotterbeck|DF|Germany|wiki=Nico Schlotterbeck
+5|Ramy Bensebaini|DF|Algeria|wiki=Ramy Bensebaini
+6|Salih Özcan|MF|Turkey|wiki=Salih Özcan
+7|Giovanni Reyna|MF|United States|wiki=Giovanni Reyna
+8|Felix Nmecha|MF|Germany|wiki=Felix Nmecha
+9|Sébastien Haller|FW|Ivory Coast|wiki=Sébastien Haller
+9|Serhou Guirassy|FW|Guinea|wiki=Serhou Guirassy
+10|Julian Brandt|MF|Germany|wiki=Julian Brandt
+13|Pascal Groß|MF|Germany|wiki=Pascal Groß
+14|Maximilian Beier|FW|Germany|wiki=Maximilian Beier
+16|Julien Duranville|FW|Belgium|wiki=Julien Duranville
+17|Carney Chukwuemeka|MF|England|wiki=Carney Chukwuemeka|club=Chelsea
+18|Youssoufa Moukoko|FW|Germany|wiki=Youssoufa Moukoko
+20|Marcel Sabitzer|MF|Austria|wiki=Marcel Sabitzer
+21|Donyell Malen|FW|Netherlands|wiki=Donyell Malen
+23|Emre Can|MF|Germany|wiki=Emre Can
+24|Daniel Svensson|DF|Sweden|wiki=Daniel Svensson (footballer, born 2002)|club=Nordsjælland
+25|Niklas Süle|DF|Germany|wiki=Niklas Süle
+26|Julian Ryerson|DF|Norway|wiki=Julian Ryerson
+27|Karim Adeyemi|FW|Germany|wiki=Karim Adeyemi
+31|Silas Ostrzinski|GK|Germany|wiki=Silas Ostrzinski
+32|Abdoulaye Kamara|MF|Guinea|wiki=Abdoulaye Kamara
+32|Jordi Paulina|FW|Curaçao|wiki=Jordi Paulina
+33|Alexander Meyer|GK|Germany|wiki=Alexander Meyer (footballer, born 1991)
+35|Marcel Lotka|GK|Poland|wiki=Marcel Lotka
+37|Cole Campbell|FW|United States|wiki=Cole Campbell
+38|Kjell Wätjen|MF|Germany|wiki=Kjell Wätjen
+39|Filippo Mané|DF|Italy|wiki=Filippo Mané
+42|Almugera Kabar|DF|Germany|wiki=Almugera Kabar
+43|Jamie Gittens|MF|England|wiki=Jamie Gittens
+44|Soumaila Coulibaly|DF|France|wiki=Soumaïla Coulibaly (footballer, born 2003)
+46|Ayman Azhil|MF|Germany|wiki=Ayman Azhil
+49|Yannik Lührs|DF|Germany|wiki=Yannik Lührs
+77|Jobe Bellingham|MF|England|wiki=Jobe Bellingham
+-|Diant Ramaj|GK|Germany|wiki=Diant Ramaj
+[loaned-out]
+-|Guille Bueno|DF|Spain|wiki=Guille Bueno|club=Darmstadt 98

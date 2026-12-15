@@ -1,0 +1,290 @@
+{
+  "season": "2006-07",
+  "competition": "serie-a",
+  "team": "chievo",
+  "source": "https://en.wikipedia.org/wiki/2006%E2%80%9307_AC_ChievoVerona_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "vjkv9c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "6r8pvj",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "mfjp8v",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "jfj8gf",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "rcv536",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jp8ah5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c8wcqc",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5bnrdd",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fvyv27",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "tjm2dr",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "dqvd4p",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fyzx2v",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ez96tt",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "thmgdy",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xcap3c",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "cr32vk",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "7y6f4m",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ddj75n",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3dm66h",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "agk3y5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "bve7zc",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "7d3ehh",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "2v4c8a",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ec5xer",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "snvmmg",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ycyqyy",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "8bay5e",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "a5gksc",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "6zzwex",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "tw88ht",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "hrbjqj",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "t7h588",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "89qn6s",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "8b5pfc",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "eay5tk",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "qsyp9w",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "zrpsp9",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "awzqky",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "j4wr7v",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "8x5f9q",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "fba7wb",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "gv85gp",
+      "status": "squad",
+      "otherClub": "Wisła Kraków"
+    },
+    {
+      "number": 81,
+      "player": "b6dtf3",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "2y9nzy",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "c9szw3",
+      "status": "left",
+      "otherClub": "Pescara",
+      "otherTeam": "pescara"
+    },
+    {
+      "number": 9,
+      "player": "m5gf7v",
+      "status": "left",
+      "otherClub": "Modena",
+      "otherTeam": "modena"
+    },
+    {
+      "number": 10,
+      "player": "af2n99",
+      "status": "left",
+      "otherClub": "Lecce",
+      "otherTeam": "lecce"
+    },
+    {
+      "number": 11,
+      "player": "q98xfm",
+      "status": "left",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": 14,
+      "player": "8y4h2e",
+      "status": "left",
+      "otherClub": "Avellino"
+    },
+    {
+      "number": 16,
+      "player": "h2mseg",
+      "status": "left",
+      "otherClub": "Triestina"
+    },
+    {
+      "number": 80,
+      "player": "vrk2ht",
+      "status": "left",
+      "otherClub": "Cremonese",
+      "otherTeam": "cremonese"
+    },
+    {
+      "number": 90,
+      "player": "r2zn93",
+      "status": "left",
+      "otherClub": "Lecce",
+      "otherTeam": "lecce"
+    },
+    {
+      "number": 99,
+      "player": "q4g5nb",
+      "status": "left",
+      "otherClub": "Mantova"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Elche_CF_season
+# verified: false
+# captain: Gonzalo Verdú
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Axel Werner|GK|Argentina|wiki=Axel Werner
+2|Lautaro Blanco|DF|Argentina|wiki=Lautaro Blanco
+3|Enzo Roco|DF|Chile|wiki=Enzo Roco
+4|Diego González|DF|Spain|wiki=Diego González (footballer, born January 1995)
+5|Gonzalo Verdú|DF|Spain|wiki=Gonzalo Verdú
+6|Pedro Bigas|DF|Spain|wiki=Pedro Bigas
+7|Lisandro Magallán|DF|Argentina|wiki=Lisandro Magallán
+8|Raúl Guti|MF|Spain|wiki=Raúl Guti
+9|Lucas Boyé|FW|Argentina|wiki=Lucas Boyé
+10|Pere Milla|FW|Spain|wiki=Pere Milla
+11|Tete Morente|MF|Spain|wiki=Tete Morente
+13|Edgar Badia|GK|Spain|wiki=Edgar Badia
+14|Helibelton Palacios|DF|Colombia|wiki=Helibelton Palacios
+15|Álex Collado|MF|Spain|wiki=Álex Collado|club=Barcelona
+16|Fidel|MF|Spain|wiki=Fidel Chaves
+17|Josan|MF|Spain|wiki=Josan (footballer)
+19|Ezequiel Ponce|FW|Argentina|wiki=Ezequiel Ponce
+20|Gerard Gumbau|MF|Spain|wiki=Gerard Gumbau
+21|Omar Mascarell|MF|Spain|wiki=Omar Mascarell
+22|Nicolás Fernández|DF|Argentina|wiki=Nicolás Fernández (footballer, born 2000)
+23|Carlos Clerc|DF|Spain|wiki=Carlos Clerc
+24|Pol Lirola|DF|Spain|wiki=Pol Lirola|club=Marseille
+26|John Nwankwo|DF|Spain|wiki=John Nwankwo
+40|José Ángel Carmona|DF|Spain|wiki=José Ángel Carmona|club=Sevilla
+-|Randy Nteka|MF|France|wiki=Randy Nteka|club=Rayo Vallecano
+[loaned-out]
+-|José Salinas|DF|Spain|wiki=José Salinas (footballer)|club=Mirandés
+-|Mourad Daoudi|FW|Morocco|wiki=Mourad Daoudi|club=Burgos
+-|Roger Martí|FW|Spain|wiki=Roger Martí|club=Cádiz

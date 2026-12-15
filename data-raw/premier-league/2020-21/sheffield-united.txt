@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Sheffield_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Aaron Ramsdale|GK|England|wiki=Aaron Ramsdale
+2|George Baldock|DF|England|wiki=George Baldock
+3|Enda Stevens|DF|Republic of Ireland|wiki=Enda Stevens
+4|John Fleck|MF|Scotland|wiki=John Fleck (footballer)
+5|Jack O'Connell|DF|England|wiki=Jack O'Connell (English footballer)
+6|Chris Basham|DF|England|wiki=Chris Basham
+7|John Lundstram|MF|England|wiki=John Lundstram
+8|Sander Berge|MF|Norway|wiki=Sander Berge
+9|Oli McBurnie|FW|Scotland|wiki=Oli McBurnie
+10|Billy Sharp|FW|England|wiki=Billy Sharp
+11|Lys Mousset|FW|France|wiki=Lys Mousset
+12|John Egan|DF|Republic of Ireland|wiki=John Egan (footballer, born 1992)
+13|Max Lowe|DF|England|wiki=Max Lowe
+14|Oliver Burke|FW|Scotland|wiki=Oliver Burke
+15|Phil Jagielka|DF|England|wiki=Phil Jagielka
+16|Oliver Norwood|MF|Northern Ireland|wiki=Oliver Norwood
+17|David McGoldrick|FW|Republic of Ireland|wiki=David McGoldrick
+18|Wes Foderingham|GK|England|wiki=Wes Foderingham
+19|Jack Robinson|DF|England|wiki=Jack Robinson (footballer, born 1993)
+20|Jayden Bogle|DF|England|wiki=Jayden Bogle
+21|Michael Verrips|GK|Netherlands|wiki=Michael Verrips
+22|Ethan Ampadu|DF|Wales|wiki=Ethan Ampadu
+23|Ben Osborn|MF|England|wiki=Ben Osborn
+24|Rhian Brewster|FW|England|wiki=Rhian Brewster
+25|Simon Moore|GK|England|wiki=Simon Moore (footballer)
+26|Jack Rodwell|MF|England|wiki=Jack Rodwell
+29|Kean Bryan|DF|England|wiki=Kean Bryan
+32|Antwoine Hackford|FW|England|wiki=Antwoine Hackford
+34|Iliman Ndiaye|MF|France|wiki=Iliman Ndiaye
+38|Daniel Jebbison|FW|England|wiki=Daniel Jebbison
+40|Femi Seriki|DF|England|wiki=Femi Seriki

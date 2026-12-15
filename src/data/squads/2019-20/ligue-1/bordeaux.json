@@ -1,0 +1,215 @@
+{
+  "season": "2019-20",
+  "competition": "ligue-1",
+  "team": "bordeaux",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_FC_Girondins_de_Bordeaux_season",
+  "verified": false,
+  "captain": "tqgmef",
+  "entries": [
+    {
+      "number": 1,
+      "player": "tqgmef",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "qnmx3t",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "awgkhh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "5mgme3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5r798z",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "x5zhyn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "58mekm",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "watn33",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hwsy4f",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "nk28fk",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8jtfjb",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3xtfqn",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "dm6x83",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "yer6t6",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jhf4pg",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 18,
+      "player": "fpwwjv",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5xzx3r",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3rvdjn",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "gshq9p",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "pw6c33",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "7546mx",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "zzn9es",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "rrv3ak",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "vrbyzn",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "s4ns9n",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "9qfpcy",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "r9yehc",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "hza6he",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "gq486g",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "2nkynz",
+      "status": "loaned-out",
+      "otherClub": "Feirense"
+    },
+    {
+      "number": null,
+      "player": "tpwekj",
+      "status": "loaned-out",
+      "otherClub": "Dunkerque"
+    },
+    {
+      "number": null,
+      "player": "k85hvs",
+      "status": "loaned-out",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    },
+    {
+      "number": null,
+      "player": "x6rjqy",
+      "status": "loaned-out",
+      "otherClub": "Créteil"
+    },
+    {
+      "number": null,
+      "player": "nfyx8d",
+      "status": "loaned-out",
+      "otherClub": "Avranches"
+    },
+    {
+      "number": null,
+      "player": "hfva65",
+      "status": "loaned-out",
+      "otherClub": "Créteil"
+    },
+    {
+      "number": null,
+      "player": "6fv7e4",
+      "status": "loaned-out",
+      "otherClub": "Nîmes",
+      "otherTeam": "nimes"
+    },
+    {
+      "number": null,
+      "player": "996bd8",
+      "status": "loaned-out",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": null,
+      "player": "q79w4c",
+      "status": "loaned-out",
+      "otherClub": "Nîmes",
+      "otherTeam": "nimes"
+    }
+  ]
+}

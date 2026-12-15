@@ -1,0 +1,31 @@
+# source: https://it.wikipedia.org/wiki/Real_Zaragoza_2005-2006
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|César Sánchez|GK|Spain|wiki=César Sánchez
+3|Agustín Aranzábal|DF|Spain|wiki=Agustín Aranzábal
+4|Luis Cuartero|DF|Spain|wiki=Luis Cuartero
+5|Álvaro|DF|Brazil|wiki=Álvaro (footballer, born 1977)
+6|Gabriel Milito|DF|Argentina|wiki=Gabriel Milito
+7|José María Movilla|MF|Spain|wiki=José María Movilla
+8|Cani|MF|Spain|wiki=Cani (Spanish footballer)
+9|Sergio García De la Fuente|FW|Spain|wiki=Sergio García (footballer, born 1983)
+10|Sávio|MF|Brazil|wiki=Sávio (footballer, born 1974)
+12|Delio Toledo|DF|Paraguay|wiki=Delio Toledo
+14|Leonardo Ponzio|MF|Argentina|wiki=Leonardo Ponzio
+15|Ángel Lafita|MF|Spain|wiki=Ángel Lafita
+16|Albert Celades|MF|Spain|wiki=Albert Celades
+17|Ewerthon|FW|Brazil|wiki=Ewerthon
+18|Óscar|MF|Spain|wiki=Óscar González (Spanish footballer)
+19|Chus Herrero|DF|Spain|wiki=Chus Herrero
+20|David Generelo|MF|Spain|wiki=David Generelo
+21|Alberto Zapater|MF|Spain|wiki=Alberto Zapater
+22|Diego Milito|FW|Argentina|wiki=Diego Milito
+24|Manuel Borja Calbar Simón|DF|Spain|wiki=Capi (footballer, born 1981)
+25|Raúl Valbuena|GK|Spain|wiki=Raúl Valbuena
+[left]
+11|Juanjo Camacho|MF|Spain|wiki=Juanjo Camacho
+13|Miguel Martínez|GK|Spain
+19|César Jiménez Jiménez|DF|Spain|wiki=César Jiménez (footballer)
+23|Corona|MF|Spain|wiki=Corona (footballer)

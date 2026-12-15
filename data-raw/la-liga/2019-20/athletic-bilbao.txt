@@ -1,0 +1,33 @@
+# source: https://it.wikipedia.org/wiki/Athletic_Club_2019-2020
+# verified: false
+# captain: Iker Muniain
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Unai Simón|GK|Spain|wiki=Unai Simón
+3|Unai Núñez|DF|Spain|wiki=Unai Nuñez
+4|Iñigo Martínez|DF|Spain|wiki=Iñigo Martínez
+5|Yeray Álvarez|DF|Spain|wiki=Yeray Álvarez
+6|Mikel San José|MF|Spain|wiki=Mikel San José
+7|Beñat Etxebarria|MF|Spain|wiki=Beñat Etxebarria
+8|Unai López|MF|Spain|wiki=Unai López
+9|Iñaki Williams|FW|Spain|wiki=Iñaki Williams
+10|Iker Muniain|FW|Spain|wiki=Iker Muniain
+11|Iñigo Córdoba|FW|Spain|wiki=Iñigo Córdoba
+12|Gaizka Larrazabal|MF|Spain|wiki=Gaizka Larrazabal
+13|Iago Herrerín|GK|Spain|wiki=Iago Herrerín
+14|Daniel García Carrillo|MF|Spain|wiki=Dani García (footballer, born 1990)
+15|Iñigo Lekue|DF|Spain|wiki=Iñigo Lekue
+16|Mikel Vesga|MF|Spain|wiki=Mikel Vesga
+17|Yuri Berchiche|DF|Spain|wiki=Yuri Berchiche
+18|Óscar de Marcos|DF|Spain|wiki=Óscar de Marcos
+19|Ibai Gómez|FW|Spain|wiki=Ibai Gómez
+21|Ander Capa|DF|Spain|wiki=Ander Capa
+22|Raúl García|MF|Spain|wiki=Raúl García (footballer, born 1986)
+23|Kenan Kodro|FW|Bosnia and Herzegovina|wiki=Kenan Kodro
+24|Mikel Balenziaga|DF|Spain|wiki=Mikel Balenziaga
+25|Asier Villalibre|FW|Spain|wiki=Asier Villalibre
+31|Jokin Ezkieta|GK|Spain|wiki=Jokin Ezkieta
+34|Oihan Sancet|MF|Spain|wiki=Oihan Sancet
+[left]
+-|Aritz Aduriz|FW|Spain|wiki=Aritz Aduriz

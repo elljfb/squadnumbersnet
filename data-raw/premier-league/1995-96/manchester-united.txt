@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Peter Schmeichel|GK|Denmark|wiki=Peter Schmeichel
+2|Paul Parker|DF|England|wiki=Paul Parker (footballer)
+3|Denis Irwin|DF|Republic of Ireland|wiki=Denis Irwin
+4|Steve Bruce|DF|England|wiki=Steve Bruce
+5|Lee Sharpe|MF|England|wiki=Lee Sharpe
+6|Gary Pallister|DF|England|wiki=Gary Pallister
+7|Eric Cantona|FW|France|wiki=Eric Cantona
+9|Brian McClair|MF|Scotland|wiki=Brian McClair
+11|Ryan Giggs|MF|Wales|wiki=Ryan Giggs
+12|David May|DF|England|wiki=David May (footballer)
+13|Tony Coton|GK|England|wiki=Tony Coton
+15|Graeme Tomlinson|FW|England|wiki=Graeme Tomlinson
+16|Roy Keane|MF|Republic of Ireland|wiki=Roy Keane
+17|Andy Cole|FW|England|wiki=Andy Cole
+18|Simon Davies|MF|Wales|wiki=Simon Davies (footballer born 1974)
+19|Nicky Butt|MF|England|wiki=Nicky Butt
+20|Gary Neville|DF|England|wiki=Gary Neville
+21|Pat McGibbon|DF|Northern Ireland|wiki=Pat McGibbon
+22|Paul Scholes|MF|England|wiki=Paul Scholes
+23|Phil Neville|DF|England|wiki=Phil Neville
+24|David Beckham|MF|England|wiki=David Beckham
+25|Kevin Pilkington|GK|England|wiki=Kevin Pilkington
+26|Chris Casper|DF|England|wiki=Chris Casper
+27|Terry Cooke|MF|England|wiki=Terry Cooke
+29|Ben Thornley|MF|England|wiki=Ben Thornley
+30|John O'Kane|DF|England|wiki=John O'Kane
+31|William Prunier|DF|France|wiki=William Prunier

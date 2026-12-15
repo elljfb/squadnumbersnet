@@ -1,0 +1,167 @@
+{
+  "season": "2017-18",
+  "competition": "la-liga",
+  "team": "leganes",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_CD_Legan%C3%A9s_season",
+  "verified": false,
+  "captain": "cfx69m",
+  "entries": [
+    {
+      "number": 1,
+      "player": "skn8p9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vp67jc",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "t2b6vc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "j4rpb7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "cfx69m",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tytsb5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "czh4tz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "tmzcwx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zvdjxr",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4j9vpy",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6ztyj6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hyvrqb",
+      "status": "squad",
+      "otherClub": "Celta Vigo",
+      "otherTeam": "celta-vigo"
+    },
+    {
+      "number": 13,
+      "player": "seaan4",
+      "status": "squad",
+      "otherClub": "Olimpo"
+    },
+    {
+      "number": 14,
+      "player": "stya7d",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "nqw7p6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ne7p3g",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2n4jbg",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bxzm38",
+      "status": "squad",
+      "otherClub": "Genk"
+    },
+    {
+      "number": 19,
+      "player": "mkfdqp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "2eed5c",
+      "status": "squad",
+      "otherClub": "Real Sociedad",
+      "otherTeam": "real-sociedad"
+    },
+    {
+      "number": 21,
+      "player": "a8cmj5",
+      "status": "squad",
+      "otherClub": "Granada",
+      "otherTeam": "granada"
+    },
+    {
+      "number": 22,
+      "player": "nkz8xq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "q53bpn",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5tt5cx",
+      "status": "squad",
+      "otherClub": "Real Betis",
+      "otherTeam": "betis"
+    },
+    {
+      "number": 25,
+      "player": "vppse7",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 28,
+      "player": "yj7hkw",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "grye2q",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "k66yhz",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qezq7z",
+      "status": "squad"
+    }
+  ]
+}

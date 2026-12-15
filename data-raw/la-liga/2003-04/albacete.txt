@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Albacete_Balompi%C3%A9_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manuel Almunia|GK|Spain|wiki=Manuel Almunia|club=Celta Vigo
+2|Óscar Montiel|DF|Spain|wiki=Óscar Montiel
+3|Miquel Buades|DF|Spain|wiki=Miquel Buades
+4|Laurent Viaud|MF|France|wiki=Laurent Viaud
+5|Pedro|DF|Spain|wiki=Pedro (footballer, born 1978)
+6|José Simeón|MF|Spain
+7|Líbero Parri|MF|Spain|wiki=Líbero Parri|club=Valencia
+8|Abass Lawal|FW|Nigeria|wiki=Abass Lawal
+9|Fernando Navarro|DF|Spain|wiki=Fernando Navarro (Spanish footballer)|club=Barcelona
+10|Iván Díaz|MF|Spain|wiki=Iván Díaz (footballer, born 1978)
+11|Fabiano|MF|Brazil|wiki=Fabiano Pereira
+12|Gustavo Siviero|DF|Argentina|wiki=Gustavo Siviero
+13|Carlos Roa|GK|Argentina|wiki=Carlos Roa
+14|Carlos Aranda|FW|Spain|wiki=Carlos Aranda
+15|Unai|DF|Spain|wiki=Unai Vergara|club=Villarreal
+16|David Sánchez|MF|Spain|wiki=David Sánchez (footballer, born 1982)
+17|Cătălin Munteanu|MF|Romania|wiki=Cătălin Munteanu|club=Atlético Madrid
+18|Álvaro Rubio|MF|Spain|wiki=Álvaro Rubio
+19|Paco Peña|DF|Spain|wiki=Paco Peña (footballer)
+20|Antonio Pacheco|FW|Uruguay|wiki=Antonio Pacheco D'Agosti|club=Internazionale
+21|Mikel|FW|Spain|wiki=Mikel Aguirregomezkorta
+22|Pablo Ibáñez|DF|Spain|wiki=Pablo Ibáñez
+23|Ludovic Delporte|MF|France|wiki=Ludovic Delporte
+24|Basti|FW|Spain
+25|Joaquín Moso|GK|Spain|wiki=Joaquín Moso
+26|Pablo García López|MF|Spain
+27|Pablo Redondo|MF|Spain|wiki=Pablo Redondo
+31|Manuel Gato|FW|Spain|wiki=Manuel Gato
+-|Cacá|FW|Brazil|wiki=Cacá (footballer, born 1979)
+-|Christian Díaz|DF|Argentina|wiki=Christian Díaz
+-|Gabriel Amato|FW|Argentina|wiki=Gabriel Amato
+[loaned-out]
+-|Manolo|MF|Spain|club=Levante

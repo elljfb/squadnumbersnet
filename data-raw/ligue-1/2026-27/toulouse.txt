@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/Toulouse_FC
+# verified: false
+# captain: Rasmus Nicolaisen
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+2|Rasmus Nicolaisen|DF|Denmark|wiki=Rasmus Nicolaisen
+5|Seny Koumbassa|DF|France|wiki=Seny Koumbassa
+6|Alexis Vossah|MF|France|wiki=Alexis Vossah
+7|Julián Vignolo|FW|Argentina|wiki=Julián Vignolo
+8|Thomas Jørgensen|MF|Denmark|wiki=Thomas Jørgensen
+9|Santiago Hidalgo|FW|Argentina|wiki=Santiago Hidalgo
+11|Sion Oppong|FW|Sweden|wiki=Sion Oppong
+12|Christ Tapé|DF|Ivory Coast|wiki=Christ Tapé
+13|Jacen Russell-Rowe|FW|Canada|wiki=Jacen Russell-Rowe
+14|Niko Sigur|MF|Canada|wiki=Niko Sigur
+15|Aron Dønnum|MF|Norway|wiki=Aron Dønnum
+16|Guillaume Restes|GK|France|wiki=Guillaume Restes
+17|Abu Francis|MF|Ghana|wiki=Abu Francis
+18|Mathis Amougou|MF|France|wiki=Mathis Amougou|club=Strasbourg
+19|David Odogu|DF|Germany|wiki=David Odogu|club=Milan
+20|Casper Tengstedt|FW|Denmark|wiki=Casper Tengstedt
+22|Rafik Messali|DF|Algeria|wiki=Rafik Messali
+23|Cristian Cásseres|MF|Venezuela|wiki=Cristian Cásseres Jr.
+30|Naïme Saïd Mchindra|GK|Comoros|wiki=Naïme Saïd Mchindra
+31|Niklas Schmidt|MF|Germany|wiki=Niklas Schmidt
+37|Ilyas Azizi|FW|France|wiki=Ilyas Azizi
+49|Aymen Amaaouch|MF|France
+60|Mathys Niflore|GK|France|wiki=Mathys Niflore
+94|Ismaïl Diallo|DF|France|wiki=Ismaïl Diallo
+[loaned-out]
+-|Aymen Sadi|DF|France|club=Aubagne Air Bel
+-|Charlie Cresswell|DF|England|wiki=Charlie Cresswell|club=Rennes
+-|Enzo Faty|FW|France|club=Francs Borains
+-|Mário Sauer|MF|Slovakia|wiki=Mário Sauer|club=Kaiserslautern
+-|Mathis Saka|MF|France|wiki=Mathis Saka|club=Rodez
+-|Ylies Aradj|DF|France|club=Aubagne Air Bel

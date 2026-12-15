@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_FC_Bayern_Munich_season
+# verified: false
+# captain: Manuel Neuer
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manuel Neuer|GK|Germany|wiki=Manuel Neuer
+2|Dayot Upamecano|DF|France|wiki=Dayot Upamecano
+3|Omar Richards|DF|England|wiki=Omar Richards
+4|Niklas Süle|DF|Germany|wiki=Niklas Süle
+5|Benjamin Pavard|DF|France|wiki=Benjamin Pavard
+6|Joshua Kimmich|MF|Germany|wiki=Joshua Kimmich
+7|Serge Gnabry|FW|Germany|wiki=Serge Gnabry
+8|Leon Goretzka|MF|Germany|wiki=Leon Goretzka
+9|Robert Lewandowski|FW|Poland|wiki=Robert Lewandowski
+10|Leroy Sané|FW|Germany|wiki=Leroy Sané
+11|Kingsley Coman|FW|France|wiki=Kingsley Coman
+13|Eric Maxim Choupo-Moting|FW|Cameroon|wiki=Eric Maxim Choupo-Moting
+14|Paul Wanner|MF|Germany|wiki=Paul Wanner
+15|Chris Richards|DF|United States|wiki=Chris Richards (soccer)
+17|Michaël Cuisance|MF|France|wiki=Michaël Cuisance
+18|Marcel Sabitzer|MF|Austria|wiki=Marcel Sabitzer
+19|Alphonso Davies|DF|Canada|wiki=Alphonso Davies
+20|Bouna Sarr|DF|Senegal|wiki=Bouna Sarr
+21|Lucas Hernandez|DF|France|wiki=Lucas Hernandez
+22|Marc Roca|MF|Spain|wiki=Marc Roca (footballer)
+23|Tanguy Nianzou|DF|France|wiki=Tanguy Nianzou
+24|Corentin Tolisso|MF|France|wiki=Corentin Tolisso
+25|Thomas Müller|FW|Germany|wiki=Thomas Müller
+26|Sven Ulreich|GK|Germany|wiki=Sven Ulreich
+32|Christopher Scott|MF|Germany|wiki=Christopher Scott (footballer, born 2002)
+34|Lucas Copado|FW|Germany|wiki=Lucas Copado
+36|Christian Früchtl|GK|Germany|wiki=Christian Früchtl
+37|Taylor Booth|MF|United States|wiki=Taylor Booth (soccer)
+38|Gabriel Vidović|FW|Croatia|wiki=Gabriel Vidović
+40|Malik Tillman|FW|United States|wiki=Malik Tillman
+42|Jamal Musiala|MF|Germany|wiki=Jamal Musiala
+44|Josip Stanišić|DF|Croatia|wiki=Josip Stanišić
+47|Armindo Sieb|FW|Germany|wiki=Armindo Sieb
+[loaned-out]
+-|Adrian Fein|MF|Germany|wiki=Adrian Fein|club=Dynamo Dresden
+-|Alexander Nübel|GK|Germany|wiki=Alexander Nübel|club=Monaco
+-|Bright Arrey-Mbi|DF|Germany|wiki=Bright Arrey-Mbi|club=1. FC Köln
+-|Fiete Arp|FW|Germany|wiki=Fiete Arp|club=Holstein Kiel
+-|Joshua Zirkzee|FW|Netherlands|wiki=Joshua Zirkzee|club=Anderlecht
+-|Lars Lukas Mai|DF|Germany|wiki=Lars Lukas Mai|club=Werder Bremen
+-|Lovro Zvonarek|MF|Croatia|wiki=Lovro Zvonarek|club=Slaven Belupo
+-|Ron-Thorben Hoffmann|GK|Germany|wiki=Ron-Thorben Hoffmann|club=Sunderland
+-|Sarpreet Singh|MF|New Zealand|wiki=Sarpreet Singh|club=Jahn Regensburg

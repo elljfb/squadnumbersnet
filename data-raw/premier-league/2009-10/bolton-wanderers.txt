@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Bolton_Wanderers_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ádám Bogdán|GK|Hungary|wiki=Ádám Bogdán
+2|Nicky Hunt|DF|England|wiki=Nicky Hunt
+3|Jlloyd Samuel|DF|Trinidad and Tobago|wiki=Jlloyd Samuel
+4|Paul Robinson|DF|England|wiki=Paul Robinson (footballer, born December 1978)
+5|Gary Cahill|DF|England|wiki=Gary Cahill
+6|Fabrice Muamba|MF|England|wiki=Fabrice Muamba
+7|Matt Taylor|MF|England|wiki=Matthew Taylor (footballer, born 1981)
+8|Joey O'Brien|MF|Republic of Ireland|wiki=Joey O'Brien
+9|Johan Elmander|FW|Sweden|wiki=Johan Elmander
+10|Riga Mustapha|MF|Netherlands|wiki=Riga Mustapha
+11|Ricardo Gardner|MF|Jamaica|wiki=Ricardo Gardner
+12|Zat Knight|DF|England|wiki=Zat Knight
+14|Kevin Davies|FW|England|wiki=Kevin Davies
+15|Grétar Steinsson|DF|Iceland|wiki=Grétar Steinsson
+16|Mark Davies|MF|England|wiki=Mark Davies (footballer, born 1988)
+17|Ivan Klasnić|FW|Croatia|wiki=Ivan Klasnić
+18|Sam Ricketts|DF|Wales|wiki=Sam Ricketts
+19|Gavin McCann|MF|England|wiki=Gavin McCann
+20|Ricardo Vaz Tê|FW|Portugal|wiki=Ricardo Vaz Tê
+21|Tamir Cohen|MF|Israel|wiki=Tamir Cohen
+22|Jussi Jääskeläinen|GK|Finland|wiki=Jussi Jääskeläinen
+23|Sean Davis|MF|England|wiki=Sean Davis (footballer, born 1979)
+24|Danny Shittu|DF|Nigeria|wiki=Danny Shittu
+25|Stuart Holden|MF|United States|wiki=Stuart Holden
+26|Ali Al-Habsi|GK|Oman|wiki=Ali Al-Habsi
+27|Lee Chung-yong|MF|South Korea|wiki=Lee Chung-yong
+29|Zoltán Harsányi|FW|Slovakia|wiki=Zoltán Harsányi
+30|Chris Basham|DF|England|wiki=Chris Basham
+31|Andy O'Brien|DF|Republic of Ireland|wiki=Andy O'Brien (footballer)
+32|Jack Wilshere|MF|England|wiki=Jack Wilshere
+33|Danny Ward|FW|England|wiki=Danny Ward (footballer, born 1990)
+35|Tope Obadeyi|FW|England|wiki=Tope Obadeyi
+40|Vladimír Weiss|MF|Slovakia|wiki=Vladimír Weiss (footballer, born 1989)

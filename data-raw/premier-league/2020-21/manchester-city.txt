@@ -1,0 +1,27 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Kyle Walker|DF|England|wiki=Kyle Walker
+3|Rúben Dias|DF|Portugal|wiki=Rúben Dias
+5|John Stones|DF|England|wiki=John Stones
+6|Nathan Aké|DF|Netherlands|wiki=Nathan Aké
+7|Raheem Sterling|FW|England|wiki=Raheem Sterling
+8|İlkay Gündoğan|MF|Germany|wiki=İlkay Gündoğan
+9|Gabriel Jesus|FW|Brazil|wiki=Gabriel Jesus
+10|Sergio Agüero|FW|Argentina|wiki=Sergio Agüero
+13|Zack Steffen|GK|United States|wiki=Zack Steffen
+14|Aymeric Laporte|DF|Spain|wiki=Aymeric Laporte
+16|Rodri|MF|Spain|wiki=Rodri (footballer, born 1996)
+17|Kevin De Bruyne|MF|Belgium|wiki=Kevin De Bruyne
+20|Bernardo Silva|MF|Portugal|wiki=Bernardo Silva
+21|Ferran Torres|FW|Spain|wiki=Ferran Torres
+22|Benjamin Mendy|DF|France|wiki=Benjamin Mendy
+25|Fernandinho|MF|Brazil|wiki=Fernandinho (footballer, born May 1985)
+26|Riyad Mahrez|FW|Algeria|wiki=Riyad Mahrez
+27|João Cancelo|DF|Portugal|wiki=João Cancelo
+31|Ederson|GK|Brazil|wiki=Ederson Moraes
+33|Scott Carson|GK|England|wiki=Scott Carson
+34|Philippe Sandler|DF|Netherlands|wiki=Philippe Sandler
+47|Phil Foden|MF|England|wiki=Phil Foden
+50|Eric García|DF|Spain|wiki=Eric García (footballer, born 2001)

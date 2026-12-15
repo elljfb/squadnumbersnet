@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Real_Betis_season
+# verified: false
+# captain: Aitor Ruibal
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Fran Vieites|GK|Spain|wiki=Fran Vieites
+1|Rui Silva|GK|Portugal|wiki=Rui Silva (footballer, born 1994)
+2|Héctor Bellerín|DF|Spain|wiki=Héctor Bellerín
+3|Diego Llorente|DF|Spain|wiki=Diego Llorente
+4|Johnny Cardoso|MF|United States|wiki=Johnny Cardoso
+5|Marc Bartra|DF|Spain|wiki=Marc Bartra
+6|Natan|DF|Brazil|wiki=Natan (footballer, born 2001)|club=Napoli
+7|Antony|FW|Brazil|wiki=Antony (footballer, born 2000)|club=Manchester United
+9|Chimy Ávila|FW|Argentina|wiki=Chimy Ávila
+10|Abde Ezzalzouli|FW|Morocco|wiki=Abde Ezzalzouli
+11|Cédric Bakambu|FW|DR Congo|wiki=Cédric Bakambu
+12|Ricardo Rodriguez|DF|Switzerland|wiki=Ricardo Rodriguez (footballer)
+13|Adrián|GK|Spain|wiki=Adrián (footballer)
+14|William Carvalho|MF|Portugal|wiki=William Carvalho
+15|Romain Perraud|DF|France|wiki=Romain Perraud
+16|Sergi Altimira|MF|Spain|wiki=Sergi Altimira
+18|Pablo Fornals|MF|Spain|wiki=Pablo Fornals
+19|Cucho Hernández|FW|Colombia|wiki=Cucho Hernández
+20|Giovani Lo Celso|MF|Argentina|wiki=Giovani Lo Celso
+21|Marc Roca|MF|Spain|wiki=Marc Roca
+22|Isco|MF|Spain|wiki=Isco
+23|Youssouf Sabaly|DF|Senegal|wiki=Youssouf Sabaly
+24|Aitor Ruibal|FW|Spain|wiki=Aitor Ruibal
+32|Nobel Mendy|DF|Senegal|wiki=Nobel Mendy
+34|Carlos Guirao|MF|Spain|wiki=Carlos Guirao (footballer)
+36|Jesús Rodríguez|FW|Spain|wiki=Jesús Rodríguez Caraballo
+37|Dani Pérez|MF|Spain|wiki=Dani Pérez (footballer)
+38|Assane Diao|FW|Spain|wiki=Assane Diao
+46|Mateo Flores|MF|Spain|wiki=Mateo Flores (footballer)
+-|Iker Losada|MF|Spain|wiki=Iker Losada
+-|Juanmi|FW|Spain|wiki=Juanmi (footballer, born 1993)
+-|Nabil Fekir|MF|France|wiki=Nabil Fekir
+-|Rodri|MF|Spain|wiki=Rodri (footballer, born 2000)
+-|Vitor Roque|FW|Brazil|wiki=Vitor Roque
+[loaned-out]
+-|Álex Collado|FW|Spain|wiki=Álex Collado|club=Al-Kholood
+-|Álex Pérez|DF|Spain|wiki=Álex Pérez (footballer, born 2006)|club=Inter Milan
+-|Borja Iglesias|FW|Spain|wiki=Borja Iglesias|club=Celta Vigo
+-|Keimer Sandoval|DF|Colombia|wiki=Keimer Andrés Sandoval Rodríguez|club=Red Star Belgrade
+-|Ricardo Visus|DF|Spain|wiki=Ricardo Visus|club=Almere City
+-|Yanis Senhadji|FW|Spain|wiki=Yanis Senhadji|club=Hércules

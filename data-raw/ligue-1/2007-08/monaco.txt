@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_AS_Monaco_FC_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manuel Vallaurio|GK|MCO
+2|Sylvain Monsoreau|DF|France|wiki=Sylvain Monsoreau
+3|Jérémy Berthod|DF|France|wiki=Jérémy Berthod
+4|François Modesto|DF|France|wiki=François Modesto
+5|Diego Pérez|MF|Uruguay|wiki=Diego Pérez (footballer)
+6|Jaroslav Plašil|MF|Czech Republic|wiki=Jaroslav Plašil
+6|Nikola Pokrivač|MF|Croatia|wiki=Nikola Pokrivač
+7|Lucas Bernardi|MF|Argentina|wiki=Lucas Bernardi
+8|Mohamed Kallon|FW|Sierra Leone|wiki=Mohamed Kallon
+8|Sergio Almirón|MF|Argentina|wiki=Sergio Bernardo Almirón|club=Juventus
+9|Jan Koller|FW|Czech Republic|wiki=Jan Koller
+10|Jérémy Ménez|FW|France|wiki=Jérémy Ménez
+11|Nenê|MF|Brazil|wiki=Nenê (footballer, born 1981)
+12|Adriano|DF|Brazil|wiki=Adriano Pereira da Silva
+13|Vincent Muratori|DF|France|wiki=Vincent Muratori
+14|Malaury Martin|MF|France|wiki=Malaury Martin
+15|Fábio Santos|FW|Brazil|wiki=Fábio Santos Romeu|club=São Paulo
+16|Stéphane Ruffier|GK|France|wiki=Stéphane Ruffier
+17|Serge Gakpe|MF|France|wiki=Serge Gakpe
+17|Serge Gakpé|MF|France|wiki=Serge Gakpé
+18|Frédéric Piquionne|FW|France|wiki=Frédéric Piquionne
+20|Juan Pablo Pino|FW|Colombia|wiki=Juan Pablo Pino
+20|Nacho González|MF|Uruguay|wiki=Ignacio María González|club=Danubio
+21|Camel Meriem|MF|France|wiki=Camel Meriem
+22|Bolívar|DF|Brazil|wiki=Bolívar (footballer, born 1980)
+23|Jerko Leko|MF|Croatia|wiki=Jerko Leko
+24|Cédric Mongongu|DF|DR Congo|wiki=Cédric Mongongu
+25|Leandro Cufré|DF|Argentina|wiki=Leandro Cufré
+26|Massamba Sambou|DF|Senegal|wiki=Massamba Sambou
+27|Arnaud Lescure|DF|France|wiki=Arnaud Lescure
+28|Djamel Bakar|MF|France|wiki=Djamel Bakar
+30|Flavio Roma|GK|Italy|wiki=Flavio Roma
+33|Steve Pinau|FW|France|wiki=Steve Pinau
+34|Distel Zola|MF|France|wiki=Distel Zola
+-|Torben Joneleit|DF|Germany|wiki=Torben Joneleit
+[loaned-out]
+-|Alexandre Licata|FW|France|wiki=Alexandre Licata|club=Bastia
+-|Frédéric Nimani|FW|France|wiki=Frédéric Nimani|club=Sedan
+-|Gonzalo Vargas|FW|Uruguay|wiki=Gonzalo Vargas|club=Sochaux
+-|Lanteri Laurent|FW|France|wiki=Lanteri Laurent|club=Legano
+-|Thomas Mangani|MF|France|wiki=Thomas Mangani|club=Ajaccio

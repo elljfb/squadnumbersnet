@@ -1,0 +1,163 @@
+{
+  "season": "2018-19",
+  "competition": "la-liga",
+  "team": "eibar",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_SD_Eibar_season",
+  "verified": false,
+  "captain": "pwnt65",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mne9rp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "h5e4wc",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ma5b2r",
+      "status": "squad",
+      "otherClub": "Las Palmas",
+      "otherTeam": "las-palmas"
+    },
+    {
+      "number": 4,
+      "player": "me2tp7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "pwnt65",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "47y6j5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qc3dcn",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 8,
+      "player": "8r6n2p",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6tn5pc",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "pw5xt2",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "edfrky",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6gq7md",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ecfr3r",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "chqfhw",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "32npcy",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dqrkgp",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "jca2e2",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "eeps79",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "y6j2c4",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 21,
+      "player": "kcjnxx",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "jshgdv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4wsxpg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "954hc7",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "xm78g9",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ttry45",
+      "status": "loaned-out",
+      "otherClub": "Granada",
+      "otherTeam": "granada"
+    },
+    {
+      "number": null,
+      "player": "jycd36",
+      "status": "loaned-out",
+      "otherClub": "Tenerife",
+      "otherTeam": "tenerife"
+    },
+    {
+      "number": null,
+      "player": "r9mnkw",
+      "status": "loaned-out",
+      "otherClub": "Alcorcón"
+    },
+    {
+      "number": null,
+      "player": "qfh3fa",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    }
+  ]
+}

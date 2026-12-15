@@ -1,0 +1,187 @@
+{
+  "season": "2015-16",
+  "competition": "serie-a",
+  "team": "bologna",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Bologna_FC_1909_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "rf92x5",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kcev7z",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "e2a58a",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qzpg2m",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "epjxnp",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "j4397e",
+      "status": "squad",
+      "otherClub": "Internazionale"
+    },
+    {
+      "number": 7,
+      "player": "mq9ers",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "h3yxyy",
+      "status": "squad",
+      "otherClub": "Inter"
+    },
+    {
+      "number": 10,
+      "player": "mecp2s",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2pbqks",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "27zy4v",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "wgqjq2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "dqz9sm",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "kfwxkc",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jh748j",
+      "status": "squad",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": 18,
+      "player": "ndbvwa",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "m748vp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "s282ge",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "pbz5bb",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "k34gzq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "nkmtmr",
+      "status": "squad",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": 23,
+      "player": "jp7hwv",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "mskc93",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "b4bfjy",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "bnzp3g",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "q84ph5",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "c86e7j",
+      "status": "squad",
+      "otherClub": "Cagliari",
+      "otherTeam": "cagliari"
+    },
+    {
+      "number": 32,
+      "player": "5znw26",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "8bay5e",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "d7ff6a",
+      "status": "squad"
+    },
+    {
+      "number": 83,
+      "player": "fcg9ne",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "n92b3q",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "643sap",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "g8hs5y",
+      "status": "squad"
+    }
+  ]
+}

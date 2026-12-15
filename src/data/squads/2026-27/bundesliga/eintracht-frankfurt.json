@@ -1,0 +1,214 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "eintracht-frankfurt",
+  "source": "https://en.wikipedia.org/wiki/Eintracht_Frankfurt",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "4y6saa",
+      "status": "squad",
+      "otherClub": "SC Freiburg",
+      "otherTeam": "freiburg"
+    },
+    {
+      "number": 2,
+      "player": "b7ce7h",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "tswh28",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "acj587",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "96383v",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "83zd8t",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8cy7aj",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "a44y44",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "x9jcaz",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "gbjdry",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9bzpmp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "pbxdwz",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9ck8ky",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "tyq4f4",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3zqsrf",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "mhn9g4",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "yzs2bc",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "qazwbg",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "hg2kb5",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "2tqkny",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "ks5yzb",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "s3vcbk",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "82vw9f",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "d84fcw",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "93457h",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "dgz473",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "zdawq6",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "fbfbay",
+      "status": "left",
+      "otherClub": "1. FC Saarbrücken"
+    },
+    {
+      "number": null,
+      "player": "g7dzth",
+      "status": "left",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": null,
+      "player": "4z7nxd",
+      "status": "left",
+      "otherClub": "Nice",
+      "otherTeam": "nice"
+    },
+    {
+      "number": null,
+      "player": "pceq75",
+      "status": "left",
+      "otherClub": "Energie Cottbus",
+      "otherTeam": "energie-cottbus"
+    },
+    {
+      "number": null,
+      "player": "j49j76",
+      "status": "left",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    },
+    {
+      "number": null,
+      "player": "x75tqd",
+      "status": "left",
+      "otherClub": "Leeds United",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": null,
+      "player": "9chjdr",
+      "status": "left",
+      "otherClub": "Ferencváros"
+    },
+    {
+      "number": null,
+      "player": "scybe2",
+      "status": "left",
+      "otherClub": "Nice",
+      "otherTeam": "nice"
+    },
+    {
+      "number": null,
+      "player": "eyqpa2",
+      "status": "left",
+      "otherClub": "SV Elversberg",
+      "otherTeam": "elversberg"
+    },
+    {
+      "number": null,
+      "player": "ptcqcb",
+      "status": "left",
+      "otherClub": "Hansa Rostock",
+      "otherTeam": "hansa-rostock"
+    }
+  ]
+}

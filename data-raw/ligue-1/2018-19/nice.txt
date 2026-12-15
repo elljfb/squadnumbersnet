@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_OGC_Nice_season
+# verified: false
+# captain: Dante
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mouez Hassen|GK|Tunisia|wiki=Mouez Hassen
+3|Gautier Lloris|DF|France|wiki=Gautier Lloris
+5|Adrien Tameze|DF|France|wiki=Adrien Tameze
+6|Rémi Walter|MF|France|wiki=Rémi Walter
+7|Allan Saint-Maximin|FW|France|wiki=Allan Saint-Maximin
+8|Pierre Lees-Melou|MF|France|wiki=Pierre Lees-Melou
+9|Mario Balotelli|FW|Italy|wiki=Mario Balotelli
+10|Mickaël Le Bihan|FW|France|wiki=Mickaël Le Bihan
+11|Bassem Srarfi|MF|Tunisia|wiki=Bassem Srarfi
+12|Racine Coly|DF|Senegal|wiki=Racine Coly
+14|Ignatius Ganago|FW|Cameroon|wiki=Ignatius Ganago
+15|Patrick Burner|DF|France|wiki=Patrick Burner
+16|Yannis Clementia|GK|France
+18|Ihsan Sacko|FW|France|wiki=Ihsan Sacko
+20|Youcef Attal|DF|Algeria|wiki=Youcef Attal
+21|Danilo Barbosa|MF|Brazil|wiki=Danilo Barbosa
+23|Malang Sarr|DF|France|wiki=Malang Sarr
+24|Christophe Jallet|DF|France|wiki=Christophe Jallet
+25|Wylan Cyprien|MF|France|wiki=Wylan Cyprien
+26|Myziane Maolida|FW|France|wiki=Myziane Maolida
+27|Jean-Victor Makengo|MF|France|wiki=Jean-Victor Makengo
+28|Olivier Boscagli|DF|France|wiki=Olivier Boscagli
+29|Christophe Hérelle|DF|France|wiki=Christophe Hérelle
+30|Yoan Cardinale|GK|France|wiki=Yoan Cardinale
+31|Dante|DF|Brazil|wiki=Dante (footballer)
+32|Andy Pelmard|DF|France|wiki=Andy Pelmard
+34|Eddy Sylvestre|MF|France|wiki=Eddy Sylvestre
+35|Assil Jaziri|FW|Tunisia|wiki=Assil Jaziri
+37|Pedro Brazão|MF|Portugal|wiki=Pedro Brazão
+38|Mohamed Lamine Diaby|FW|France|wiki=Mohamed Lamine Diaby
+40|Walter Benítez|GK|Argentina|wiki=Walter Daniel Benítez
+-|Hicham Mahou|FW|France|wiki=Hicham Mahou
+[loaned-out]
+-|Arnaud Lusamba|MF|France|wiki=Arnaud Lusamba|club=Cercle Brugge
+-|Romain Perraud|DF|France|wiki=Romain Perraud|club=Paris FC
+-|Vincent Marcel|MF|France|wiki=Vincent Marcel|club=Troyes

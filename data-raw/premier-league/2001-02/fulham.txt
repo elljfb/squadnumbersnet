@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Fulham_F.C._season
+# verified: false
+# captain: Andy Melville
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Edwin van der Sar|GK|Netherlands|wiki=Edwin van der Sar
+2|Steve Finnan|DF|Republic of Ireland|wiki=Steve Finnan
+3|Rufus Brevett|DF|England|wiki=Rufus Brevett
+4|Andy Melville|DF|Wales|wiki=Andy Melville
+6|Kit Symons|DF|Wales|wiki=Kit Symons
+7|Jon Harley|MF|England|wiki=Jon Harley
+8|Lee Clark|MF|England|wiki=Lee Clark (footballer)
+9|Steve Marlet|FW|France|wiki=Steve Marlet
+10|John Collins|MF|Scotland|wiki=John Collins (footballer, born 1968)
+12|Maik Taylor|GK|Northern Ireland|wiki=Maik Taylor
+14|Steed Malbranque|MF|France|wiki=Steed Malbranque
+15|Barry Hayles|FW|Jamaica|wiki=Barry Hayles
+16|Zat Knight|DF|England|wiki=Zat Knight
+18|Sylvain Legwinski|MF|France|wiki=Sylvain Legwinski
+19|Bjarne Goldbæk|MF|Denmark|wiki=Bjarne Goldbæk
+20|Louis Saha|FW|France|wiki=Louis Saha
+22|Luís Boa Morte|MF|Portugal|wiki=Luís Boa Morte
+23|Sean Davis|MF|England|wiki=Sean Davis (footballer, born 1979)
+24|Alain Goma|DF|France|wiki=Alain Goma
+25|Abdeslam Ouaddou|DF|Morocco|wiki=Abdeslam Ouaddou
+26|Kevin Betsy|MF|England|wiki=Kevin Betsy
+31|Eddie Lewis|MF|United States|wiki=Eddie Lewis (American soccer)
+33|Calum Willock|FW|England|wiki=Calum Willock
+40|Andrejs Štolcers|MF|Latvia|wiki=Andrejs Štolcers
+[left]
+29|Paul Trollope|MF|Wales|wiki=Paul Trollope|club=Coventry City
+-|Alan Neilson|DF|Wales|wiki=Alan Neilson|club=Grimsby Town

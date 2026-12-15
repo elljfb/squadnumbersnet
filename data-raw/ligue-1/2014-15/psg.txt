@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Thiago Silva
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Nicolas Douchez|GK|France|wiki=Nicolas Douchez
+2|Thiago Silva|DF|Brazil|wiki=Thiago Silva
+4|Yohan Cabaye|MF|France|wiki=Yohan Cabaye
+5|Marquinhos|DF|Brazil|wiki=Marquinhos
+6|Zoumana Camara|DF|France|wiki=Zoumana Camara
+7|Lucas Moura|MF|Brazil|wiki=Lucas Moura
+8|Thiago Motta|MF|Italy|wiki=Thiago Motta
+9|Edinson Cavani|FW|Uruguay|wiki=Edinson Cavani
+10|Zlatan Ibrahimović|FW|Sweden|wiki=Zlatan Ibrahimović
+14|Blaise Matuidi|MF|France|wiki=Blaise Matuidi
+15|Jean-Christophe Bahebeck|FW|France|wiki=Jean-Christophe Bahebeck
+16|Mike Maignan|GK|France|wiki=Mike Maignan
+17|Maxwell|DF|Brazil|wiki=Maxwell (footballer, born 1981)
+19|Serge Aurier|DF|Ivory Coast|wiki=Serge Aurier
+21|Lucas Digne|DF|France|wiki=Lucas Digne
+22|Ezequiel Lavezzi|FW|Argentina|wiki=Ezequiel Lavezzi
+23|Gregory van der Wiel|DF|Netherlands|wiki=Gregory van der Wiel
+24|Marco Verratti|MF|Italy|wiki=Marco Verratti
+25|Adrien Rabiot|MF|France|wiki=Adrien Rabiot
+27|Javier Pastore|MF|Argentina|wiki=Javier Pastore
+29|Jean-Kévin Augustin|FW|France|wiki=Jean-Kévin Augustin
+30|Salvatore Sirigu|GK|Italy|wiki=Salvatore Sirigu
+32|David Luiz|DF|Brazil|wiki=David Luiz
+34|Jeremi Kimmakon|MF|France|wiki=Jeremi Kimmakon
+35|Hervin Ongenda|FW|France|wiki=Hervin Ongenda
+38|Presnel Kimpembe|DF|France|wiki=Presnel Kimpembe
+40|Mory Diaw|GK|France|wiki=Mory Diaw
+-|Alex|DF|Brazil|wiki=Alex (footballer, born June 1982)
+-|Antoine Conte|DF|France|wiki=Antoine Conte
+-|Christophe Jallet|DF|France|wiki=Christophe Jallet
+-|Clément Chantôme|DF|France|wiki=Clément Chantôme
+-|Jean-Eudes Maurice|FW|Haiti|wiki=Jean-Eudes Maurice
+-|Jérémy Ménez|MF|France|wiki=Jérémy Ménez
+-|Kingsley Coman|MF|France|wiki=Kingsley Coman
+[loaned-out]
+-|Alphonse Areola|GK|France|wiki=Alphonse Areola|club=Bastia
+-|Jordan Ikoko|DF|France|wiki=Jordan Ikoko|club=Le Havre
+-|Romain Habran|MF|France|wiki=Romain Habran|club=Sochaux
+-|Youssouf Sabaly|DF|France|wiki=Youssouf Sabaly|club=Evian

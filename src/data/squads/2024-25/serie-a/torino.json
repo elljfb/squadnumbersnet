@@ -1,0 +1,163 @@
+{
+  "season": "2024-25",
+  "competition": "serie-a",
+  "team": "torino",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Torino_FC_season",
+  "verified": false,
+  "captain": "pp5zza",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r8stjv",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wevvt6",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "p97r7b",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "b4bfjy",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "skbnbb",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jmdj2x",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "25xzr6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "vvctx4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "naj5p6",
+      "status": "squad",
+      "otherClub": "RB Leipzig",
+      "otherTeam": "rb-leipzig"
+    },
+    {
+      "number": 13,
+      "player": "avknwp",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "em5g5p",
+      "status": "squad",
+      "otherClub": "Reims",
+      "otherTeam": "reims"
+    },
+    {
+      "number": 16,
+      "player": "ztrg8m",
+      "status": "squad",
+      "otherClub": "Feyenoord"
+    },
+    {
+      "number": 17,
+      "player": "rqeb8z",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ch5wnn",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "56ppw9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9qfn7g",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bajse7",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "82yknw",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "j5ys59",
+      "status": "squad",
+      "otherClub": "Ajax"
+    },
+    {
+      "number": 26,
+      "player": "ez36xz",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "52jhce",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "p895s8",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "zxv8tn",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 61,
+      "player": "asra7s",
+      "status": "squad"
+    },
+    {
+      "number": 66,
+      "player": "2mbnya",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "gn34nv",
+      "status": "squad"
+    },
+    {
+      "number": 79,
+      "player": "m35ty7",
+      "status": "squad"
+    },
+    {
+      "number": 91,
+      "player": "pp5zza",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "jebw2a",
+      "status": "squad"
+    }
+  ]
+}

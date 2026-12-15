@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/Udinese_Calcio
+# verified: false
+# captain: Jesper Karlström
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+4|Sandi Lovrić|MF|Slovenia|wiki=Sandi Lovrić
+5|David Alaba|DF|Austria|wiki=David Alaba
+6|Oier Zarraga|MF|Spain|wiki=Oier Zarraga
+7|Idrissa Gueye|FW|Senegal|wiki=Idrissa Gueye (footballer, born 2006)
+8|Jesper Karlström|MF|Sweden|wiki=Jesper Karlström
+9|Keinan Davis|FW|England|wiki=Keinan Davis
+10|Nicolò Zaniolo|FW|Italy|wiki=Nicolò Zaniolo
+11|Hassane Kamara|DF|Ivory Coast|wiki=Hassane Kamara
+13|Nicolò Bertola|DF|Italy|wiki=Nicolò Bertola
+14|James Abankwah|DF|Republic of Ireland|wiki=James Abankwah
+15|Vakoun Bayo|FW|Ivory Coast|wiki=Vakoun Issouf Bayo
+16|Matteo Palma|DF|Italy|wiki=Matteo Palma
+20|Juan David Arizala|DF|Colombia|wiki=Juan David Arizala
+23|Mërgim Vojvoda|DF|Kosovo|wiki=Mërgim Vojvoda
+24|Jakub Piotrowski|MF|Poland|wiki=Jakub Piotrowski
+27|Christian Kabasele|DF|Belgium|wiki=Christian Kabasele
+28|Oumar Solet|DF|Ivory Coast|wiki=Oumar Solet
+30|Giorgi Chakvetadze|MF|Georgia|wiki=Giorgi Chakvetadze
+32|Jurgen Ekkelenkamp|MF|Netherlands|wiki=Jurgen Ekkelenkamp
+38|Lennon Miller|MF|Scotland|wiki=Lennon Miller
+40|Maduka Okoye|GK|Nigeria|wiki=Maduka Okoye
+41|Bartosz Mrozek|GK|Poland|wiki=Bartosz Mrozek
+45|Giulio Vinciati|FW|Italy|wiki=Giulio Vinciati
+46|Unai Gómez|MF|Spain|wiki=Unai Gómez
+59|Alessandro Zanoli|DF|Italy|wiki=Alessandro Zanoli
+77|Enzo Ebosse|DF|Cameroon|wiki=Enzo Ebosse
+91|Lazar Jovanović|FW|Serbia|wiki=Lazar Jovanović (footballer, born 2006)
+93|Daniele Padelli|GK|Italy|wiki=Daniele Padelli
+[loaned-out]
+-|Abdoulaye Camara|MF|France|wiki=Abdoulaye Camara (footballer, born 2008)|club=Ajax
+-|Adam Buksa|FW|Poland|wiki=Adam Buksa|club=Mallorca
+-|Alessandro Nunziante|GK|Italy|wiki=Alessandro Nunziante (footballer)|club=Arezzo
+-|Branimir Mlačić|DF|Croatia|wiki=Branimir Mlačić|club=Watford
+-|Damián Pizarro|FW|Chile|wiki=Damián Pizarro|club=Audax Italiano
+-|David Pejičić|MF|Slovenia|wiki=David Pejičić|club=Koper
+-|Jordan Zemura|DF|Zimbabwe|wiki=Jordan Zemura|club=Watford
+-|Saba Goglichidze|DF|Georgia|wiki=Saba Goglichidze|club=Monza
+-|Simone Pafundi|MF|Italy|wiki=Simone Pafundi|club=Catanzaro
+-|Thomas Kristensen|DF|Denmark|wiki=Thomas Thiesson Kristensen|club=Atalanta

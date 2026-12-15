@@ -1,0 +1,194 @@
+{
+  "season": "2026-27",
+  "competition": "ligue-1",
+  "team": "lille",
+  "source": "https://en.wikipedia.org/wiki/Lille_OSC",
+  "verified": false,
+  "captain": "dy2mzv",
+  "entries": [
+    {
+      "number": 1,
+      "player": "gqrfsa",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "5ytqwf",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "bm79km",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "3bzd68",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5m4w4s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "7af5cx",
+      "status": "squad",
+      "otherClub": "Nottingham Forest",
+      "otherTeam": "nottingham-forest"
+    },
+    {
+      "number": 8,
+      "player": "fkxkpx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "97pcqb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "2bz5p7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "yt7fy6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "bcsy76",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "9fcs8b",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6hhqxd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2z66nd",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "sbwk56",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fb8wap",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dy2mzv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "eev582",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "99d5zb",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ykdqpv",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ffjtyc",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "5c8tpv",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "8t4bmg",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "5jke5n",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "rs8qjs",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "52545k",
+      "status": "loaned-out",
+      "otherClub": "Le Havre",
+      "otherTeam": "le-havre"
+    },
+    {
+      "number": null,
+      "player": "8kk385",
+      "status": "loaned-out",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": null,
+      "player": "hyygwm",
+      "status": "loaned-out",
+      "otherClub": "Gimnasia LP"
+    },
+    {
+      "number": null,
+      "player": "3efr7k",
+      "status": "loaned-out",
+      "otherClub": "Utrecht"
+    },
+    {
+      "number": null,
+      "player": "p43d7y",
+      "status": "loaned-out",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    },
+    {
+      "number": null,
+      "player": "s9b9mn",
+      "status": "loaned-out",
+      "otherClub": "Dunkerque"
+    },
+    {
+      "number": null,
+      "player": "anxgz5",
+      "status": "loaned-out",
+      "otherClub": "Marítimo"
+    },
+    {
+      "number": null,
+      "player": "mm345s",
+      "status": "loaned-out",
+      "otherClub": "Sigma Olomouc"
+    },
+    {
+      "number": null,
+      "player": "byjk6t",
+      "status": "loaned-out",
+      "otherClub": "Sabah"
+    }
+  ]
+}

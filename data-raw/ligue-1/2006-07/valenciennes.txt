@@ -1,0 +1,31 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2006-2007_du_Valenciennes_FC
+# verified: false
+# captain: Laurent Dufresne
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Nicolas Penneteau|GK|France|wiki=Nicolas Penneteau
+2|Ludovic Liron|DF|France|wiki=Ludovic Liron
+3|Guillaume Rippert|DF|France|wiki=Guillaume Rippert
+4|Maxence Flachez|DF|France|wiki=Maxence Flachez
+5|Khaled Kharroubi|MF|France|wiki=Khaled Kharroubi
+6|Abdeslam Ouaddou|DF|Morocco|wiki=Abdeslam Ouaddou
+7|Freddy Bourgeois|MF|France|wiki=Freddy Bourgeois
+8|Geoffrey Doumeng|MF|France|wiki=Geoffrey Doumeng
+9|Steve Savidan|FW|France|wiki=Steve Savidan
+10|Laurent Dufresne|FW|France|wiki=Laurent Dufresne
+11|Jeovânio|MF|Brazil|wiki=Jeovânio
+12|Éric Chelle|DF|Mali|wiki=Éric Chelle
+13|Mody Traoré|DF|France|wiki=Mody Traoré
+14|Thomas Dossevi|FW|Togo|wiki=Thomas Dossevi
+15|Florin Bratu|FW|Romania|wiki=Florin Bratu
+16|Willy Grondin|GK|France|wiki=Willy Grondin
+17|Patrick Paauwe|MF|Netherlands|wiki=Patrick Paauwe
+18|Sébastien Roudet|MF|France|wiki=Sébastien Roudet
+19|Yacine Bezzaz|MF|Algeria|wiki=Yacine Bezzaz
+20|Rudy Haddad|MF|France|wiki=Rudy Haddad
+23|José Saez|MF|France|wiki=José Saez
+25|Rudy Mater|DF|France|wiki=Rudy Mater
+26|Orlando Silvestri|DF|France|wiki=Orlando Silvestri
+29|Éric Hassli|FW|France|wiki=Eric Hassli
+30|Stéphane Coque|GK|France

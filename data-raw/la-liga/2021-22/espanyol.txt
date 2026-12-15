@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_RCD_Espanyol_season
+# verified: false
+# captain: David López
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oier|GK|Spain|wiki=Oier Olazábal
+2|Miguelón|DF|Spain|wiki=Miguelón (footballer)
+3|Adrià Pedrosa|DF|Spain|wiki=Adrià Pedrosa
+4|Leandro Cabrera|DF|Uruguay|wiki=Leandro Cabrera
+5|Fernando Calero|DF|Spain|wiki=Fernando Calero
+6|Manu Morlanes|MF|Spain|wiki=Manu Morlanes|club=Villarreal
+7|Wu Lei|FW|China|wiki=Wu Lei
+8|Fran Mérida|MF|Spain|wiki=Fran Mérida
+9|Javi Puado|FW|Spain|wiki=Javi Puado
+10|Sergi Darder|MF|Spain|wiki=Sergi Darder
+11|Raúl de Tomás|FW|Spain|wiki=Raúl de Tomás
+12|Óscar Gil|DF|Spain|wiki=Óscar Gil (footballer, born 1998)
+13|Diego López|GK|Spain|wiki=Diego López (Spanish footballer, born 1981)
+13|Diego López|GK|Spain|wiki=Diego López (footballer, born 3 November 1981)
+14|Óscar Melendo|MF|Spain|wiki=Óscar Melendo
+15|David López|MF|Spain|wiki=David López (footballer, born 1989)
+16|Loren Morón|FW|Spain|wiki=Loren Morón (footballer, born 1993)|club=Betis
+17|Dídac Vilà|DF|Spain|wiki=Dídac Vilà
+18|Landry Dimata|FW|Belgium|wiki=Landry Dimata
+19|Álvaro Vadillo|MF|Spain|wiki=Álvaro Vadillo
+20|Keidi Bare|MF|Albania|wiki=Keidi Bare
+21|Nico Melamed|MF|Spain|wiki=Nico Melamed
+22|Aleix Vidal|MF|Spain|wiki=Aleix Vidal
+23|Adri Embarba|MF|Spain|wiki=Adri Embarba
+24|Sergi Gómez|DF|Spain|wiki=Sergi Gómez
+25|Yangel Herrera|MF|Venezuela|wiki=Yangel Herrera|club=Manchester City
+26|Max Svensson|FW|Spain|wiki=Max Svensson (footballer, born 2001)
+29|Jofre Carreras|FW|Spain|wiki=Jofre Carreras
+31|Lluís Recasens|DF|Spain|wiki=Lluís Recasens
+31|Víctor Gómez|DF|Spain|wiki=Víctor Gómez (footballer)
+32|Gori|MF|Spain|wiki=Gori (footballer)
+33|Álvaro García|MF|Spain
+34|Joan García|GK|Spain|wiki=Joan García
+39|Rubén Sánchez|DF|Spain|wiki=Rubén Sánchez (footballer, born 2001)
+40|Dani Villahermosa|MF|Spain|wiki=Dani Villahermosa
+41|Luca Koleosho|MF|Canada|wiki=Luca Koleosho
+-|Tonny Vilhena|MF|Netherlands|wiki=Tonny Vilhena|club=Krasnodar
+[loaned-out]
+-|Josema Raigal|FW|Spain|wiki=José Manuel Raigal Gil|club=UCAM Murcia
+-|Juan Camilo Becerra|FW|Colombia|wiki=Juan Camilo Becerra|club=Ponferradina
+-|Matías Vargas|FW|Argentina|wiki=Matías Vargas (footballer, born 1997)|club=Adana Demirspor
+-|Pol Lozano|MF|Spain|wiki=Pol Lozano|club=Girona
+-|Roman Tugarinov|DF|Russia|wiki=Roman Tugarinov|club=Telstar

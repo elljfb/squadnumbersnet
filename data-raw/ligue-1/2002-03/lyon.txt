@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Olympique_Lyonnais_season
+# verified: false
+# captain: Sonny Anderson
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Grégory Coupet|GK|France|wiki=Grégory Coupet
+2|Eric Deflandre|DF|Belgium|wiki=Eric Deflandre
+3|Edmílson|DF|Brazil|wiki=Edmílson
+5|Caçapa|DF|Brazil|wiki=Cláudio Caçapa
+6|Philippe Violeau|MF|France|wiki=Philippe Violeau
+7|Mahamadou Diarra|MF|Mali|wiki=Mahamadou Diarra
+8|Juninho Pernambucano|MF|Brazil|wiki=Juninho Pernambucano
+9|Sonny Anderson|FW|Brazil|wiki=Sonny Anderson
+10|Eric Carrière|MF|France|wiki=Eric Carrière
+13|Jérémie Bréchet|DF|France|wiki=Jérémie Bréchet
+14|Sidney Govou|FW|France|wiki=Sidney Govou
+15|Christophe Delmotte|DF|Belgium|wiki=Christophe Delmotte
+18|Péguy Luyindula|FW|France|wiki=Péguy Luyindula
+19|Jean-Marc Chanelet|DF|France|wiki=Jean-Marc Chanelet
+20|Patrick Müller|DF|Switzerland|wiki=Patrick Müller (footballer)
+21|Frédéric Née|FW|France|wiki=Frédéric Née
+23|Florent Balmont|MF|France|wiki=Florent Balmont
+24|Vikash Dhorasoo|MF|France|wiki=Vikash Dhorasoo
+25|Rémy Vercoutre|GK|France|wiki=Rémy Vercoutre
+27|Alexandre Hauw|MF|France|wiki=Alexandre Hauw
+29|Yohan Gomez|MF|France|wiki=Yohan Gomez
+30|Nicolas Puydebois|GK|France|wiki=Nicolas Puydebois
+31|Romain Sartre|DF|France|wiki=Romain Sartre
+32|Bryan Bergougnoux|MF|France|wiki=Bryan Bergougnoux
+34|Julien Viale|FW|France|wiki=Julien Viale
+35|Steve Legalle|GK|France|wiki=Steve Legalle
+36|Alexis Genet|DF|France|wiki=Alexis Genet
+37|Demba Touré|FW|France|wiki=Demba Touré
+38|Jérémy Berthod|DF|France|wiki=Jérémy Berthod
+39|Kevin Jacmot|FW|France|wiki=Kevin Jacmot
+40|Jamel Alioui|DF|France|wiki=Jamel Alioui
+41|Johan Truchet|DF|France|wiki=Johan Truchet
+42|Gaël Genevier|DF|France|wiki=Gaël Genevier
+[left]
+4|Florent Laville|DF|France|wiki=Florent Laville|club=Bolton Wanderers
+11|Tony Vairelles|FW|France|wiki=Tony Vairelles|club=Lens
+17|Marc-Vivien Foé|MF|Cameroon|wiki=Marc-Vivien Foé|club=Manchester City
+28|Laurent Montoya|MF|France|wiki=Laurent Montoya|club=Lorient

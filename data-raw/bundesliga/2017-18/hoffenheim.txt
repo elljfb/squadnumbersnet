@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_TSG_1899_Hoffenheim_season
+# verified: false
+# captain: Eugen Polanski
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oliver Baumann|GK|Germany|wiki=Oliver Baumann
+3|Pavel Kadeřábek|DF|Czech Republic|wiki=Pavel Kadeřábek
+4|Ermin Bičakčić|DF|Bosnia and Herzegovina|wiki=Ermin Bičakčić
+6|Håvard Nordtveit|MF|Norway|wiki=Håvard Nordtveit
+7|Lukas Rupp|MF|Germany|wiki=Lukas Rupp
+8|Eugen Polanski|MF|Poland|wiki=Eugen Polanski
+10|Kerem Demirbay|MF|Germany|wiki=Kerem Demirbay
+11|Florian Grillitsch|MF|Austria|wiki=Florian Grillitsch
+14|Sandro Wagner|FW|Germany|wiki=Sandro Wagner
+15|Jeremy Toljan|DF|Germany|wiki=Jeremy Toljan
+16|Nico Schulz|DF|Germany|wiki=Nico Schulz
+17|Steven Zuber|MF|Switzerland|wiki=Steven Zuber
+18|Nadiem Amiri|MF|Germany|wiki=Nadiem Amiri
+19|Mark Uth|FW|Germany|wiki=Mark Uth
+20|Robert Žulj|MF|Austria|wiki=Robert Žulj
+21|Benjamin Hübner|DF|Germany|wiki=Benjamin Hübner
+22|Kevin Vogt|MF|Germany|wiki=Kevin Vogt
+24|Justin Hoogma|DF|Netherlands|wiki=Justin Hoogma
+25|Kevin Akpoguma|DF|Germany|wiki=Kevin Akpoguma
+26|David Otto|FW|Germany|wiki=David Otto
+27|Andrej Kramarić|FW|Croatia|wiki=Andrej Kramarić
+28|Ádám Szalai|FW|Hungary|wiki=Ádám Szalai
+29|Serge Gnabry|MF|Germany|wiki=Serge Gnabry|club=Bayern Munich
+30|Philipp Ochs|MF|Germany|wiki=Philipp Ochs
+31|Felix Passlack|DF|Germany|wiki=Felix Passlack|club=Borussia Dortmund
+32|Dennis Geiger|MF|Germany|wiki=Dennis Geiger (footballer, born 1998)
+33|Alexander Stolz|GK|Germany|wiki=Alexander Stolz
+34|Simon Lorenz|DF|Germany|wiki=Simon Lorenz
+35|Meris Skenderović|MF|Montenegro|wiki=Meris Skenderović
+36|Gregor Kobel|GK|Switzerland|wiki=Gregor Kobel
+37|Robin Hack|MF|Germany|wiki=Robin Hack
+38|Stefan Posch|DF|Austria|wiki=Stefan Posch
+41|Johannes Bühler|DF|Germany|wiki=Johannes Bühler
+42|Alexander Rossipal|DF|Germany|wiki=Alexander Rossipal
+-|Marko Marić|GK|Croatia|wiki=Marko Marić (footballer, born 1996)

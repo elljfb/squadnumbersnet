@@ -1,0 +1,35 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2002-2003_du_Montpellier_H%C3%A9rault_Sport_Club
+# verified: false
+# captain: Bruno Carotti
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Rudy Riou|GK|France|wiki=Rudy Riou
+2|Sébastien Michalowski|DF|France|wiki=Sébastien Michalowski
+3|Serge Blanc|DF|France|wiki=Serge Blanc (footballer)
+5|Pascal Fugier|DF|France|wiki=Pascal Fugier
+6|Nenad Džodić|DF|Serbia|wiki=Nenad Džodić
+7|Geoffrey Doumeng|MF|France|wiki=Geoffrey Doumeng
+8|Pierre Laigle|MF|France|wiki=Pierre Laigle
+10|Paulo Sérgio|MF|Portugal
+11|Fodé Mansaré|FW|Guinea|wiki=Fodé Mansaré
+12|Abdoulaye Cissé|FW|Burkina Faso|wiki=Abdoulaye Cissé (footballer, born 1983)
+13|Bertrand Robert|MF|France|wiki=Bertrand Robert
+14|Cédric Barbosa|MF|France|wiki=Cédric Barbosa
+15|Mansour Assoumani|DF|France|wiki=Mansour Assoumani
+16|Jody Viviani|GK|France|wiki=Jody Viviani
+17|Bruno Carotti|DF|France|wiki=Bruno Carotti
+18|Jean-Mathieu Descamps|MF|France|wiki=Jean-Mathieu Descamps
+19|Valery Mezague|MF|Cameroon|wiki=Valéry Mézague
+20|Fabien Lefèvre|MF|France
+21|Guillaume Moullec|DF|France|wiki=Guillaume Moullec
+24|Jean-Christophe Rouvière|MF|France|wiki=Jean-Christophe Rouvière
+25|Julio Colombo|DF|France|wiki=Julio Colombo
+26|Habib Bamogo|FW|Burkina Faso|wiki=Habib Bamogo
+27|Mickaël Llorente|MF|France
+28|Cyril Ramond|DF|France|wiki=Cyril Ramond
+29|Marc-Éric Gueï|FW|Ivory Coast|wiki=Marc-Éric Gueï
+30|Laurent Pionnier|GK|France|wiki=Laurent Pionnier
+31|Rui Pataca|FW|Portugal|wiki=Rui Pataca
+32|Thierry Gathuessi|DF|Cameroon|wiki=Thierry Gathuessi
+-|Jérôme Lafourcade|FW|France|wiki=Jérôme Lafourcade

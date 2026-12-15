@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Clermont_Foot_season
+# verified: false
+# captain: Florent Ogier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Massamba Ndiaye|GK|Senegal|wiki=Massamba Ndiaye
+2|Mehdi Zeffane|DF|Algeria|wiki=Mehdi Zeffane
+3|Neto Borges|DF|Brazil|wiki=Neto Borges
+4|Chrislain Matsima|DF|France|wiki=Chrislain Matsima|club=Monaco
+5|Maximiliano Caufriez|DF|Belgium|wiki=Maximiliano Caufriez
+6|Habib Keïta|MF|Mali|wiki=Habib Keïta
+7|Yohann Magnin|MF|France|wiki=Yohann Magnin
+8|Bilal Boutobba|FW|France|wiki=Bilal Boutobba
+9|Komnen Andrić|FW|Serbia|wiki=Komnen Andrić
+10|Muhammed Cham|MF|Austria|wiki=Muhammed Cham
+11|Jim Allevinah|FW|Gabon|wiki=Jim Allevinah
+12|Maxime Gonalons|MF|France|wiki=Maxime Gonalons
+15|Cheick Oumar Konaté|DF|Mali|wiki=Cheick Oumar Konaté
+16|Théo Borne|GK|France|wiki=Théo Borne
+17|Andy Pelmard|DF|France|wiki=Andy Pelmard
+18|Elbasan Rashani|FW|Kosovo|wiki=Elbasan Rashani
+21|Florent Ogier|DF|France|wiki=Florent Ogier
+22|Yoël Armougom|DF|France|wiki=Yoël Armougom
+23|Shamar Nicholson|FW|Jamaica|wiki=Shamar Nicholson|club=Spartak Moscow
+25|Johan Gastien|MF|France|wiki=Johan Gastien
+26|Alan Virginius|FW|France|wiki=Alan Virginius|club=Lille
+91|Jérémie Bela|FW|Angola|wiki=Jérémie Bela
+95|Grejohn Kyei|FW|France|wiki=Grejohn Kyei
+97|Jérémy Jacquet|DF|France|wiki=Jérémy Jacquet|club=Rennes
+99|Mory Diaw|GK|Senegal|wiki=Mory Diaw
+[loaned-out]
+-|Abdoulaye Coulibaly|FW|France|club=Biel-Bienne
+-|Adama Diakité|FW|France|club=Trélissac
+-|Aïman Maurer|MF|Morocco|wiki=Aïman Maurer|club=Dunkerque
+-|Baïla Diallo|DF|Senegal|wiki=Baïla Diallo|club=Austria Lustenau
+-|Fred Gnalega|MF|Ivory Coast|club=Chamalières
+-|Nassim L'Ghoul|MF|France|club=Biel-Bienne
+-|Ouparine Djoco|GK|Guinea-Bissau|wiki=Ouparine Djoco|club=Francs Borains
+-|Thomas Perchaud|FW|France|club=Biel-Bienne
+-|Yadaly Diaby|MF|Guinea|wiki=Yadaly Diaby|club=Austria Lustenau

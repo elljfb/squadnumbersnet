@@ -1,0 +1,38 @@
+# asOf: 2026-09-01
+# source: https://en.wikipedia.org/wiki/Newcastle_United_F.C.
+# verified: false
+# captain: Dan Burn
+[squad]
+1|Nick Pope|GK|England
+2|Tino Livramento|DF|England
+3|Lewis Hall|DF|England
+4|Sven Botman|DF|Netherlands
+5|Fabian Schär|DF|Switzerland
+6|Nico González|MF|Spain
+7|Joelinton|FW|Brazil
+8|Aladji Bamba|MF|France
+9|Yoane Wissa|FW|DR Congo
+10|William Osula|FW|Denmark
+11|Harvey Barnes|FW|England
+12|Malick Thiaw|DF|Germany
+14|Sean Steur|MF|Netherlands
+17|Bazoumana Touré|FW|Ivory Coast
+19|Anthony Elanga|FW|Sweden
+20|Matias Fernandez-Pardo|FW|Belgium
+21|Lukáš Horníček|GK|Czech Republic
+23|Jacob Murphy|MF|England
+24|Ewen Jaouen|GK|France
+28|Joe Willock|MF|England
+29|Mark Gillespie|GK|England
+31|Aidan Harris|GK|England
+33|Dan Burn|DF|England
+37|Amar Dedić|DF|Bosnia and Herzegovina
+41|Jacob Ramsey|MF|England
+67|Lewis Miley|MF|England
+[loaned-out]
+27|Nick Woltemade|FW|Germany|loan=Juventus
+30|Harrison Ashby|DF|Scotland|loan=Luton Town
+62|Sean Neave|FW|England|loan=Wolverhampton Wanderers
+-|Odysseas Vlachodimos|GK|Greece|loan=Sevilla
+-|Alex Murphy|DF|Republic of Ireland|loan=FC Kaiserslautern
+-|Antonio Cordero|MF|Spain|loan=Cádiz

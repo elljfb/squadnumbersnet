@@ -1,0 +1,224 @@
+{
+  "season": "2026-27",
+  "competition": "ligue-1",
+  "team": "lens",
+  "source": "https://en.wikipedia.org/wiki/RC_Lens",
+  "verified": false,
+  "captain": "7akpw3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "92nkdf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "mw25z5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kpkd45",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "b5xp74",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "awrwy8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jtyzd6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gxcb4y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kgn96z",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "gy87ky",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "7akpw3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ehwyvf",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "k56mkg",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "b49s75",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "t8hntd",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2vmbmc",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6q9s7s",
+      "status": "squad",
+      "otherClub": "West Ham United",
+      "otherTeam": "west-ham-united"
+    },
+    {
+      "number": 21,
+      "player": "9jv43r",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fp9jys",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pwp3wm",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "kv6vbt",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "naemac",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "yn63ya",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "dqcvec",
+      "status": "squad",
+      "otherClub": "Servette"
+    },
+    {
+      "number": 29,
+      "player": "msm3vk",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 31,
+      "player": "xbfach",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "tcvbwy",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "nqmpjb",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "dxmp5w",
+      "status": "squad"
+    },
+    {
+      "number": 60,
+      "player": "jkfe33",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qedhad",
+      "status": "loaned-out",
+      "otherClub": "Angers",
+      "otherTeam": "angers"
+    },
+    {
+      "number": null,
+      "player": "twzjxq",
+      "status": "loaned-out",
+      "otherClub": "Quevilly-Rouen"
+    },
+    {
+      "number": null,
+      "player": "p4bzwq",
+      "status": "loaned-out",
+      "otherClub": "Kortrijk"
+    },
+    {
+      "number": null,
+      "player": "4afd4c",
+      "status": "loaned-out",
+      "otherClub": "Union SG"
+    },
+    {
+      "number": null,
+      "player": "gg3mv2",
+      "status": "loaned-out",
+      "otherClub": "Le Puy"
+    },
+    {
+      "number": null,
+      "player": "wyreb3",
+      "status": "loaned-out",
+      "otherClub": "Jagiellonia Białystok"
+    },
+    {
+      "number": null,
+      "player": "z2de7y",
+      "status": "loaned-out",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": null,
+      "player": "8ae28d",
+      "status": "loaned-out",
+      "otherClub": "Le Havre",
+      "otherTeam": "le-havre"
+    },
+    {
+      "number": null,
+      "player": "v56xkv",
+      "status": "loaned-out",
+      "otherClub": "Auxerre",
+      "otherTeam": "auxerre"
+    },
+    {
+      "number": null,
+      "player": "r3mxx4",
+      "status": "loaned-out",
+      "otherClub": "Cannes",
+      "otherTeam": "cannes"
+    }
+  ]
+}

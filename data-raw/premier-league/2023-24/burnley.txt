@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Burnley_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|James Trafford|GK|England|wiki=James Trafford
+2|Dara O'Shea|DF|Republic of Ireland|wiki=Dara O'Shea
+3|Charlie Taylor|DF|England|wiki=Charlie Taylor (footballer, born 1993)
+4|Jack Cork|MF|England|wiki=Jack Cork
+5|Jordan Beyer|DF|Germany|wiki=Jordan Beyer
+7|Jóhann Berg Guðmundsson|MF|Iceland|wiki=Jóhann Berg Guðmundsson
+8|Josh Brownhill|MF|England|wiki=Josh Brownhill
+9|Jay Rodriguez|FW|England|wiki=Jay Rodriguez
+10|Manuel Benson|MF|Belgium|wiki=Manuel Benson
+14|Connor Roberts|DF|Wales|wiki=Connor Roberts (footballer, born 1995)
+15|Nathan Redmond|MF|England|wiki=Nathan Redmond
+16|Sander Berge|MF|Norway|wiki=Sander Berge
+17|Lyle Foster|FW|South Africa|wiki=Lyle Foster
+18|Hjalmar Ekdal|DF|Sweden|wiki=Hjalmar Ekdal
+19|Anass Zaroury|FW|Morocco|wiki=Anass Zaroury
+20|Lorenz Assignon|DF|France|wiki=Lorenz Assignon
+21|Aaron Ramsey|MF|England|wiki=Aaron Ramsey (English footballer)
+22|Vitinho|DF|Brazil|wiki=Vitinho (footballer, born July 1999)
+23|David Datro Fofana|FW|Ivory Coast|wiki=David Datro Fofana
+24|Josh Cullen|MF|Republic of Ireland|wiki=Josh Cullen (footballer, born 1996)
+25|Zeki Amdouni|FW|Switzerland|wiki=Zeki Amdouni
+28|Ameen Al-Dakhil|DF|Belgium|wiki=Ameen Al-Dakhil
+30|Luca Koleosho|FW|Italy|wiki=Luca Koleosho
+31|Mike Trésor|FW|Belgium|wiki=Mike Trésor
+33|Maxime Estève|DF|France|wiki=Maxime Estève
+34|Jacob Bruun Larsen|FW|Denmark|wiki=Jacob Bruun Larsen
+42|Han-Noah Massengo|MF|France|wiki=Han-Noah Massengo
+44|Hannes Delcroix|DF|Belgium|wiki=Hannes Delcroix
+45|Michael Obafemi|FW|Republic of Ireland|wiki=Michael Obafemi
+47|Wilson Odobert|FW|France|wiki=Wilson Odobert
+49|Arijanet Muric|GK|Kosovo|wiki=Arijanet Muric

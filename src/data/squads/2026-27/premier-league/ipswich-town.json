@@ -1,0 +1,199 @@
+{
+  "season": "2026-27",
+  "competition": "premier-league",
+  "team": "ipswich-town",
+  "asOf": "2026-09-01",
+  "source": "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.",
+  "verified": false,
+  "captain": "6tar4v",
+  "entries": [
+    {
+      "number": 1,
+      "player": "pv5ymq",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "r2k9d4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3e7xfw",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "yjm99r",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zwa6ey",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "xb9zt6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "97zr79",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "zk2d9k",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "edrhr7",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "zr4532",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fap4gt",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ae29nc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "rwk84z",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ep7h6k",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "338qp5",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "d7jpkf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "p3nage",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "kxhcen",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "6tar4v",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "kfy3cm",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "qawqqc",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "fdxkhk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "syrh5d",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "8h9t64",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "tfsxez",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "ea4pf6",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "k74arr",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "2mfsjj",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "t5pba4",
+      "status": "loaned-out",
+      "otherClub": "Sheffield Wednesday",
+      "otherTeam": "sheffield-wednesday"
+    },
+    {
+      "number": 18,
+      "player": "n49zxm",
+      "status": "loaned-out",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 21,
+      "player": "rrgnk2",
+      "status": "loaned-out",
+      "otherClub": "Lincoln City"
+    },
+    {
+      "number": 30,
+      "player": "n6pk2s",
+      "status": "loaned-out",
+      "otherClub": "Huddersfield Town",
+      "otherTeam": "huddersfield-town"
+    },
+    {
+      "number": 31,
+      "player": "2rzgk6",
+      "status": "loaned-out",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": null,
+      "player": "sr8pk2",
+      "status": "loaned-out",
+      "otherClub": "Barnsley",
+      "otherTeam": "barnsley"
+    },
+    {
+      "number": null,
+      "player": "w2jwgj",
+      "status": "loaned-out",
+      "otherClub": "Derby County",
+      "otherTeam": "derby-county"
+    }
+  ]
+}

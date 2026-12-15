@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Amiens_SC_season
+# verified: false
+# captain: Prince-Désir Gouano
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Régis Gurtner|GK|France|wiki=Régis Gurtner
+2|Prince-Désir Gouano|DF|France|wiki=Prince-Désir Gouano
+3|Khaled Adénon|DF|Benin|wiki=Khaled Adénon
+4|Emil Krafth|DF|Sweden|wiki=Emil Krafth|club=Bologna
+5|Eddy Gnahoré|MF|France|wiki=Eddy Gnahoré|club=Palermo
+6|Thomas Monconduit|MF|France|wiki=Thomas Monconduit
+7|Saman Ghoddos|FW|Iran|wiki=Saman Ghoddos
+8|Paulo Henrique Ganso|MF|Brazil|wiki=Paulo Henrique Ganso|club=Sevilla
+10|Stiven Mendoza|MF|Colombia|wiki=Stiven Mendoza
+11|Juan Ferney Otero|FW|Colombia|wiki=Juan Ferney Otero
+12|Bakaye Dibassy|DF|Mali|wiki=Bakaye Dibassy
+13|Quentin Cornette|FW|France|wiki=Quentin Cornette
+14|Gaoussou Traoré|MF|France|wiki=Gaoussou Traoré
+15|Moussa Konaté|FW|Senegal|wiki=Moussa Konaté (footballer)
+16|Matthieu Dreyer|GK|France|wiki=Matthieu Dreyer
+17|Alexis Blin|MF|France|wiki=Alexis Blin|club=Toulouse
+19|Oualid El Hajjam|DF|Morocco|wiki=Oualid El Hajjam
+20|Cheick Timité|MF|Ivory Coast|wiki=Cheick Timité
+21|Rafał Kurzawa|MF|Poland|wiki=Rafał Kurzawa
+24|Mathieu Bodmer|MF|France|wiki=Mathieu Bodmer
+25|Jordan Lefort|DF|France|wiki=Jordan Lefort
+29|Seybou Koita|FW|Niger|wiki=Seybou Koita
+30|Gauthier Banaziak|GK|France
+32|Martin Gneba|FW|France
+33|Stanley Segarel|FW|France|wiki=Stanley Segarel
+34|Bongani Zungu|MF|South Africa|wiki=Bongani Zungu
+35|Valentin Gendrey|DF|France
+36|Jean-Claude Ngando|MF|Cameroon
+37|Sanasi Sy|DF|France
+38|Réda Rabeï|MF|France|wiki=Réda Rabeï
+40|Antonin Gauducheau|GK|France
+[loaned-out]
+-|Brighton Labeau|FW|France|wiki=Brighton Labeau|club=Villefranche
+-|Yannick Mamilonne|FW|Guadeloupe|wiki=Yannick Mamilonne|club=Paris FC

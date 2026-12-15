@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/Real_Madrid_CF
+# verified: false
+# captain: Federico Valverde
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Thibaut Courtois|GK|Belgium|wiki=Thibaut Courtois
+2|Raúl Asencio|DF|Spain|wiki=Raúl Asencio (footballer, born 2003)
+3|Éder Militão|DF|Brazil|wiki=Éder Militão
+4|Dean Huijsen|DF|Spain|wiki=Dean Huijsen
+5|Jude Bellingham|MF|England|wiki=Jude Bellingham
+6|Eduardo Camavinga|MF|France|wiki=Eduardo Camavinga
+7|Vinícius Júnior|FW|Brazil|wiki=Vinícius Júnior
+8|Federico Valverde|MF|Uruguay|wiki=Federico Valverde
+9|Endrick|FW|Brazil|wiki=Endrick
+10|Kylian Mbappé|FW|France|wiki=Kylian Mbappé
+11|Rodrygo|FW|Brazil|wiki=Rodrygo
+12|Trent Alexander-Arnold|DF|England|wiki=Trent Alexander-Arnold
+13|Andriy Lunin|GK|Ukraine|wiki=Andriy Lunin
+14|Aurélien Tchouaméni|MF|France|wiki=Aurélien Tchouaméni
+15|Arda Güler|MF|Turkey|wiki=Arda Güler
+16|Ibrahima Konaté|DF|France|wiki=Ibrahima Konaté
+17|Marc Cucurella|DF|Spain|wiki=Marc Cucurella
+18|Álvaro Carreras|DF|Spain|wiki=Álvaro Carreras
+19|Carlos Espí|FW|Spain|wiki=Carlos Espí
+20|Bernardo Silva|MF|Portugal|wiki=Bernardo Silva
+21|Brahim Díaz|FW|Morocco|wiki=Brahim Díaz
+22|Antonio Rüdiger|DF|Germany|wiki=Antonio Rüdiger
+23|Ferland Mendy|DF|France|wiki=Ferland Mendy
+24|Denzel Dumfries|DF|Netherlands|wiki=Denzel Dumfries
+25|Yan Diomande|FW|Ivory Coast|wiki=Yan Diomande
+27|Thiago Pitarch|MF|Spain|wiki=Thiago Pitarch
+[loaned-out]
+30|Franco Mastantuono|FW|Argentina|wiki=Franco Mastantuono|club=Fiorentina

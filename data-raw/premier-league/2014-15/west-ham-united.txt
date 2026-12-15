@@ -1,0 +1,29 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_West_Ham_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Winston Reid|DF|New Zealand|wiki=Winston Reid
+3|Aaron Cresswell|DF|England|wiki=Aaron Cresswell
+4|Kevin Nolan|MF|England|wiki=Kevin Nolan
+5|James Tomkins|DF|England|wiki=James Tomkins (footballer)
+7|Matt Jarvis|MF|England|wiki=Matt Jarvis
+8|Cheikhou Kouyaté|MF|Senegal|wiki=Cheikhou Kouyaté
+9|Andy Carroll|FW|England|wiki=Andy Carroll
+11|Stewart Downing|MF|England|wiki=Stewart Downing
+12|Nenê|FW|Brazil|wiki=Nenê (footballer, born 1981)
+13|Adrián|GK|Spain|wiki=Adrián (footballer)
+15|Diafra Sakho|FW|Senegal|wiki=Diafra Sakho
+16|Mark Noble|MF|England|wiki=Mark Noble
+17|Joey O'Brien|DF|Republic of Ireland|wiki=Joey O'Brien
+18|Carl Jenkinson|DF|England|wiki=Carl Jenkinson
+19|James Collins|DF|Wales|wiki=James Collins (footballer, born 1983)
+20|Guy Demel|DF|Ivory Coast|wiki=Guy Demel
+21|Morgan Amalfitano|MF|France|wiki=Morgan Amalfitano
+22|Jussi Jääskeläinen|GK|Finland|wiki=Jussi Jääskeläinen
+23|Diego Poyet|MF|Uruguay|wiki=Diego Poyet
+24|Carlton Cole|FW|England|wiki=Carlton Cole
+30|Alex Song|MF|Cameroon|wiki=Alex Song
+31|Enner Valencia|FW|Ecuador|wiki=Enner Valencia
+32|Reece Burke|DF|England|wiki=Reece Burke
+33|Dan Potts|DF|England|wiki=Dan Potts (footballer)
+34|Raphael Spiegel|GK|Switzerland|wiki=Raphael Spiegel

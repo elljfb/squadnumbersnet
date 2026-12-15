@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_FC_Girondins_de_Bordeaux_season
+# verified: false
+# captain: Jaroslav Plašil
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Paul Bernardoni|GK|France|wiki=Paul Bernardoni
+2|Milan Gajić|DF|Serbia|wiki=Milan Gajić (footballer, born 1996)
+3|Diego Contento|DF|Germany|wiki=Diego Contento
+4|Vukašin Jovanović|DF|Serbia|wiki=Vukašin Jovanović (footballer, born 1996)|club=Zenit Saint Petersburg
+5|Nicolas Pallois|DF|France|wiki=Nicolas Pallois
+6|Igor Lewczuk|DF|Poland|wiki=Igor Lewczuk
+7|Jérémy Ménez|FW|France|wiki=Jérémy Ménez
+8|Mauro Arambarri|MF|Uruguay|wiki=Mauro Arambarri
+9|Diego Rolán|FW|Uruguay|wiki=Diego Rolán
+10|Thomas Touré|FW|Ivory Coast|wiki=Thomas Touré
+11|François Kamano|MF|Guinea|wiki=François Kamano
+13|Younés Kaabouni|MF|France|wiki=Younés Kaabouni
+14|Jérémy Toulalan|MF|France|wiki=Jérémy Toulalan
+15|Abdou Traoré|MF|Mali|wiki=Abdou Traoré (footballer born 1988)
+16|Cédric Carrasso|GK|France|wiki=Cédric Carrasso
+17|Adam Ounas|MF|France|wiki=Adam Ounas
+18|Jaroslav Plašil|MF|Czech Republic|wiki=Jaroslav Plašil
+19|Nicolas Maurice-Belay|MF|France|wiki=Nicolas Maurice-Belay
+20|Youssouf Sabaly|DF|France|wiki=Youssouf Sabaly|club=Paris Saint-Germain
+21|Théo Pellenard|DF|France|wiki=Théo Pellenard
+23|Valentin Vada|MF|Argentina|wiki=Valentin Vada
+24|Gaëtan Laborde|FW|France|wiki=Gaëtan Laborde
+25|Malcom|FW|Brazil|wiki=Malcom (footballer)
+28|Daniel Mancini|MF|Argentina|wiki=Daniel Mancini (footballer)
+29|Maxime Poundjé|DF|France|wiki=Maxime Poundjé
+30|Jérôme Prior|GK|France|wiki=Jérôme Prior
+[loaned-out]
+-|Cédric Yambéré|DF|Central African Republic|wiki=Cédric Yambéré|club=APOEL
+-|Enzo Crivelli|FW|France|wiki=Enzo Crivelli|club=Bastia
+-|Frédéric Guilbert|DF|France|wiki=Frédéric Guilbert|club=SM Caen
+-|Isaac Kiese Thelin|FW|Sweden|wiki=Isaac Kiese Thelin|club=Anderlecht
+-|Kévin Soni|MF|Cameroon|wiki=Kévin Soni|club=Pau FC
+-|Pablo|DF|Brazil|wiki=Pablo Nascimento Castro|club=Corinthians

@@ -1,0 +1,31 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2002-2003_du_LOSC_Lille_M%C3%A9tropole
+# verified: false
+# captain: Grégory Wimbée
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Grégory Wimbée|GK|France|wiki=Grégory Wimbée
+3|Marius Baciu|DF|Romania|wiki=Marius Baciu
+4|Abdelilah Fahmi|DF|Morocco|wiki=Abdelilah Fahmi
+5|Rafael Schmitz|DF|Brazil|wiki=Rafael Schmitz
+6|Grégory Campi|MF|Monaco
+7|Vladimir Manchev|FW|Bulgaria|wiki=Vladimir Manchev
+8|Nicolas Bonnal|MF|France|wiki=Nicolas Bonnal
+10|Philippe Brunel|MF|France|wiki=Philippe Brunel
+11|Héctor Tapia|FW|Chile|wiki=Héctor Tapia
+12|Marc-Antoine Fortuné|FW|France|wiki=Marc-Antoine Fortuné
+13|Matt Moussilou|FW|Congo|wiki=Matt Moussilou
+14|Éric Abidal|DF|France|wiki=Eric Abidal
+15|Djezon Boutoille|FW|France|wiki=Djézon Boutoille
+16|Grégory Malicki|GK|France|wiki=Grégory Malicki
+17|Jean II Makoun|MF|Cameroon|wiki=Jean Makoun
+18|Stéphane Pichot|DF|France|wiki=Stéphane Pichot
+19|Mile Sterjovski|FW|Australia|wiki=Mile Sterjovski
+20|Grégory Tafforeau|DF|France|wiki=Grégory Tafforeau
+21|Matthieu Chalmé|DF|France|wiki=Matthieu Chalmé
+22|Benoît Cheyrou|MF|France|wiki=Benoît Cheyrou
+23|Matthieu Delpierre|DF|France|wiki=Matthieu Delpierre
+24|Christophe Landrin|MF|France|wiki=Christophe Landrin
+25|Sylvain N'Diaye|MF|France|wiki=Sylvain N'Diaye
+27|Fernando D'Amico|MF|Argentina|wiki=Fernando D'Amico
+30|Laurent Pichon|GK|France

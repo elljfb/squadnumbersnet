@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_TSG_1899_Hoffenheim_season
+# verified: false
+# captain: Andreas Beck
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oliver Baumann|GK|Germany|wiki=Oliver Baumann
+2|Andreas Beck|DF|Germany|wiki=Andreas Beck (footballer)
+4|Ermin Bičakčić|DF|Bosnia and Herzegovina|wiki=Ermin Bičakčić
+6|Sebastian Rudy|MF|Germany|wiki=Sebastian Rudy
+8|Eugen Polanski|MF|Poland|wiki=Eugen Polanski
+9|Sven Schipplock|FW|Germany|wiki=Sven Schipplock
+10|Roberto Firmino|MF|Brazil|wiki=Roberto Firmino
+11|Jiloan Hamad|MF|Iraq|wiki=Jiloan Hamad
+12|Tobias Strobl|MF|Germany|wiki=Tobias Strobl
+13|Jens Grahl|GK|Germany|wiki=Jens Grahl
+14|Tarik Elyounoussi|MF|Norway|wiki=Tarik Elyounoussi
+15|Jeremy Toljan|DF|Germany|wiki=Jeremy Toljan
+16|Pirmin Schwegler|MF|Switzerland|wiki=Pirmin Schwegler
+17|Steven Zuber|MF|Switzerland|wiki=Steven Zuber
+19|David Abraham|DF|Argentina|wiki=David Abraham (footballer)
+20|Kim Jin-su|DF|South Korea|wiki=Kim Jin-su
+21|Kevin Akpoguma|DF|Germany|wiki=Kevin Akpoguma
+22|Nicolai Rapp|DF|Germany|wiki=Nicolai Rapp
+23|Sejad Salihovic|MF|Bosnia and Herzegovina|wiki=Sejad Salihovic
+23|Sejad Salihović|MF|Bosnia and Herzegovina|wiki=Sejad Salihović
+25|Niklas Süle|DF|Germany|wiki=Niklas Süle
+26|Janik Haberer|FW|Germany|wiki=Janik Haberer
+27|Anthony Modeste|FW|France|wiki=Anthony Modeste (footballer, born 1988)
+28|Ádám Szalai|FW|Hungary|wiki=Ádám Szalai
+29|Jannik Vestergaard|DF|Denmark|wiki=Jannik Vestergaard
+30|Koen Casteels|GK|Belgium|wiki=Koen Casteels
+31|Kevin Volland|FW|Germany|wiki=Kevin Volland
+33|Alexander Stolz|GK|Germany|wiki=Alexander Stolz
+34|Nadiem Amiri|DF|Germany|wiki=Nadiem Amiri
+35|Marvin Schwäbe|GK|Germany|wiki=Marvin Schwäbe
+38|Kai Herdling|MF|Germany|wiki=Kai Herdling
+41|Knowledge Musona|FW|Zimbabwe|wiki=Knowledge Musona
+[left]
+-|Afriyie Acquah|MF|Ghana|wiki=Afriyie Acquah|club=Sampdoria
+-|Bruno Nazário|MF|Brazil|wiki=Bruno Nazário|club=Lechia Gdańsk
+-|Filip Malbašić|MF|Serbia|wiki=Filip Malbašić|club=Lechia Gdańsk
+-|Guilherme Biteco|MF|Brazil|wiki=Guilherme Biteco|club=Santa Cruz Futebol Clube
+-|Juho Martikainen|MF|Finland|wiki=Juho Martikainen|club=Hertha BSC
+-|Junior Ponce|MF|Peru|wiki=Junior Ponce|club=Vitória de Setúbal
+-|Luis Advíncula|MF|Peru|wiki=Luis Advíncula|club=Sporting Cristal
+-|Michael Gregoritsch|FW|Austria|wiki=Michael Gregoritsch|club=VfL Bochum
+-|Sandro Wieser|MF|Liechtenstein|wiki=Sandro Wieser|club=FC Aarau
+-|Tobias Weis|MF|Germany|wiki=Tobias Weis|club=VfL Bochum
+-|Vincenzo Grifo|MF|Italy|wiki=Vincenzo Grifo|club=FSV Frankfurt

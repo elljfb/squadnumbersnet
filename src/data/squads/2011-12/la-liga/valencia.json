@@ -1,0 +1,314 @@
+{
+  "season": "2011-12",
+  "competition": "la-liga",
+  "team": "valencia",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Valencia_CF_season",
+  "verified": false,
+  "captain": "jfaqfe",
+  "entries": [
+    {
+      "number": 1,
+      "player": "g8ncjy",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "4k4amb",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jtkzv4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "9sfm7p",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kehq99",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "5eb9ra",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "csz7sp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vv8gdd",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zqapzw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "942jef",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jfaqfe",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tb4xnr",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "z8gsjp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "msr4g9",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jxmtqa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "nmpyqk",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xdmhgs",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "z4r8t6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "t62268",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "t6pewg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "x8vemy",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "spn37e",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "q68djf",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "5c53f3",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "fv2w66",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "an35pw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "bfnj3g",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "kyqewh",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "mqdbhe",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "arpfs3",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "a6keeg",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 16,
+      "player": "b3peb7",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "a29x9w",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "b7ye9a",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "sjraqg",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9r5p6n",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xvkdaa",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6f7ds8",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "hn4dw4",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9q2h88",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "w2zsh9",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2w65d4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4cdp55",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rk4kj9",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6skx9d",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5det99",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "cj9kkg",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ky2qhq",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ahfghx",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "4jrkqw",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "2dnpf5",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "46g4yg",
+      "status": "squad",
+      "otherClub": "Braga"
+    },
+    {
+      "number": null,
+      "player": "hzcany",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "k9bc76",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zj74rq",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "agaxa8",
+      "status": "loaned-out",
+      "otherClub": "River Plate"
+    },
+    {
+      "number": null,
+      "player": "gvjzhs",
+      "status": "loaned-out",
+      "otherClub": "Alcoyano"
+    },
+    {
+      "number": null,
+      "player": "a5vqd5",
+      "status": "loaned-out",
+      "otherClub": "Hércules",
+      "otherTeam": "hercules"
+    },
+    {
+      "number": null,
+      "player": "cevca7",
+      "status": "loaned-out",
+      "otherClub": "Getafe",
+      "otherTeam": "getafe"
+    }
+  ]
+}

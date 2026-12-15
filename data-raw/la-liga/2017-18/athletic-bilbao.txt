@@ -1,0 +1,31 @@
+# source: https://it.wikipedia.org/wiki/Athletic_Club_2017-2018
+# verified: false
+# captain: Markel Susaeta
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Kepa Arrizabalaga|GK|Spain|wiki=Kepa Arrizabalaga
+3|Enric Saborit|DF|Spain|wiki=Enric Saborit
+4|Iñigo Martínez|DF|Spain|wiki=Iñigo Martínez
+5|Yeray Álvarez|DF|Spain|wiki=Yeray Álvarez
+6|Mikel San José|MF|Spain|wiki=Mikel San José
+7|Beñat Etxebarria|MF|Spain|wiki=Beñat Etxebarria
+8|Ander Iturraspe|MF|Spain|wiki=Ander Iturraspe
+9|Enrique Sola|FW|Spain|wiki=Kike Sola
+10|Iker Muniain|FW|Spain|wiki=Iker Muniain
+11|Iñaki Williams|FW|Spain|wiki=Iñaki Williams
+13|Iago Herrerín|GK|Spain|wiki=Iago Herrerín
+14|Markel Susaeta|MF|Spain|wiki=Markel Susaeta
+15|Iñigo Lekue|DF|Spain|wiki=Iñigo Lekue
+16|Xabier Etxeita|DF|Spain|wiki=Xabier Etxeita
+17|Mikel Rico|MF|Spain|wiki=Mikel Rico
+18|Óscar de Marcos|DF|Spain|wiki=Óscar de Marcos
+19|Sabin Merino|FW|Spain|wiki=Sabin Merino
+20|Aritz Aduriz|FW|Spain|wiki=Aritz Aduriz
+21|Mikel Vesga|MF|Spain|wiki=Mikel Vesga
+22|Raúl García|MF|Spain|wiki=Raúl García (footballer, born 1986)
+24|Mikel Balenziaga|DF|Spain|wiki=Mikel Balenziaga
+25|Unai Simón|GK|Spain|wiki=Unai Simón
+28|Iñigo Córdoba|MF|Spain|wiki=Iñigo Córdoba
+30|Unai Núñez|DF|Spain|wiki=Unai Nuñez
+34|Andoni López|DF|Spain|wiki=Andoni López

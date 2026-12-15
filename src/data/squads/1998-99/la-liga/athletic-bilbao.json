@@ -1,0 +1,141 @@
+{
+  "season": "1998-99",
+  "competition": "la-liga",
+  "team": "athletic-bilbao",
+  "source": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Athletic_Bilbao_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "fnr3ar",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tv4gqh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "q5k33f",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ryevjj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8585yn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jnaqjt",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hz64ch",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "hq2p4x",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "bh9aks",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "yq2j9b",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zz57sm",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "hsfamr",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6vch3y",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "f68kmf",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2ewzqq",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tret7t",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "hkydx8",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "kmqtfb",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ywj3sp",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "6ng748",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4tv32a",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "86zcth",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "j4c2nh",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "cdhpm9",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "9794cy",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "gmeafq",
+      "status": "left",
+      "otherClub": "Rayo Vallecano",
+      "otherTeam": "rayo-vallecano"
+    }
+  ]
+}

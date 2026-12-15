@@ -1,0 +1,629 @@
+# Premier League collection report
+
+Run 2026-12-14T20:18:24.764Z for 1993–94 to 2025–26.
+Wrote 658 squad file(s). 31 new club(s) added to teams.json.
+
+## New clubs: set real colours, code, stadium, city, founded and badge (31)
+
+- `blackburn-rovers` Blackburn Rovers
+- `wimbledon` Wimbledon (no badge file)
+- `sheffield-wednesday` Sheffield Wednesday
+- `queens-park-rangers` Queens Park Rangers
+- `norwich-city` Norwich City
+- `west-ham-united` West Ham United
+- `southampton` Southampton
+- `sheffield-united` Sheffield United
+- `oldham-athletic` Oldham Athletic (no badge file)
+- `swindon-town` Swindon Town (no badge file)
+- `leicester-city` Leicester City
+- `middlesbrough` Middlesbrough
+- `bolton-wanderers` Bolton Wanderers (no badge file)
+- `derby-county` Derby County
+- `barnsley` Barnsley (no badge file)
+- `charlton-athletic` Charlton Athletic
+- `bradford-city` Bradford City (no badge file)
+- `watford` Watford
+- `birmingham-city` Birmingham City
+- `west-bromwich-albion` West Bromwich Albion
+- `portsmouth` Portsmouth
+- `wolverhampton-wanderers` Wolverhampton Wanderers
+- `wigan-athletic` Wigan Athletic (no badge file)
+- `reading` Reading (no badge file)
+- `stoke-city` Stoke City
+- `burnley` Burnley
+- `blackpool` Blackpool (no badge file)
+- `swansea-city` Swansea City (no badge file)
+- `cardiff-city` Cardiff City (no badge file)
+- `huddersfield-town` Huddersfield Town (no badge file)
+- `luton-town` Luton Town (no badge file)
+
+## Article found but no squad list parsed (fill in by hand) (6)
+
+- 1997–98 Bolton Wanderers: no squad list found in [1997–98 Bolton Wanderers F.C. season](https://en.wikipedia.org/wiki/1997%E2%80%9398_Bolton_Wanderers_F.C._season)
+- 2008–09 Manchester City: no squad list found in [2008–09 Manchester City F.C. season](https://en.wikipedia.org/wiki/2008%E2%80%9309_Manchester_City_F.C._season)
+- 2008–09 Blackburn Rovers: no squad list found in [2008–09 Blackburn Rovers F.C. season](https://en.wikipedia.org/wiki/2008%E2%80%9309_Blackburn_Rovers_F.C._season)
+- 2009–10 Wigan Athletic: no squad list found in [2009–10 Wigan Athletic F.C. season](https://en.wikipedia.org/wiki/2009%E2%80%9310_Wigan_Athletic_F.C._season)
+- 2015–16 Watford: no squad list found in [2015–16 Watford F.C. season](https://en.wikipedia.org/wiki/2015%E2%80%9316_Watford_F.C._season)
+- 2016–17 Watford: no squad list found in [2016–17 Watford F.C. season](https://en.wikipedia.org/wiki/2016%E2%80%9317_Watford_F.C._season)
+
+## Duplicate numbers in a first-team list (check) (254)
+
+- 1993–94 Newcastle United: #5, #15
+- 1993–94 Leeds United: #14
+- 1993–94 West Ham United: #15, #8, #17
+- 1993–94 Tottenham Hotspur: #17, #21, #29, #8, #11
+- 1993–94 Southampton: #1, #4, #8
+- 1994–95 Nottingham Forest: #19, #20, #30
+- 1994–95 Newcastle United: #18
+- 1994–95 Southampton: #2, #9, #16, #24
+- 1994–95 West Ham United: #15, #3, #8, #16, #17
+- 1994–95 Aston Villa: #2, #14, #22
+- 1995–96 Aston Villa: #15
+- 1995–96 Blackburn Rovers: #14, #22, #23
+- 1995–96 West Ham United: #16, #25
+- 1995–96 Southampton: #19, #22
+- 1995–96 Queens Park Rangers: #19, #12
+- 1996–97 Arsenal: #11
+- 1996–97 Liverpool: #3
+- 1996–97 Sheffield Wednesday: #8
+- 1996–97 Tottenham Hotspur: #11
+- 1996–97 Leeds United: #17, #30
+- 1996–97 West Ham United: #13, #9, #10, #11, #19
+- 1996–97 Everton: #17
+- 1996–97 Southampton: #8, #33
+- 1996–97 Coventry City: #16
+- 1996–97 Middlesbrough: #6, #7, #19
+- 1997–98 Liverpool: #8
+- 1997–98 Aston Villa: #29, #24
+- 1997–98 West Ham United: #8, #13, #24, #30
+- 1997–98 Coventry City: #4, #8, #15, #16
+- 1997–98 Southampton: #4, #13, #14, #17, #18, #20, #28
+- 1997–98 Tottenham Hotspur: #34
+- 1997–98 Wimbledon: #10
+- 1997–98 Sheffield Wednesday: #15, #20, #21, #22, #27
+- 1997–98 Everton: #7, #10, #15
+- 1997–98 Crystal Palace: #4, #11, #12, #15, #17, #18, #27, #33
+- 1998–99 Chelsea: #7, #19
+- 1998–99 West Ham United: #10, #20
+- 1998–99 Aston Villa: #6, #10, #24, #26, #11
+- 1998–99 Liverpool: #4
+- 1998–99 Tottenham Hotspur: #8, #4, #5
+- 1998–99 Sheffield Wednesday: #16, #12, #25
+- 1998–99 Coventry City: #8, #9, #13, #22
+- 1998–99 Southampton: #4
+- 1998–99 Blackburn Rovers: #28, #14, #15
+- 1999–2000 Chelsea: #19
+- 1999–2000 Sunderland: #6, #16, #4
+- 1999–2000 Tottenham Hotspur: #12
+- 1999–2000 Coventry City: #4, #31, #7, #23
+- 1999–2000 Southampton: #10, #21, #26
+- 1999–2000 Watford: #24, #32, #37
+- 2000–01 Arsenal: #38
+- 2000–01 Chelsea: #19
+- 2000–01 Sunderland: #30, #12, #2
+- 2000–01 Southampton: #24
+- 2000–01 Manchester City: #16, #12, #22
+- 2000–01 Coventry City: #5
+- 2000–01 Bradford City: #31, #2, #5, #9, #19
+- 2001–02 Liverpool: #9, #27
+- 2001–02 Manchester United: #6
+- 2001–02 Newcastle United: #7
+- 2001–02 Leeds United: #27
+- 2001–02 Chelsea: #1
+- 2001–02 West Ham United: #30
+- 2001–02 Tottenham Hotspur: #5, #14
+- 2001–02 Blackburn Rovers: #23, #2, #28, #9, #14, #17, #22
+- 2001–02 Southampton: #6, #29
+- 2001–02 Middlesbrough: #10, #14
+- 2001–02 Sunderland: #1, #30, #4, #7, #16
+- 2001–02 Derby County: #3, #7, #20, #22
+- 2002–03 Chelsea: #1
+- 2002–03 Liverpool: #13, #27
+- 2002–03 Everton: #23
+- 2002–03 Middlesbrough: #20
+- 2002–03 Birmingham City: #21, #25
+- 2002–03 Leeds United: #11
+- 2002–03 Aston Villa: #6, #10, #30
+- 2002–03 West Ham United: #5, #23, #30
+- 2002–03 West Bromwich Albion: #9
+- 2002–03 Sunderland: #7, #22, #29
+- 2003–04 Arsenal: #9
+- 2003–04 Fulham: #7, #8
+- 2003–04 Birmingham City: #9, #15
+- 2003–04 Portsmouth: #28, #30, #32, #31
+- 2003–04 Tottenham Hotspur: #14, #29
+- 2003–04 Blackburn Rovers: #15, #18
+- 2003–04 Manchester City: #32, #1
+- 2003–04 Everton: #11
+- 2003–04 Leicester City: #11, #2, #15, #27
+- 2003–04 Leeds United: #15
+- 2003–04 Wolverhampton Wanderers: #20, #21
+- 2004–05 Chelsea: #2, #14
+- 2004–05 Everton: #17
+- 2004–05 Tottenham Hotspur: #12, #15, #19, #21
+- 2004–05 Aston Villa: #14
+- 2004–05 Birmingham City: #7, #8, #9, #14
+- 2004–05 Fulham: #28
+- 2004–05 Blackburn Rovers: #15
+- 2004–05 West Bromwich Albion: #12
+- 2005–06 Liverpool: #30, #5
+- 2005–06 Arsenal: #25
+- 2005–06 Tottenham Hotspur: #1, #8, #9
+- 2005–06 Blackburn Rovers: #4, #17
+- 2005–06 Newcastle United: #12
+- 2005–06 West Ham United: #2, #4
+- 2005–06 Everton: #10, #29
+- 2005–06 Middlesbrough: #2
+- 2005–06 Aston Villa: #11, #16
+- 2005–06 Birmingham City: #8
+- 2005–06 Sunderland: #4
+- 2006–07 Liverpool: #2, #10, #45
+- 2006–07 Portsmouth: #30, #25, #6
+- 2006–07 Blackburn Rovers: #9
+- 2006–07 Newcastle United: #12, #16, #17, #15
+- 2006–07 Manchester City: #3
+- 2006–07 West Ham United: #2, #4, #13
+- 2006–07 Fulham: #25, #37, #11, #23
+- 2006–07 Wigan Athletic: #2, #8, #15, #20, #22, #25
+- 2006–07 Sheffield United: #7, #8
+- 2006–07 Charlton Athletic: #22
+- 2006–07 Watford: #20, #15, #25, #31, #32
+- 2007–08 Chelsea: #2
+- 2007–08 Everton: #14, #15
+- 2007–08 Aston Villa: #19
+- 2007–08 Blackburn Rovers: #8
+- 2007–08 Portsmouth: #34, #6, #14
+- 2007–08 Manchester City: #20
+- 2007–08 West Ham United: #4, #34
+- 2007–08 Newcastle United: #16, #20, #15
+- 2007–08 Middlesbrough: #32
+- 2007–08 Sunderland: #14, #20, #26
+- 2007–08 Bolton Wanderers: #15, #25
+- 2007–08 Reading: #19
+- 2007–08 Birmingham City: #16, #19
+- 2008–09 Manchester United: #9
+- 2008–09 Chelsea: #18
+- 2008–09 Aston Villa: #13, #2
+- 2008–09 Fulham: #7, #21
+- 2008–09 Tottenham Hotspur: #23, #9, #21
+- 2008–09 West Ham United: #3, #4, #13, #10
+- 2008–09 Wigan Athletic: #5, #8, #9
+- 2008–09 Stoke City: #8, #22, #27
+- 2008–09 Bolton Wanderers: #18
+- 2008–09 Sunderland: #12, #21
+- 2008–09 West Bromwich Albion: #18
+- 2009–10 Everton: #5, #23, #34
+- 2009–10 Birmingham City: #17
+- 2009–10 Stoke City: #22
+- 2009–10 Fulham: #7
+- 2009–10 Sunderland: #27, #7, #4, #6, #15, #18
+- 2009–10 Wolverhampton Wanderers: #25, #34, #35
+- 2009–10 West Ham United: #4, #33, #8, #13, #14, #28, #19
+- 2010–11 Liverpool: #1, #4, #9, #38
+- 2010–11 Everton: #34
+- 2010–11 Fulham: #3, #22
+- 2010–11 Sunderland: #11, #26
+- 2010–11 Bolton Wanderers: #15, #31
+- 2010–11 Wigan Athletic: #18
+- 2010–11 Wolverhampton Wanderers: #19, #26
+- 2010–11 Birmingham City: #11, #17
+- 2010–11 Blackpool: #21, #33
+- 2010–11 West Ham United: #29, #2, #4, #23, #8, #13, #14, #21, #30, #32
+- 2011–12 Everton: #7, #10
+- 2011–12 West Bromwich Albion: #21
+- 2011–12 Sunderland: #3
+- 2011–12 Wigan Athletic: #22
+- 2011–12 Wolverhampton Wanderers: #21, #22
+- 2012–13 Chelsea: #49
+- 2012–13 Swansea City: #11, #14
+- 2012–13 West Ham United: #2, #8, #11
+- 2012–13 Sunderland: #9, #11, #18, #34
+- 2012–13 Wigan Athletic: #11
+- 2013–14 Everton: #39, #7, #28
+- 2013–14 Manchester United: #8
+- 2013–14 Stoke City: #9
+- 2013–14 Newcastle United: #18
+- 2013–14 Crystal Palace: #26
+- 2013–14 West Ham United: #2, #21, #12, #8, #33
+- 2013–14 Hull City: #15, #18, #21
+- 2013–14 Norwich City: #32
+- 2013–14 Fulham: #9, #10, #4, #18, #19
+- 2013–14 Cardiff City: #9, #15
+- 2014–15 Burnley: #20
+- 2014–15 Crystal Palace: #9, #17, #22
+- 2014–15 Hull City: #28, #9, #17
+- 2014–15 Leicester City: #14
+- 2014–15 Queens Park Rangers: #17, #19
+- 2014–15 Southampton: #10
+- 2014–15 Sunderland: #22
+- 2015–16 Everton: #14
+- 2015–16 Norwich City: #7, #11, #17
+- 2015–16 Stoke City: #21
+- 2015–16 Sunderland: #22, #23, #27
+- 2015–16 West Bromwich Albion: #29, #47, #6
+- 2016–17 AFC Bournemouth: #13
+- 2016–17 Burnley: #18, #19
+- 2016–17 Crystal Palace: #10, #15
+- 2016–17 Hull City: #17, #10, #14
+- 2016–17 Sunderland: #17, #3, #4
+- 2016–17 West Bromwich Albion: #20, #47, #8
+- 2016–17 West Ham United: #11
+- 2017–18 Everton: #11, #18
+- 2017–18 Stoke City: #27
+- 2017–18 Watford: #7, #20, #30
+- 2018–19 AFC Bournemouth: #3, #13
+- 2018–19 Brighton & Hove Albion: #30
+- 2018–19 Leicester City: #21
+- 2019–20 AFC Bournemouth: #3
+- 2019–20 Brighton & Hove Albion: #10
+- 2019–20 Everton: #20, #27, #29
+- 2019–20 Manchester United: #18
+- 2019–20 Norwich City: #7
+- 2019–20 Sheffield United: #19
+- 2019–20 Watford: #17
+- 2019–20 Wolverhampton Wanderers: #10
+- 2020–21 Arsenal: #11
+- 2020–21 Aston Villa: #18, #25
+- 2020–21 Brighton & Hove Albion: #6
+- 2020–21 Everton: #11
+- 2020–21 Fulham: #31
+- 2020–21 West Bromwich Albion: #17
+- 2020–21 West Ham United: #11
+- 2020–21 Wolverhampton Wanderers: #18
+- 2021–22 Aston Villa: #16, #40
+- 2021–22 Brentford: #21
+- 2021–22 Burnley: #9
+- 2021–22 Everton: #19, #31, #34
+- 2021–22 Manchester United: #21
+- 2022–23 Aston Villa: #9
+- 2022–23 AFC Bournemouth: #11, #18, #22
+- 2022–23 Brighton & Hove Albion: #26
+- 2022–23 Everton: #20
+- 2022–23 Fulham: #12
+- 2022–23 Leicester City: #1, #3
+- 2022–23 Manchester United: #31
+- 2022–23 Newcastle United: #8
+- 2022–23 Nottingham Forest: #12, #6
+- 2022–23 Wolverhampton Wanderers: #6, #15, #18, #21, #25
+- 2023–24 AFC Bournemouth: #8, #26
+- 2023–24 Brentford: #7
+- 2023–24 Fulham: #9
+- 2023–24 Luton Town: #23
+- 2023–24 Nottingham Forest: #20, #26
+- 2023–24 Sheffield United: #11, #39
+- 2023–24 Tottenham Hotspur: #22
+- 2023–24 Wolverhampton Wanderers: #14, #20
+- 2024–25 Aston Villa: #17, #21, #23
+- 2024–25 Brighton & Hove Albion: #11
+- 2024–25 Crystal Palace: #5, #9
+- 2024–25 Wolverhampton Wanderers: #5, #10
+- 2025–26 Brentford: #11
+- 2025–26 Crystal Palace: #10, #22
+- 2025–26 Sunderland: #9, #10
+- 2025–26 West Ham United: #17, #5, #11
+- 2025–26 Wolverhampton Wanderers: #9
+
+## Unrecognised nationalities (add to scripts/lib/nationalities.mjs) (8)
+
+- HOL (3)
+- Unknown (408)
+- LIT (1)
+- SAF (1)
+- NZ (1)
+- BUR (3)
+- JAP (1)
+- BKF (1)
+
+## Other warnings (311)
+
+- 1993–94 Manchester United: no squad templates; read 32 players from a statistics table
+- 1993–94 Newcastle United: no squad templates; read 27 players from a statistics table
+- 1993–94 Leeds United: no squad templates; read 25 players from a statistics table
+- 1993–94 Queens Park Rangers: no squad templates; read 24 players from a statistics table
+- 1993–94 Aston Villa: no squad templates; read 26 players from a statistics table
+- 1993–94 Southampton: no squad templates; read 34 players from a statistics table
+- 1994–95 Manchester United: no squad templates; read 30 players from a statistics table
+- 1994–95 Leeds United: no squad templates; read 21 players from a statistics table
+- 1994–95 Newcastle United: no squad templates; read 24 players from a statistics table
+- 1994–95 Queens Park Rangers: no squad templates; read 27 players from a statistics table
+- 1994–95 Southampton: no squad templates; read 29 players from a statistics table
+- 1994–95 Aston Villa: no squad templates; read 28 players from a statistics table
+- 1995–96 Manchester United: no squad templates; read 27 players from a statistics table
+- 1995–96 Aston Villa: no squad templates; read 29 players from a statistics table
+- 1995–96 Leeds United: no squad templates; read 32 players from a statistics table
+- 1995–96 Southampton: no squad templates; read 30 players from a statistics table
+- 1995–96 Queens Park Rangers: no squad templates; read 30 players from a statistics table
+- 1996–97 Manchester United: no squad templates; read 32 players from a statistics table
+- 1996–97 Arsenal: no squad templates; read 28 players from a statistics table
+- 1996–97 Aston Villa: no squad templates; read 28 players from a statistics table
+- 1996–97 Leeds United: no squad templates; read 30 players from a statistics table
+- 1996–97 Southampton: no squad templates; read 35 players from a statistics table
+- 1997–98 Arsenal: no squad templates; read 28 players from a statistics table
+- 1997–98 Manchester United: no squad templates; read 37 players from a statistics table
+- 1997–98 Leeds United: no squad templates; read 21 players from a statistics table
+- 1997–98 Aston Villa: no squad templates; read 31 players from a statistics table
+- 1997–98 Southampton: no squad templates; read 36 players from a statistics table
+- 1998–99 Manchester United: table row for 2: no usable position "", skipped
+- 1998–99 Manchester United: no squad templates; read 32 players from a statistics table
+- 1998–99 Arsenal: no squad templates; read 30 players from a statistics table
+- 1998–99 Leeds United: no squad templates; read 24 players from a statistics table
+- 1998–99 West Ham United: no squad templates; read 30 players from a statistics table
+- 1998–99 Southampton: no squad templates; read 34 players from a statistics table
+- 1999–2000 Manchester United: no squad templates; read 37 players from a statistics table
+- 1999–2000 Arsenal: no squad templates; read 32 players from a statistics table
+- 1999–2000 Leeds United: no squad templates; read 20 players from a statistics table
+- 1999–2000 Southampton: no squad templates; read 40 players from a statistics table
+- 2000–01 Manchester United: no squad templates; read 34 players from a statistics table
+- 2000–01 Arsenal: no squad templates; read 34 players from a statistics table
+- 2000–01 Leeds United: no squad templates; read 28 players from a statistics table
+- 2000–01 Aston Villa: unknown position "" for Stuart Lewis, skipped
+- 2000–01 Southampton: no squad templates; read 33 players from a statistics table
+- 2001–02 Manchester United: table row for Own goals: no usable position "–", skipped
+- 2001–02 Manchester United: no squad templates; read 34 players from a statistics table
+- 2001–02 Leeds United: no squad templates; read 21 players from a statistics table
+- 2001–02 Southampton: no squad templates; read 36 players from a statistics table
+- 2002–03 Manchester United: no squad templates; read 31 players from a statistics table
+- 2002–03 Arsenal: no squad templates; read 32 players from a statistics table
+- 2002–03 Southampton: table row for 0: no usable position "Marcus Hall", skipped
+- 2002–03 Southampton: table row for 0+1: no usable position "Tahar El Khalej", skipped
+- 2002–03 Southampton: no squad templates; read 34 players from a statistics table
+- 2002–03 Birmingham City: no squad templates; read 35 players from a statistics table
+- 2002–03 Leeds United: no squad templates; read 30 players from a statistics table
+- 2003–04 Arsenal: no squad templates; read 34 players from a statistics table
+- 2003–04 Manchester United: no squad templates; read 31 players from a statistics table
+- 2003–04 Birmingham City: no squad templates; read 30 players from a statistics table
+- 2003–04 Leeds United: no squad templates; read 30 players from a statistics table
+- 2003–04 Wolverhampton Wanderers: no squad templates; read 40 players from a statistics table
+- 2004–05 Arsenal: no squad templates; read 32 players from a statistics table
+- 2004–05 Manchester United: no squad templates; read 33 players from a statistics table
+- 2004–05 Liverpool: no squad templates; read 32 players from a statistics table
+- 2004–05 Birmingham City: no squad templates; read 30 players from a statistics table
+- 2005–06 Manchester United: no squad templates; read 33 players from a statistics table
+- 2005–06 Arsenal: table row for Own Goals: no usable position "", skipped
+- 2005–06 Arsenal: no squad templates; read 34 players from a statistics table
+- 2005–06 Wigan Athletic: no squad templates; read 29 players from a statistics table
+- 2005–06 Birmingham City: no squad templates; read 36 players from a statistics table
+- 2006–07 Manchester United: no squad templates; read 31 players from a statistics table
+- 2007–08 Manchester United: no squad templates; read 42 players from a statistics table
+- 2007–08 Aston Villa: unknown position "" for Joseph Jackman, skipped
+- 2007–08 Manchester City: no squad templates; read 32 players from a statistics table
+- 2007–08 Sunderland: no squad templates; read 49 players from a statistics table
+- 2007–08 Bolton Wanderers: table row for Own goals: no usable position "–", skipped
+- 2007–08 Bolton Wanderers: no squad templates; read 39 players from a statistics table
+- 2007–08 Birmingham City: no squad templates; read 33 players from a statistics table
+- 2008–09 Manchester United: no squad templates; read 48 players from a statistics table
+- 2008–09 Liverpool: no squad templates; read 28 players from a statistics table
+- 2008–09 Fulham: no squad templates; read 43 players from a statistics table
+- 2008–09 Tottenham Hotspur: no squad templates; read 36 players from a statistics table
+- 2008–09 Stoke City: table row for Own goal: no usable position "–", skipped
+- 2008–09 Stoke City: no squad templates; read 39 players from a statistics table
+- 2008–09 Bolton Wanderers: table row for Joey O'Brien: no usable position "U", skipped
+- 2008–09 Bolton Wanderers: table row for Chris Basham: no usable position "U", skipped
+- 2008–09 Bolton Wanderers: table row for Own goals: no usable position "–", skipped
+- 2008–09 Bolton Wanderers: no squad templates; read 31 players from a statistics table
+- 2008–09 Newcastle United: unknown position "" for Ivan Stoyanov, skipped
+- 2009–10 Manchester United: table row for Own goals: no usable position "–", skipped
+- 2009–10 Manchester United: no squad templates; read 46 players from a statistics table
+- 2009–10 Arsenal: no squad templates; read 41 players from a statistics table
+- 2009–10 Manchester City: table row for 0: no usable position "", skipped
+- 2009–10 Manchester City: table row for 52: no usable position "2", skipped
+- 2009–10 Manchester City: no squad templates; read 33 players from a statistics table
+- 2009–10 Liverpool: no squad templates; read 27 players from a statistics table
+- 2009–10 Birmingham City: table row for Roger Johnson: no usable position "DW", skipped
+- 2009–10 Birmingham City: table row for Scott Dann: no usable position "DW", skipped
+- 2009–10 Birmingham City: no squad templates; read 33 players from a statistics table
+- 2009–10 Stoke City: table row for Own goals: no usable position "–", skipped
+- 2009–10 Stoke City: no squad templates; read 39 players from a statistics table
+- 2009–10 Bolton Wanderers: table row for Own goals: no usable position "–", skipped
+- 2009–10 Bolton Wanderers: no squad templates; read 33 players from a statistics table
+- 2009–10 Wolverhampton Wanderers: no squad templates; read 46 players from a statistics table
+- 2010–11 Manchester United: table row for 3: no usable position "–", skipped
+- 2010–11 Manchester United: no squad templates; read 48 players from a statistics table
+- 2010–11 Manchester City: table row for 3: no usable position "", skipped
+- 2010–11 Manchester City: table row for 74: no usable position "5", skipped
+- 2010–11 Manchester City: no squad templates; read 36 players from a statistics table
+- 2010–11 Stoke City: table row for Own goals: no usable position "–", skipped
+- 2010–11 Stoke City: no squad templates; read 32 players from a statistics table
+- 2010–11 Bolton Wanderers: table row for Own goals: no usable position "–", skipped
+- 2010–11 Bolton Wanderers: no squad templates; read 35 players from a statistics table
+- 2010–11 Wigan Athletic: no squad templates; read 34 players from a statistics table
+- 2010–11 Wolverhampton Wanderers: no squad templates; read 48 players from a statistics table
+- 2010–11 Birmingham City: no squad templates; read 36 players from a statistics table
+- 2011–12 Manchester United: table row for 2: no usable position "–", skipped
+- 2011–12 Manchester United: no squad templates; read 51 players from a statistics table
+- 2011–12 Liverpool: table row for Own goals: no usable position "–", skipped
+- 2011–12 Liverpool: no squad templates; read 28 players from a statistics table
+- 2011–12 Stoke City: table row for Own goals: no usable position "–", skipped
+- 2011–12 Stoke City: no squad templates; read 36 players from a statistics table
+- 2011–12 Queens Park Rangers: no squad templates; read 41 players from a statistics table
+- 2011–12 Bolton Wanderers: table row for Own goals: no usable position "–", skipped
+- 2011–12 Bolton Wanderers: no squad templates; read 41 players from a statistics table
+- 2011–12 Wolverhampton Wanderers: no squad templates; read 49 players from a statistics table
+- 2012–13 Manchester United: table row for 6: no usable position "–", skipped
+- 2012–13 Manchester United: no squad templates; read 45 players from a statistics table
+- 2012–13 Liverpool: no squad templates; read 30 players from a statistics table
+- 2012–13 Norwich City: no squad templates; read 33 players from a statistics table
+- 2012–13 Stoke City: table row for Own goals: no usable position "–", skipped
+- 2012–13 Stoke City: no squad templates; read 33 players from a statistics table
+- 2012–13 Southampton: no squad templates; read 39 players from a statistics table
+- 2012–13 Aston Villa: no squad templates; read 36 players from a statistics table
+- 2012–13 Newcastle United: ignored number "19/35" for Massadio Haïdara
+- 2012–13 Queens Park Rangers: no squad templates; read 25 players from a statistics table
+- 2013–14 Liverpool: no squad templates; read 27 players from a statistics table
+- 2013–14 Manchester United: table row for 1: no usable position "–", skipped
+- 2013–14 Manchester United: no squad templates; read 44 players from a statistics table
+- 2013–14 Southampton: no squad templates; read 33 players from a statistics table
+- 2013–14 Stoke City: table row for Own goals: no usable position "–", skipped
+- 2013–14 Stoke City: no squad templates; read 31 players from a statistics table
+- 2013–14 Swansea City: no squad templates; read 30 players from a statistics table
+- 2013–14 Aston Villa: no squad templates; read 38 players from a statistics table
+- 2013–14 Norwich City: no squad templates; read 31 players from a statistics table
+- 2014–15 Arsenal: table row for 2: no usable position "Own goals", skipped
+- 2014–15 Arsenal: no squad templates; read 33 players from a statistics table
+- 2014–15 Aston Villa: no squad templates; read 40 players from a statistics table
+- 2014–15 Burnley: table row for Dean Marney: no usable position "|MF", skipped
+- 2014–15 Burnley: table row for Sam Vokes: no usable position "|FW", skipped
+- 2014–15 Burnley: no squad templates; read 41 players from a statistics table
+- 2014–15 Chelsea: no squad templates; read 28 players from a statistics table
+- 2014–15 Liverpool: no squad templates; read 29 players from a statistics table
+- 2014–15 Manchester United: table row for 2: no usable position "–", skipped
+- 2014–15 Manchester United: no squad templates; read 45 players from a statistics table
+- 2014–15 Southampton: no squad templates; read 37 players from a statistics table
+- 2014–15 Stoke City: table row for Own goal: no usable position "–", skipped
+- 2014–15 Stoke City: no squad templates; read 32 players from a statistics table
+- 2014–15 West Ham United: no squad templates; read 25 players from a statistics table
+- 2015–16 Aston Villa: no squad templates; read 33 players from a statistics table
+- 2015–16 Chelsea: no squad templates; read 35 players from a statistics table
+- 2015–16 Liverpool: no squad templates; read 39 players from a statistics table
+- 2015–16 Manchester United: table row for 3: no usable position "–", skipped
+- 2015–16 Manchester United: no squad templates; read 45 players from a statistics table
+- 2015–16 Norwich City: no squad templates; read 32 players from a statistics table
+- 2015–16 Southampton: no squad templates; read 28 players from a statistics table
+- 2015–16 Stoke City: table row for Own goal: no usable position "–", skipped
+- 2015–16 Stoke City: no squad templates; read 28 players from a statistics table
+- 2015–16 Tottenham Hotspur: no squad templates; read 24 players from a statistics table
+- 2015–16 West Ham United: no squad templates; read 26 players from a statistics table
+- 2016–17 Burnley: table row for Andre Gray: no usable position "|FW", skipped
+- 2016–17 Burnley: table row for Dean Marney: no usable position "|MF", skipped
+- 2016–17 Burnley: table row for Sam Vokes: no usable position "|FW", skipped
+- 2016–17 Burnley: no squad templates; read 35 players from a statistics table
+- 2016–17 Chelsea: no squad templates; read 28 players from a statistics table
+- 2016–17 Liverpool: no squad templates; read 29 players from a statistics table
+- 2016–17 Manchester United: table row for 0: no usable position "–", skipped
+- 2016–17 Manchester United: no squad templates; read 40 players from a statistics table
+- 2016–17 Middlesbrough: no squad templates; read 29 players from a statistics table
+- 2016–17 Southampton: no squad templates; read 36 players from a statistics table
+- 2016–17 Stoke City: table row for Own goal: no usable position "–", skipped
+- 2016–17 Stoke City: no squad templates; read 28 players from a statistics table
+- 2016–17 Tottenham Hotspur: no squad templates; read 24 players from a statistics table
+- 2017–18 Arsenal: table row for 17 (2): no usable position "Alexis Sánchez †", skipped
+- 2017–18 Arsenal: table row for 0 (6): no usable position "Theo Walcott †", skipped
+- 2017–18 Arsenal: table row for —: no usable position "Own goals", skipped
+- 2017–18 Arsenal: no squad templates; read 34 players from a statistics table
+- 2017–18 Burnley: table row for Dean Marney: no usable position "|MF", skipped
+- 2017–18 Burnley: table row for Sam Vokes: no usable position "|FW", skipped
+- 2017–18 Burnley: no squad templates; read 30 players from a statistics table
+- 2017–18 Chelsea: no squad templates; read 32 players from a statistics table
+- 2017–18 Liverpool: no squad templates; read 25 players from a statistics table
+- 2017–18 Manchester United: table row for 1: no usable position "–", skipped
+- 2017–18 Manchester United: no squad templates; read 35 players from a statistics table
+- 2017–18 Southampton: no squad templates; read 32 players from a statistics table
+- 2017–18 Stoke City: table row for Own goal: no usable position "–", skipped
+- 2017–18 Stoke City: no squad templates; read 34 players from a statistics table
+- 2017–18 Tottenham Hotspur: no squad templates; read 24 players from a statistics table
+- 2018–19 Burnley: table row for Sam Vokes: no usable position "|FW", skipped
+- 2018–19 Burnley: no squad templates; read 32 players from a statistics table
+- 2018–19 Chelsea: no squad templates; read 29 players from a statistics table
+- 2018–19 Huddersfield Town: no squad templates; read 28 players from a statistics table
+- 2018–19 Liverpool: no squad templates; read 28 players from a statistics table
+- 2018–19 Manchester United: table row for 0: no usable position "—", skipped
+- 2018–19 Manchester United: no squad templates; read 39 players from a statistics table
+- 2018–19 Southampton: no squad templates; read 33 players from a statistics table
+- 2018–19 Tottenham Hotspur: no squad templates; read 29 players from a statistics table
+- 2018–19 Wolverhampton Wanderers: no squad templates; read 31 players from a statistics table
+- 2019–20 Burnley: table row for Danny Drinkwater: no usable position "|MF", skipped
+- 2019–20 Burnley: table row for Josh Brownhill: no usable position "|MF", skipped
+- 2019–20 Burnley: no squad templates; read 34 players from a statistics table
+- 2019–20 Chelsea: no squad templates; read 31 players from a statistics table
+- 2019–20 Liverpool: table row for Harvey Elliott: no usable position "|RW/LW", skipped
+- 2019–20 Liverpool: no squad templates; read 28 players from a statistics table
+- 2019–20 Manchester United: table row for 1: no usable position "—", skipped
+- 2019–20 Manchester United: no squad templates; read 47 players from a statistics table
+- 2019–20 Norwich City: no squad templates; read 40 players from a statistics table
+- 2019–20 Southampton: no squad templates; read 31 players from a statistics table
+- 2019–20 Tottenham Hotspur: no squad templates; read 22 players from a statistics table
+- 2019–20 Wolverhampton Wanderers: no squad templates; read 39 players from a statistics table
+- 2020–21 Arsenal: no squad templates; read 32 players from a statistics table
+- 2020–21 Burnley: table row for Josh Brownhill: no usable position "|MF", skipped
+- 2020–21 Burnley: table row for Dale Stephens: no usable position "|MF", skipped
+- 2020–21 Burnley: no squad templates; read 29 players from a statistics table
+- 2020–21 Chelsea: no squad templates; read 25 players from a statistics table
+- 2020–21 Liverpool: no squad templates; read 30 players from a statistics table
+- 2020–21 Manchester United: table row for 3: no usable position "—", skipped
+- 2020–21 Manchester United: no squad templates; read 44 players from a statistics table
+- 2020–21 Tottenham Hotspur: no squad templates; read 27 players from a statistics table
+- 2020–21 Wolverhampton Wanderers: no squad templates; read 36 players from a statistics table
+- 2021–22 Arsenal: no squad templates; read 35 players from a statistics table
+- 2021–22 Brentford: no squad templates; read 42 players from a statistics table
+- 2021–22 Burnley: table row for Josh Brownhill: no usable position "|MF", skipped
+- 2021–22 Burnley: table row for Dale Stephens: no usable position "|MF", skipped
+- 2021–22 Burnley: table row for Aaron Lennon: no usable position "|MF", skipped
+- 2021–22 Burnley: no squad templates; read 30 players from a statistics table
+- 2021–22 Chelsea: no squad templates; read 27 players from a statistics table
+- 2021–22 Crystal Palace: no squad templates; read 29 players from a statistics table
+- 2021–22 Liverpool: no squad templates; read 28 players from a statistics table
+- 2021–22 Manchester United: table row for 1: no usable position "–", skipped
+- 2021–22 Manchester United: no squad templates; read 40 players from a statistics table
+- 2021–22 Norwich City: no squad templates; read 45 players from a statistics table
+- 2021–22 Tottenham Hotspur: no squad templates; read 29 players from a statistics table
+- 2021–22 Watford: no squad templates; read 32 players from a statistics table
+- 2021–22 Wolverhampton Wanderers: no squad templates; read 39 players from a statistics table
+- 2022–23 Arsenal: no squad templates; read 35 players from a statistics table
+- 2022–23 Brentford: no squad templates; read 41 players from a statistics table
+- 2022–23 Chelsea: no squad templates; read 33 players from a statistics table
+- 2022–23 Leeds United: no squad templates; read 31 players from a statistics table
+- 2022–23 Liverpool: table row for Alisson Becker: no usable position "", skipped
+- 2022–23 Liverpool: table row for Adrián: no usable position "", skipped
+- 2022–23 Liverpool: table row for Caoimhín Kelleher: no usable position "", skipped
+- 2022–23 Liverpool: table row for Joe Gomez: no usable position "", skipped
+- 2022–23 Liverpool: table row for Virgil van Dijk: no usable position "", skipped
+- 2022–23 Liverpool: table row for Ibrahima Konaté: no usable position "", skipped
+- 2022–23 Liverpool: table row for Kostas Tsimikas: no usable position "", skipped
+- 2022–23 Liverpool: table row for Calvin Ramsay: no usable position "", skipped
+- 2022–23 Liverpool: table row for Andy Robertson: no usable position "", skipped
+- 2022–23 Liverpool: table row for Joël Matip: no usable position "", skipped
+- 2022–23 Liverpool: table row for Rhys Williams: no usable position "", skipped
+- 2022–23 Liverpool: table row for Nat Phillips: no usable position "", skipped
+- 2022–23 Liverpool: table row for Trent Alexander-Arnold: no usable position "", skipped
+- 2022–23 Liverpool: table row for Fabinho: no usable position "", skipped
+- 2022–23 Liverpool: table row for Thiago: no usable position "", skipped
+- 2022–23 Liverpool: table row for James Milner: no usable position "", skipped
+- 2022–23 Liverpool: table row for Naby Keïta: no usable position "", skipped
+- 2022–23 Liverpool: table row for Jordan Henderson: no usable position "", skipped
+- 2022–23 Liverpool: table row for Alex Oxlade-Chamberlain: no usable position "", skipped
+- 2022–23 Liverpool: table row for Curtis Jones: no usable position "", skipped
+- 2022–23 Liverpool: table row for Harvey Elliott: no usable position "", skipped
+- 2022–23 Liverpool: table row for Arthur: no usable position "", skipped
+- 2022–23 Liverpool: table row for Stefan Bajcetic: no usable position "", skipped
+- 2022–23 Liverpool: table row for Roberto Firmino: no usable position "", skipped
+- 2022–23 Liverpool: table row for Mohamed Salah: no usable position "", skipped
+- 2022–23 Liverpool: table row for Cody Gakpo: no usable position "", skipped
+- 2022–23 Liverpool: table row for Diogo Jota: no usable position "", skipped
+- 2022–23 Liverpool: table row for Luis Díaz: no usable position "", skipped
+- 2022–23 Liverpool: table row for Darwin Núñez: no usable position "", skipped
+- 2022–23 Liverpool: table row for Fábio Carvalho: no usable position "", skipped
+- 2022–23 Liverpool: table row for 2: no usable position "38", skipped
+- 2022–23 Liverpool: no squad templates; read 33 players from a statistics table
+- 2022–23 Manchester City: no squad templates; read 24 players from a statistics table
+- 2022–23 Manchester United: table row for 2: no usable position "—", skipped
+- 2022–23 Manchester United: no squad templates; read 45 players from a statistics table
+- 2022–23 Tottenham Hotspur: no squad templates; read 34 players from a statistics table
+- 2022–23 Wolverhampton Wanderers: no squad templates; read 49 players from a statistics table
+- 2023–24 Arsenal: no squad templates; read 30 players from a statistics table
+- 2023–24 Aston Villa: no squad templates; read 54 players from a statistics table
+- 2023–24 Brentford: no squad templates; read 45 players from a statistics table
+- 2023–24 Chelsea: no squad templates; read 39 players from a statistics table
+- 2023–24 Manchester City: no squad templates; read 22 players from a statistics table
+- 2023–24 Manchester United: table row for 0: no usable position "—", skipped
+- 2023–24 Manchester United: no squad templates; read 41 players from a statistics table
+- 2023–24 Tottenham Hotspur: no squad templates; read 39 players from a statistics table
+- 2023–24 Wolverhampton Wanderers: no squad templates; read 37 players from a statistics table
+- 2024–25 Arsenal: no squad templates; read 28 players from a statistics table
+- 2024–25 Aston Villa: no squad templates; read 51 players from a statistics table
+- 2024–25 Brentford: no squad templates; read 40 players from a statistics table
+- 2024–25 Chelsea: no squad templates; read 50 players from a statistics table
+- 2024–25 Manchester City: no squad templates; read 28 players from a statistics table
+- 2024–25 Manchester United: table row for 2: no usable position "—", skipped
+- 2024–25 Manchester United: no squad templates; read 31 players from a statistics table
+- 2024–25 Nottingham Forest: no squad templates; read 25 players from a statistics table
+- 2024–25 Tottenham Hotspur: no squad templates; read 36 players from a statistics table
+- 2025–26 Arsenal: no squad templates; read 29 players from a statistics table
+- 2025–26 Brentford: no squad templates; read 43 players from a statistics table
+- 2025–26 Burnley: no squad templates; read 37 players from a statistics table
+- 2025–26 Chelsea: no squad templates; read 35 players from a statistics table
+- 2025–26 Leeds United: no squad templates; read 24 players from a statistics table
+- 2025–26 Manchester City: no squad templates; read 26 players from a statistics table
+- 2025–26 Manchester United: table row for 3: no usable position "—", skipped
+- 2025–26 Manchester United: no squad templates; read 34 players from a statistics table
+- 2025–26 Nottingham Forest: no squad templates; read 29 players from a statistics table
+- 2025–26 Tottenham Hotspur: no squad templates; read 36 players from a statistics table

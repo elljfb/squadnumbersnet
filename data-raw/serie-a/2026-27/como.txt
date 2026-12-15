@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/Como_1907
+# verified: false
+# captain: Lucas Da Cunha
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Jean Butez|GK|France|wiki=Jean Butez
+2|Marc-Oliver Kempf|DF|Germany|wiki=Marc-Oliver Kempf
+3|Álex Valle|DF|Spain|wiki=Álex Valle
+4|Jacobo Ramón|DF|Spain|wiki=Jacobo Ramón
+5|Máximo Perrone|MF|Argentina|wiki=Máximo Perrone
+6|Luis Milla|MF|Spain|wiki=Luis Milla (footballer, born 1994)
+7|Lucas Da Cunha|MF|France|wiki=Lucas Da Cunha
+8|Maxence Caqueret|MF|France|wiki=Maxence Caqueret
+9|Anastasios Douvikas|FW|Greece|wiki=Anastasios Douvikas
+10|Nico Paz|MF|Argentina|wiki=Nico Paz
+11|Assane Diao|FW|Senegal|wiki=Assane Diao
+13|Alberto Dossena|DF|Italy|wiki=Alberto Dossena
+15|Adrian Lahdo|MF|Sweden|wiki=Adrian Lahdo
+16|Kaiki Bruno|DF|Brazil|wiki=Kaiki Bruno|club=Cruzeiro
+17|Jesús Rodríguez|FW|Spain|wiki=Jesús Rodríguez (footballer, born 2005)
+18|Edoardo Goldaniga|DF|Italy|wiki=Edoardo Goldaniga
+20|Martin Baturina|MF|Croatia|wiki=Martin Baturina
+21|Samuele Ricci|MF|Italy|wiki=Samuele Ricci|club=AC Milan
+22|Mauro Vigorito|GK|Italy|wiki=Mauro Vigorito
+27|Yan Couto|DF|Brazil|wiki=Yan Couto|club=Borussia Dortmund
+28|Ivan Smolčić|DF|Croatia|wiki=Ivan Smolčić
+30|Mattia Liberali|MF|Italy|wiki=Mattia Liberali
+42|Jayden Addai|FW|Netherlands|wiki=Jayden Addai
+53|Willy Kambwala|DF|DR Congo|wiki=Willy Kambwala|club=Villarreal
+90|Moise Kean|FW|Italy|wiki=Moise Kean|club=Fiorentina
+97|Robert Sánchez|GK|Spain|wiki=Robert Sánchez|club=Chelsea
+99|Trevoh Chalobah|DF|England|wiki=Trevoh Chalobah
+[loaned-out]
+-|Alessandro Gabrielloni|FW|Italy|wiki=Alessandro Gabrielloni|club=Palermo
+-|Alieu Fadera|MF|Gambia|wiki=Alieu Fadera|club=Cagliari
+-|Álvaro Morata|FW|Spain|wiki=Álvaro Morata|club=Leganés
+-|Andréa Le Borgne|MF|France|wiki=Andréa Le Borgne|club=Hellas Verona
+-|Andrés Cuenca|DF|Spain|wiki=Andrés Cuenca|club=Sporting Gijón
+-|Emil Audero|GK|Indonesia|wiki=Emil Audero|club=Rayo Vallecano
+-|Fabio Rispoli|MF|Italy|wiki=Fabio Rispoli|club=Südtirol
+-|Federico Chinetti|FW|Italy|wiki=Federico Chinetti|club=Mantova
+-|Fellipe Jack|DF|Italy|wiki=Fellipe Jack|club=Cremonese
+-|Ignace Van der Brempt|DF|Belgium|wiki=Ignace Van Der Brempt|club=Sassuolo
+-|Iván Azón|FW|Spain|wiki=Iván Azón|club=Getafe
+-|Jacopo Simonetta|MF|Italy|wiki=Jacopo Simonetta|club=Vado
+-|Kristiāns Mežsargs|FW|Latvia|wiki=Kristiāns Mežsargs|club=Folgore Caratese
+-|Nicolas Kühn|FW|Germany|wiki=Nicolas Kühn|club=Borussia Mönchengladbach
+-|Noel Törnqvist|GK|Sweden|wiki=Noel Törnqvist|club=Monza

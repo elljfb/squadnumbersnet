@@ -1,0 +1,178 @@
+{
+  "season": "2000-01",
+  "competition": "premier-league",
+  "team": "coventry-city",
+  "source": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Coventry_City_F.C._season",
+  "verified": false,
+  "captain": "7v9c99",
+  "entries": [
+    {
+      "number": 1,
+      "player": "axetbp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "9m5wz3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pe6d4n",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cyq34m",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "sqvqvm",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xb74g8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "3fmpkk",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qvvwap",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gp6pw9",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "t6g9pt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "7v9c99",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4dd24k",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "tc44wd",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "8wprrw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ez386q",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "hk8wht",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "h7rgya",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kyh49h",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "km66vq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "c4t9de",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vtr5j7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "8kv46c",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "y5vjea",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4yna6f",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "w76em5",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "6hb3dc",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7fmq9n",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "43z3cd",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "qtbktk",
+      "status": "squad",
+      "otherClub": "Blackburn Rovers",
+      "otherTeam": "blackburn-rovers"
+    },
+    {
+      "number": 37,
+      "player": "ayw3vw",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "kcgm9z",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "be684q",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "xang8h",
+      "status": "left",
+      "otherClub": "Kidderminster Harriers"
+    }
+  ]
+}

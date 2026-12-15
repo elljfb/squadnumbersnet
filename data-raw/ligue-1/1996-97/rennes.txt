@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Stade_Rennais_Football_Club_1996-1997
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Goran Pandurović|GK|Yugoslavia|wiki=Goran Pandurović
+2|Patrice Carteron|DF|France|wiki=Patrice Carteron
+3|Stéphane Mahé|DF|France
+4|François Denis|DF|France
+5|Corneliu Papură|DF|Romania|wiki=Corneliu Papură
+6|Loïc Lambert|MF|France
+7|Stéphane Guivarc'h|FW|France|wiki=Stéphane Guivarc'h
+8|Gary Smith|DF|Scotland
+10|Sylvain Wiltord|FW|France|wiki=Sylvain Wiltord
+11|Pierre-Yves André|FW|France|wiki=Pierre-Yves André
+12|Ousmane Dabo|MF|France|wiki=Ousmane Dabo
+13|Nicolas Goussé|FW|France|wiki=Nicolas Goussé
+14|Ulrich Le Pen|MF|France|wiki=Ulrich Le Pen
+16|Tony Heurtebis|GK|France|wiki=Tony Heurtebis
+18|Laurent Huard|MF|France|wiki=Laurent Huard
+19|Brian Jensen|DF|Denmark|wiki=Brian Jensen (footballer, born 1968)
+20|Régis Le Bris|DF|France|wiki=Régis Le Bris
+21|Saliou Lassissi|DF|Ivory Coast|wiki=Saliou Lassissi
+22|Farid Diaf|MF|France
+23|David Voisin|FW|France
+25|Fabien Debec|GK|France|wiki=Fabien Debec
+26|Yoann Bigné|MF|France|wiki=Yoann Bigné
+27|Mikaël Silvestre|DF|France|wiki=Mikaël Silvestre
+28|Jean-Claude Darcheville|FW|France|wiki=Jean-Claude Darcheville
+29|Benoît Le Bris|FW|France
+30|Kjetil Rekdal|MF|Norway|wiki=Kjetil Rekdal
+[left]
+9|David Merdy|FW|France
+15|Allan Johnston|FW|Scotland|wiki=Allan Johnston
+17|Fritz Emeran|DF|Rwanda|wiki=Fritz Emeran

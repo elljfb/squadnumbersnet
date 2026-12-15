@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Angers_SCO_season
+# verified: false
+# captain: Ismaël Traoré
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Zacharie Boucher|GK|France|wiki=Zacharie Boucher|club=Auxerre
+2|Rayan Aït-Nouri|DF|France|wiki=Rayan Aït-Nouri
+3|Yoann Andreu|DF|France|wiki=Yoann Andreu
+4|Mateo Pavlović|DF|Croatia|wiki=Mateo Pavlović
+5|Thomas Mangani|MF|France|wiki=Thomas Mangani
+6|Vincent Pajot|MF|France|wiki=Vincent Pajot
+7|Harrison Manzala|FW|DR Congo|wiki=Harrison Manzala
+8|Ismaël Traoré|DF|Ivory Coast|wiki=Ismaël Traoré
+9|Cristian López|FW|Spain|wiki=Cristian López
+10|Angelo Fulgini|MF|France|wiki=Angelo Fulgini
+11|Wilfried Kanga|FW|France|wiki=Wilfried Kanga
+12|Férébory Doré|MF|Congo|wiki=Férébory Doré
+13|Dorian Bertrand|FW|France|wiki=Dorian Bertrand
+14|Anthony Gomez Mancini|MF|France|wiki=Anthony Gomez Mancini
+15|Pierrick Capelle|MF|France|wiki=Pierrick Capelle
+16|Ludovic Butelle|GK|France|wiki=Ludovic Butelle
+17|Cheikh N'Doye|MF|Senegal|wiki=Cheikh N'Doye|club=vice-captain
+18|Baptiste Santamaria|MF|France|wiki=Baptiste Santamaria
+19|Stéphane Bahoken|FW|Cameroon|wiki=Stéphane Bahoken
+20|Flavien Tait|MF|France|wiki=Flavien Tait
+21|Loïc Puyo|MF|France|wiki=Loïc Puyo
+22|Jeff Reine-Adélaïde|MF|France|wiki=Jeff Reine-Adélaïde
+23|Ibrahim Cissé|DF|France|wiki=Ibrahim Cissé (footballer, born 1996)
+24|Romain Thomas|DF|France|wiki=Romain Thomas
+25|Abdoulaye Bamba|DF|Ivory Coast|wiki=Abdoulaye Bamba
+26|Saliou Ciss|DF|Senegal|wiki=Saliou Ciss
+27|Thomas Touré|FW|Ivory Coast|wiki=Thomas Touré
+28|Farid El Melali|FW|Algeria|wiki=Farid El Melali
+29|Vincent Manceau|DF|France|wiki=Vincent Manceau
+40|Anthony Mandrea|GK|France|wiki=Anthony Mandrea
+[loaned-out]
+-|Alexandre Letellier|GK|France|wiki=Alexandre Letellier|club=Troyes
+-|Baptiste Guillaume|FW|Belgium|wiki=Baptiste Guillaume|club=Nîmes
+-|Lassana Coulibaly|MF|Mali|wiki=Lassana Coulibaly|club=Rangers

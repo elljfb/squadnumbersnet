@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_AS_Roma_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Antonioli|GK|Italy|wiki=Francesco Antonioli
+1|Konsel|GK|Austria|wiki=Michael Konsel
+2|Cafu|DF|Brazil|wiki=Cafu
+3|Zago|DF|Brazil|wiki=Antônio Carlos Zago
+4|Zanetti|MF|Italy|wiki=Cristiano Zanetti
+5|Assunção|MF|Brazil|wiki=Marcos Assunção
+6|Aldair|DF|Brazil|wiki=Aldair
+7|Bartelt|FW|Argentina|wiki=Gustavo Bartelt
+8|Alenichev|MF|Russia|wiki=Dmitri Alenichev
+8|Nakata|MF|Japan|wiki=Hidetoshi Nakata
+9|Montella|FW|Italy|wiki=Vincenzo Montella
+10|Totti|FW|Italy|wiki=Francesco Totti
+11|Di Francesco|MF|Italy|wiki=Eusebio Di Francesco
+12|Lupatelli|GK|Italy|wiki=Cristiano Lupatelli
+13|Blasi|MF|Italy|wiki=Manuele Blasi
+14|Gautieri|MF|Italy|wiki=Carmine Gautieri
+15|Colucci|MF|Italy|wiki=Giuseppe Colucci (footballer)
+16|Tomić|MF|FR Yugoslavia|wiki=Ivan Tomić
+17|Tommasi|MF|Italy|wiki=Damiano Tommasi
+18|Poggi|FW|Italy|wiki=Paolo Poggi
+19|Gurenko|DF|Belarus|wiki=Sergei Gurenko
+20|Mangone|DF|Italy|wiki=Amedeo Mangone
+21|D'Agostino|MF|Italy|wiki=Gaetano D'Agostino
+23|Rinaldi|DF|Italy|wiki=Alessandro Rinaldi (footballer)
+24|Delvecchio|FW|Italy|wiki=Marco Delvecchio
+25|Campagnolo|GK|Italy|wiki=Andrea Campagnolo
+25|Choutos|FW|Greece|wiki=Lampros Choutos
+26|Ednilson|MF|Guinea Bissau|wiki=Ednilson
+27|Fábio Júnior|FW|Brazil|wiki=Fábio Júnior (footballer, born 1977)
+30|Petruzzi|DF|Italy|wiki=Fabio Petruzzi
+31|Ferri|DF|Italy|wiki=Luca Ferri
+32|Candela|DF|France|wiki=Vincent Candela
+34|Amelia|GK|Italy|wiki=Marco Amelia
+-|Bonanni|MF|Italy|wiki=Massimo Bonanni
+-|Zamperini|DF|Italy|wiki=Alessandro Zamperini

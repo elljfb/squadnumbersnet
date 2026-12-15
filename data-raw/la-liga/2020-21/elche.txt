@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Elche_CF_season
+# verified: false
+# captain: Gonzalo Verdú
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Paulo Gazzaniga|GK|Argentina|wiki=Paulo Gazzaniga|club=Tottenham Hotspur
+2|Diego González|DF|Spain|wiki=Diego González Polanco
+4|Iván Marcone|MF|Argentina|wiki=Iván Marcone|club=Boca Juniors
+5|Gonzalo Verdú|DF|Spain|wiki=Gonzalo Verdú
+6|Omenuke Mfulu|MF|DR Congo|wiki=Omenuke Mfulu
+7|Nino|FW|Spain|wiki=Nino (footballer, born 1980)
+8|Víctor Rodríguez|MF|Spain|wiki=Víctor Rodríguez (Spanish footballer)
+9|Lucas Boyé|FW|Argentina|wiki=Lucas Boyé|club=Torino
+10|Pere Milla|MF|Spain|wiki=Pere Milla
+11|Tete Morente|MF|Spain|wiki=Tete Morente
+12|Dani Calvo|DF|Spain|wiki=Dani Calvo
+13|Édgar Badía|GK|Spain|wiki=Édgar Badía
+14|Raúl Guti|MF|Spain|wiki=Raúl Guti
+15|Luismi|MF|Spain|wiki=Luismi (footballer, born 1992)
+16|Fidel|MF|Spain|wiki=Fidel Chaves
+17|Josan|MF|Spain|wiki=Josan (footballer)
+18|Helibelton Palacios|DF|Colombia|wiki=Helibelton Palacios
+19|Antonio Barragán|DF|Spain|wiki=Antonio Barragán
+20|Pablo Piatti|MF|Argentina|wiki=Pablo Piatti
+21|Guido Carrillo|FW|Argentina|wiki=Guido Carrillo
+22|Emiliano Rigoni|FW|Argentina|wiki=Emiliano Rigoni|club=Zenit Saint Petersburg
+23|Cifu|DF|Spain|wiki=Cifu (footballer, born 1990)
+24|Josema|DF|Spain|wiki=Josema (footballer, born 1996)
+25|Johan Mojica|DF|Colombia|wiki=Johan Mojica|club=Girona
+[loaned-out]
+-|Jony Ñíguez|MF|Spain|wiki=Jonathan Ñíguez|club=Alcoyano
+-|Manu Justo|FW|Spain|wiki=Manuel Justo Román|club=Celta Vigo B
+-|Mourad El Ghezouani|FW|Morocco|wiki=Mourad Daoudi El Ghezouani|club=Alcoyano
+-|Nacho Pastor|DF|Spain|wiki=Nacho Pastor|club=Lorca Deportiva
+-|Ramón Folch|MF|Spain|wiki=Ramón Folch (footballer)|club=Tenerife

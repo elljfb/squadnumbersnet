@@ -1,0 +1,284 @@
+{
+  "season": "2006-07",
+  "competition": "serie-a",
+  "team": "udinese",
+  "source": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Udinese_Calcio_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "98f4fa",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "f873js",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yfm8dy",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6je3dr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "x4a75w",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "xmneaj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "q83y9y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vs53a2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "cyt5rf",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jkdtg5",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "q8vexb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "w4qrhf",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "sss8z6",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "tbawkv",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "44px6j",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bj5y7t",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kpz9cb",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mprtja",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "cm4fr5",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vvbsab",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "hxsw8g",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rqa9rg",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "qyy2dq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "cpa4fz",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "g6kgy7",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "jthb8c",
+      "status": "squad",
+      "otherClub": "Sorrento"
+    },
+    {
+      "number": 29,
+      "player": "hm8xxd",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kvnwh4",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "bz4c6j",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "8gfk5a",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "4k5ywz",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "e56smj",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "2jvnqc",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "wzh49w",
+      "status": "squad"
+    },
+    {
+      "number": 58,
+      "player": "796z3a",
+      "status": "squad"
+    },
+    {
+      "number": 59,
+      "player": "ym2tfx",
+      "status": "squad"
+    },
+    {
+      "number": 66,
+      "player": "yf7gj4",
+      "status": "squad"
+    },
+    {
+      "number": 69,
+      "player": "3m48mj",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "j3vw2t",
+      "status": "squad"
+    },
+    {
+      "number": 82,
+      "player": "d3k37d",
+      "status": "squad"
+    },
+    {
+      "number": 86,
+      "player": "ebesme",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "54vv44",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "w5rdkb",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "w2rec2",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "agqh47",
+      "status": "left",
+      "otherClub": "Messina",
+      "otherTeam": "messina"
+    },
+    {
+      "number": 16,
+      "player": "rp73ap",
+      "status": "left",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 16,
+      "player": "qpraxj",
+      "status": "left",
+      "otherClub": "Rimini"
+    },
+    {
+      "number": 21,
+      "player": "884xyz",
+      "status": "left",
+      "otherClub": "Xerez",
+      "otherTeam": "xerez"
+    },
+    {
+      "number": 23,
+      "player": "x7e7zb",
+      "status": "left",
+      "otherClub": "Siena",
+      "otherTeam": "siena"
+    },
+    {
+      "number": 24,
+      "player": "ygpv2e",
+      "status": "left",
+      "otherClub": "Treviso",
+      "otherTeam": "treviso"
+    },
+    {
+      "number": 25,
+      "player": "h3srde",
+      "status": "left",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": 77,
+      "player": "6px7r7",
+      "status": "left",
+      "otherClub": "Ciudad de Murcia"
+    }
+  ]
+}

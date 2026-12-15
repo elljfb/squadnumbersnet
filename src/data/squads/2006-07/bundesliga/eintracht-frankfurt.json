@@ -1,0 +1,160 @@
+{
+  "season": "2006-07",
+  "competition": "bundesliga",
+  "team": "eintracht-frankfurt",
+  "source": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Eintracht_Frankfurt_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "nb8r97",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "c6gjjs",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5gfsvx",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7bttqw",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bdw69h",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fmwbze",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gyfkye",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "3raa35",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8shfy6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qv825h",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "vjmjgy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zkbhd4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "yhhy9b",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "qknfjj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "9rqcxq",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "g6y2ee",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "vd8nnm",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "jqyhvf",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "dzrzzh",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "pgpeet",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "9xsfts",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "2thsqx",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "crw68s",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ewdc6y",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rsxxbw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2xrc4e",
+      "status": "left",
+      "otherClub": "Eintracht Braunschweig",
+      "otherTeam": "eintracht-braunschweig"
+    },
+    {
+      "number": 20,
+      "player": "pqrght",
+      "status": "left",
+      "otherClub": "Hoffenheim"
+    },
+    {
+      "number": 25,
+      "player": "s4stb2",
+      "status": "left",
+      "otherClub": "Eintracht Braunschweig",
+      "otherTeam": "eintracht-braunschweig"
+    },
+    {
+      "number": 26,
+      "player": "t678nm",
+      "status": "left",
+      "otherClub": "SV Wehen"
+    }
+  ]
+}

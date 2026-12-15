@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Brescia_Calcio_1997-1998
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Giacomo Zunico|GK|Italy
+2|Alberto Savino|DF|Italy|wiki=Alberto Savino
+3|Marek Koźmiński|DF|Poland|wiki=Marek Koźmiński
+4|Luciano De Paola|MF|Italy|wiki=Luciano De Paola
+5|Daniele Adani|DF|Italy|wiki=Daniele Adani
+7|Maurizio Neri|FW|Italy|wiki=Maurizio Neri
+9|Emiliano Bonazzoli|FW|Italy|wiki=Emiliano Bonazzoli
+10|Cristiano Doni|MF|Italy|wiki=Cristiano Doni
+11|Dario Hübner|FW|Italy|wiki=Dario Hübner
+12|Nicola Pavarini|GK|Italy|wiki=Nicola Pavarini
+13|Ioan Sabău|MF|Romania|wiki=Ioan Sabău
+14|Girolamo Bizzarri|FW|Italy
+16|Aimo Diana|DF|Italy|wiki=Aimo Diana
+17|Emanuele Filippini|MF|Italy|wiki=Emanuele Filippini
+18|Antonio Filippini|MF|Italy|wiki=Antonio Filippini
+19|Stefano Tagliani|MF|Italy
+20|Marco Barollo|MF|Italy|wiki=Marco Barollo
+21|Andrea Pirlo|MF|Italy|wiki=Andrea Pirlo
+22|Giovanni Cervone|GK|Italy|wiki=Giovanni Cervone
+23|Ivan Javorčić|MF|Croatia|wiki=Ivan Javorčić
+24|Miljenko Kovačić|FW|Croatia|wiki=Miljenko Kovačić
+26|Tal Banin|MF|Israel|wiki=Tal Banin
+27|Luca Luzardi|DF|Italy|wiki=Luca Luzardi
+28|Stefano Bono|MF|Italy|wiki=Stefano Bono
+30|Angelo Danotti|DF|Italy
+31|Massimiliano Corrado|DF|Italy
+32|Giovanni Bia|DF|Italy|wiki=Giovanni Bia
+-|Davide Ratti|FW|Italy
+-|Massimiliano Caputo|FW|Italy|wiki=Massimiliano Caputo
+[left]
+6|Manfred Binz|DF|Germany|wiki=Manfred Binz
+8|Alessandro Romano|MF|Italy|wiki=Alessandro Romano (footballer, born 1969)
+15|Salvadore Bacci|MF|Italy
+29|Antonio Criniti|FW|Italy|wiki=Antonio Criniti

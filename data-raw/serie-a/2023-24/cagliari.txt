@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Cagliari_Calcio_season
+# verified: false
+# captain: Marco Mancosu
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Boris Radunović|GK|Serbia|wiki=Boris Radunović
+4|Alberto Dossena|DF|Italy|wiki=Alberto Dossena
+5|Marco Mancosu|MF|Italy|wiki=Marco Mancosu
+8|Nahitan Nández|MF|Uruguay|wiki=Nahitan Nández
+9|Gianluca Lapadula|FW|Peru|wiki=Gianluca Lapadula
+10|Nicolas Viola|MF|Italy|wiki=Nicolas Viola
+14|Alessandro Deiola|MF|Italy|wiki=Alessandro Deiola
+16|Matteo Prati|MF|Italy|wiki=Matteo Prati
+17|Pantelis Chatzidiakos|DF|Greece|wiki=Pantelis Chatzidiakos
+18|Simone Aresti|GK|Italy|wiki=Simone Aresti
+19|Gaetano Oristanio|MF|Italy|wiki=Gaetano Oristanio|club=Internazionale
+21|Jakub Jankto|MF|Czech Republic|wiki=Jakub Jankto
+22|Simone Scuffet|GK|Italy|wiki=Simone Scuffet
+23|Mateusz Wieteska|DF|Poland|wiki=Mateusz Wieteska
+25|Ibrahim Sulemana|MF|Ghana|wiki=Ibrahim Sulemana (footballer, born 2003)
+26|Yerry Mina|DF|Colombia|wiki=Yerry Mina
+27|Tommaso Augello|DF|Italy|wiki=Tommaso Augello
+28|Gabriele Zappa|DF|Italy|wiki=Gabriele Zappa
+29|Antoine Makoumbou|MF|Congo|wiki=Antoine Makoumbou
+30|Leonardo Pavoletti|FW|Italy|wiki=Leonardo Pavoletti
+32|Andrea Petagna|FW|Italy|wiki=Andrea Petagna|club=Monza
+33|Adam Obert|DF|Slovakia|wiki=Adam Obert
+37|Paulo Azzi|DF|Brazil|wiki=Paulo Azzi
+61|Eldor Shomurodov|FW|Uzbekistan|wiki=Eldor Shomurodov|club=Roma
+70|Gianluca Gaetano|MF|Italy|wiki=Gianluca Gaetano|club=Napoli
+77|Zito Luvumbo|FW|Angola|wiki=Zito Luvumbo
+99|Alessandro Di Pardo|DF|Italy|wiki=Alessandro Di Pardo
+[loaned-out]
+-|Christian Travaglini|DF|Italy|wiki=Christian Travaglini|club=Ternana
+-|Christos Kourfalidis|MF|Greece|wiki=Christos Kourfalidis|club=Feralpisalò
+-|Davide Veroli|DF|Italy|wiki=Davide Veroli|club=Catanzaro
+-|Francesco Zallu|DF|Italy|wiki=Francesco Zallu|club=Olbia
+-|Gianluca Contini|FW|Italy|wiki=Gianluca Contini|club=Olbia
+-|Giorgio Altare|DF|Italy|wiki=Giorgio Altare|club=Venezia
+-|Giuseppe Ciocci|GK|Italy|wiki=Giuseppe Ciocci|club=Pescara
+-|Isaías Delpupo|MF|Argentina|wiki=Isaías Delpupo|club=Pontedera
+-|Luigi Palomba|DF|Italy|wiki=Luigi Palomba|club=Olbia
+-|Nicolò Cavuoti|MF|Italy|wiki=Nicolò Cavuoti|club=Olbia
+-|Nik Prelec|FW|Slovenia|wiki=Nik Prelec|club=WSG Tirol
+-|Razvan Marin|MF|Romania|wiki=Razvan Marin|club=Empoli
+-|Salvatore Boccia|DF|Italy|wiki=Salvatore Boccia|club=Novara

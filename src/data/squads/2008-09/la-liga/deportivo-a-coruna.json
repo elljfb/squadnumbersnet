@@ -1,0 +1,206 @@
+{
+  "season": "2008-09",
+  "competition": "la-liga",
+  "team": "deportivo-a-coruna",
+  "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Deportivo_de_La_Coru%C3%B1a_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "j4c2nh",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hd229t",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "2ybtch",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8yvg6p",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "z4cfrm",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4rczr8",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 6,
+      "player": "rrsxwn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "v7d99w",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c79tb8",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "8ktk6m",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "z2wh5v",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "hht2bh",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8s8xs5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "68ry4v",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6y5max",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "avhky5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "z7pszb",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jxdwmf",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dgyx2z",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mbts5b",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5yeztt",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2ptsmv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7npay5",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "kj4bre",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ytqqbc",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "b2hnz6",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "q68djf",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "w29989",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "t4wp2e",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "7fx8kk",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "6smjvb",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "d839tc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "fmhzyc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "xc5q5s",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ngdynf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "se8sf6",
+      "status": "loaned-out",
+      "otherClub": "Xerez",
+      "otherTeam": "xerez"
+    },
+    {
+      "number": null,
+      "player": "av49cz",
+      "status": "loaned-out",
+      "otherClub": "Marítimo"
+    },
+    {
+      "number": null,
+      "player": "pefgs9",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "season": "2026-27",
+  "competition": "ligue-1",
+  "team": "toulouse",
+  "source": "https://en.wikipedia.org/wiki/Toulouse_FC",
+  "verified": false,
+  "captain": "ee9zqj",
+  "entries": [
+    {
+      "number": 2,
+      "player": "ee9zqj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "cr835p",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "azj2kf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "kjkyw8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "v5296e",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wtcpqj",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qzkrya",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "24fpds",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "5xwj4y",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "t64rdm",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "xsxrjm",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9sjd68",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pcvqjy",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kvhprp",
+      "status": "squad",
+      "otherClub": "Strasbourg",
+      "otherTeam": "strasbourg"
+    },
+    {
+      "number": 19,
+      "player": "b4ace9",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 20,
+      "player": "9nw5jg",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "et64eg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "brr4tw",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "edefha",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "xtyqry",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "z8k2v3",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "qhv5t6",
+      "status": "squad"
+    },
+    {
+      "number": 60,
+      "player": "rbbype",
+      "status": "squad"
+    },
+    {
+      "number": 94,
+      "player": "dff7gs",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "jnwtd7",
+      "status": "loaned-out",
+      "otherClub": "Aubagne Air Bel"
+    },
+    {
+      "number": null,
+      "player": "t5parv",
+      "status": "loaned-out",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    },
+    {
+      "number": null,
+      "player": "vrjjms",
+      "status": "loaned-out",
+      "otherClub": "Francs Borains"
+    },
+    {
+      "number": null,
+      "player": "qgpdsm",
+      "status": "loaned-out",
+      "otherClub": "Kaiserslautern"
+    },
+    {
+      "number": null,
+      "player": "fr34ad",
+      "status": "loaned-out",
+      "otherClub": "Rodez"
+    },
+    {
+      "number": null,
+      "player": "gqsqr2",
+      "status": "loaned-out",
+      "otherClub": "Aubagne Air Bel"
+    }
+  ]
+}

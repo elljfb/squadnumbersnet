@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Olympique_de_Marseille_season
+# verified: false
+# captain: Álvaro González
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Simon Ngapandouetnbu|GK|France|wiki=Simon Ngapandouetnbu
+2|William Saliba|DF|France|wiki=William Saliba|club=Arsenal
+3|Álvaro González|DF|Spain|wiki=Álvaro González (footballer, born 1990)
+4|Boubacar Kamara|MF|France|wiki=Boubacar Kamara
+5|Leonardo Balerdi|DF|Argentina|wiki=Leonardo Balerdi
+6|Matteo Guendouzi|MF|France|wiki=Matteo Guendouzi|club=Arsenal
+7|Amine Harit|MF|Morocco|wiki=Amine Harit|club=Schalke 04
+7|Nemanja Radonjić|FW|Serbia|wiki=Nemanja Radonjić
+8|Gerson|MF|Brazil|wiki=Gerson (footballer, born 1997)
+9|Arkadiusz Milik|FW|Poland|wiki=Arkadiusz Milik|club=Napoli
+9|Darío Benedetto|FW|Argentina|wiki=Darío Benedetto
+10|Dimitri Payet|FW|France|wiki=Dimitri Payet
+11|Luis Henrique|FW|Brazil|wiki=Luis Henrique (footballer, born 2001)
+12|Bamba Dieng|FW|Senegal|wiki=Bamba Dieng
+13|Cédric Bakambu|FW|DR Congo|wiki=Cédric Bakambu
+14|Luan Peres|DF|Brazil|wiki=Luan Peres
+15|Duje Ćaleta-Car|DF|Croatia|wiki=Duje Ćaleta-Car
+16|Pau López|GK|Spain|wiki=Pau López|club=Roma
+17|Cengiz Ünder|FW|Turkey|wiki=Cengiz Ünder|club=Roma
+20|Konrad de la Fuente|FW|United States|wiki=Konrad de la Fuente
+21|Valentin Rongier|MF|France|wiki=Valentin Rongier
+22|Pape Gueye|MF|Senegal|wiki=Pape Gueye
+23|Jordan Amavi|DF|France|wiki=Jordan Amavi
+23|Sead Kolašinac|DF|Bosnia and Herzegovina|wiki=Sead Kolašinac
+26|Oussama Targhalline|MF|Morocco|wiki=Oussama Targhalline
+29|Pol Lirola|DF|Spain|wiki=Pol Lirola
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda
+32|Salim Ben Seghir|FW|France|wiki=Salim Ben Seghir
+34|Paolo Sciortino|MF|France
+[loaned-out]
+-|Alexandre Phliponeau|MF|France|wiki=Alexandre Phliponeau|club=Sète
+-|Kevin Strootman|MF|Netherlands|wiki=Kevin Strootman|club=Cagliari
+-|Lucas Perrin|DF|France|wiki=Lucas Perrin|club=Strasbourg
+-|Nassim Ahmed|MF|France|wiki=Nassim Ahmed|club=Sète
+-|Pedro Ruiz|FW|Spain|wiki=Pedro Ruiz (footballer, born 2000)|club=NEC
+-|Richecard Richard|DF|France|club=Créteil

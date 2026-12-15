@@ -1,0 +1,163 @@
+{
+  "season": "2022-23",
+  "competition": "ligue-1",
+  "team": "lille",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Lille_OSC_season",
+  "verified": false,
+  "captain": "5mayx9",
+  "entries": [
+    {
+      "number": 1,
+      "player": "af9ygf",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "td6cb9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "3bzd68",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3aasv2",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5mayx9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ey9pqw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "myp7ft",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zjh8f3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "bn28jh",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "n5kxdv",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "yvbva7",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "c967k3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "3nf4zf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "24mvnb",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "c39gnn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2rvcsz",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "b7fdfj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dy2mzv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dedzve",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "s7p9wz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tqgmef",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "w264rn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "zn7q6d",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "e5jtzz",
+      "status": "squad",
+      "otherClub": "Everton",
+      "otherTeam": "everton"
+    },
+    {
+      "number": 30,
+      "player": "ykdf4r",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "pqecks",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "fw2cvq",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "gp4vsk",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "y788jf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3em8th",
+      "status": "loaned-out",
+      "otherClub": "Nordsjaelland"
+    }
+  ]
+}

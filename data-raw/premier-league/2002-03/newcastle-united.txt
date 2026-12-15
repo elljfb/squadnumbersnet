@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Newcastle_United_F.C._season
+# verified: false
+# captain: Alan Shearer
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+3|Robbie Elliott|DF|England|wiki=Robbie Elliott
+4|Nolberto Solano|MF|Peru|wiki=Nolberto Solano
+5|Andy O'Brien|DF|Republic of Ireland|wiki=Andy O'Brien (footballer)
+6|Clarence Acuña|MF|Chile|wiki=Clarence Acuña
+7|Jermaine Jenas|MF|England|wiki=Jermaine Jenas
+8|Kieron Dyer|MF|England|wiki=Kieron Dyer
+9|Alan Shearer|FW|England|wiki=Alan Shearer
+10|Craig Bellamy|FW|Wales|wiki=Craig Bellamy
+11|Gary Speed|MF|Wales|wiki=Gary Speed
+12|Andy Griffin|DF|England|wiki=Andy Griffin
+13|Steve Harper|GK|England|wiki=Steve Harper
+14|Wayne Quinn|DF|England|wiki=Wayne Quinn
+16|Carl Cort|FW|England|wiki=Carl Cort
+17|Darren Ambrose|MF|England|wiki=Darren Ambrose
+18|Aaron Hughes|DF|Northern Ireland|wiki=Aaron Hughes
+19|Titus Bramble|DF|England|wiki=Titus Bramble
+20|Lomana LuaLua|FW|DR Congo|wiki=Lomana LuaLua
+22|Jamie McClen|MF|England|wiki=Jamie McClen
+23|Shola Ameobi|FW|Nigeria|wiki=Shola Ameobi
+25|Brian Kerr|MF|Scotland|wiki=Brian Kerr (Scottish footballer)
+27|Jonathan Woodgate|DF|England|wiki=Jonathan Woodgate
+28|Michael Chopra|FW|England|wiki=Michael Chopra
+30|Steven Caldwell|DF|Scotland|wiki=Steven Caldwell
+32|Laurent Robert|MF|France|wiki=Laurent Robert
+34|Nikos Dabizas|DF|Greece|wiki=Nikos Dabizas
+35|Olivier Bernard|DF|France|wiki=Olivier Bernard
+45|Hugo Viana|MF|Portugal|wiki=Hugo Viana
+-|Isaac Okoronkwo|DF|Nigeria|wiki=Isaac Okoronkwo
+-|Russell Howarth|GK|England|wiki=Russell Howarth
+[left]
+15|Marcelino|DF|Spain|wiki=Marcelino Elena|club=Poli Ejido
+17|Christian Bassedas|MF|Argentina|wiki=Christian Bassedas
+31|Stuart Green|MF|England|wiki=Stuart Green|club=Hull City

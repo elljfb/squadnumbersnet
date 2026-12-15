@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_FC_Bayern_Munich_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oliver Kahn|GK|Unknown|wiki=Oliver Kahn
+2|Willy Sagnol|DF|Unknown|wiki=Willy Sagnol
+3|Bixente Lizarazu|DF|Unknown|wiki=Bixente Lizarazu
+4|Samuel Kuffour|DF|Unknown|wiki=Samuel Kuffour
+5|Robert Kovač|DF|Unknown|wiki=Robert Kovač
+6|Martín Demichelis|DF|Unknown|wiki=Martín Demichelis
+7|Mehmet Scholl|MF|Unknown|wiki=Mehmet Scholl
+9|Giovane Élber|FW|Unknown|wiki=Giovane Élber
+10|Roy Makaay|FW|Unknown|wiki=Roy Makaay
+11|Zé Roberto|MF|Unknown|wiki=Zé Roberto
+13|Michael Ballack|MF|Unknown|wiki=Michael Ballack
+14|Claudio Pizarro|FW|Unknown|wiki=Claudio Pizarro
+15|Tobias Rau|MF|Unknown|wiki=Tobias Rau
+16|Jens Jeremies|MF|Unknown|wiki=Jens Jeremies
+17|Thorsten Fink|MF|Unknown|wiki=Thorsten Fink
+20|Hasan Salihamidžić|MF|Unknown|wiki=Hasan Salihamidžić
+21|Alexander Zickler|FW|Unknown|wiki=Alexander Zickler
+22|Michael Rensing|GK|Unknown|wiki=Michael Rensing
+23|Owen Hargreaves|MF|Unknown|wiki=Owen Hargreaves
+24|Roque Santa Cruz|FW|Unknown|wiki=Roque Santa Cruz
+25|Thomas Linke|DF|Unknown|wiki=Thomas Linke
+26|Sebastian Deisler|MF|Unknown|wiki=Sebastian Deisler
+30|Christian Lell|DF|Unknown|wiki=Christian Lell
+31|Bastian Schweinsteiger|MF|Unknown|wiki=Bastian Schweinsteiger
+32|Markus Feulner|MF|Unknown|wiki=Markus Feulner
+33|Paolo Guerrero|FW|Unknown|wiki=Paolo Guerrero
+34|Piotr Trochowski|MF|Unknown|wiki=Piotr Trochowski
+35|Zvjezdan Misimović|MF|Unknown|wiki=Zvjezdan Misimović
+36|Jan Schlösser|GK|Unknown

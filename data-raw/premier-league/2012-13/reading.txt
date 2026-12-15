@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Reading_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Adam Federici|GK|Australia|wiki=Adam Federici
+2|Chris Gunter|DF|Wales|wiki=Chris Gunter
+3|Nicky Shorey|DF|England|wiki=Nicky Shorey
+4|Jem Karacan|MF|Turkey|wiki=Jem Karacan
+5|Alex Pearce|DF|Republic of Ireland|wiki=Alex Pearce (footballer, born 1988)
+6|Adrian Mariappa|DF|Jamaica|wiki=Adrian Mariappa
+7|Pavel Pogrebnyak|FW|Russia|wiki=Pavel Pogrebnyak
+8|Mikele Leigertwood|MF|Antigua and Barbuda|wiki=Mikele Leigertwood
+9|Adam Le Fondre|FW|England|wiki=Adam Le Fondre
+10|Noel Hunt|FW|Republic of Ireland|wiki=Noel Hunt
+11|Jobi McAnuff|MF|Jamaica|wiki=Jobi McAnuff
+12|Garath McCleary|MF|Jamaica|wiki=Garath McCleary
+14|Jimmy Kébé|MF|Mali|wiki=Jimmy Kébé
+15|Sean Morrison|DF|England|wiki=Sean Morrison (footballer)
+16|Jay Tabb|MF|Republic of Ireland|wiki=Jay Tabb
+17|Kaspars Gorkšs|DF|Latvia|wiki=Kaspars Gorkšs
+18|Simon Church|FW|Wales|wiki=Simon Church
+19|Hal Robson-Kanu|MF|Wales|wiki=Hal Robson-Kanu
+20|Danny Guthrie|MF|England|wiki=Danny Guthrie
+21|Alex McCarthy|GK|England|wiki=Alex McCarthy
+23|Ian Harte|DF|Republic of Ireland|wiki=Ian Harte
+24|Shaun Cummings|DF|England|wiki=Shaun Cummings
+27|Stephen Kelly|DF|Republic of Ireland|wiki=Stephen Kelly (Irish footballer)
+28|Hope Akpan|MF|England|wiki=Hope Akpan
+29|Daniel Carriço|DF|Portugal|wiki=Daniel Carriço
+30|Nick Blackman|FW|England|wiki=Nick Blackman
+33|Jason Roberts|FW|Grenada|wiki=Jason Roberts (footballer)
+41|Stuart Taylor|GK|England|wiki=Stuart Taylor (footballer, born 1980)
+44|Dominic Samuel|FW|England|wiki=Dominic Samuel (English footballer)
+[left]
+26|Brynjar Gunnarsson|MF|Iceland|wiki=Brynjar Gunnarsson|club=KR Reykjavík

@@ -1,0 +1,194 @@
+{
+  "season": "2020-21",
+  "competition": "la-liga",
+  "team": "valencia",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Valencia_CF_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "bs6mj2",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "wg83pb",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "w5ahnv",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "k3gdfb",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "c7xtwk",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "43d9w4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tgf5tw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "egs66r",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vjj5he",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "bsazj4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "9qgek2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mde89p",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "sx9mpa",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "5qn6ft",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "gah7jb",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zbdnyr",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9r8bh6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "rfskby",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "gqzkm8",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "m3sd6s",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "935ym4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "fsyh52",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "27zmz7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "yzryrw",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "wjhq48",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "edgkgd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "h589pm",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "mw867e",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "hfjs3r",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "jhahjy",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "fnc3sw",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "yxr726",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "339vem",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "n4jdr3",
+      "status": "loaned-out",
+      "otherClub": "Albacete",
+      "otherTeam": "albacete"
+    },
+    {
+      "number": null,
+      "player": "k5k6g7",
+      "status": "loaned-out",
+      "otherClub": "Lugano"
+    },
+    {
+      "number": null,
+      "player": "p54x45",
+      "status": "loaned-out",
+      "otherClub": "Celta Vigo",
+      "otherTeam": "celta-vigo"
+    }
+  ]
+}

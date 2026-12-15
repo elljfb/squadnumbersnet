@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_SC_Paderborn_07_season
+# verified: false
+# captain: Christian Strohdiek
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Michael Ratajczak|GK|Germany|wiki=Michael Ratajczak
+2|Uwe Hünemeier|DF|Germany|wiki=Uwe Hünemeier
+4|Jan-Luca Rumpf|DF|Germany|wiki=Jan-Luca Rumpf
+5|Christian Strohdiek|DF|Germany|wiki=Christian Strohdiek
+6|Samúel Friðjónsson|MF|Iceland|wiki=Samúel Friðjónsson
+7|Marlon Ritter|MF|Germany|wiki=Marlon Ritter
+8|Klaus Gjasula|MF|Albania|wiki=Klaus Gjasula
+9|Kai Pröger|MF|Germany|wiki=Kai Pröger
+11|Sven Michel|FW|Germany|wiki=Sven Michel (footballer)
+12|Dominik Bilogrević|MF|Croatia
+13|Sebastian Schonlau|DF|Germany|wiki=Sebastian Schonlau
+14|Adrian Oeynhausen|MF|Germany
+15|Luca Kilian|DF|Germany|wiki=Luca Kilian
+16|Johannes Dörfler|MF|Germany|wiki=Johannes Dörfler
+17|Leopold Zingerle|GK|Germany|wiki=Leopold Zingerle
+18|Dennis Srbeny|FW|Germany|wiki=Dennis Srbeny
+19|Abdelhamid Sabiri|MF|Germany|wiki=Abdelhamid Sabiri
+20|Laurent Jans|DF|Luxembourg|wiki=Laurent Jans|club=FC Metz
+21|Jannik Huth|GK|Germany|wiki=Jannik Huth
+22|Christopher Antwi-Adjei|MF|Ghana|wiki=Christopher Antwi-Adjei
+24|Rifet Kapić|MF|Bosnia and Herzegovina|wiki=Rifet Kapić
+25|Mohamed Dräger|DF|Tunisia|wiki=Mohamed Dräger|club=SC Freiburg
+27|Babacar Guèye|FW|Senegal|wiki=Babacar Guèye
+29|Jamilu Collins|DF|Nigeria|wiki=Jamilu Collins
+30|Streli Mamba|FW|Germany|wiki=Streli Mamba
+31|Ben Zolinski|FW|Germany|wiki=Ben Zolinski
+33|Marcel Hilßner|MF|Germany|wiki=Marcel Hilßner
+34|Leon Brüggemeier|GK|Germany
+38|Gerrit Holtmann|MF|Germany|wiki=Gerrit Holtmann|club=Mainz
+39|Sebastian Vasiliadis|MF|Greece|wiki=Sebastian Vasiliadis
+[left]
+-|Felix Drinkuth|FW|Germany|wiki=Felix Drinkuth|club=Hallescher FC
+-|Massih Wassey|MF|Canada|wiki=Massih Wassey
+-|Ron Schallenberg|MF|Germany|wiki=Ron Schallenberg|club=SC Verl
+-|Sergio Gucciardo|FW|Turkey|wiki=Sergio Gucciardo|club=SV Lippstadt 08

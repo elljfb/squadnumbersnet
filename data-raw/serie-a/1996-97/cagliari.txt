@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Cagliari_Calcio_1996-1997
+# verified: false
+# captain: Pierpaolo Bisoli
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+2|Giuseppe Pancaro|DF|Italy|wiki=Giuseppe Pancaro
+3|Stefano Bettarini|DF|Italy|wiki=Stefano Bettarini
+4|Matteo Villa|DF|Italy
+6|Christian Lønstrup|MF|Denmark|wiki=Christian Lønstrup
+7|Eric Tinkler|MF|South Africa|wiki=Eric Tinkler
+8|Pierpaolo Bisoli|MF|Italy|wiki=Pierpaolo Bisoli
+9|Darío Silva|FW|Uruguay|wiki=Darío Silva
+10|Fabián O'Neill|MF|Uruguay|wiki=Fabián O'Neill
+11|Roberto Muzzi|FW|Italy|wiki=Roberto Muzzi
+12|Beniamino Abate|GK|Italy|wiki=Beniamino Abate
+13|Gianbattista Scugugia|DF|Italy
+14|Alan Carlet|FW|Italy
+15|Francesco Cozza|MF|Italy|wiki=Francesco Cozza (footballer)
+19|Mauro Bressan|MF|Italy|wiki=Mauro Bressan
+20|Marco Sanna|MF|Italy
+22|Paolo Marin|GK|Italy
+23|Mirko Tocchi|DF|Italy
+26|Daniele Berretta|MF|Italy|wiki=Daniele Berretta
+27|Lorenzo Minotti|DF|Italy|wiki=Lorenzo Minotti
+28|Sandro Tovalieri|FW|Italy|wiki=Sandro Tovalieri
+29|Davide Carrus|MF|Italy|wiki=Davide Carrus
+30|Alessandro Arricca|MF|Italy
+31|Marco Lantieri|DF|Italy
+33|Mirko Taccola|DF|Italy|wiki=Mirko Taccola
+34|Giorgio Sterchele|GK|Italy|wiki=Giorgio Sterchele
+-|Enzo Maresca|MF|Italy|wiki=Enzo Maresca
+[left]
+1|Marco Pascolo|GK|Switzerland|wiki=Marco Pascolo
+5|Ramon Vega|DF|Switzerland|wiki=Ramon Vega
+16|Gianluca Grassadonia|DF|Italy|wiki=Gianluca Grassadonia
+18|Giacomo Banchelli|FW|Italy|wiki=Giacomo Banchelli
+24|Luis Alberto Romero|FW|Uruguay|wiki=Luis Romero (Uruguayan footballer)

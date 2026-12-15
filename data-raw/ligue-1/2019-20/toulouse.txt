@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Toulouse_FC_season
+# verified: false
+# captain: Max Gradel
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mauro Goicoechea|GK|Uruguay|wiki=Mauro Goicoechea
+2|Kelvin Amian|DF|France|wiki=Kelvin Amian
+3|Gen Shoji|DF|Japan|wiki=Gen Shoji
+4|Ruben Gabrielsen|DF|Norway|wiki=Ruben Gabrielsen
+5|Steven Moreira|DF|France|wiki=Steven Moreira
+7|Max Gradel|FW|Ivory Coast|wiki=Max Gradel
+9|Yaya Sanogo|FW|France|wiki=Yaya Sanogo
+10|Aaron Leya Iseka|FW|Belgium|wiki=Aaron Leya Iseka
+11|Quentin Boisgard|MF|France|wiki=Quentin Boisgard
+12|Issiaga Sylla|DF|Guinea|wiki=Issiaga Sylla
+13|Mathieu Gonçalves|DF|France|wiki=Mathieu Gonçalves
+14|Mathieu Dossevi|MF|Togo|wiki=Mathieu Dossevi
+15|Nicolas Isimat-Mirin|DF|France|wiki=Nicolas Isimat-Mirin|club=Beşiktaş
+17|Ibrahim Sangaré|MF|Ivory Coast|wiki=Ibrahim Sangaré (footballer, born 1997)
+18|Agustín Rogel|DF|Uruguay|wiki=Agustín Rogel
+19|Bafodé Diakité|DF|France|wiki=Bafodé Diakité
+20|Efthymis Koulouris|FW|Greece|wiki=Efthymis Koulouris
+21|William Vainqueur|MF|France|wiki=William Vainqueur|club=Antalyaspor
+22|Stéphane Zobo|FW|Cameroon|wiki=Stéphane Zobo
+23|Moussa Diarra|DF|France|wiki=Moussa Diarra (footballer, born 2000)
+25|Wesley Saïd|FW|France|wiki=Wesley Saïd
+26|Kalidou Sidibé|MF|France|wiki=Kalidou Sidibé
+27|Jean-Victor Makengo|MF|France|wiki=Jean-Victor Makengo|club=Nice
+29|Nathan Ngoumou|MF|France|wiki=Nathan Ngoumou
+30|Baptiste Reynet|GK|France|wiki=Baptiste Reynet
+31|Amine Adli|MF|France|wiki=Amine Adli
+32|Adil Taoui|FW|France|wiki=Adil Taoui
+33|Anthony Rouault|DF|France|wiki=Anthony Rouault
+34|Kouadio Koné|MF|France|wiki=Kouadio Koné
+40|Lovre Kalinić|GK|Croatia|wiki=Lovre Kalinić|club=Aston Villa
+[loaned-out]
+-|Corentin Jean|FW|France|wiki=Corentin Jean|club=Lens
+-|John Bostock|MF|England|wiki=John Bostock|club=Nottingham Forest
+-|Ndombe Mubele|FW|DR Congo|wiki=Ndombe Mubele|club=Astana

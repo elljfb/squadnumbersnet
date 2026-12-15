@@ -1,0 +1,38 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2013-2014_du_FC_Sochaux-Montb%C3%A9liard
+# verified: false
+# captain: Carlão
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Pierrick Cros|GK|France|wiki=Pierrick Cros (footballer, born 1991)
+2|Sébastien Corchia|DF|France|wiki=Sébastien Corchia
+3|Jordan Ayew|FW|Ghana|wiki=Jordan Ayew
+4|Thierry Doubaï|MF|Ivory Coast|wiki=Thierry Doubai
+5|Carlão|DF|Brazil|wiki=Carlão (footballer, born January 1986)
+6|Cédric Kanté|DF|Mali|wiki=Cédric Kanté
+7|Florian Marange|DF|France|wiki=Florian Marange
+8|Joseph Romeric Lopy|MF|Senegal|wiki=Joseph Lopy
+9|Pierre-Alain Frau|FW|France|wiki=Pierre-Alain Frau
+10|Thomas Guerbert|MF|France|wiki=Thomas Guerbert
+11|Roy Contout|FW|France|wiki=Roy Contout
+12|Razak Boukari|FW|Togo|wiki=Razak Boukari
+14|Jérôme Roussillon|DF|France|wiki=Jérôme Roussillon
+15|Emmanuel Mayuka|FW|Zambia|wiki=Emmanuel Mayuka
+16|Simon Pouplin|GK|France|wiki=Simon Pouplin
+17|Mathieu Peybernes|DF|France|wiki=Mathieu Peybernes
+18|Sébastien Roudet|MF|France|wiki=Sébastien Roudet
+19|Lionel Zouma|DF|France|wiki=Lionel Zouma
+20|Édouard Butin|FW|France|wiki=Édouard Butin
+22|Cédric Bakambu|FW|France|wiki=Cédric Bakambu
+23|David Sauget|DF|France|wiki=David Sauget
+24|Kalilou Traoré|MF|Mali|wiki=Kalilou Traoré
+25|Julien Faussurier|DF|France|wiki=Julien Faussurier
+26|Sanjin Prcić|MF|Bosnia and Herzegovina|wiki=Sanjin Prcić
+27|Loïc Poujol|DF|France|wiki=Loïc Poujol
+28|Nathan Sinkala|MF|Zambia|wiki=Nathan Sinkala
+29|Petrus Boumal|MF|France|wiki=Petrus Boumal
+30|Papa Demba Camara|GK|Senegal|wiki=Papa Demba Camara
+31|Stoppila Sunzu|DF|Zambia|wiki=Stoppila Sunzu
+32|Joachim Eickmayer|MF|France|wiki=Joachim Eickmayer
+33|Marco Ilaimaharitra|MF|France|wiki=Marco Ilaimaharitra
+40|Yohann Pelé|GK|France|wiki=Yohann Pelé

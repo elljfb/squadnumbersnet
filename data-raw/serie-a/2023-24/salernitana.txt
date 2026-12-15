@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_US_Salernitana_1919_season
+# verified: false
+# captain: Federico Fazio
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Vincenzo Fiorillo|GK|Italy|wiki=Vincenzo Fiorillo
+3|Domagoj Bradarić|DF|Croatia|wiki=Domagoj Bradarić
+4|Triantafyllos Pasalidis|DF|Greece|wiki=Triantafyllos Pasalidis
+5|Jérôme Boateng|DF|Germany|wiki=Jérôme Boateng
+6|Junior Sambia|DF|France|wiki=Junior Sambia
+7|Agustín Martegani|MF|Argentina|wiki=Agustín Martegani|club=San Lorenzo
+9|Simy|FW|Nigeria|wiki=Simy
+10|Boulaye Dia|FW|Senegal|wiki=Boulaye Dia
+11|Iron Gomis|MF|France|wiki=Iron Gomis|club=Kasımpaşa
+13|Guillermo Ochoa|GK|Mexico|wiki=Guillermo Ochoa
+14|Shon Weissman|FW|Israel|wiki=Shon Weissman|club=Granada
+17|Federico Fazio|DF|Argentina|wiki=Federico Fazio
+18|Lassana Coulibaly|MF|Mali|wiki=Lassana Coulibaly
+20|Grigoris Kastanos|MF|Cyprus|wiki=Grigoris Kastanos
+22|Chukwubuikem Ikwuemesi|FW|Nigeria|wiki=Chukwubuikem Ikwuemesi
+23|Norbert Gyömbér|DF|Slovakia|wiki=Norbert Gyömbér
+24|Marco Pellegrino|DF|Argentina|wiki=Marco Pellegrino|club=AC Milan
+25|Giulio Maggiore|MF|Italy|wiki=Giulio Maggiore
+26|Toma Bašić|MF|Croatia|wiki=Toma Bašić|club=Lazio
+27|Niccolò Pierozzi|DF|Italy|wiki=Niccolò Pierozzi|club=Fiorentina
+33|Loum Tchaouna|FW|France|wiki=Loum Tchaouna
+36|Andres Șfaiț|MF|Romania|wiki=Andres Emil Șfaiț
+44|Kostas Manolas|DF|Greece|wiki=Kostas Manolas
+55|Emanuel Vignato|MF|Italy|wiki=Emanuel Vignato|club=Pisa
+56|Benoît Costil|GK|France|wiki=Benoît Costil
+59|Alessandro Zanoli|DF|Italy|wiki=Alessandro Zanoli|club=Napoli
+62|Pasquale Allocca|GK|Italy
+87|Antonio Candreva|MF|Italy|wiki=Antonio Candreva
+98|Lorenzo Pirola|DF|Italy|wiki=Lorenzo Pirola
+99|Mateusz Łęgowski|MF|Poland|wiki=Mateusz Łęgowski
+[left]
+-|Alessio Di Giorgio|GK|Italy|club=Fossombrone
+-|Andrei Moțoc|DF|MLD|wiki=Andrei Moțoc|club=Legnago Salus
+-|Antonio Pio Iervolino|MF|Italy|wiki=Antonio Pio Iervolino|club=Vis Pesaro
+-|Diego Valencia|FW|Chile|wiki=Diego Valencia|club=Atromitos
+-|Dylan Bronn|DF|Tunisia|wiki=Dylan Bronn|club=Servette
+-|Edoardo Iannoni|MF|Italy|wiki=Edoardo Iannoni|club=Perugia
+-|Emil Bohinen|MF|Norway|wiki=Emil Bohinen|club=Genoa
+-|Federico Bonazzoli|FW|Italy|wiki=Federico Bonazzoli|club=Hellas Verona
+-|Flavius Daniliuc|DF|Austria|wiki=Flavius Daniliuc|club=Red Bull Salzburg
+-|Luigi Sepe|GK|Italy|wiki=Luigi Sepe|club=Lazio
+-|Mamadou Coulibaly|MF|Senegal|wiki=Mamadou Coulibaly (footballer, born 1999)|club=Palermo
+-|Matteo Lovato|DF|Italy|wiki=Matteo Lovato|club=Torino
+-|Trivante Stewart|FW|Jamaica|wiki=Trivante Stewart|club=Javor-Matis

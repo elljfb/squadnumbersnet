@@ -1,0 +1,35 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2009-2010_du_Racing_Club_de_Lens
+# verified: false
+# captain: Éric Chelle
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Vedran Runje|GK|Croatia|wiki=Vedran Runje
+2|Marco Ramos|DF|Portugal|wiki=Marco Ramos (footballer)
+5|Alaeddine Yahia|DF|Tunisia|wiki=Alaeddine Yahia
+6|Henri Bedimo|DF|Cameroon|wiki=Henri Bedimo
+7|Abdoulrazak Boukari|FW|France|wiki=Razak Boukari
+9|Toifilou Maoulida|FW|France|wiki=Toifilou Maoulida
+10|Dejan Milovanović|MF|Serbia|wiki=Dejan Milovanović
+11|Eduardo Ribeiro|FW|Brazil|wiki=Eduardo dos Santos (footballer, born 1980)
+14|Kévin Monnet-Paquet|FW|France|wiki=Kévin Monnet-Paquet
+16|Hamdi Kasraoui|GK|Tunisia|wiki=Hamdi Kasraoui
+18|Sébastien Roudet|MF|France|wiki=Sébastien Roudet
+19|Romain Sartre|DF|France|wiki=Romain Sartre
+20|Adil Hermach|MF|Morocco|wiki=Adil Hermach
+22|Issam Jemâa|FW|Tunisia|wiki=Issam Jemâa
+23|Nenad Kovačević|MF|Serbia|wiki=Nenad Kovačević
+24|Éric Chelle|DF|Mali|wiki=Éric Chelle
+26|Yohan Demont|DF|France|wiki=Yohan Demont
+27|Samba Sow|MF|Mali|wiki=Samba Sow (footballer, born 1989)
+28|Kanga Akalé|MF|Ivory Coast|wiki=Kanga Akalé
+29|William Rémy|DF|France|wiki=William Rémy
+30|Samuel Atrous|GK|France|wiki=Samuel Atrous
+33|Abdelhakim Omrani|FW|France|wiki=Abdelhakim Omrani
+-|Alassane Touré|DF|France|wiki=Alassane Touré
+-|Alexandre Coeff|MF|France|wiki=Alexandre Coeff
+-|Anthony Rogie|MF|France|wiki=Anthony Rogie
+-|Darnel Situ|DF|France
+-|Medhy Guezoui|FW|France|wiki=Medhy Guezoui
+-|Mehdi Abeid|MF|France|wiki=Mehdi Abeid
+-|Serge Aurier|DF|France|wiki=Serge Aurier

@@ -1,0 +1,164 @@
+{
+  "season": "2023-24",
+  "competition": "la-liga",
+  "team": "real-madrid",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Real_Madrid_CF_season",
+  "verified": false,
+  "captain": "yxeerc",
+  "entries": [
+    {
+      "number": 1,
+      "player": "z7kc2t",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nzhjtq",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3vq9d8",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "z8e7xy",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "8nbmfq",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "yxeerc",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "a2ckx6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dv39jh",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "82qnqs",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qdeycn",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ptdyx4",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "wjqr6v",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "x3zzas",
+      "status": "squad",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": 15,
+      "player": "xcqjka",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "yqxaqf",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kg863g",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "58mekm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "836waq",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "vm6sqp",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "eefaw4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bpdszj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5pknw5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "qa94jt",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "j2kkzb",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 28,
+      "player": "rezyt4",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ev3vdd",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "rxyvde",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "v4p4z6",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "2kyj8d",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "tnbxdk",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Celta_de_Vigo_season
+# verified: false
+# captain: Sergio
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio|GK|Spain|wiki=Sergio Álvarez Conde
+2|Hugo Mallo|DF|Spain|wiki=Hugo Mallo
+3|Andreu Fontàs|DF|Spain|wiki=Andreu Fontàs
+4|David Costas|DF|Spain|wiki=David Costas
+4|Pape Cheikh Diop|DF|Spain|wiki=Pape Cheikh Diop
+5|Marcelo Díaz|MF|Chile|wiki=Marcelo Díaz
+6|Nemanja Radoja|MF|Serbia|wiki=Nemanja Radoja
+7|Théo Bongonda|FW|Belgium|wiki=Théo Bongonda
+8|Pablo Hernández|MF|Chile|wiki=Pedro Pablo Hernández
+9|John Guidetti|FW|Sweden|wiki=John Guidetti
+10|Iago Aspas|FW|Spain|wiki=Iago Aspas
+11|Pione Sisto|MF|Denmark|wiki=Pione Sisto
+12|Claudio Beauvue|FW|Guadeloupe|wiki=Claudio Beauvue
+13|Rubén Blanco|GK|Spain|wiki=Rubén Blanco Veiga
+13|Rubén Blanco|GK|Spain|wiki=Rubén Blanco
+14|Fabián Orellana|MF|Chile|wiki=Fabián Orellana
+15|Álvaro Lemos|MF|Spain|wiki=Álvaro Lemos
+16|Jozabed|MF|Spain|wiki=Jozabed|club=Fulham
+17|Andrew Hjulsager|MF|Denmark|wiki=Andrew Hjulsager
+18|Daniel Wass|MF|Denmark|wiki=Daniel Wass
+19|Jonny|DF|Spain|wiki=Jonathan Castro Otto
+20|Sergi Gómez|DF|Spain|wiki=Sergi Gómez
+21|Carles Planas|DF|Spain|wiki=Carles Planas
+22|Gustavo Cabral|DF|Argentina|wiki=Gustavo Cabral
+23|Josep Señé|MF|Spain|wiki=Josep Señé
+24|Facundo Roncaglia|DF|Argentina|wiki=Facundo Roncaglia
+25|Giuseppe Rossi|FW|Italy|wiki=Giuseppe Rossi|club=Fiorentina
+26|Iván Villar|GK|Spain|wiki=Iván Villar
+[loaned-out]
+-|Álex López|MF|Spain|wiki=Álex López (footballer, born 1988)|club=Valladolid
+-|Dejan Dražić|MF|Serbia|wiki=Dejan Dražić|club=Valladolid
+-|Lévy Madinda|MF|Gabon|wiki=Lévy Madinda|club=Gimnàstic
+-|Pedro Martín|FW|Spain|wiki=Pedro Martín|club=Mirandés

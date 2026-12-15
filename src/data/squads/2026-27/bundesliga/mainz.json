@@ -1,0 +1,183 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "mainz",
+  "source": "https://en.wikipedia.org/wiki/1._FSV_Mainz_05",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "jrnjmf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "54n48j",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pdhjgh",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "etg5kf",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3sz6rk",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "9xvnnd",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "wjwe29",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "cr9qw8",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "85awfg",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6h243k",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2r59r9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "dsrwx6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mw9dff",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "9b3m59",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "p82hnd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "kx72rq",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "5b2q9t",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6jhfvn",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "75cdgm",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "hy3py2",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "nfwxf7",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6fkh65",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "52ra5x",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "waedxg",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "jgvngp",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "rpxghy",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "mq8aqc",
+      "status": "loaned-out",
+      "otherClub": "1. FC Saarbrücken"
+    },
+    {
+      "number": null,
+      "player": "wgt73s",
+      "status": "loaned-out",
+      "otherClub": "Midtjylland"
+    },
+    {
+      "number": null,
+      "player": "tt5ckq",
+      "status": "loaned-out",
+      "otherClub": "Excelsior"
+    },
+    {
+      "number": null,
+      "player": "azexm2",
+      "status": "loaned-out",
+      "otherClub": "TSV Hartberg"
+    },
+    {
+      "number": null,
+      "player": "jt8qyv",
+      "status": "loaned-out",
+      "otherClub": "Fortuna Düsseldorf",
+      "otherTeam": "fortuna-dusseldorf"
+    },
+    {
+      "number": null,
+      "player": "rph3ap",
+      "status": "loaned-out",
+      "otherClub": "Sturm Graz"
+    },
+    {
+      "number": null,
+      "player": "9aggmh",
+      "status": "loaned-out",
+      "otherClub": "1. FC Nürnberg",
+      "otherTeam": "nurnberg"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_Leeds_United_A.F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Nigel Martyn|GK|England|wiki=Nigel Martyn
+4|Alf-Inge Haaland|MF|Norway|wiki=Alf-Inge Haaland
+5|Lucas Radebe|DF|South Africa|wiki=Lucas Radebe
+6|David Wetherall|DF|England|wiki=David Wetherall
+7|Willem Korsten|MF|Netherlands|wiki=Willem Korsten
+8|Clyde Wijnhard|FW|Netherlands|wiki=Clyde Wijnhard
+9|Jimmy Floyd Hasselbaink|FW|Netherlands|wiki=Jimmy Floyd Hasselbaink
+10|Bruno Ribeiro|MF|Portugal|wiki=Bruno Ribeiro
+11|Lee Bowyer|MF|England|wiki=Lee Bowyer
+12|David Hopkin|MF|Scotland|wiki=David Hopkin
+16|Danny Granville|DF|England|wiki=Danny Granville
+17|Derek Lilley|FW|Scotland|wiki=Derek Lilley
+18|Gunnar Halle|DF|Norway|wiki=Gunnar Halle
+19|Harry Kewell|FW|Australia|wiki=Harry Kewell
+20|Ian Harte|DF|Republic of Ireland|wiki=Ian Harte
+21|Martin Hiden|DF|Austria|wiki=Martin Hiden
+22|Tommy Knarvik|MF|Norway|wiki=Tommy Knarvik
+23|David Batty|MF|England|wiki=David Batty
+25|Jonathan Woodgate|DF|England|wiki=Jonathan Woodgate
+30|Robert Molenaar|DF|Netherlands|wiki=Robert Molenaar
+36|Paul Robinson|GK|England|wiki=Paul Robinson (footballer, born 1979)
+37|Stephen McPhail|MF|Republic of Ireland|wiki=Stephen McPhail
+39|Alan Smith|FW|England|wiki=Alan Smith (footballer, born 1980)
+40|Matt Jones|MF|Wales|wiki=Matt Jones (footballer, born 1980)

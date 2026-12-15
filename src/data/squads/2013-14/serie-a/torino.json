@@ -1,0 +1,199 @@
+{
+  "season": "2013-14",
+  "competition": "serie-a",
+  "team": "torino",
+  "source": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Torino_FC_season",
+  "verified": false,
+  "captain": "rm6jk9",
+  "entries": [
+    {
+      "number": 1,
+      "player": "k6m5ng",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "as93p9",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "tnzc58",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cgavtg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "9x8hhh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fgqske",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 8,
+      "player": "x4cmdj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mv3zsq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "q83y9y",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "27rjr2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2hf8nz",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "7e9p79",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "nhdtc7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "j6m5am",
+      "status": "squad",
+      "otherClub": "Red Star Belgrade"
+    },
+    {
+      "number": 20,
+      "player": "j79j2s",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "gc7erh",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7kchwf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wvftfj",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rm6jk9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ahestg",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 27,
+      "player": "2x8c83",
+      "status": "squad",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": 29,
+      "player": "yxq5pb",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "bs5qmq",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "nr8twp",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "zbvstr",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "53n3d5",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "8bay5e",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "7a6v2y",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "jc2eph",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "5yhx86",
+      "status": "squad"
+    },
+    {
+      "number": 51,
+      "player": "mf8etk",
+      "status": "squad"
+    },
+    {
+      "number": 63,
+      "player": "ja88zs",
+      "status": "squad"
+    },
+    {
+      "number": 69,
+      "player": "w9ejp5",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "66er9c",
+      "status": "squad",
+      "otherClub": "Catania",
+      "otherTeam": "catania"
+    },
+    {
+      "number": null,
+      "player": "vk5x8h",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "gwd72v",
+      "status": "squad"
+    }
+  ]
+}

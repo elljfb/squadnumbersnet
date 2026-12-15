@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Football_Club_de_Metz_1999-2000
+# verified: false
+# captain: Sylvain Kastendeuch
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Lionel Letizi|GK|France|wiki=Lionel Letizi
+2|Pascal Pierre|DF|France|wiki=Pascal Pierre
+3|Philippe Gaillot|DF|France|wiki=Philippe Gaillot (footballer)
+4|Sébastien Schemmel|DF|France|wiki=Sébastien Schemmel
+5|Sylvain Kastendeuch|DF|France|wiki=Sylvain Kastendeuch
+6|Christophe Bastien|MF|France
+7|Ludovic Asuar|MF|France|wiki=Ludovic Asuar
+8|Franck Rizzetto|MF|France|wiki=Franck Rizzetto
+9|Serhij Skačenko|FW|Ukraine|wiki=Serhiy Skachenko
+10|Frédéric Meyrieu|MF|France|wiki=Frédéric Meyrieu
+11|Michele Padovano|FW|Italy|wiki=Michele Padovano
+12|Grégory Proment|MF|France|wiki=Grégory Proment
+13|Gunter van Handenhoven|MF|Belgium|wiki=Gunter Van Handenhoven
+14|Geoffray Toyes|DF|France|wiki=Geoffray Toyes
+15|Nenad Jestrović|FW|Yugoslavia|wiki=Nenad Jestrović
+16|André Biancarelli|GK|France|wiki=André Biancarelli
+17|Loïc Mouny|DF|France
+18|Sylvain Marchal|DF|France|wiki=Sylvain Marchal
+19|Stéphane Morisot|DF|France
+20|Nicolas Goussé|FW|France|wiki=Nicolas Goussé
+21|Stéphane Boulila|MF|France
+23|Stéphane Borbiconi|DF|France|wiki=Stéphane Borbiconi
+24|Louis Saha|FW|France|wiki=Louis Saha
+25|Danny Boffin|MF|Belgium|wiki=Danny Boffin
+26|David Régis|DF|United States
+27|Gérald Baticle|MF|France|wiki=Gérald Baticle
+27|Jonathan Jäger|FW|France|wiki=Jonathan Jäger
+28|Vinh Long Willemin|DF|France
+29|Daniel Bernard|MF|Luxembourg
+30|Christophe Eggimann|GK|France
+33|Michaël Menetrier|GK|France

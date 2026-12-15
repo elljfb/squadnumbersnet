@@ -1,0 +1,209 @@
+{
+  "season": "2022-23",
+  "competition": "la-liga",
+  "team": "celta-vigo",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_RC_Celta_de_Vigo_season",
+  "verified": false,
+  "captain": "ghytsw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "b7rnkj",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ghytsw",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "fjq528",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "phz3dr",
+      "status": "squad",
+      "otherClub": "Athletic Bilbao",
+      "otherTeam": "athletic-bilbao"
+    },
+    {
+      "number": 5,
+      "player": "n5bj2j",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 7,
+      "player": "ne5t4k",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 8,
+      "player": "87xzns",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "7ehjdk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cqmgar",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "z5xjwk",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "42myxw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "j9zpfx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "85epxq",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kcssh3",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "faw9jm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "brb6ew",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "4tv5h9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "azawnr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "q6wkx4",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "y3x29m",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ywvmq6",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "6tk8xs",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "pfnjrc",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "kqjs59",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "2btv9p",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "jshmm9",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "pwhy52",
+      "status": "loaned-out",
+      "otherClub": "Murcia",
+      "otherTeam": "murcia"
+    },
+    {
+      "number": null,
+      "player": "w235sa",
+      "status": "loaned-out",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": null,
+      "player": "7gb29b",
+      "status": "loaned-out",
+      "otherClub": "Juárez"
+    },
+    {
+      "number": null,
+      "player": "f5hkss",
+      "status": "loaned-out",
+      "otherClub": "Go Ahead Eagles"
+    },
+    {
+      "number": null,
+      "player": "9wvvjy",
+      "status": "loaned-out",
+      "otherClub": "RKC Waalwijk"
+    },
+    {
+      "number": null,
+      "player": "zt2c32",
+      "status": "loaned-out",
+      "otherClub": "Rio Ave"
+    },
+    {
+      "number": null,
+      "player": "v5x2m9",
+      "status": "loaned-out",
+      "otherClub": "AEK Athens"
+    },
+    {
+      "number": null,
+      "player": "z8k8rq",
+      "status": "loaned-out",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": null,
+      "player": "cwwwr8",
+      "status": "loaned-out",
+      "otherClub": "Al Shabab"
+    },
+    {
+      "number": null,
+      "player": "7vhhc9",
+      "status": "loaned-out",
+      "otherClub": "Villarreal B"
+    }
+  ]
+}

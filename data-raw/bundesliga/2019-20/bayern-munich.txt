@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_FC_Bayern_Munich_season
+# verified: false
+# captain: Manuel Neuer
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manuel Neuer|GK|Germany|wiki=Manuel Neuer
+2|Álvaro Odriozola|DF|Spain|wiki=Álvaro Odriozola|club=Real Madrid
+4|Niklas Süle|DF|Germany|wiki=Niklas Süle
+5|Benjamin Pavard|DF|France|wiki=Benjamin Pavard
+6|Thiago|MF|Spain|wiki=Thiago Alcântara
+7|Serge Gnabry|FW|Germany|wiki=Serge Gnabry
+8|Javi Martínez|MF|Spain|wiki=Javi Martínez
+9|Robert Lewandowski|FW|Poland|wiki=Robert Lewandowski
+10|Philippe Coutinho|MF|Brazil|wiki=Philippe Coutinho|club=Barcelona
+11|Kingsley Coman|FW|France|wiki=Kingsley Coman
+11|Michaël Cuisance|MF|France|wiki=Michaël Cuisance
+14|Ivan Perišić|MF|Croatia|wiki=Ivan Perišić|club=Inter Milan
+15|Jann-Fiete Arp|FW|Germany|wiki=Jann-Fiete Arp
+16|Leon Dajaku|MF|Germany|wiki=Leon Dajaku
+17|Jérôme Boateng|DF|Germany|wiki=Jérôme Boateng
+18|Leon Goretzka|MF|Germany|wiki=Leon Goretzka
+19|Alphonso Davies|DF|Canada|wiki=Alphonso Davies
+21|Lucas Hernandez|DF|France|wiki=Lucas Hernandez
+24|Corentin Tolisso|MF|France|wiki=Corentin Tolisso
+25|Thomas Müller|FW|Germany|wiki=Thomas Müller
+26|Sven Ulreich|GK|Germany|wiki=Sven Ulreich
+27|David Alaba|DF|Austria|wiki=David Alaba
+28|Sarpreet Singh|MF|New Zealand|wiki=Sarpreet Singh
+30|Jeong Woo-yeong|FW|South Korea|wiki=Jeong Woo-yeong
+32|Joshua Kimmich|MF|Germany|wiki=Joshua Kimmich
+33|Lars Lukas Mai|DF|Germany|wiki=Lars Lukas Mai
+34|Oliver Batista Meier|MF|Brazil|wiki=Oliver Batista Meier
+35|Joshua Zirkzee|FW|Netherlands|wiki=Joshua Zirkzee
+35|Renato Sanches|MF|Portugal|wiki=Renato Sanches
+36|Christian Früchtl|GK|Germany|wiki=Christian Früchtl
+37|Paul Will|MF|Germany|wiki=Paul Will
+38|Kwasi Okyere Wriedt|FW|Ghana|wiki=Kwasi Okyere Wriedt
+39|Ron-Thorben Hoffmann|GK|Germany|wiki=Ron-Thorben Hoffmann
+40|Malik Tillman|MF|Germany|wiki=Malik Tillman
+41|Chris Richards|DF|United States|wiki=Chris Richards (soccer)
+42|Jamal Musiala|MF|England|wiki=Jamal Musiala
+43|Bright Arrey-Mbi|DF|Germany

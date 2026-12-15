@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_Newcastle_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+2|Warren Barton|DF|England|wiki=Warren Barton
+3|Marcelino|DF|Spain|wiki=Marcelino Elena
+4|Didier Domi|DF|France|wiki=Didier Domi
+5|Alain Goma|DF|France|wiki=Alain Goma
+6|Steve Howey|DF|England|wiki=Steve Howey (footballer)
+7|Kieron Dyer|MF|England|wiki=Kieron Dyer
+8|Diego Gavilán|MF|Paraguay|wiki=Diego Gavilán
+9|Alan Shearer|FW|England|wiki=Alan Shearer
+10|Silvio Marić|MF|Croatia|wiki=Silvio Marić
+11|Gary Speed|MF|Wales|wiki=Gary Speed
+12|Andy Griffin|DF|England|wiki=Andy Griffin
+13|Steve Harper|GK|England|wiki=Steve Harper
+14|Temur Ketsbaia|MF|Georgia|wiki=Temur Ketsbaia
+15|Nolberto Solano|MF|Peru|wiki=Nolberto Solano
+16|Laurent Charvet|DF|France|wiki=Laurent Charvet
+17|Stephen Glass|MF|Scotland|wiki=Stephen Glass (footballer)
+18|Aaron Hughes|DF|Northern Ireland|wiki=Aaron Hughes
+19|Jamie McClen|MF|England|wiki=Jamie McClen
+20|Duncan Ferguson|FW|Scotland|wiki=Duncan Ferguson
+21|Carl Serrant|DF|England|wiki=Carl Serrant
+27|David Beharall|DF|England|wiki=David Beharall
+28|Paul Robinson|FW|England|wiki=Paul Robinson (footballer, born November 1978)
+29|John Karelse|GK|Netherlands|wiki=John Karelse
+32|Kevin Gallacher|FW|Scotland|wiki=Kevin Gallacher
+33|Des Hamilton|MF|England|wiki=Des Hamilton
+34|Nikos Dabizas|DF|Greece|wiki=Nikos Dabizas
+36|Alessandro Pistone|DF|Italy|wiki=Alessandro Pistone
+37|Rob Lee|MF|England|wiki=Rob Lee
+38|Fumaça|MF|Brazil|wiki=Fumaça (footballer, born 1976)
+39|Hélder|DF|Portugal|wiki=Hélder (footballer, born 1971)|club=Deportivo de La Coruña
+-|Paulo Baier|MF|Brazil|wiki=Paulo Baier
+-|Pietro Parente|MF|Italy|wiki=Pietro Parente (footballer)
+[left]
+8|Franck Dumas|DF|France|wiki=Franck Dumas|club=Marseille
+32|Tommy Wright|GK|Northern Ireland|wiki=Tommy Wright (footballer, born 1963)|club=Manchester City

@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Everton_F.C._season
+# verified: false
+# captain: Richard Gough
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Paul Gerrard|GK|England|wiki=Paul Gerrard
+2|Steve Watson|DF|England|wiki=Steve Watson
+3|Alessandro Pistone|DF|Italy|wiki=Alessandro Pistone
+4|Richard Gough|DF|Scotland|wiki=Richard Gough
+5|David Weir|DF|Scotland|wiki=David Weir (Scottish footballer)
+6|David Unsworth|DF|England|wiki=David Unsworth
+7|Niclas Alexandersson|MF|Sweden|wiki=Niclas Alexandersson
+8|Alex Nyarko|MF|Ghana|wiki=Alex Nyarko
+9|Kevin Campbell|FW|England|wiki=Kevin Campbell (footballer)
+10|Stephen Hughes|MF|England|wiki=Stephen Hughes (footballer, born 1976)
+11|Mark Pembridge|MF|Wales|wiki=Mark Pembridge
+12|Michael Ball|DF|England|wiki=Michael Ball (footballer)
+13|Steve Simonsen|GK|England|wiki=Steve Simonsen
+14|Francis Jeffers|FW|England|wiki=Francis Jeffers
+15|Gary Naysmith|DF|Scotland|wiki=Gary Naysmith
+16|Thomas Gravesen|MF|Denmark|wiki=Thomas Gravesen
+17|Scot Gemmill|MF|Scotland|wiki=Scot Gemmill
+18|Paul Gascoigne|MF|England|wiki=Paul Gascoigne
+19|Joe-Max Moore|FW|United States|wiki=Joe-Max Moore
+20|Alec Cleland|DF|Scotland|wiki=Alec Cleland
+21|Danny Cadamarteri|FW|England|wiki=Danny Cadamarteri
+22|Dave Watson|DF|England|wiki=Dave Watson
+24|Duncan Ferguson|FW|Scotland|wiki=Duncan Ferguson
+25|Peter Degn|DF|Denmark|wiki=Peter Degn
+26|Phil Jevons|FW|England|wiki=Phil Jevons
+28|Abel Xavier|DF|Portugal|wiki=Abel Xavier
+29|Kevin McLeod|MF|England|wiki=Kevin McLeod (footballer, born 1980)
+30|Peter Clarke|DF|England|wiki=Peter Clarke (footballer)
+31|Leon Osman|MF|England|wiki=Leon Osman
+32|Tony Hibbert|DF|England|wiki=Tony Hibbert
+33|Idan Tal|MF|Israel|wiki=Idan Tal
+35|Thomas Myhre|GK|Norway|wiki=Thomas Myhre
+[left]
+15|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne|club=Manchester City
+23|Mark Hughes|FW|Wales|wiki=Mark Hughes|club=Blackburn Rovers
+27|Jamie Milligan|MF|England|wiki=Jamie Milligan|club=Blackpool

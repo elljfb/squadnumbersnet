@@ -1,0 +1,36 @@
+# source: https://it.wikipedia.org/wiki/Cagliari_Calcio_1995-1996
+# verified: false
+# captain: Aldo Firicano
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Valerio Fiori|GK|Italy|wiki=Valerio Fiori
+2|Giuseppe Pancaro|DF|Italy|wiki=Giuseppe Pancaro
+3|Vittorio Pusceddu|DF|Italy|wiki=Vittorio Pusceddu
+4|Matteo Villa|DF|Italy
+5|Nicolò Napoli|DF|Italy|wiki=Nicolò Napoli
+6|Aldo Firicano|DF|Italy|wiki=Aldo Firicano
+7|Pierpaolo Bisoli|MF|Italy|wiki=Pierpaolo Bisoli
+8|Giorgio Venturin|MF|Italy|wiki=Giorgio Venturin
+9|Darío Silva|FW|Uruguay|wiki=Darío Silva
+10|Luís Oliveira|FW|Belgium|wiki=Luís Oliveira
+11|Roberto Muzzi|FW|Italy|wiki=Roberto Muzzi
+12|Beniamino Abate|GK|Italy|wiki=Beniamino Abate
+15|Mauro Bonomi|DF|Italy|wiki=Mauro Bonomi
+18|Christian Lantignotti|MF|Italy|wiki=Christian Lantignotti
+19|Mauro Bressan|MF|Italy|wiki=Mauro Bressan
+20|Marco Sanna|MF|Italy
+21|Antonio Bitetti|MF|Italy
+22|Giovanni Sulcis|MF|Italy|wiki=Giovanni Sulcis
+24|Marco De Laurentis|GK|Italy
+25|Fabián O'Neill|MF|Uruguay|wiki=Fabián O'Neill
+26|Stefano Medda|DF|Italy
+27|Massimo Perra|MF|Italy
+28|Francesco Tribuna|FW|Italy
+-|Alessio Pieroni|MF|Italy
+-|Fabio Liverani|MF|Italy|wiki=Fabio Liverani
+[left]
+13|Andrea Benassi|DF|Italy
+14|Massimiliano Allegri|MF|Italy|wiki=Massimiliano Allegri
+16|Francesco Bellucci|DF|Italy
+23|Fernando De Napoli|MF|Italy|wiki=Fernando De Napoli

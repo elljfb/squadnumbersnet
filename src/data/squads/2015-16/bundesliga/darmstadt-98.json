@@ -1,0 +1,159 @@
+{
+  "season": "2015-16",
+  "competition": "bundesliga",
+  "team": "darmstadt-98",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_SV_Darmstadt_98_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "3r5a22",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "phh28v",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "fwnty5",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "rqe2nx",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "4ndk4k",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "csvwy2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "pv4p6j",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "t678nm",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "s7dqcq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "3rxef5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "8jz2jj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "4yk85a",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jejbdb",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ppysmn",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "x2xt9t",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3p46re",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3raa35",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "m5qa2t",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3c9hkq",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "sarpv4",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "frwrzt",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "3g9pcb",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "z67c68",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "d8jh76",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "c9twwf",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "tqnzh5",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "fxwrw9",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "6thmrv",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "cwyaex",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "vq2bkg",
+      "status": "squad"
+    }
+  ]
+}

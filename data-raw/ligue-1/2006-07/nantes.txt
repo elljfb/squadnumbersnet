@@ -1,0 +1,43 @@
+# source: https://it.wikipedia.org/wiki/Football_Club_Nantes-Atlantique_2006-2007
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Fabien Barthez|GK|France|wiki=Fabien Barthez
+3|Franck Signorino|DF|France|wiki=Franck Signorino
+4|Mauro Cetto|DF|Argentina|wiki=Mauro Cetto
+5|Jean-Jacques Pierre|DF|Haiti|wiki=Jean-Jacques Pierre
+6|Emerse Faé|MF|Ivory Coast|wiki=Emerse Faé
+7|Guillaume Norbert|MF|France
+8|Frédéric Da Rocha|MF|France|wiki=Frédéric Da Rocha
+9|Dennis Oliech|FW|Kenya|wiki=Dennis Oliech
+11|Aurélien Capoue|MF|France|wiki=Aurélien Capoue
+13|Mamadou Diallo|FW|Senegal|wiki=Mamadou Diallo (footballer, born 1982)
+14|Alioum Saidou|MF|Cameroon|wiki=Alioum Saidou
+15|Nicolas Savinaud|DF|France|wiki=Nicolas Savinaud
+16|Tony Heurtebis|GK|France|wiki=Tony Heurtebis
+17|Éric Cubilier|DF|France|wiki=Éric Cubilier
+18|Imed Mhedhebi|FW|Tunisia|wiki=Imed Mhedhebi
+19|Adriano Duarte|FW|Brazil|wiki=Adriano Duarte
+19|Jaouad Zairi|FW|Morocco|wiki=Jaouad Zairi
+20|Karim El Mourabet|DF|Morocco
+22|Jimmy Burgho|DF|France
+23|Bocundji Ca|MF|Guinea-Bissau|wiki=Bocundji Cá
+24|Loïc Guillon|DF|France|wiki=Loïc Guillon
+25|Julio Hernán Rossi|FW|Argentina|wiki=Julio Hernán Rossi
+26|Kévin das Neves|DF|France
+27|Luigi Pieroni|FW|Belgium|wiki=Luigi Pieroni
+28|Claudiu Keșerü|FW|Romania|wiki=Claudiu Keșerü
+29|Miloš Dimitrijević|MF|Serbia|wiki=Miloš Dimitrijević
+30|Vincent Briant|GK|France
+31|Dimitri Payet|FW|France|wiki=Dimitri Payet
+33|Soilhyo Mété|MF|France
+34|Khassimirou Diop|MF|Senegal
+35|William Vainqueur|MF|France|wiki=William Vainqueur
+36|Giovanni Sio|MF|France|wiki=Giovanni Sio
+39|Djaïd Kasri|MF|France
+40|Guy N'dy Assembé|GK|Cameroon|wiki=Guy Ndy Assembé
+[left]
+1|Vladimir Stojković|GK|Serbia|wiki=Vladimir Stojković
+10|Nourdin Boukhari|MF|Morocco|wiki=Nourdin Boukhari
+21|Christian Wilhelmsson|MF|Sweden|wiki=Christian Wilhelmsson

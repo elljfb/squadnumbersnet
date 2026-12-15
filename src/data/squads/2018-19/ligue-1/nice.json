@@ -1,0 +1,190 @@
+{
+  "season": "2018-19",
+  "competition": "ligue-1",
+  "team": "nice",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_OGC_Nice_season",
+  "verified": false,
+  "captain": "g2gyc3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "e3hxd6",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "mhewfz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "asra7s",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tq8dyp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "7tnxan",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bjyvje",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "8tyg8y",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cggp8c",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "cmnyg6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "sp84zj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8w8y3y",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ekh4gw",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "y3qfmp",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "s69xyd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gfkaw8",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8pq5eq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rnned4",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "rtyvyz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4f6w8p",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "pywgxa",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "2k6a7z",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "re9dyv",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "4dpgre",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "4djjh5",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "g2gyc3",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ewa728",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "3vrwn6",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "ryrwnt",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "jcqsge",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "7nfnab",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "ybcfx4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "asz63z",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rstp6e",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "6hhqxd",
+      "status": "loaned-out",
+      "otherClub": "Paris FC",
+      "otherTeam": "paris-fc"
+    },
+    {
+      "number": null,
+      "player": "brvv9d",
+      "status": "loaned-out",
+      "otherClub": "Troyes",
+      "otherTeam": "troyes"
+    }
+  ]
+}

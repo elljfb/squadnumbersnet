@@ -1,0 +1,28 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Tottenham_Hotspur_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Hugo Lloris|GK|France|wiki=Hugo Lloris
+2|Kyle Walker|DF|England|wiki=Kyle Walker
+3|Danny Rose|DF|England|wiki=Danny Rose (footballer, born 1990)
+4|Toby Alderweireld|DF|Belgium|wiki=Toby Alderweireld
+5|Jan Vertonghen|DF|Belgium|wiki=Jan Vertonghen
+6|Nabil Bentaleb|MF|Algeria|wiki=Nabil Bentaleb
+7|Son Heung-min|FW|South Korea|wiki=Son Heung-min
+8|Ryan Mason|MF|England|wiki=Ryan Mason
+10|Harry Kane|FW|England|wiki=Harry Kane
+11|Erik Lamela|FW|Argentina|wiki=Erik Lamela
+13|Michel Vorm|GK|Netherlands|wiki=Michel Vorm
+14|Clinton N'Jie|FW|Cameroon|wiki=Clinton N'Jie
+15|Eric Dier|MF|England|wiki=Eric Dier
+16|Kieran Trippier|DF|England|wiki=Kieran Trippier
+19|Mousa Dembélé|MF|Belgium|wiki=Mousa Dembélé (Belgian footballer)
+20|Dele Alli|MF|England|wiki=Dele Alli
+22|Nacer Chadli|FW|Belgium|wiki=Nacer Chadli
+23|Christian Eriksen|MF|Denmark|wiki=Christian Eriksen
+25|Josh Onomah|MF|England|wiki=Josh Onomah
+27|Kevin Wimmer|DF|Austria|wiki=Kevin Wimmer
+28|Tom Carroll|MF|England|wiki=Tom Carroll (English footballer)
+29|Harry Winks|MF|England|wiki=Harry Winks
+31|Luke McGee|GK|England|wiki=Luke McGee
+33|Ben Davies|DF|Wales|wiki=Ben Davies (footballer, born 1993)

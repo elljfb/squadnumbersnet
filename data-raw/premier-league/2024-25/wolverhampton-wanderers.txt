@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Wolverhampton_Wanderers_F.C._season
+# verified: false
+# captain: Nélson Semedo
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|José Sá|GK|Portugal|wiki=José Sá
+2|Matt Doherty|DF|Republic of Ireland|wiki=Matt Doherty (footballer, born 1992)
+3|Rayan Aït-Nouri|DF|Algeria|wiki=Rayan Aït-Nouri
+4|Santiago Bueno|DF|Uruguay|wiki=Santiago Bueno
+5|Mario Lemina|MF|Gabon|wiki=Mario Lemina
+5|Marshall Munetsi|MF|Zimbabwe|wiki=Marshall Munetsi
+6|Boubacar Traoré|MF|Mali|wiki=Boubacar Traoré (footballer, born 2001)
+7|André|MF|Brazil|wiki=André (footballer, born 2001)
+8|João Gomes|MF|Brazil|wiki=João Gomes (footballer, born 2001)
+9|Jørgen Strand Larsen|FW|Norway|wiki=Jørgen Strand Larsen|club=Celta Vigo
+10|Daniel Podence|FW|Portugal|wiki=Daniel Podence
+10|Matheus Cunha|FW|Brazil|wiki=Matheus Cunha
+11|Hwang Hee-chan|FW|South Korea|wiki=Hwang Hee-chan
+12|Emmanuel Agbadou|DF|Ivory Coast|wiki=Emmanuel Agbadou
+14|Yerson Mosquera|DF|Colombia|wiki=Yerson Mosquera
+15|Craig Dawson|DF|England|wiki=Craig Dawson
+18|Saša Kalajdžić|FW|Austria|wiki=Saša Kalajdžić
+19|Rodrigo Gomes|FW|Portugal|wiki=Rodrigo Gomes
+20|Tommy Doyle|MF|England|wiki=Tommy Doyle (footballer, born 2001)
+21|Pablo Sarabia|MF|Spain|wiki=Pablo Sarabia
+22|Nélson Semedo|DF|Portugal|wiki=Nélson Semedo
+23|Chiquinho|FW|Portugal|wiki=Chiquinho (footballer, born 2000)
+24|Toti Gomes|DF|Portugal|wiki=Toti Gomes
+25|Dan Bentley|GK|England|wiki=Dan Bentley (footballer)
+26|Carlos Forbs|FW|Portugal|wiki=Carlos Forbs|club=Ajax
+27|Jean‐Ricner Bellegarde|MF|France|wiki=Jean‐Ricner Bellegarde
+29|Gonçalo Guedes|FW|Portugal|wiki=Gonçalo Guedes
+30|Enso González|FW|Paraguay|wiki=Enso González
+31|Sam Johnstone|GK|England|wiki=Sam Johnstone
+33|Bastien Meupiyou|DF|France|wiki=Bastien Meupiyou
+34|Nasser Djiga|DF|Burkina Faso|wiki=Nasser Djiga
+37|Pedro Lima|DF|Brazil|wiki=Pedro Lima (footballer, born 2006)
+40|Tom King|GK|Wales|wiki=Tom King (footballer, born 1995)
+46|Alfie Pond|DF|England|wiki=Alfie Pond
+59|Mateus Mané|FW|England|wiki=Mateus Mané
+63|Nathan Fraser|FW|Republic of Ireland|wiki=Nathan Fraser
+[loaned-out]
+17|Hugo Bueno|DF|Spain|wiki=Hugo Bueno (footballer, born 2002)|club=Feyenoord
+28|Tawanda Chirewa|FW|Zimbabwe|wiki=Tawanda Chirewa|club=Huddersfield Town
+32|Joe Hodge|MF|Republic of Ireland|wiki=Joe Hodge|club=Huddersfield Town
+33|Nigel Lonwijk|DF|Netherlands|wiki=Nigel Lonwijk|club=Huddersfield Town
+35|Ki-Jana Hoever|DF|Netherlands|wiki=Ki-Jana Hoever|club=Auxerre
+77|Chem Campbell|FW|Wales|wiki=Chem Campbell|club=Reading
+-|Fábio Silva|FW|Portugal|wiki=Fábio Silva (footballer, born 2002)|club=Las Palmas

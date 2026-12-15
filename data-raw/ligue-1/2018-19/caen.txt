@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Stade_Malherbe_Caen_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Erwin Zelazny|GK|France|wiki=Erwin Zelazny
+2|Paul Baysse|DF|France|wiki=Paul Baysse
+3|Yoël Armougom|DF|France|wiki=Yoël Armougom
+4|Ismaël Diomandé|MF|Ivory Coast|wiki=Ismaël Diomandé (footballer, born 1992)
+5|Baïssama Sankoh|MF|Guinea|wiki=Baïssama Sankoh
+6|Prince Oniangué|MF|Congo|wiki=Prince Oniangué
+7|Saîf-Eddine Khaoui|MF|Tunisia|wiki=Saîf-Eddine Khaoui
+9|Jan Repas|MF|Slovenia|wiki=Jan Repas
+10|Fayçal Fajr|MF|Morocco|wiki=Fayçal Fajr
+11|Casimir Ninga|FW|Chad|wiki=Casimir Ninga
+12|Claudio Beauvue|MF|France|wiki=Claudio Beauvue
+13|Evens Joseph|FW|France|wiki=Evens Joseph
+14|Jonathan Gradit|DF|France|wiki=Jonathan Gradit
+15|Emmanuel Imorou|DF|Benin|wiki=Emmanuel Imorou
+16|Thomas Callens|GK|France|wiki=Thomas Callens
+17|Jessy Deminguet|MF|France|wiki=Jessy Deminguet
+18|Yacine Bammou|FW|Morocco|wiki=Yacine Bammou
+19|Malik Tchokounté|FW|France|wiki=Malik Tchokounté
+20|Issa Marega|DF|France|wiki=Issa Marega
+21|Frédéric Guilbert|DF|France|wiki=Frédéric Guilbert
+22|Adama Mbengue|DF|Senegal|wiki=Adama Mbengue
+23|Mouhamadou Dabo|DF|France|wiki=Mouhamadou Dabo
+24|Alexander Djiku|DF|France|wiki=Alexander Djiku
+27|Enzo Crivelli|FW|France|wiki=Enzo Crivelli
+29|Romain Genevois|DF|Haiti|wiki=Romain Genevois
+30|Brice Samba|GK|France|wiki=Brice Samba
+32|Chaker Alhadhur|DF|Comoros|wiki=Chaker Alhadhur
+33|Younn Zahary|DF|France|wiki=Younn Zahary
+40|Paul Reulet|GK|France|wiki=Paul Reulet
+-|Aly Ndom|MF|France|wiki=Aly Ndom

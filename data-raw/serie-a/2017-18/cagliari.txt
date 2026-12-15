@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Cagliari_Calcio_season
+# verified: false
+# captain: Daniele Dessena
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rafael|GK|Brazil|wiki=Rafael (football goalkeeper, born 1982)
+2|Gregory van der Wiel|DF|Netherlands|wiki=Gregory van der Wiel
+3|Marco Andreolli|DF|Italy|wiki=Marco Andreolli
+4|Daniele Dessena|MF|Italy|wiki=Daniele Dessena
+7|Andrea Cossu|MF|Italy|wiki=Andrea Cossu (footballer, born 1980)
+8|Luca Cigarini|MF|Italy|wiki=Luca Cigarini
+9|Niccolò Giannetti|FW|Italy|wiki=Niccolò Giannetti
+10|João Pedro|MF|Brazil|wiki=João Pedro (footballer, born 1992)
+12|Senna Miangue|DF|Belgium|wiki=Senna Miangue
+15|Leandro Castán|DF|Brazil|wiki=Leandro Castán|club=Roma
+16|Paolo Faragò|MF|Italy|wiki=Paolo Faragò
+17|Diego Farias|FW|Brazil|wiki=Diego Farias
+18|Nicolò Barella|MF|Italy|wiki=Nicolò Barella
+19|Fabio Pisacane|DF|Italy|wiki=Fabio Pisacane
+20|Simone Padoin|MF|Italy|wiki=Simone Padoin
+21|Artur Ioniță|MF|Moldova|wiki=Artur Ioniță
+22|Charalambos Lykogiannis|DF|Greece|wiki=Charalambos Lykogiannis
+22|Marco Borriello|FW|Italy|wiki=Marco Borriello
+23|Luca Ceppitelli|DF|Italy|wiki=Luca Ceppitelli
+24|Damir Ceter|FW|Colombia|wiki=Damir Ceter
+24|Marco Capuano|DF|Italy|wiki=Marco Capuano
+25|Marco Sau|FW|Italy|wiki=Marco Sau
+26|Luca Crosta|GK|Italy|wiki=Luca Crosta
+27|Alessandro Deiola|MF|Italy|wiki=Alessandro Deiola
+28|Alessio Cragno|GK|Italy|wiki=Alessio Cragno
+30|Leonardo Pavoletti|FW|Italy|wiki=Leonardo Pavoletti
+32|Han Kwang-song|FW|PRK|wiki=Han Kwang-song
+35|Luca Gagliano|FW|Italy
+36|Federico Melchiorri|FW|Italy|wiki=Federico Melchiorri
+38|Fabrizio Caligara|MF|Italy|wiki=Fabrizio Caligara
+56|Filippo Romagna|DF|Italy|wiki=Filippo Romagna
+90|Duje Čop|FW|Croatia|wiki=Duje Čop

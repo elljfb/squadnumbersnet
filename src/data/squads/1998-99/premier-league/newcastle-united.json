@@ -1,0 +1,216 @@
+{
+  "season": "1998-99",
+  "competition": "premier-league",
+  "team": "newcastle-united",
+  "source": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Newcastle_United_F.C._season",
+  "verified": false,
+  "captain": "kdy6d6",
+  "entries": [
+    {
+      "number": 1,
+      "player": "fg7gfd",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ch8xq3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "73vzg7",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6qtm72",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "n35c9w",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "t3ag9w",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jcjse8",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "kdy6d6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4fa4xj",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mfsfm7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "xchkc8",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "bff7qk",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "95zhjd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "vsvwcv",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "99g84n",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "y7zkm9",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9admwy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6mb9gy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "xxpszg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "rv5qgq",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "7ffqp7",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "6j24r5",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "5ktwfw",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "smsgc8",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "g6nmzf",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "76ea4y",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "2mk9yd",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "443z6s",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "ddfzjy",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "2c9ax4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "z2fj68",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qfp4nk",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "agkqtd",
+      "status": "left",
+      "otherClub": "Leeds United",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": 8,
+      "player": "65dwcn",
+      "status": "left",
+      "otherClub": "Rangers"
+    },
+    {
+      "number": 10,
+      "player": "3pvb5n",
+      "status": "left",
+      "otherClub": "Charlton Athletic",
+      "otherTeam": "charlton-athletic"
+    },
+    {
+      "number": 18,
+      "player": "fn8h2h",
+      "status": "left",
+      "otherClub": "Blackburn Rovers",
+      "otherTeam": "blackburn-rovers"
+    },
+    {
+      "number": 19,
+      "player": "jhxb3z",
+      "status": "left",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": null,
+      "player": "ym8dap",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "gbmfrw",
+      "status": "left",
+      "otherClub": "Nice",
+      "otherTeam": "nice"
+    }
+  ]
+}

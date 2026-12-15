@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Real_Zaragoza_2009-2010
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Roberto|GK|Spain|wiki=Roberto Jiménez (footballer, born 1986)
+2|Carlos Diogo|DF|Uruguay|wiki=Carlos Diogo
+3|Javier Paredes|DF|Spain|wiki=Javier Paredes
+4|Matteo Contini|DF|Italy|wiki=Matteo Contini
+5|Pablo Amo|DF|Spain|wiki=Pablo Amo
+6|Raúl Goni|DF|Spain|wiki=Raúl Goni
+7|Jorge López|MF|Spain|wiki=Jorge López (footballer, born 1978)
+8|Ander Herrera|MF|Spain|wiki=Ander Herrera
+9|Ikechukwu Uche|FW|Nigeria|wiki=Ikechukwu Uche
+10|Adrián Colunga|FW|Spain|wiki=Adrián Colunga
+11|Jermaine Pennant|MF|England|wiki=Jermaine Pennant
+12|Edmílson|MF|Brazil|wiki=Edmílson
+13|Juan Pablo Carrizo|GK|Argentina|wiki=Juan Pablo Carrizo
+14|Gabi|MF|Spain|wiki=Gabi (footballer, born 1983)
+15|Francisco Pavón|DF|Spain|wiki=Francisco Pavón
+16|Abel Aguilar|MF|Colombia|wiki=Abel Aguilar
+17|Ángel Lafita|MF|Spain|wiki=Ángel Lafita
+18|Eliseu|MF|Portugal|wiki=Eliseu
+19|Javier Arizmendi|FW|Spain|wiki=Javier Arizmendi
+20|Marko Babić|MF|Croatia|wiki=Marko Babić (footballer)
+21|Jiří Jarošík|MF|Czech Republic|wiki=Jiří Jarošík
+22|Rubén Pulido|DF|Spain|wiki=Rubén Pulido (footballer, born 1979)
+23|Leonardo Ponzio|MF|Argentina|wiki=Leonardo Ponzio
+24|Ivan Obradović|DF|Serbia|wiki=Ivan Obradović
+25|Humberto Suazo|FW|Chile|wiki=Humberto Suazo
+26|Víctor Laguardia|DF|Spain|wiki=Víctor Laguardia
+27|Kevin Lacruz|MF|Spain
+38|Álex Sánchez|FW|Spain
+[left]
+1|Javier López Vallejo|GK|Spain|wiki=Javier López Vallejo
+4|Roberto Ayala|DF|Spain|wiki=Roberto Ayala
+10|Braulio Nóbrega|FW|Spain|wiki=Braulio Nóbrega
+12|Franck Songo'o|MF|Cameroon|wiki=Franck Songo'o
+21|Ewerthon|FW|Brazil|wiki=Ewerthon

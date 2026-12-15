@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/Deportivo_de_A_Coru%C3%B1a
+# verified: false
+# captain: Diego Villares
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Germán Parreño|GK|Spain|wiki=Germán Parreño
+2|Adrià Altimira|DF|Spain|wiki=Adrià Altimira
+3|Arnau Comas|DF|Spain|wiki=Arnau Comas
+4|Lucas Noubi|DF|Belgium|wiki=Lucas Noubi
+5|Dani Barcia|DF|Spain|wiki=Dani Barcia
+6|Marc Casadó|MF|Spain|wiki=Marc Casadó|club=Barcelona
+7|Pierre-Emerick Aubameyang|FW|Gabon|wiki=Pierre-Emerick Aubameyang
+8|Diego Villares|MF|Spain|wiki=Diego Villares
+9|Zakaria Eddahchouri|FW|Netherlands|wiki=Zakaria Eddahchouri
+10|Yeremay Hernández|FW|Spain|wiki=Yeremay Hernández
+11|David Mella|FW|Spain|wiki=David Mella
+12|Giacomo Quagliata|DF|Italy|wiki=Giacomo Quagliata
+13|Leo Román|GK|Spain|wiki=Leo Román
+14|Riki Rodríguez|MF|Spain|wiki=Riki (footballer, born 1997)
+15|Miguel Loureiro|DF|Spain|wiki=Miguel Loureiro
+16|Lorenzo Amatucci|MF|Italy|wiki=Lorenzo Amatucci
+17|Angeliño|DF|Spain|wiki=Angeliño|club=Roma
+18|Jonathan Asp Jensen|MF|Denmark|wiki=Jonathan Asp Jensen
+19|Luismi Cruz|FW|Spain|wiki=Luismi Cruz
+20|José María Giménez|DF|Uruguay|wiki=José María Giménez|club=Atlético Madrid
+21|Mario Soriano|MF|Spain|wiki=Mario Soriano
+22|Bright Ede|DF|Poland|wiki=Bright Ede
+23|Ximo Navarro|DF|Spain|wiki=Ximo Navarro (footballer, born 1990)
+24|Adama Traoré|FW|Spain|wiki=Adama Traoré (footballer, born 1996)
+25|Álvaro Fernández|GK|Spain|wiki=Álvaro Fernández (footballer, born 1998)
+32|Bil Nsongo|FW|Cameroon|wiki=Bil Nsongo
+[loaned-out]
+-|Charlie Patino|MF|England|wiki=Charlie Patino|club=VfL Bochum
+-|Diego Gómez|MF|Spain|wiki=Diego Gómez (footballer, born 2004)|club=Huesca
+-|Eric Puerto|GK|Spain|wiki=Eric Puerto|club=Penafiel
+-|Teun Gijselhart|MF|Netherlands|wiki=Teun Gijselhart|club=Al Ain

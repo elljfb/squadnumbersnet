@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Southampton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Paul Jones|GK|Wales|wiki=Paul Jones (footballer, born 1967)
+2|Jason Dodd|DF|England|wiki=Jason Dodd
+3|Wayne Bridge|DF|England|wiki=Wayne Bridge
+4|Chris Marsden|MF|England|wiki=Chris Marsden
+5|Claus Lundekvam|DF|Norway|wiki=Claus Lundekvam
+6|Paul Williams|DF|England|wiki=Paul Williams (footballer born 1971)
+7|Andrei Kanchelskis|MF|Russia|wiki=Andrei Kanchelskis
+8|Matthew Oakley|MF|England|wiki=Matthew Oakley
+9|James Beattie|FW|England|wiki=James Beattie (footballer)
+10|Kevin Davies|FW|England|wiki=Kevin Davies
+11|Michael Svensson|DF|Sweden|wiki=Michael Svensson
+12|Anders Svensson|MF|Sweden|wiki=Anders Svensson (footballer, born 1976)
+13|Neil Moss|GK|England|wiki=Neil Moss (footballer)
+14|Antti Niemi|GK|Finland|wiki=Antti Niemi (footballer)
+15|Francis Benali|DF|England|wiki=Francis Benali
+16|Mark Draper|MF|England|wiki=Mark Draper
+17|Marian Pahars|FW|Latvia|wiki=Marian Pahars
+18|Rory Delap|MF|Republic of Ireland|wiki=Rory Delap
+19|Danny Higginbotham|DF|England|wiki=Danny Higginbotham
+20|David Prutton|MF|England|wiki=David Prutton
+21|Jo Tessem|FW|Norway|wiki=Jo Tessem
+22|Federico Arias|MF|Argentina|wiki=Federico Arias
+23|Arron Davies|MF|Wales|wiki=Arron Davies
+25|Garry Monk|DF|England|wiki=Garry Monk
+26|Imants Bleidelis|MF|Latvia|wiki=Imants Bleidelis
+27|Scott Bevan|GK|England|wiki=Scott Bevan
+28|Alan Blayney|GK|Northern Ireland|wiki=Alan Blayney
+29|Fabrice Fernandes|MF|France|wiki=Fabrice Fernandes
+30|Scott McDonald|FW|Australia|wiki=Scott McDonald
+32|Chris Baird|DF|Northern Ireland|wiki=Chris Baird
+33|Paul Telfer|DF|Scotland|wiki=Paul Telfer (footballer)
+34|Agustín Delgado|FW|Ecuador|wiki=Agustín Delgado
+35|Cléber Chalá|MF|Ecuador|wiki=Cléber Chalá
+36|Brett Ormerod|FW|England|wiki=Brett Ormerod

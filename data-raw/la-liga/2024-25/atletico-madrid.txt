@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Atl%C3%A9tico_Madrid_season
+# verified: false
+# captain: José Giménez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Juan Musso|GK|Argentina|wiki=Juan Musso|club=Atalanta
+2|José Giménez|DF|Uruguay|wiki=José María Giménez
+3|César Azpilicueta|DF|Spain|wiki=César Azpilicueta
+4|Conor Gallagher|MF|England|wiki=Conor Gallagher
+5|Rodrigo De Paul|MF|Argentina|wiki=Rodrigo De Paul
+6|Koke|MF|Spain|wiki=Koke (footballer, born 1992)
+7|Antoine Griezmann|FW|France|wiki=Antoine Griezmann
+8|Pablo Barrios|MF|Spain|wiki=Pablo Barrios (footballer)
+9|Alexander Sørloth|FW|Norway|wiki=Alexander Sørloth
+10|Ángel Correa|FW|Argentina|wiki=Ángel Correa
+11|Thomas Lemar|MF|France|wiki=Thomas Lemar
+12|Samuel Lino|MF|Brazil|wiki=Samuel Lino
+13|Jan Oblak|GK|Slovenia|wiki=Jan Oblak
+14|Marcos Llorente|MF|Spain|wiki=Marcos Llorente
+15|Clément Lenglet|DF|France|wiki=Clément Lenglet|club=Barcelona
+16|Nahuel Molina|DF|Argentina|wiki=Nahuel Molina
+17|Rodrigo Riquelme|MF|Spain|wiki=Rodrigo Riquelme (footballer, born 2000)
+19|Julián Alvarez|FW|Argentina|wiki=Julián Alvarez
+20|Axel Witsel|DF|Belgium|wiki=Axel Witsel
+21|Javi Galán|DF|Spain|wiki=Javi Galán
+22|Giuliano Simeone|FW|Argentina|wiki=Giuliano Simeone
+23|Reinildo Mandava|DF|Mozambique|wiki=Reinildo Mandava
+24|Robin Le Normand|DF|Spain|wiki=Robin Le Normand
+27|Ilias Kostis|DF|Greece|wiki=Ilias Kostis
+29|Javi Serrano|MF|Spain|wiki=Javi Serrano
+31|Antonio Gomis|GK|Spain|wiki=Antonio Gomis
+32|Adrián Niño|FW|Spain|wiki=Adrián Niño
+[loaned-out]
+-|Carlos Martín|FW|Spain|wiki=Carlos Martín (footballer)|club=Alavés
+-|Horațiu Moldovan|GK|Romania|wiki=Horațiu Moldovan|club=Real Oviedo
+-|Salim El Jebari|FW|Morocco|wiki=Salim El Jebari|club=Cartagena
+-|Saúl|MF|Spain|wiki=Saúl (footballer, born 1994)|club=Sevilla

@@ -1,0 +1,164 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "bayern-munich",
+  "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+  "verified": false,
+  "captain": "r9bejv",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r9bejv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "66bgjf",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "vb44wn",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tq5p3e",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "meexdn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qehs8h",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8xta9z",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ynsjyg",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "n98nag",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "sj3vhg",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "sqx9jc",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "gjw6ck",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8zfds4",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2p9ha6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "vnmvm8",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "v2mk7w",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9na7ps",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "v44h3s",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "srp48w",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "z2n3hm",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "49gaz2",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "py4gh9",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "z7grvq",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "54m4fx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "2nywmn",
+      "status": "loaned-out",
+      "otherClub": "FC Augsburg",
+      "otherTeam": "augsburg"
+    },
+    {
+      "number": null,
+      "player": "kmvtfz",
+      "status": "loaned-out",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": null,
+      "player": "pxs8cd",
+      "status": "loaned-out",
+      "otherClub": "Karlsruher SC",
+      "otherTeam": "karlsruher"
+    },
+    {
+      "number": null,
+      "player": "zftedm",
+      "status": "loaned-out",
+      "otherClub": "1. FC Magdeburg"
+    },
+    {
+      "number": null,
+      "player": "ny5afm",
+      "status": "loaned-out",
+      "otherClub": "1. FC Nürnberg",
+      "otherTeam": "nurnberg"
+    }
+  ]
+}

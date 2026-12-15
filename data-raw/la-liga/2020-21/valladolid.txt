@@ -1,0 +1,55 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Real_Valladolid_season
+# verified: false
+# captain: Míchel
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jordi Masip|GK|Spain|wiki=Jordi Masip
+2|Luis Pérez|DF|Spain|wiki=Luis Pérez (footballer, born 1995)
+3|Kenan Kodro|FW|Bosnia and Herzegovina|wiki=Kenan Kodro|club=Athletic Bilbao
+4|Kiko Olivas|DF|Spain|wiki=Kiko (footballer, born 1988)
+5|Javi Sánchez|DF|Spain|wiki=Javi Sánchez (footballer)
+6|Bruno González|DF|Spain|wiki=Bruno González
+7|Sergi Guardiola|FW|Spain|wiki=Sergi Guardiola
+8|Kike Pérez|MF|Spain|wiki=Kike Pérez
+9|Shon Weissman|FW|Israel|wiki=Shon Weissman
+10|Óscar Plano|FW|Spain|wiki=Óscar Plano
+11|Pablo Hervías|MF|Spain|wiki=Pablo Hervías
+12|Fabián Orellana|MF|Chile|wiki=Fabián Orellana
+13|Roberto|GK|Spain|wiki=Roberto Jiménez (footballer, born 1986)
+14|Rubén Alcaraz|MF|Spain|wiki=Rubén Alcaraz
+15|Jawad El Yamiq|DF|Morocco|wiki=Jawad El Yamiq
+16|Marcos André|FW|Brazil|wiki=Marcos André
+17|Javi Moyano|DF|Spain|wiki=Javi Moyano
+17|Roque Mesa|MF|Spain|wiki=Roque Mesa
+18|Saidy Janko|DF|Switzerland|wiki=Saidy Janko
+19|Toni Villa|MF|Spain|wiki=Toni Villa
+19|Toni Villa|MF|Spain|wiki=Laureano Antonio Villa Suárez
+20|Fede San Emeterio|MF|Spain|wiki=Fede San Emeterio
+21|Míchel|MF|Spain|wiki=Míchel (footballer, born 1988)
+22|Nacho|DF|Spain|wiki=Nacho (footballer, born 1989)
+23|Waldo Rubio|FW|Spain|wiki=Waldo Rubio
+24|Joaquín|DF|Spain|wiki=Joaquín Fernández Moreno
+25|Lucas Olaza|DF|Uruguay|wiki=Lucas Olaza|club=Boca Juniors
+26|Samuel Pérez|GK|Spain|wiki=Samuel Pérez Fariña
+27|Kuki Zalazar|FW|Spain|wiki=Kuki Zalazar
+28|Ignasi Vilarrasa|DF|Spain|wiki=Ignasi Vilarrasa
+29|Oriol Rey|MF|Spain|wiki=Oriol Rey
+30|Miguel Rubio|DF|Spain|wiki=Miguel Ángel Rubio Lestán
+40|Jota|MF|Portugal|wiki=Jota (footballer, born March 1999)|club=Benfica
+41|Sergio Benito|FW|Spain|wiki=Sergio Benito
+43|Lucas Freitas|DF|Brazil
+-|Raúl García|DF|Spain|wiki=Raúl García (footballer, born 1989)
+[loaned-out]
+-|Álvaro Aguado|MF|Spain|wiki=Álvaro Aguado|club=Fuenlabrada
+-|Anuar Tuhami|MF|Morocco|wiki=Anuar Tuhami|club=APOEL
+-|Carlos Doncel|MF|Spain|wiki=Carlos Doncel|club=Ponferradina
+-|Chris Ramos|FW|Spain|wiki=Christopher Ramos de la Flor|club=Lugo
+-|Diego Alende|DF|Spain|wiki=Diego Alende|club=Lugo
+-|El Hacen|MF|Mauritania|wiki=Moctar Sidi El Hacen|club=Lugo
+-|José Antonio Caro|GK|Spain|wiki=José Antonio Caro (footballer, born 1994)|club=Ponferradina
+-|Miguel de la Fuente|FW|Spain|wiki=Miguel de la Fuente Escudero|club=Leganés
+-|Moi Delgado|DF|Spain|wiki=Moi (footballer)|club=Ponferradina
+-|Roberto Corral|DF|Spain|wiki=Roberto Corral García|club=Numancia
+-|Sekou Gassama|FW|Senegal|wiki=Sekou Gassama|club=Fuenlabrada
+-|Stiven Plaza|FW|Ecuador|wiki=Stiven Plaza|club=Independiente
+-|Víctor García|MF|Spain|wiki=Víctor García (footballer, born 1997)|club=Sabadell

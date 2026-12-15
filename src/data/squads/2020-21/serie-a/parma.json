@@ -1,0 +1,352 @@
+{
+  "season": "2020-21",
+  "competition": "serie-a",
+  "team": "parma",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Parma_Calcio_1913_season",
+  "verified": false,
+  "captain": "avsven",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ca92cn",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "avsven",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8rk5tf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "hy28qc",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "9m57me",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 5,
+      "player": "xt25mh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "frcs32",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "yxe8vf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rxzz3b",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "skbnbb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4hv5dx",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 13,
+      "player": "kja7vy",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 14,
+      "player": "2x8c83",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8pdz6s",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "rw6vs2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "88a8px",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "b47qmn",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 18,
+      "player": "4f6w8p",
+      "status": "squad",
+      "otherClub": "Nice",
+      "otherTeam": "nice"
+    },
+    {
+      "number": 19,
+      "player": "3z6a2n",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mvaex4",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "skshgd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "wrhqg2",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rda8za",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "m7y2t5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "etjdm5",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "xn78yw",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xbafa7",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ezftyb",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "5v8f3p",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "psctqh",
+      "status": "squad",
+      "otherClub": "Lanús"
+    },
+    {
+      "number": 32,
+      "player": "5g7jma",
+      "status": "squad",
+      "otherClub": "Godoy Cruz"
+    },
+    {
+      "number": 33,
+      "player": "kwt5zb",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "h2hexx",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "24rx93",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "jc2eph",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "ym4q2z",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "v2wjxv",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "6jszg5",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 42,
+      "player": "k394he",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "bkxjdj",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "xas6d9",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "pvgg8p",
+      "status": "squad"
+    },
+    {
+      "number": 93,
+      "player": "g7keyv",
+      "status": "squad"
+    },
+    {
+      "number": 98,
+      "player": "5xqfx5",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "h5aq79",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "f2mehw",
+      "status": "loaned-out",
+      "otherClub": "AJ Fano"
+    },
+    {
+      "number": null,
+      "player": "rff4ty",
+      "status": "loaned-out",
+      "otherClub": "FC Groningen"
+    },
+    {
+      "number": null,
+      "player": "9qt3vj",
+      "status": "loaned-out",
+      "otherClub": "Calcio Padova"
+    },
+    {
+      "number": null,
+      "player": "7nanm2",
+      "status": "loaned-out",
+      "otherClub": "Legnago"
+    },
+    {
+      "number": null,
+      "player": "yszzkg",
+      "status": "loaned-out",
+      "otherClub": "Novara",
+      "otherTeam": "novara"
+    },
+    {
+      "number": null,
+      "player": "h4j8g7",
+      "status": "loaned-out",
+      "otherClub": "Carrarese"
+    },
+    {
+      "number": null,
+      "player": "msn8jk",
+      "status": "loaned-out",
+      "otherClub": "Catania",
+      "otherTeam": "catania"
+    },
+    {
+      "number": null,
+      "player": "frpva8",
+      "status": "loaned-out",
+      "otherClub": "Turris"
+    },
+    {
+      "number": null,
+      "player": "meqyrz",
+      "status": "loaned-out",
+      "otherClub": "Venezia F.C."
+    },
+    {
+      "number": null,
+      "player": "f45s3a",
+      "status": "loaned-out",
+      "otherClub": "Pistoiese"
+    },
+    {
+      "number": null,
+      "player": "n8fzt5",
+      "status": "loaned-out",
+      "otherClub": "Renate"
+    },
+    {
+      "number": null,
+      "player": "tmzdgq",
+      "status": "loaned-out",
+      "otherClub": "Ħamrun Spartans F.C."
+    },
+    {
+      "number": null,
+      "player": "7bjvbe",
+      "status": "loaned-out",
+      "otherClub": "IFK Mariehamn"
+    },
+    {
+      "number": null,
+      "player": "hxzet2",
+      "status": "loaned-out",
+      "otherClub": "AJ Fano"
+    },
+    {
+      "number": null,
+      "player": "g865gz",
+      "status": "loaned-out",
+      "otherClub": "Fermana"
+    },
+    {
+      "number": null,
+      "player": "8mpnsw",
+      "status": "loaned-out",
+      "otherClub": "Triestina"
+    },
+    {
+      "number": null,
+      "player": "myvwxt",
+      "status": "loaned-out",
+      "otherClub": "Mantova"
+    }
+  ]
+}

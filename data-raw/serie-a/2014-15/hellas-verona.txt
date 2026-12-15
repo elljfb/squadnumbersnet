@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Hellas_Verona_FC_season
+# verified: false
+# captain: Luca Toni
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rafael|GK|Brazil|wiki=Rafael (football goalkeeper, born 1982)
+2|Guillermo Rodríguez|DF|Uruguay|wiki=Guillermo Daniel Rodríguez
+3|Eros Pisano|DF|Italy|wiki=Eros Pisano|club=Palermo
+4|Rafael Márquez|DF|Mexico|wiki=Rafael Márquez
+5|Frederik Sørensen|DF|Denmark|wiki=Frederik Sørensen|club=Juventus
+7|Javier Saviola|FW|Argentina|wiki=Javier Saviola
+8|Mounir Obbadi|MF|Morocco|wiki=Mounir Obbadi|club=Monaco
+9|Luca Toni|FW|Italy|wiki=Luca Toni
+10|Emil Hallfreðsson|MF|Iceland|wiki=Emil Hallfreðsson
+11|Boško Janković|MF|Serbia|wiki=Boško Janković
+14|Pierluigi Cappelluzzo|FW|Italy
+15|Luca Checchin|MF|Italy
+16|Nicola Benedetti|FW|Italy
+17|Nicolás López|FW|Uruguay|wiki=Nicolás López (footballer, born 1993)|club=Udinese
+18|Vangelis Moras|DF|Greece|wiki=Vangelis Moras
+19|Leandro Greco|MF|Italy|wiki=Leandro Greco
+20|Lazaros Christodoulopoulos|MF|Greece|wiki=Lazaros Christodoulopoulos
+21|Juanito|FW|Argentina|wiki=Juanito (footballer, born 1985)
+22|Francesco Benussi|GK|Italy|wiki=Francesco Benussi
+23|Artur Ioniță|MF|Moldova|wiki=Artur Ioniță
+25|Rafael Marques|DF|Brazil|wiki=Rafael Marques Pinto
+26|Jacopo Sala|MF|Italy|wiki=Jacopo Sala
+27|Mattia Valoti|MF|Italy|wiki=Mattia Valoti|club=AlbinoLeffe
+28|Davide Brivio|DF|Italy|wiki=Davide Brivio|club=Atalanta
+30|Gustavo Campanharo|MF|Brazil|wiki=Gustavo Campanharo|club=Bragantino
+33|Alessandro Agostini|DF|Italy|wiki=Alessandro Agostini
+40|Alejandro González|DF|Uruguay|wiki=Alejandro González (Uruguayan footballer)
+70|Fernandinho|FW|Brazil|wiki=Fernandinho (footballer, born November 1985)|club=Grêmio
+71|Ivan Martić|DF|Croatia|wiki=Ivan Martić
+77|Panagiotis Tachtsidis|MF|Greece|wiki=Panagiotis Tachtsidis|club=Genoa
+85|Mohamed Fares|FW|Algeria|wiki=Mohamed Salim Fares
+88|Mohamed Fares|FW|Algeria|wiki=Mohamed Fares
+95|Pierluigi Gollini|GK|Italy|wiki=Pierluigi Gollini
+99|Nenê|FW|Brazil|wiki=Nenê (footballer, born 1983)

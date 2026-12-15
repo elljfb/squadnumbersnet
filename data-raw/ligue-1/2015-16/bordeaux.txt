@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_FC_Girondins_de_Bordeaux_season
+# verified: false
+# captain: Lamine Sané
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Paul Bernardoni|GK|France|wiki=Paul Bernardoni|club=Troyes
+2|Milan Gajić|DF|Serbia|wiki=Milan Gajić (footballer, born 1996)
+3|Diego Contento|DF|Germany|wiki=Diego Contento
+4|Pablo|DF|Brazil|wiki=Pablo Nascimento Castro
+5|Nicolas Pallois|DF|France|wiki=Nicolas Pallois
+6|Lamine Sané|DF|Senegal|wiki=Ludovic Sané
+7|Abdou Traoré|MF|Mali|wiki=Abdou Traoré (footballer born 1988)
+8|Grégory Sertic|MF|France|wiki=Grégory Sertic
+9|Diego Rolán|FW|Uruguay|wiki=Diego Rolán
+10|Mauro Arambarri|MF|Uruguay|wiki=Mauro Arambarri
+11|Clément Chantôme|MF|France|wiki=Clément Chantôme
+12|Isaac Kiese Thelin|FW|Sweden|wiki=Isaac Kiese Thelin
+13|Thomas Touré|FW|Ivory Coast|wiki=Thomas Touré
+14|Cheick Diabaté|FW|Mali|wiki=Cheick Diabaté (footballer, born 1988)
+16|Cédric Carrasso|GK|France|wiki=Cédric Carrasso
+17|André Biyogo Poko|MF|Gabon|wiki=André Biyogo Poko
+18|Jaroslav Plašil|MF|Czech Republic|wiki=Jaroslav Plašil
+19|Nicolas Maurice-Belay|MF|France|wiki=Nicolas Maurice-Belay
+20|Jussiê|FW|Brazil|wiki=Jussiê
+21|Cédric Yambéré|DF|France|wiki=Cédric Yambéré
+22|Adam Ounas|MF|France|wiki=Adam Ounas
+23|Valentin Vada|MF|Argentina|wiki=Valentin Vada
+24|Mathieu Debuchy|DF|France|wiki=Mathieu Debuchy|club=Arsenal
+25|Malcom|FW|Brazil|wiki=Malcom (footballer)
+26|Frédéric Guilbert|DF|France|wiki=Frédéric Guilbert
+27|Enzo Crivelli|FW|France|wiki=Enzo Crivelli
+28|Kévin Soni|MF|Cameroon|wiki=Kévin Soni
+29|Maxime Poundjé|DF|France|wiki=Maxime Poundjé
+30|Jérôme Prior|GK|France|wiki=Jérôme Prior
+40|Lucas Bobe|GK|France
+-|Alexandre Brucato|GK|France
+-|Baba Traoré|DF|France
+-|Ilias Hassani|DF|France|wiki=Ilias Hassani
+-|Jean Ambrose|DF|France|wiki=Jean Ambrose
+-|Robin Maulun|MF|France|wiki=Robin Maulun
+[loaned-out]
+-|Gaëtan Laborde|FW|France|wiki=Gaëtan Laborde|club=Clermont
+-|Théo Pellenard|DF|France|wiki=Théo Pellenard|club=Paris FC
+-|Younés Kaabouni|MF|France|wiki=Younés Kaabouni|club=Red Star

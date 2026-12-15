@@ -1,0 +1,189 @@
+{
+  "season": "2015-16",
+  "competition": "la-liga",
+  "team": "las-palmas",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UD_Las_Palmas_season",
+  "verified": false,
+  "captain": "55jndj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "xsp963",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kp4zqr",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "7scajs",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cx6h82",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "55jndj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "hp8evn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qtbshk",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "mhv92a",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "tc9pfc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8g9k8n",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fg6fhv",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "bvk6x6",
+      "status": "squad",
+      "otherClub": "Rubin Kazan"
+    },
+    {
+      "number": 13,
+      "player": "83epa5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "s2qjpd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6vt5ee",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "se8sf6",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ma5b2r",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "gqxxn3",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "gkr4js",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "8kqqbf",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2ptsmv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "cerezb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "hjf5xj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2ktrnd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4j9vpy",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "vpg8tw",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "veeg3q",
+      "status": "loaned-out",
+      "otherClub": "Zaragoza",
+      "otherTeam": "zaragoza"
+    },
+    {
+      "number": null,
+      "player": "9gvt8x",
+      "status": "loaned-out",
+      "otherClub": "Racing Santander",
+      "otherTeam": "racing-santander"
+    },
+    {
+      "number": null,
+      "player": "4pk3h5",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "we4tge",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "kxp2ap",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "3j3z9d",
+      "status": "loaned-out",
+      "otherClub": "Cacereño"
+    },
+    {
+      "number": null,
+      "player": "q3txdn",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    }
+  ]
+}

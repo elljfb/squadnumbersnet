@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Bologna_Football_Club_1909_2000-2001
+# verified: false
+# captain: Giuseppe Signori
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Gianluca Pagliuca|GK|Italy|wiki=Gianluca Pagliuca
+2|Giovanni Bia|DF|Italy|wiki=Giovanni Bia
+3|Pierre Womé|DF|Cameroon|wiki=Pierre Womé
+4|Giovanni Piacentini|MF|Italy|wiki=Giovanni Piacentini
+5|Marcello Castellini|DF|Italy|wiki=Marcello Castellini
+6|Emanuele Brioschi|DF|Italy|wiki=Emanuele Brioschi
+7|Carlo Nervo|MF|Italy|wiki=Carlo Nervo
+8|Francisco Lima|MF|Brazil|wiki=Francisco Lima
+9|Igor' Kolyvanov|FW|Russia|wiki=Igor Kolyvanov
+10|Giuseppe Signori|FW|Italy|wiki=Giuseppe Signori
+11|Claiton|DF|Brazil|wiki=Claiton (footballer, born 1984)
+12|Ferdinando Coppola|GK|Italy|wiki=Ferdinando Coppola
+13|Julio Cruz|FW|Argentina|wiki=Julio Cruz (Argentine footballer)
+14|Renato Olive|MF|Italy|wiki=Renato Olive
+15|Enzo Maresca|MF|Italy|wiki=Enzo Maresca
+16|Alessandro Gamberini|DF|Italy|wiki=Alessandro Gamberini
+17|Francesco Quintavalla|DF|Italy
+18|Giacomo Cipriani|FW|Italy|wiki=Giacomo Cipriani
+19|Giulio Falcone|DF|Italy|wiki=Giulio Falcone
+20|Tomas Locatelli|MF|Italy|wiki=Tomas Locatelli
+21|Jonathan Binotto|MF|Italy|wiki=Jonatan Binotto
+22|Andrea Ferrari|GK|Italy
+23|Massimo Tarantino|DF|Italy|wiki=Massimo Tarantino
+25|Luís Oliveira|FW|Belgium|wiki=Luís Oliveira
+26|Luigi Della Rocca|FW|Italy|wiki=Luigi Della Rocca
+28|Pasquale Padalino|DF|Italy|wiki=Pasquale Padalino
+[left]
+11|Roberto Goretti|MF|Italy|wiki=Roberto Goretti
+12|Marco Roccati|GK|Italy|wiki=Marco Roccati
+15|Max Tonetto|DF|Italy|wiki=Max Tonetto
+17|Alessandro Dal Canto|DF|Italy|wiki=Alessandro Dal Canto
+27|Niccolò Galli|DF|Italy|wiki=Niccolò Galli (footballer, born 1983)

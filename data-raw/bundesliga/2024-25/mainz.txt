@@ -1,0 +1,36 @@
+# source: https://it.wikipedia.org/wiki/1._Fu%C3%9Fball-_und_Sportverein_Mainz_05_2024-2025
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Lasse Rieß|GK|Germany
+2|Phillipp Mwene|DF|Austria|wiki=Phillipp Mwene
+3|Moritz Jenz|DF|Germany|wiki=Moritz Jenz
+5|Maxim Leitsch|DF|Germany|wiki=Maxim Leitsch
+6|Kaishū Sano|MF|Japan|wiki=Kaishū Sano
+7|Lee Jae-sung|MF|South Korea|wiki=Lee Jae-sung
+8|Paul Nebel|MF|Germany|wiki=Paul Nebel
+9|Arnaud Nordin|MF|France|wiki=Arnaud Nordin
+11|Armindo Sieb|MF|Germany|wiki=Armindo Sieb
+14|Hong Hyun-seok|MF|South Korea|wiki=Hong Hyun-seok
+15|Lennard Maloney|DF|Germany|wiki=Lennard Maloney
+16|Stefan Bell|DF|Germany|wiki=Stefan Bell
+18|Nadiem Amiri|MF|Germany|wiki=Nadiem Amiri
+19|Anthony Caci|DF|France|wiki=Anthony Caci
+21|Danny da Costa|DF|Germany|wiki=Danny da Costa
+22|Nikolas Veratschnig|FW|Austria|wiki=Nikolas Veratschnig
+24|Merveille Papela|MF|Germany|wiki=Merveille Papela
+25|Andreas Hanche-Olsen|MF|Germany|wiki=Andreas Hanche-Olsen
+27|Robin Zentner|GK|Germany|wiki=Robin Zentner
+29|Jonathan Burkardt|FW|Germany|wiki=Jonathan Burkardt
+30|Silvan Widmer|DF|Switzerland|wiki=Silvan Widmer
+31|Dominik Kohr|MF|Germany|wiki=Dominik Kohr
+33|Daniel Batz|GK|Germany
+42|Daniel Gleiber|MF|Germany
+44|Nelson Weiper|FW|Germany|wiki=Nelson Weiper
+47|Maxim Dal|DF|Germany
+[left]
+4|Aymen Barkok|MF|Morocco|wiki=Aymen Barkok
+9|Karim Onisiwo|FW|Austria|wiki=Karim Onisiwo
+10|Marco Richter|MF|Germany|wiki=Marco Richter
+17|Gabriel Vidović|MF|Croatia|wiki=Gabriel Vidović

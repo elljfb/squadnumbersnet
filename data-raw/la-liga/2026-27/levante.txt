@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/Levante_UD
+# verified: false
+# captain: Aïssa Mandi
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Pablo Campos|GK|Spain|wiki=Pablo Campos (Spanish footballer)
+2|Aïssa Mandi|DF|Algeria|wiki=Aïssa Mandi
+3|Ifeanyi Ndukwe|DF|Austria|wiki=Ifeanyi Ndukwe|club=Liverpool
+4|Adrián Dela|DF|Spain|wiki=Adrián de la Fuente
+5|Hugo Sotelo|MF|Spain|wiki=Hugo Sotelo|club=Celta
+6|Dani Requena|MF|Spain|wiki=Dani Requena|club=Villarreal
+7|Roger Brugué|FW|Spain|wiki=Roger Brugué
+8|Jon Ander Olasagasti|MF|Spain|wiki=Jon Ander Olasagasti
+9|Iván Romero|FW|Spain|wiki=Iván Romero (footballer, born 2001)
+10|Petar Ratkov|FW|Serbia|wiki=Petar Ratkov|club=Lazio
+11|Yanis Musuayi|FW|Belgium|wiki=Yanis Musuayi
+13|Mathew Ryan|GK|Australia|wiki=Mathew Ryan
+14|Jorge Cabello|DF|Spain|wiki=Jorge Cabello
+16|Axel Tape|MF|France|wiki=Axel Tape|club=Bayer Leverkusen
+17|Víctor García|DF|Spain|wiki=Víctor García (footballer, born 1997)
+18|Enzo Bardeli|MF|France|wiki=Enzo Bardeli
+20|Oriol Rey|MF|Spain|wiki=Oriol Rey
+21|Karl Etta Eyong|FW|Cameroon|wiki=Karl Etta Eyong
+22|Jeremy Toljan|DF|Germany|wiki=Jeremy Toljan
+23|Manu Sánchez|DF|Spain|wiki=Manu Sánchez (footballer, born 2000)|club=Celta
+24|Thiago Fernández|MF|Argentina|wiki=Thiago Fernández|club=Villarreal
+27|Paco Cortés|MF|Spain|wiki=Paco Cortés
+29|Nacho Pérez|DF|Spain|wiki=Nacho Pérez
+32|Álex Primo|GK|Spain|wiki=Alejandro Primo
+33|Marc Santos|DF|Spain|wiki=Marc Santos
+[loaned-out]
+-|Dani Martín|GK|Spain|wiki=Dani Martín (footballer, born 2005)|club=Valladolid
+-|Martín Krug|DF|Panama|wiki=Martín Krug|club=Juventud Torremolinos
+-|Tay Abed|MF|Israel|wiki=Tay Abed|club=Valladolid

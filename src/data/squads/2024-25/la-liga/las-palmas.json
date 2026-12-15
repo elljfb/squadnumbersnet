@@ -1,0 +1,157 @@
+{
+  "season": "2024-25",
+  "competition": "la-liga",
+  "team": "las-palmas",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_UD_Las_Palmas_season",
+  "verified": false,
+  "captain": "ra97mt",
+  "entries": [
+    {
+      "number": 1,
+      "player": "gah7jb",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "87yedn",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "sybca2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "t7dwwv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "wyftdh",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "9w23hh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "q324nb",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8khyfw",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "qc3dcn",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "s7qkxa",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "feeb72",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "p4a3n4",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "y74tes",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "7hfy9g",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "kq5qmz",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "qrzc9b",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ybpjpd",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "wbbes2",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "r5eset",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ra97mt",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hxaq83",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "s99nvr",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ake6n4",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "9fktfh",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "dvnyar",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "v86jmv",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "c3mk2g",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": null,
+      "player": "8f9pj4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wkym34",
+      "status": "squad"
+    }
+  ]
+}

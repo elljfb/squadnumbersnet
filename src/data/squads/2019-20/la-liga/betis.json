@@ -1,0 +1,204 @@
+{
+  "season": "2019-20",
+  "competition": "la-liga",
+  "team": "betis",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Real_Betis_season",
+  "verified": false,
+  "captain": "tf82qr",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9es5js",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jcdmcn",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "fsr8ck",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kw64c6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "26qq63",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "96q9qm",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 7,
+      "player": "fe5247",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "tzb439",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "jp6vn9",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "a6keeg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "tf82qr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "haex4t",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dacqet",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6x953q",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "fe9an7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "pc4crg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "9kfye4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dgyx2z",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "q68djf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "djjz9r",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vp68ry",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "6xjrav",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2fb6gg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "yvvm98",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "mdp8br",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 24,
+      "player": "pvfypv",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "dn6z2d",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "bhtz5q",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "mksmty",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "drtf68",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "46fk52",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": null,
+      "player": "25xzr6",
+      "status": "loaned-out",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": null,
+      "player": "n9v9da",
+      "status": "loaned-out",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": null,
+      "player": "3h7n3s",
+      "status": "loaned-out",
+      "otherClub": "Badajoz"
+    },
+    {
+      "number": null,
+      "player": "th8cd3",
+      "status": "loaned-out",
+      "otherClub": "Alavés",
+      "otherTeam": "alaves"
+    },
+    {
+      "number": null,
+      "player": "khmp2t",
+      "status": "loaned-out",
+      "otherClub": "CD Guijuelo"
+    }
+  ]
+}

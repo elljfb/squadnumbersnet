@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Fulham_F.C._season
+# verified: false
+# captain: Tom Cairney
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Marcus Bettinelli|GK|England|wiki=Marcus Bettinelli
+3|Ryan Sessegnon|MF|England|wiki=Ryan Sessegnon
+4|Denis Odoi|DF|Belgium|wiki=Denis Odoi
+5|Calum Chambers|DF|England|wiki=Calum Chambers|club=Arsenal
+6|Kevin McDonald|MF|Scotland|wiki=Kevin McDonald (footballer, born 1988)
+7|Neeskens Kebano|MF|DR Congo|wiki=Neeskens Kebano
+8|Stefan Johansen|MF|Norway|wiki=Stefan Johansen
+9|Aleksandar Mitrović|FW|Serbia|wiki=Aleksandar Mitrović (footballer)
+10|Tom Cairney|MF|Scotland|wiki=Tom Cairney
+11|Floyd Ayité|FW|Togo|wiki=Floyd Ayité
+12|Ryan Babel|FW|Netherlands|wiki=Ryan Babel
+13|Tim Ream|DF|United States|wiki=Tim Ream
+14|André Schürrle|FW|Germany|wiki=André Schürrle|club=Borussia Dortmund
+16|Håvard Nordtveit|DF|Norway|wiki=Håvard Nordtveit
+17|Rui Fonte|FW|Portugal|wiki=Rui Fonte
+19|Luciano Vietto|FW|Argentina|wiki=Luciano Vietto|club=Atlético Madrid
+20|Maxime Le Marchand|DF|France|wiki=Maxime Le Marchand
+21|Timothy Fosu-Mensah|DF|Netherlands|wiki=Timothy Fosu-Mensah|club=Manchester United
+22|Cyrus Christie|DF|Republic of Ireland|wiki=Cyrus Christie
+23|Joe Bryan|DF|England|wiki=Joe Bryan
+24|Jean Michaël Seri|MF|Ivory Coast|wiki=Jean Michaël Seri
+25|Sergio Rico|GK|Spain|wiki=Sergio Rico|club=Sevilla
+26|Alfie Mawson|DF|England|wiki=Alfie Mawson
+29|André-Frank Zambo Anguissa|MF|Cameroon|wiki=André-Frank Zambo Anguissa
+30|Lazar Marković|MF|Serbia|wiki=Lazar Marković
+31|Fabri|GK|Spain|wiki=Fabricio Agosto Ramírez
+33|Matt O'Riley|MF|England|wiki=Matt O'Riley
+36|Luca de la Torre|MF|United States|wiki=Luca de la Torre
+43|Steven Sessegnon|DF|England|wiki=Steven Sessegnon
+44|Ibrahima Cissé|MF|Guinea|wiki=Ibrahima Cissé (footballer, born 1994)
+47|Aboubakar Kamara|FW|Mauritania|wiki=Aboubakar Kamara
+50|Luca Ashby-Hammond|GK|England
+56|Harvey Elliott|MF|England|wiki=Harvey Elliott

@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/1997%E2%80%9398_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# captain: Fran
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Nuno Espírito Santo|GK|Portugal|wiki=Nuno Espírito Santo
+2|Armando Álvarez|DF|Spain|wiki=Armando Álvarez (footballer)
+3|Hélder|DF|Portugal|wiki=Hélder (footballer, born 1971)
+4|Noureddine Naybet|DF|Morocco|wiki=Noureddine Naybet
+5|Djalminha|MF|Brazil|wiki=Djalminha
+6|Mauro Silva|MF|Brazil|wiki=Mauro Silva
+7|Javier Manjarín|FW|Spain|wiki=Javier Manjarín
+8|Corentin Martins|MF|France|wiki=Corentin Martins
+8|Mustapha Hadji|MF|Morocco|wiki=Mustapha Hadji
+9|Luizão|FW|Brazil|wiki=Luizão (footballer, born 1975)
+10|Fran|MF|Spain|wiki=Fran (footballer, born 1969)
+11|Sergio Martínez|FW|Uruguay|wiki=Sergio Daniel Martínez
+12|Lionel Scaloni|MF|Argentina|wiki=Lionel Scaloni
+13|Jacques Songo'o|GK|Cameroon|wiki=Jacques Songo'o
+14|Paco Jémez|DF|Spain|wiki=Paco Jémez
+15|Alfredo Santaelena|MF|Spain|wiki=Alfredo Santaelena
+16|Flávio Conceição|MF|Brazil|wiki=Flávio Conceição
+17|Nando|DF|Spain|wiki=Nando (footballer, born May 1967)
+18|Salaheddine Bassir|FW|Morocco|wiki=Salaheddine Bassir
+19|Luis Miguel Ramis|DF|Spain|wiki=Luis Miguel Ramis
+20|Donato|MF|Spain|wiki=Donato (footballer)
+21|Jérôme Bonnissel|DF|France|wiki=Jérôme Bonnissel
+22|Mickaël Madar|FW|France|wiki=Mickaël Madar
+23|Sebastián Abreu|FW|Uruguay|wiki=Sebastián Abreu
+24|Carlos García|FW|Venezuela
+25|Peter Rufai|GK|Nigeria|wiki=Peter Rufai
+26|David Fernández|FW|Spain|wiki=David Fernández (footballer, born 1976)
+28|Dani Mallo|GK|Spain|wiki=Dani Mallo
+29|José Manuel Aira|DF|Spain|wiki=José Manuel Aira
+30|Deus|FW|Spain
+31|Carlos Padín|MF|Spain|wiki=Carlos Padín
+32|Maikel|FW|Spain|wiki=Maikel Hermann
+33|Pablo Pinillos|DF|Spain|wiki=Pablo Pinillos
+34|Diego Pérez Míguez|MF|Spain
+35|Toni|DF|Spain
+[loaned-out]
+27|Emilio Viqueira|MF|Spain|wiki=Emilio Viqueira|club=Campomaiorense
+-|Renaldo|FW|Brazil|wiki=Renaldo Lopes da Cruz|club=Corinthians

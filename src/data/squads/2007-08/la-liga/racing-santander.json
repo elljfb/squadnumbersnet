@@ -1,0 +1,211 @@
+{
+  "season": "2007-08",
+  "competition": "la-liga",
+  "team": "racing-santander",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Racing_de_Santander_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "7wpsb8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "n92jet",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "eebncr",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "r2rnbh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "6y5max",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "9fsg9z",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "q36ahe",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ezh6we",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "3rjta6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xas23q",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "nk7rbd",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "cdqkjs",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "3hmvqs",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gnk8ft",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6ww2e4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "n82jk8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ry9vhe",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "aa5w6y",
+      "status": "squad",
+      "otherClub": "Mallorca",
+      "otherTeam": "mallorca"
+    },
+    {
+      "number": 19,
+      "player": "mzzbwd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "h7em6p",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9q274v",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "85j8dd",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "p6e4kb",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3575jx",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "wsz2bm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "cgx56m",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "qypeq8",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ccjx8a",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "grhrgz",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "m2ddyx",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "gys78f",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ysn2a8",
+      "status": "left",
+      "otherClub": "Las Palmas",
+      "otherTeam": "las-palmas"
+    },
+    {
+      "number": 5,
+      "player": "4pk3h5",
+      "status": "left",
+      "otherClub": "Las Palmas",
+      "otherTeam": "las-palmas"
+    },
+    {
+      "number": 9,
+      "player": "2mn34x",
+      "status": "left",
+      "otherClub": "Deportivo Alavés"
+    },
+    {
+      "number": 19,
+      "player": "jystea",
+      "status": "left",
+      "otherClub": "Racing Ferrol"
+    },
+    {
+      "number": 20,
+      "player": "k5cppg",
+      "status": "left",
+      "otherClub": "Brescia",
+      "otherTeam": "brescia"
+    },
+    {
+      "number": 28,
+      "player": "7t95yr",
+      "status": "left",
+      "otherClub": "Racing de Santander B"
+    },
+    {
+      "number": 30,
+      "player": "hvsncq",
+      "status": "left",
+      "otherClub": "Atlético Madrid B"
+    }
+  ]
+}

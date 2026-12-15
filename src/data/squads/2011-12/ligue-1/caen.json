@@ -1,0 +1,160 @@
+{
+  "season": "2011-12",
+  "competition": "ligue-1",
+  "team": "caen",
+  "source": "https://fr.wikipedia.org/wiki/Saison_2011-2012_du_Stade_Malherbe_Caen",
+  "verified": false,
+  "captain": "9p8dah",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ny7s8t",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "9p8dah",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "j44bkw",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "txxder",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "f5g2sr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "54wxk8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qtz39t",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5hfkzg",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "35znry",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "27ke2e",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6dfgsg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qrc9gr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3h4e32",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "45wmcp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2kjrvm",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "vm935k",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "k8wab2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ty6p3t",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9jknda",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "grtp4q",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "g486dp",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "gcgqvf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "6freqb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "wesk7j",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "qvw2wx",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xf5wz3",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "7qbq86",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "zyjn46",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "cxxes6",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xg546e",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "season": "2018-19",
+  "competition": "ligue-1",
+  "team": "dijon",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Dijon_FCO_season",
+  "verified": false,
+  "captain": "cgmsqa",
+  "entries": [
+    {
+      "number": 1,
+      "player": "727ama",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jyhnnk",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pzh7ey",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "bswnxf",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xgrc7t",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "wrx4y2",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "mfn62r",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jn494q",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "d9njxj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xdampp",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "cgmsqa",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "p4a3n4",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "q5eycn",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6bsdhr",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "g893ra",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "4khj72",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "43mtfe",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "q77ygp",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bz6dbe",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "d4w33y",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "nn9xa8",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "pyn3fh",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "n4z6b2",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "q324nb",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ywzp76",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "dz6469",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "49fhnj",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wm6y9k",
+      "status": "loaned-out",
+      "otherClub": "Valenciennes",
+      "otherTeam": "valenciennes"
+    }
+  ]
+}

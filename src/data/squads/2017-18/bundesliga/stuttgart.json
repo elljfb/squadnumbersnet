@@ -1,0 +1,136 @@
+{
+  "season": "2017-18",
+  "competition": "bundesliga",
+  "team": "stuttgart",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_VfB_Stuttgart_season",
+  "verified": false,
+  "captain": "cvg92a",
+  "entries": [
+    {
+      "number": 2,
+      "player": "yz32e3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8rw9n2",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "wn3sh3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mmbtw4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "pptr4g",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 13,
+      "player": "2tqkny",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "87j52f",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "bf8whq",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 16,
+      "player": "xratt2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "rqh9mj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "87yv6a",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "cvg92a",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "m8qptv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "k8ent3",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2jwd78",
+      "status": "squad",
+      "otherClub": "Borussia Dortmund II"
+    },
+    {
+      "number": 25,
+      "player": "xwxh5t",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "3yhcph",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "kpwtge",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "g85s8q",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "p966jk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "mtq78e",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "jtgx7q",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "xt2tbg",
+      "status": "squad",
+      "otherClub": "Borussia Dortmund",
+      "otherTeam": "borussia-dortmund"
+    },
+    {
+      "number": 35,
+      "player": "eb6mne",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Chelsea_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Robert Sánchez|GK|Spain|wiki=Robert Sánchez
+2|Axel Disasi|DF|France|wiki=Axel Disasi
+3|Marc Cucurella|DF|Spain|wiki=Marc Cucurella
+5|Benoît Badiashile|DF|France|wiki=Benoît Badiashile
+6|Thiago Silva|DF|Brazil|wiki=Thiago Silva
+7|Raheem Sterling|FW|England|wiki=Raheem Sterling
+8|Enzo Fernández|MF|Argentina|wiki=Enzo Fernández
+10|Mykhailo Mudryk|FW|Ukraine|wiki=Mykhailo Mudryk
+11|Noni Madueke|FW|England|wiki=Noni Madueke
+13|Marcus Bettinelli|GK|England|wiki=Marcus Bettinelli
+14|Trevoh Chalobah|DF|England|wiki=Trevoh Chalobah
+15|Nicolas Jackson|FW|Senegal|wiki=Nicolas Jackson
+16|Lesley Ugochukwu|MF|France|wiki=Lesley Ugochukwu
+17|Carney Chukwuemeka|MF|England|wiki=Carney Chukwuemeka
+18|Christopher Nkunku|FW|France|wiki=Christopher Nkunku
+19|Armando Broja|FW|Albania|wiki=Armando Broja
+20|Cole Palmer|MF|England|wiki=Cole Palmer
+21|Ben Chilwell|DF|England|wiki=Ben Chilwell
+23|Conor Gallagher|MF|England|wiki=Conor Gallagher
+24|Reece James|DF|England|wiki=Reece James (footballer, born 1999)
+25|Moisés Caicedo|MF|Ecuador|wiki=Moisés Caicedo
+26|Levi Colwill|DF|England|wiki=Levi Colwill
+27|Malo Gusto|DF|France|wiki=Malo Gusto
+28|Đorđe Petrović|GK|Serbia|wiki=Đorđe Petrović (footballer)
+29|Ian Maatsen|DF|Netherlands|wiki=Ian Maatsen
+31|Cesare Casadei|MF|Italy|wiki=Cesare Casadei
+33|Wesley Fofana|DF|France|wiki=Wesley Fofana (footballer)
+36|Deivid Washington|FW|Brazil|wiki=Deivid Washington
+37|Mason Burstow|FW|England|wiki=Mason Burstow
+42|Alfie Gilchrist|DF|England|wiki=Alfie Gilchrist
+43|Diego Moreira|FW|Portugal|wiki=Diego Moreira
+45|Roméo Lavia|MF|Belgium|wiki=Roméo Lavia
+48|Bashir Humphreys|DF|England|wiki=Bashir Humphreys
+49|Jimi Tauriainen|MF|Finland|wiki=Jimi Tauriainen
+52|Alex Matos|MF|England|wiki=Alex Matos
+54|Leo Castledine|MF|England|wiki=Leo Castledine
+63|Josh Acheampong|DF|England|wiki=Josh Acheampong
+68|Michael Golding|MF|England|wiki=Michael Golding (footballer)
+-|Malang Sarr|DF|France|wiki=Malang Sarr

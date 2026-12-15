@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Altay Bayındır|GK|Turkey|wiki=Altay Bayındır
+2|Victor Lindelöf|DF|Sweden|wiki=Victor Lindelöf
+3|Eric Bailly|DF|Ivory Coast|wiki=Eric Bailly
+4|Sofyan Amrabat|MF|Morocco|wiki=Sofyan Amrabat
+5|Harry Maguire|DF|England|wiki=Harry Maguire
+6|Lisandro Martínez|DF|Argentina|wiki=Lisandro Martínez
+7|Mason Mount|MF|England|wiki=Mason Mount
+8|Bruno Fernandes|MF|Portugal|wiki=Bruno Fernandes
+9|Anthony Martial|FW|France|wiki=Anthony Martial
+10|Marcus Rashford|FW|England|wiki=Marcus Rashford
+11|Rasmus Højlund|FW|Denmark|wiki=Rasmus Højlund
+12|Tyrell Malacia|DF|Netherlands|wiki=Tyrell Malacia
+14|Christian Eriksen|MF|Denmark|wiki=Christian Eriksen
+15|Sergio Reguilón|DF|Spain|wiki=Sergio Reguilón
+16|Amad Diallo|FW|Ivory Coast|wiki=Amad Diallo
+17|Alejandro Garnacho|FW|Argentina|wiki=Alejandro Garnacho
+18|Casemiro|MF|Brazil|wiki=Casemiro
+19|Raphaël Varane|DF|France|wiki=Raphaël Varane
+20|Diogo Dalot|DF|Portugal|wiki=Diogo Dalot
+21|Antony|FW|Brazil|wiki=Antony (footballer, born 2000)
+22|Tom Heaton|GK|England|wiki=Tom Heaton
+23|Luke Shaw|DF|England|wiki=Luke Shaw
+24|André Onana|GK|Cameroon|wiki=André Onana
+25|Jadon Sancho|FW|England|wiki=Jadon Sancho
+26|Dean Henderson|GK|England|wiki=Dean Henderson
+28|Facundo Pellistri|MF|Uruguay|wiki=Facundo Pellistri
+29|Aaron Wan-Bissaka|DF|England|wiki=Aaron Wan-Bissaka
+33|Brandon Williams|DF|England|wiki=Brandon Williams (footballer)
+34|Donny van de Beek|MF|Netherlands|wiki=Donny van de Beek
+35|Jonny Evans|DF|Northern Ireland|wiki=Jonny Evans
+37|Kobbie Mainoo|MF|England|wiki=Kobbie Mainoo
+39|Scott McTominay|MF|Scotland|wiki=Scott McTominay
+40|Radek Vítek|GK|Czech Republic|wiki=Radek Vítek
+42|Álvaro Carreras|DF|Spain|wiki=Álvaro Carreras
+43|Teden Mengi|DF|England|wiki=Teden Mengi
+44|Dan Gore|MF|England|wiki=Dan Gore
+46|Hannibal Mejbri|MF|Tunisia|wiki=Hannibal Mejbri
+47|Shola Shoretire|FW|England|wiki=Shola Shoretire
+53|Willy Kambwala|DF|DR Congo|wiki=Willy Kambwala
+62|Omari Forson|MF|England|wiki=Omari Forson
+84|Ethan Wheatley|FW|England|wiki=Ethan Wheatley

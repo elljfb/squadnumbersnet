@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/ES_Troyes_AC
+# verified: false
+# captain: Adrien Monfray
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Zacharie Boucher|GK|France|wiki=Zacharie Boucher
+2|Lucas Maronnier|DF|France|wiki=Lucas Maronnier
+3|Anis Ouzenadji|DF|France|wiki=Anis Ouzenadji
+4|Junior Diaz|DF|Ivory Coast|wiki=Junior Diaz (footballer, born 2003)
+5|Paolo Gozzi|DF|Italy|wiki=Paolo Gozzi
+6|Adrien Monfray|DF|France|wiki=Adrien Monfray
+7|Kandet Diawara|FW|Guinea|wiki=Kandet Diawara
+8|Mouhamed Diop|MF|Senegal|wiki=Mouhamed Diop (footballer)
+9|Jérémy Le Douaron|FW|France|wiki=Jérémy Le Douaron|club=Palermo
+10|Merwan Ifnaoui|MF|France|wiki=Merwan Ifnaoui
+11|Iron Gomis|MF|France|wiki=Iron Gomis
+14|Ismaël Boura|DF|Comoros|wiki=Ismaël Boura
+17|Antoine Mille|MF|France|wiki=Antoine Mille
+20|Renaud Ripart|FW|France|wiki=Renaud Ripart
+22|Hugo Picard|MF|France|wiki=Hugo Picard|club=Columbus Crew
+23|Timothé Nkada|FW|France|wiki=Timothé Nkada|club=Standard Liège
+26|Alexandre Phliponeau|MF|France|wiki=Alexandre Phliponeau
+29|Dermane Karim|MF|Togo|wiki=Dermane Karim
+31|Noah Donkor|DF|France
+33|Patrick Beach|GK|Australia|wiki=Patrick Beach
+34|Ibrahim Traoré|FW|France
+35|Roman Murcy|MF|France
+36|Idrissa Soukouna|MF|France
+37|Christ Batola|FW|France
+39|Yacouba Koné|FW|Ivory Coast
+40|Hillel Konaté|GK|Burkina Faso|wiki=Hillel Konaté
+41|Enisio Carneiro|DF|France
+44|Yvann Titi|DF|France|wiki=Yvann Titi
+[loaned-out]
+-|Elijah Odede|FW|Nigeria|wiki=Elijah Odede|club=Lommel
+-|Fred Ondoa|DF|France|club=Villefranche

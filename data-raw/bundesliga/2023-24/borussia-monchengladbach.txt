@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Borussia_M%C3%B6nchengladbach_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jonas Omlin|GK|Switzerland|wiki=Jonas Omlin
+2|Fabio Chiarodia|DF|Italy|wiki=Fabio Chiarodia
+3|Ko Itakura|DF|Japan|wiki=Ko Itakura
+4|Mamadou Doucouré|DF|France|wiki=Mamadou Doucouré
+5|Marvin Friedrich|DF|Germany|wiki=Marvin Friedrich
+6|Christoph Kramer|MF|Germany|wiki=Christoph Kramer
+7|Patrick Herrmann|FW|Germany|wiki=Patrick Herrmann
+8|Julian Weigl|MF|Germany|wiki=Julian Weigl
+9|Franck Honorat|MF|France|wiki=Franck Honorat
+10|Florian Neuhaus|MF|Germany|wiki=Florian Neuhaus
+11|Hannes Wolf|MF|Austria|wiki=Hannes Wolf (footballer)
+13|Jordan Pefok|FW|United States|wiki=Jordan Pefok|club=Union Berlin
+14|Alassane Pléa|FW|France|wiki=Alassane Pléa
+17|Manu Koné|MF|France|wiki=Manu Koné
+18|Stefan Lainer|DF|Austria|wiki=Stefan Lainer
+19|Nathan Ngoumou|MF|France|wiki=Nathan Ngoumou
+20|Luca Netz|DF|Germany|wiki=Luca Netz
+21|Tobias Sippel|GK|Germany|wiki=Tobias Sippel
+22|Oscar Fraulo|MF|Denmark|wiki=Oscar Fraulo
+24|Tony Jantschke|DF|Germany|wiki=Tony Jantschke
+25|Robin Hack|MF|Germany|wiki=Robin Hack
+26|Lukas Ullrich|DF|Germany|wiki=Lukas Ullrich
+27|Rocco Reitz|MF|Germany|wiki=Rocco Reitz
+28|Grant-Leon Ranos|FW|Armenia|wiki=Grant-Leon Ranos
+29|Joe Scally|DF|United States|wiki=Joe Scally
+30|Nico Elvedi|DF|Switzerland|wiki=Nico Elvedi
+31|Tomáš Čvančara|FW|Czech Republic|wiki=Tomáš Čvančara
+33|Moritz Nicolas|GK|Germany|wiki=Moritz Nicolas
+38|Yvandro Borges Sanches|FW|Luxembourg|wiki=Yvandro Borges Sanches
+39|Maximilian Wöber|DF|Austria|wiki=Maximilian Wöber|club=Leeds United
+41|Jan Olschowsky|GK|Germany|wiki=Jan Olschowsky
+43|Max Brüll|GK|Germany|wiki=Max Brüll
+45|Simon Walde|DF|Germany|wiki=Simon Walde
+48|Semir Telalović|FW|Germany|wiki=Semir Telalović
+49|Shio Fukuda|FW|Japan|wiki=Shio Fukuda
+[loaned-out]
+-|Jonas Kersken|GK|Germany|wiki=Jonas Kersken|club=Arminia Bielefeld

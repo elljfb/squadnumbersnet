@@ -1,0 +1,197 @@
+{
+  "season": "2024-25",
+  "competition": "ligue-1",
+  "team": "lille",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Lille_OSC_season",
+  "verified": false,
+  "captain": "c39gnn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "7pmrzz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "yvvm98",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "3bzd68",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3aasv2",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5m4w4s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "2bz5p7",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "b7fdfj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zjh8f3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "bn28jh",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "yt7fy6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "xbt2rp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "hs829e",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "xs6rnc",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2z66nd",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "c39gnn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8rzegr",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gv9edr",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 21,
+      "player": "dy2mzv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "eev582",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "s7p9wz",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "6c5kef",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "fdxkhk",
+      "status": "squad",
+      "otherClub": "Ajax"
+    },
+    {
+      "number": 26,
+      "player": "e5jtzz",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "zn7q6d",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "fkxkpx",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ykdf4r",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "pqecks",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "3w3p59",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "byjk6t",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "4r99e6",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "8mn9vp",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "s9b9mn",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "w264rn",
+      "status": "loaned-out",
+      "otherClub": "Young Boys"
+    },
+    {
+      "number": null,
+      "player": "hyygwm",
+      "status": "loaned-out",
+      "otherClub": "Boca Juniors"
+    },
+    {
+      "number": null,
+      "player": "anxgz5",
+      "status": "loaned-out",
+      "otherClub": "Rangers"
+    },
+    {
+      "number": null,
+      "player": "669e2t",
+      "status": "loaned-out",
+      "otherClub": "Rio Ave"
+    }
+  ]
+}

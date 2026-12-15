@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_SV_Werder_Bremen_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Frank Rost|GK|Germany|wiki=Frank Rost
+3|Raphael Wicky|MF|Switzerland|wiki=Raphael Wicky
+4|Dirk Flock|MF|Germany|wiki=Dirk Flock
+5|Dieter Eilts|MF|Germany|wiki=Dieter Eilts
+6|Frank Baumann|MF|Germany|wiki=Frank Baumann (footballer)
+7|Yuriy Maksymov|MF|Ukraine|wiki=Yuriy Maksymov
+8|Bernhard Trares|DF|Germany|wiki=Bernhard Trares
+9|Rade Bogdanović|FW|FR Yugoslavia|wiki=Rade Bogdanović
+10|Claudio Pizarro|FW|Peru|wiki=Claudio Pizarro
+11|Jacek Chańko|DF|Poland|wiki=Jacek Chańko
+12|Stefan Brasas|GK|Germany|wiki=Stefan Brasas
+13|Andree Wiedener|DF|Germany|wiki=Andree Wiedener
+15|Dieter Frey|DF|Germany|wiki=Dieter Frey
+16|Pascal Borel|GK|Germany|wiki=Pascal Borel
+17|Marco Bode|MF|Germany|wiki=Marco Bode
+18|Andi Herzog|MF|Austria|wiki=Andi Herzog
+19|Viktor Skrypnyk|DF|Ukraine|wiki=Viktor Skrypnyk
+22|Torsten Frings|MF|Germany|wiki=Torsten Frings
+23|Christoph Dabrowski|MF|Germany|wiki=Christoph Dabrowski
+25|Sören Seidel|MF|Germany|wiki=Sören Seidel
+26|Timo Schultz|MF|Germany|wiki=Timo Schultz
+27|Alexander Nouri|MF|Germany|wiki=Alexander Nouri
+28|Razundara Tjikuzu|MF|Namibia|wiki=Razundara Tjikuzu
+29|Matthias Plump|DF|Germany|wiki=Matthias Plump
+32|Ailton|FW|Brazil|wiki=Aílton (footballer, born 1973)
+33|Mike Barten|DF|Germany|wiki=Mike Barten
+35|Paul Stalteri|DF|Canada|wiki=Paul Stalteri
+36|Julio Cesar|DF|Brazil|wiki=Júlio César (footballer, born 1963)
+38|Björn Schierenbeck|DF|Germany|wiki=Björn Schierenbeck
+39|Danny Fütterer|MF|Germany|wiki=Danny Fütterer
+[left]
+2|Lodewijk Roembiak|MF|Netherlands|wiki=Lodewijk Roembiak|club=FC Aarau
+20|Dirk Weetendorf|FW|Germany|wiki=Dirk Weetendorf|club=Eintracht Braunschweig
+24|Sven Benken|MF|Germany|wiki=Sven Benken|club=Hansa Rostock
+30|Paweł Wojtala|DF|Poland|wiki=Paweł Wojtala|club=Legia Warsaw

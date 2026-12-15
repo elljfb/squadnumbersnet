@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Bayer_04_Leverkusen_season
+# verified: false
+# captain: Robert Andrich
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mark Flekken|GK|Netherlands|wiki=Mark Flekken
+3|Piero Hincapié|DF|Ecuador|wiki=Piero Hincapié
+4|Jarell Quansah|DF|England|wiki=Jarell Quansah
+5|Loïc Badé|DF|France|wiki=Loïc Badé
+6|Equi Fernández|MF|Argentina|wiki=Equi Fernández
+7|Jonas Hofmann|MF|Germany|wiki=Jonas Hofmann
+8|Robert Andrich|MF|Germany|wiki=Robert Andrich
+9|Claudio Echeverri|MF|Argentina|wiki=Claudio Echeverri
+10|Malik Tillman|MF|United States|wiki=Malik Tillman
+11|Martin Terrier|FW|France|wiki=Martin Terrier
+12|Edmond Tapsoba|DF|Burkina Faso|wiki=Edmond Tapsoba
+13|Arthur|DF|Brazil|wiki=Arthur (footballer, born 2003)
+14|Patrik Schick|FW|Czech Republic|wiki=Patrik Schick
+15|Tim Oermann|DF|Germany|wiki=Tim Oermann
+16|Axel Tape|DF|France|wiki=Axel Tape
+17|Eliesse Ben Seghir|MF|Morocco|wiki=Eliesse Ben Seghir
+18|Alejo Sarco|FW|Argentina|wiki=Alejo Sarco
+18|Jonas Omlin|GK|Switzerland|wiki=Jonas Omlin|club=Borussia Mönchengladbach
+19|Ernest Poku|FW|Netherlands|wiki=Ernest Poku
+20|Álex Grimaldo|DF|Spain|wiki=Álex Grimaldo
+21|Amine Adli|MF|Morocco|wiki=Amine Adli
+21|Lucas Vázquez|DF|Spain|wiki=Lucas Vázquez
+23|Nathan Tella|MF|Nigeria|wiki=Nathan Tella
+24|Aleix García|MF|Spain|wiki=Aleix García
+25|Exequiel Palacios|MF|Argentina|wiki=Exequiel Palacios
+27|Jeremiah Mensah|MF|Germany|wiki=Jeremiah Mensah
+27|Jeremiah Mensah|MF|Germany|wiki=Jeremiah Dennit Mensah
+28|Janis Blaswich|GK|Germany|wiki=Janis Blaswich
+30|Ibrahim Maza|MF|Algeria|wiki=Ibrahim Maza
+35|Christian Kofane|FW|Cameroon|wiki=Christian Kofane
+36|Niklas Lomb|GK|Germany|wiki=Niklas Lomb
+41|Issa Traoré|DF|Mali|wiki=Issa Traoré (footballer, born 2007)
+42|Montrell Culbreath|FW|Germany|wiki=Montrell Culbreath
+44|Jeanuël Belocian|DF|France|wiki=Jeanuël Belocian
+[left]
+-|Abdoulaye Faye|DF|Senegal|wiki=Abdoulaye Faye (footballer, born 2004)|club=Lorient
+-|Andrea Natali|DF|Italy|wiki=Andrea Natali|club=AZ
+-|Artem Stepanov|FW|Ukraine|wiki=Artem Stepanov|club=Utrecht
+-|Farid Alfa-Ruprecht|FW|Germany|wiki=Farid Alfa-Ruprecht|club=VfL Bochum
+-|Francis Onyeka|MF|Germany|wiki=Francis Onyeka|club=VfL Bochum
+-|Noah Mbamba|MF|Belgium|wiki=Noah Mbamba|club=Dender
+-|Victor Boniface|FW|Nigeria|wiki=Victor Boniface|club=Werder Bremen

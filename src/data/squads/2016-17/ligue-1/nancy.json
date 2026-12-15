@@ -1,0 +1,166 @@
+{
+  "season": "2016-17",
+  "competition": "ligue-1",
+  "team": "nancy",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_AS_Nancy_Lorraine_season",
+  "verified": false,
+  "captain": "672vax",
+  "entries": [
+    {
+      "number": 1,
+      "player": "82bcf6",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "q65hyw",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "f2snhj",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "v5dtt9",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "t4gyhm",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jhf4pg",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 7,
+      "player": "s65444",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "shhn46",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "pty5w7",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "c6q4wy",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "xd8f8t",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "2y7zsx",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "htkjq2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6ef4g5",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "672vax",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "trgafa",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "yp2y7g",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "k5zcgm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "596nwt",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wrawem",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2e7a25",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "bhzecq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "8shygf",
+      "status": "squad",
+      "otherClub": "Nacional"
+    },
+    {
+      "number": 25,
+      "player": "ejbrgg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "pdvsmp",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "b3ym5c",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ndgwdr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rstp6e",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "dnzxd6",
+      "status": "squad",
+      "otherClub": "Tubize"
+    },
+    {
+      "number": null,
+      "player": "vj6c6v",
+      "status": "loaned-out",
+      "otherClub": "Clermont",
+      "otherTeam": "clermont"
+    }
+  ]
+}

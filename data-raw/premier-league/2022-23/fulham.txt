@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Fulham_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Marek Rodák|GK|Slovakia|wiki=Marek Rodák
+2|Kenny Tete|DF|Netherlands|wiki=Kenny Tete
+3|Layvin Kurzawa|DF|France|wiki=Layvin Kurzawa
+4|Tosin Adarabioyo|DF|England|wiki=Tosin Adarabioyo
+5|Shane Duffy|DF|Republic of Ireland|wiki=Shane Duffy
+6|Harrison Reed|MF|England|wiki=Harrison Reed (footballer)
+7|Neeskens Kebano|FW|DR Congo|wiki=Neeskens Kebano
+8|Harry Wilson|FW|Wales|wiki=Harry Wilson (footballer, born 1997)
+9|Aleksandar Mitrović|FW|Serbia|wiki=Aleksandar Mitrović
+10|Tom Cairney|MF|Scotland|wiki=Tom Cairney
+11|Manor Solomon|FW|Israel|wiki=Manor Solomon
+12|Cédric Soares|DF|Portugal|wiki=Cédric Soares
+12|Nathaniel Chalobah|MF|England|wiki=Nathaniel Chalobah
+13|Tim Ream|DF|United States|wiki=Tim Ream
+14|Bobby Decordova-Reid|MF|Jamaica|wiki=Bobby Decordova-Reid
+17|Bernd Leno|GK|Germany|wiki=Bernd Leno
+18|Andreas Pereira|MF|Brazil|wiki=Andreas Pereira
+19|Rodrigo Muniz|FW|Brazil|wiki=Rodrigo Muniz (Brazilian footballer)
+20|Willian|FW|Brazil|wiki=Willian (footballer, born 1988)
+21|Daniel James|FW|Wales|wiki=Daniel James (footballer)
+22|Paulo Gazzaniga|GK|Argentina|wiki=Paulo Gazzaniga
+23|Joe Bryan|DF|England|wiki=Joe Bryan
+25|Josh Onomah|MF|England|wiki=Josh Onomah
+26|João Palhinha|MF|Portugal|wiki=João Palhinha
+27|Kevin Mbabu|DF|Switzerland|wiki=Kevin Mbabu
+28|Saša Lukić|MF|Serbia|wiki=Saša Lukić
+30|Carlos Vinícius|FW|Brazil|wiki=Carlos Vinícius
+31|Issa Diop|DF|France|wiki=Issa Diop (footballer)
+33|Antonee Robinson|DF|United States|wiki=Antonee Robinson
+35|Tyrese Francois|MF|Australia|wiki=Tyrese Francois
+37|Terry Ablade|FW|Finland|wiki=Terry Ablade
+38|Luke Harris|MF|Wales|wiki=Luke Harris
+39|Marlon Fossey|DF|United States|wiki=Marlon Fossey
+40|George Wickens|GK|England
+41|Luciano D'Auria-Henry|DF|England
+42|Charlie Robinson|DF|England
+43|Connor McAvoy|DF|Scotland
+44|Adrion Pajaziti|MF|Albania|wiki=Adrion Pajaziti
+45|Kristian Šekularac|MF|Switzerland
+46|Ollie O'Neill|FW|Republic of Ireland
+47|Martial Godo|FW|England|wiki=Martial Godo
+49|Matthew Dibley-Dias|MF|England
+65|Jay Stansfield|FW|England|wiki=Jay Stansfield

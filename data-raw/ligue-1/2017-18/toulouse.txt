@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Toulouse_FC_season
+# verified: false
+# captain: Christopher Jullien
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mauro Goicoechea|GK|Uruguay|wiki=Mauro Goicoechea
+2|Kelvin Amian Adou|DF|France|wiki=Kelvin Amian
+4|Yannick Cahuzac|MF|France|wiki=Yannick Cahuzac
+5|Issa Diop|DF|France|wiki=Issa Diop (footballer)
+6|Christopher Jullien|DF|France|wiki=Christopher Jullien
+7|Max Gradel|FW|Ivory Coast|wiki=Max Gradel
+7|Zinédine Machach|MF|France|wiki=Zinédine Machach
+8|Corentin Jean|FW|France|wiki=Corentin Jean
+9|Yaya Sanogo|FW|France|wiki=Yaya Sanogo
+10|Andy Delort|FW|France|wiki=Andy Delort
+11|Ola Toivonen|FW|Sweden|wiki=Ola Toivonen
+12|Issiaga Sylla|DF|Guinea|wiki=Issiaga Sylla
+13|Clément Michelin|DF|France|wiki=Clément Michelin
+14|Jordan Sebban|MF|France|wiki=Jordan Sebban
+15|Max-Alain Gradel|FW|Ivory Coast|wiki=Max-Alain Gradel
+16|Marc Vidal|GK|France|wiki=Marc Vidal (footballer, born 1991)
+17|Ibrahim Sangaré|MF|Ivory Coast|wiki=Ibrahim Sangaré (footballer, born 1997)
+17|Ibrahim Sangaré|MF|Ivory Coast|wiki=Ibrahim Sangaré (Ivorian footballer)
+18|Steven Fortès|DF|Cape Verde|wiki=Steven Fortès
+19|Somália|MF|Brazil|wiki=Wergiton do Rosario Calmon
+19|Somália|MF|Brazil|wiki=Somália (footballer, born 1988)
+20|Steeve Yago|DF|Burkina Faso|wiki=Steeve Yago
+21|Jimmy Durmaz|MF|Sweden|wiki=Jimmy Durmaz
+23|Yann Bodiger|MF|France|wiki=Yann Bodiger
+24|Firmin Mubele|FW|DR Congo|wiki=Firmin Ndombe Mubele
+24|Ndombe Mubele|FW|DR Congo|wiki=Ndombe Mubele
+25|Giannelli Imbula|MF|France|wiki=Giannelli Imbula
+26|Quentin Boisgard|MF|France|wiki=Quentin Boisgard
+27|Alexis Blin|MF|France|wiki=Alexis Blin
+28|Hakim El Mokeddem|MF|France|wiki=Hakim El Mokeddem
+29|François Moubandje|DF|Switzerland|wiki=François Moubandje
+30|Thibault Cottes|GK|France|wiki=Thibault Cottes
+33|Driss Khalid|FW|Morocco|wiki=Driss Khalid
+40|Alban Lafont|GK|France|wiki=Alban Lafont
+[loaned-out]
+-|Jessy Pi|MF|France|wiki=Jessy Pi|club=Brest

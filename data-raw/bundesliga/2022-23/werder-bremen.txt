@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_SV_Werder_Bremen_season
+# verified: false
+# captain: Marco Friedl
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jiří Pavlenka|GK|Czech Republic|wiki=Jiří Pavlenka
+3|Anthony Jung|DF|Germany|wiki=Anthony Jung
+4|Niklas Stark|DF|Germany|wiki=Niklas Stark
+5|Amos Pieper|DF|Germany|wiki=Amos Pieper
+6|Jens Stage|MF|Denmark|wiki=Jens Stage
+7|Marvin Ducksch|FW|Germany|wiki=Marvin Ducksch
+8|Mitchell Weiser|DF|Germany|wiki=Mitchell Weiser
+10|Leonardo Bittencourt|MF|Germany|wiki=Leonardo Bittencourt
+11|Niclas Füllkrug|FW|Germany|wiki=Niclas Füllkrug
+13|Miloš Veljković|DF|Serbia|wiki=Miloš Veljković
+17|Maximilian Philipp|FW|Germany|wiki=Maximilian Philipp|club=VfL Wolfsburg
+19|Dikeni Salifou|MF|Togo|wiki=Dikeni Salifou
+20|Romano Schmid|MF|Austria|wiki=Romano Schmid
+21|Eren Dinkçi|FW|Germany|wiki=Eren Dinkçi
+22|Niklas Schmidt|MF|Germany|wiki=Niklas Schmidt
+26|Lee Buchanan|DF|England|wiki=Lee Buchanan (footballer)
+27|Felix Agu|DF|Germany|wiki=Felix Agu
+28|Ilia Gruev|MF|Bulgaria|wiki=Ilia Gruev (footballer, born 2000)
+30|Michael Zetterer|GK|Germany|wiki=Michael Zetterer
+32|Marco Friedl|DF|Austria|wiki=Marco Friedl
+34|Jean-Manuel Mbom|MF|Germany|wiki=Jean-Manuel Mbom
+36|Christian Groß|DF|Germany|wiki=Christian Groß
+37|Mio Backhaus|GK|Germany
+38|Dudu|GK|Germany|wiki=Dudu (German footballer)
+39|Fabio Chiarodia|DF|Italy|wiki=Fabio Chiarodia
+40|Louis Lord|GK|Germany
+[left]
+-|Abdenego Nankishi|FW|Germany|wiki=Abdenego Nankishi|club=Heracles Almelo
+-|Dominik Becker|DF|Germany|wiki=Dominik Becker|club=1. FC Saarbrücken
+-|Justin Njinmah|FW|Germany|wiki=Justin Njinmah|club=Borussia Dortmund II
+-|Nick Woltemade|FW|Germany|wiki=Nick Woltemade|club=SV Elversberg
+-|Nicolai Rapp|MF|Germany|wiki=Nicolai Rapp|club=1. FC Kaiserslautern
+-|Oliver Burke|FW|Scotland|wiki=Oliver Burke|club=Millwall
+-|Oscar Schönfelder|MF|Germany|wiki=Oscar Schönfelder|club=Jahn Regensburg
+-|Park Kyu-hyun|DF|South Korea|wiki=Park Kyu-hyun|club=Dynamo Dresden
+-|Yannik Engelhardt|MF|Germany|wiki=Yannik Engelhardt|club=SC Freiburg II

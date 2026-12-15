@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_VfB_Stuttgart_season
+# verified: false
+# captain: Fernando Meira
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Raphael Schäfer|GK|Germany|wiki=Raphael Schäfer
+2|Andreas Beck|DF|Germany|wiki=Andreas Beck (footballer)
+3|Ricardo Osorio|DF|Mexico|wiki=Ricardo Osorio
+4|Gledson|DF|Brazil|wiki=Gledson (footballer, born 1979)
+5|Serdar Tasci|DF|Germany|wiki=Serdar Tasci
+6|Fernando Meira|DF|Portugal|wiki=Fernando Meira
+7|Silvio Meißner|MF|Germany|wiki=Silvio Meißner
+8|Alexander Farnerud|MF|Sweden|wiki=Alexander Farnerud
+9|Ewerthon|FW|Brazil|wiki=Ewerthon
+10|Yıldıray Baştürk|MF|Turkey|wiki=Yıldıray Baştürk
+11|Thomas Hitzlsperger|MF|Germany|wiki=Thomas Hitzlsperger
+12|Michael Langer|GK|Austria|wiki=Michael Langer
+13|Pável Pardo|MF|Mexico|wiki=Pável Pardo
+15|Arthur Boka|DF|Ivory Coast|wiki=Arthur Boka
+17|Matthieu Delpierre|DF|France|wiki=Matthieu Delpierre
+18|Cacau|FW|Brazil|wiki=Cacau
+19|Roberto Hilbert|MF|Germany|wiki=Roberto Hilbert
+20|Ciprian Marica|FW|Romania|wiki=Ciprian Marica
+21|Ludovic Magnin|DF|Switzerland|wiki=Ludovic Magnin
+22|Sven Schipplock|FW|Germany|wiki=Sven Schipplock
+23|Manuel Fischer|FW|Germany|wiki=Manuel Fischer
+24|Sven Ulreich|GK|Germany|wiki=Sven Ulreich
+25|Antônio da Silva|MF|Brazil|wiki=Antônio da Silva (footballer)
+26|Tobias Feisthammel|DF|Germany|wiki=Tobias Feisthammel
+27|Johannes Rahn|FW|Germany|wiki=Johannes Rahn
+28|Sami Khedira|MF|Germany|wiki=Sami Khedira
+29|Georges Mandjeck|MF|Cameroon|wiki=Georges Mandjeck
+31|Alexander Stolz|GK|Germany|wiki=Alexander Stolz
+33|Mario Gómez|FW|Germany|wiki=Mario Gómez
+35|Christian Träsch|MF|Germany|wiki=Christian Träsch
+36|Peter Perchtold|MF|Germany|wiki=Peter Perchtold
+39|Sergiu Radu|FW|Romania|wiki=Sergiu Radu|club=VfL Wolfsburg
+40|Julian Schuster|MF|Germany|wiki=Julian Schuster
+42|Marco Pischorn|DF|Germany|wiki=Marco Pischorn
+[left]
+38|David Pisot|DF|Germany|wiki=David Pisot|club=SC Paderborn
+-|Christian Gentner|MF|Germany|wiki=Christian Gentner|club=VfL Wolfsburg
+-|Danijel Ljuboja|FW|Serbia|wiki=Danijel Ljuboja|club=VfL Wolfsburg
+-|Élson|MF|Brazil|wiki=Élson|club=Goiás

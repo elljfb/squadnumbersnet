@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_RCD_Espanyol_season
+# verified: false
+# captain: Francisco
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Toni Jiménez|GK|Spain|wiki=Toni Jiménez
+2|Cristóbal|DF|Spain|wiki=Cristóbal Parralo
+3|Víctor Torres Mestre|DF|Spain|wiki=Víctor Torres Mestre
+4|Sebastián Herrera|DF|Spain|wiki=Sebastián Herrera (footballer, born 1969)
+5|Mauricio Pochettino|DF|Argentina|wiki=Mauricio Pochettino
+6|Adolfo Aldana|MF|Spain|wiki=Adolfo Aldana
+7|Alberto Toril|MF|Spain|wiki=Alberto Toril
+8|Luis Cembranos|MF|Spain|wiki=Luis Cembranos
+9|Nicolas Ouédec|FW|France|wiki=Nicolas Ouédec
+10|Branko Brnović|MF|FR Yugoslavia|wiki=Branko Brnović
+11|Jordi Lardín|FW|Spain|wiki=Jordi Lardín
+12|Nenad Pralija|MF|Croatia|wiki=Nenad Pralija
+13|Raúl Arribas|GK|Spain|wiki=Raúl Arribas
+14|Àlex Fernández|MF|Spain|wiki=Àlex Fernández Sánchez
+14|Pascal Olmeta|GK|France|wiki=Pascal Olmeta
+15|Goran Bogdanović|MF|FR Yugoslavia|wiki=Goran Bogdanović (footballer)
+16|Favio Fernández|MF|Argentina|wiki=Favio Fernández
+16|Florin Răducioiu|FW|Romania|wiki=Florin Răducioiu
+17|Pacheta|MF|Spain|wiki=Pacheta
+18|Nando|DF|Spain|wiki=Nando Muñoz
+19|Arteaga|MF|Spain|wiki=Arteaga (footballer, born 1969)
+20|Miguel Ángel Benítez|FW|Paraguay|wiki=Miguel Ángel Benítez Pavón
+21|Dominique Lemoine|MF|Belgium|wiki=Dominique Lemoine
+21|Miguel|DF|Spain|wiki=Miguel Hernández Sánchez
+22|Javi García|FW|Spain|wiki=Javi García (footballer, born 1969)
+23|Jaime Molina|DF|Spain|wiki=Jaime Molina
+23|Miodrag Anđelković|MF|FR Yugoslavia|wiki=Miodrag Anđelković
+24|Francisco|MF|Spain|wiki=Francisco López (footballer, born 1962)
+25|José Cobos|DF|France|wiki=José Cobos (footballer)
+26|Ángel Morales|MF|Spain|wiki=Ángel Morales (Spanish footballer)
+28|Toni Soldevilla|DF|Spain|wiki=Antonio Soldevilla
+29|Raúl Tamudo|FW|Spain|wiki=Raúl Tamudo
+-|Pedro Nieto|DF|Spain|wiki=Pedro Nieto

@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_SSC_Napoli_season
+# verified: false
+# captain: Paolo Cannavaro
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gennaro Iezzo|GK|Italy|wiki=Gennaro Iezzo
+2|Gianluca Grava|DF|Italy|wiki=Gianluca Grava
+3|Erminio Rullo|DF|Italy|wiki=Erminio Rullo
+4|Francesco Montervino|MF|Italy|wiki=Francesco Montervino
+5|Fabio Gatti|MF|Italy|wiki=Fabio Gatti
+5|Michele Pazienza|MF|Italy|wiki=Michele Pazienza
+6|Rubén Maldonado|DF|Paraguay|wiki=Rubén Maldonado
+7|Ezequiel Lavezzi|FW|Argentina|wiki=Ezequiel Lavezzi
+8|Manuele Blasi|MF|Italy|wiki=Manuele Blasi
+9|Roberto Sosa|FW|Argentina|wiki=Roberto Sosa (Argentine footballer)
+11|Emanuele Calaiò|FW|Italy|wiki=Emanuele Calaiò
+12|Biagio Del Giudice|GK|Italy|wiki=Biagio Del Giudice
+13|Fabiano Santacroce|DF|Italy|wiki=Fabiano Santacroce
+14|György Garics|DF|Austria|wiki=György Garics
+16|Andrea Cupi|DF|Italy|wiki=Andrea Cupi
+17|Marek Hamšík|MF|Slovakia|wiki=Marek Hamšík
+18|Mariano Bogliacino|MF|Uruguay|wiki=Mariano Bogliacino
+19|Mirko Savini|DF|Italy|wiki=Mirko Savini
+20|Roberto De Zerbi|FW|Italy|wiki=Roberto De Zerbi
+21|Maurizio Domizzi|DF|Italy|wiki=Maurizio Domizzi
+22|Matteo Gianello|GK|Italy|wiki=Matteo Gianello
+23|Walter Gargano|MF|Uruguay|wiki=Walter Gargano
+24|Samuele Dalla Bona|MF|Italy|wiki=Samuele Dalla Bona
+25|Marcelo Zalayeta|FW|Uruguay|wiki=Marcelo Zalayeta
+27|Marco Capparella|MF|Italy|wiki=Marco Capparella
+28|Paolo Cannavaro|DF|Italy|wiki=Paolo Cannavaro
+30|Nicolás Navarro|GK|Argentina|wiki=Nicolás Navarro (Argentine footballer)
+77|Daniele Mannini|MF|Italy|wiki=Daniele Mannini
+96|Matteo Contini|DF|Italy|wiki=Matteo Contini

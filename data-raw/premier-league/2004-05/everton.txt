@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Everton_F.C._season
+# verified: false
+# captain: David Weir
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Richard Wright|GK|England|wiki=Richard Wright (footballer)
+2|Steve Watson|DF|England|wiki=Steve Watson
+3|Alessandro Pistone|DF|Italy|wiki=Alessandro Pistone
+4|Alan Stubbs|DF|England|wiki=Alan Stubbs
+5|David Weir|DF|Scotland|wiki=David Weir (Scottish footballer)
+6|Mikel Arteta|MF|Spain|wiki=Mikel Arteta|club=Real Sociedad
+7|Marcus Bent|FW|England|wiki=Marcus Bent
+8|James Beattie|FW|England|wiki=James Beattie (footballer)
+9|Kevin Campbell|FW|England|wiki=Kevin Campbell (footballer)
+10|Duncan Ferguson|FW|Scotland|wiki=Duncan Ferguson
+11|James McFadden|FW|Scotland|wiki=James McFadden
+12|Li Tie|MF|China|wiki=Li Tie
+14|Kevin Kilbane|MF|Republic of Ireland|wiki=Kevin Kilbane
+15|Gary Naysmith|DF|Scotland|wiki=Gary Naysmith
+16|Thomas Gravesen|MF|Denmark|wiki=Thomas Gravesen
+17|Tim Cahill|MF|Australia|wiki=Tim Cahill (footballer)
+17|Tim Cahill|MF|Australia|wiki=Tim Cahill
+19|Nick Chadwick|FW|England|wiki=Nick Chadwick
+20|Joseph Yobo|DF|Nigeria|wiki=Joseph Yobo
+21|Leon Osman|MF|England|wiki=Leon Osman
+22|Tony Hibbert|DF|England|wiki=Tony Hibbert
+23|Eddy Bosnar|DF|Australia|wiki=Eddy Bosnar
+24|Guillaume Plessis|MF|France|wiki=Guillaume Plessis
+25|Nigel Martyn|GK|England|wiki=Nigel Martyn
+26|Lee Carsley|MF|Republic of Ireland|wiki=Lee Carsley
+31|James Vaughan|FW|England|wiki=James Vaughan (footballer, born 1988)
+[left]
+18|Wayne Rooney|FW|England|wiki=Wayne Rooney|club=Manchester United
+27|Peter Clarke|DF|England|wiki=Peter Clarke (footballer)|club=Blackpool

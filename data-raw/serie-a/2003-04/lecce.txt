@@ -1,0 +1,40 @@
+# source: https://it.wikipedia.org/wiki/Unione_Sportiva_Lecce_2003-2004
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Vincenzo Sicignano|GK|Italy|wiki=Vincenzo Sicignano
+2|Philippe Billy|DF|France|wiki=Philippe Billy
+4|Nicola Mariniello|MF|Italy
+5|Mariano Stendardo|DF|Italy|wiki=Mariano Stendardo
+6|Jorge Bolaño|MF|Colombia|wiki=Jorge Bolaño
+7|Valeri Božinov|FW|Bulgaria|wiki=Valeri Bojinov
+8|Daniele Franceschini|MF|Italy|wiki=Daniele Franceschini
+9|Mirko Vučinić|FW|Serbia and Montenegro|wiki=Mirko Vučinić
+10|Guillermo Giacomazzi|MF|Uruguay|wiki=Guillermo Giacomazzi
+11|Cesare Bovo|DF|Italy|wiki=Cesare Bovo
+12|Andrea Panico|GK|Italy
+13|Cristian Silvestri|DF|Italy|wiki=Cristian Silvestri
+14|Max Tonetto|DF|Italy|wiki=Max Tonetto
+15|Andrea Esposito|DF|Italy|wiki=Andrea Esposito
+17|Wilfried Dalmat|MF|France|wiki=Wilfried Dalmat
+18|Graziano Pellè|FW|Italy|wiki=Graziano Pellè
+19|Ernesto Chevantón|FW|Uruguay|wiki=Javier Chevantón
+20|Sebastiano Siviglia|DF|Italy|wiki=Sebastiano Siviglia
+21|Lorenzo Stovini|DF|Italy|wiki=Lorenzo Stovini
+23|Vukašin Poleksić|GK|Serbia and Montenegro|wiki=Vukašin Poleksić
+24|Cristian Daniel Ledesma|MF|Argentina|wiki=Cristian Ledesma (footballer, born 1982)
+25|Axel Konan|FW|Ivory Coast|wiki=Axel Cédric Konan
+26|Erminio Rullo|DF|Italy|wiki=Erminio Rullo
+27|Drissa Diarra|MF|Mali|wiki=Drissa Diarra (footballer, born 1985)
+29|Arnaud Kouyo|DF|Ivory Coast|wiki=Arnaud Kouyo
+77|Marco Cassetti|DF|Italy|wiki=Marco Cassetti
+81|Giuseppe Abruzzese|DF|Italy|wiki=Giuseppe Abruzzese
+[left]
+1|Marco Amelia|GK|Italy|wiki=Marco Amelia
+4|Luigi Piangerelli|MF|Italy|wiki=Luigi Piangerelli
+5|Alberto Savino|DF|Italy|wiki=Alberto Savino
+6|Alessandro Budel|MF|Italy|wiki=Alessandro Budel
+8|Sebastjan Cimirotič|FW|Slovenia|wiki=Sebastjan Cimirotič
+16|Marco Testa|MF|Italy
+28|Djuric Winklaar|MF|Netherlands|wiki=Djuric Winklaar

@@ -1,0 +1,148 @@
+{
+  "season": "2026-27",
+  "competition": "la-liga",
+  "team": "osasuna",
+  "source": "https://en.wikipedia.org/wiki/CA_Osasuna",
+  "verified": false,
+  "captain": "9n93gw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9n93gw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mjjzj6",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "64j5yz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "y5tygy",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "a857ga",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mksmty",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ssfhkz",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4dyyh7",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "p9xfh7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gfd877",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "nqw7p6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "wpsr5b",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "mq7nkg",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9d9gyw",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "43mtfe",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "j2rby6",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "jgnc4k",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "5wtdsp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "yp9vts",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xqgrdn",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "vcyr33",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "tm55kh",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "sf6w7z",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "pxtgfq",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "e3597d",
+      "status": "loaned-out",
+      "otherClub": "UD Logroñés"
+    },
+    {
+      "number": null,
+      "player": "hq2cq9",
+      "status": "loaned-out",
+      "otherClub": "Ibiza"
+    },
+    {
+      "number": null,
+      "player": "6bgz93",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Chelsea_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kepa Arrizabalaga|GK|Spain|wiki=Kepa Arrizabalaga
+2|Antonio Rüdiger|DF|Germany|wiki=Antonio Rüdiger
+3|Marcos Alonso|DF|Spain|wiki=Marcos Alonso (footballer, born 1990)
+5|Jorginho|MF|Italy|wiki=Jorginho (footballer, born December 1991)
+6|Danny Drinkwater|MF|England|wiki=Danny Drinkwater
+7|N'Golo Kanté|MF|France|wiki=N'Golo Kanté
+8|Ross Barkley|MF|England|wiki=Ross Barkley
+9|Gonzalo Higuaín|FW|Argentina|wiki=Gonzalo Higuaín
+10|Eden Hazard|MF|Belgium|wiki=Eden Hazard
+11|Pedro|MF|Spain|wiki=Pedro (footballer, born 1987)
+12|Ruben Loftus-Cheek|MF|England|wiki=Ruben Loftus-Cheek
+13|Willy Caballero|GK|Argentina|wiki=Willy Caballero
+17|Mateo Kovačić|MF|Croatia|wiki=Mateo Kovačić
+18|Olivier Giroud|FW|France|wiki=Olivier Giroud
+20|Callum Hudson-Odoi|MF|England|wiki=Callum Hudson-Odoi
+21|Davide Zappacosta|DF|Italy|wiki=Davide Zappacosta
+22|Willian|MF|Brazil|wiki=Willian (footballer, born 1988)
+24|Gary Cahill|DF|England|wiki=Gary Cahill
+27|Andreas Christensen|DF|Denmark|wiki=Andreas Christensen
+28|César Azpilicueta|DF|Spain|wiki=César Azpilicueta
+30|David Luiz|DF|Brazil|wiki=David Luiz
+31|Robert Green|GK|England|wiki=Robert Green
+33|Emerson|DF|Italy|wiki=Emerson Palmieri
+44|Ethan Ampadu|DF|Wales|wiki=Ethan Ampadu
+51|Conor Gallagher|MF|England|wiki=Conor Gallagher
+52|Jamie Cumming|GK|England|wiki=Jamie Cumming
+53|Marc Guehi|DF|England|wiki=Marc Guehi
+55|George McEachran|MF|England|wiki=George McEachran
+59|Marcin Bułka|GK|Poland|wiki=Marcin Bułka

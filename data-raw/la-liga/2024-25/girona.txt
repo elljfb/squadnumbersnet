@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Girona_FC_season
+# verified: false
+# captain: Arnau Martínez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Juan Carlos|GK|Spain|wiki=Juan Carlos (footballer, born 1988)
+3|Miguel Gutiérrez|DF|Spain|wiki=Miguel Gutiérrez (footballer, born 2001)
+4|Arnau Martínez|DF|Spain|wiki=Arnau Martínez
+5|David López|DF|Spain|wiki=David López (footballer, born 1989)
+6|Donny van de Beek|MF|Netherlands|wiki=Donny van de Beek
+7|Cristhian Stuani|FW|Uruguay|wiki=Cristhian Stuani
+8|Viktor Tsyhankov|FW|Ukraine|wiki=Viktor Tsyhankov
+9|Abel Ruiz|FW|Spain|wiki=Abel Ruiz
+10|Yáser Asprilla|FW|Colombia|wiki=Yáser Asprilla
+11|Arnaut Danjuma|FW|Netherlands|wiki=Arnaut Danjuma|club=Villarreal
+12|Arthur|MF|Brazil|wiki=Arthur Melo|club=Juventus
+13|Paulo Gazzaniga|GK|Argentina|wiki=Paulo Gazzaniga
+14|Oriol Romeu|MF|Spain|wiki=Oriol Romeu|club=Barcelona
+15|Juanpe|DF|Spain|wiki=Juanpe (footballer, born 1991)
+16|Alejandro Francés|DF|Spain|wiki=Alejandro Francés
+17|Daley Blind|DF|Netherlands|wiki=Daley Blind
+18|Ladislav Krejčí|DF|Czech Republic|wiki=Ladislav Krejčí (footballer, born 1999)
+19|Bojan Miovski|FW|North Macedonia|wiki=Bojan Miovski
+20|Bryan Gil|FW|Spain|wiki=Bryan Gil|club=Tottenham Hotspur
+21|Yangel Herrera|MF|Venezuela|wiki=Yangel Herrera
+22|Jhon Solís|MF|Colombia|wiki=Jhon Solís (footballer, born 2004)
+23|Iván Martín|MF|Spain|wiki=Iván Martín (footballer, born 1999)
+24|Portu|FW|Spain|wiki=Portu
+25|Pau López|GK|Spain|wiki=Pau López
+27|Gabriel Misehouy|FW|Netherlands|wiki=Gabriel Misehouy
+[loaned-out]
+-|Ibrahima Kébé|MF|Mali|wiki=Ibrahima Kébé (footballer)|club=Lommel
+-|Ilyas Chaira|FW|Morocco|wiki=Ilyas Chaira|club=Oviedo
+-|Joel Roca|FW|Spain|wiki=Joel Roca|club=Mirandés
+-|Toni Fuidias|GK|Spain|wiki=Toni Fuidias|club=Cartagena
+-|Valery Fernández|DF|Spain|wiki=Valery Fernández|club=Mallorca

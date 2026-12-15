@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Sevilla_FC_season
+# verified: false
+# captain: José Antonio Reyes
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Rico|GK|Spain|wiki=Sergio Rico
+2|Benoît Trémoulinas|DF|France|wiki=Benoît Trémoulinas
+3|Adil Rami|DF|France|wiki=Adil Rami
+4|Grzegorz Krychowiak|MF|Poland|wiki=Grzegorz Krychowiak
+5|Timothée Kolodziejczak|DF|France|wiki=Timothée Kolodziejczak
+6|Daniel Carriço|DF|Portugal|wiki=Daniel Carriço
+7|Michael Krohn-Dehli|MF|Denmark|wiki=Michael Krohn-Dehli
+8|Vicente Iborra|MF|Spain|wiki=Vicente Iborra
+9|Kevin Gameiro|FW|France|wiki=Kevin Gameiro
+10|José Antonio Reyes|MF|Spain|wiki=José Antonio Reyes
+11|Ciro Immobile|FW|Italy|wiki=Ciro Immobile
+11|Juan Muñoz|FW|Spain|wiki=Juan Muñoz Muñoz
+12|Gaël Kakuta|MF|DR Congo|wiki=Gaël Kakuta
+13|Beto|GK|Portugal|wiki=Beto (Portuguese footballer, born 1982)
+13|Beto|GK|Portugal|wiki=Beto (footballer, born 1982)
+14|Sebastián Cristóforo|MF|Uruguay|wiki=Sebastián Cristóforo
+15|Steven Nzonzi|MF|France|wiki=Steven Nzonzi
+16|Federico Fazio|DF|Argentina|wiki=Federico Fazio
+16|Luismi|MF|Spain|wiki=Luismi (footballer, born 1992)
+17|Diogo Figueiras|DF|Portugal|wiki=Diogo Figueiras
+17|Marco Andreolli|DF|Italy|wiki=Marco Andreolli|club=Internazionale
+18|Sergio Escudero|DF|Spain|wiki=Sergio Escudero (footballer, born 1989)
+19|Éver Banega|MF|Argentina|wiki=Éver Banega
+20|Vitolo|MF|Spain|wiki=Vitolo (footballer, born 1989)
+21|Nicolás Pareja|DF|Argentina|wiki=Nicolás Pareja
+22|Yevhen Konoplyanka|MF|Ukraine|wiki=Yevhen Konoplyanka
+23|Coke|DF|Spain|wiki=Coke (footballer)
+24|Fernando Llorente|FW|Spain|wiki=Fernando Llorente
+25|Mariano|DF|Brazil|wiki=Mariano Ferreira Filho
+25|Mariano|DF|Brazil|wiki=Mariano (footballer, born 1986)
+26|David Carmona|DF|Spain|wiki=David Carmona Sierra
+27|Antonio Cotán|MF|Spain|wiki=Antonio Cotán
+28|Carlos Fernández|FW|Spain|wiki=Carlos Fernández Luna
+29|José Matos|DF|Spain|wiki=José Joaquín Matos García
+31|David Soria|GK|Spain|wiki=David Soria
+34|Diego González|DF|Spain|wiki=Diego González Polanco
+36|Curro|MF|Spain|wiki=Curro (footballer, born 1996)

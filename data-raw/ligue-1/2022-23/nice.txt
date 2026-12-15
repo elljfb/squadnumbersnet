@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_OGC_Nice_season
+# verified: false
+# captain: Dante
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kasper Schmeichel|GK|Denmark|wiki=Kasper Schmeichel
+4|Dante|DF|Brazil|wiki=Dante (footballer)
+5|Flavius Daniliuc|DF|Austria|wiki=Flavius Daniliuc
+7|Andy Delort|FW|Algeria|wiki=Andy Delort
+8|Pablo Rosario|MF|Netherlands|wiki=Pablo Rosario
+9|Terem Moffi|FW|Nigeria|wiki=Terem Moffi|club=Lorient
+10|Alexis Claude-Maurice|FW|France|wiki=Alexis Claude-Maurice
+10|Sofiane Diop|MF|France|wiki=Sofiane Diop
+11|Amine Gouiri|FW|Algeria|wiki=Amine Gouiri
+11|Ross Barkley|MF|England|wiki=Ross Barkley
+14|Billal Brahimi|MF|Algeria|wiki=Billal Brahimi
+15|Joe Bryan|DF|England|wiki=Joe Bryan|club=Fulham
+16|Aaron Ramsey|MF|Wales|wiki=Aaron Ramsey
+18|Rareș Ilie|MF|Romania|wiki=Rareș Ilie
+19|Khéphren Thuram|MF|France|wiki=Khéphren Thuram
+20|Youcef Atal|DF|Algeria|wiki=Youcef Atal
+21|Alexis Beka Beka|MF|France|wiki=Alexis Beka Beka
+22|Calvin Stengs|MF|Netherlands|wiki=Calvin Stengs
+23|Jordan Lotomba|DF|Switzerland|wiki=Jordan Lotomba
+24|Gaëtan Laborde|FW|France|wiki=Gaëtan Laborde
+25|Jean-Clair Todibo|DF|France|wiki=Jean-Clair Todibo
+26|Melvin Bard|DF|France|wiki=Melvin Bard
+28|Hicham Boudaoui|MF|Algeria|wiki=Hicham Boudaoui
+29|Nicolas Pépé|FW|Ivory Coast|wiki=Nicolas Pépé|club=Arsenal
+31|Théo Trinker|MF|France
+33|Antoine Mendy|DF|Italy|wiki=Antoine Mendy (footballer)
+35|Badredine Bouanani|MF|France|wiki=Badredine Bouanani
+37|Reda Belahyane|MF|France|wiki=Reda Belahyane
+38|Ayoub Amraoui|DF|Morocco|wiki=Ayoub Amraoui
+40|Andréa Dacourt|MF|France|wiki=Andréa Dacourt
+42|Mattia Viti|DF|Italy|wiki=Mattia Viti
+55|Youssouf Ndayishimiye|DF|Burundi|wiki=Youssouf Ndayishimiye
+77|Teddy Boulhendi|GK|Algeria
+90|Marcin Bułka|GK|Poland|wiki=Marcin Bułka
+99|Mario Lemina|MF|Gabon|wiki=Mario Lemina
+[loaned-out]
+-|Evann Guessand|FW|France|wiki=Evann Guessand|club=Nantes
+-|Jean N'Guessan|MF|Ivory Coast|wiki=Jean N'Guessan (footballer)|club=Nîmes
+-|Justin Smith|DF|Canada|wiki=Justin Smith (soccer)|club=Quevilly-Rouen
+-|Kasper Dolberg|FW|Denmark|wiki=Kasper Dolberg|club=1899 Hoffenheim
+-|Kouadio Ange Ahoussou|DF|Ivory Coast|club=Châteauroux
+-|Robson Bambu|DF|Brazil|wiki=Robson Bambu|club=Vasco da Gama

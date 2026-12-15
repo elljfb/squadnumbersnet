@@ -1,0 +1,236 @@
+{
+  "season": "2015-16",
+  "competition": "bundesliga",
+  "team": "hoffenheim",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_TSG_1899_Hoffenheim_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "22ky9c",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8jetsf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "dhvcnz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3jwet3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "669dz3",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "cckgky",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "tmxgdw",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "w74zb4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "w2as4w",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "fpt7yn",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2tqkny",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "rjmphb",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "73kkv7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bvhraa",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "cj9nc5",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6h243k",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2hztmc",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wk7sq9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "785eyy",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dd3kgs",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "t4demh",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "s55tfd",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6q3tc8",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "aj4yf7",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "3adwjc",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rr8wwv",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "a4979t",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "ej98yx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rxbpyp",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9r4bas",
+      "status": "left",
+      "otherClub": "1. FC Kaiserslautern",
+      "otherTeam": "kaiserslautern"
+    },
+    {
+      "number": null,
+      "player": "5jgy27",
+      "status": "left",
+      "otherClub": "Lechia Gdańsk"
+    },
+    {
+      "number": null,
+      "player": "rcrp7f",
+      "status": "left",
+      "otherClub": "Austria Wien"
+    },
+    {
+      "number": null,
+      "player": "bkqs6v",
+      "status": "left",
+      "otherClub": "FSV Frankfurt"
+    },
+    {
+      "number": null,
+      "player": "kndw8j",
+      "status": "left",
+      "otherClub": "Grêmio"
+    },
+    {
+      "number": null,
+      "player": "cw8dqv",
+      "status": "left",
+      "otherClub": "Santa Cruz"
+    },
+    {
+      "number": null,
+      "player": "8rtb6a",
+      "status": "left",
+      "otherClub": "FSV Frankfurt"
+    },
+    {
+      "number": null,
+      "player": "ph88af",
+      "status": "left",
+      "otherClub": "VfL Bochum",
+      "otherTeam": "bochum"
+    },
+    {
+      "number": null,
+      "player": "8hzxb9",
+      "status": "left",
+      "otherClub": "SC Freiburg",
+      "otherTeam": "freiburg"
+    },
+    {
+      "number": null,
+      "player": "8nw7ra",
+      "status": "left",
+      "otherClub": "Universidad San Martín"
+    },
+    {
+      "number": null,
+      "player": "rqpy69",
+      "status": "left",
+      "otherClub": "Fortuna Düsseldorf",
+      "otherTeam": "fortuna-dusseldorf"
+    },
+    {
+      "number": null,
+      "player": "5wmnj6",
+      "status": "left",
+      "otherClub": "Lechia Gdańsk"
+    },
+    {
+      "number": null,
+      "player": "8v25e4",
+      "status": "left",
+      "otherClub": "VfL Osnabrück"
+    }
+  ]
+}

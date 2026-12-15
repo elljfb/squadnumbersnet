@@ -1,0 +1,25 @@
+---
+import TeamMark from './TeamMark.astro';
+import { url, type Team } from '../lib/data';
+
+interface Props {
+  teams: Team[];
+  /** Line under the name: stadium (default), city, or custom text per team id. */
+  sub?: 'stadium' | 'city' | Record<string, string>;
+  /** Team ids to tag as promoted. */
+  promoted?: string[];
+}
+const { teams, sub = 'stadium', promoted = [] } = Astro.props;
+const subOf = (t: Team) => (typeof sub === 'string' ? t[sub] : sub[t.id]);
+---
+<div class="grid teams">
+  {teams.map((t) => (
+    <a class="team-card" href={url.team(t)}>
+      <TeamMark team={t} />
+      <span>
+        {t.name} {promoted.includes(t.id) && <span class="tag new">Promoted</span>}
+        {subOf(t) && <small>{subOf(t)}</small>}
+      </span>
+    </a>
+  ))}
+</div>

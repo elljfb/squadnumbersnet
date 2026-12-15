@@ -1,0 +1,55 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season
+# verified: false
+# captain: Giovanni Di Lorenzo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alex Meret|GK|Italy|wiki=Alex Meret
+3|Miguel Gutiérrez|DF|Spain|wiki=Miguel Gutiérrez (footballer, born 2001)
+4|Alessandro Buongiorno|DF|Italy|wiki=Alessandro Buongiorno
+5|Juan Jesus|DF|Brazil|wiki=Juan Jesus
+6|Billy Gilmour|MF|Scotland|wiki=Billy Gilmour
+7|David Neres|FW|Brazil|wiki=David Neres
+8|Scott McTominay|MF|Scotland|wiki=Scott McTominay
+9|Romelu Lukaku|FW|Belgium|wiki=Romelu Lukaku
+11|Kevin De Bruyne|MF|Belgium|wiki=Kevin De Bruyne
+13|Amir Rrahmani|DF|Kosovo|wiki=Amir Rrahmani
+14|Nikita Contini|GK|Italy|wiki=Nikita Contini
+17|Mathías Olivera|DF|Uruguay|wiki=Mathías Olivera
+19|Rasmus Højlund|FW|Denmark|wiki=Rasmus Højlund|club=Manchester United
+20|Eljif Elmas|MF|North Macedonia|wiki=Eljif Elmas|club=RB Leipzig
+21|Matteo Politano|FW|Italy|wiki=Matteo Politano
+22|Giovanni Di Lorenzo|DF|Italy|wiki=Giovanni Di Lorenzo
+23|Giovane|FW|Brazil|wiki=Giovane (footballer, born 2003)
+26|Antonio Vergara|MF|Italy|wiki=Antonio Vergara
+27|Alisson Santos|FW|Brazil|wiki=Alisson Santos|club=Sporting CP
+27|Lorenzo Lucca|FW|Italy|wiki=Lorenzo Lucca
+30|Pasquale Mazzocchi|DF|Italy|wiki=Pasquale Mazzocchi
+31|Sam Beukema|DF|Netherlands|wiki=Sam Beukema
+32|Vanja Milinković-Savić|GK|Serbia|wiki=Vanja Milinković-Savić|club=Torino
+35|Luca Marianucci|DF|Italy|wiki=Luca Marianucci
+37|Leonardo Spinazzola|DF|Italy|wiki=Leonardo Spinazzola
+68|Stanislav Lobotka|MF|Slovakia|wiki=Stanislav Lobotka
+69|Giuseppe Ambrosino|FW|Italy|wiki=Giuseppe Ambrosino
+70|Noa Lang|FW|Netherlands|wiki=Noa Lang
+99|André-Frank Zambo Anguissa|MF|Cameroon|wiki=Frank Anguissa
+[loaned-out]
+-|Alessandro Zanoli|DF|Italy|wiki=Alessandro Zanoli|club=Udinese
+-|Alessio Zerbin|FW|Italy|wiki=Alessio Zerbin|club=Cremonese
+-|Antonio Cioffi|FW|Italy|wiki=Antonio Cioffi|club=Latina
+-|Claudio Turi|GK|Italy|wiki=Claudio Turi|club=Team Altamura
+-|Coli Saco|MF|Mali|wiki=Coli Saco|club=Casertana
+-|Cyril Ngonge|FW|Belgium|wiki=Cyril Ngonge|club=Espanyol
+-|Emanuele Rao|FW|Italy|wiki=Emanuele Rao|club=Bari
+-|Gennaro Iaccarino|MF|Italy|wiki=Gennaro Iaccarino|club=Arezzo
+-|Gianluca Vigliotti|FW|Italy|wiki=Gianluca Vigliotti|club=Pineto
+-|Giovanni Simeone|FW|Argentina|wiki=Giovanni Simeone|club=Torino
+-|Jens Cajuste|MF|Sweden|wiki=Jens Cajuste|club=Ipswich Town
+-|Jesper Lindstrøm|FW|Denmark|wiki=Jesper Lindstrøm|club=VfL Wolfsburg
+-|Lorenzo Russo|MF|Italy|wiki=Lorenzo Russo|club=Guidonia Montecelio
+-|Lorenzo Sgarbi|FW|Italy|wiki=Lorenzo Sgarbi|club=Pescara
+-|Luigi D'Avino|DF|Italy|wiki=Luigi D'Avino|club=Giugliano
+-|Luis Hasa|FW|Italy|wiki=Luis Hasa|club=Carrarese
+-|Michael Folorunsho|MF|Italy|wiki=Michael Folorunsho|club=Cagliari
+-|Nosa Edward Obaretin|DF|Italy|wiki=Nosa Edward Obaretin|club=Empoli
+-|Rafa Marín|DF|Spain|wiki=Rafa Marín|club=Villarreal
+-|Walid Cheddira|FW|Morocco|wiki=Walid Cheddira|club=Lecce

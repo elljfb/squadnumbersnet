@@ -1,0 +1,223 @@
+{
+  "season": "2024-25",
+  "competition": "la-liga",
+  "team": "betis",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Real_Betis_season",
+  "verified": false,
+  "captain": "46fk52",
+  "entries": [
+    {
+      "number": 1,
+      "player": "pesxnt",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "fdyrhp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "x4hsnt",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pzhbhp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "dc4dym",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "26qq63",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "4mrz38",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 7,
+      "player": "tc7yps",
+      "status": "squad",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    },
+    {
+      "number": 9,
+      "player": "2ysk6v",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fqkvye",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "n4ady9",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "5pzxgw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "d35k4k",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6x953q",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6hhqxd",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mrgngv",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "k73d7y",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "t35bnf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "n9v9da",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ahc7fq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "3na7tg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3rvdjn",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "46fk52",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "nbgm4j",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "e7tdqa",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "dnmw8k",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "gpbt96",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "ejvvc9",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "b4k4aj",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "phg37c",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "fe5247",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tzb439",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9ezayg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "8bdyg2",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "gzsz7y",
+      "status": "loaned-out",
+      "otherClub": "Al-Kholood"
+    },
+    {
+      "number": null,
+      "player": "xx3chb",
+      "status": "loaned-out",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": null,
+      "player": "jp6vn9",
+      "status": "loaned-out",
+      "otherClub": "Celta Vigo",
+      "otherTeam": "celta-vigo"
+    },
+    {
+      "number": null,
+      "player": "ry23c2",
+      "status": "loaned-out",
+      "otherClub": "Red Star Belgrade"
+    },
+    {
+      "number": null,
+      "player": "654aqx",
+      "status": "loaned-out",
+      "otherClub": "Almere City"
+    },
+    {
+      "number": null,
+      "player": "bhrn3q",
+      "status": "loaned-out",
+      "otherClub": "Hércules",
+      "otherTeam": "hercules"
+    }
+  ]
+}

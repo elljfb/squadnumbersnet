@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Getafe_CF_season
+# verified: false
+# captain: Jorge Molina
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Leandro Chichizola|GK|Argentina|wiki=Leandro Chichizola
+2|Djené Dakonam|DF|Togo|wiki=Djené Dakonam
+3|Vitorino Antunes|DF|Portugal|wiki=Vitorino Antunes
+4|Bruno|DF|Spain|wiki=Bruno González Cabrera
+4|Erick Cabaco|DF|Uruguay|wiki=Erick Cabaco
+5|Markel Bergara|MF|Spain|wiki=Markel Bergara
+5|Peter Etebo|MF|Nigeria|wiki=Peter Etebo|club=Stoke City
+6|Chema|DF|Spain|wiki=Chema (footballer, born 1992)
+6|Leandro Cabrera|DF|Uruguay|wiki=Leandro Cabrera
+7|Jaime Mata|FW|Spain|wiki=Jaime Mata
+8|Francisco Portillo|MF|Spain|wiki=Francisco Portillo (footballer, born 1990)
+9|Ángel|FW|Spain|wiki=Ángel Rodríguez (footballer, born 1987)
+10|Enric Gallego|FW|Spain|wiki=Enric Gallego
+11|Amath Ndiaye|FW|Senegal|wiki=Amath Ndiaye
+12|Allan Nyom|DF|Cameroon|wiki=Allan Nyom
+13|David Soria|GK|Spain|wiki=David Soria
+14|Deyverson|FW|Brazil|wiki=Deyverson|club=Palmeiras
+14|Raúl García|DF|Spain|wiki=Raúl García (footballer, born 1989)
+15|Marc Cucurella|DF|Spain|wiki=Marc Cucurella
+16|Xabier Etxeita|DF|Spain|wiki=Xabier Etxeita
+17|Mathías Olivera|DF|Uruguay|wiki=Mathías Olivera
+18|Mauro Arambarri|MF|Uruguay|wiki=Mauro Arambarri
+19|Jorge Molina|FW|Spain|wiki=Jorge Molina Vidal
+20|Nemanja Maksimović|MF|Serbia|wiki=Nemanja Maksimović
+21|Fayçal Fajr|MF|Morocco|wiki=Fayçal Fajr
+22|Damián Suárez|DF|Uruguay|wiki=Damián Suárez
+23|Jason|MF|Spain|wiki=Jason (Spanish footballer)|club=Valencia
+24|David Timor|MF|Spain|wiki=David Timor
+25|Kenedy|MF|Brazil|wiki=Kenedy (footballer)|club=Chelsea
+26|Hugo Duro|FW|Spain|wiki=Hugo Duro
+28|Florent Poulolo|DF|France|wiki=Florent Poulolo
+-|Filip Manojlović|GK|Serbia|wiki=Filip Manojlović
+[loaned-out]
+-|Álvaro Jiménez|MF|Spain|wiki=Álvaro José Jiménez Guerrero|club=Albacete
+-|Ignasi Miquel|DF|Spain|wiki=Ignasi Miquel|club=Girona
+-|Iván Alejo|MF|Spain|wiki=Iván Alejo|club=Cádiz
+-|Jack Harper|FW|Scotland|wiki=Jack Harper (footballer)|club=Alcorcón
+-|José Lazo|MF|Spain|wiki=José Lazo|club=Almería
+-|Merveil Ndockyt|MF|Congo|wiki=Merveil Ndockyt|club=NK Osijek
+-|Rubén Yáñez|GK|Spain|wiki=Rubén Yáñez|club=Huesca

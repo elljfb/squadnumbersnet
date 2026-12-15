@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_AS_Saint-%C3%89tienne_season
+# verified: false
+# captain: Loïc Perrin
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+4|Kurt Zouma|DF|France|wiki=Kurt Zouma
+6|Jérémy Clément|MF|France|wiki=Jérémy Clément
+7|Pierre-Emerick Aubameyang|FW|Gabon|wiki=Pierre-Emerick Aubameyang
+9|Max Gradel|FW|Ivory Coast|wiki=Max Gradel
+10|Renaud Cohade|MF|France|wiki=Renaud Cohade
+11|Yohan Mollo|MF|France|wiki=Yohan Mollo|club=Nancy
+12|Jean-Pascal Mignot|DF|France|wiki=Jean-Pascal Mignot
+13|Faouzi Ghoulam|DF|Algeria|wiki=Faouzi Ghoulam
+14|Brandão|FW|Brazil|wiki=Brandão (footballer born 1980)
+15|Andreas Laudrup|FW|Denmark|wiki=Andreas Laudrup|club=FC Nordsjælland
+16|Stéphane Ruffier|GK|France|wiki=Stéphane Ruffier
+17|Kévin Mayi|FW|France|wiki=Kévin Mayi
+18|Fabien Lemoine|MF|France|wiki=Fabien Lemoine
+19|Josuha Guilavogui|MF|France|wiki=Josuha Guilavogui
+20|Jonathan Brison|DF|France|wiki=Jonathan Brison
+21|Romain Hamouma|MF|France|wiki=Romain Hamouma
+22|Danijel Aleksić|FW|Serbia|wiki=Danijel Aleksić
+24|Loïc Perrin|DF|France|wiki=Loïc Perrin
+25|Bănel Nicoliță|MF|Romania|wiki=Bănel Nicoliță
+26|Moustapha Bayal|DF|Senegal|wiki=Moustapha Bayal Sall
+27|Mathieu Bodmer|MF|France|wiki=Mathieu Bodmer
+28|Ismaël Diomande|MF|Ivory Coast|wiki=Ismaël Diomandé (footballer, born 1992)
+29|François Clerc|DF|France|wiki=François Clerc
+30|Jessy Moulin|GK|France|wiki=Jessy Moulin
+40|Pape Coulibaly|GK|Senegal|wiki=Abdoulaye Coulibaly (footballer born 1988)
+[loaned-out]
+-|Florentin Pogba|DF|Guinea|wiki=Florentin Pogba|club=Sedan
+-|Guirane N'Daw|DF|Senegal|wiki=Guirane N'Daw|club=Ipswich Town
+-|Idriss Saadi|FW|France|wiki=Idriss Saadi|club=Gazélec Ajaccio
+-|Lynel Kitambala|FW|France|wiki=Lynel Kitambala|club=Dynamo Dresden
+-|Yoric Ravet|MF|France|wiki=Yoric Ravet|club=Angers

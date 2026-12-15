@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/RCD_Espanyol
+# verified: false
+# captain: Leandro Cabrera
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Ángel Fortuño|GK|Spain|wiki=Ángel Fortuño
+2|Andoni Gorosabel|DF|Spain|wiki=Andoni Gorosabel|club=Athletic Bilbao
+3|Quilindschy Hartman|DF|Netherlands|wiki=Quilindschy Hartman|club=Burnley
+4|Urko González de Zárate|MF|Spain|wiki=Urko González de Zárate
+5|Clemens Riedel|DF|Germany|wiki=Clemens Riedel
+6|Leandro Cabrera|DF|Uruguay|wiki=Leandro Cabrera
+7|Javi Puado|FW|Spain|wiki=Javi Puado
+8|Edu Expósito|MF|Spain|wiki=Edu Expósito
+9|Roberto Fernández|FW|Spain|wiki=Roberto Fernández (footballer, born 2002)
+10|Pol Lozano|MF|Spain|wiki=Pol Lozano
+11|Pere Milla|FW|Spain|wiki=Pere Milla
+13|Marko Dmitrović|GK|Serbia|wiki=Marko Dmitrović
+14|Unai Nuñez|DF|Spain|wiki=Unai Nuñez|club=Celta
+15|Bryan Zaragoza|FW|Spain|wiki=Bryan Zaragoza|club=Bayern Munich
+16|Vanja Drkušić|DF|Slovenia|wiki=Vanja Drkušić|club=Zenit Saint Petersburg
+17|Jofre Carreras|FW|Spain|wiki=Jofre Carreras
+18|Marcos Fernández|FW|Spain|wiki=Marcos Fernández (footballer, born May 2003)
+19|Kike García|FW|Spain|wiki=Kike García (Spanish footballer)
+20|Gabriel Moscardo|MF|Brazil|wiki=Gabriel Moscardo|club=Paris Saint-Germain
+21|Roger Hinojo|DF|Spain|wiki=Roger Hinojo
+22|Álex Calatrava|MF|Spain|wiki=Álex Calatrava (footballer)
+23|Omar El Hilali|DF|Morocco|wiki=Omar El Hilali
+24|Tyrhys Dolan|FW|England|wiki=Tyrhys Dolan
+26|Rafel Bauzà|MF|Spain|wiki=Rafel Bauzà
+28|Javi Hernández|FW|Spain|wiki=Javi Hernández (footballer, born 2004)
+[loaned-out]
+-|Antoniu Roca|FW|Spain|wiki=Antoniu Roca|club=Mallorca
+-|José Gragera|MF|Spain|wiki=José Gragera|club=Burgos
+-|José Salinas|DF|Spain|wiki=José Salinas (footballer)|club=Málaga
+-|Omar Sadik|FW|Morocco|wiki=Omar Sadik|club=Ceuta

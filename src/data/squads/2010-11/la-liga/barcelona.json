@@ -1,0 +1,109 @@
+{
+  "season": "2010-11",
+  "competition": "la-liga",
+  "team": "barcelona",
+  "source": "https://en.wikipedia.org/wiki/2010%E2%80%9311_FC_Barcelona_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "9n9js7",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "9c5jnr",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6rgz2v",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "p92rwf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "48vwpg",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jamav9",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gxg2hj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5feh25",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "s9mma7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "r32vyz",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "yazp7v",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "n9dqq8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4ex8jq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "4fgebz",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "3hwr3e",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "n5xfkp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ww9nc7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7y75a7",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "3engfk",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "mvp43f",
+      "status": "squad"
+    }
+  ]
+}

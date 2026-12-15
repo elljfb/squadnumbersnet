@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/Hamburger_SV
+# verified: false
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Daniel Heuer Fernandes|GK|Portugal|wiki=Daniel Heuer Fernandes
+3|David Møller Wolfe|DF|Norway|wiki=David Møller Wolfe|club=Wolverhampton Wanderers
+4|Bilal Nadir|MF|Morocco|wiki=Bilal Nadir
+5|Martin Adeline|MF|France|wiki=Martin Adeline
+6|Albert Sambi Lokonga|MF|Belgium|wiki=Albert Sambi Lokonga
+7|Zakaria El Ouahdi|DF|Morocco|wiki=Zakaria El Ouahdi
+9|Terem Moffi|FW|Nigeria|wiki=Terem Moffi
+10|Immanuel Pherai|MF|Suriname|wiki=Immanuel Pherai
+11|Albert Grønbæk|MF|Denmark|wiki=Albert Grønbæk
+12|Sander Tangvik|GK|Norway|wiki=Sander Tangvik
+15|Yussuf Poulsen|FW|Denmark|wiki=Yussuf Poulsen
+17|Warmed Omari|DF|Comoros|wiki=Warmed Omari
+18|Bakery Jatta|FW|Gambia|wiki=Bakery Jatta
+19|Otto Stange|FW|Germany|wiki=Otto Stange
+20|Fábio Vieira|MF|Portugal|wiki=Fábio Vieira (footballer, born 2000)
+21|Nicolai Remberg|MF|Germany|wiki=Nicolai Remberg
+22|Kofi Amoako|MF|Germany|wiki=Kofi Amoako (footballer)
+23|Jordan Torunarigha|DF|Nigeria|wiki=Jordan Torunarigha
+24|Nicolás Capaldo|MF|Argentina|wiki=Nicolás Capaldo
+27|Patson Daka|FW|Zambia|wiki=Patson Daka
+28|Miro Muheim|DF|Switzerland|wiki=Miro Muheim
+33|Sebastiaan Bornauw|DF|Belgium|wiki=Sebastiaan Bornauw|club=Leeds United
+37|Louis Lemke|DF|Germany|wiki=Louis Lemke
+38|Alexander Røssing-Lelesiit|FW|Norway|wiki=Alexander Røssing-Lelesiit
+39|Joel Agyekum|DF|Germany|wiki=Joel Agyekum
+40|Elias Lahti|GK|Finland|wiki=Elias Lahti
+41|Fernando Dickes|GK|Germany|wiki=Fernando Dickes
+43|Shafiq Nandja|DF|Germany|wiki=Shafiq Nandja
+[loaned-out]
+-|Aboubaka Soumahoro|DF|France|wiki=Aboubaka Soumahoro|club=Mallorca
+-|Daniel Elfadli|MF|Libya|wiki=Daniel Elfadli|club=LASK
+-|Hannes Hermann|GK|Germany|wiki=Hannes Hermann|club=Jahn Regensburg
+-|Noah Katterbach|DF|Germany|wiki=Noah Katterbach|club=Eintracht Braunschweig
+-|Rayan Philippe|FW|France|wiki=Rayan Philippe|club=SC Paderborn

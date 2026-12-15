@@ -1,0 +1,160 @@
+{
+  "season": "1998-99",
+  "competition": "serie-a",
+  "team": "piacenza",
+  "source": "https://it.wikipedia.org/wiki/Piacenza_Football_Club_1998-1999",
+  "verified": false,
+  "captain": "88cdgw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "2gkrv7",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hv32ae",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "xckz52",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "88cdgw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mbp3gk",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5snamg",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "56sfx2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vgfaka",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "9apxcm",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jtqafb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "y79w3z",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "s7dnzd",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "e2psgj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zgddy3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4hpaha",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "92s3zj",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "76zstm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "k7gdzv",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "727yjs",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "k8n5sr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ecyd2w",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rzvskz",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jfsw5m",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ztaa9y",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "kdnp8r",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "8st5rp",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "2g86na",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "a33emy",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "8f6shb",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "mkjmy2",
+      "status": "left"
+    }
+  ]
+}

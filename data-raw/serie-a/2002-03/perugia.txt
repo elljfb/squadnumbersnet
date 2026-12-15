@@ -1,0 +1,42 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Perugia_2002-2003
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Željko Kalac|GK|Australia|wiki=Zeljko Kalac
+2|Zé Maria|DF|Brazil|wiki=Zé Maria (footballer, born 1973)
+3|Mauro Milanese|DF|Italy|wiki=Mauro Milanese
+4|Giovanni Tedesco|MF|Italy|wiki=Giovanni Tedesco
+6|Sean Sogliano|DF|Italy|wiki=Sean Sogliano
+7|Michele Tardioli|GK|Italy|wiki=Michele Tardioli
+8|Manuele Blasi|MF|Italy|wiki=Manuele Blasi
+10|Fabrizio Miccoli|FW|Italy|wiki=Fabrizio Miccoli
+11|Fabio Grosso|DF|Italy|wiki=Fabio Grosso
+12|Fabio Fiorentini|GK|Italy
+13|Roberto Baronio|MF|Italy|wiki=Roberto Baronio
+14|Raphael Galeri|FW|Belgium
+15|Giovanni Sulcis|MF|Italy|wiki=Giovanni Sulcis
+16|Kōnstantinos Loumpoutīs|DF|Greece|wiki=Kostas Louboutis
+17|Emanuele Berrettoni|FW|Italy|wiki=Emanuele Berrettoni
+18|Luigi Pagliuca|MF|Italy
+19|Christian Obodo|MF|Nigeria|wiki=Christian Obodo
+20|Massimiliano Fusani|MF|Italy|wiki=Massimiliano Fusani
+22|Marco Di Loreto|DF|Italy|wiki=Marco Di Loreto
+23|Zīsīs Vryzas|FW|Greece|wiki=Zisis Vryzas
+24|Rahman Rezaei|DF|Iran|wiki=Rahman Rezaei
+25|Luca Bisello Ragno|DF|Italy
+27|Sebastiano Rossi|GK|Italy|wiki=Sebastiano Rossi
+29|Andrea Caracciolo|FW|Italy|wiki=Andrea Caracciolo
+30|Michele Boldrini|MF|Italy
+31|William Viali|DF|Italy|wiki=William Viali
+32|Lorenzo Crocetti|FW|Italy
+34|Tiago Calvano|DF|Brazil|wiki=Tiago Calvano
+44|Fabio Gatti|MF|Italy|wiki=Fabio Gatti
+-|Adrian Nalați|DF|Romania|wiki=Adrian Nalați
+-|Daniele Di Camillo|MF|Italy
+-|Fabio Pessia|DF|Italy
+[left]
+9|Nicola Amoruso|FW|Italy|wiki=Nicola Amoruso
+-|Antonio Criniti|FW|Italy|wiki=Antonio Criniti
+-|Giuseppe Aprea|GK|Italy
+-|Paolo Zaccagnini|MF|Italy

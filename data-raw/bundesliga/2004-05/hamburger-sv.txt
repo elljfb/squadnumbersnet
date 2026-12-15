@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Hamburger_SV_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Martin Pieckenhagen|GK|Germany|wiki=Martin Pieckenhagen
+2|Björn Schlicke|DF|Germany|wiki=Björn Schlicke
+4|Bastian Reinhardt|DF|Germany|wiki=Bastian Reinhardt
+5|Daniel Van Buyten|DF|Belgium|wiki=Daniel Van Buyten
+6|Raphaël Wicky|MF|Switzerland|wiki=Raphaël Wicky
+7|Mehdi Mahdavikia|MF|Iran|wiki=Mehdi Mahdavikia
+8|Almami Moreira|MF|Portugal|wiki=Almami Moreira|club=Standard Liège
+10|Sergej Barbarez|FW|Bosnia and Herzegovina|wiki=Sergej Barbarez
+11|Benjamin Lauth|FW|Germany|wiki=Benjamin Lauth
+12|Sascha Kirschstein|GK|Germany|wiki=Sascha Kirschstein
+13|Leonhard Haas|MF|Germany|wiki=Leonhard Haas
+14|David Jarolím|MF|Czech Republic|wiki=David Jarolím
+15|Piotr Trochowski|MF|Germany|wiki=Piotr Trochowski
+16|René Klingbeil|DF|Germany|wiki=René Klingbeil
+17|Jean Carlos|DF|Brazil|wiki=Jean Carlos Dondé|club=Feyenoord
+18|Oliver Hampel|MF|Germany|wiki=Oliver Hampel
+19|Mustafa Kučuković|FW|Germany|wiki=Mustafa Kučuković
+21|Khalid Boulahrouz|DF|Netherlands|wiki=Khalid Boulahrouz
+22|Stefan Beinlich|MF|Germany|wiki=Stefan Beinlich
+23|Stefan Wächter|GK|Germany|wiki=Stefan Wächter
+24|Mišo Brečko|DF|Slovenia|wiki=Mišo Brečko
+25|Émile Mpenza|FW|Belgium|wiki=Émile Mpenza
+26|Boris Leschinski|DF|Germany|wiki=Boris Leschinski
+27|Alexander Laas|MF|Germany|wiki=Alexander Laas
+28|Collin Benjamin|DF|Namibia|wiki=Collin Benjamin
+30|Eren Şen|MF|Germany|wiki=Eren Şen
+31|Charles Takyi|MF|Ghana|wiki=Charles Takyi
+32|Naohiro Takahara|FW|Japan|wiki=Naohiro Takahara
+-|Rouwen Hennings|FW|Germany|wiki=Rouwen Hennings
+-|Sidney Sam|MF|Germany|wiki=Sidney Sam
+-|Volker Schmidt|DF|Germany|wiki=Volker Schmidt
+-|Wolfgang Hesl|GK|Germany|wiki=Wolfgang Hesl
+[left]
+3|Christian Rahn|DF|Germany|wiki=Christian Rahn|club=1. FC Köln
+9|Bernardo Romeo|FW|Argentina|wiki=Bernardo Romeo|club=Mallorca
+15|Stephan Kling|DF|Germany|wiki=Stephan Kling|club=1. FC Saarbrücken
+20|Vyacheslav Hleb|MF|Belarus|wiki=Vyacheslav Hleb|club=Grasshoppers
+-|Besart Berisha|FW|Serbia and Montenegro|wiki=Besart Berisha|club=Aalborg BK

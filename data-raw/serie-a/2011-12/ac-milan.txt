@@ -1,0 +1,44 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Milan_2011-2012
+# verified: false
+# captain: Massimo Ambrosini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Marco Amelia|GK|Italy|wiki=Marco Amelia
+4|Mark van Bommel|MF|Netherlands|wiki=Mark van Bommel
+5|Philippe Mexès|DF|France|wiki=Philippe Mexès
+7|Alexandre Pato|FW|Brazil|wiki=Alexandre Pato
+8|Gennaro Gattuso|MF|Italy|wiki=Gennaro Gattuso
+9|Filippo Inzaghi|FW|Italy|wiki=Filippo Inzaghi
+10|Clarence Seedorf|MF|Netherlands|wiki=Clarence Seedorf
+11|Zlatan Ibrahimović|FW|Sweden|wiki=Zlatan Ibrahimović
+13|Alessandro Nesta|DF|Italy|wiki=Alessandro Nesta
+14|Sulley Muntari|MF|Ghana|wiki=Sulley Muntari
+15|Djamel Mesbah|DF|Algeria|wiki=Djamel Mesbah
+16|Mathieu Flamini|MF|France|wiki=Mathieu Flamini
+18|Alberto Aquilani|MF|Italy|wiki=Alberto Aquilani
+19|Gianluca Zambrotta|DF|Italy|wiki=Gianluca Zambrotta
+20|Ignazio Abate|DF|Italy|wiki=Ignazio Abate
+21|Maxi López|FW|Argentina|wiki=Maxi López
+22|Antonio Nocerino|MF|Italy|wiki=Antonio Nocerino
+23|Massimo Ambrosini|MF|Italy|wiki=Massimo Ambrosini
+24|Rodney Strasser|MF|Sierra Leone|wiki=Rodney Strasser
+25|Daniele Bonera|DF|Italy|wiki=Daniele Bonera
+27|Kevin-Prince Boateng|MF|Ghana|wiki=Kevin-Prince Boateng
+28|Urby Emanuelson|MF|Netherlands|wiki=Urby Emanuelson
+30|Flavio Roma|GK|Italy|wiki=Flavio Roma
+32|Christian Abbiati|GK|Italy|wiki=Christian Abbiati
+33|Thiago Silva|DF|Brazil|wiki=Thiago Silva
+34|Bryan Cristante|MF|Italy|wiki=Bryan Cristante
+37|Alexander Merkel|MF|Germany|wiki=Aleksandr Merkel
+52|Mattia De Sciglio|DF|Italy|wiki=Mattia De Sciglio
+54|Simone Calvano|MF|Italy|wiki=Simone Calvano
+56|Simone Ganz|FW|Italy|wiki=Simone Andrea Ganz
+57|Mattia Valoti|MF|Italy|wiki=Mattia Valoti
+70|Robinho|FW|Brazil|wiki=Robinho
+76|Mario Yepes|DF|Colombia|wiki=Mario Yepes
+77|Luca Antonini|DF|Italy|wiki=Luca Antonini
+92|Stephan El Shaarawy|FW|Italy|wiki=Stephan El Shaarawy
+99|Antonio Cassano|FW|Italy|wiki=Antonio Cassano
+[left]
+2|Taye Taiwo|DF|Nigeria|wiki=Taye Taiwo

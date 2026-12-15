@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Olympique_de_Marseille_season
+# verified: false
+# captain: Leonardo Balerdi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gerónimo Rulli|GK|Argentina|wiki=Gerónimo Rulli
+3|Quentin Merlin|DF|France|wiki=Quentin Merlin
+4|Luiz Felipe|DF|Italy|wiki=Luiz Felipe (footballer, born March 1997)
+5|Leonardo Balerdi|DF|Argentina|wiki=Leonardo Balerdi
+6|Ulisses Garcia|DF|Switzerland|wiki=Ulisses Garcia
+7|Valentín Carboni|MF|Argentina|wiki=Valentín Carboni
+8|Neal Maupay|FW|France|wiki=Neal Maupay|club=Everton
+9|Amine Gouiri|FW|Algeria|wiki=Amine Gouiri
+9|Elye Wahi|FW|France|wiki=Elye Wahi
+10|Mason Greenwood|FW|Jamaica|wiki=Mason Greenwood
+11|Amine Harit|MF|Morocco|wiki=Amine Harit
+12|Jeffrey de Lange|GK|Netherlands|wiki=Jeffrey de Lange
+13|Derek Cornelius|DF|Canada|wiki=Derek Cornelius
+14|Faris Moumbagna|FW|Cameroon|wiki=Faris Moumbagna
+17|Jonathan Rowe|FW|England|wiki=Jonathan Rowe (footballer, born 2003)|club=Norwich City
+18|Bamo Meïté|DF|Ivory Coast|wiki=Bamo Meïté
+19|Geoffrey Kondogbia|MF|Central African Republic|wiki=Geoffrey Kondogbia
+20|Lilian Brassier|DF|France|wiki=Lilian Brassier
+21|Valentin Rongier|MF|France|wiki=Valentin Rongier
+22|Enzo Sternal|FW|France|wiki=Enzo Sternal
+22|Ismaël Bennacer|MF|Algeria|wiki=Ismaël Bennacer|club=Milan
+23|Pierre-Emile Højbjerg|MF|Denmark|wiki=Pierre-Emile Højbjerg|club=vice-captain
+25|Adrien Rabiot|MF|France|wiki=Adrien Rabiot
+26|Bilal Nadir|MF|Morocco|wiki=Bilal Nadir
+29|Pol Lirola|DF|Spain|wiki=Pol Lirola
+34|Robinio Vaz|FW|France|wiki=Robinio Vaz
+36|Rubén Blanco|GK|Spain|wiki=Rubén Blanco
+44|Luis Henrique|FW|Brazil|wiki=Luis Henrique (footballer, born 2001)
+48|Keyliane Abdallah|FW|France|wiki=Keyliane Abdallah
+50|Darryl Bakola|MF|France|wiki=Darryl Bakola
+51|Ismaël Koné|MF|Canada|wiki=Ismaël Koné
+62|Michael Amir Murillo|DF|Panama|wiki=Michael Amir Murillo
+77|Amar Dedić|DF|Bosnia and Herzegovina|wiki=Amar Dedić
+99|Chancel Mbemba|DF|DR Congo|wiki=Chancel Mbemba
+[loaned-out]
+-|Azzedine Ounahi|MF|Morocco|wiki=Azzedine Ounahi|club=Panathinaikos
+-|François Mughe|MF|Cameroon|wiki=François Mughe|club=Athens Kallithea
+-|Pau López|GK|Spain|wiki=Pau López|club=Toluca
+-|Samuel Gigot|DF|France|wiki=Samuel Gigot|club=Lazio
+-|Simon Ngapandouetnbu|GK|Cameroon|wiki=Simon Ngapandouetnbu|club=Nîmes

@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/1997%E2%80%9398_Barnsley_F.C._season
+# verified: false
+# captain: Neil Redfearn
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David Watson|GK|England|wiki=David Watson (footballer, born 1973)
+2|Nicky Eaden|DF|England|wiki=Nicky Eaden
+3|Matty Appleby|MF|England|wiki=Matty Appleby
+4|Darren Sheridan|MF|England|wiki=Darren Sheridan
+5|Adie Moses|DF|England|wiki=Adie Moses
+6|Arjan de Zeeuw|DF|Netherlands|wiki=Arjan de Zeeuw
+7|John Hendrie|FW|Scotland|wiki=John Hendrie (Scottish footballer)
+8|Neil Redfearn|MF|England|wiki=Neil Redfearn
+9|Paul Wilkinson|FW|England|wiki=Paul Wilkinson (footballer)
+10|Clint Marcelle|FW|Trinidad and Tobago|wiki=Clint Marcelle
+11|Neil Thompson|DF|England|wiki=Neil Thompson
+12|Andy Liddell|MF|Scotland|wiki=Andy Liddell
+13|Lars Leese|GK|Germany|wiki=Lars Leese
+14|Martin Bullock|MF|England|wiki=Martin Bullock
+15|Jovo Bosančić|MF|FR Yugoslavia|wiki=Jovo Bosančić
+17|Laurens ten Heuvel|FW|Netherlands|wiki=Laurens ten Heuvel
+18|Scott Jones|DF|England|wiki=Scott Jones (English footballer)
+19|Peter Shirtliff|DF|England|wiki=Peter Shirtliff
+21|Eric Tinkler|MF|South Africa|wiki=Eric Tinkler
+22|Georgi Hristov|FW|North Macedonia|wiki=Georgi Hristov (footballer, born 1976)
+23|Aleš Križan|DF|Slovenia|wiki=Aleš Križan
+24|Darren Barnard|DF|Wales|wiki=Darren Barnard
+25|Ashley Ward|FW|England|wiki=Ashley Ward
+26|Tony Bullock|GK|England|wiki=Tony Bullock
+27|Chris Morgan|DF|England|wiki=Chris Morgan (footballer)
+28|Luke Beckett|FW|England|wiki=Luke Beckett
+29|Peter Markstedt|DF|Sweden|wiki=Peter Markstedt
+30|Jan Åge Fjørtoft|FW|Norway|wiki=Jan Åge Fjørtoft
+31|Sean McClare|MF|England|wiki=Sean McClare
+[left]
+16|Steve Davis|DF|England|wiki=Steve Davis (footballer, born 1965)|club=Oxford United
+20|Dave Regis|FW|England|wiki=Dave Regis|club=Leyton Orient

@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Real_Betis_season
+# verified: false
+# captain: Joaquín
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Joel Robles|GK|Spain|wiki=Joel Robles
+2|Martín Montoya|DF|Spain|wiki=Martín Montoya
+3|Edgar González|DF|Spain|wiki=Edgar González (footballer, born 1997)
+4|Paul Akouokou|MF|Ivory Coast|wiki=Paul Akouokou
+5|Marc Bartra|DF|Spain|wiki=Marc Bartra
+6|Victor Ruiz|DF|Spain|wiki=Víctor Ruiz (footballer, born 1989)
+7|Juanmi|FW|Spain|wiki=Juanmi (footballer, born 1993)
+8|Nabil Fekir|FW|France|wiki=Nabil Fekir
+9|Borja Iglesias|FW|Spain|wiki=Borja Iglesias
+10|Sergio Canales|MF|Spain|wiki=Sergio Canales
+11|Cristian Tello|FW|Spain|wiki=Cristian Tello
+12|Willian José|FW|Brazil|wiki=Willian José|club=Real Sociedad
+13|Rui Silva|GK|Portugal|wiki=Rui Silva (footballer, born 1994)
+14|William Carvalho|MF|Portugal|wiki=William Carvalho
+15|Álex Moreno|DF|Spain|wiki=Álex Moreno (footballer)
+15|Álex Moreno|DF|Spain|wiki=Alexandre Moreno Lopera
+16|Germán Pezzella|DF|Argentina|wiki=Germán Pezzella
+16|Loren|FW|Spain|wiki=Loren Morón (footballer, born 1993)
+17|Joaquín|FW|Spain|wiki=Joaquín (footballer, born 1981)
+18|Andrés Guardado|MF|Mexico|wiki=Andrés Guardado
+19|Héctor Bellerín|DF|Spain|wiki=Héctor Bellerín|club=Arsenal
+20|Diego Lainez|FW|Mexico|wiki=Diego Lainez
+21|Guido Rodríguez|MF|Argentina|wiki=Guido Rodríguez
+22|Víctor Camarasa|MF|Spain|wiki=Víctor Camarasa
+23|Youssouf Sabaly|DF|Senegal|wiki=Youssouf Sabaly
+24|Aitor Ruibal|FW|Spain|wiki=Aitor Ruibal
+25|Claudio Bravo|GK|Chile|wiki=Claudio Bravo
+27|Rober|FW|Spain|wiki=Rober (footballer)
+28|Rodri|MF|Spain|wiki=Rodri (footballer, born 2000)
+33|Juan Miranda|DF|Spain|wiki=Juan Miranda (footballer)
+35|Raúl García|FW|Spain|wiki=Raúl García (footballer, born 2000)
+36|José Calderón|DF|Spain|wiki=José Manuel Calderón (footballer)
+37|Kike Hermoso|DF|Spain|wiki=Kike Hermoso
+[loaned-out]
+-|Dani Martín|GK|Spain|wiki=Dani Martín (footballer, born 1998)|club=Málaga

@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Newcastle_United_F.C._season
+# verified: false
+# captain: Alan Shearer
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+2|Stephen Carr|DF|Republic of Ireland|wiki=Stephen Carr
+3|Robbie Elliott|DF|England|wiki=Robbie Elliott
+4|Nicky Butt|MF|England|wiki=Nicky Butt
+5|Andy O'Brien|DF|Republic of Ireland|wiki=Andy O'Brien (footballer)
+6|Jean-Alain Boumsong|DF|France|wiki=Jean-Alain Boumsong
+7|Jermaine Jenas|MF|England|wiki=Jermaine Jenas
+8|Kieron Dyer|MF|England|wiki=Kieron Dyer
+9|Alan Shearer|FW|England|wiki=Alan Shearer
+10|Craig Bellamy|FW|Wales|wiki=Craig Bellamy
+11|Patrick Kluivert|FW|Netherlands|wiki=Patrick Kluivert
+12|Steve Harper|GK|England|wiki=Steve Harper
+14|Charles N'Zogbia|MF|France|wiki=Charles N'Zogbia
+15|Amdy Faye|MF|Senegal|wiki=Amdy Faye
+16|James Milner|MF|England|wiki=James Milner
+17|Darren Ambrose|MF|England|wiki=Darren Ambrose
+18|Aaron Hughes|DF|Northern Ireland|wiki=Aaron Hughes
+19|Titus Bramble|DF|England|wiki=Titus Bramble
+22|Jamie McClen|MF|England|wiki=Jamie McClen
+23|Shola Ameobi|FW|England|wiki=Shola Ameobi
+24|Tony Caig|GK|England|wiki=Tony Caig
+27|Steven Taylor|DF|England|wiki=Steven Taylor (footballer)
+28|Michael Chopra|FW|England|wiki=Michael Chopra
+29|Lee Bowyer|MF|England|wiki=Lee Bowyer
+32|Laurent Robert|MF|France|wiki=Laurent Robert
+33|Celestine Babayaro|DF|Nigeria|wiki=Celestine Babayaro
+39|Martin Brittain|MF|England|wiki=Martin Brittain
+42|Peter Ramage|DF|England|wiki=Peter Ramage
+-|Christian Schwegler|DF|Switzerland|wiki=Christian Schwegler
+-|Cícero|FW|Portugal|wiki=Cícero Semedo
+[left]
+6|Jonathan Woodgate|DF|England|wiki=Jonathan Woodgate|club=Real Madrid
+25|Ronny Johnsen|DF|Norway|wiki=Ronny Johnsen|club=Vålerenga
+35|Olivier Bernard|DF|France|wiki=Olivier Bernard|club=Southampton
+40|Lewis Guy|FW|England|wiki=Lewis Guy|club=Doncaster Rovers
+45|Hugo Viana|MF|Portugal|wiki=Hugo Viana|club=Sporting CP

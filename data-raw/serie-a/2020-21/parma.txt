@@ -1,0 +1,68 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Parma_Calcio_1913_season
+# verified: false
+# captain: Simone Iacoponi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Luigi Sepe|GK|Italy|wiki=Luigi Sepe
+2|Simone Iacoponi|DF|Italy|wiki=Simone Iacoponi
+3|Giuseppe Pezzella|DF|Italy|wiki=Giuseppe Pezzella
+4|Botond Balogh|DF|Hungary|wiki=Botond Balogh
+5|Andrea Conti|DF|Italy|wiki=Andrea Conti (footballer, born 1994)|club=Milan
+5|Matteo Scozzarella|MF|Italy|wiki=Matteo Scozzarella
+7|Riccardo Gagliolo|DF|Sweden|wiki=Riccardo Gagliolo
+8|Alberto Grassi|MF|Italy|wiki=Alberto Grassi
+9|Graziano Pellè|FW|Italy|wiki=Graziano Pellè
+10|Yann Karamoh|FW|France|wiki=Yann Karamoh
+11|Andreas Cornelius|FW|Denmark|wiki=Andreas Cornelius|club=Atalanta
+13|Mattia Bani|DF|Italy|wiki=Mattia Bani|club=Genoa
+14|Jasmin Kurtić|MF|Slovenia|wiki=Jasmin Kurtić
+15|Gastón Brugman|MF|Uruguay|wiki=Gastón Brugman
+16|Vincent Laurini|DF|France|wiki=Vincent Laurini
+17|Jacopo Dezi|MF|Italy|wiki=Jacopo Dezi
+17|Joshua Zirkzee|FW|Netherlands|wiki=Joshua Zirkzee|club=Bayern Munich
+18|Wylan Cyprien|MF|France|wiki=Wylan Cyprien|club=Nice
+19|Simon Sohm|MF|Switzerland|wiki=Simon Sohm
+20|Vasilis Zagaritis|DF|Greece|wiki=Vasilis Zagaritis
+21|Gabriele Artistico|FW|Italy|wiki=Gabriele Artistico
+21|Kastriot Dermaku|DF|Albania|wiki=Kastriot Dermaku
+22|Bruno Alves|DF|Portugal|wiki=Bruno Alves
+23|Hernani|MF|Brazil|wiki=Hernani Azevedo Júnior
+24|Yordan Osorio|DF|Venezuela|wiki=Yordan Osorio
+26|Luca Siligardi|FW|Italy|wiki=Luca Siligardi
+27|Gervinho|FW|Ivory Coast|wiki=Gervinho
+28|Valentin Mihăilă|MF|Romania|wiki=Valentin Mihăilă
+29|Daan Dierckx|DF|Belgium|wiki=Daan Dierckx
+30|Lautaro Valenti|DF|Argentina|wiki=Lautaro Valenti|club=Lanús
+32|Juan Brunetta|MF|Argentina|wiki=Juan Brunetta (footballer)|club=Godoy Cruz
+33|Juraj Kucka|MF|Slovakia|wiki=Juraj Kucka
+34|Simone Colombi|GK|Italy|wiki=Simone Colombi
+35|Chaka Traorè|MF|Ivory Coast|wiki=Chaka Traorè
+36|Matteo Darmian|DF|Italy|wiki=Matteo Darmian
+37|Drissa Camara|MF|Ivory Coast|wiki=Drissa Camara
+39|Márk Kosznovszky|MF|Hungary|wiki=Márk Kosznovszky
+41|Hans Nicolussi|MF|Italy|wiki=Hans Nicolussi|club=Juventus
+42|Maxime Busi|DF|Belgium|wiki=Maxime Busi
+45|Roberto Inglese|FW|Italy|wiki=Roberto Inglese
+46|Fabrizio Alastra|GK|Italy|wiki=Fabrizio Alastra
+77|Filippo Rinaldi|GK|Italy|wiki=Filippo Rinaldi (footballer)
+93|Mattia Sprocati|MF|Italy|wiki=Mattia Sprocati
+98|Dennis Man|FW|Romania|wiki=Dennis Man
+99|Andrea Adorante|FW|Italy|wiki=Andrea Adorante
+[loaned-out]
+-|Alessandro Martella|DF|Italy|club=AJ Fano
+-|Alessio Da Cruz|FW|Netherlands|wiki=Alessio Da Cruz|club=FC Groningen
+-|Andrea Dini|GK|Italy|wiki=Andrea Dini|club=Calcio Padova
+-|Edoardo Corvi|GK|Italy|club=Legnago
+-|Eric Lanini|FW|Italy|wiki=Eric Lanini|club=Novara
+-|Fabian Pavone|FW|Italy|wiki=Fabian Pavone|club=Carrarese
+-|Francesco Golfo|FW|Italy|wiki=Francesco Golfo|club=Catania
+-|Gabriele Carannante|MF|Italy|wiki=Gabriele Carannante|club=Turris
+-|Giacomo Ricci|DF|Italy|wiki=Giacomo Ricci (footballer)|club=Venezia F.C.
+-|Lorenzo Simonetti|MF|Italy|club=Pistoiese
+-|Manuel Nocciolini|FW|Italy|wiki=Manuel Nocciolini|club=Renate
+-|Michele Laraspata|DF|Italy|club=Ħamrun Spartans F.C.
+-|Muhamed Olawale|FW|Ivory Coast|wiki=Muhamed Olawale|club=IFK Mariehamn
+-|Niccolò Monti|DF|Italy|club=AJ Fano
+-|Redi Kasa|MF|Albania|club=Fermana
+-|Stefano Palmucci|MF|Italy|club=Triestina
+-|Walid Cheddira|FW|Italy|wiki=Walid Cheddira|club=Mantova

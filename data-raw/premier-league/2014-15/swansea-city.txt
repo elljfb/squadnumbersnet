@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Swansea_City_A.F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Łukasz Fabiański|GK|Poland|wiki=Łukasz Fabiański
+2|Jordi Amat|DF|Spain|wiki=Jordi Amat (footballer)
+3|Neil Taylor|DF|Wales|wiki=Neil Taylor (footballer)
+4|Ki Sung-yueng|MF|South Korea|wiki=Ki Sung-yueng
+6|Ashley Williams|DF|England|wiki=Ashley Williams (footballer)
+7|Leon Britton|MF|England|wiki=Leon Britton
+8|Jonjo Shelvey|MF|England|wiki=Jonjo Shelvey
+11|Marvin Emnes|FW|Netherlands|wiki=Marvin Emnes
+12|Nathan Dyer|MF|England|wiki=Nathan Dyer
+13|David Cornell|GK|Wales|wiki=David Cornell
+14|Tom Carroll|MF|England|wiki=Tom Carroll (English footballer)
+15|Wayne Routledge|MF|England|wiki=Wayne Routledge
+17|Nélson Oliveira|FW|Portugal|wiki=Nélson Oliveira
+18|Bafétimbi Gomis|FW|France|wiki=Bafétimbi Gomis
+19|Dwight Tiendalli|DF|Suriname|wiki=Dwight Tiendalli
+20|Jefferson Montero|MF|Ecuador|wiki=Jefferson Montero
+21|Matt Grimes|MF|England|wiki=Matt Grimes
+22|Àngel Rangel|DF|Spain|wiki=Àngel Rangel
+23|Gylfi Sigurðsson|MF|Iceland|wiki=Gylfi Sigurðsson
+24|Jack Cork|MF|England|wiki=Jack Cork
+25|Gerhard Tremmel|GK|Germany|wiki=Gerhard Tremmel
+26|Kyle Naughton|DF|England|wiki=Kyle Naughton
+27|Kyle Bartley|DF|England|wiki=Kyle Bartley
+29|Jazz Richards|DF|Wales|wiki=Jazz Richards
+33|Federico Fernández|DF|Argentina|wiki=Federico Fernández (footballer)
+46|Kenji Gorré|MF|Netherlands|wiki=Kenji Gorré
+53|Adam King|MF|Scotland|wiki=Adam King (footballer)
+56|Jay Fulton|MF|Scotland|wiki=Jay Fulton
+58|Modou Barrow|FW|Gambia|wiki=Modou Barrow

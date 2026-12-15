@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Valencia_CF_season
+# verified: false
+# captain: Dani Parejo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jaume Domènech|GK|Spain|wiki=Jaume Domènech
+3|Rúben Vezo|DF|Portugal|wiki=Rúben Vezo
+4|Jeison Murillo|DF|Colombia|wiki=Jeison Murillo|club=Internazionale
+5|Gabriel|DF|Brazil|wiki=Gabriel Paulista
+6|Nemanja Maksimović|MF|Serbia|wiki=Nemanja Maksimović
+7|Gonçalo Guedes|MF|Portugal|wiki=Gonçalo Guedes|club=PSG
+7|João Cancelo|MF|Portugal|wiki=João Cancelo
+8|Álvaro Medrán|MF|Spain|wiki=Álvaro Medrán
+8|Luciano Vietto|FW|Argentina|wiki=Luciano Vietto|club=Atlético de Madrid
+9|Simone Zaza|FW|Italy|wiki=Simone Zaza
+10|Dani Parejo|MF|Spain|wiki=Dani Parejo
+11|Andreas Pereira|MF|Brazil|wiki=Andreas Pereira|club=Manchester United
+12|Vinícius Araújo|FW|Brazil|wiki=Vinícius Araújo
+13|Neto|GK|Brazil|wiki=Neto (footballer, born 1989)
+14|José Luis Gayà|DF|Spain|wiki=José Luis Gayà
+15|Fabián Orellana|MF|Chile|wiki=Fabián Orellana
+16|Geoffrey Kondogbia|MF|France|wiki=Geoffrey Kondogbia|club=Internazionale
+17|Francis Coquelin|MF|France|wiki=Francis Coquelin
+17|Nani|FW|Portugal|wiki=Nani (footballer)
+18|Carlos Soler|MF|Spain|wiki=Carlos Soler (footballer)
+19|Rodrigo|FW|Spain|wiki=Rodrigo (footballer, born 1991)
+20|Robert|MF|Spain|wiki=Robert Ibáñez
+21|Martín Montoya|DF|Spain|wiki=Martín Montoya
+22|Santi Mina|FW|Spain|wiki=Santi Mina
+24|Ezequiel Garay|DF|Argentina|wiki=Ezequiel Garay
+26|Toni Lato|DF|Spain|wiki=Toni Lato
+29|Javi Jiménez|DF|Spain|wiki=Javier Jiménez García
+30|Nacho Vidal|DF|Spain|wiki=Ignacio Vidal Miralles
+31|Nacho Gil|MF|Spain|wiki=Nacho Gil
+33|Ferran Torres|MF|Spain|wiki=Ferran Torres
+[loaned-out]
+-|Aderlan Santos|DF|Brazil|wiki=Aderlan Santos|club=São Paulo
+-|Aymen Abdennour|DF|Tunisia|wiki=Aymen Abdennour|club=Marseille
+-|Eugeni|MF|Spain|wiki=Eugeni Valderrama|club=Lorca
+-|Sito|MF|Spain|wiki=Sito (footballer, born 1996)|club=Lorca
+-|Tropi|MF|Spain|wiki=Tropi (footballer)|club=Lorca
+-|Zakaria Bakkali|MF|Belgium|wiki=Zakaria Bakkali|club=Deportivo La Coruña

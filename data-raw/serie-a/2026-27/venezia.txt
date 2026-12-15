@@ -1,0 +1,58 @@
+# source: https://en.wikipedia.org/wiki/Venezia_FC
+# verified: false
+# captain: Gianluca Busio
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Filip Stanković|GK|Serbia|wiki=Filip Stanković (footballer, born 2002)
+2|Matías Moreno|DF|Argentina|wiki=Matías Moreno (footballer)|club=Fiorentina
+3|Joël Schingtienne|DF|Belgium|wiki=Joël Schingtienne
+4|Bartol Franjić|DF|Croatia|wiki=Bartol Franjić
+5|Ridgeciano Haps|DF|Suriname|wiki=Ridgeciano Haps
+6|Gianluca Busio|MF|United States|wiki=Gianluca Busio
+7|Albion Rrahmani|FW|Kosovo|wiki=Albion Rrahmani
+8|Lamine Fanne|MF|Spain|wiki=Lamine Fanne
+9|Andrea Adorante|FW|Italy|wiki=Andrea Adorante
+10|John Yeboah|FW|Ecuador|wiki=John Yeboah
+14|Thierry Correia|DF|Portugal|wiki=Thierry Correia
+15|Juan Jesus|DF|Brazil|wiki=Juan Jesus
+16|Rufai Mohammed|DF|Ghana|wiki=Rufai Mohammed|club=IF Elfsborg
+17|Armel Bella-Kotchap|DF|Germany|wiki=Armel Bella-Kotchap
+18|Antoine Hainaut|DF|France|wiki=Antoine Hainaut
+19|Simon Sohm|MF|Switzerland|wiki=Simon Sohm|club=Fiorentina
+20|Richie Sagrado|DF|Belgium|wiki=Richie Sagrado
+21|Þórir Jóhann Helgason|MF|Iceland|wiki=Þórir Jóhann Helgason
+23|Matteo Grandi|GK|Italy|wiki=Matteo Grandi
+25|Redouane Halhal|DF|Morocco|wiki=Redouane Halhal
+26|Toma Bašić|MF|Croatia|wiki=Toma Bašić
+28|Alessio Pozzi|GK|Italy|wiki=Alessio Pozzi (footballer)
+29|Lion Lauberbach|FW|Germany|wiki=Lion Lauberbach
+30|Matteo Dagasso|MF|Italy|wiki=Matteo Dagasso
+32|Alfred Duncan|MF|Ghana|wiki=Alfred Duncan
+33|Marin Šverko|DF|Croatia|wiki=Marin Šverko
+36|Lorenzo Berardi|MF|Italy|wiki=Lorenzo Berardi
+45|Akor Adams|FW|Nigeria|wiki=Akor Adams
+55|Simone Panada|MF|Italy|wiki=Simone Panada
+56|Kornel Lisman|MF|Poland|wiki=Kornel Lisman
+70|Pasquale Mazzocchi|DF|Italy|wiki=Pasquale Mazzocchi|club=Napoli
+71|Kike Pérez|MF|Spain|wiki=Kike Pérez
+77|Toni Fernández|MF|Spain|wiki=Toni Fernández|club=Barcelona
+95|Ale Gomes|DF|Spain|wiki=Ale Gomes
+96|Lorenzo Montipò|GK|Italy|wiki=Lorenzo Montipò
+[loaned-out]
+-|Ahmed Sidibé|DF|France|wiki=Ahmed Sidibé (footballer, born 2002)|club=Vitória de Guimarães
+-|Alessandro Plizzari|GK|Italy|wiki=Alessandro Plizzari|club=Südtirol
+-|Alvin Okoro|FW|Italy|wiki=Alvin Okoro|club=Südtirol
+-|Antonio Casas|FW|Spain|wiki=Antonio Casas (footballer)|club=Sporting Gijón
+-|Calixte Ligue|DF|Switzerland|wiki=Calixte Ligue|club=Rijeka
+-|Daniel Fila|FW|Czech Republic|wiki=Daniel Fila|club=Avellino
+-|Edoardo Mariani|MF|Italy|wiki=Edoardo Mariani (footballer born 2008)|club=Vis Pesaro
+-|Emil Bohinen|MF|Norway|wiki=Emil Bohinen|club=Cesena
+-|Federico Tavernaro|MF|Italy|wiki=Federico Tavernaro|club=Vis Pesaro
+-|Gaetano Oristanio|FW|Italy|wiki=Gaetano Oristanio|club=Torino
+-|Kevin Cannavò|FW|Malta|wiki=Kevin Cannavò|club=Spezia
+-|Marco Ladisa|FW|Italy|wiki=Marco Ladisa|club=Trento
+-|Mattia Compagnon|MF|Italy|wiki=Mattia Compagnon|club=Hellas Verona
+-|Michael Venturi|DF|Italy|wiki=Michael Venturi|club=Avellino
+-|Nicolò Berengo|MF|Italy|wiki=Nicolò Berengo|club=Vis Pesaro
+-|Saad El Haddad|FW|Morocco|wiki=Saad El Haddad|club=NK Rudeš
+-|Seid Korać|DF|Luxembourg|wiki=Seid Korać|club=Hellas Verona

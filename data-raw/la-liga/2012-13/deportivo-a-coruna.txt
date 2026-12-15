@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# captain: Manuel Pablo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Daniel Aranzubia|GK|Spain|wiki=Daniel Aranzubia
+2|Manuel Pablo|DF|Spain|wiki=Manuel Pablo
+3|Evaldo|DF|Brazil|wiki=Evaldo Fabiano|club=Sporting CP
+4|Álex Bergantiños|MF|Spain|wiki=Álex Bergantiños
+5|Zé Castro|DF|Portugal|wiki=Zé Castro
+6|Aythami Artiles|DF|Spain|wiki=Aythami Artiles
+8|André Santos|MF|Portugal|wiki=André Bernardes Santos|club=Sporting CP
+9|Pizzi|FW|Portugal|wiki=Pizzi (Portuguese footballer)|club=Atlético Madrid
+10|Juan Domínguez|MF|Spain|wiki=Juan Domínguez Lamas
+11|Riki|FW|Spain|wiki=Riki (footballer, born 1980)
+12|Paulo Assunção|MF|Brazil|wiki=Paulo Assunção
+13|Germán Lux|GK|Argentina|wiki=Germán Lux
+14|Abel Aguilar|MF|Colombia|wiki=Abel Aguilar|club=Hércules
+15|Laure|DF|Spain|wiki=Laure (footballer)
+16|Bruno Gama|MF|Portugal|wiki=Bruno Gama
+17|Ayoze Díaz|DF|Spain|wiki=Ayoze Díaz
+18|Javier Camuñas|MF|Spain|wiki=Javier Camuñas|club=Villarreal
+19|Sílvio|DF|Portugal|wiki=Sílvio Manuel Pereira|club=Atlético
+20|Jesús Vázquez|MF|Spain|wiki=Antonio Jesús Vázquez Muñoz
+21|Juan Carlos Valerón|MF|Spain|wiki=Juan Carlos Valerón
+22|Diogo Salomão|MF|Portugal|wiki=Diogo Salomão|club=Sporting CP
+23|Kaká|DF|Brazil|wiki=Kaká (footballer born 1981)|club=Videoton
+24|Carlos Marchena|DF|Spain|wiki=Carlos Marchena
+25|Nélson Oliveira|FW|Portugal|wiki=Nélson Oliveira|club=Benfica
+[loaned-out]
+-|David Rochela|DF|Spain|wiki=David Rochela|club=Hapoel Tel Aviv
+-|Diego Seoane|DF|Spain|wiki=Diego Seoane Pérez|club=Córdoba
+-|Juan Carlos|MF|Spain|wiki=Juan Carlos Real Ruiz|club=Huesca

@@ -1,0 +1,180 @@
+{
+  "season": "2012-13",
+  "competition": "la-liga",
+  "team": "valencia",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Valencia_CF_season",
+  "verified": false,
+  "captain": "jfaqfe",
+  "entries": [
+    {
+      "number": 1,
+      "player": "g8ncjy",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "69x7kc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "csz7sp",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jfaqfe",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "z8gsjp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "nmpyqk",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "z4r8t6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "t62268",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "kyqewh",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "c3bzf9",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "an35pw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "q68djf",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8kqqbf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "tg33pv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dgyx2z",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9r5p6n",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "hn4dw4",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9q2h88",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2w65d4",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "a6keeg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "cj9kkg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "kstfra",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "4jrkqw",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "3fcyem",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "9v7zp4",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "9pd69b",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "2dnpf5",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "cf8yq8",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "zbdnyr",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "t7paf3",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "jwyk47",
+      "status": "loaned-out",
+      "otherClub": "Vélez Sársfield"
+    },
+    {
+      "number": null,
+      "player": "wj5xeg",
+      "status": "loaned-out",
+      "otherClub": "Elche",
+      "otherTeam": "elche"
+    },
+    {
+      "number": null,
+      "player": "ahfghx",
+      "status": "loaned-out",
+      "otherClub": "Getafe",
+      "otherTeam": "getafe"
+    }
+  ]
+}

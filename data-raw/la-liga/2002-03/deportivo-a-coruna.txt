@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# captain: Fran
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|José Francisco Molina|GK|Spain|wiki=José Francisco Molina
+2|Manuel Pablo|DF|Spain|wiki=Manuel Pablo
+3|Enrique Romero|DF|Spain|wiki=Enrique Romero
+4|Noureddine Naybet|DF|Morocco|wiki=Noureddine Naybet
+5|César Martín|DF|Spain|wiki=César Martín
+6|Mauro Silva|MF|Brazil|wiki=Mauro Silva
+7|Roy Makaay|FW|Netherlands|wiki=Roy Makaay
+8|Pablo Amo|DF|Spain|wiki=Pablo Amo
+9|Diego Tristán|FW|Spain|wiki=Diego Tristán
+10|Fran|MF|Spain|wiki=Fran (footballer, born 1969)
+11|José Amavisca|MF|Spain|wiki=José Amavisca
+12|Lionel Scaloni|MF|Argentina|wiki=Lionel Scaloni
+13|Dani Mallo|GK|Spain|wiki=Dani Mallo
+14|Jorge Andrade|DF|Portugal|wiki=Jorge Andrade
+15|Joan Capdevila|DF|Spain|wiki=Joan Capdevila
+16|Sergio|MF|Spain|wiki=Sergio (footballer, born 1976)
+17|Goran Đorović|DF|Serbia and Montenegro|wiki=Goran Đorović
+18|Víctor Sánchez|MF|Spain|wiki=Víctor Sánchez (footballer, born 1976)
+19|Albert Luque|FW|Spain|wiki=Albert Luque
+20|Donato|MF|Spain|wiki=Donato (footballer)
+21|Juan Carlos Valerón|MF|Spain|wiki=Juan Carlos Valerón
+22|Iván Pérez|FW|Spain|wiki=Iván Pérez (footballer, born 1976)
+22|Roberto Acuña|MF|Paraguay|wiki=Roberto Acuña
+23|Aldo Duscher|MF|Argentina|wiki=Aldo Duscher
+24|Héctor|DF|Spain|wiki=Héctor Berenguel
+25|Juanmi|GK|Spain|wiki=Juanmi (footballer, born 1971)
+32|Javi Angeriz|MF|Spain
+33|Antonio|DF|Spain
+-|Changui|FW|Spain|wiki=Changui (footballer)
+-|Djalminha|MF|Brazil|wiki=Djalminha
+-|Jaime|MF|Spain|wiki=Jaime Sánchez Fernández
+-|José Manuel|MF|Spain|wiki=José Manuel Colmenero Crespo
+-|Manel|DF|Spain|wiki=Manel (footballer, born 1971)
+-|Walter Pandiani|FW|Uruguay|wiki=Walter Pandiani
+[left]
+-|Sebastian Abreu|FW|Uruguay|wiki=Sebastian Abreu|club=Cruz Azul

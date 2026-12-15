@@ -1,0 +1,258 @@
+{
+  "season": "2017-18",
+  "competition": "serie-a",
+  "team": "benevento",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Benevento_Calcio_season",
+  "verified": false,
+  "captain": "7m34ek",
+  "entries": [
+    {
+      "number": 1,
+      "player": "eyaqra",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jqqzr9",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cvy8jp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "yznyhr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7m34ek",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mgkbc9",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 7,
+      "player": "djnkv3",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 8,
+      "player": "75ysen",
+      "status": "squad",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 9,
+      "player": "363swy",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "2g5422",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "m9mg25",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "g74ajd",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "prk87h",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "yz7bf2",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "sxxxca",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "7xwq4y",
+      "status": "squad",
+      "otherClub": "Real Betis",
+      "otherTeam": "betis"
+    },
+    {
+      "number": 17,
+      "player": "z4np6g",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hpjx6g",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "hcstee",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "pje43k",
+      "status": "squad",
+      "otherClub": "Pescara",
+      "otherTeam": "pescara"
+    },
+    {
+      "number": 21,
+      "player": "qbzb28",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9weybd",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 23,
+      "player": "3wkng6",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 24,
+      "player": "g8knpp",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xwvvb8",
+      "status": "squad",
+      "otherClub": "Osmanlıspor"
+    },
+    {
+      "number": 26,
+      "player": "d6me7v",
+      "status": "squad",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": 29,
+      "player": "mkzbh4",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "hdfcjn",
+      "status": "squad",
+      "otherClub": "Antalyaspor"
+    },
+    {
+      "number": 31,
+      "player": "p679s3",
+      "status": "squad",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": 32,
+      "player": "68y2q9",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rr8cdx",
+      "status": "squad",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": 60,
+      "player": "zza7vd",
+      "status": "squad"
+    },
+    {
+      "number": 66,
+      "player": "bb9yan",
+      "status": "squad"
+    },
+    {
+      "number": 73,
+      "player": "b3pqgq",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "hna4ey",
+      "status": "squad",
+      "otherClub": "Newcastle",
+      "otherTeam": "newcastle-united"
+    },
+    {
+      "number": 81,
+      "player": "d27sqy",
+      "status": "squad"
+    },
+    {
+      "number": 83,
+      "player": "h3ze96",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "e56ryv",
+      "status": "squad",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 88,
+      "player": "myw8vs",
+      "status": "squad",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": 90,
+      "player": "nep34z",
+      "status": "squad"
+    },
+    {
+      "number": 91,
+      "player": "vx62hj",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "s4jbjh",
+      "status": "squad"
+    },
+    {
+      "number": 98,
+      "player": "4tnf4e",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "dxhav6",
+      "status": "squad"
+    }
+  ]
+}

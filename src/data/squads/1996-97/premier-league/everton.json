@@ -1,0 +1,213 @@
+{
+  "season": "1996-97",
+  "competition": "premier-league",
+  "team": "everton",
+  "source": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Everton_F.C._season",
+  "verified": false,
+  "captain": "64mkr4",
+  "entries": [
+    {
+      "number": 1,
+      "player": "dbnt33",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "xvm5zt",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "x5m8yd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "639ad5",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "64mkr4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bf6taz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "q7kayb",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "s5jyq5",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6mb9gy",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mfsfm7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "bzpd9k",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "qvy3se",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ap73bq",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gpny4a",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "s8dt2d",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "czreaw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xyqn5s",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5vsdgq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "59dhgn",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "e3zx77",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "5ncd7q",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "95b5c8",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "hy8wzd",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "cwd6ez",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "zskb9y",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "y6fx4m",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "p3cmjy",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "sfjaeb",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "69j57z",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "eyf33j",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "5yxhcw",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "sapfgs",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jf9px3",
+      "status": "left",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    },
+    {
+      "number": 16,
+      "player": "fzygww",
+      "status": "left",
+      "otherClub": "UD Las Palmas"
+    },
+    {
+      "number": 22,
+      "player": "hewmqw",
+      "status": "left",
+      "otherClub": "Swindon Town",
+      "otherTeam": "swindon-town"
+    },
+    {
+      "number": 25,
+      "player": "ts7mfa",
+      "status": "left",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    },
+    {
+      "number": 27,
+      "player": "zbrq66",
+      "status": "left"
+    },
+    {
+      "number": 28,
+      "player": "8jxzcs",
+      "status": "left"
+    },
+    {
+      "number": 33,
+      "player": "emcs9z",
+      "status": "left",
+      "otherClub": "Darlington"
+    }
+  ]
+}

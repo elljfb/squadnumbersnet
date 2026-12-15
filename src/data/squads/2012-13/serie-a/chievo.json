@@ -1,0 +1,332 @@
+{
+  "season": "2012-13",
+  "competition": "serie-a",
+  "team": "chievo",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_AC_ChievoVerona_season",
+  "verified": false,
+  "captain": "snvmmg",
+  "entries": [
+    {
+      "number": 1,
+      "player": "d27sqy",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "zdsxsx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "czxe7f",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "hg2jqk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "yex2qr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "kwk95w",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "hgq697",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 8,
+      "player": "xjrwgd",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "e7y94h",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "rcv536",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "wmg4f4",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "539yxm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ery4bh",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "tgk352",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "4x2tnm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xtr89g",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "q7hmp3",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 18,
+      "player": "thmgdy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "sgfcxb",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "xkzqrq",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jpzapd",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "nxzk3e",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9z7v92",
+      "status": "squad",
+      "otherClub": "Racing Club"
+    },
+    {
+      "number": 31,
+      "player": "snvmmg",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "at6abe",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "ebzrmf",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "n6nf2g",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 51,
+      "player": "mbmcw5",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 54,
+      "player": "a44pzk",
+      "status": "squad"
+    },
+    {
+      "number": 56,
+      "player": "83bsde",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "f3gvfk",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "f9k7h7",
+      "status": "squad",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": 93,
+      "player": "npq8j4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zckkwf",
+      "status": "squad",
+      "otherClub": "Levski"
+    },
+    {
+      "number": 2,
+      "player": "76hady",
+      "status": "loaned-out",
+      "otherClub": "Cesena",
+      "otherTeam": "cesena"
+    },
+    {
+      "number": 11,
+      "player": "mrcffm",
+      "status": "loaned-out",
+      "otherClub": "Vercelli"
+    },
+    {
+      "number": 23,
+      "player": "bj6k42",
+      "status": "loaned-out",
+      "otherClub": "Cremonese",
+      "otherTeam": "cremonese"
+    },
+    {
+      "number": 50,
+      "player": "2xb2p6",
+      "status": "loaned-out",
+      "otherClub": "Südtirol"
+    },
+    {
+      "number": null,
+      "player": "hgstbq",
+      "status": "loaned-out",
+      "otherClub": "Lumezzane"
+    },
+    {
+      "number": null,
+      "player": "ydvmyd",
+      "status": "loaned-out",
+      "otherClub": "Pisa",
+      "otherTeam": "pisa"
+    },
+    {
+      "number": null,
+      "player": "v5tg3y",
+      "status": "loaned-out",
+      "otherClub": "Chieti"
+    },
+    {
+      "number": null,
+      "player": "epdmfm",
+      "status": "loaned-out",
+      "otherClub": "Bari",
+      "otherTeam": "bari"
+    },
+    {
+      "number": null,
+      "player": "wdb3b9",
+      "status": "loaned-out",
+      "otherClub": "Fano"
+    },
+    {
+      "number": null,
+      "player": "z97k6m",
+      "status": "loaned-out",
+      "otherClub": "Padova",
+      "otherTeam": "padova"
+    },
+    {
+      "number": null,
+      "player": "mfjp8v",
+      "status": "loaned-out",
+      "otherClub": "Lecce",
+      "otherTeam": "lecce"
+    },
+    {
+      "number": null,
+      "player": "v2t2sk",
+      "status": "loaned-out",
+      "otherClub": "Chieti"
+    },
+    {
+      "number": null,
+      "player": "f34dae",
+      "status": "loaned-out",
+      "otherClub": "Brescia",
+      "otherTeam": "brescia"
+    },
+    {
+      "number": null,
+      "player": "ypqqnt",
+      "status": "loaned-out",
+      "otherClub": "Viareggio"
+    },
+    {
+      "number": null,
+      "player": "296b28",
+      "status": "loaned-out",
+      "otherClub": "Padova",
+      "otherTeam": "padova"
+    },
+    {
+      "number": null,
+      "player": "m4peye",
+      "status": "loaned-out",
+      "otherClub": "Lumezzane"
+    },
+    {
+      "number": null,
+      "player": "hweyky",
+      "status": "loaned-out",
+      "otherClub": "NK Zagreb"
+    },
+    {
+      "number": null,
+      "player": "pzbr78",
+      "status": "loaned-out",
+      "otherClub": "Vicenza",
+      "otherTeam": "vicenza"
+    },
+    {
+      "number": null,
+      "player": "syzzn6",
+      "status": "loaned-out",
+      "otherClub": "Lumezzane"
+    },
+    {
+      "number": null,
+      "player": "bkxjdj",
+      "status": "loaned-out",
+      "otherClub": "Lumezzane"
+    },
+    {
+      "number": null,
+      "player": "m927v6",
+      "status": "loaned-out",
+      "otherClub": "Lumezzane"
+    },
+    {
+      "number": null,
+      "player": "r4sey2",
+      "status": "loaned-out",
+      "otherClub": "Santarcangelo"
+    }
+  ]
+}

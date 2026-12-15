@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Aston_Villa_F.C._season
+# verified: false
+# captain: Paul Merson
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Peter Schmeichel|GK|Denmark|wiki=Peter Schmeichel
+2|Mark Delaney|DF|Wales|wiki=Mark Delaney (footballer)
+3|Alan Wright|DF|England|wiki=Alan Wright
+4|Olof Mellberg|DF|Sweden|wiki=Olof Mellberg
+5|Alpay Özalan|DF|Turkey|wiki=Alpay Özalan
+6|George Boateng|MF|Netherlands|wiki=George Boateng
+7|Ian Taylor|MF|England|wiki=Ian Taylor (footballer, born 1968)
+8|Juan Pablo Ángel|FW|Colombia|wiki=Juan Pablo Ángel
+9|Dion Dublin|FW|England|wiki=Dion Dublin
+10|Paul Merson|MF|England|wiki=Paul Merson
+11|Steve Staunton|DF|Republic of Ireland|wiki=Steve Staunton
+12|Peter Enckelman|GK|Finland|wiki=Peter Enckelman
+14|David Ginola|MF|France|wiki=David Ginola
+15|Gareth Barry|DF|England|wiki=Gareth Barry
+16|Peter Crouch|FW|England|wiki=Peter Crouch
+17|Lee Hendrie|MF|England|wiki=Lee Hendrie
+18|Steve Stone|MF|England|wiki=Steve Stone (footballer)
+19|Boško Balaban|FW|Croatia|wiki=Boško Balaban
+20|Mustapha Hadji|MF|Morocco|wiki=Mustapha Hadji
+21|Thomas Hitzlsperger|MF|Germany|wiki=Thomas Hitzlsperger
+22|Darius Vassell|FW|England|wiki=Darius Vassell
+30|Hassan Kachloul|MF|Morocco|wiki=Hassan Kachloul
+31|Jlloyd Samuel|DF|England|wiki=Jlloyd Samuel
+-|Casper Abildgaard|DF|Denmark
+-|Jamie McCombe|DF|England|wiki=Jamie McCombe
+-|John Malpass|MF|Unknown|wiki=John Malpass (footballer)
+-|John Turner|FW|England|wiki=John Turner (footballer, born 1986)
+-|Keith Fahey|MF|Republic of Ireland|wiki=Keith Fahey
+-|Liam Folds|DF|England|wiki=Liam Folds
+-|Pierre Ennis|DF|Republic of Ireland|wiki=Pierre Ennis
+[left]
+26|Richard Walker|FW|England|wiki=Richard Walker (footballer, born 1977)|club=Blackpool
+27|Michael Standing|MF|England|wiki=Michael Standing (footballer)|club=Bradford City
+44|Neil Tarrant|FW|Scotland|wiki=Neil Tarrant|club=Ross County

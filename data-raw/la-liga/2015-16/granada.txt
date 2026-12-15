@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Granada_CF_season
+# verified: false
+# captain: Diego Mainz
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ivan Kelava|GK|Croatia|wiki=Ivan Kelava
+2|David Lombán|DF|Spain|wiki=David Lombán
+3|Cristiano Biraghi|DF|Italy|wiki=Cristiano Biraghi|club=Internazionale
+4|Fran Rico|MF|Spain|wiki=Fran Rico
+5|Diego Mainz|DF|Spain|wiki=Diego Mainz
+6|Jean-Sylvain Babin|DF|Martinique|wiki=Jean-Sylvain Babin
+7|Robert Ibáñez|MF|Spain|wiki=Robert Ibáñez|club=Valencia
+8|Javi Márquez|MF|Spain|wiki=Javi Márquez
+9|Youssef El-Arabi|FW|Morocco|wiki=Youssef El-Arabi
+10|Piti|MF|Spain|wiki=Piti (footballer)
+11|Isaac Success|FW|Nigeria|wiki=Isaac Success
+13|Andrés Fernández|GK|Spain|wiki=Andrés Fernández (footballer, born August 1986)|club=Porto
+14|Salva Ruiz|DF|Spain|wiki=Salvador Ruiz (footballer)|club=Valencia
+15|Nico López|FW|Uruguay|wiki=Nicolás López (footballer, born 1993)|club=Udinese
+16|Thievy Bifouma|FW|Congo|wiki=Thievy Bifouma|club=Espanyol
+17|Édgar Méndez|MF|Spain|wiki=Édgar Méndez
+20|Rubén Pérez|MF|Spain|wiki=Rubén Pérez del Mármol
+21|Rene Krhin|MF|Slovenia|wiki=Rene Krhin
+22|Dimitri Foulquier|DF|France|wiki=Dimitri Foulquier
+23|Rubén Rochina|MF|Spain|wiki=Rubén Rochina
+24|Yrondu Musavu-King|DF|Gabon|wiki=Yrondu Musavu-King
+25|Miguel Lopes|DF|Portugal|wiki=Miguel Lopes|club=Sporting CP
+35|Stole Dimitrievski|GK|North Macedonia|wiki=Stole Dimitrievski
+-|Dória|DF|Brazil|wiki=Dória|club=Marseille
+-|Neuton|DF|Brazil|wiki=Neuton|club=Udinese
+[loaned-out]
+-|Álvaro García|MF|Spain|wiki=Álvaro García Rivera|club=Cádiz
+-|Aridane Hernández|DF|Spain|wiki=Aridane Hernández|club=Cádiz
+-|Christian Arco|MF|Spain|wiki=Christian Arco|club=Algeciras
+-|Darwin Machís|FW|Venezuela|wiki=Darwin Machís|club=Huesca
+-|Emanuel Insúa|DF|Argentina|wiki=Emanuel Insúa|club=Udinese
+-|Jhon Córdoba|FW|Colombia|wiki=Jhon Córdoba|club=Mainz 05
+-|Juanpe|DF|Spain|wiki=Juan Pedro Ramírez López|club=Valladolid
+-|Kevin Mercado|FW|Ecuador|wiki=Kevin Mercado|club=Godoy Cruz
+-|Luís Martins|DF|Portugal|wiki=Luís Martins (footballer, born 1992)|club=Osasuna
+-|Mohammed Fatau|MF|Ghana|wiki=Mohammed Fatau|club=Almería
+-|Oier Olazábal|GK|Spain|wiki=Oier Olazábal|club=Real Sociedad
+-|Sergio Peña|MF|Peru|wiki=Sergio Peña (Peruvian footballer)|club=Alianza Lima
+-|Wilson Cuero|FW|Colombia|wiki=Wilson Cuero|club=Cádiz

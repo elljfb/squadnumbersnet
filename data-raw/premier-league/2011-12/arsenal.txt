@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Arsenal_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Manuel Almunia|GK|Spain|wiki=Manuel Almunia
+2|Abou Diaby|MF|France|wiki=Abou Diaby
+3|Bacary Sagna|DF|France|wiki=Bacary Sagna
+4|Per Mertesacker|DF|Germany|wiki=Per Mertesacker
+5|Thomas Vermaelen|DF|Belgium|wiki=Thomas Vermaelen
+6|Laurent Koscielny|DF|France|wiki=Laurent Koscielny
+7|Tomáš Rosický|MF|Czech Republic|wiki=Tomáš Rosický
+8|Mikel Arteta|MF|Spain|wiki=Mikel Arteta
+9|Park Chu-young|FW|South Korea|wiki=Park Chu-young
+10|Robin van Persie|FW|Netherlands|wiki=Robin van Persie
+11|André Santos|DF|Brazil|wiki=André Santos
+12|Thierry Henry|FW|France|wiki=Thierry Henry
+13|Wojciech Szczęsny|GK|Poland|wiki=Wojciech Szczęsny
+14|Theo Walcott|FW|England|wiki=Theo Walcott
+15|Alex Oxlade-Chamberlain|FW|England|wiki=Alex Oxlade-Chamberlain
+16|Aaron Ramsey|MF|Wales|wiki=Aaron Ramsey
+17|Alex Song|MF|Cameroon|wiki=Alex Song
+18|Sébastien Squillaci|DF|France|wiki=Sébastien Squillaci
+19|Jack Wilshere|MF|England|wiki=Jack Wilshere
+20|Johan Djourou|DF|Switzerland|wiki=Johan Djourou
+21|Łukasz Fabiański|GK|Poland|wiki=Łukasz Fabiański
+23|Andrey Arshavin|MF|Russia|wiki=Andrey Arshavin
+24|Vito Mannone|GK|Italy|wiki=Vito Mannone
+25|Carl Jenkinson|DF|England|wiki=Carl Jenkinson
+26|Emmanuel Frimpong|MF|Ghana|wiki=Emmanuel Frimpong
+27|Gervinho|FW|Ivory Coast|wiki=Gervinho
+28|Kieran Gibbs|DF|England|wiki=Kieran Gibbs
+29|Marouane Chamakh|FW|Morocco|wiki=Marouane Chamakh
+30|Yossi Benayoun|MF|Israel|wiki=Yossi Benayoun
+31|Ryo Miyaichi|FW|Japan|wiki=Ryo Miyaichi
+34|Chuks Aneke|MF|England|wiki=Chuks Aneke
+37|Daniel Boateng|DF|England|wiki=Daniel Boateng
+39|Francis Coquelin|MF|France|wiki=Francis Coquelin
+46|Henri Lansbury|MF|England|wiki=Henri Lansbury
+49|Ignasi Miquel|DF|Spain|wiki=Ignasi Miquel
+52|Nicklas Bendtner|FW|Denmark|wiki=Nicklas Bendtner
+53|Oğuzhan Özyakup|MF|Turkey|wiki=Oğuzhan Özyakup
+56|Nico Yennaris|DF|England|wiki=Nico Yennaris
+-|Armand Traoré|DF|Senegal|wiki=Armand Traoré
+-|Carlos Vela|FW|Mexico|wiki=Carlos Vela
+-|Denílson|MF|Brazil|wiki=Denílson Pereira Neves
+-|Joel Campbell|FW|Costa Rica|wiki=Joel Campbell
+-|Samir Nasri|MF|France|wiki=Samir Nasri

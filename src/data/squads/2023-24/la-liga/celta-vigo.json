@@ -1,0 +1,170 @@
+{
+  "season": "2023-24",
+  "competition": "la-liga",
+  "team": "celta-vigo",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_RC_Celta_de_Vigo_season",
+  "verified": false,
+  "captain": "cqmgar",
+  "entries": [
+    {
+      "number": 2,
+      "player": "qeaemd",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "fjq528",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "phz3dr",
+      "status": "squad",
+      "otherClub": "Athletic Bilbao",
+      "otherTeam": "athletic-bilbao"
+    },
+    {
+      "number": 5,
+      "player": "j9zpfx",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mz57zz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ne5t4k",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "87xzns",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wv7azr",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cqmgar",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "z5xjwk",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ek32vm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "42myxw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "y3x29m",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "85epxq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "sn7sy4",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ey9pqw",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "faw9jm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "brb6ew",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "4tv5h9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "wpjzn3",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ma3442",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pt44pb",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "pfnjrc",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "an35pw",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7ehjdk",
+      "status": "loaned-out",
+      "otherClub": "VfL Bochum",
+      "otherTeam": "bochum"
+    },
+    {
+      "number": null,
+      "player": "f5hkss",
+      "status": "loaned-out",
+      "otherClub": "Cartagena"
+    },
+    {
+      "number": null,
+      "player": "9wvvjy",
+      "status": "loaned-out",
+      "otherClub": "Andorra"
+    },
+    {
+      "number": null,
+      "player": "vqbsdv",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "zt2c32",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "7vhhc9",
+      "status": "loaned-out",
+      "otherClub": "Elche",
+      "otherTeam": "elche"
+    }
+  ]
+}

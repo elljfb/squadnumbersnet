@@ -1,0 +1,26 @@
+# source: https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Osasuna_2025-2026
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Sergio Herrera|GK|Spain|wiki=Sergio Herrera (footballer, born 1993)
+2|Iker Benito|FW|Spain|wiki=Iker Benito
+5|Jorge Herrando|DF|Spain|wiki=Jorge Herrando
+6|Lucas Torró|MF|Spain|wiki=Lucas Torró
+7|Jon Moncayola|MF|Spain|wiki=Jon Moncayola
+8|Iker Muñoz|MF|Spain|wiki=Iker Muñoz
+9|Raúl García|FW|Spain|wiki=Raúl García (footballer, born 2000)
+10|Aimar Oroz|MF|Spain|wiki=Aimar Oroz
+11|Kike Barja|FW|Spain|wiki=Kike Barja
+13|Aitor Fernández|GK|Spain|wiki=Aitor Fernández (footballer, born 1991)
+14|Rubén García Santos|FW|Spain|wiki=Rubén García (footballer, born 1993)
+16|Moi Gómez|FW|Spain|wiki=Moi Gómez
+17|Ante Budimir|FW|Croatia|wiki=Ante Budimir
+18|Sheraldo Becker|FW|Suriname|wiki=Sheraldo Becker
+19|Valentin Rosier|DF|France|wiki=Valentin Rosier
+21|Víctor Muñoz|FW|Spain|wiki=Víctor Muñoz (footballer, born 2003)
+22|Flavien Boyomo|DF|Cameroon|wiki=Flavien Enzo Boyomo
+23|Abel Bretones|DF|Spain|wiki=Abel Bretones
+24|Alejandro Catena|DF|Spain|wiki=Alejandro Catena
+-|Javi Galán|DF|Spain|wiki=Javi Galán
+-|Raúl Moro|FW|Spain|wiki=Raúl Moro

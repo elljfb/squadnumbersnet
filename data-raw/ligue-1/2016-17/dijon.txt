@@ -1,0 +1,35 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2016-2017_du_Dijon_FCO
+# verified: false
+# captain: Cédric Varrault
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Benjamin Leroy|GK|France|wiki=Benjamin Leroy
+2|Ádám Lang|DF|Hungary|wiki=Ádám Lang
+3|Anthony Belmonte|MF|France|wiki=Anthony Belmonte
+4|Jordan Lotiès|DF|France|wiki=Jordan Lotiès
+5|Oussama Haddadi|DF|Tunisia|wiki=Oussama Haddadi
+6|Guillaume Sarrabayrouse|MF|France
+7|Yohann Rivière|FW|Bretagne|wiki=Yohann Rivière
+8|Pierre Lees-Melou|MF|France|wiki=Pierre Lees-Melou
+9|Loïs Diony|FW|France|wiki=Loïs Diony
+10|Jérémie Bela|MF|France|wiki=Jérémie Bela
+11|Júlio Tavares|FW|Cape Verde|wiki=Júlio Tavares
+13|Marvin Martin|MF|France|wiki=Marvin Martin
+14|Jordan Marié|MF|France|wiki=Jordan Marié
+15|Florent Balmont|MF|France|wiki=Florent Balmont
+16|Bobby Allain|GK|France|wiki=Bobby Allain
+17|Mehdi Abeid|MF|Algeria|wiki=Mehdi Abeid
+18|Frédéric Sammaritano|MF|Bretagne|wiki=Frédéric Sammaritano
+19|Valentin Rosier|DF|France|wiki=Valentin Rosier
+20|Romain Amalfitano|MF|France|wiki=Romain Amalfitano
+21|Yunis Abdelhamid|DF|Morocco|wiki=Yunis Abdelhamid
+22|Kwon Chang-hoon|MF|South Korea|wiki=Kwon Chang-hoon
+23|Vincent Rüfli|DF|Switzerland|wiki=Vincent Rüfli
+24|Dylan Bahamboula|MF|France|wiki=Dylan Bahamboula
+24|Erwan Maury|MF|France
+25|Arnold Bouka Moutou|DF|Congo|wiki=Arnold Bouka Moutou
+26|Fouad Chafik|DF|Morocco|wiki=Fouad Chafik
+27|Cédric Varrault|DF|France|wiki=Cédric Varrault
+30|Baptiste Reynet|GK|France|wiki=Baptiste Reynet
+31|Pierre Cornud|DF|France

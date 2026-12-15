@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Udinese_Calcio_season
+# verified: false
+# captain: Roberto Pereyra
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marco Silvestri|GK|Italy|wiki=Marco Silvestri
+2|Festy Ebosele|DF|Republic of Ireland|wiki=Festy Ebosele
+3|Adam Masina|DF|Morocco|wiki=Adam Masina
+4|Sandi Lovrić|MF|Slovenia|wiki=Sandi Lovrić
+5|Tolgay Arslan|MF|Germany|wiki=Tolgay Arslan
+6|Jean-Victor Makengo|MF|France|wiki=Jean-Victor Makengo
+7|Isaac Success|FW|Nigeria|wiki=Isaac Success
+8|Marvin Zeegelaar|DF|Netherlands|wiki=Marvin Zeegelaar
+8|Mato Jajalo|MF|Bosnia and Herzegovina|wiki=Mato Jajalo
+9|Beto|FW|Guinea-Bissau|wiki=Beto (footballer, born 1998)
+10|Gerard Deulofeu|FW|Spain|wiki=Gerard Deulofeu
+11|Walace|MF|Brazil|wiki=Walace (footballer, born 1995)
+13|Destiny Udogie|DF|Italy|wiki=Destiny Udogie|club=Tottenham Hotspur
+14|James Abankwah|DF|Republic of Ireland|wiki=James Abankwah
+15|Leonardo Buta|DF|Portugal|wiki=Leonardo Buta
+17|Bram Nuytinck|DF|Netherlands|wiki=Bram Nuytinck
+18|Nehuén Pérez|DF|Argentina|wiki=Nehuén Pérez
+19|Kingsley Ehizibue|DF|Nigeria|wiki=Kingsley Ehizibue
+20|Daniele Padelli|GK|Italy|wiki=Daniele Padelli
+23|Enzo Ebosse|DF|Cameroon|wiki=Enzo Ebosse
+24|Lazar Samardzic|MF|Germany|wiki=Lazar Samardzic
+24|Lazar Samardžić|MF|Serbia|wiki=Lazar Samardžić
+26|Florian Thauvin|MF|France|wiki=Florian Thauvin
+29|Jaka Bijol|DF|Slovenia|wiki=Jaka Bijol
+30|Ilija Nestorovski|FW|North Macedonia|wiki=Ilija Nestorovski
+37|Roberto Pereyra|MF|Argentina|wiki=Roberto Pereyra
+38|Vivaldo|FW|Portugal
+39|Vivaldo Semedo|FW|Portugal|wiki=Vivaldo Semedo
+50|Rodrigo Becão|DF|Brazil|wiki=Rodrigo Becão
+67|Axel Guessand|DF|France|wiki=Axel Guessand
+72|Nicolò Cocetta|DF|Italy
+77|Leo Miserini|MF|Italy
+80|Simone Pafundi|FW|Italy|wiki=Simone Pafundi
+93|Brandon Soppy|DF|France|wiki=Brandon Soppy
+99|Edoardo Piana|GK|Italy|wiki=Edoardo Piana
+[loaned-out]
+-|Cristo González|FW|Spain|wiki=Cristo González|club=Sporting de Gijón
+-|Filip Benković|DF|Croatia|wiki=Filip Benković|club=Eintracht Braunschweig
+-|Hassane Kamara|DF|Ivory Coast|wiki=Hassane Kamara|club=Watford
+-|Marco Ballarini|MF|Italy|wiki=Marco Ballarini|club=Trento
+-|Martin Palumbo|MF|Norway|wiki=Martin Palumbo|club=Juventus Next Gen
+-|Matheus Martins|FW|Brazil|wiki=Matheus Martins|club=Watford
+-|Simone Ianesi|FW|Italy|wiki=Simone Ianesi|club=Pontedera

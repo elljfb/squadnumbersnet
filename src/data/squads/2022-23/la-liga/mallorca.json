@@ -1,0 +1,172 @@
+{
+  "season": "2022-23",
+  "competition": "la-liga",
+  "team": "mallorca",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_RCD_Mallorca_season",
+  "verified": false,
+  "captain": "x5sfrs",
+  "entries": [
+    {
+      "number": 1,
+      "player": "eqwpkm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "fpe9rx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "f6ph8z",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "eedk4j",
+      "status": "squad",
+      "otherClub": "Rostov"
+    },
+    {
+      "number": 6,
+      "player": "5rg9g8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "7m58k8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gzz2qg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hz7bvn",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "9yb8ve",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "svjpj2",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 12,
+      "player": "v9grdd",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "5xjpc3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "tbsjgx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2xawst",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9k6k8p",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jm3wzg",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 18,
+      "player": "2hxshf",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fsyh52",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "z66jb8",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "x5sfrs",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9nzjts",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3nwapg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "69fjzz",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "nde27a",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "dmvpjr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3sey97",
+      "status": "squad",
+      "otherClub": "Deportivo Cali"
+    },
+    {
+      "number": null,
+      "player": "6z3rec",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": null,
+      "player": "p7chsr",
+      "status": "loaned-out",
+      "otherClub": "New York City"
+    },
+    {
+      "number": null,
+      "player": "xwaa66",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "f5pe32",
+      "status": "loaned-out",
+      "otherClub": "Racing Santander",
+      "otherTeam": "racing-santander"
+    }
+  ]
+}

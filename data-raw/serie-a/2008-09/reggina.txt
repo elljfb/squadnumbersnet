@@ -1,0 +1,44 @@
+# source: https://it.wikipedia.org/wiki/Reggina_Calcio_2008-2009
+# verified: false
+# captain: Francesco Cozza
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Christian Puggioni|GK|Italy|wiki=Christian Puggioni
+2|Emil Hallfreðsson|MF|Iceland|wiki=Emil Hallfreðsson
+3|Andrea Costa|DF|Italy|wiki=Andrea Costa (footballer)
+4|Emmanuel Cascione|MF|Italy|wiki=Emmanuel Cascione
+5|Bruno Cirillo|DF|Italy|wiki=Bruno Cirillo
+7|Luca Vigiani|MF|Italy|wiki=Luca Vigiani
+8|Édgar Barreto|MF|Paraguay|wiki=Édgar Barreto
+10|Francesco Cozza|MF|Italy|wiki=Francesco Cozza (footballer)
+11|Fabio Ceravolo|FW|Italy|wiki=Fabio Ceravolo
+14|Antonio Giosa|DF|Italy|wiki=Antonio Giosa
+16|Carlos Valdez|DF|Uruguay|wiki=Carlos Valdez (footballer, born 1983)
+17|Antonino Barillà|MF|Italy|wiki=Antonino Barillà
+18|Đorđe Rakić|FW|Serbia|wiki=Đorđe Rakić
+20|Pablo Álvarez|DF|Uruguay|wiki=Pablo Álvarez (Uruguayan footballer)
+21|Nicolas Viola|MF|Italy|wiki=Nicolas Viola
+26|Pietro Marino|GK|Italy
+28|Antonio Lamenza|FW|Italy
+30|Andrea Campagnolo|GK|Italy|wiki=Andrea Campagnolo
+33|Santos|DF|Brazil|wiki=Gleison Santos
+35|Carlos Carmona|MF|Chile|wiki=Carlos Carmona
+40|Daniel Adejo|DF|Nigeria|wiki=Daniel Adejo
+41|Basso Josias|DF|Brazil
+42|Tommaso Squillace|DF|Italy
+44|Vincenzo Camilleri|DF|Italy
+55|Maurizio Lanzaro|DF|Italy|wiki=Maurizio Lanzaro
+77|Alessio Sestu|MF|Italy|wiki=Alessio Sestu
+81|Franco Brienza|FW|Italy|wiki=Franco Brienza
+86|Cristhian Stuani|FW|Uruguay|wiki=Cristhian Stuani
+88|Davide Di Gennaro|FW|Italy|wiki=Davide Di Gennaro
+90|Alessio Viola|FW|Italy|wiki=Alessio Viola
+[left]
+6|Salvatore Aronica|DF|Italy|wiki=Salvatore Aronica
+9|Bernardo Corradi|FW|Italy|wiki=Bernardo Corradi
+13|Francesco Cosenza|DF|Italy|wiki=Francesco Cosenza
+19|Jonis Khoris|MF|Italy
+19|Matej Krajčík|DF|Slovakia|wiki=Matej Krajčík
+31|Luca Tognozzi|MF|Italy|wiki=Luca Tognozzi
+43|Giuseppe Toscano|DF|Italy

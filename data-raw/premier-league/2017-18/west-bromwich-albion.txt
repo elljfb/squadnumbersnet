@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_West_Bromwich_Albion_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ben Foster|GK|England|wiki=Ben Foster (footballer)
+2|Allan Nyom|DF|Cameroon|wiki=Allan Nyom
+3|Kieran Gibbs|DF|England|wiki=Kieran Gibbs
+4|Hal Robson-Kanu|FW|Wales|wiki=Hal Robson-Kanu
+5|Claudio Yacob|MF|Argentina|wiki=Claudio Yacob
+6|Jonny Evans|DF|Northern Ireland|wiki=Jonny Evans
+7|James Morrison|MF|Scotland|wiki=James Morrison (footballer)
+8|Jake Livermore|MF|England|wiki=Jake Livermore
+9|Salomón Rondón|FW|Venezuela|wiki=Salomón Rondón
+10|Matt Phillips|MF|Scotland|wiki=Matt Phillips
+11|Chris Brunt|MF|Northern Ireland|wiki=Chris Brunt
+13|Boaz Myhill|GK|Wales|wiki=Boaz Myhill
+14|James McClean|MF|Republic of Ireland|wiki=James McClean
+15|Daniel Sturridge|FW|England|wiki=Daniel Sturridge
+16|Ali Gabr|DF|Egypt|wiki=Ali Gabr
+17|Oliver Burke|FW|Scotland|wiki=Oliver Burke
+18|Gareth Barry|MF|England|wiki=Gareth Barry
+19|Jay Rodriguez|FW|England|wiki=Jay Rodriguez
+20|Grzegorz Krychowiak|MF|Poland|wiki=Grzegorz Krychowiak
+22|Nacer Chadli|MF|Belgium|wiki=Nacer Chadli
+23|Gareth McAuley|DF|Northern Ireland|wiki=Gareth McAuley
+25|Craig Dawson|DF|England|wiki=Craig Dawson
+26|Ahmed Hegazy|DF|Egypt|wiki=Ahmed Hegazi (footballer)
+28|Sam Field|MF|England|wiki=Sam Field (footballer)
+34|Rekeem Harper|MF|England|wiki=Rekeem Harper
+40|Alex Palmer|GK|England|wiki=Alex Palmer
+45|Jonathan Leko|MF|England|wiki=Jonathan Leko
+49|Kane Wilson|DF|England|wiki=Kane Wilson
+50|Dara O'Shea|DF|Republic of Ireland|wiki=Dara O'Shea

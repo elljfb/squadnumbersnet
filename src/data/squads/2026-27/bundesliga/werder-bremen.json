@@ -1,0 +1,212 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "werder-bremen",
+  "source": "https://en.wikipedia.org/wiki/SV_Werder_Bremen",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "vytwwb",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "6kbj94",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "mdggk4",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "b29s67",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "eczp5m",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "fytjzp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5k3ndr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ye8f75",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "rgwbmc",
+      "status": "squad",
+      "otherClub": "West Ham United",
+      "otherTeam": "west-ham-united"
+    },
+    {
+      "number": 11,
+      "player": "ebffrm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "5na95v",
+      "status": "squad",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": 14,
+      "player": "a5b365",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "f3zcpw",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "j3p6jf",
+      "status": "squad",
+      "otherClub": "Anderlecht"
+    },
+    {
+      "number": 17,
+      "player": "pav44a",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "vy9jpq",
+      "status": "squad",
+      "otherClub": "Freiburg"
+    },
+    {
+      "number": 19,
+      "player": "kh8khh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "4yvfsr",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pz9j4e",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "gktbbt",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "7hhka7",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "52qdrq",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "9h3wsh",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "cbbcd7",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "8ke4aa",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ts93tv",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "tp9yrb",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "xc4zhk",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "f2pvhw",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "ycz2qz",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "psp3ha",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "47wndv",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "6c76vy",
+      "status": "squad",
+      "otherClub": "Ajax"
+    },
+    {
+      "number": null,
+      "player": "3jwgwk",
+      "status": "loaned-out",
+      "otherClub": "FC Cincinnati"
+    },
+    {
+      "number": null,
+      "player": "anbmv9",
+      "status": "loaned-out",
+      "otherClub": "VfL Osnabrück"
+    },
+    {
+      "number": null,
+      "player": "nhx992",
+      "status": "loaned-out",
+      "otherClub": "Dynamo Dresden"
+    },
+    {
+      "number": null,
+      "player": "gqqd4q",
+      "status": "loaned-out",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": null,
+      "player": "jyqjz9",
+      "status": "loaned-out",
+      "otherClub": "Preußen Münster"
+    }
+  ]
+}

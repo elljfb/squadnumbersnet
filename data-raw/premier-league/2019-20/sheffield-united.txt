@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Sheffield_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Dean Henderson|GK|England|wiki=Dean Henderson
+2|George Baldock|DF|England|wiki=George Baldock
+3|Enda Stevens|DF|Republic of Ireland|wiki=Enda Stevens
+4|John Fleck|MF|Scotland|wiki=John Fleck (footballer)
+5|Jack O'Connell|DF|England|wiki=Jack O'Connell (English footballer)
+6|Chris Basham|DF|England|wiki=Chris Basham
+7|John Lundstram|MF|England|wiki=John Lundstram
+8|Luke Freeman|MF|England|wiki=Luke Freeman
+9|Oli McBurnie|FW|Scotland|wiki=Oli McBurnie
+10|Billy Sharp|FW|England|wiki=Billy Sharp
+11|Callum Robinson|FW|Republic of Ireland|wiki=Callum Robinson
+12|John Egan|DF|Republic of Ireland|wiki=John Egan (footballer, born 1992)
+14|Ravel Morrison|MF|England|wiki=Ravel Morrison
+15|Phil Jagielka|DF|England|wiki=Phil Jagielka
+16|Oliver Norwood|MF|Northern Ireland|wiki=Oliver Norwood
+17|David McGoldrick|FW|Republic of Ireland|wiki=David McGoldrick
+18|Kieron Freeman|DF|Wales|wiki=Kieron Freeman
+19|Jack Robinson|DF|England|wiki=Jack Robinson (footballer, born 1993)
+19|Richard Stearman|DF|England|wiki=Richard Stearman
+20|Kean Bryan|DF|England|wiki=Kean Bryan
+21|Michael Verrips|GK|Netherlands|wiki=Michael Verrips
+22|Lys Mousset|FW|France|wiki=Lys Mousset
+23|Ben Osborn|MF|England|wiki=Ben Osborn
+24|Leon Clarke|FW|England|wiki=Leon Clarke
+25|Simon Moore|GK|England|wiki=Simon Moore (footballer)
+26|Jack Rodwell|DF|England|wiki=Jack Rodwell
+27|Muhamed Bešić|MF|Bosnia and Herzegovina|wiki=Muhamed Bešić
+29|Panagiotis Retsos|DF|Greece|wiki=Panagiotis Retsos
+30|Richairo Zivkovic|FW|Netherlands|wiki=Richairo Zivkovic
+32|Sander Berge|MF|Norway|wiki=Sander Berge

@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Udinese_Calcio_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marco Silvestri|GK|Italy|wiki=Marco Silvestri
+2|Festy Ebosele|DF|Republic of Ireland|wiki=Festy Ebosele
+3|Adam Masina|DF|Morocco|wiki=Adam Masina
+4|Sandi Lovrić|MF|Slovenia|wiki=Sandi Lovrić
+5|Axel Guessand|DF|France|wiki=Axel Guessand
+6|Oier Zarraga|MF|Spain|wiki=Oier Zarraga
+7|Isaac Success|FW|Nigeria|wiki=Isaac Success
+8|Domingos Quina|MF|Portugal|wiki=Domingos Quina
+10|Gerard Deulofeu|FW|Spain|wiki=Gerard Deulofeu
+11|Walace|MF|Brazil|wiki=Walace (footballer, born 1995)
+12|Hassane Kamara|DF|Ivory Coast|wiki=Hassane Kamara
+13|João Ferreira|DF|Portugal|wiki=João Ferreira (footballer)|club=Watford
+14|James Abankwah|DF|Republic of Ireland|wiki=James Abankwah
+15|Marley Aké|FW|France|wiki=Marley Aké|club=Juventus
+16|Antonio Tikvić|DF|Croatia|wiki=Antonio Tikvić
+17|Lorenzo Lucca|FW|Italy|wiki=Lorenzo Lucca|club=Pisa
+18|Nehuén Pérez|DF|Argentina|wiki=Nehuén Pérez
+19|Kingsley Ehizibue|DF|Nigeria|wiki=Kingsley Ehizibue
+20|Vivaldo Semedo|FW|Portugal|wiki=Vivaldo Semedo
+21|Etienne Camara|MF|France|wiki=Etienne Camara
+22|Brenner|FW|Brazil|wiki=Brenner (footballer, born 2000)
+23|Enzo Ebosse|DF|Cameroon|wiki=Enzo Ebosse
+24|Lazar Samardžić|MF|Serbia|wiki=Lazar Samardžić
+25|Marco Ballarini|MF|Italy|wiki=Marco Ballarini
+26|Florian Thauvin|MF|France|wiki=Florian Thauvin
+27|Christian Kabasele|DF|Belgium|wiki=Christian Kabasele
+29|Jaka Bijol|DF|Slovenia|wiki=Jaka Bijol
+33|Jordan Zemura|DF|Zimbabwe|wiki=Jordan Zemura
+34|Sekou Diawara|FW|Belgium|wiki=Sekou Diawara
+40|Maduka Okoye|GK|Nigeria|wiki=Maduka Okoye
+77|Raymond Asante|FW|Ghana|wiki=Raymond Asante
+79|David Pejičić|MF|Slovenia|wiki=David Pejičić
+80|Simone Pafundi|FW|Italy|wiki=Simone Pafundi
+93|Daniele Padelli|GK|Italy|wiki=Daniele Padelli
+99|Edoardo Piana|GK|Italy|wiki=Edoardo Piana
+[loaned-out]
+-|Filip Benković|DF|Croatia|wiki=Filip Benković|club=Trabzonspor
+-|Leonardo Buta|DF|Portugal|wiki=Leonardo Buta|club=Gil Vicente
+-|Matheus Martins|FW|Brazil|wiki=Matheus Martins|club=Watford

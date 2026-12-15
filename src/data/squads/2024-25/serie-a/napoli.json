@@ -1,0 +1,288 @@
+{
+  "season": "2024-25",
+  "competition": "serie-a",
+  "team": "napoli",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_SSC_Napoli_season",
+  "verified": false,
+  "captain": "emrfxf",
+  "entries": [
+    {
+      "number": 1,
+      "player": "4s8g7z",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9hf4vw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "wpkf2n",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "hmcmtn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "skd4bf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "y26xt2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "9r4vhy",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 11,
+      "player": "c9n3be",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "myvwxt",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "cdrgxc",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "r8xef7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "za4vne",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jvtf6a",
+      "status": "squad",
+      "otherClub": "Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": 16,
+      "player": "h4zm5r",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "aqwmew",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6q3hmk",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ywk2jd",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "emrfxf",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "g553ge",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "mk5ydv",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "aw75bk",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "68rdcw",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "myfrph",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "pcrdty",
+      "status": "squad"
+    },
+    {
+      "number": 68,
+      "player": "4fgz9z",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "kvykjr",
+      "status": "squad"
+    },
+    {
+      "number": 79,
+      "player": "e5ew3t",
+      "status": "squad"
+    },
+    {
+      "number": 81,
+      "player": "5kwg46",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "nrh96z",
+      "status": "squad"
+    },
+    {
+      "number": 96,
+      "player": "yg3j2b",
+      "status": "squad",
+      "otherClub": "Cagliari",
+      "otherTeam": "cagliari"
+    },
+    {
+      "number": 99,
+      "player": "r2rfaf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "kvxvrc",
+      "status": "loaned-out",
+      "otherClub": "Guidonia"
+    },
+    {
+      "number": null,
+      "player": "vh6y3b",
+      "status": "loaned-out",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": null,
+      "player": "jfky46",
+      "status": "loaned-out",
+      "otherClub": "Rimini"
+    },
+    {
+      "number": null,
+      "player": "482add",
+      "status": "loaned-out",
+      "otherClub": "Reggiana",
+      "otherTeam": "reggiana"
+    },
+    {
+      "number": null,
+      "player": "43aarm",
+      "status": "loaned-out",
+      "otherClub": "Bari",
+      "otherTeam": "bari"
+    },
+    {
+      "number": null,
+      "player": "qey8yh",
+      "status": "loaned-out",
+      "otherClub": "Perugia",
+      "otherTeam": "perugia"
+    },
+    {
+      "number": null,
+      "player": "nzrefk",
+      "status": "loaned-out",
+      "otherClub": "Gubbio"
+    },
+    {
+      "number": null,
+      "player": "v6xz22",
+      "status": "loaned-out",
+      "otherClub": "Cagliari",
+      "otherTeam": "cagliari"
+    },
+    {
+      "number": null,
+      "player": "qerfxy",
+      "status": "loaned-out",
+      "otherClub": "Frosinone",
+      "otherTeam": "frosinone"
+    },
+    {
+      "number": null,
+      "player": "xvf4tq",
+      "status": "loaned-out",
+      "otherClub": "Giugliano"
+    },
+    {
+      "number": null,
+      "player": "ks9sg3",
+      "status": "loaned-out",
+      "otherClub": "Ipswich Town",
+      "otherTeam": "ipswich-town"
+    },
+    {
+      "number": null,
+      "player": "hgaxm5",
+      "status": "loaned-out",
+      "otherClub": "Everton",
+      "otherTeam": "everton"
+    },
+    {
+      "number": null,
+      "player": "thb2cg",
+      "status": "loaned-out",
+      "otherClub": "Juve Stabia"
+    },
+    {
+      "number": null,
+      "player": "fzyq2z",
+      "status": "loaned-out",
+      "otherClub": "Gubbio"
+    },
+    {
+      "number": null,
+      "player": "h4x4y9",
+      "status": "loaned-out",
+      "otherClub": "Cavese"
+    },
+    {
+      "number": null,
+      "player": "4mrz38",
+      "status": "loaned-out",
+      "otherClub": "Real Betis",
+      "otherTeam": "betis"
+    },
+    {
+      "number": null,
+      "player": "45bka3",
+      "status": "loaned-out",
+      "otherClub": "Bari",
+      "otherTeam": "bari"
+    },
+    {
+      "number": null,
+      "player": "kvsh6v",
+      "status": "loaned-out",
+      "otherClub": "Galatasaray"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/Manchester_United_F.C.
+# verified: false
+# captain: Bruno Fernandes
+[squad]
+1|Senne Lammens|GK|Belgium
+2|Diogo Dalot|DF|Portugal
+3|Noussair Mazraoui|DF|Morocco
+4|Matthijs de Ligt|DF|Netherlands
+5|Harry Maguire|DF|England
+6|Lisandro Martínez|DF|Argentina
+7|Mason Mount|MF|England
+8|Bruno Fernandes|MF|Portugal
+9|Marcus Rashford|FW|England
+10|Matheus Cunha|FW|Brazil
+11|Joshua Zirkzee|FW|Netherlands
+12|Karl Darlow|GK|Wales
+13|Patrick Dorgu|DF|Denmark
+15|Leny Yoro|DF|France
+16|Amad Diallo|FW|Ivory Coast
+17|Andrey Santos|MF|Brazil
+18|Youri Tielemans|MF|Belgium
+19|Bryan Mbeumo|FW|Cameroon
+20|Carlos Baleba|MF|Cameroon
+22|Tom Heaton|GK|England
+23|Luke Shaw|DF|England
+25|Manuel Ugarte|MF|Uruguay
+26|Ayden Heaven|DF|England
+30|Benjamin Šeško|FW|Slovenia
+31|Shea Lacey|FW|England
+37|Kobbie Mainoo|MF|England
+38|Jack Fletcher|MF|England
+39|Tyler Fletcher|MF|Scotland
+41|Harry Amass|DF|England
+45|Dermot Mee|GK|Northern Ireland
+[loaned-out]
+24|André Onana|GK|Cameroon|loan=Trabzonspor
+-|Altay Bayındır|GK|Turkey|loan=Celta Vigo
+32|Chido Obi|FW|Denmark|loan=Willem II
+36|Ethan Wheatley|FW|England|loan=Lincoln City
+44|Dan Gore|MF|England|loan=Luton Town

@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_CA_Osasuna_season
+# verified: false
+# captain: Oier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Herrera|GK|Spain|wiki=Sergio Herrera Pirón
+2|Nacho Vidal|DF|Spain|wiki=Nacho Vidal (footballer)
+2|Nacho Vidal|DF|Spain|wiki=Ignacio Vidal Miralles
+3|Juan Cruz|DF|Spain|wiki=Juan Cruz (footballer, born 1992)
+4|Unai García|DF|Spain|wiki=Unai García
+5|David García|DF|Spain|wiki=David García (footballer, born 1994)
+6|Oier|MF|Spain|wiki=Oier Sanjurjo
+7|Jony|MF|Spain|wiki=Jony Rodríguez|club=Lazio
+8|Darko Brašanac|MF|Serbia|wiki=Darko Brašanac
+9|Chimy Ávila|FW|Argentina|wiki=Ezequiel Ávila
+10|Roberto Torres|MF|Spain|wiki=Roberto Torres (footballer, born 1989)
+10|Roberto Torres|MF|Spain|wiki=Roberto Torres Morales
+11|Kike Barja|MF|Spain|wiki=Kike Barja
+12|Facundo Roncaglia|DF|Argentina|wiki=Facundo Roncaglia
+13|Rubén|GK|Spain|wiki=Rubén Iván Martínez
+13|Rubén Martínez|GK|Spain|wiki=Rubén Martínez (footballer, born 1984)
+14|Rubén García|MF|Spain|wiki=Rubén García (footballer, born 1993)
+15|Jonás Ramalho|DF|Angola|wiki=Jonás Ramalho|club=Girona
+16|Jonathan Calleri|FW|Argentina|wiki=Jonathan Calleri|club=Maldonado
+17|Ante Budimir|FW|Croatia|wiki=Ante Budimir|club=Mallorca
+17|Marc Cardona|FW|Spain|wiki=Marc Cardona
+18|Brandon|FW|Spain|wiki=Brandon Thomas (footballer)
+19|Enric Gallego|FW|Spain|wiki=Enric Gallego
+20|Adrián López|FW|Spain|wiki=Adrián López
+21|Iñigo Pérez|MF|Spain|wiki=Iñigo Pérez
+22|Raúl Navas|DF|Spain|wiki=Raúl Rodríguez Navas
+23|Aridane|DF|Spain|wiki=Aridane Hernández
+24|Lucas Torró|MF|Spain|wiki=Lucas Torró
+25|Juan Pérez|GK|Spain|wiki=Juan Pérez (footballer, born 1996)
+25|Juan Pérez|GK|Spain|wiki=Juan Manuel Pérez Ruiz
+26|Iñaki Álvarez|GK|Spain
+27|Jon Moncayola|MF|Spain|wiki=Jon Moncayola
+28|Javi Martínez|MF|Spain|wiki=Javier Martínez Calvo
+29|Aimar Oroz|MF|Spain|wiki=Aimar Oroz
+30|Gorka Zabarte|DF|Spain|wiki=Gorka Zabarte
+31|Jorge Herrando|DF|Spain|wiki=Jorge Herrando
+32|Asier Córdoba|MF|Spain|wiki=Asier Córdoba
+37|Kike Saverio|FW|Spain|wiki=Kike Saverio
+39|Manu Sánchez|DF|Spain|wiki=Manu Sánchez (footballer, born 2000)|club=Atlético Madrid
+[loaned-out]
+-|Antonio Otegui|MF|Spain|wiki=Antonio Otegui|club=Badajoz
+-|Iván Barbero|FW|Spain|wiki=Iván Barbero|club=Alcorcón
+-|Jaume Grau|MF|Spain|wiki=Jaume Grau|club=Tondela
+-|Rober|MF|Spain|wiki=Robert Ibáñez|club=Leganés

@@ -1,0 +1,54 @@
+# source: https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_2008-2009
+# verified: false
+# captain: Marco Rossi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Eugenio Lamanna|GK|Italy|wiki=Eugenio Lamanna
+3|Leonardo Terigi|DF|Italy
+4|Domenico Criscito|DF|Italy|wiki=Domenico Criscito
+7|Marco Rossi|MF|Italy|wiki=Marco Rossi (footballer, born 1978)
+8|Niccolò Romero|FW|Italy
+10|Raffaele Palladino|FW|Italy|wiki=Raffaele Palladino
+11|Rubén Olivera|FW|Uruguay|wiki=Rubén Olivera
+13|Matteo Ferrari|DF|Italy|wiki=Matteo Ferrari
+14|Giuseppe Sculli|FW|Italy|wiki=Giuseppe Sculli
+15|Sōkratīs Papastathopoulos|DF|Greece|wiki=Sokratis Papastathopoulos
+16|Isaac Cofie|MF|Ghana|wiki=Isaac Cofie
+17|Boško Janković|FW|Serbia|wiki=Boško Janković
+18|Carlo Polli|MF|Switzerland
+19|Matteo Paro|MF|Italy|wiki=Matteo Paro
+20|Giandomenico Mesto|MF|Italy|wiki=Giandomenico Mesto
+22|Diego Alberto Milito|FW|Argentina|wiki=Diego Milito
+23|Francesco Modesto|MF|Italy|wiki=Francesco Modesto
+25|Giuseppe Biava|DF|Italy|wiki=Giuseppe Biava
+26|Salvatore Bocchetti|DF|Italy|wiki=Salvatore Bocchetti
+27|Matteo D'Alessandro|DF|Italy
+28|Ivan Jurić|MF|Croatia|wiki=Ivan Jurić
+31|Stephan El Shaarawy|MF|Italy|wiki=Stephan El Shaarawy
+32|Matteo Perelli Travaglia|FW|Italy
+33|Dejan Lazarević|MF|Slovenia|wiki=Dejan Lazarević (footballer)
+34|Andrea Signorini|DF|Italy
+35|Selim Ben Djemia|DF|Tunisia|wiki=Selim Ben Djemia
+39|Stefano Raggio Garibaldi|GK|Italy
+40|Louise Parfait|MF|Cameroon|wiki=Louise Essengue Parfait
+41|Luigi Scotto|FW|Italy
+42|Mattia Ferraro|FW|Italy
+43|Loris Damonte|MF|Italy|wiki=Loris Damonte
+44|Alessio Grea|DF|Italy
+45|Nicholas Costantini|MF|Italy
+68|Anthony Vanden Borre|MF|Belgium|wiki=Anthony Vanden Borre
+73|Alessio Scarpi|GK|Italy|wiki=Alessio Scarpi
+77|Omar Milanetto|MF|Italy|wiki=Omar Milanetto
+83|Rubinho|GK|Brazil|wiki=Rubinho (footballer)
+88|Thiago Motta|DF|Italy|wiki=Thiago Motta
+90|Mirko Lamantia|GK|Italy
+[left]
+3|Alessandro Potenza|DF|Italy|wiki=Alessandro Potenza
+5|Nicolás Domingo|MF|Argentina|wiki=Nicolás Domingo
+8|Marcel Román|MF|Uruguay|wiki=Marcel Román
+9|Luciano Gabriel Figueroa|FW|Argentina|wiki=Luciano Figueroa
+18|Andrea Gasbarroni|FW|Italy|wiki=Andrea Gasbarroni
+21|Davide Di Gennaro|FW|Italy|wiki=Davide Di Gennaro
+29|Davide Brivio|DF|Italy|wiki=Davide Brivio
+30|Stefano Botta|MF|Italy|wiki=Stefano Botta

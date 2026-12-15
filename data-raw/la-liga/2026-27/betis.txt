@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/Real_Betis
+# verified: false
+# captain: Héctor Bellerín
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Álvaro Valles|GK|Spain|wiki=Álvaro Valles
+2|Héctor Bellerín|DF|Spain|wiki=Héctor Bellerín
+3|Diego Llorente|DF|Spain|wiki=Diego Llorente
+4|Natan|DF|Brazil|wiki=Natan (footballer, born 2001)
+5|Marc Bartra|DF|Spain|wiki=Marc Bartra
+6|Facundo Bernal|MF|Uruguay|wiki=Facundo Bernal
+7|Antony|FW|Brazil|wiki=Antony (footballer, born 2000)
+8|Pablo Fornals|MF|Spain|wiki=Pablo Fornals
+9|Cucho Hernández|FW|Colombia|wiki=Cucho Hernández
+10|Abde Ezzalzouli|FW|Morocco|wiki=Abde Ezzalzouli
+11|Fran García|DF|Spain|wiki=Fran García (footballer, born 1999)
+12|Ángel Ortiz|DF|Spain|wiki=Ángel Ortiz (footballer, born 2004)
+13|Diego Conde|GK|Spain|wiki=Diego Conde|club=Villarreal
+14|Iker Losada|FW|Spain|wiki=Iker Losada
+15|Álvaro Fidalgo|MF|Mexico|wiki=Álvaro Fidalgo
+16|Valentín Gómez|DF|Argentina|wiki=Valentín Gómez
+17|Rodrigo Riquelme|MF|Spain|wiki=Rodrigo Riquelme (footballer, born 2000)
+18|Nelson Deossa|MF|Colombia|wiki=Nelson Deossa
+19|Troy Parrott|FW|Republic of Ireland|wiki=Troy Parrott
+20|Giovanni Lo Celso|MF|Argentina|wiki=Giovanni Lo Celso
+21|Marc Roca|MF|Spain|wiki=Marc Roca
+22|Isco|MF|Spain|wiki=Isco
+23|Junior Firpo|DF|Dominican Republic|wiki=Junior Firpo
+24|Aitor Ruibal|FW|Spain|wiki=Aitor Ruibal
+25|Dani Ceballos|MF|Spain|wiki=Dani Ceballos
+[loaned-out]
+-|Gonzalo Petit|FW|Uruguay|wiki=Gonzalo Petit|club=Cádiz

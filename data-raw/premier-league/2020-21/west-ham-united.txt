@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_West_Ham_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Łukasz Fabiański|GK|Poland|wiki=Łukasz Fabiański
+3|Aaron Cresswell|DF|England|wiki=Aaron Cresswell
+4|Fabián Balbuena|DF|Paraguay|wiki=Fabián Balbuena
+5|Vladimír Coufal|DF|Czech Republic|wiki=Vladimír Coufal
+7|Andriy Yarmolenko|FW|Ukraine|wiki=Andriy Yarmolenko
+8|Felipe Anderson|FW|Brazil|wiki=Felipe Anderson
+9|Saïd Benrahma|FW|Algeria|wiki=Saïd Benrahma
+10|Manuel Lanzini|FW|Argentina|wiki=Manuel Lanzini
+11|Jesse Lingard|MF|England|wiki=Jesse Lingard
+11|Robert Snodgrass|MF|Scotland|wiki=Robert Snodgrass
+15|Craig Dawson|DF|England|wiki=Craig Dawson
+16|Mark Noble|MF|England|wiki=Mark Noble
+18|Pablo Fornals|MF|Spain|wiki=Pablo Fornals
+19|Jack Wilshere|DF|England|wiki=Jack Wilshere
+20|Jarrod Bowen|FW|England|wiki=Jarrod Bowen
+21|Angelo Ogbonna|DF|Italy|wiki=Angelo Ogbonna
+22|Sébastien Haller|FW|Ivory Coast|wiki=Sébastien Haller
+23|Issa Diop|DF|France|wiki=Issa Diop (footballer)
+24|Ryan Fredericks|DF|England|wiki=Ryan Fredericks
+26|Arthur Masuaku|DF|DR Congo|wiki=Arthur Masuaku
+28|Tomáš Souček|MF|Czech Republic|wiki=Tomáš Souček
+30|Michail Antonio|FW|England|wiki=Michail Antonio
+31|Ben Johnson|DF|England|wiki=Ben Johnson (footballer, born 2000)
+33|Josh Cullen|MF|Republic of Ireland|wiki=Josh Cullen (footballer, born 1996)
+34|Nathan Trott|GK|England|wiki=Nathan Trott
+35|Darren Randolph|GK|Republic of Ireland|wiki=Darren Randolph
+40|Oladapo Afolayan|MF|England|wiki=Oladapo Afolayan
+41|Declan Rice|MF|England|wiki=Declan Rice
+42|Ajibola Alese|DF|England|wiki=Ajibola Alese
+45|Ademipo Odubeko|FW|Republic of Ireland|wiki=Ademipo Odubeko
+50|Harrison Ashby|DF|Scotland|wiki=Harrison Ashby
+54|Conor Coventry|MF|Republic of Ireland|wiki=Conor Coventry
+56|Emmanuel Longelo|DF|England|wiki=Emmanuel Longelo
+75|Jamal Baptiste|DF|England|wiki=Jamal Baptiste

@@ -1,0 +1,183 @@
+{
+  "season": "2001-02",
+  "competition": "ligue-1",
+  "team": "bastia",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_SC_Bastia_season",
+  "verified": false,
+  "captain": "xyc8c6",
+  "entries": [
+    {
+      "number": 1,
+      "player": "vy85yx",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "9s95rs",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8xjff5",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cxe545",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "w9jedj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "v428hk",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "xyc8c6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "9by4pr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xjxxgz",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 10,
+      "player": "kqagbd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4pq6qn",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "qa792z",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "z9y5ev",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3f8e5p",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "g8byzk",
+      "status": "squad",
+      "otherClub": "Newell's Old Boys"
+    },
+    {
+      "number": 16,
+      "player": "23msg8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "rk93x7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "v4kmst",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "tst7vh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "jwyfmg",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "44swhg",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 22,
+      "player": "st7tpb",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "2wt26n",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "t5cqvf",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "79dmpa",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ktxyr5",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "cmqem6",
+      "status": "squad",
+      "otherClub": "Vukovar '91"
+    },
+    {
+      "number": 30,
+      "player": "9dsw6h",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "6cgvfy",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "bhbqsp",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "jj4kxf",
+      "status": "squad",
+      "otherClub": "Hearts of Oak"
+    },
+    {
+      "number": 36,
+      "player": "g8zbrf",
+      "status": "squad",
+      "otherClub": "LA Galaxy"
+    },
+    {
+      "number": null,
+      "player": "mvkb8d",
+      "status": "squad"
+    }
+  ]
+}

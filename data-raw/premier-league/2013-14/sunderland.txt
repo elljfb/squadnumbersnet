@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Sunderland_A.F.C._season
+# verified: false
+# captain: John O'Shea
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Phil Bardsley|DF|Scotland|wiki=Phil Bardsley
+3|Andrea Dossena|DF|Italy|wiki=Andrea Dossena
+4|Ki Sung-yueng|MF|South Korea|wiki=Ki Sung-yueng|club=Swansea City
+5|Wes Brown|DF|England|wiki=Wes Brown
+7|Sebastian Larsson|MF|Sweden|wiki=Sebastian Larsson
+8|Craig Gardner|MF|England|wiki=Craig Gardner
+9|Steven Fletcher|FW|Scotland|wiki=Steven Fletcher (footballer)
+10|Connor Wickham|FW|England|wiki=Connor Wickham
+11|Adam Johnson|MF|England|wiki=Adam Johnson (footballer)
+12|Ondřej Čelůstka|DF|Czech Republic|wiki=Ondřej Čelůstka|club=Trabzonspor
+13|Jordan Pickford|GK|England|wiki=Jordan Pickford
+14|Jack Colback|MF|England|wiki=Jack Colback
+16|John O'Shea|DF|Republic of Ireland|wiki=John O'Shea
+17|Jozy Altidore|FW|United States|wiki=Jozy Altidore
+20|Keiren Westwood|GK|Republic of Ireland|wiki=Keiren Westwood
+22|El Hadji Ba|MF|Mauritania|wiki=El Hadji Ba
+23|Emanuele Giaccherini|MF|Italy|wiki=Emanuele Giaccherini
+24|Carlos Cuéllar|DF|Spain|wiki=Carlos Cuéllar
+25|Vito Mannone|GK|Italy|wiki=Vito Mannone
+26|Liam Bridcutt|MF|Scotland|wiki=Liam Bridcutt
+27|Santiago Vergini|DF|Argentina|wiki=Santiago Vergini|club=Estudiantes La Plata
+28|Marcos Alonso|DF|Spain|wiki=Marcos Alonso Mendoza|club=Fiorentina
+29|Valentin Roberge|DF|France|wiki=Valentin Roberge
+30|Ignacio Scocco|FW|Argentina|wiki=Ignacio Scocco
+31|Fabio Borini|FW|Italy|wiki=Fabio Borini|club=Liverpool
+32|Oscar Ustari|GK|Argentina|wiki=Oscar Ustari
+33|Lee Cattermole|MF|England|wiki=Lee Cattermole
+35|Charis Mavrias|MF|Greece|wiki=Charalampos Mavrias
+[loaned-out]
+6|Cabral|MF|Cape Verde|wiki=Cabral (footballer)|club=Genoa
+15|David Vaughan|MF|Wales|wiki=David Vaughan (footballer)|club=Nottingham Forest
+19|David Moberg Karlsson|MF|Sweden|wiki=David Moberg Karlsson|club=Kilmarnock
+21|Modibo Diakité|DF|France|wiki=Modibo Diakité|club=Fiorentina
+41|Duncan Watmore|FW|England|wiki=Duncan Watmore|club=Hibernian
+-|Alfred N'Diaye|MF|Senegal|wiki=Alfred N'Diaye|club=Real Betis
+-|Danny Graham|FW|England|wiki=Danny Graham (footballer)|club=Middlesbrough

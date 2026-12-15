@@ -1,0 +1,33 @@
+# source: https://it.wikipedia.org/wiki/Real_Sociedad_de_F%C3%BAtbol_1997-1998
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Alberto López Fernández|GK|Spain|wiki=Alberto López (footballer, born 1969)
+2|Miguel Ángel Fuentes|DF|Spain|wiki=Miguel Ángel Fuentes
+3|Agustín Aranzábal|DF|Spain|wiki=Agustín Aranzábal
+4|Alberto Albístegi|DF|Spain
+5|Lorenzo Juarros|DF|Spain|wiki=Loren (footballer, born 1966)
+6|José Antonio Pikabea|DF|Spain|wiki=José Antonio Pikabea
+7|Andoni Imaz|MF|Spain|wiki=Andoni Imaz
+8|Gheorghe Craioveanu|FW|Romania|wiki=Gheorghe Craioveanu
+9|Darko Kovačević|FW|Serbia e Montenegro|wiki=Darko Kovačević
+10|Javier de Pedro|MF|Spain|wiki=Javier de Pedro
+11|Luis Pérez Pascual|MF|Spain|wiki=Luis Pérez (footballer, born 1971)
+12|Mikel Antía|DF|Spain|wiki=Mikel Antía
+13|Roberto Olabe|GK|Spain|wiki=Roberto Olabe (footballer, born 1967)
+14|Aitor López Rekarte|DF|Spain|wiki=Aitor López Rekarte
+15|Iker Sarriegi|DF|Spain
+16|Juan Andrés Gómez|DF|Argentina
+17|Håkan Mild|MF|Sweden|wiki=Håkan Mild
+18|Iñigo Idiakez|FW|Spain|wiki=Iñigo Idiakez
+19|Ricardo Sá Pinto|FW|Portugal|wiki=Ricardo Sá Pinto
+20|Javier García Carlos|MF|Spain
+21|Óscar de Paula|FW|Spain|wiki=Óscar de Paula
+22|Dietmar Kühbauer|MF|Austria|wiki=Dietmar Kühbauer
+23|Mutiu Adepoju|MF|Nigeria|wiki=Mutiu Adepoju
+24|Imanol Alguacil|DF|Spain|wiki=Imanol Alguacil
+28|Aitor Aldeondo|FW|Spain
+33|Rubén Vega|FW|Spain
+[left]
+4|Igor Cvitanović|FW|Croatia|wiki=Igor Cvitanović

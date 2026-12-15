@@ -1,0 +1,109 @@
+{
+  "season": "1995-96",
+  "competition": "bundesliga",
+  "team": "bayern-munich",
+  "source": "https://it.wikipedia.org/wiki/Fu%C3%9Fball-Club_Bayern_M%C3%BCnchen_1995-1996",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "fpthew",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "amfxbg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "arca5d",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "bxddq4",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "g8ze56",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jjb65h",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "es877e",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "zj3rqt",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "h88vxc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "782ryh",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "aw7xwx",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "jz434s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "be3wvs",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "xchkc8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "tcbg6s",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "gnd4dm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "jsgc2t",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "v5vg24",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "9x4wrb",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "sn5wrf",
+      "status": "squad"
+    }
+  ]
+}

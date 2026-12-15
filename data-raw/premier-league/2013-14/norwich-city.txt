@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Norwich_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|John Ruddy|GK|Unknown|wiki=John Ruddy
+2|Russell Martin|DF|Unknown|wiki=Russell Martin (footballer)
+3|Steven Whittaker|DF|Unknown|wiki=Steven Whittaker
+4|Bradley Johnson|MF|Unknown|wiki=Bradley Johnson
+5|Sébastien Bassong|DF|Unknown|wiki=Sébastien Bassong
+6|Michael Turner|DF|Unknown|wiki=Michael Turner (footballer, born 1983)
+7|Robert Snodgrass|FW|Unknown|wiki=Robert Snodgrass
+8|Jonny Howson|MF|Unknown|wiki=Jonny Howson
+9|Ricky van Wolfswinkel|FW|Unknown|wiki=Ricky van Wolfswinkel
+10|Leroy Fer|MF|Unknown|wiki=Leroy Fer
+11|Gary Hooper|FW|Unknown|wiki=Gary Hooper
+12|Anthony Pilkington|FW|Unknown|wiki=Anthony Pilkington
+13|Mark Bunn|GK|Unknown|wiki=Mark Bunn (English footballer)
+14|Wes Hoolahan|MF|Unknown|wiki=Wes Hoolahan
+15|Jonás Gutiérrez|FW|Unknown|wiki=Jonás Gutiérrez
+16|Johan Elmander|FW|Unknown|wiki=Johan Elmander
+17|Elliott Bennett|FW|Unknown|wiki=Elliott Bennett
+18|Javier Garrido|DF|Unknown|wiki=Javier Garrido
+19|Luciano Becchio|FW|Unknown|wiki=Luciano Becchio
+20|Carlo Nash|GK|Unknown|wiki=Carlo Nash
+22|Nathan Redmond|FW|Unknown|wiki=Nathan Redmond
+23|Martin Olsson|DF|Unknown|wiki=Martin Olsson
+24|Ryan Bennett|DF|Unknown|wiki=Ryan Bennett (footballer)
+25|David Fox|MF|Unknown|wiki=David Fox (footballer)
+26|Joseph Yobo|DF|Unknown|wiki=Joseph Yobo
+27|Alexander Tettey|MF|Unknown|wiki=Alexander Tettey
+31|Josh Murphy|FW|Unknown|wiki=Josh Murphy
+32|Jacob Murphy|FW|Unknown|wiki=Jacob Murphy
+32|Jamar Loza|FW|Unknown|wiki=Jamar Loza
+-|Andrew Surman|MF|Unknown|wiki=Andrew Surman
+-|Declan Rudd|GK|Unknown|wiki=Declan Rudd

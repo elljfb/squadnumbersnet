@@ -1,0 +1,200 @@
+{
+  "season": "2000-01",
+  "competition": "premier-league",
+  "team": "aston-villa",
+  "source": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Aston_Villa_F.C._season",
+  "verified": false,
+  "captain": "9nbyk7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "nfhvsz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nwmz2g",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "m9bwjx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9nbyk7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2wqs8m",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "kqdffk",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "59s3fv",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "cs4xqq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8e9vkd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8nyns4",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8vgvt9",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "y4q7ra",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "kt6njd",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "6k4s3e",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2g9t7t",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "qzszph",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "qpjx9e",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "a2mtgz",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4bq669",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "95pq2s",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "568ffr",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "a3wsd7",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "nnc9ce",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "sqm3sx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "a83p9h",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "xvd6he",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4hpkv9",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "b3wrhp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zhdrqq",
+      "status": "left",
+      "otherClub": "Middlesbrough",
+      "otherTeam": "middlesbrough"
+    },
+    {
+      "number": 11,
+      "player": "97gtv3",
+      "status": "left",
+      "otherClub": "Celtic"
+    },
+    {
+      "number": 20,
+      "player": "9qrzac",
+      "status": "left"
+    },
+    {
+      "number": 23,
+      "player": "gxcx7j",
+      "status": "left",
+      "otherClub": "Hapoel Haifa"
+    },
+    {
+      "number": 25,
+      "player": "kn5n32",
+      "status": "left",
+      "otherClub": "Sheffield Wednesday",
+      "otherTeam": "sheffield-wednesday"
+    },
+    {
+      "number": 32,
+      "player": "8tw2vs",
+      "status": "left",
+      "otherClub": "Sheffield Wednesday",
+      "otherTeam": "sheffield-wednesday"
+    },
+    {
+      "number": 35,
+      "player": "dcy4md",
+      "status": "left",
+      "otherClub": "York City"
+    },
+    {
+      "number": 40,
+      "player": "p4f3ew",
+      "status": "left",
+      "otherClub": "Lincoln City"
+    }
+  ]
+}

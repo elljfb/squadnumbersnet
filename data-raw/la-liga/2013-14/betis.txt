@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Real_Betis_season
+# verified: false
+# captain: Nacho
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Antonio Adán|GK|Spain|wiki=Antonio Adán
+2|Javier Chica|DF|Spain|wiki=Javier Chica
+3|Paulão|DF|Brazil|wiki=Paulo Afonso Santos Júnior
+4|Antonio Amaya|DF|Spain|wiki=Antonio Amaya
+5|Javier Matilla|MF|Spain|wiki=Javier Matilla
+6|Léo Baptistão|FW|Brazil|wiki=Léo Baptistão|club=Atlético Madrid
+7|Álvaro Vadillo|MF|Spain|wiki=Álvaro Vadillo
+8|Nono|MF|Spain|wiki=Nono (footballer, born 1993)
+9|Chuli|FW|Spain|wiki=Chuli
+10|Joan Verdú|MF|Spain|wiki=Joan Verdú (footballer)
+11|Juanfran|MF|Spain|wiki=Juanfran (footballer, born 1988)
+12|Dídac Vilà|DF|Spain|wiki=Dídac Vilà|club=Milan
+13|Guillermo Sara|GK|Argentina|wiki=Guillermo Sara|club=Atlético Rafaela
+14|Salva Sevilla|MF|Spain|wiki=Salva Sevilla
+15|Damien Perquis|DF|Poland|wiki=Damien Perquis
+16|Braian Rodríguez|FW|Uruguay|wiki=Braian Rodríguez
+17|Juan Carlos|MF|Spain|wiki=Juan Carlos (footballer, born 1990)|club=Braga
+18|Alfred N'Diaye|MF|Senegal|wiki=Alfred N'Diaye|club=Sunderland
+19|Jorge Molina|FW|Spain|wiki=Jorge Molina Vidal
+20|Nosa Igiebor|MF|Nigeria|wiki=Nosa Igiebor
+21|Lorenzo Reyes|MF|Chile|wiki=Lorenzo Reyes
+22|Cedrick Mabwati|MF|DR Congo|wiki=Cedrick Mabwati
+23|Nacho|DF|Spain|wiki=Nacho (footballer, born June 1980)
+24|Rubén Castro|FW|Spain|wiki=Rubén Castro
+25|Jordi|DF|Spain|wiki=Jordi Figueras Montel
+26|Xavi Torres|MF|Spain|wiki=Xavi Torres
+[loaned-out]
+-|Álex Martínez|DF|Spain|wiki=Álex Martínez (footballer, born 1990)|club=Murcia
+-|Ezequiel Calvente|MF|Spain|wiki=Ezequiel Calvente|club=Recreativo
+-|Salvador Agra|FW|Portugal|wiki=Salvador Agra|club=Braga
+-|Stephan Andersen|GK|Denmark|wiki=Stephan Andersen|club=Go Ahead Eagles
+-|Vincenzo Rennella|FW|Italy|wiki=Vincenzo Rennella|club=Lugo

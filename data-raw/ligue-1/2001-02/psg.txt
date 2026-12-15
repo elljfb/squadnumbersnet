@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Frédéric Déhu
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Lionel Letizi|GK|France|wiki=Lionel Letizi
+2|Gabriel Heinze|DF|Argentina|wiki=Gabriel Heinze
+3|Lionel Potillon|DF|France|wiki=Lionel Potillon
+4|Mikel Arteta|MF|Spain|wiki=Mikel Arteta|club=Barcelona B
+5|Mauricio Pochettino|DF|Argentina|wiki=Mauricio Pochettino
+6|Frédéric Déhu|MF|France|wiki=Frédéric Déhu
+7|Aloísio|FW|Brazil|wiki=Aloísio José da Silva
+8|Hugo Leal|MF|Portugal|wiki=Hugo Leal (footballer)
+9|Nicolas Anelka|FW|France|wiki=Nicolas Anelka
+10|Jay-Jay Okocha|MF|Nigeria|wiki=Jay-Jay Okocha
+11|Alex Dias|FW|Brazil|wiki=Alex Dias
+12|Talal El Karkouri|DF|Morocco|wiki=Talal El Karkouri
+14|Fabrice Fiorèse|MF|France|wiki=Fabrice Fiorèse
+16|Stéphane Gillet|GK|Luxembourg|wiki=Stéphane Gillet
+17|Francis Llacer|DF|France|wiki=Francis Llacer
+18|Didier Domi|DF|France|wiki=Didier Domi
+20|Édouard Cissé|MF|France|wiki=Édouard Cissé
+21|Ronaldinho|MF|Brazil|wiki=Ronaldinho
+22|Cristóbal|DF|Spain|wiki=Cristóbal Parralo
+23|Pierre Ducrocq|DF|France|wiki=Pierre Ducrocq
+24|Bernard Mendy|DF|France|wiki=Bernard Mendy
+26|Bartholomew Ogbeche|FW|Nigeria|wiki=Bartholomew Ogbeche
+28|Jérôme Leroy|MF|France|wiki=Jérôme Leroy (footballer)
+30|Jérôme Alonzo|GK|France|wiki=Jérôme Alonzo
+36|Agostinho|MF|Portugal|wiki=Agostinho (footballer)|club=Málaga
+[left]
+11|Laurent Robert|MF|France|wiki=Laurent Robert|club=Newcastle United
+14|Ali Benarbia|MF|Algeria|wiki=Ali Benarbia|club=Manchester City
+15|Sylvain Distin|DF|France|wiki=Sylvain Distin|club=Newcastle United
+17|Selim Benachour|MF|France|wiki=Selim Benachour|club=Martigues
+25|Éric Rabésandratana|MF|France|wiki=Éric Rabésandratana|club=AEK Athens
+26|Aliou Cissé|MF|Senegal|wiki=Aliou Cissé|club=Montpelier
+27|Gaël Hiroux|FW|France|wiki=Gaël Hiroux|club=Martigues

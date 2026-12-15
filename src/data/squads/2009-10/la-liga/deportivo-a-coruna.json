@@ -1,0 +1,179 @@
+{
+  "season": "2009-10",
+  "competition": "la-liga",
+  "team": "deportivo-a-coruna",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Deportivo_de_La_Coru%C3%B1a_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "j4c2nh",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hd229t",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "2ybtch",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8yvg6p",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4rczr8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "psntj3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "v7d99w",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c79tb8",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "kj4bre",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6smjvb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "hht2bh",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "xc5q5s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6y5max",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "avhky5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "z7pszb",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jxdwmf",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dgyx2z",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mbts5b",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7fx8kk",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2ptsmv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7npay5",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mg8qh9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "8s8xs5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "j5hkym",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xh75hf",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "yn4jhd",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "yg7g6x",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "tbsjgx",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "stya7d",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "m4v6bw",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "5bcvmz",
+      "status": "squad",
+      "otherClub": "Leixões"
+    },
+    {
+      "number": null,
+      "player": "se8sf6",
+      "status": "loaned-out",
+      "otherClub": "Xerez",
+      "otherTeam": "xerez"
+    },
+    {
+      "number": null,
+      "player": "pefgs9",
+      "status": "loaned-out",
+      "otherClub": "Rayo Vallecano",
+      "otherTeam": "rayo-vallecano"
+    }
+  ]
+}

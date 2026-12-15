@@ -1,0 +1,187 @@
+{
+  "season": "2003-04",
+  "competition": "bundesliga",
+  "team": "borussia-dortmund",
+  "source": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Borussia_Dortmund_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "exbxg5",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gqnnsb",
+      "status": "squad",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": 4,
+      "player": "aendcz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "g63k45",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2pwgnq",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 7,
+      "player": "cfd338",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "wse7kp",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rp6ta3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qy2vxb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "k65pzd",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "6pzym7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "fjreat",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8g4sgn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "6yez3y",
+      "status": "squad",
+      "otherClub": "Atlético Mineiro"
+    },
+    {
+      "number": 17,
+      "player": "24c54b",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cn5s57",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "eths7v",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "arhhyy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "nkp3eb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nactj4",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "yf6jsd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "93nkrd",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "3ekpp8",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "vp5rpe",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "btrpza",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "4ds86j",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "qajzcw",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "66qm49",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "9xkg2t",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "cvz3fd",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "3h64jy",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "x97and",
+      "status": "left",
+      "otherClub": "River Plate"
+    },
+    {
+      "number": 13,
+      "player": "myejsd",
+      "status": "left",
+      "otherClub": "Hertha BSC",
+      "otherTeam": "hertha-bsc"
+    },
+    {
+      "number": 22,
+      "player": "frq32h",
+      "status": "left"
+    }
+  ]
+}

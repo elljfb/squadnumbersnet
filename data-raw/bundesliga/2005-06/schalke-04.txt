@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_FC_Schalke_04_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Frank Rost|GK|Germany|wiki=Frank Rost
+2|Christian Poulsen|MF|Denmark|wiki=Christian Poulsen
+3|Levan Kobiashvili|DF|Georgia|wiki=Levan Kobiashvili
+4|Thomas Kläsener|DF|Germany|wiki=Thomas Kläsener
+5|Marcelo Bordon|DF|Brazil|wiki=Marcelo Bordon
+6|Hamit Altıntop|MF|Turkey|wiki=Hamit Altıntop
+7|Mimoun Azaouagh|MF|Germany|wiki=Mimoun Azaouagh
+8|Fabian Ernst|MF|Germany|wiki=Fabian Ernst
+9|Søren Larsen|FW|Denmark|wiki=Søren Larsen
+10|Lincoln|MF|Brazil|wiki=Lincoln (footballer, born 1979)
+11|Ebbe Sand|FW|Denmark|wiki=Ebbe Sand
+12|Marco van Hoogdalem|DF|Netherlands|wiki=Marco van Hoogdalem
+13|Christofer Heimeroth|GK|Germany|wiki=Christofer Heimeroth
+14|Gerald Asamoah|FW|Germany|wiki=Gerald Asamoah
+15|Tomasz Wałdoch|DF|Poland|wiki=Tomasz Wałdoch
+16|Darío Rodríguez|DF|Uruguay|wiki=Darío Rodríguez (Uruguayan footballer)
+18|Rafinha|DF|Brazil|wiki=Rafinha (footballer, born 1985)
+19|Gustavo Varela|MF|Uruguay|wiki=Gustavo Varela (footballer, born 1978)
+20|Mladen Krstajić|DF|Serbia and Montenegro|wiki=Mladen Krstajić
+21|Alexander Baumjohann|MF|Germany|wiki=Alexander Baumjohann
+22|Kevin Kurányi|FW|Germany|wiki=Kevin Kurányi
+24|Christian Pander|DF|Germany|wiki=Christian Pander
+25|Zlatan Bajramović|MF|Bosnia and Herzegovina|wiki=Zlatan Bajramović
+26|Niko Bungert|DF|Germany|wiki=Niko Bungert
+27|Tim Hoogland|DF|Germany|wiki=Tim Hoogland
+29|Manuel Neuer|GK|Germany|wiki=Manuel Neuer
+31|Sebastian Boenisch|DF|Germany|wiki=Sebastian Boenisch
+33|Joseph Laumann|FW|Morocco|wiki=Joseph Laumann
+34|Mario Klinger|MF|Germany|wiki=Mario Klinger
+35|David Müller|MF|Germany|wiki=David Müller (footballer, born 1984)
+36|Bilal Aziz|MF|Lebanon|wiki=Bilal Aziz Özer
+[left]
+23|Simon Cziommer|MF|Germany|wiki=Simon Cziommer|club=Roda JC

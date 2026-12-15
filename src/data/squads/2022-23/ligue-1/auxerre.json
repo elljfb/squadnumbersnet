@@ -1,0 +1,234 @@
+{
+  "season": "2022-23",
+  "competition": "ligue-1",
+  "team": "auxerre",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_AJ_Auxerre_season",
+  "verified": false,
+  "captain": "xek3bt",
+  "entries": [
+    {
+      "number": 1,
+      "player": "y9353f",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 4,
+      "player": "82ntay",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "v42b7b",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "4ddk23",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ete9wp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "j2gs52",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xc7zja",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5c8tpv",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "27ke2e",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "xek3bt",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "c967k3",
+      "status": "squad",
+      "otherClub": "Lille",
+      "otherTeam": "lille"
+    },
+    {
+      "number": 14,
+      "player": "8q95vh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "xvangk",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ar38ff",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "e2wshe",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6v7anc",
+      "status": "squad",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    },
+    {
+      "number": 21,
+      "player": "vdhb89",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bvc88f",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "3wed5s",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "kqt5rh",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "r3775k",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "483e5h",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "3ewkdc",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "dfq8md",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "kfs28s",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "7cn8hk",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "mkjj9f",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "m854d2",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "7mv8c9",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "3gtvt5",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "xx2dwn",
+      "status": "squad",
+      "otherClub": "Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": 80,
+      "player": "qjben4",
+      "status": "squad",
+      "otherClub": "Bristol City"
+    },
+    {
+      "number": 95,
+      "player": "ct5pzf",
+      "status": "squad",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": 97,
+      "player": "a4yg84",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "pfncqz",
+      "status": "loaned-out",
+      "otherClub": "Concarneau"
+    },
+    {
+      "number": null,
+      "player": "f5yqvd",
+      "status": "loaned-out",
+      "otherClub": "FBBP01"
+    },
+    {
+      "number": null,
+      "player": "n4snnw",
+      "status": "loaned-out",
+      "otherClub": "Orléans"
+    },
+    {
+      "number": null,
+      "player": "px766k",
+      "status": "loaned-out",
+      "otherClub": "Le Puy"
+    },
+    {
+      "number": null,
+      "player": "4dwwzn",
+      "status": "loaned-out",
+      "otherClub": "Avranches"
+    },
+    {
+      "number": null,
+      "player": "vmv6pz",
+      "status": "loaned-out",
+      "otherClub": "Dijon",
+      "otherTeam": "dijon"
+    },
+    {
+      "number": null,
+      "player": "xws8gw",
+      "status": "loaned-out",
+      "otherClub": "Stade Briochin"
+    }
+  ]
+}

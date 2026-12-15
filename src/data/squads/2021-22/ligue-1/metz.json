@@ -1,0 +1,253 @@
+{
+  "season": "2021-22",
+  "competition": "ligue-1",
+  "team": "metz",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_FC_Metz_season",
+  "verified": false,
+  "captain": "ve4t98",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ctzhzt",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ve4t98",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "b49s75",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "q8b5hp",
+      "status": "squad",
+      "otherClub": "Guingamp",
+      "otherTeam": "guingamp"
+    },
+    {
+      "number": 5,
+      "player": "5a8jda",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "9pxbsz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ya7p87",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5664bz",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "3xtfqn",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "w9nh8w",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4b64hm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "w5pwq8",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "yrxpjd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8smf3v",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 16,
+      "player": "vp33sd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "abt4p3",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "gdmgre",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "vsef6h",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ryr6wj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xcsy3q",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "y348dn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "afjsem",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "d2px6a",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "5xt4hk",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xs6rnc",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "xqqfmf",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "mnpwam",
+      "status": "squad",
+      "otherClub": "Neuchâtel Xamax"
+    },
+    {
+      "number": 40,
+      "player": "q82598",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rwgcj8",
+      "status": "loaned-out",
+      "otherClub": "Cholet"
+    },
+    {
+      "number": null,
+      "player": "gdn9f3",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "f72xzq",
+      "status": "loaned-out",
+      "otherClub": "Le Mans FC"
+    },
+    {
+      "number": null,
+      "player": "m5zebd",
+      "status": "loaned-out",
+      "otherClub": "Barnsley",
+      "otherTeam": "barnsley"
+    },
+    {
+      "number": null,
+      "player": "26hjfs",
+      "status": "loaned-out",
+      "otherClub": "Quevilly-Rouen"
+    },
+    {
+      "number": null,
+      "player": "ytm3hg",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "5hprha",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "nge4f7",
+      "status": "loaned-out",
+      "otherClub": "Paris FC",
+      "otherTeam": "paris-fc"
+    },
+    {
+      "number": null,
+      "player": "3sde9p",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "cakegq",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "bexdnf",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "2wda8x",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "atzgbh",
+      "status": "loaned-out",
+      "otherClub": "Lausanne-Sport"
+    },
+    {
+      "number": null,
+      "player": "czchxg",
+      "status": "loaned-out",
+      "otherClub": "FC Sion"
+    },
+    {
+      "number": null,
+      "player": "bq945w",
+      "status": "loaned-out",
+      "otherClub": "CD Mirandés"
+    },
+    {
+      "number": null,
+      "player": "z3bxy2",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Crystal_Palace_F.C._season
+# verified: false
+# captain: Marc Guéhi
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Dean Henderson|GK|England|wiki=Dean Henderson
+2|Joel Ward|DF|England|wiki=Joel Ward (footballer)
+3|Tyrick Mitchell|DF|England|wiki=Tyrick Mitchell
+5|Joachim Andersen|DF|Denmark|wiki=Joachim Andersen (footballer)
+5|Maxence Lacroix|DF|France|wiki=Maxence Lacroix
+6|Marc Guéhi|DF|England|wiki=Marc Guéhi
+7|Ismaïla Sarr|FW|Senegal|wiki=Ismaïla Sarr
+8|Jefferson Lerma|MF|Colombia|wiki=Jefferson Lerma
+9|Eddie Nketiah|FW|England|wiki=Eddie Nketiah
+9|Jordan Ayew|FW|Ghana|wiki=Jordan Ayew
+10|Eberechi Eze|MF|England|wiki=Eberechi Eze
+11|Matheus França|MF|Brazil|wiki=Matheus França
+12|Daniel Muñoz|DF|Colombia|wiki=Daniel Muñoz (footballer)
+14|Jean-Philippe Mateta|FW|France|wiki=Jean-Philippe Mateta
+15|Jeffrey Schlupp|MF|Ghana|wiki=Jeffrey Schlupp
+17|Nathaniel Clyne|DF|England|wiki=Nathaniel Clyne
+18|Daichi Kamada|MF|Japan|wiki=Daichi Kamada
+19|Will Hughes|MF|England|wiki=Will Hughes
+20|Adam Wharton|MF|England|wiki=Adam Wharton
+21|Romain Esse|FW|England|wiki=Romain Esse
+22|Odsonne Édouard|FW|France|wiki=Odsonne Édouard
+25|Ben Chilwell|DF|England|wiki=Ben Chilwell|club=Chelsea
+26|Chris Richards|DF|United States|wiki=Chris Richards (soccer)
+27|Trevoh Chalobah|DF|England|wiki=Trevoh Chalobah
+28|Cheick Doucouré|MF|Mali|wiki=Cheick Doucouré
+30|Matt Turner|GK|United States|wiki=Matt Turner (soccer)|club=Nottingham Forest
+31|Remi Matthews|GK|England|wiki=Remi Matthews
+34|Chadi Riad|DF|Morocco|wiki=Chadi Riad
+55|Justin Devenny|MF|Northern Ireland|wiki=Justin Devenny
+58|Caleb Kporha|DF|England|wiki=Caleb Kporha
+64|Asher Agbinone|FW|England|wiki=Asher Agbinone

@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_SV_Werder_Bremen_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Andreas Reinke|GK|Germany|wiki=Andreas Reinke
+2|Frank Fahrenhorst|DF|Germany|wiki=Frank Fahrenhorst
+3|Petri Pasanen|DF|Finland|wiki=Petri Pasanen
+4|Naldo|DF|Brazil|wiki=Naldo (footballer, born 1982)
+6|Frank Baumann|MF|Germany|wiki=Frank Baumann (footballer)
+7|Jurica Vranješ|MF|Croatia|wiki=Jurica Vranješ
+9|Nelson Valdez|FW|Paraguay|wiki=Nelson Valdez
+10|Johan Micoud|MF|France|wiki=Johan Micoud
+11|Miroslav Klose|FW|Germany|wiki=Miroslav Klose
+14|Aaron Hunt|MF|Germany|wiki=Aaron Hunt
+15|Patrick Owomoyela|DF|Germany|wiki=Patrick Owomoyela
+16|Leon Andreasen|MF|Denmark|wiki=Leon Andreasen
+17|Ivan Klasnić|FW|Croatia|wiki=Ivan Klasnić
+18|Tim Wiese|GK|Germany|wiki=Tim Wiese
+19|Pekka Lagerblom|MF|Finland|wiki=Pekka Lagerblom
+20|Daniel Jensen|MF|Denmark|wiki=Daniel Jensen
+22|Torsten Frings|MF|Germany|wiki=Torsten Frings
+23|Jelle Van Damme|DF|Belgium|wiki=Jelle Van Damme|club=Southampton
+24|Tim Borowski|MF|Germany|wiki=Tim Borowski
+25|Francis Banecki|MF|Germany|wiki=Francis Banecki
+26|Florian Mohr|DF|Germany|wiki=Florian Mohr
+27|Christian Schulz|DF|Germany|wiki=Christian Schulz
+29|Jérome Polenz|DF|Germany|wiki=Jérome Polenz
+30|Kasper Jensen|GK|Denmark|wiki=Kasper Jensen
+33|Christian Vander|GK|Germany|wiki=Christian Vander (footballer)|club=VfL Bochum
+35|Marco Stier|MF|Germany|wiki=Marco Stier
+[left]
+5|Ümit Davala|DF|Turkey|wiki=Ümit Davala
+21|Mohamed Zidan|FW|Egypt|wiki=Mohamed Zidan|club=Mainz 05

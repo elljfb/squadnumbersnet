@@ -1,0 +1,209 @@
+{
+  "season": "2015-16",
+  "competition": "ligue-1",
+  "team": "rennes",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Stade_Rennais_FC_season",
+  "verified": false,
+  "captain": "cakz44",
+  "entries": [
+    {
+      "number": 1,
+      "player": "tqgmef",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "zg9scz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "m5srdz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "awgkhh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "m3283y",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vbxpsv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8vwag4",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ddya4x",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "zp84z2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "p3d8r8",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 12,
+      "player": "hz57rw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "kfptdm",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "xrhztw",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "njekrv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6zajaa",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 18,
+      "player": "jerg3w",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "w2e2kd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "htetk2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dy2mzv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "x6zmvt",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "9aqbwa",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jxwdtb",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ywzp76",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "cakz44",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "r7dmxy",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "dgp67p",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "w6mw8g",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zjwx8d",
+      "status": "loaned-out",
+      "otherClub": "Clermont",
+      "otherTeam": "clermont"
+    },
+    {
+      "number": null,
+      "player": "zbj28e",
+      "status": "loaned-out",
+      "otherClub": "Auxerre",
+      "otherTeam": "auxerre"
+    },
+    {
+      "number": null,
+      "player": "f3b9et",
+      "status": "loaned-out",
+      "otherClub": "Standard Liège"
+    },
+    {
+      "number": null,
+      "player": "55n2jh",
+      "status": "loaned-out",
+      "otherClub": "Nantes",
+      "otherTeam": "nantes"
+    },
+    {
+      "number": null,
+      "player": "4etb45",
+      "status": "loaned-out",
+      "otherClub": "Charleroi"
+    },
+    {
+      "number": null,
+      "player": "j6xkzn",
+      "status": "loaned-out",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": null,
+      "player": "hf7sa7",
+      "status": "loaned-out",
+      "otherClub": "1. FC Köln",
+      "otherTeam": "koln"
+    },
+    {
+      "number": null,
+      "player": "gy64py",
+      "status": "loaned-out",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": null,
+      "player": "d9njxj",
+      "status": "loaned-out",
+      "otherClub": "Dijon",
+      "otherTeam": "dijon"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "season": "2012-13",
+  "competition": "la-liga",
+  "team": "celta-vigo",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Celta_de_Vigo_season",
+  "verified": false,
+  "captain": "8rxype",
+  "entries": [
+    {
+      "number": 1,
+      "player": "7kag4s",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ghytsw",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "txzdzk",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8rxype",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "d4a7kg",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "q4je95",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "v2y5ah",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "s2qy7h",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ajxh9c",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cqmgar",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "z6qe8g",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "enh5qa",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "83epa5",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 14,
+      "player": "9jdabz",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "jpcfhg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "fkneb8",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "d9zfyh",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 20,
+      "player": "wyc4q7",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "cfgqtx",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "d29cwe",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "bgktms",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "vw58ac",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tah9cv",
+      "status": "squad"
+    }
+  ]
+}

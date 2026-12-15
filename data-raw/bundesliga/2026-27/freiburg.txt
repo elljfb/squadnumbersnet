@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/SC_Freiburg
+# verified: false
+# captain: Christian Günter
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Mio Backhaus|GK|Germany|wiki=Mio Backhaus
+3|Philipp Lienhart|DF|Austria|wiki=Philipp Lienhart
+5|Anthony Jung|DF|Germany|wiki=Anthony Jung
+6|Patrick Osterhage|MF|Germany|wiki=Patrick Osterhage
+7|Derry Scherhant|FW|Germany|wiki=Derry Scherhant
+8|Maximilian Eggestein|MF|Germany|wiki=Maximilian Eggestein
+9|Lucas Höler|FW|Germany|wiki=Lucas Höler
+14|Yuito Suzuki|MF|Japan|wiki=Yuito Suzuki
+16|Yannik Engelhardt|MF|Germany|wiki=Yannik Engelhardt
+17|Lukas Kübler|DF|Germany|wiki=Lukas Kübler
+19|Niklas Beste|MF|Germany|wiki=Jan-Niklas Beste
+20|Rihito Yamamoto|MF|Japan|wiki=Rihito Yamamoto
+21|Florian Müller|GK|Germany|wiki=Florian Müller (footballer, born 1997)
+22|Cyriaque Irié|FW|Burkina Faso|wiki=Cyriaque Irié
+23|Florent Muslija|MF|Kosovo|wiki=Florent Muslija
+24|Jannik Huth|GK|Germany|wiki=Jannik Huth
+27|Berkay Yılmaz|DF|Turkey|wiki=Berkay Yılmaz (footballer, born 2005)
+28|Matthias Ginter|DF|Germany|wiki=Matthias Ginter
+29|Philipp Treu|DF|Germany|wiki=Philipp Treu
+30|Christian Günter|DF|Germany|wiki=Christian Günter
+31|Igor Matanović|FW|Croatia|wiki=Igor Matanović
+32|Vincenzo Grifo|MF|Italy|wiki=Vincenzo Grifo
+33|Jordy Makengo|DF|DR Congo|wiki=Jordy Makengo
+37|Max Rosenfelder|DF|Germany|wiki=Max Rosenfelder
+39|Rouven Tarnutzer|MF|Switzerland|wiki=Rouven Tarnutzer
+42|Keisuke Gotō|FW|Japan|wiki=Keisuke Gotō
+43|Bruno Ogbus|DF|Switzerland|wiki=Bruno Ogbus
+[loaned-out]
+-|Eren Dinkçi|MF|Turkey|wiki=Eren Dinkçi|club=Werder Bremen
+-|Karl Steinmann|DF|Germany|wiki=Karl Steinmann|club=Hannover 96
+-|Louey Ben Farhat|FW|Germany|wiki=Louey Ben Farhat|club=Karlsruher SC
+-|Noah Atubolu|GK|Germany|wiki=Noah Atubolu|club=Eintracht Frankfurt

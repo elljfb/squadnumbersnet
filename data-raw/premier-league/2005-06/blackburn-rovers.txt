@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Blackburn_Rovers_F.C._season
+# verified: false
+# captain: Ryan Nelsen
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Brad Friedel|GK|United States|wiki=Brad Friedel
+2|Lucas Neill|DF|Australia|wiki=Lucas Neill
+3|Zurab Khizanishvili|DF|Georgia|wiki=Zurab Khizanishvili
+4|Andy Todd|DF|England|wiki=Andy Todd (footballer born 1974)
+4|Andy Todd|DF|England|wiki=Andy Todd (footballer, born 1974)
+5|Garry Flitcroft|MF|England|wiki=Garry Flitcroft
+6|Ryan Nelsen|DF|New Zealand|wiki=Ryan Nelsen
+7|Brett Emerton|MF|Australia|wiki=Brett Emerton
+8|Robbie Savage|MF|Wales|wiki=Robbie Savage
+9|Shefki Kuqi|FW|Finland|wiki=Shefki Kuqi
+10|Paul Dickov|FW|Scotland|wiki=Paul Dickov
+11|Craig Bellamy|FW|Wales|wiki=Craig Bellamy
+12|Morten Gamst Pedersen|MF|Norway|wiki=Morten Gamst Pedersen
+13|Peter Enckelman|GK|Finland|wiki=Peter Enckelman
+14|Steven Reid|MF|Republic of Ireland|wiki=Steven Reid
+15|Aaron Mokoena|MF|South Africa|wiki=Aaron Mokoena
+16|Tugay Kerimoğlu|MF|Turkey|wiki=Tugay Kerimoğlu
+17|Florent Sinama Pongolle|FW|France|wiki=Florent Sinama Pongolle|club=Liverpool
+17|Matt Jansen|FW|England|wiki=Matt Jansen
+18|Vratislav Greško|DF|Slovakia|wiki=Vratislav Greško
+19|David Thompson|MF|England|wiki=David Thompson (footballer, born 1977)
+20|Paul Gallagher|FW|Scotland|wiki=Paul Gallagher (footballer)
+21|Dominic Matteo|DF|Scotland|wiki=Dominic Matteo
+23|Lorenzo Amoruso|DF|Italy|wiki=Lorenzo Amoruso
+24|Jay McEveley|DF|England|wiki=Jay McEveley
+25|Jemal Johnson|FW|United States|wiki=Jemal Johnson
+26|Andy Taylor|DF|England|wiki=Andy Taylor (footballer, born 1986)
+27|Matt Derbyshire|FW|England|wiki=Matt Derbyshire
+28|Gary Harkins|MF|Scotland|wiki=Gary Harkins
+29|David Bentley|FW|England|wiki=David Bentley
+30|Richard Lee|GK|England|wiki=Richard Lee (footballer)|club=Watford
+31|Sergio Peter|MF|Germany|wiki=Sergio Peter
+32|Eddie Nolan|DF|Republic of Ireland|wiki=Eddie Nolan
+33|Michael Gray|DF|England|wiki=Michael Gray (footballer)
+34|Tony Kane|DF|Northern Ireland|wiki=Tony Kane
+[left]
+22|Jonathan Douglas|MF|Republic of Ireland|wiki=Jonathan Douglas|club=Leeds United

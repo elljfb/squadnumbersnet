@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Udinese_Calcio_season
+# verified: false
+# captain: Antonio Di Natale
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rafael Romo|GK|Venezuela|wiki=Rafael Romo
+2|Cristián Zapata|DF|Colombia|wiki=Cristián Zapata
+3|Mauricio Isla|DF|Chile|wiki=Mauricio Isla
+4|Juan Cuadrado|DF|Colombia|wiki=Juan Cuadrado
+5|Christian Obodo|MF|Nigeria|wiki=Christian Obodo
+6|Emanuele Belardi|GK|Italy|wiki=Emanuele Belardi
+7|Simone Pepe|FW|Italy|wiki=Simone Pepe
+8|Dušan Basta|MF|Serbia|wiki=Dušan Basta
+9|Bernardo Corradi|FW|Italy|wiki=Bernardo Corradi
+10|Antonio Di Natale|FW|Italy|wiki=Antonio Di Natale
+11|Alexis Sánchez|FW|Chile|wiki=Alexis Sánchez
+13|Andrea Coda|DF|Italy|wiki=Andrea Coda
+14|Paolo Sammarco|MF|Italy|wiki=Paolo Sammarco
+15|Ricardo Chará|DF|Colombia|wiki=Ricardo Chará
+16|Viktor Budjanskij|MF|Russia|wiki=Viktor Budjanskij
+17|Alemão|FW|Brazil|wiki=José Carlos Tofolo Junior
+19|Emmanuel Agyemang-Badu|MF|Ghana|wiki=Emmanuel Agyemang-Badu
+20|Kwadwo Asamoah|MF|Ghana|wiki=Kwadwo Asamoah
+21|Gaetano D'Agostino|MF|Italy|wiki=Gaetano D'Agostino
+22|Samir Handanović|GK|Slovenia|wiki=Samir Handanović
+23|Jaime Romero|MF|Spain|wiki=Jaime Romero
+24|Aleksandar Luković|DF|Serbia|wiki=Aleksandar Luković
+26|Giovanni Pasquale|DF|Italy|wiki=Giovanni Pasquale
+27|Alexandre Geijo|FW|Spain|wiki=Alexandre Geijo
+28|Niki Zimling|MF|Denmark|wiki=Niki Zimling
+32|Damiano Ferronetti|DF|Italy|wiki=Damiano Ferronetti
+35|Jonni Cabrera|DF|Paraguay|wiki=Jonni Cabrera
+80|Maurizio Domizzi|DF|Italy|wiki=Maurizio Domizzi
+83|Antonio Floro Flores|FW|Italy|wiki=Antonio Floro Flores
+84|Francesco Lodi|MF|Italy|wiki=Francesco Lodi
+86|Guilherme Siqueira|MF|Brazil|wiki=Guilherme Siqueira
+88|Gökhan Inler|MF|Switzerland|wiki=Gökhan Inler

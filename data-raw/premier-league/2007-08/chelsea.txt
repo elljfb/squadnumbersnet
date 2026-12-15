@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Chelsea_F.C._season
+# verified: false
+# captain: John Terry
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Petr Čech|GK|Czech Republic|wiki=Petr Čech
+2|Branislav Ivanović|DF|Serbia|wiki=Branislav Ivanović
+2|Glen Johnson|DF|England|wiki=Glen Johnson
+3|Ashley Cole|DF|England|wiki=Ashley Cole
+4|Claude Makélélé|MF|France|wiki=Claude Makélélé
+5|Michael Essien|MF|Ghana|wiki=Michael Essien
+6|Ricardo Carvalho|DF|Portugal|wiki=Ricardo Carvalho
+7|Andriy Shevchenko|FW|Ukraine|wiki=Andriy Shevchenko
+8|Frank Lampard|MF|England|wiki=Frank Lampard
+9|Steve Sidwell|MF|England|wiki=Steve Sidwell
+10|Joe Cole|MF|England|wiki=Joe Cole
+11|Didier Drogba|FW|Ivory Coast|wiki=Didier Drogba
+12|Mikel John Obi|MF|Nigeria|wiki=Mikel John Obi
+13|Michael Ballack|MF|Germany|wiki=Michael Ballack
+14|Claudio Pizarro|FW|Peru|wiki=Claudio Pizarro
+15|Florent Malouda|MF|France|wiki=Florent Malouda
+17|Scott Sinclair|MF|England|wiki=Scott Sinclair
+18|Wayne Bridge|DF|England|wiki=Wayne Bridge
+19|Lassana Diarra|MF|France|wiki=Lassana Diarra
+20|Paulo Ferreira|DF|Portugal|wiki=Paulo Ferreira
+21|Salomon Kalou|FW|Ivory Coast|wiki=Salomon Kalou
+22|Tal Ben Haim|DF|Israel|wiki=Tal Ben Haim
+23|Carlo Cudicini|GK|Italy|wiki=Carlo Cudicini
+24|Shaun Wright-Phillips|MF|England|wiki=Shaun Wright-Phillips
+26|John Terry|DF|England|wiki=John Terry
+27|Ben Sahar|FW|Israel|wiki=Ben Sahar
+28|Michael Woods|MF|England|wiki=Michael Woods (footballer, born 1990)
+30|Rhys Taylor|GK|Wales|wiki=Rhys Taylor
+33|Alex|DF|Brazil|wiki=Alex (footballer, born June 1982)
+35|Juliano Belletti|DF|Brazil|wiki=Juliano Belletti
+39|Nicolas Anelka|FW|France|wiki=Nicolas Anelka
+40|Henrique Hilário|GK|Portugal|wiki=Henrique Hilário
+41|Sam Hutchinson|DF|England|wiki=Sam Hutchinson
+42|Lee Sawyer|MF|England|wiki=Lee Sawyer
+[left]
+2|Glen Johnson|DF|England|wiki=Glen Johnson (English footballer)|club=Portsmouth
+16|Arjen Robben|MF|Netherlands|wiki=Arjen Robben|club=Real Madrid
+39|Harry Worley|DF|England|wiki=Harry Worley|club=Leicester City

@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Olympique_Lyonnais_season
+# verified: false
+# captain: Caçapa
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Grégory Coupet|GK|France|wiki=Grégory Coupet
+2|François Clerc|DF|France|wiki=François Clerc
+3|Cris|DF|Brazil|wiki=Cris (footballer, born 1977)
+4|Patrick Müller|DF|Switzerland|wiki=Patrick Müller (footballer)
+5|Caçapa|DF|Brazil|wiki=Cláudio Caçapa
+6|Kim Källström|MF|Sweden|wiki=Kim Källström
+7|Mahamadou Diarra|MF|Mali|wiki=Mahamadou Diarra
+8|Juninho Pernambucano|MF|Brazil|wiki=Juninho Pernambucano
+9|John Carew|FW|Norway|wiki=John Carew
+10|Florent Malouda|MF|France|wiki=Florent Malouda
+11|Fred|FW|Brazil|wiki=Fred (footballer, born 1983)
+12|Anthony Réveillère|DF|France|wiki=Anthony Réveillère
+14|Sidney Govou|MF|France|wiki=Sidney Govou
+15|Alou Diarra|MF|France|wiki=Alou Diarra
+17|Milan Baroš|FW|Czech Republic|wiki=Milan Baroš
+18|Hatem Ben Arfa|MF|France|wiki=Hatem Ben Arfa
+19|Karim Benzema|FW|France|wiki=Karim Benzema
+20|Eric Abidal|DF|France|wiki=Eric Abidal
+21|Tiago|MF|Portugal|wiki=Tiago Mendes
+22|Sylvain Wiltord|FW|France|wiki=Sylvain Wiltord
+23|Jérémy Berthod|DF|France|wiki=Jérémy Berthod
+25|Joan Hartock|GK|France|wiki=Joan Hartock
+26|Fábio Santos|MF|Brazil|wiki=Fábio dos Santos Barbosa
+28|Jérémy Toulalan|MF|France|wiki=Jérémy Toulalan
+29|Sébastien Squillaci|DF|France|wiki=Sébastien Squillaci
+30|Rémy Vercoutre|GK|France|wiki=Rémy Vercoutre
+34|Loïc Rémy|FW|France|wiki=Loïc Rémy
+35|Alexandre Bouchard|GK|France|wiki=Alexandre Bouchard
+36|Sylvain Idangar|FW|Chad|wiki=Sylvain Idangar
+38|Mourad Benhamida|DF|France|wiki=Mourad Benhamida
+39|Grégory Bettiol|FW|France|wiki=Grégory Bettiol
+[left]
+15|Lamine Diatta|DF|Senegal|wiki=Lamine Diatta|club=Saint-Étienne
+26|Benoît Pedretti|MF|France|wiki=Benoît Pedretti|club=Auxerre
+26|Nadir Belhadj|DF|Algeria|wiki=Nadir Belhadj|club=Sedan
+31|Yacine Hima|MF|Algeria|wiki=Yacine Hima|club=Nice
+35|Rémy Riou|GK|France|wiki=Rémy Riou|club=Lorient

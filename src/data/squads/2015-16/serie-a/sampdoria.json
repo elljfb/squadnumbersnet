@@ -1,0 +1,216 @@
+{
+  "season": "2015-16",
+  "competition": "serie-a",
+  "team": "sampdoria",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UC_Sampdoria_season",
+  "verified": false,
+  "captain": "r6fmw2",
+  "entries": [
+    {
+      "number": 1,
+      "player": "d27sqy",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "bk82pk",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "epannq",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8tsbx7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "sqwns3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "xmneaj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "mn44w4",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "n7e9q3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "t6hvw4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "drbmcq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "p9wnxv",
+      "status": "squad",
+      "otherClub": "Internazionale"
+    },
+    {
+      "number": 11,
+      "player": "pp962e",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "sseqvh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "68678z",
+      "status": "squad",
+      "otherClub": "Internazionale"
+    },
+    {
+      "number": 17,
+      "player": "r6fmw2",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "asfcmf",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5htftv",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "p7yqce",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "h8nm4f",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "cw3rm4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "pf9pnv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3tshzb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4kk7bz",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5fhh4x",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rmryc8",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "q7wz69",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "fc477a",
+      "status": "squad",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": 29,
+      "player": "dcnhvf",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "exqxpx",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "2nhsxf",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "aqew46",
+      "status": "squad"
+    },
+    {
+      "number": 57,
+      "player": "9weybd",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 77,
+      "player": "pp8ha4",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "kajbnn",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "bnfq7y",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "fpwsde",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "49g2jp",
+      "status": "squad"
+    },
+    {
+      "number": 96,
+      "player": "4sab6k",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "mnnev8",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "cw9ecc",
+      "status": "squad"
+    }
+  ]
+}

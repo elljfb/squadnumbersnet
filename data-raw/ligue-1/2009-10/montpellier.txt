@@ -1,0 +1,34 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2009-2010_du_Montpellier_H%C3%A9rault_Sport_Club
+# verified: false
+# captain: Nenad Džodić
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Laurent Pionnier|GK|France|wiki=Laurent Pionnier
+2|Garry Bocaly|DF|France|wiki=Garry Bocaly
+3|Mapou Yanga-Mbiwa|DF|France|wiki=Mapou Yanga-Mbiwa
+4|Nenad Džodić|DF|Serbia|wiki=Nenad Džodić
+5|Emir Spahić|DF|Bosnia and Herzegovina|wiki=Emir Spahić
+6|Joris Marveaux|MF|France|wiki=Joris Marveaux
+7|Grégory Lacombe|MF|France|wiki=Grégory Lacombe
+8|Philippe Delaye|MF|France|wiki=Philippe Delaye
+10|Lilian Compan|FW|France|wiki=Lilian Compan
+11|Víctor Hugo Montaño|FW|Colombia|wiki=Víctor Montaño
+12|Geoffrey Dernis|FW|France|wiki=Geoffrey Dernis
+13|Ivan Vassilev|DF|France
+14|Mourad Benhamida|DF|France|wiki=Mourad Benhamida
+16|Geoffrey Jourdren|GK|France|wiki=Geoffrey Jourdren
+17|Romain Pitau|MF|France|wiki=Romain Pitau
+18|Karim Aït-Fana|FW|Morocco|wiki=Karim Aït-Fana
+19|Souleymane Camara|FW|Senegal|wiki=Souleymane Camara
+20|Tino Costa|MF|Argentina|wiki=Tino Costa
+21|Abdelhamid El Kaoutari|DF|Morocco|wiki=Abdelhamid El Kaoutari
+22|Julio Colombo|DF|France|wiki=Julio Colombo
+23|Jamel Saihi|MF|Tunisia|wiki=Jamel Saihi
+24|Bengali-Fodé Koita|FW|France|wiki=Bengali-Fodé Koita
+25|Xavier Collin|DF|France|wiki=Xavier Collin
+27|Cyril Jeunechamp|DF|France|wiki=Cyril Jeunechamp
+28|Rémy Cabella|MF|France|wiki=Rémy Cabella
+29|Younès Belhanda|MF|Morocco|wiki=Younès Belhanda
+30|Johann Carrasso|GK|France|wiki=Johann Carrasso
+40|Anthony Scribe|GK|France

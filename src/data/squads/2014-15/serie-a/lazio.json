@@ -1,0 +1,173 @@
+{
+  "season": "2014-15",
+  "competition": "serie-a",
+  "team": "lazio",
+  "source": "https://en.wikipedia.org/wiki/2014%E2%80%9315_SS_Lazio_season",
+  "verified": false,
+  "captain": "x3pgdm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "maqerf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "4pxzkt",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "4gsf49",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fpbg27",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "x3pgdm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jx8y3c",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dcgkme",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 9,
+      "player": "kk24jf",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ja5pty",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "9fqdmq",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dgw59b",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6y5vcj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "886ay2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "hg725p",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ct6ahm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "w45y3d",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "zgr4h2",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "kd4ydj",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7zdbw3",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rq9p9x",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wcj5tk",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ypn5np",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "392gjv",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "75ysen",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "x6sdd5",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 34,
+      "player": "jfc9tq",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "dbwxtk",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "mn97gp",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "2fa7zq",
+      "status": "squad"
+    },
+    {
+      "number": 78,
+      "player": "tm5trr",
+      "status": "squad"
+    },
+    {
+      "number": 85,
+      "player": "6qpvj5",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "ar8npd",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Bolton_Wanderers_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ádám Bogdán|GK|Hungary|wiki=Ádám Bogdán
+2|Grétar Steinsson|DF|Iceland|wiki=Grétar Steinsson
+3|Marcos Alonso|DF|Spain|wiki=Marcos Alonso Mendoza
+4|Paul Robinson|DF|England|wiki=Paul Robinson (footballer born December 1978)
+5|Gary Cahill|DF|England|wiki=Gary Cahill
+6|Fabrice Muamba|MF|England|wiki=Fabrice Muamba
+7|Chris Eagles|MF|England|wiki=Chris Eagles
+8|Stuart Holden|MF|United States|wiki=Stuart Holden
+9|Tuncay|FW|Turkey|wiki=Tuncay (footballer)
+10|Martin Petrov|MF|Bulgaria|wiki=Martin Petrov
+11|Ricardo Gardner|MF|Jamaica|wiki=Ricardo Gardner
+12|Zat Knight|DF|England|wiki=Zat Knight
+14|Kevin Davies|FW|England|wiki=Kevin Davies
+15|Tyrone Mears|DF|England|wiki=Tyrone Mears
+16|Mark Davies|MF|England|wiki=Mark Davies (footballer, born 1988)
+17|Ivan Klasnić|FW|Croatia|wiki=Ivan Klasnić
+18|Sam Ricketts|DF|Wales|wiki=Sam Ricketts
+19|Nigel Reo-Coker|MF|England|wiki=Nigel Reo-Coker
+20|Robbie Blake|FW|England|wiki=Robbie Blake
+21|Darren Pratley|MF|England|wiki=Darren Pratley
+22|Jussi Jääskeläinen|GK|Finland|wiki=Jussi Jääskeläinen
+23|Sean Davis|MF|England|wiki=Sean Davis (footballer, born 1979)
+24|David Ngog|FW|France|wiki=David Ngog
+25|Dedryck Boyata|DF|Belgium|wiki=Dedryck Boyata
+26|Rob Lainton|GK|England|wiki=Rob Lainton
+27|Lee Chung-Yong|MF|South Korea|wiki=Lee Chung-Yong
+28|Gaël Kakuta|MF|France|wiki=Gaël Kakuta
+29|Marvin Sordell|FW|England|wiki=Marvin Sordell
+30|Ryo Miyaichi|MF|Japan|wiki=Ryo Miyaichi
+31|David Wheater|DF|England|wiki=David Wheater
+32|Tim Ream|DF|United States|wiki=Tim Ream
+33|Mark Connolly|DF|Republic of Ireland|wiki=Mark Connolly
+34|Tom Eaves|FW|England|wiki=Tom Eaves
+35|Tope Obadeyi|FW|England|wiki=Tope Obadeyi
+36|Michael O'Halloran|FW|Scotland|wiki=Michael O'Halloran (footballer)
+37|Josh Vela|MF|England|wiki=Josh Vela
+38|Adam Blakeman|MF|England|wiki=Adam Blakeman (footballer)
+39|Joe Riley|DF|England|wiki=Joe Riley (footballer, born 1991)
+40|Rhys Bennett|MF|England|wiki=Rhys Bennett (footballer, born 1991)
+43|Jay Lynch|GK|England|wiki=Jay Lynch (footballer)
+-|Gregg Wylde|MF|Scotland|wiki=Gregg Wylde

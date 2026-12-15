@@ -1,0 +1,188 @@
+{
+  "season": "2016-17",
+  "competition": "la-liga",
+  "team": "espanyol",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_RCD_Espanyol_season",
+  "verified": false,
+  "captain": "m2tvbf",
+  "entries": [
+    {
+      "number": 1,
+      "player": "26bzsw",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yxmaph",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "v7kknv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "m2tvbf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "j9ct7p",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "c6feph",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ytrm4f",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "y8bjvh",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5rtj9w",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "e6fxms",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "87agme",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zhz6bg",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 14,
+      "player": "jfb4vk",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "k3hymn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ftyys2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "tfn5kh",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dzz268",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kyqewh",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 20,
+      "player": "8r6n2p",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bhyyww",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qtf7fa",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 28,
+      "player": "ahc7fq",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "349na2",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "emyf43",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tdq3pb",
+      "status": "loaned-out",
+      "otherClub": "Mallorca",
+      "otherTeam": "mallorca"
+    },
+    {
+      "number": null,
+      "player": "dn6z2d",
+      "status": "loaned-out",
+      "otherClub": "Cornellà"
+    },
+    {
+      "number": null,
+      "player": "7jcn22",
+      "status": "loaned-out",
+      "otherClub": "Numancia",
+      "otherTeam": "numancia"
+    },
+    {
+      "number": null,
+      "player": "954hc7",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": null,
+      "player": "m3fdjg",
+      "status": "loaned-out",
+      "otherClub": "Eupen"
+    },
+    {
+      "number": null,
+      "player": "x888nc",
+      "status": "loaned-out",
+      "otherClub": "Levante",
+      "otherTeam": "levante"
+    },
+    {
+      "number": null,
+      "player": "ddpmka",
+      "status": "loaned-out",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": null,
+      "player": "tftp5a",
+      "status": "loaned-out",
+      "otherClub": "Elche",
+      "otherTeam": "elche"
+    }
+  ]
+}

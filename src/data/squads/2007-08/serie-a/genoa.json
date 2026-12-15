@@ -1,0 +1,140 @@
+{
+  "season": "2007-08",
+  "competition": "serie-a",
+  "team": "genoa",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Genoa_CFC_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "m3fbzh",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "9x8hhh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "3krrcj",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "e82q7b",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "47nw3v",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "t9j54a",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jzez5z",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "b3syx2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "5snamg",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "v9rtrg",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "7vsprx",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9kp3cr",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "2pn9pj",
+      "status": "squad",
+      "otherClub": "Pistoiese"
+    },
+    {
+      "number": 24,
+      "player": "dgw59b",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "na5zgd",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "d7axf8",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "4q3pn7",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "fc4w6j",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "kmk7y2",
+      "status": "squad"
+    },
+    {
+      "number": 68,
+      "player": "3tbcr8",
+      "status": "squad"
+    },
+    {
+      "number": 73,
+      "player": "xxt79f",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "934hq6",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "gp66ng",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "2wm4a9",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "gvsbnz",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zbkdes",
+      "status": "squad"
+    }
+  ]
+}

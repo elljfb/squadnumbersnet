@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Diego Cavalieri|GK|Brazil|wiki=Diego Cavalieri
+2|Glen Johnson|DF|England|wiki=Glen Johnson (English footballer)
+4|Alberto Aquilani|MF|Italy|wiki=Alberto Aquilani
+5|Daniel Agger|DF|Denmark|wiki=Daniel Agger
+8|Steven Gerrard|MF|England|wiki=Steven Gerrard
+9|Fernando Torres|FW|Spain|wiki=Fernando Torres
+11|Albert Riera|FW|Spain|wiki=Albert Riera
+12|Fábio Aurélio|DF|Brazil|wiki=Fábio Aurélio
+15|Yossi Benayoun|FW|Israel|wiki=Yossi Benayoun
+16|Sotirios Kyrgiakos|DF|Greece|wiki=Sotirios Kyrgiakos
+17|Maxi Rodríguez|FW|Argentina|wiki=Maxi Rodríguez
+18|Dirk Kuyt|FW|Netherlands|wiki=Dirk Kuyt
+19|Ryan Babel|FW|Netherlands|wiki=Ryan Babel
+20|Javier Mascherano|MF|Argentina|wiki=Javier Mascherano
+21|Lucas|MF|Brazil|wiki=Lucas Leiva
+22|Emiliano Insúa|DF|Argentina|wiki=Emiliano Insúa
+23|Jamie Carragher|DF|England|wiki=Jamie Carragher
+24|David Ngog|FW|France|wiki=David Ngog
+25|Pepe Reina|GK|Spain|wiki=Pepe Reina
+27|Philipp Degen|DF|Switzerland|wiki=Philipp Degen
+28|Damien Plessis|MF|France|wiki=Damien Plessis
+31|Nabil El Zhar|FW|Morocco|wiki=Nabil El Zhar
+34|Martin Kelly|DF|England|wiki=Martin Kelly (footballer)
+37|Martin Škrtel|DF|Slovakia|wiki=Martin Škrtel
+39|Nathan Eccleston|FW|England|wiki=Nathan Eccleston
+40|Daniel Ayala|DF|Spain|wiki=Daniel Sánchez Ayala
+47|Dani Pacheco|FW|Spain|wiki=Dani Pacheco

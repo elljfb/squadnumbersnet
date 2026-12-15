@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Olympique_de_Marseille_season
+# verified: false
+# captain: Steve Mandanda
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gennaro Bracigliano|GK|France|wiki=Gennaro Bracigliano
+3|Nicolas N'Koulou|DF|Cameroon|wiki=Nicolas N'Koulou
+4|Lucas Mendes|DF|Brazil|wiki=Lucas Mendes (footballer, born 1990)
+7|Benoît Cheyrou|MF|France|wiki=Benoît Cheyrou
+8|Alexander N'Doumbou|MF|Gabon|wiki=Alexander N'Doumbou
+9|André-Pierre Gignac|FW|France|wiki=André-Pierre Gignac
+10|André Ayew|MF|Ghana|wiki=André Ayew
+12|Kevin Osei|MF|Ghana|wiki=Kevin Osei
+13|Mario Lemina|MF|France|wiki=Mario Lemina
+14|Florian Thauvin|MF|France|wiki=Florian Thauvin
+15|Jérémy Morel|DF|France|wiki=Jérémy Morel
+16|Brice Samba|GK|France|wiki=Brice Samba
+17|Dimitri Payet|MF|France|wiki=Dimitri Payet
+19|Laurent Abergel|DF|France|wiki=Laurent Abergel
+20|Alaixys Romao|MF|Togo|wiki=Alaixys Romao
+21|Souleymane Diawara|DF|Senegal|wiki=Souleymane Diawara
+22|Bill Tuiloma|MF|New Zealand|wiki=Bill Tuiloma
+23|Benjamin Mendy|DF|France|wiki=Benjamin Mendy
+24|Rod Fanni|DF|France|wiki=Rod Fanni
+25|Gianelli Imbula|MF|France|wiki=Gilbert Imbula Wanga
+26|Brice Dja Djédjé|DF|Ivory Coast|wiki=Brice Dja Djédjé
+28|Mathieu Valbuena|MF|France|wiki=Mathieu Valbuena
+29|Saber Khalifa|FW|Tunisia|wiki=Saber Khalifa
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda
+[loaned-out]
+-|Billel Omrani|FW|France|wiki=Billel Omrani|club=AC Arles-Avignon
+-|Florian Raspentino|FW|France|wiki=Florian Raspentino|club=SC Bastia
+-|Foued Kadir|MF|Algeria|wiki=Foued Kadir|club=Stade Rennais
+-|Jordan Ayew|FW|Ghana|wiki=Jordan Ayew|club=Sochaux
+-|Larry Azouni|MF|France|wiki=Larry Azouni|club=FC Lorient
+-|Modou Sougou|FW|Senegal|wiki=Modou Sougou|club=Evian TG
+-|Morgan Amalfitano|MF|France|wiki=Morgan Amalfitano|club=West Bromwich Albion
+-|Sénah Mango|DF|Togo|wiki=Sénah Mango|club=US Luzenac

@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_CD_Legan%C3%A9s_season
+# verified: false
+# captain: Unai Bustinza
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Iván Cuéllar|GK|Spain|wiki=Iván Cuéllar
+2|Marc Navarro|DF|Spain|wiki=Marc Navarro|club=Watford
+3|Unai Bustinza|DF|Spain|wiki=Unai Bustinza
+4|Kenneth Omeruo|DF|Nigeria|wiki=Kenneth Omeruo
+5|Jonathan Silva|DF|Argentina|wiki=Jonathan Silva (footballer)
+6|Roque Mesa|MF|Spain|wiki=Roque Mesa|club=Sevilla
+7|Martin Braithwaite|FW|Denmark|wiki=Martin Braithwaite
+8|Recio|MF|Spain|wiki=Recio (footballer)
+9|Miguel Ángel Guerrero|FW|Spain|wiki=Miguel Ángel Guerrero|club=Olympiacos
+9|Sabin Merino|FW|Spain|wiki=Sabin Merino
+10|José Arnaiz|FW|Spain|wiki=José Arnaiz
+11|Alexander Szymanowski|MF|Argentina|wiki=Alexander Szymanowski
+12|Chidozie Awaziem|DF|Nigeria|wiki=Chidozie Awaziem|club=Porto
+13|Juan Soriano|GK|Spain|wiki=Juan Soriano (footballer)|club=Sevilla
+14|Christian Rivera|MF|Spain|wiki=Christian Rivera (Spanish footballer)
+15|Rodrigo Tarín|DF|Spain|wiki=Rodrigo Tarín
+16|Roberto Rosales|DF|Venezuela|wiki=Roberto Rosales
+17|Javier Eraso|MF|Spain|wiki=Javier Eraso
+18|Guido Carrillo|FW|Argentina|wiki=Guido Carrillo|club=Southampton
+19|Aitor Ruibal|FW|Spain|wiki=Aitor Ruibal|club=Real Betis
+20|Fede Varela|MF|Argentina|wiki=Federico Varela
+20|Roger Assalé|FW|Ivory Coast|wiki=Roger Assalé|club=Young Boys
+21|Rubén Pérez|MF|Spain|wiki=Rubén Pérez (footballer, born 1989)
+22|Dimitris Siovas|DF|Greece|wiki=Dimitris Siovas
+23|Ibrahim Amadou|MF|France|wiki=Ibrahim Amadou|club=Sevilla
+23|Vasyl Kravets|DF|Ukraine|wiki=Vasyl Kravets
+24|Kévin Rodrigues|DF|Portugal|wiki=Kévin Rodrigues|club=Real Sociedad
+26|Bryan Gil|FW|Spain|wiki=Bryan Gil|club=Sevilla
+26|Youssef En-Nesyri|FW|Morocco|wiki=Youssef En-Nesyri
+27|Óscar|MF|Spain|wiki=Óscar Rodríguez (footballer, born 1998)|club=Real Madrid
+29|Aymane Mourid|DF|Morocco
+30|André Grandi|GK|Brazil
+31|Daniel Plomer|FW|Spain|wiki=Daniel Plomer
+33|Javier Avilés|FW|Spain|wiki=Javier Avilés
+39|Manu Garrido|FW|Spain|wiki=Manu Garrido
+[loaned-out]
+-|Álex Martín|DF|Spain|wiki=José Alejandro Martín Valerón|club=Cartagena
+-|Dani Ojeda|FW|Spain|wiki=Dani Ojeda|club=Albacete
+-|Facundo García|MF|Argentina|wiki=Facundo García|club=AEK Larnaca
+-|Jaouad Erraji|DF|Morocco|wiki=Jaouad Erraji|club=Pontevedra
+-|Josua Mejías|DF|Venezuela|wiki=Josua Mejías|club=Atlético Madrid B
+-|Juan Muñoz|FW|Spain|wiki=Juan Muñoz Muñoz|club=Almería
+-|Kleandro Lleshi|MF|Albania|wiki=Kleandro Lleshi|club=Recreativo
+-|Mamadou Koné|FW|Ivory Coast|wiki=Mamadou Koné (footballer, born 1991)|club=Deportivo La Coruña
+-|William|FW|Brazil|wiki=William de Camargo|club=Cartagena

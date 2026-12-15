@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Deportivo_Alav%C3%A9s_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Franco Costanzo|GK|Argentina|wiki=Franco Costanzo
+2|David Coromina|DF|Spain|wiki=David Coromina
+3|Mauricio Pellegrino|DF|Argentina|wiki=Mauricio Pellegrino
+4|Juanito|DF|Spain|wiki=Juanito (footballer, born 1980)
+5|Josu Sarriegi|DF|Spain|wiki=Josu Sarriegi
+6|Ibon Begoña|DF|Spain|wiki=Ibon Begoña
+6|Óscar Téllez|DF|Spain|wiki=Óscar Téllez
+7|Lluís Carreras|DF|Spain|wiki=Lluís Carreras
+8|Antonio Pacheco|FW|Uruguay|wiki=Antonio Pacheco D'Agosti|club=Albacete Balompié
+9|Rubén Navarro|FW|Spain|wiki=Rubén Navarro (Spanish footballer)
+10|Quique de Lucas|MF|Spain|wiki=Quique de Lucas
+11|Pape Thiaw|FW|Senegal|wiki=Pape Thiaw
+12|Gaspar Gálvez|DF|Spain|wiki=Gaspar Gálvez
+13|Nicolas Ardouin|GK|France|wiki=Nicolas Ardouin
+14|Élton Giovanni|MF|Brazil|wiki=Élton Giovanni
+15|Santiago Carpintero|MF|Spain|wiki=Santiago Carpintero
+16|Poli|DF|Spain|wiki=Poli (footballer)
+17|Edu Alonso|MF|Spain|wiki=Edu Alonso
+18|Martín Astudillo|MF|Argentina|wiki=Martín Astudillo
+19|Gabri|FW|Spain|wiki=Gabri (footballer, born 1985)
+19|Rodolfo Bodipo|FW|Equatorial Guinea|wiki=Rodolfo Bodipo
+20|José María Mena|FW|Spain
+21|Jandro|MF|Spain|wiki=Jandro (footballer, born 1979)
+22|John Aloisi|FW|Australia|wiki=John Aloisi
+23|Nenê|MF|Brazil|wiki=Nenê (footballer, born 1981)
+24|Arthuro|FW|Brazil|wiki=Arthuro Henrique Bernhardt
+25|Roberto Bonano|GK|Argentina|wiki=Roberto Bonano
+26|Mehdi Lacen|MF|Algeria|wiki=Mehdi Lacen
+28|Blagoy Georgiev|MF|Bulgaria|wiki=Blagoy Georgiev|club=PFC Slavia Sofia
+-|Henri Antchouet|FW|Gabon|wiki=Henri Antchouet
+-|Wesley|MF|Brazil|wiki=Wesley Lopes da Silva
+[loaned-out]
+-|Ángel Sánchez|DF|Spain|wiki=Ángel Sánchez (footballer, born 1982)|club=Ciudad de Murcia

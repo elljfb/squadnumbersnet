@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Leicester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kasper Schmeichel|GK|Denmark|wiki=Kasper Schmeichel
+2|Danny Simpson|DF|England|wiki=Danny Simpson
+3|Ben Chilwell|DF|England|wiki=Ben Chilwell
+5|Wes Morgan|DF|Jamaica|wiki=Wes Morgan
+6|Robert Huth|DF|Germany|wiki=Robert Huth
+7|Demarai Gray|MF|England|wiki=Demarai Gray
+8|Kelechi Iheanacho|FW|Nigeria|wiki=Kelechi Iheanacho
+9|Jamie Vardy|FW|England|wiki=Jamie Vardy
+10|Andy King|MF|Wales|wiki=Andy King (footballer, born 1988)
+11|Marc Albrighton|MF|England|wiki=Marc Albrighton
+12|Ben Hamer|GK|England|wiki=Ben Hamer
+13|Ahmed Musa|FW|Nigeria|wiki=Ahmed Musa
+14|Adrien Silva|MF|Portugal|wiki=Adrien Silva
+15|Harry Maguire|DF|England|wiki=Harry Maguire
+16|Aleksandar Dragović|DF|Austria|wiki=Aleksandar Dragović
+17|Eldin Jakupovic|GK|Switzerland|wiki=Eldin Jakupovic
+18|Daniel Amartey|MF|Ghana|wiki=Daniel Amartey
+19|Islam Slimani|FW|Algeria|wiki=Islam Slimani
+20|Shinji Okazaki|FW|Japan|wiki=Shinji Okazaki
+21|Vicente Iborra|MF|Spain|wiki=Vicente Iborra
+22|Matty James|MF|England|wiki=Matty James
+23|Leonardo Ulloa|FW|Argentina|wiki=Leonardo Ulloa
+24|Nampalys Mendy|MF|France|wiki=Nampalys Mendy
+25|Wilfred Ndidi|MF|Nigeria|wiki=Wilfred Ndidi
+26|Riyad Mahrez|MF|Algeria|wiki=Riyad Mahrez
+28|Christian Fuchs|DF|Austria|wiki=Christian Fuchs
+29|Yohan Benalouane|DF|Tunisia|wiki=Yohan Benalouane
+30|George Thomas|FW|Wales|wiki=George Thomas (footballer, born 1997)
+32|Harvey Barnes|MF|England|wiki=Harvey Barnes
+33|Fousseni Diabaté|MF|Mali|wiki=Fousseni Diabaté
+34|Josh Knight|DF|England|wiki=Josh Knight
+37|Layton Ndukwu|MF|England
+38|Hamza Choudhury|MF|England|wiki=Hamza Choudhury
+45|Sam Hughes|DF|England

@@ -1,0 +1,32 @@
+# source: https://fr.wikipedia.org/wiki/Saison_1996-1997_du_Racing_Club_de_Lens
+# verified: false
+# captain: Jean-Guy Wallemme
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Guillaume Warmuz|GK|France|wiki=Guillaume Warmuz
+2|Éric Sikora|DF|France|wiki=Éric Sikora
+3|Jimmy Adjovi-Boco|DF|Benin|wiki=Jean-Marc Adjovi-Bocco
+4|Cyrille Magnier|DF|France|wiki=Cyrille Magnier
+5|Christophe Delmotte|MF|France|wiki=Christophe Delmotte
+6|Hervé Arsène|MF|Madagascar|wiki=Hervé Arsène
+7|Aboubacar Camara|FW|Guinea
+9|Mickaël Debève|MF|France|wiki=Mickaël Debève
+10|Frédéric Meyrieu|MF|France|wiki=Frédéric Meyrieu
+11|Tony Vairelles|FW|France|wiki=Tony Vairelles
+12|Philippe Brunel|MF|France|wiki=Philippe Brunel
+13|Frédéric Déhu|MF|France|wiki=Frédéric Déhu
+14|Jean-Guy Wallemme|DF|France|wiki=Jean-Guy Wallemme
+15|David Régis|DF|France|wiki=David Regis
+16|Jean-Claude Nadon|GK|France
+17|Marc-Vivien Foé|MF|Cameroon|wiki=Marc-Vivien Foé
+18|Sébastien Dallet|FW|France|wiki=Sébastien Dallet
+19|Vladimír Šmicer|FW|Czech Republic|wiki=Vladimír Šmicer
+20|Philippe Vercruysse|MF|France|wiki=Philippe Vercruysse
+21|Philippe Durpes|DF|France|wiki=Philippe Durpes
+24|Yoann Lachor|DF|France|wiki=Yohan Lachor
+26|Sacha Rytchkov|MF|Russia|wiki=Aleksandr Rytchkov
+30|Christophe Marichez|GK|France|wiki=Christophe Marichez
+-|Anthony Colinet|MF|France|wiki=Anthony Colinet
+-|Cédric Vernier|MF|France
+-|Xavier Méride|DF|France|wiki=Xavier Méride

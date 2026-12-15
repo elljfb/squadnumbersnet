@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_SV_Werder_Bremen_season
+# verified: false
+# captain: Max Kruse
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jiří Pavlenka|GK|Czech Republic|wiki=Jiří Pavlenka
+2|Felix Beijmo|DF|Sweden|wiki=Felix Beijmo
+4|Claudio Pizarro|FW|Peru|wiki=Claudio Pizarro
+5|Ludwig Augustinsson|DF|Sweden|wiki=Ludwig Augustinsson
+6|Kevin Möhwald|MF|Germany|wiki=Kevin Möhwald
+7|Florian Kainz|MF|Austria|wiki=Florian Kainz
+8|Yuya Osako|FW|Japan|wiki=Yuya Osako
+9|Martin Harnik|FW|Austria|wiki=Martin Harnik
+10|Max Kruse|FW|Germany|wiki=Max Kruse
+11|Milot Rashica|MF|Kosovo|wiki=Milot Rashica
+13|Miloš Veljković|DF|Serbia|wiki=Miloš Veljković
+14|Ole Käuper|MF|Germany|wiki=Ole Käuper
+15|Sebastian Langkamp|DF|Germany|wiki=Sebastian Langkamp
+16|Michael Zetterer|GK|Germany|wiki=Michael Zetterer
+17|Nuri Şahin|MF|Turkey|wiki=Nuri Şahin
+18|Niklas Moisander|DF|Finland|wiki=Niklas Moisander
+19|Josh Sargent|FW|United States|wiki=Josh Sargent
+20|Aron Jóhannsson|FW|United States|wiki=Aron Jóhannsson
+22|Fin Bartels|MF|Germany|wiki=Fin Bartels
+23|Theodor Gebre Selassie|DF|Czech Republic|wiki=Theodor Gebre Selassie
+24|Johannes Eggestein|FW|Germany|wiki=Johannes Eggestein
+27|Stefanos Kapino|GK|Greece|wiki=Stefanos Kapino
+30|Davy Klaassen|MF|Netherlands|wiki=Davy Klaassen
+32|Marco Friedl|DF|Austria|wiki=Marco Friedl|club=Bayern Munich
+33|Jaroslav Drobný|GK|Czech Republic|wiki=Jaroslav Drobný (footballer)
+34|Jean-Manuel Mbom|MF|Germany
+35|Maximilian Eggestein|MF|Germany|wiki=Maximilian Eggestein
+36|Thore Jacobsen|DF|Germany|wiki=Thore Jacobsen
+39|Jan-Niklas Beste|DF|Germany
+40|Luca Plogmann|GK|Germany|wiki=Luca Plogmann
+44|Philipp Bargfrede|MF|Germany|wiki=Philipp Bargfrede
+[left]
+-|Robert Bauer|DF|Germany|wiki=Robert Bauer (footballer)|club=1. FC Nürnberg
+-|Romano Schmid|MF|Austria|wiki=Romano Schmid|club=Wolfsberger AC

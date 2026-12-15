@@ -1,0 +1,34 @@
+# source: https://it.wikipedia.org/wiki/Fu%C3%9Fball-Club_Gelsenkirchen-Schalke_04_2014-2015
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Ralf Fährmann|GK|Germany|wiki=Ralf Fährmann
+2|Marvin Friedrich|DF|Germany|wiki=Marvin Friedrich
+3|Jan Kirchhoff|DF|Germany|wiki=Jan Kirchhoff
+4|Benedikt Höwedes|DF|Germany|wiki=Benedikt Höwedes
+6|Sead Kolašinac|DF|Bosnia and Herzegovina|wiki=Sead Kolašinac
+7|Max Meyer|MF|Germany|wiki=Max Meyer (footballer)
+8|Leon Goretzka|MF|Germany|wiki=Leon Goretzka
+10|Julian Draxler|MF|Germany|wiki=Julian Draxler
+12|Marco Höger|MF|Germany|wiki=Marco Höger
+13|Eric Maxim Choupo-Moting|FW|Cameroon|wiki=Eric Maxim Choupo-Moting
+15|Dennis Aogo|DF|Germany|wiki=Dennis Aogo
+17|Jefferson Farfán|MF|Peru|wiki=Jefferson Farfán
+19|Leroy Sané|MF|Germany|wiki=Leroy Sané
+20|Chinedu Obasi|FW|Nigeria|wiki=Chinedu Obasi
+22|Atsuto Uchida|DF|Japan|wiki=Atsuto Uchida
+23|Christian Fuchs|DF|Austria|wiki=Christian Fuchs
+24|Kaan Ayhan|DF|Turkey|wiki=Kaan Ayhan
+25|Klaas-Jan Huntelaar|FW|Netherlands|wiki=Klaas-Jan Huntelaar
+27|Tranquillo Barnetta|MF|Switzerland|wiki=Tranquillo Barnetta
+28|Christian Wetklo|GK|Germany|wiki=Christian Wetklo
+29|Donis Avdijaj|FW|Albania
+31|Matija Nastasić|DF|Serbia|wiki=Matija Nastasić
+32|Joël Matip|DF|Cameroon|wiki=Joël Matip
+33|Roman Neustädter|MF|Germany|wiki=Roman Neustädter
+34|Fabian Giefer|GK|Germany|wiki=Fabian Giefer
+35|Marcel Sobottka|MF|Germany|wiki=Marcel Sobottka
+36|Felix Platte|FW|Germany|wiki=Felix Platte
+37|Pascal Itter|DF|Germany
+40|Timon Wellenreuther|GK|Germany|wiki=Timon Wellenreuther

@@ -1,0 +1,44 @@
+# source: https://it.wikipedia.org/wiki/Reggina_Calcio_2006-2007
+# verified: false
+# captain: Alessandro Lucarelli
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+2|Riccardo Nardini|MF|Italy|wiki=Riccardo Nardini
+4|Antonio Giosa|DF|Italy|wiki=Antonio Giosa
+5|Palmiro Di Dio|DF|Italy|wiki=Palmiro Di Dio
+6|Salvatore Aronica|DF|Italy|wiki=Salvatore Aronica
+7|Ricardo Esteves|DF|Portugal|wiki=Ricardo Esteves
+8|Luca Tognozzi|MF|Italy|wiki=Luca Tognozzi
+9|Rolando Bianchi|FW|Italy|wiki=Rolando Bianchi
+10|Pasquale Foggia|FW|Italy|wiki=Pasquale Foggia
+12|Pietro Marino|GK|Italy
+13|Alessandro Lucarelli|DF|Italy|wiki=Alessandro Lucarelli
+14|Alessandro Carlo Gazzi|MF|Italy|wiki=Alessandro Gazzi
+15|Antonino Barillà|MF|Italy|wiki=Antonino Barillà
+16|Daniele Amerini|MF|Italy|wiki=Daniele Amerini
+17|Nicola Amoruso|FW|Italy|wiki=Nicola Amoruso
+18|Nicki Bille Nielsen|FW|Denmark|wiki=Nicki Bille Nielsen
+19|Giacomo Tedesco|MF|Italy|wiki=Giacomo Tedesco
+20|Giandomenico Mesto|MF|Italy|wiki=Giandomenico Mesto
+22|Nenad Novaković|GK|Serbia|wiki=Nenad Novaković
+23|Francesco Modesto|DF|Italy|wiki=Francesco Modesto
+25|Luca Vigiani|MF|Italy|wiki=Luca Vigiani
+30|Andrea Campagnolo|GK|Italy|wiki=Andrea Campagnolo
+32|Leonardo Gatto|MF|Italy
+34|Simone Missiroli|MF|Italy|wiki=Simone Missiroli
+35|Pasquale Porcaro|MF|Italy
+36|Nikolas Kras|MF|Italy
+39|Nicolas Viola|MF|Italy|wiki=Nicolas Viola
+41|Antonio Sapone|DF|Italy
+55|Maurizio Lanzaro|DF|Italy|wiki=Maurizio Lanzaro
+99|Christian Puggioni|GK|Italy|wiki=Christian Puggioni
+-|Daniel Beichler|MF|Austria|wiki=Daniel Beichler
+[left]
+1|Ivan Pelizzoli|GK|Italy|wiki=Ivan Pelizzoli
+3|Giovanni Morabito|DF|Italy|wiki=Giovanni Morabito
+11|Leonel Ríos|MF|Argentina|wiki=Leonel Ríos
+14|Filippo Carobbio|MF|Italy|wiki=Filippo Carobbio
+21|Ivan Castiglia|MF|Italy|wiki=Ivan Castiglia
+27|Julio César de León|MF|Honduras|wiki=Julio César de León
+38|Henry Shiba|FW|Albania

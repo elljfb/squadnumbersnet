@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Fulham_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Marek Rodák|GK|Slovakia|wiki=Marek Rodák
+2|Kenny Tete|DF|Netherlands|wiki=Kenny Tete
+3|Calvin Bassey|DF|Nigeria|wiki=Calvin Bassey
+4|Tosin Adarabioyo|DF|England|wiki=Tosin Adarabioyo
+6|Harrison Reed|MF|England|wiki=Harrison Reed (footballer)
+7|Raúl Jiménez|FW|Mexico|wiki=Raúl Jiménez
+8|Harry Wilson|FW|Wales|wiki=Harry Wilson (footballer, born 1997)
+9|Aleksandar Mitrović|FW|Serbia|wiki=Aleksandar Mitrović
+9|Armando Broja|FW|Albania|wiki=Armando Broja
+10|Tom Cairney|MF|Scotland|wiki=Tom Cairney
+11|Adama Traoré|FW|Spain|wiki=Adama Traoré (footballer, born 1996)
+12|Fodé Ballo-Touré|DF|Senegal|wiki=Fodé Ballo-Touré
+13|Tim Ream|DF|United States|wiki=Tim Ream
+14|Bobby Decordova-Reid|MF|Jamaica|wiki=Bobby Decordova-Reid
+17|Bernd Leno|GK|Germany|wiki=Bernd Leno
+18|Andreas Pereira|MF|Brazil|wiki=Andreas Pereira
+19|Rodrigo Muniz|FW|Brazil|wiki=Rodrigo Muniz (Brazilian footballer)
+20|Willian|FW|Brazil|wiki=Willian (footballer, born 1988)
+21|Timothy Castagne|DF|Belgium|wiki=Timothy Castagne
+22|Alex Iwobi|MF|Nigeria|wiki=Alex Iwobi
+23|Steven Benda|GK|Germany|wiki=Steven Benda
+26|João Palhinha|MF|Portugal|wiki=João Palhinha
+27|Kevin Mbabu|DF|Switzerland|wiki=Kevin Mbabu
+28|Saša Lukić|MF|Serbia|wiki=Saša Lukić
+30|Carlos Vinícius|FW|Brazil|wiki=Carlos Vinícius
+31|Issa Diop|DF|France|wiki=Issa Diop (footballer)
+33|Antonee Robinson|DF|United States|wiki=Antonee Robinson
+35|Tyrese Francois|MF|Australia|wiki=Tyrese Francois
+38|Luke Harris|MF|Wales|wiki=Luke Harris
+41|Devan Tanton|DF|Colombia|wiki=Devan Tanton
+44|Luc de Fougerolles|DF|Canada|wiki=Luc de Fougerolles
+49|Matt Dibley-Dias|MF|New Zealand|wiki=Matt Dibley-Dias
+57|Kristian Šekularac|MF|Switzerland|wiki=Kristian Šekularac
+62|Joshua King|MF|England
+65|Jay Stansfield|FW|England|wiki=Jay Stansfield

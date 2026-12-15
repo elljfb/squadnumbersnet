@@ -1,0 +1,29 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Chelsea_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kepa Arrizabalaga|GK|Spain|wiki=Kepa Arrizabalaga
+2|Antonio Rüdiger|DF|Germany|wiki=Antonio Rüdiger
+3|Marcos Alonso|DF|Spain|wiki=Marcos Alonso (footballer, born 1990)
+4|Andreas Christensen|DF|Denmark|wiki=Andreas Christensen
+5|Jorginho|MF|Italy|wiki=Jorginho (footballer, born December 1991)
+6|Thiago Silva|DF|Brazil|wiki=Thiago Silva
+7|N'Golo Kanté|MF|France|wiki=N'Golo Kanté
+9|Tammy Abraham|FW|England|wiki=Tammy Abraham
+10|Christian Pulisic|FW|United States|wiki=Christian Pulisic
+11|Timo Werner|FW|Germany|wiki=Timo Werner
+13|Willy Caballero|GK|Argentina|wiki=Willy Caballero
+15|Kurt Zouma|DF|France|wiki=Kurt Zouma
+16|Édouard Mendy|GK|Senegal|wiki=Édouard Mendy
+17|Mateo Kovačić|MF|Croatia|wiki=Mateo Kovačić
+18|Olivier Giroud|FW|France|wiki=Olivier Giroud
+19|Mason Mount|MF|England|wiki=Mason Mount
+20|Callum Hudson-Odoi|FW|England|wiki=Callum Hudson-Odoi
+21|Ben Chilwell|DF|England|wiki=Ben Chilwell
+22|Hakim Ziyech|MF|Morocco|wiki=Hakim Ziyech
+23|Billy Gilmour|MF|Scotland|wiki=Billy Gilmour (footballer)
+24|Reece James|DF|England|wiki=Reece James (footballer, born 1999)
+28|César Azpilicueta|DF|Spain|wiki=César Azpilicueta
+29|Kai Havertz|MF|Germany|wiki=Kai Havertz
+33|Emerson|DF|Italy|wiki=Emerson Palmieri
+55|Tino Anjorin|MF|England|wiki=Tino Anjorin

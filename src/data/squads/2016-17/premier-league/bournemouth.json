@@ -1,0 +1,209 @@
+{
+  "season": "2016-17",
+  "competition": "premier-league",
+  "team": "bournemouth",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_AFC_Bournemouth_season",
+  "verified": false,
+  "captain": "jy3egk",
+  "entries": [
+    {
+      "number": 1,
+      "player": "y3kvxm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jy3egk",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3j5ayy",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "krpk6p",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "9w7c8n",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "8h3gtm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8a6v59",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "a9tr4g",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "84smy2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ffdc4k",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "k45wyc",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ckyr9s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "xs4tee",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "gpxr7s",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "s57k2s",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6ehjv5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2cjn3m",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "2g8w4w",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "m6qcbf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "554zgt",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4yws3b",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "7t82gx",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "vay5j4",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "wd2x2z",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "bkwzmm",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "eczz62",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "9cb7n6",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 33,
+      "player": "xyzw5z",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "dgsazv",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "hfwaa5",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "frr29p",
+      "status": "squad"
+    },
+    {
+      "number": 58,
+      "player": "yym7x6",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "kj5yea",
+      "status": "loaned-out",
+      "otherClub": "Brighton & Hove Albion",
+      "otherTeam": "brighton"
+    },
+    {
+      "number": 34,
+      "player": "5bqeh6",
+      "status": "loaned-out",
+      "otherClub": "Leyton Orient"
+    },
+    {
+      "number": 36,
+      "player": "rdemqd",
+      "status": "loaned-out",
+      "otherClub": "Yeovil Town"
+    },
+    {
+      "number": 40,
+      "player": "zqjept",
+      "status": "loaned-out",
+      "otherClub": "Yeovil Town"
+    },
+    {
+      "number": 46,
+      "player": "csgh8n",
+      "status": "loaned-out",
+      "otherClub": "Newport County"
+    },
+    {
+      "number": null,
+      "player": "mrbcke",
+      "status": "loaned-out",
+      "otherClub": "Gillingham"
+    }
+  ]
+}

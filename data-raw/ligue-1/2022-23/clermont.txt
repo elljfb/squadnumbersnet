@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Clermont_Foot_season
+# verified: false
+# captain: Florent Ogier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Mehdi Zeffane|DF|Algeria|wiki=Mehdi Zeffane
+3|Neto Borges|DF|Brazil|wiki=Neto Borges
+4|Mateusz Wieteska|DF|Poland|wiki=Mateusz Wieteska
+5|Maximiliano Caufriez|DF|Belgium|wiki=Maximiliano Caufriez|club=Spartak Moscow
+7|Yohann Magnin|MF|France|wiki=Yohann Magnin
+9|Komnen Andrić|FW|Serbia|wiki=Komnen Andrić
+10|Saîf-Eddine Khaoui|MF|Tunisia|wiki=Saîf-Eddine Khaoui
+11|Jim Allevinah|FW|Gabon|wiki=Jim Allevinah
+12|Maxime Gonalons|MF|France|wiki=Maxime Gonalons
+13|Souleymane Cissé|DF|France|wiki=Souleymane Cissé (footballer, born 2002)
+16|Lucas Margueron|GK|France
+17|Olivier Kamdem|DF|France|wiki=Olivier Kamdem
+18|Elbasan Rashani|FW|Kosovo|wiki=Elbasan Rashani
+21|Florent Ogier|DF|France|wiki=Florent Ogier
+23|Brandon Baiye|MF|Belgium|wiki=Brandon Baiye
+25|Johan Gastien|MF|France|wiki=Johan Gastien
+31|Baïla Diallo|DF|Senegal|wiki=Baïla Diallo
+36|Alidu Seidu|DF|Ghana|wiki=Alidu Seidu
+40|Ouparine Djoco|GK|France|wiki=Ouparine Djoco
+70|Muhammed Cham|MF|Austria|wiki=Muhammed Cham
+91|Jérémie Bela|FW|Angola|wiki=Jérémie Bela
+95|Grejohn Kyei|FW|France|wiki=Grejohn Kyei
+97|Yanis Massolin|MF|France|wiki=Yanis Massolin
+99|Mory Diaw|GK|Senegal|wiki=Mory Diaw
+[loaned-out]
+-|Cem Türkmen|MF|Turkey|wiki=Cem Türkmen|club=Austria Lustenau
+-|Naël Jaby|MF|France|wiki=Naël Jaby|club=Moulins Yzeure
+-|Yadaly Diaby|FW|France|wiki=Yadaly Diaby|club=Austria Lustenau
+-|Yuliwes Bellache|MF|Algeria|wiki=Yuliwes Bellache|club=Austria Lustenau

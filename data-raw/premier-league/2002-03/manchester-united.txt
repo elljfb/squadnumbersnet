@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Fabien Barthez|GK|France|wiki=Fabien Barthez
+2|Gary Neville|DF|England|wiki=Gary Neville
+3|Phil Neville|DF|England|wiki=Phil Neville
+4|Juan Sebastián Verón|MF|Argentina|wiki=Juan Sebastián Verón
+5|Laurent Blanc|DF|France|wiki=Laurent Blanc
+6|Rio Ferdinand|DF|England|wiki=Rio Ferdinand
+7|David Beckham|MF|England|wiki=David Beckham
+8|Nicky Butt|MF|England|wiki=Nicky Butt
+10|Ruud van Nistelrooy|FW|Netherlands|wiki=Ruud van Nistelrooy
+11|Ryan Giggs|MF|Wales|wiki=Ryan Giggs
+13|Roy Carroll|GK|Northern Ireland|wiki=Roy Carroll
+14|David May|DF|England|wiki=David May (footballer)
+15|Luke Chadwick|MF|England|wiki=Luke Chadwick
+16|Roy Keane|MF|Republic of Ireland|wiki=Roy Keane
+17|Michael Stewart|MF|Scotland|wiki=Michael Stewart (footballer)
+18|Paul Scholes|MF|England|wiki=Paul Scholes
+19|Ricardo|GK|Spain|wiki=Ricardo López Felipe
+20|Ole Gunnar Solskjær|FW|Norway|wiki=Ole Gunnar Solskjær
+21|Diego Forlán|FW|Uruguay|wiki=Diego Forlán
+22|John O'Shea|DF|Republic of Ireland|wiki=John O'Shea
+24|Wes Brown|DF|England|wiki=Wes Brown
+25|Quinton Fortune|MF|South Africa|wiki=Quinton Fortune
+26|Danny Pugh|MF|England|wiki=Danny Pugh
+27|Mikaël Silvestre|DF|France|wiki=Mikaël Silvestre
+31|Darren Fletcher|MF|Scotland|wiki=Darren Fletcher
+34|Lee Roche|DF|England|wiki=Lee Roche
+37|Danny Webber|FW|England|wiki=Danny Webber
+38|Mark Lynch|DF|England|wiki=Mark Lynch (association footballer)
+40|Daniel Nardiello|FW|England|wiki=Daniel Nardiello
+42|Kieran Richardson|MF|England|wiki=Kieran Richardson
+43|Mads Timm|FW|Denmark|wiki=Mads Timm

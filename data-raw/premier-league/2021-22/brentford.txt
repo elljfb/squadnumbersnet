@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Brentford_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David Raya|GK|Spain|wiki=David Raya
+2|Dominic Thompson|DF|England|wiki=Dominic Thompson (footballer)
+3|Rico Henry|DF|Jamaica|wiki=Rico Henry
+4|Charlie Goode|DF|England|wiki=Charlie Goode
+5|Ethan Pinnock|DF|Jamaica|wiki=Ethan Pinnock
+6|Christian Nørgaard|MF|Denmark|wiki=Christian Nørgaard
+7|Sergi Canós|FW|Spain|wiki=Sergi Canós
+8|Mathias Jensen|MF|Denmark|wiki=Mathias Jensen
+9|Marcus Forss|FW|Finland|wiki=Marcus Forss
+10|Josh Dasilva|MF|England|wiki=Josh Dasilva
+11|Yoane Wissa|FW|DR Congo|wiki=Yoane Wissa
+13|Patrik Gunnarsson|GK|Iceland|wiki=Patrik Gunnarsson
+14|Saman Ghoddos|MF|Iran|wiki=Saman Ghoddos
+15|Frank Onyeka|MF|Nigeria|wiki=Frank Onyeka
+16|Joel Valencia|FW|Ecuador|wiki=Joel Valencia
+17|Ivan Toney|FW|England|wiki=Ivan Toney
+18|Pontus Jansson|DF|Sweden|wiki=Pontus Jansson
+19|Bryan Mbeumo|FW|France|wiki=Bryan Mbeumo
+20|Kristoffer Ajer|DF|Norway|wiki=Kristoffer Ajer
+21|Christian Eriksen|MF|Denmark|wiki=Christian Eriksen
+21|Halil Dervişoğlu|FW|Turkey|wiki=Halil Dervişoğlu
+22|Zanka|DF|Denmark|wiki=Mathias Jørgensen
+23|Julian Jeanvier|DF|Guinea|wiki=Julian Jeanvier
+24|Tariqe Fosu|FW|Ghana|wiki=Tariqe Fosu
+25|Myles Peart-Harris|MF|England|wiki=Myles Peart-Harris
+26|Shandon Baptiste|MF|Grenada|wiki=Shandon Baptiste
+27|Vitaly Janelt|MF|Germany|wiki=Vitaly Janelt
+28|Mads Bidstrup|MF|Denmark|wiki=Mads Bidstrup
+29|Mads Bech Sørensen|DF|Denmark|wiki=Mads Bech Sørensen
+30|Mads Roerslev|DF|Denmark|wiki=Mads Roerslev
+31|Jan Žambůrek|MF|Czech Republic|wiki=Jan Žambůrek
+32|Luka Racic|DF|Denmark|wiki=Luka Racic
+33|Paris Maghoma|MF|England|wiki=Paris Maghoma
+34|Daniel Oyegoke|DF|England|wiki=Daniel Oyegoke
+36|Fin Stevens|DF|Wales|wiki=Fin Stevens
+37|Max Haygarth|FW|England|wiki=Max Haygarth
+39|Lewis Gordon|DF|Scotland|wiki=Lewis Gordon (footballer)
+40|Álvaro Fernández|GK|Spain|wiki=Álvaro Fernández (footballer, born 1998)
+41|Matthew Cox|GK|England|wiki=Matthew Cox (footballer)
+43|Nathan Young-Coombes|FW|England|wiki=Nathan Young-Coombes
+49|Jonas Lössl|GK|Denmark|wiki=Jonas Lössl
+-|Ellery Balcombe|GK|England|wiki=Ellery Balcombe

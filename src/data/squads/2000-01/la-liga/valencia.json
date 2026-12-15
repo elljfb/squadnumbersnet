@@ -1,0 +1,161 @@
+{
+  "season": "2000-01",
+  "competition": "la-liga",
+  "team": "valencia",
+  "source": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Valencia_CF_season",
+  "verified": false,
+  "captain": "33cwpn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mwaxy8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "x99gx8",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "mzcehf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "esq9ra",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4mhxx4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "33cwpn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8vcwte",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "n2xtsa",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "paqnkj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3gw6vx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "v4tejd",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "snpze4",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "n4amt4",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jyfbw8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "fx3ene",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fgt2re",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "x8a4b3",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9vex3j",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6x87hy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5j43y2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "a676pr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "nvd3nx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "jfaqfe",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "vcd83s",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "67cmz9",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "psxyp6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ynx5yn",
+      "status": "left",
+      "otherClub": "Getafe",
+      "otherTeam": "getafe"
+    },
+    {
+      "number": 22,
+      "player": "z56qjs",
+      "status": "left",
+      "otherClub": "Elche",
+      "otherTeam": "elche"
+    },
+    {
+      "number": 27,
+      "player": "xmq4sy",
+      "status": "left",
+      "otherClub": "Numancia",
+      "otherTeam": "numancia"
+    }
+  ]
+}

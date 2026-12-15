@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach
+# verified: false
+# captain: Tim Kleindienst
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Moritz Nicolas|GK|Germany|wiki=Moritz Nicolas
+2|Fabio Chiarodia|DF|Italy|wiki=Fabio Chiarodia
+3|Isac Lidberg|FW|Sweden|wiki=Isac Lidberg
+4|Kevin Diks|DF|Indonesia|wiki=Kevin Diks
+5|Jan Leszczyński|DF|Poland|wiki=Jan Leszczyński (footballer, born 2007)
+6|Kō Itakura|DF|Japan|wiki=Kō Itakura
+7|Kevin Stöger|MF|Austria|wiki=Kevin Stöger
+8|Enzo Leopold|MF|Germany|wiki=Enzo Leopold
+9|Franck Honorat|FW|France|wiki=Franck Honorat
+10|Florian Neuhaus|MF|Germany|wiki=Florian Neuhaus
+11|Tim Kleindienst|FW|Germany|wiki=Tim Kleindienst
+14|Daiki Hashioka|DF|Japan|wiki=Daiki Hashioka|club=Slavia Prague
+16|Philipp Sander|MF|Germany|wiki=Philipp Sander
+17|Jens Castrop|MF|South Korea|wiki=Jens Castrop
+18|Shūto Machino|FW|Japan|wiki=Shūto Machino
+19|Nicolas Kühn|FW|Germany|wiki=Nicolas Kühn|club=Como
+20|David Herold|DF|Germany|wiki=David Herold (footballer)
+21|Tobias Sippel|GK|Germany|wiki=Tobias Sippel
+22|Yukhym Konoplya|DF|Ukraine|wiki=Yukhym Konoplya
+23|Jan Olschowsky|GK|Germany|wiki=Jan Olschowsky
+25|Robin Hack|FW|Germany|wiki=Robin Hack
+26|Lukas Ullrich|DF|Germany|wiki=Lukas Ullrich
+27|Fritz Fleck|MF|Germany|wiki=Fritz Henri Fleck
+29|Joe Scally|DF|United States|wiki=Joe Scally
+33|Daniel Batz|GK|Germany|wiki=Daniel Batz
+34|Mathieu Nguefack|MF|Germany|wiki=Mathieu Nguefack
+35|Josiah Uwakhonye|FW|Germany|wiki=Josiah Kaled Uwakhonye
+36|Wael Mohya|MF|Germany|wiki=Wael Mohya
+38|Hugo Bolin|FW|Sweden|wiki=Hugo Bolin
+39|Iaia Manco Danfa|FW|Guinea-Bissau|wiki=Iaia Manco Danfa
+47|Zento Uno|MF|Japan|wiki=Zento Uno
+48|Lion Schweers|DF|Germany|wiki=Lion Schweers
+[loaned-out]
+-|Jan Urbich|FW|Germany|wiki=Jan Urbich|club=Eintracht Braunschweig
+-|Niklas Swider|MF|Germany|wiki=Niklas Swider|club=Viktoria Köln
+-|Niko Horvat|MF|Croatia|wiki=Niko Horvat|club=Zulte Waregem
+-|Tiago Pereira Cardoso|GK|Luxembourg|wiki=Tiago Pereira Cardoso|club=RAAL La Louvière
+-|Tomáš Čvančara|FW|Czech Republic|wiki=Tomáš Čvančara|club=Hradec Králové

@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Udinese_Calcio_season
+# verified: false
+# captain: Florian Thauvin
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+4|James Abankwah|DF|Republic of Ireland|wiki=James Abankwah
+5|Martín Payero|MF|Argentina|wiki=Martín Payero
+6|Oier Zarraga|MF|Spain|wiki=Oier Zarraga
+7|Alexis Sánchez|FW|Chile|wiki=Alexis Sánchez
+8|Sandi Lovrić|MF|Slovenia|wiki=Sandi Lovrić
+9|Keinan Davis|FW|England|wiki=Keinan Davis
+10|Florian Thauvin|FW|France|wiki=Florian Thauvin
+11|Hassane Kamara|DF|Ivory Coast|wiki=Hassane Kamara
+14|Arthur Atta|MF|France|wiki=Arthur Atta|club=Metz
+16|Matteo Palma|DF|Germany|wiki=Matteo Palma
+17|Lorenzo Lucca|FW|Italy|wiki=Lorenzo Lucca
+19|Kingsley Ehizibue|DF|Netherlands|wiki=Kingsley Ehizibue
+21|Iker Bravo|FW|Spain|wiki=Iker Bravo
+22|Brenner|FW|Brazil|wiki=Brenner (footballer, born 2000)
+23|Enzo Ebosse|DF|Cameroon|wiki=Enzo Ebosse
+25|Jesper Karlström|MF|Sweden|wiki=Jesper Karlström
+27|Christian Kabasele|DF|Belgium|wiki=Christian Kabasele
+29|Jaka Bijol|DF|Slovenia|wiki=Jaka Bijol
+30|Lautaro Giannetti|DF|Argentina|wiki=Lautaro Giannetti
+31|Thomas Kristensen|DF|Denmark|wiki=Thomas Thiesson Kristensen
+32|Jurgen Ekkelenkamp|MF|Netherlands|wiki=Jurgen Ekkelenkamp
+33|Jordan Zemura|DF|Zimbabwe|wiki=Jordan Zemura
+37|Axel Guessand|DF|France|wiki=Axel Guessand
+40|Maduka Okoye|GK|Nigeria|wiki=Maduka Okoye
+66|Edoardo Piana|GK|Italy|wiki=Edoardo Piana
+77|Rui Modesto|DF|Angola|wiki=Rui Modesto
+79|David Pejičić|MF|Slovenia|wiki=David Pejičić
+90|Răzvan Sava|GK|Romania|wiki=Răzvan Sava
+93|Daniele Padelli|GK|Italy|wiki=Daniele Padelli
+95|Isaak Touré|DF|France|wiki=Isaak Touré|club=Lorient
+99|Damián Pizarro|FW|Chile|wiki=Damián Pizarro

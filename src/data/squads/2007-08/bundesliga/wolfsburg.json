@@ -1,0 +1,230 @@
+{
+  "season": "2007-08",
+  "competition": "bundesliga",
+  "team": "wolfsburg",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_VfL_Wolfsburg_season",
+  "verified": false,
+  "captain": "e7y7a2",
+  "entries": [
+    {
+      "number": 1,
+      "player": "8jcrja",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "3kbpg5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "svg6bk",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "ctna8p",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "hn4dw4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2hmw64",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "e7y7a2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "mjtfff",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "dkq4re",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "shkjfv",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ksjq7m",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8s4h6b",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7mm7r9",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "rqnk2m",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "68wwtg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8nwatm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cqrydq",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "zjvyd4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "r35a74",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "xfmcja",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "72gmdm",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "cvg92a",
+      "status": "squad",
+      "otherClub": "Stuttgart"
+    },
+    {
+      "number": 26,
+      "player": "x3tnvq",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "6n7y4m",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "gygmbx",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "dey39j",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "nemhtk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "r2y22v",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "cmkm2p",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "sf68dg",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "7rc42p",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "f27dm4",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "4a5djb",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "tmzpqa",
+      "status": "squad",
+      "otherClub": "Stuttgart"
+    },
+    {
+      "number": 41,
+      "player": "b9harq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "cfpz7j",
+      "status": "left",
+      "otherClub": "San Lorenzo"
+    },
+    {
+      "number": 13,
+      "player": "rxzz3d",
+      "status": "left",
+      "otherClub": "Mainz"
+    },
+    {
+      "number": 15,
+      "player": "3kzf63",
+      "status": "left",
+      "otherClub": "Kaiserslautern"
+    },
+    {
+      "number": 16,
+      "player": "8m49d7",
+      "status": "left",
+      "otherClub": "Augsburg"
+    },
+    {
+      "number": 19,
+      "player": "464e83",
+      "status": "left",
+      "otherClub": "Auxerre",
+      "otherTeam": "auxerre"
+    },
+    {
+      "number": 21,
+      "player": "3r5a22",
+      "status": "left",
+      "otherClub": "Augsburg"
+    },
+    {
+      "number": 29,
+      "player": "rtp8md",
+      "status": "left",
+      "otherClub": "Stuttgart"
+    }
+  ]
+}

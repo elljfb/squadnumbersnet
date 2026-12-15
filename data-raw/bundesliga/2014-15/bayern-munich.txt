@@ -1,0 +1,57 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_FC_Bayern_Munich_season
+# verified: false
+# captain: Tobias Schweinsteiger
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ivan Lucic|GK|Austria|wiki=Ivan Lučić (footballer, born 1995)
+1|Manuel Neuer|GK|Germany|wiki=Manuel Neuer
+2|Herbert Paul|DF|Germany|wiki=Herbert Paul (footballer)
+3|Philipp Steinhart|DF|Germany|wiki=Philipp Steinhart
+3|Xabi Alonso|MF|Spain|wiki=Xabi Alonso
+4|Dante|DF|Brazil|wiki=Dante (footballer)
+4|Stefan Buck|DF|Germany|wiki=Stefan Buck
+5|Edwin Schwarz|DF|Germany
+5|Medhi Benatia|DF|Morocco|wiki=Medhi Benatia
+6|Rico Strieder|MF|Germany|wiki=Rico Strieder
+6|Thiago|MF|Spain|wiki=Thiago Alcântara
+7|Franck Ribéry|MF|France|wiki=Franck Ribéry
+7|Tobias Schweinsteiger|FW|Germany|wiki=Tobias Schweinsteiger
+8|Javi Martínez|DF|Spain|wiki=Javi Martínez
+8|Ylli Sallahi|DF|Austria|wiki=Ylli Sallahi
+9|Gerrit Wegkamp|FW|Germany|wiki=Gerrit Wegkamp
+9|Robert Lewandowski|FW|Poland|wiki=Robert Lewandowski
+10|Arjen Robben|MF|Netherlands|wiki=Arjen Robben
+10|Bastian Fischer|FW|Germany
+11|Patrick Weihrauch|FW|Germany
+11|Xherdan Shaqiri|MF|Switzerland|wiki=Xherdan Shaqiri
+12|Andreas Rössl|GK|Germany|wiki=Andreas Rössl
+13|Giuseppe Leo|DF|Germany|wiki=Giuseppe Leo
+13|Rafinha|DF|Brazil|wiki=Rafinha (footballer, born 1985)
+14|Claudio Pizarro|FW|Peru|wiki=Claudio Pizarro
+14|Steeven Ribéry|MF|France|wiki=Steeven Ribéry
+15|Matthias Strohmaier|DF|Germany|wiki=Matthias Strohmaier
+16|Angelos Oikonomou|MF|Greece|wiki=Angelos Oikonomou
+16|Gianluca Gaudino|MF|Germany|wiki=Gianluca Gaudino
+17|Jérôme Boateng|DF|Germany|wiki=Jérôme Boateng
+17|Lukas Görtler|MF|Germany|wiki=Lukas Görtler
+18|Juan Bernat|DF|Spain|wiki=Juan Bernat
+18|Kodjovi Koussou|MF|Germany|wiki=Kodjovi Koussou
+19|Mario Götze|MF|Germany|wiki=Mario Götze
+19|Sebastian Bösel|MF|Germany|wiki=Sebastian Bösel
+20|Nikola Jelišić|MF|Germany|wiki=Nikola Jelišić
+20|Sebastian Rode|MF|Germany|wiki=Sebastian Rode
+21|Philipp Lahm|DF|Germany|wiki=Philipp Lahm
+22|Ricardo Basta|MF|Germany|wiki=Ricardo Basta (footballer)
+22|Tom Starke|GK|Germany|wiki=Tom Starke
+23|Alexander Sieghart|MF|Thailand|wiki=Alexander Sieghart
+23|Pepe Reina|GK|Spain|wiki=Pepe Reina
+24|Patrick Puchegger|DF|Austria|wiki=Patrick Puchegger
+24|Sinan Kurt|FW|Germany|wiki=Sinan Kurt (footballer, born 1996)
+25|Leopold Zingerle|GK|Germany|wiki=Leopold Zingerle
+25|Thomas Müller|MF|Germany|wiki=Thomas Müller
+26|Lennart Ingmann|FW|Germany|wiki=Lennart Ingmann
+27|David Alaba|DF|Austria|wiki=David Alaba
+28|Holger Badstuber|DF|Germany|wiki=Holger Badstuber
+30|Mitchell Weiser|MF|Germany|wiki=Mitchell Weiser
+31|Bastian Schweinsteiger|MF|Germany|wiki=Bastian Schweinsteiger
+34|Pierre-Emile Højbjerg|MF|Denmark|wiki=Pierre-Emile Højbjerg

@@ -1,0 +1,147 @@
+{
+  "season": "2015-16",
+  "competition": "la-liga",
+  "team": "levante",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Levante_UD_season",
+  "verified": false,
+  "captain": "7prms8",
+  "entries": [
+    {
+      "number": 1,
+      "player": "d4azr4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "qat9z4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "dxxwtj",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "q3gx7x",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7wxkew",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "th8cd3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "tapgev",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qnygyd",
+      "status": "squad",
+      "otherClub": "Atlético Huila"
+    },
+    {
+      "number": 10,
+      "player": "gfd877",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "n9gqvt",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "7prms8",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "e9nq65",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "mrp5h3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "dykvdm",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "g2s7ah",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ex9rnr",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "csm9ky",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "4ss8fz",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5qvzws",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "sk5hcy",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 22,
+      "player": "bj63me",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "634gwk",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 24,
+      "player": "kw64c6",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "hwefj9",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wjhq48",
+      "status": "loaned-out",
+      "otherClub": "Albacete",
+      "otherTeam": "albacete"
+    },
+    {
+      "number": null,
+      "player": "9kega8",
+      "status": "loaned-out",
+      "otherClub": "Moreirense"
+    }
+  ]
+}

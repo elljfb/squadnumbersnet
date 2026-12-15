@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_TSG_1899_Hoffenheim_season
+# verified: false
+# captain: Vedad Ibišević
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Daniel Haas|GK|Germany|wiki=Daniel Haas
+2|Andreas Beck|DF|Germany|wiki=Andreas Beck (footballer)
+3|Matthias Jaissle|DF|Germany|wiki=Matthias Jaissle
+5|Marvin Compper|DF|Germany|wiki=Marvin Compper
+6|Sebastian Rudy|MF|Germany|wiki=Sebastian Rudy
+7|Boris Vukčević|MF|Germany|wiki=Boris Vukčević
+8|David Alaba|MF|Austria|wiki=David Alaba
+10|Ryan Babel|FW|Netherlands|wiki=Ryan Babel
+11|Gylfi Sigurðsson|MF|Iceland|wiki=Gylfi Sigurðsson
+14|Josip Šimunić|DF|Croatia|wiki=Josip Šimunić
+15|Peniel Mlapa|FW|Brazil|wiki=Peniel Mlapa
+17|Tobias Weis|MF|Germany|wiki=Tobias Weis
+19|Vedad Ibišević|FW|Bosnia and Herzegovina|wiki=Vedad Ibišević
+20|Chinedu Obasi|FW|Nigeria|wiki=Chinedu Obasi
+22|Roberto Firmino|MF|Brazil|wiki=Roberto Firmino
+23|Sejad Salihović|MF|Bosnia and Herzegovina|wiki=Sejad Salihović
+25|Isaac Vorsah|DF|Ghana|wiki=Isaac Vorsah
+26|Andreas Ibertsberger|DF|Austria|wiki=Andreas Ibertsberger
+27|Ramazan Özcan|GK|Austria|wiki=Ramazan Özcan
+28|Edson Braafheid|DF|Netherlands|wiki=Edson Braafheid
+29|Jannik Vestergaard|DF|Denmark|wiki=Jannik Vestergaard
+30|Jens Grahl|GK|Germany|wiki=Jens Grahl
+31|Andreas Ludwig|MF|Germany|wiki=Andreas Ludwig
+33|Tom Starke|MF|Germany|wiki=Tom Starke
+34|Denis Thomalla|FW|Germany|wiki=Denis Thomalla
+36|Dominik Kaiser|MF|Germany|wiki=Dominik Kaiser
+37|Manuel Gulde|DF|Germany|wiki=Manuel Gulde
+38|Kai Herdling|FW|Germany|wiki=Kai Herdling
+39|Pascal Groß|MF|Germany|wiki=Pascal Groß

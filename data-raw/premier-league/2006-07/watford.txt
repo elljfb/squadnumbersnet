@@ -1,0 +1,51 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Watford_F.C._season
+# verified: false
+# captain: Gavin Mahon
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Alec Chamberlain|GK|England|wiki=Alec Chamberlain
+2|James Chambers|DF|England|wiki=James Chambers (English footballer)
+3|Jordan Stewart|DF|England|wiki=Jordan Stewart (footballer, born 1982)
+4|Malky Mackay|DF|Scotland|wiki=Malky Mackay
+5|Clarke Carlisle|DF|England|wiki=Clarke Carlisle
+6|Jay DeMerit|DF|United States|wiki=Jay DeMerit
+7|Damien Francis|MF|Jamaica|wiki=Damien Francis
+8|Gavin Mahon|MF|England|wiki=Gavin Mahon
+9|Marlon King|FW|Jamaica|wiki=Marlon King
+10|Darius Henderson|FW|England|wiki=Darius Henderson
+11|Chris Powell|DF|England|wiki=Chris Powell
+12|Lloyd Doyley|DF|England|wiki=Lloyd Doyley
+14|Dominic Blizzard|MF|England|wiki=Dominic Blizzard
+15|Ashley Young|MF|England|wiki=Ashley Young
+15|Steve Kabba|FW|England|wiki=Steve Kabba
+16|Richard Lee|GK|England|wiki=Richard Lee (footballer)
+17|Danny Shittu|DF|Nigeria|wiki=Danny Shittu
+18|Hameur Bouazza|FW|Algeria|wiki=Hameur Bouazza
+19|Anthony McNamee|MF|England|wiki=Anthony McNamee
+20|Al Bangura|MF|Sierra Leone|wiki=Al Bangura
+20|Alhassan Bangura|MF|Sierra Leone|wiki=Alhassan Bangura
+21|Toumani Diagouraga|MF|France|wiki=Toumani Diagouraga
+22|Junior Osborne|DF|England|wiki=Junior Osborne
+23|Adrian Mariappa|DF|England|wiki=Adrian Mariappa
+24|Tamás Priskin|FW|Hungary|wiki=Tamás Priskin
+25|Gareth Williams|MF|Scotland|wiki=Gareth Williams (Scottish footballer)
+25|Matthew Spring|MF|England|wiki=Matthew Spring
+26|Ben Foster|GK|England|wiki=Ben Foster (footballer)|club=Manchester United
+27|Joel Grant|FW|Jamaica|wiki=Joel Grant
+28|Albert Jarrett|MF|Sierra Leone|wiki=Albert Jarrett
+29|Tommy Smith|FW|England|wiki=Tommy Smith (footballer, born 1980)
+30|Jordan Parkes|MF|England|wiki=Jordan Parkes
+31|Claude Stephane Seanla|FW|Ivory Coast|wiki=Claude Stephane Seanla
+31|Douglas Rinaldi|MF|Brazil|wiki=Douglas Rinaldi|club=Veranópolis
+32|Cédric Avinel|DF|France|wiki=Cédric Avinel
+32|Sheku Kamara|DF|England|wiki=Sheku Kamara
+33|Scott Loach|GK|England|wiki=Scott Loach
+34|Ben Gill|MF|England|wiki=Ben Gill
+35|Alex Campana|MF|England|wiki=Alex Campana
+36|Moses Ashikodi|FW|England|wiki=Moses Ashikodi
+37|Will Hoskins|FW|England|wiki=Will Hoskins
+38|Lee Williamson|MF|England|wiki=Lee Williamson
+40|Theo Robinson|FW|England|wiki=Theo Robinson
+41|Johan Cavalli|MF|France|wiki=Johan Cavalli
+[left]
+31|Claude Seanla|FW|Ivory Coast|wiki=Claude Seanla|club=Kettering Town

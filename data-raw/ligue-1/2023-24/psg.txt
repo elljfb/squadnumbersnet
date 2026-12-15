@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Presnel Kimpembe
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Keylor Navas|GK|Costa Rica|wiki=Keylor Navas
+2|Achraf Hakimi|DF|Morocco|wiki=Achraf Hakimi
+3|Presnel Kimpembe|DF|France|wiki=Presnel Kimpembe
+4|Manuel Ugarte|MF|Uruguay|wiki=Manuel Ugarte (footballer)
+5|Marquinhos|DF|Brazil|wiki=Marquinhos
+7|Kylian Mbappé|FW|France|wiki=Kylian Mbappé
+8|Fabián Ruiz|MF|Spain|wiki=Fabián Ruiz
+9|Gonçalo Ramos|FW|Portugal|wiki=Gonçalo Ramos
+10|Ousmane Dembélé|FW|France|wiki=Ousmane Dembélé
+11|Marco Asensio|FW|Spain|wiki=Marco Asensio
+15|Danilo Pereira|DF|Portugal|wiki=Danilo Pereira
+16|Sergio Rico|GK|Spain|wiki=Sergio Rico
+17|Vitinha|MF|Portugal|wiki=Vitinha (footballer, born February 2000)
+19|Lee Kang-in|MF|South Korea|wiki=Lee Kang-in
+21|Lucas Hernandez|DF|France|wiki=Lucas Hernandez
+23|Randal Kolo Muani|FW|France|wiki=Randal Kolo Muani
+25|Nuno Mendes|DF|Portugal|wiki=Nuno Mendes (footballer, born 2002)
+26|Nordi Mukiele|DF|France|wiki=Nordi Mukiele
+27|Cher Ndour|MF|Italy|wiki=Cher Ndour
+28|Carlos Soler|MF|Spain|wiki=Carlos Soler
+29|Bradley Barcola|FW|France|wiki=Bradley Barcola
+33|Warren Zaïre-Emery|MF|France|wiki=Warren Zaïre-Emery
+35|Lucas Beraldo|DF|Brazil|wiki=Lucas Beraldo
+37|Milan Škriniar|DF|Slovakia|wiki=Milan Škriniar
+38|Ethan Mbappé|MF|France|wiki=Ethan Mbappé
+41|Senny Mayulu|MF|France|wiki=Senny Mayulu
+42|Yoram Zague|DF|France|wiki=Yoram Zague
+44|Hugo Ekitike|FW|France|wiki=Hugo Ekitike
+50|Louis Mouquet|GK|Portugal|wiki=Louis Mouquet
+80|Arnau Tenas|GK|Spain|wiki=Arnau Tenas
+90|Alexandre Letellier|GK|France|wiki=Alexandre Letellier
+97|Layvin Kurzawa|DF|France|wiki=Layvin Kurzawa
+99|Gianluigi Donnarumma|GK|Italy|wiki=Gianluigi Donnarumma
+[loaned-out]
+-|Ayman Kari|MF|France|wiki=Ayman Kari|club=Lorient
+-|Colin Dagba|DF|France|wiki=Colin Dagba|club=Auxerre
+-|Gabriel Moscardo|MF|Brazil|wiki=Gabriel Moscardo|club=Corinthians
+-|Ilyes Housni|FW|Morocco|wiki=Ilyes Housni|club=Al Sadd
+-|Ismaël Gharbi|MF|Spain|wiki=Ismaël Gharbi|club=Stade Lausanne Ouchy
+-|Juan Bernat|DF|Spain|wiki=Juan Bernat|club=Benfica
+-|Lucas Lavallée|GK|France|wiki=Lucas Lavallée|club=Dunkerque
+-|Noha Lemina|FW|France|wiki=Noha Lemina|club=Wolverhampton Wanderers
+-|Renato Sanches|MF|Portugal|wiki=Renato Sanches|club=Roma
+-|Vimoj Muntu Wa Mungu|DF|France|club=Torino
+-|Xavi Simons|MF|Netherlands|wiki=Xavi Simons|club=RB Leipzig

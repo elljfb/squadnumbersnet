@@ -1,0 +1,155 @@
+{
+  "season": "2001-02",
+  "competition": "ligue-1",
+  "team": "monaco",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_AS_Monaco_FC_season",
+  "verified": false,
+  "captain": "9a6zns",
+  "entries": [
+    {
+      "number": 1,
+      "player": "6smzp2",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "nw7bh2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "x52zbf",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "6cc7cv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vhp8zb",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "yqpa3d",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "9a6zns",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "y3rsje",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "am8geq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "m27bj3",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "rppbph",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "mvp43f",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6k6azq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "vkg9cm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "asbm5a",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "m6pj8n",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ppf59n",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5yh6jb",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vx7gnb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "sf3hkx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "bnn4zc",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "r54wtb",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wnnnwe",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "hbr7kv",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "7pvmbh",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "y2km3a",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "vsqca3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4dbfcs",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "bydwfw",
+      "status": "squad"
+    }
+  ]
+}

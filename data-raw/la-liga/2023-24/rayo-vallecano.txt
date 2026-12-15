@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Rayo_Vallecano_season
+# verified: false
+# captain: Óscar Valentín
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Stole Dimitrievski|GK|North Macedonia|wiki=Stole Dimitrievski
+2|Andrei Rațiu|DF|Romania|wiki=Andrei Rațiu
+3|Pep Chavarría|DF|Spain|wiki=Pep Chavarría
+4|Martín Pascual|DF|Spain|wiki=Martín Pascual
+5|Aridane Hernández|DF|Spain|wiki=Aridane Hernández
+6|José Ángel Pozo|MF|Spain|wiki=José Ángel Pozo
+7|Isi Palazón|MF|Spain|wiki=Isi Palazón
+8|Óscar Trejo|MF|Argentina|wiki=Óscar Trejo
+9|Radamel Falcao|FW|Colombia|wiki=Radamel Falcao
+10|Bebé|FW|Cape Verde|wiki=Bebé
+11|Randy Nteka|FW|France|wiki=Randy Nteka
+12|Alfonso Espino|DF|Uruguay|wiki=Alfonso Espino
+13|Dani Cárdenas|GK|Spain|wiki=Daniel Cárdenas
+14|Kike Pérez|MF|Spain|wiki=Kike Pérez|club=Valladolid
+15|Miguel Crespo|MF|Portugal|wiki=Miguel Crespo|club=Fenerbahçe
+16|Abdul Mumin|DF|Ghana|wiki=Abdul Mumin
+17|Unai López|MF|Spain|wiki=Unai López
+18|Álvaro García|MF|Spain|wiki=Álvaro García (footballer, born 1992)
+19|Jorge de Frutos|FW|Spain|wiki=Jorge de Frutos
+20|Iván Balliu|DF|Albania|wiki=Iván Balliu
+21|Pathé Ciss|MF|Senegal|wiki=Pathé Ciss
+22|Raúl de Tomás|FW|Spain|wiki=Raúl de Tomás
+23|Óscar Valentín|MF|Spain|wiki=Óscar Valentín
+24|Florian Lejeune|DF|France|wiki=Florian Lejeune
+29|Diego Méndez|MF|Spain|wiki=Diego Méndez
+34|Sergio Camello|FW|Spain|wiki=Sergio Camello
+[loaned-out]
+-|Andrés Martín|FW|Spain|wiki=Andrés Martín (footballer)|club=Racing Santander
+-|Joni Montiel|MF|Spain|wiki=Joni Montiel|club=Burgos
+-|Miguel Ángel Morro|GK|Spain|wiki=Miguel Morro|club=Villarreal B

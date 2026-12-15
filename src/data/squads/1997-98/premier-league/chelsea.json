@@ -1,0 +1,191 @@
+{
+  "season": "1997-98",
+  "competition": "premier-league",
+  "team": "chelsea",
+  "source": "https://en.wikipedia.org/wiki/1997%E2%80%9398_Chelsea_F.C._season",
+  "verified": false,
+  "captain": "7kx36j",
+  "entries": [
+    {
+      "number": 1,
+      "player": "6p4zaa",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "7m6zze",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kzrga4",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zxttq7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "gv2nv7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "k96pjb",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "9s95rs",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "3qeh27",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "q88nc7",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "nxg2bs",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7kx36j",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "vk7b58",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "8t7fcc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ky2wkf",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "j7xh64",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "sevjrv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "9rjh2b",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "v26km9",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "42z5k8",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7v68gc",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "q5t3wj",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "jkrx4q",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "jme5er",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5rtxyx",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xmvmd8",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "99g84n",
+      "status": "squad",
+      "otherClub": "Cannes",
+      "otherTeam": "cannes"
+    },
+    {
+      "number": 28,
+      "player": "ba4aks",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "cqtrhm",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "fdxwrm",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "q5jqp8",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "f4b74r",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "f3p77f",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "53vnjg",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "drq7ct",
+      "status": "left",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": null,
+      "player": "trnwch",
+      "status": "left",
+      "otherClub": "Hull City",
+      "otherTeam": "hull-city"
+    }
+  ]
+}

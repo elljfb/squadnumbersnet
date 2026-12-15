@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_RC_Celta_de_Vigo_season
+# verified: false
+# captain: Iago Aspas
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Iván Villar|GK|Spain|wiki=Iván Villar
+2|Carl Starfelt|DF|Sweden|wiki=Carl Starfelt
+3|Óscar Mingueza|DF|Spain|wiki=Óscar Mingueza
+4|Joseph Aidoo|DF|Ghana|wiki=Joseph Aidoo (Ghanaian footballer)
+5|Sergio Carreira|DF|Spain|wiki=Sergio Carreira
+6|Ilaix Moriba|MF|Guinea|wiki=Ilaix Moriba
+7|Borja Iglesias|FW|Spain|wiki=Borja Iglesias
+8|Fer López|MF|Spain|wiki=Fer López|club=Wolverhampton Wanderers
+9|Ferran Jutglà|FW|Spain|wiki=Ferran Jutglà
+10|Iago Aspas|FW|Spain|wiki=Iago Aspas
+11|Franco Cervi|FW|Argentina|wiki=Franco Cervi
+12|Manu Fernández|DF|Spain|wiki=Manu Fernández (footballer, born 2001)
+13|Ionuț Radu|GK|Romania|wiki=Ionuț Radu
+14|Álvaro Núñez|DF|Spain|wiki=Álvaro Núñez (footballer, born 2000)
+15|Matías Vecino|MF|Uruguay|wiki=Matías Vecino
+16|Miguel Román|MF|Spain|wiki=Miguel Román (footballer)
+17|Javi Rueda|DF|Spain|wiki=Javi Rueda
+18|Pablo Durán|FW|Spain|wiki=Pablo Durán
+19|Williot Swedberg|FW|Sweden|wiki=Williot Swedberg
+20|Marcos Alonso|DF|Spain|wiki=Marcos Alonso (footballer, born 1990)
+21|Mihailo Ristić|DF|Serbia|wiki=Mihailo Ristić (footballer)
+22|Hugo Sotelo|MF|Spain|wiki=Hugo Sotelo
+23|Hugo Álvarez|FW|Spain|wiki=Hugo Álvarez (footballer, born 2003)
+24|Carlos Domínguez|DF|Spain|wiki=Carlos Domínguez (Spanish footballer)
+25|Marc Vidal|GK|Spain|wiki=Marc Vidal (footballer, born 2000)
+29|Yoel Lago|MF|Spain|wiki=Yoel Lago
+32|Javi Rodríguez|DF|Spain|wiki=Javi Rodríguez (footballer)
+39|Jones El-Abdellaoui|FW|Morocco|wiki=Jones El-Abdellaoui
+[loaned-out]
+-|Carles Pérez|FW|Spain|wiki=Carles Pérez|club=Aris
+-|Carlos Dotor|MF|Spain|wiki=Carlos Dotor|club=Málaga
+-|Manu Sánchez|DF|Spain|wiki=Manu Sánchez (footballer, born 2000)|club=Levante
+-|Unai Núñez|DF|Spain|wiki=Unai Núñez|club=Hellas Verona

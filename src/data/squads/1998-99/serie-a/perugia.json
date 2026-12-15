@@ -1,0 +1,275 @@
+{
+  "season": "1998-99",
+  "competition": "serie-a",
+  "team": "perugia",
+  "source": "https://it.wikipedia.org/wiki/Associazione_Calcio_Perugia_1998-1999",
+  "verified": false,
+  "captain": "578kqe",
+  "entries": [
+    {
+      "number": 1,
+      "player": "bvs97d",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ermwdb",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "94thcw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "96pf54",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "v2myet",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "a6ne72",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "49cpnt",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "9fayhx",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "k7g97q",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "578kqe",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "tv444v",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "3btdnh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "am72gq",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hccce7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bxw3zb",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wa9nak",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "5vrejm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "zebps6",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "efhneq",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "n3jke8",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "2krfra",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "9dvwdq",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ebwdc9",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "nd6nxm",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "de77d6",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "t7x4jp",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "ere2qh",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "3279av",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "deyg28",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "e9gfek",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "gny68e",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "6qfak2",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "pbg66s",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "epw2ra",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "w5vvnj",
+      "status": "left"
+    },
+    {
+      "number": 6,
+      "player": "qd2myd",
+      "status": "left"
+    },
+    {
+      "number": 8,
+      "player": "z32499",
+      "status": "left"
+    },
+    {
+      "number": 9,
+      "player": "btpaaq",
+      "status": "left"
+    },
+    {
+      "number": 10,
+      "player": "tc2zak",
+      "status": "left"
+    },
+    {
+      "number": 16,
+      "player": "tzg8ds",
+      "status": "left"
+    },
+    {
+      "number": 18,
+      "player": "nxgyfp",
+      "status": "left"
+    },
+    {
+      "number": 19,
+      "player": "cm5wgd",
+      "status": "left"
+    },
+    {
+      "number": 23,
+      "player": "y9cb8y",
+      "status": "left"
+    },
+    {
+      "number": 26,
+      "player": "r7tjee",
+      "status": "left"
+    },
+    {
+      "number": 27,
+      "player": "eh4n28",
+      "status": "left"
+    },
+    {
+      "number": 31,
+      "player": "vnwhzc",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "z99d5v",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "gry7gs",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "sqp9e6",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "rbh8nz",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "bw9cem",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "3ywqg9",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "vwwt8x",
+      "status": "left"
+    }
+  ]
+}

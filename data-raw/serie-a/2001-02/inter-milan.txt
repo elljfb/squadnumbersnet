@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Inter_Milan_season
+# verified: false
+# captain: Javier Zanetti
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Francesco Toldo|GK|Italy|wiki=Francesco Toldo
+2|Iván Córdoba|DF|Colombia|wiki=Iván Córdoba
+3|Mohamed Kallon|FW|Sierra Leone|wiki=Mohamed Kallon
+4|Javier Zanetti|DF|Argentina|wiki=Javier Zanetti
+5|Pasquale Padalino|DF|Italy|wiki=Pasquale Padalino
+6|Cristiano Zanetti|MF|Italy|wiki=Cristiano Zanetti
+7|Sérgio Conçeicão|MF|Portugal|wiki=Sérgio Conçeicão
+8|Francisco Farinós|MF|Spain|wiki=Francisco Farinós
+9|Ronaldo|FW|Brazil|wiki=Ronaldo (Brazilian footballer)
+10|Clarence Seedorf|MF|Netherlands|wiki=Clarence Seedorf
+11|Guly|MF|Argentina|wiki=Andrés Guglielminpietro
+12|Alberto Fontana|GK|Italy|wiki=Alberto Fontana (footballer, born 1967)
+13|Dario Šimić|DF|Croatia|wiki=Dario Šimić
+14|Luigi Di Biagio|MF|Italy|wiki=Luigi Di Biagio
+15|Cauet|MF|France|wiki=Benoît Cauet
+15|Salvatore Ferraro|DF|Italy|wiki=Salvatore Ferraro
+16|Gonzalo Sorondo|DF|Uruguay|wiki=Gonzalo Sorondo
+17|Michele Serena|DF|Italy|wiki=Michele Serena
+18|Stéphane Dalmat|MF|France|wiki=Stéphane Dalmat
+19|Nicola Beati|MF|Italy|wiki=Nicola Beati
+20|Álvaro Recoba|FW|Uruguay|wiki=Álvaro Recoba
+21|Grigorios Georgatos|MF|Greece|wiki=Grigorios Georgatos
+22|Mathieu Moreau|GK|France|wiki=Mathieu Moreau
+23|Marco Materazzi|DF|Italy|wiki=Marco Materazzi
+24|Vratislav Greško|DF|Slovakia|wiki=Vratislav Greško
+25|Laurent Blanc|DF|France|wiki=Laurent Blanc
+28|Adriano|FW|Brazil|wiki=Adriano (footballer, born February 1982)
+30|Obafemi Martins|FW|Nigeria|wiki=Obafemi Martins
+31|Nelson Vivas|DF|Argentina|wiki=Nelson Vivas
+32|Christian Vieri|FW|Italy|wiki=Christian Vieri
+33|Emre Belözoğlu|MF|Turkey|wiki=Emre Belözoğlu
+77|Okan Buruk|MF|Turkey|wiki=Okan Buruk
+78|Nicola Ventola|FW|Italy|wiki=Nicola Ventola

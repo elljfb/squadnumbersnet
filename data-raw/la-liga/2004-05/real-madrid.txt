@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Real_Madrid_CF_season
+# verified: false
+# captain: Raúl
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Iker Casillas|GK|Spain|wiki=Iker Casillas
+2|Míchel Salgado|DF|Spain|wiki=Míchel Salgado
+3|Roberto Carlos|DF|Brazil|wiki=Roberto Carlos (footballer)
+4|Borja|MF|Spain|wiki=Borja Fernández (footballer, born 1981)
+5|Zinedine Zidane|MF|France|wiki=Zinedine Zidane
+6|Iván Helguera|DF|Spain|wiki=Iván Helguera
+7|Raúl|FW|Spain|wiki=Raúl (footballer)
+8|Morientes|FW|Spain|wiki=Fernando Morientes
+9|Ronaldo|FW|Brazil|wiki=Ronaldo (Brazilian footballer)
+10|Luís Figo|MF|Portugal|wiki=Luís Figo
+11|Michael Owen|FW|England|wiki=Michael Owen
+13|César Sánchez|GK|Spain|wiki=César Sánchez
+14|Guti|MF|Spain|wiki=Guti (footballer)
+15|Raúl Bravo|DF|Spain|wiki=Raúl Bravo
+16|Thomas Gravesen|MF|Denmark|wiki=Thomas Gravesen
+17|Portillo|FW|Spain|wiki=Javier García Portillo
+18|Jonathan Woodgate|DF|England|wiki=Jonathan Woodgate
+19|Walter Samuel|DF|Argentina|wiki=Walter Samuel
+20|Albert Celades|MF|Spain|wiki=Albert Celades
+21|Santiago Solari|MF|Argentina|wiki=Santiago Hernán Solari
+22|Francisco Pavón|DF|Spain|wiki=Francisco Pavón
+23|David Beckham|MF|England|wiki=David Beckham
+24|Álvaro Mejía|DF|Spain|wiki=Álvaro Mejía Pérez
+25|Diego López|GK|Spain|wiki=Diego López Rodríguez
+27|Álvaro Arbeloa|DF|Spain|wiki=Álvaro Arbeloa
+28|Miguel Palencia|DF|Spain|wiki=Miguel Palencia
+31|Rubén de la Red|MF|Spain|wiki=Rubén de la Red
+32|Juanfran|MF|Spain|wiki=Juanfran (footballer, born 1985)
+33|Jurado|MF|Spain|wiki=José Manuel Jurado
+35|Javi García|DF|Spain|wiki=Javi García
+38|Soldado|MF|Spain|wiki=Roberto Soldado
+42|Paredes|MF|Spain
+43|Alex Pérez|MF|Spain
+43|Jotha|MF|Spain|wiki=Jonathan Pérez Olivero
+[left]
+17|Javier Portillo|FW|Spain|wiki=Javier Portillo (Spanish footballer)|club=Fiorentina
+34|Diego León|MF|Spain|wiki=Diego León (footballer, born 1984)|club=Arminia Bielefeld

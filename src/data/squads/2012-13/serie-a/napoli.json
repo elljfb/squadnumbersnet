@@ -1,0 +1,175 @@
+{
+  "season": "2012-13",
+  "competition": "serie-a",
+  "team": "napoli",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_SSC_Napoli_season",
+  "verified": false,
+  "captain": "m6jh2j",
+  "entries": [
+    {
+      "number": 1,
+      "player": "98f4fa",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gcpx45",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zbh2mk",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "mqcpmf",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2fswys",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "pej296",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "22z26s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nv235c",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "cm4fr5",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "tmxgdw",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "tn5jnq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "pktj3e",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "r2s7gj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "fgqske",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qv99hx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4yy8ns",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fyf79f",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6kbd3n",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2pbqks",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3qn4vj",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "sjjgvt",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "cyg2wx",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "smy3ec",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "p9zxwf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2s623f",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ndxmcn",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "m6jh2j",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "x45xqj",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "92n3xh",
+      "status": "squad"
+    },
+    {
+      "number": 85,
+      "player": "j6jxv4",
+      "status": "squad"
+    },
+    {
+      "number": 86,
+      "player": "4yapt2",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "4en9sv",
+      "status": "squad"
+    },
+    {
+      "number": 94,
+      "player": "ckee5n",
+      "status": "squad"
+    }
+  ]
+}

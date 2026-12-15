@@ -1,0 +1,121 @@
+{
+  "season": "2003-04",
+  "competition": "ligue-1",
+  "team": "psg",
+  "source": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Paris_Saint-Germain_FC_season",
+  "verified": false,
+  "captain": "6mmjn6",
+  "entries": [
+    {
+      "number": 1,
+      "player": "x4pwvr",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "9qtv74",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "erts4n",
+      "status": "squad",
+      "otherClub": "Cruzeiro"
+    },
+    {
+      "number": 5,
+      "player": "ef3n5n",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6mmjn6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bzwtk6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "can3mg",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "zpfpyv",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "h952zz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "p3c2st",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6cc7cv",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "8q6j43",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "sgaz9b",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "392gjv",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "pz8gx3",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "memewg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "bzxqfy",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "r54wtb",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "gscrd9",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "tmzpqa",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ajjgvf",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "2b4sfr",
+      "status": "squad"
+    }
+  ]
+}

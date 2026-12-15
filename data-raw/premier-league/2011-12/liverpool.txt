@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Brad Jones|GK|Australia|wiki=Brad Jones (footballer)
+2|Glen Johnson|DF|England|wiki=Glen Johnson (English footballer)
+3|José Enrique|DF|Spain|wiki=José Enrique (footballer, born 1986)
+4|Raul Meireles|MF|Portugal|wiki=Raul Meireles
+5|Daniel Agger|DF|Denmark|wiki=Daniel Agger
+6|Fábio Aurélio|DF|Brazil|wiki=Fábio Aurélio
+7|Luis Suárez|FW|Uruguay|wiki=Luis Suárez (Uruguayan footballer)
+8|Steven Gerrard|MF|England|wiki=Steven Gerrard
+9|Andy Carroll|FW|England|wiki=Andy Carroll
+11|Maxi Rodríguez|MF|Argentina|wiki=Maxi Rodríguez
+14|Jordan Henderson|MF|England|wiki=Jordan Henderson
+16|Sebastián Coates|DF|Uruguay|wiki=Sebastián Coates
+18|Dirk Kuyt|FW|Netherlands|wiki=Dirk Kuyt
+19|Stewart Downing|MF|England|wiki=Stewart Downing
+20|Jay Spearing|MF|England|wiki=Jay Spearing
+21|Lucas|MF|Brazil|wiki=Lucas Leiva
+22|Danny Wilson|DF|Scotland|wiki=Danny Wilson (footballer, born 1991)
+23|Jamie Carragher|DF|England|wiki=Jamie Carragher
+25|Pepe Reina|GK|Spain|wiki=Pepe Reina
+26|Charlie Adam|MF|Scotland|wiki=Charlie Adam
+31|Raheem Sterling|MF|England|wiki=Raheem Sterling
+32|Doni|GK|Brazil|wiki=Doni (footballer)
+33|Jonjo Shelvey|MF|England|wiki=Jonjo Shelvey
+34|Martin Kelly|DF|England|wiki=Martin Kelly (footballer)
+37|Martin Škrtel|DF|Slovakia|wiki=Martin Škrtel
+38|Jon Flanagan|DF|England|wiki=Jon Flanagan
+39|Craig Bellamy|FW|Wales|wiki=Craig Bellamy
+49|Jack Robinson|DF|England|wiki=Jack Robinson (footballer, born 1993)

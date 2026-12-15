@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_1._FSV_Mainz_05_season
+# verified: false
+# captain: Silvan Widmer
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Lasse Rieß|GK|Germany
+2|Phillipp Mwene|DF|Austria|wiki=Phillipp Mwene
+3|Sepp van den Berg|DF|Netherlands|wiki=Sepp van den Berg|club=Liverpool
+4|Aymen Barkok|MF|Morocco|wiki=Aymen Barkok
+5|Maxim Leitsch|DF|Germany|wiki=Maxim Leitsch
+6|Anton Stach|MF|Germany|wiki=Anton Stach
+7|Lee Jae-sung|MF|South Korea|wiki=Lee Jae-sung
+8|Leandro Barreiro|MF|Luxembourg|wiki=Leandro Barreiro
+9|Karim Onisiwo|FW|Austria|wiki=Karim Onisiwo
+10|Marco Richter|FW|Germany|wiki=Marco Richter
+11|Jessic Ngankam|FW|Germany|wiki=Jessic Ngankam|club=Eintracht Frankfurt
+14|Tom Krauß|MF|Germany|wiki=Tom Krauß
+16|Stefan Bell|DF|Germany|wiki=Stefan Bell
+17|Ludovic Ajorque|FW|France|wiki=Ludovic Ajorque
+18|Nadiem Amiri|MF|Germany|wiki=Nadiem Amiri
+19|Anthony Caci|DF|France|wiki=Anthony Caci
+20|Edimilson Fernandes|MF|Switzerland|wiki=Edimilson Fernandes
+21|Danny da Costa|DF|Germany|wiki=Danny da Costa
+23|Josuha Guilavogui|MF|France|wiki=Josuha Guilavogui
+24|Merveille Papela|MF|Germany|wiki=Merveille Papela
+25|Andreas Hanche-Olsen|DF|Norway|wiki=Andreas Hanche-Olsen
+27|Robin Zentner|GK|Germany|wiki=Robin Zentner
+29|Jonathan Burkardt|FW|Germany|wiki=Jonathan Burkardt
+30|Silvan Widmer|DF|Switzerland|wiki=Silvan Widmer
+31|Dominik Kohr|MF|Germany|wiki=Dominik Kohr
+33|Daniel Batz|GK|Germany|wiki=Daniel Batz
+41|Eniss Shabani|MF|Albania
+43|Brajan Gruda|FW|Germany|wiki=Brajan Gruda
+44|Nelson Weiper|FW|Germany|wiki=Nelson Weiper
+45|David Mamutovic|MF|Germany|wiki=David Mamutovic
+48|Marcus Müller|FW|Germany|wiki=Marcus Müller
+[loaned-out]
+-|Ben Bobzien|FW|Germany|club=Austria Lustenau
+-|Delano Burgzorg|FW|Netherlands|wiki=Delano Burgzorg|club=Huddersfield Town
+-|Lucas Laux|DF|Germany|club=SV Sandhausen
+-|Niklas Tauer|MF|Germany|wiki=Niklas Tauer|club=Eintracht Braunschweig
+-|Paul Nebel|MF|Germany|wiki=Paul Nebel|club=Karlsruher SC

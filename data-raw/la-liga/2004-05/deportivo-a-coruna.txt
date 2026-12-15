@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|José Molina|GK|Spain|wiki=José Francisco Molina
+2|Manuel Pablo|DF|Spain|wiki=Manuel Pablo
+3|Enrique Romero|DF|Spain|wiki=Enrique Romero
+4|Aldo Duscher|MF|Argentina|wiki=Aldo Duscher
+5|César|DF|Spain|wiki=César Martín
+6|Mauro Silva|MF|Brazil|wiki=Mauro Silva
+8|Sergio|MF|Spain|wiki=Sergio (footballer, born 1976)
+9|Diego Tristán|FW|Spain|wiki=Diego Tristán
+10|Fran|MF|Spain|wiki=Fran (footballer, born 1969)
+11|Pedro Munitis|FW|Spain|wiki=Pedro Munitis
+12|Lionel Scaloni|MF|Argentina|wiki=Lionel Scaloni
+13|Gustavo Munúa|GK|Uruguay|wiki=Gustavo Munúa
+14|Jorge Andrade|DF|Portugal|wiki=Jorge Andrade
+15|Joan Capdevila|DF|Spain|wiki=Joan Capdevila
+16|Roberto Acuña|MF|Paraguay|wiki=Roberto Acuña
+18|Víctor|FW|Spain|wiki=Víctor Sánchez (footballer, born 1976)
+19|Albert Luque|FW|Spain|wiki=Albert Luque
+20|Pablo Amo|DF|Spain|wiki=Pablo Amo
+21|Juan Carlos Valerón|MF|Spain|wiki=Juan Carlos Valerón
+23|Fabricio Coloccini|DF|Argentina|wiki=Fabricio Coloccini
+24|Héctor|DF|Spain|wiki=Héctor Berenguel
+25|Dani Mallo|GK|Spain|wiki=Dani Mallo
+31|David Yañez|GK|Spain
+33|Carlos Pita|MF|Spain|wiki=Carlos Pita (footballer)
+34|Pablo Fernández|MF|Spain
+38|Xisco|FW|Spain|wiki=Xisco (footballer, born 1986)
+39|Álex Bergantiños|MF|Spain|wiki=Álex Bergantiños
+[left]
+7|Walter Pandiani|FW|Uruguay|wiki=Walter Pandiani|club=Birmingham City
+22|Changui|FW|Spain|wiki=Changui (footballer)|club=Pontevedra

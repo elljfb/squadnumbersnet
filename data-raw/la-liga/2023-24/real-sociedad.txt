@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Real_Sociedad_season
+# verified: false
+# captain: Mikel Merino
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Álex Remiro|GK|Spain|wiki=Álex Remiro
+2|Álex Sola|DF|Spain|wiki=Álex Sola
+2|Álvaro Odriozola|DF|Spain|wiki=Álvaro Odriozola
+3|Aihen Muñoz|DF|Spain|wiki=Aihen Muñoz
+4|Martín Zubimendi|MF|Spain|wiki=Martín Zubimendi
+5|Igor Zubeldia|DF|Spain|wiki=Igor Zubeldia
+6|Aritz Elustondo|DF|Spain|wiki=Aritz Elustondo
+7|Ander Barrenetxea|FW|Spain|wiki=Ander Barrenetxea (footballer)
+8|Mikel Merino|MF|Spain|wiki=Mikel Merino
+9|Carlos Fernández|FW|Spain|wiki=Carlos Fernández (footballer, born 1996)
+10|Mikel Oyarzabal|FW|Spain|wiki=Mikel Oyarzabal
+11|Momo Cho|FW|France|wiki=Mohamed-Ali Cho
+11|Sheraldo Becker|FW|Suriname|wiki=Sheraldo Becker
+12|Arsen Zakharyan|MF|Russia|wiki=Arsen Zakharyan
+13|Unai Marrero|GK|Spain|wiki=Unai Marrero
+14|Takefusa Kubo|FW|Japan|wiki=Takefusa Kubo
+15|Diego Rico|DF|Spain|wiki=Diego Rico
+15|Urko González de Zárate|MF|Spain|wiki=Urko González de Zárate
+16|Jon Ander Olasagasti|MF|Spain|wiki=Jon Ander Olasagasti
+17|Kieran Tierney|DF|Scotland|wiki=Kieran Tierney|club=Arsenal
+18|Hamari Traoré|DF|Mali|wiki=Hamari Traoré
+19|Umar Sadiq|FW|Nigeria|wiki=Umar Sadiq
+20|Jon Pacheco|DF|Spain|wiki=Jon Pacheco
+21|André Silva|FW|Portugal|wiki=André Silva (footballer, born 1995)|club=RB Leipzig
+22|Beñat Turrientes|MF|Spain|wiki=Beñat Turrientes
+23|Brais Méndez|MF|Spain|wiki=Brais Méndez
+24|Robin Le Normand|DF|Spain|wiki=Robin Le Normand
+25|Javi Galán|DF|Spain|wiki=Javi Galán
+28|Jon Magunazelaia|MF|Spain|wiki=Jon Magunazelaia
+29|Pablo Marín|MF|Spain|wiki=Pablo Marín (footballer, born 2003)
+36|Jon Martín|DF|Spain|wiki=Jon Martín Vicente
+37|Aitor Fraga|GK|Spain|wiki=Aitor Fraga
+38|Alberto Dadie|FW|Spain|wiki=Alberto Dadie
+39|Jon Aramburu|DF|Venezuela|wiki=Jon Aramburu
+[loaned-out]
+-|Jon Karrikaburu|FW|Spain|wiki=Jon Karrikaburu|club=Andorra
+-|Jonathan Gómez|DF|United States|wiki=Jonathan Gómez (footballer, born 2003)|club=Mirandés
+-|Robert Navarro|MF|Spain|wiki=Robert Navarro (footballer)|club=Cádiz
+-|Roberto López|MF|Spain|wiki=Roberto López (footballer, born 2000)|club=Tenerife

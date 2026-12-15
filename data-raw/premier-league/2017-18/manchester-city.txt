@@ -1,0 +1,30 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Claudio Bravo|GK|Chile|wiki=Claudio Bravo
+2|Kyle Walker|DF|England|wiki=Kyle Walker
+3|Danilo|DF|Brazil|wiki=Danilo (footballer, born July 1991)
+4|Vincent Kompany|DF|Belgium|wiki=Vincent Kompany
+5|John Stones|DF|England|wiki=John Stones
+7|Raheem Sterling|FW|England|wiki=Raheem Sterling
+8|İlkay Gündoğan|MF|Germany|wiki=İlkay Gündoğan
+10|Sergio Agüero|FW|Argentina|wiki=Sergio Agüero
+14|Aymeric Laporte|DF|France|wiki=Aymeric Laporte
+15|Eliaquim Mangala|DF|France|wiki=Eliaquim Mangala
+17|Kevin De Bruyne|MF|Belgium|wiki=Kevin De Bruyne
+18|Fabian Delph|MF|England|wiki=Fabian Delph
+19|Leroy Sané|FW|Germany|wiki=Leroy Sané
+20|Bernardo Silva|MF|Portugal|wiki=Bernardo Silva
+21|David Silva|MF|Spain|wiki=David Silva
+22|Benjamin Mendy|DF|France|wiki=Benjamin Mendy
+24|Tosin Adarabioyo|DF|England|wiki=Tosin Adarabioyo
+25|Fernandinho|MF|Brazil|wiki=Fernandinho (footballer, born May 1985)
+30|Nicolás Otamendi|DF|Argentina|wiki=Nicolás Otamendi
+31|Ederson|GK|Brazil|wiki=Ederson (footballer, born 1993)
+33|Gabriel Jesus|FW|Brazil|wiki=Gabriel Jesus
+35|Oleksandr Zinchenko|MF|Ukraine|wiki=Oleksandr Zinchenko (footballer)
+42|Yaya Touré|MF|Ivory Coast|wiki=Yaya Touré
+43|Lukas Nmecha|FW|England|wiki=Lukas Nmecha
+47|Phil Foden|MF|England|wiki=Phil Foden
+55|Brahim|MF|Spain|wiki=Brahim Díaz

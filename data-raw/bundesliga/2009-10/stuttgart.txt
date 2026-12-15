@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_VfB_Stuttgart_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jens Lehmann|GK|Germany|wiki=Jens Lehmann
+3|Ricardo Osorio|DF|Mexico|wiki=Ricardo Osorio
+4|Khalid Boulahrouz|DF|Netherlands|wiki=Khalid Boulahrouz
+5|Serdar Tasci|DF|Germany|wiki=Serdar Tasci
+6|Georg Niedermeier|DF|Germany|wiki=Georg Niedermeier
+7|Martin Lanig|MF|Germany|wiki=Martin Lanig
+9|Ciprian Marica|FW|Romania|wiki=Ciprian Marica
+13|Timo Gebhart|MF|Germany|wiki=Timo Gebhart
+14|Patrick Funk|MF|Germany|wiki=Patrick Funk
+15|Arthur Boka|DF|Ivory Coast|wiki=Arthur Boka
+16|Sebastian Rudy|MF|Germany|wiki=Sebastian Rudy
+17|Matthieu Delpierre|DF|France|wiki=Matthieu Delpierre
+18|Cacau|FW|Germany|wiki=Cacau
+19|Roberto Hilbert|DF|Germany|wiki=Roberto Hilbert
+21|Cristian Molinaro|DF|Italy|wiki=Cristian Molinaro|club=Juventus
+22|Matthias Schwarz|MF|Germany|wiki=Matthias Schwarz
+23|Alexander Hleb|MF|Belarus|wiki=Alexander Hleb|club=Barcelona
+24|Sven Ulreich|GK|Germany|wiki=Sven Ulreich
+26|Daniel Didavi|MF|Germany|wiki=Daniel Didavi
+27|Stefano Celozzi|DF|Germany|wiki=Stefano Celozzi
+28|Sami Khedira|MF|Germany|wiki=Sami Khedira
+29|Pavel Pogrebnyak|FW|Russia|wiki=Pavel Pogrebnyak
+32|Zdravko Kuzmanović|MF|Serbia|wiki=Zdravko Kuzmanović
+35|Christian Träsch|DF|Germany|wiki=Christian Träsch
+38|Clemens Walch|MF|Austria|wiki=Clemens Walch
+39|Julian Schieber|FW|Germany|wiki=Julian Schieber
+42|Marco Pischorn|DF|Germany|wiki=Marco Pischorn
+[left]
+8|Jan Šimák|MF|Czech Republic|wiki=Jan Šimák|club=Mainz
+10|Yıldıray Baştürk|MF|Turkey|wiki=Yıldıray Baştürk|club=Blackburn Rovers
+11|Thomas Hitzlsperger|MF|Germany|wiki=Thomas Hitzlsperger|club=Lazio
+21|Ludovic Magnin|DF|Switzerland|wiki=Ludovic Magnin|club=Zürich
+25|Élson|MF|Brazil|wiki=Élson|club=Hannover 96

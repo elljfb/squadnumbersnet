@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Leicester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kasper Schmeichel|GK|Denmark|wiki=Kasper Schmeichel
+2|Ritchie De Laet|DF|Belgium|wiki=Ritchie De Laet
+3|Paul Konchesky|DF|England|wiki=Paul Konchesky
+4|Danny Drinkwater|MF|England|wiki=Danny Drinkwater
+5|Wes Morgan|DF|Jamaica|wiki=Wes Morgan
+6|Matthew Upson|DF|England|wiki=Matthew Upson
+7|Dean Hammond|MF|England|wiki=Dean Hammond
+8|Matty James|MF|England|wiki=Matty James
+9|Jamie Vardy|FW|England|wiki=Jamie Vardy
+10|Andy King|MF|Wales|wiki=Andy King (footballer, born 1988)
+11|Marc Albrighton|MF|England|wiki=Marc Albrighton
+12|Ben Hamer|GK|England|wiki=Ben Hamer
+14|Nick Powell|MF|England|wiki=Nick Powell
+14|Robert Huth|DF|Germany|wiki=Robert Huth
+15|Jeff Schlupp|MF|Ghana|wiki=Jeffrey Schlupp
+16|Tom Lawrence|MF|Wales|wiki=Tom Lawrence
+17|Danny Simpson|DF|England|wiki=Danny Simpson
+18|Liam Moore|DF|England|wiki=Liam Moore
+19|Esteban Cambiasso|MF|Argentina|wiki=Esteban Cambiasso
+20|Tom Hopper|FW|England|wiki=Tom Hopper (footballer)
+21|Zoumana Bakayogo|DF|Ivory Coast|wiki=Zoumana Bakayogo
+22|Gary Taylor-Fletcher|FW|England|wiki=Gary Taylor-Fletcher
+23|Leonardo Ulloa|FW|Argentina|wiki=Leonardo Ulloa
+24|Anthony Knockaert|MF|France|wiki=Anthony Knockaert
+25|Conrad Logan|GK|Republic of Ireland|wiki=Conrad Logan
+26|Riyad Mahrez|MF|Algeria|wiki=Riyad Mahrez
+27|Marcin Wasilewski|DF|Poland|wiki=Marcin Wasilewski
+29|Jack Barmby|MF|England|wiki=Jack Barmby
+30|James Pearson|DF|England|wiki=James Pearson (footballer, born 1993)
+31|Adam Smith|GK|England
+32|Mark Schwarzer|GK|Australia|wiki=Mark Schwarzer
+33|Michael Cain|MF|England|wiki=Michael Cain (footballer)
+35|David Nugent|FW|England|wiki=David Nugent
+39|Chris Wood|FW|NZ|wiki=Chris Wood (footballer, born 1991)
+40|Andrej Kramarić|FW|Croatia|wiki=Andrej Kramarić
+44|Ryan Watson|MF|England|wiki=Ryan Watson (footballer)

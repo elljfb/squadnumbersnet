@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_West_Ham_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Luděk Mikloško|GK|Czech Republic|wiki=Luděk Mikloško
+2|Tim Breacker|DF|England|wiki=Tim Breacker
+3|Julian Dicks|DF|England|wiki=Julian Dicks
+4|Steve Potts|DF|England|wiki=Steve Potts (footballer)
+5|Alvin Martin|DF|England|wiki=Alvin Martin
+6|Martin Allen|MF|England|wiki=Martin Allen
+7|Ian Bishop|MF|England|wiki=Ian Bishop (footballer)
+8|Marc Rieper|DF|Denmark|wiki=Marc Rieper
+9|Tony Cottee|FW|England|wiki=Tony Cottee
+10|John Moncur|MF|England|wiki=John Moncur
+11|Marco Boogers|FW|Netherlands|wiki=Marco Boogers
+12|Keith Rowland|DF|Northern Ireland|wiki=Keith Rowland
+14|Iain Dowie|FW|Northern Ireland|wiki=Iain Dowie
+15|Kenny Brown|DF|England|wiki=Kenny Brown (footballer, born 1967)
+16|Dani|FW|Portugal|wiki=Daniel da Cruz Carvalho|club=Sporting CP
+16|Don Hutchison|MF|Scotland|wiki=Don Hutchison
+17|Stan Lazaridis|MF|Australia|wiki=Stan Lazaridis
+18|Ilie Dumitrescu|MF|Romania|wiki=Ilie Dumitrescu
+19|Robbie Slater|MF|Australia|wiki=Robbie Slater
+20|Danny Williamson|MF|England|wiki=Danny Williamson (footballer)
+21|Peter Shilton|GK|England|wiki=Peter Shilton
+22|Adrian Whitbread|DF|England|wiki=Adrian Whitbread
+23|Dale Gordon|MF|England|wiki=Dale Gordon
+24|Michael Hughes|MF|Northern Ireland|wiki=Michael Hughes (footballer)|club=RC Strasbourg
+25|Jeroen Boere|FW|Netherlands|wiki=Jeroen Boere
+25|John Harkes|MF|United States|wiki=John Harkes
+26|Frank Lampard|MF|England|wiki=Frank Lampard
+28|Slaven Bilić|DF|Croatia|wiki=Slaven Bilić
+29|Mark Watson|FW|England|wiki=Mark Watson (English footballer)
+30|Les Sealey|GK|England|wiki=Les Sealey
+31|Neil Finn|GK|England|wiki=Neil Finn (footballer)
+32|Rio Ferdinand|DF|England|wiki=Rio Ferdinand
+[left]
+14|Matthew Rush|MF|England|wiki=Matthew Rush (footballer)|club=Norwich City
+18|Simon Webster|MF|England|wiki=Simon Webster (footballer)
+21|Ian Feuer|GK|United States|wiki=Ian Feuer|club=Luton Town
+24|Paul Mitchell|MF|England|wiki=Paul Mitchell (footballer born 1971)|club=Bournemouth
+27|Chris Whyte|DF|England|wiki=Chris Whyte|club=Birmingham City

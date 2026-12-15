@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_West_Bromwich_Albion_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ben Foster|GK|England|wiki=Ben Foster (footballer)
+2|Andre Wisdom|DF|England|wiki=Andre Wisdom|club=Liverpool
+3|Jonas Olsson|DF|Sweden|wiki=Jonas Olsson (footballer, born 1983)
+4|Chris Baird|DF|Northern Ireland|wiki=Chris Baird
+5|Claudio Yacob|MF|Argentina|wiki=Claudio Yacob
+6|Joleon Lescott|DF|England|wiki=Joleon Lescott
+7|James Morrison|MF|Scotland|wiki=James Morrison (footballer)
+8|Craig Gardner|MF|England|wiki=Craig Gardner
+9|Brown Ideye|FW|Nigeria|wiki=Brown Ideye
+10|Victor Anichebe|FW|Nigeria|wiki=Victor Anichebe
+11|Chris Brunt|MF|Northern Ireland|wiki=Chris Brunt
+13|Boaz Myhill|GK|Wales|wiki=Boaz Myhill
+14|Jason Davidson|DF|Australia|wiki=Jason Davidson
+15|Sébastien Pocognoli|DF|Belgium|wiki=Sébastien Pocognoli
+16|Cristian Gamboa|DF|Costa Rica|wiki=Cristian Gamboa
+17|Graham Dorrans|MF|Scotland|wiki=Graham Dorrans
+18|Saido Berahino|FW|England|wiki=Saido Berahino
+19|Callum McManaman|MF|England|wiki=Callum McManaman
+20|Liam O'Neil|DF|England|wiki=Liam O'Neil (footballer)
+21|Youssuf Mulumbu|MF|DR Congo|wiki=Youssuf Mulumbu
+23|Gareth McAuley|DF|Northern Ireland|wiki=Gareth McAuley
+24|Darren Fletcher|MF|Scotland|wiki=Darren Fletcher
+25|Craig Dawson|DF|England|wiki=Craig Dawson
+29|Stéphane Sessègnon|MF|Benin|wiki=Stéphane Sessègnon
+33|Bradley Garmston|DF|Republic of Ireland|wiki=Bradley Garmston
+34|Kemar Roofe|FW|England|wiki=Kemar Roofe
+36|Adil Nabi|MF|England|wiki=Adil Nabi
+37|Mani O'Sullivan|MF|England|wiki=Mani O'Sullivan
+38|Jack Rose|GK|England|wiki=Jack Rose (footballer)
+40|Alex Palmer|GK|England|wiki=Alex Palmer
+43|Callam Jones|DF|England|wiki=Callam Jones
+44|Tyler Roberts|FW|Wales|wiki=Tyler Roberts
+[left]
+19|Luke Daniels|GK|England|wiki=Luke Daniels|club=Scunthorpe United
+22|Donervon Daniels|DF|Montserrat|wiki=Donervon Daniels|club=Aberdeen
+27|Silvestre Varela|MF|Portugal|wiki=Silvestre Varela|club=Porto
+28|Sebastián Blanco|MF|Argentina|wiki=Sebastián Blanco|club=San Lorenzo
+30|Georgios Samaras|FW|Greece|wiki=Georgios Samaras|club=Al-Hilal

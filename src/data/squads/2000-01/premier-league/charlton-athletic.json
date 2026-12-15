@@ -1,0 +1,200 @@
+{
+  "season": "2000-01",
+  "competition": "premier-league",
+  "team": "charlton-athletic",
+  "source": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Charlton_Athletic_F.C._season",
+  "verified": false,
+  "captain": "vzmeka",
+  "entries": [
+    {
+      "number": 1,
+      "player": "3xqf6y",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kvg59t",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "d7hp8z",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "q7kayb",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "bm4npw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8vvxzc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vzmeka",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xffjr2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cqnfdx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qkaaen",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "apxqw5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "a2743y",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "m7bcfh",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ks48bd",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "skpyza",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "rp2z4x",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "c7az5c",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "efna97",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mbkz29",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vk4cbs",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dapw9a",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5mt333",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "q4tj37",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "jbzzgb",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8cmbv9",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "t9hvbr",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6kwa2f",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "qapdeb",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "5m96y6",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "v7eqba",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "6sfzct",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "nhnev7",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "g89bvw",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "jpyvxs",
+      "status": "squad",
+      "otherClub": "FC Zürich"
+    },
+    {
+      "number": 6,
+      "player": "gk27qt",
+      "status": "left",
+      "otherClub": "Portsmouth",
+      "otherTeam": "portsmouth"
+    },
+    {
+      "number": 25,
+      "player": "htadpb",
+      "status": "left",
+      "otherClub": "Dover Athletic"
+    },
+    {
+      "number": 27,
+      "player": "cj2feg",
+      "status": "left",
+      "otherClub": "Colchester United"
+    }
+  ]
+}

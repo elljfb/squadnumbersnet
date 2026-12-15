@@ -1,0 +1,201 @@
+{
+  "season": "2023-24",
+  "competition": "ligue-1",
+  "team": "toulouse",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Toulouse_FC_season",
+  "verified": false,
+  "captain": "sn4g9e",
+  "entries": [
+    {
+      "number": 1,
+      "player": "dmpbqp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ee9zqj",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zhtc85",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "v4s7zq",
+      "status": "squad",
+      "otherClub": "Lens",
+      "otherTeam": "lens"
+    },
+    {
+      "number": 5,
+      "player": "ky78q6",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vmefyf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "3tk4qt",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "sn4g9e",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "yayr79",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "t22yzh",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zf5xhg",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "gswzyz",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "4qywwx",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qnn4cp",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "xsxrjm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "fj8q7m",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6dftcj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "herk6f",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xtyqry",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "v5wc74",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9t6n7p",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "cbtmtb",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "brr4tw",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "qzz52c",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "gqsqr2",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "cpemn2",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "hsmkbx",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "3fy5tz",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "p43d7y",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "27wrjg",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "b3vmt6",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "9sjd68",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "mwew6e",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "bdmf6n",
+      "status": "loaned-out",
+      "otherClub": "Voždovac"
+    },
+    {
+      "number": null,
+      "player": "5pyr5v",
+      "status": "loaned-out",
+      "otherClub": "Bodø/Glimt"
+    },
+    {
+      "number": null,
+      "player": "qs9pm5",
+      "status": "loaned-out",
+      "otherClub": "Botev Vratsa"
+    },
+    {
+      "number": null,
+      "player": "ed9g3m",
+      "status": "loaned-out",
+      "otherClub": "Lokomotiv Moscow"
+    }
+  ]
+}

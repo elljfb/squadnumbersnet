@@ -1,0 +1,32 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2001-2002_du_LOSC_Lille_M%C3%A9tropole
+# verified: false
+# captain: Pascal Cygan
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Grégory Wimbée|GK|France|wiki=Grégory Wimbée
+2|Sébastien Michalowski|DF|France|wiki=Sébastien Michalowski
+3|Pascal Cygan|DF|France|wiki=Pascal Cygan
+4|Abdelilah Fahmi|DF|Morocco|wiki=Abdelilah Fahmi
+5|Rafael Schmitz|DF|Brazil|wiki=Rafael Schmitz
+7|Edwin Murati|FW|Albania|wiki=Edvin Murati
+8|Patrick Collot|MF|France|wiki=Patrick Collot
+9|Mikkel Beck|FW|Denmark|wiki=Mikkel Beck
+10|Dagui Bakari|FW|Ivory Coast|wiki=Dagui Bakari
+11|Philippe Brunel|MF|France|wiki=Philippe Brunel
+12|Salaheddine Bassir|FW|Morocco|wiki=Salaheddine Bassir
+14|Adékanmi Olufadé|FW|Togo|wiki=Adékambi Olufadé
+15|Djezon Boutoille|FW|France|wiki=Djézon Boutoille
+16|Éric Allibert|GK|France|wiki=Éric Allibert
+17|Riad Hammadou|MF|Algeria|wiki=Riad Hammadou
+18|Stéphane Pichot|DF|France|wiki=Stéphane Pichot
+19|Mile Sterjovski|FW|Australia|wiki=Mile Sterjovski
+20|Grégory Tafforeau|DF|France|wiki=Grégory Tafforeau
+21|Johnny Ecker|DF|France|wiki=Johnny Ecker
+22|Benoît Cheyrou|MF|France|wiki=Benoît Cheyrou
+23|Matthieu Delpierre|DF|France|wiki=Matthieu Delpierre
+24|Christophe Landrin|MF|France|wiki=Christophe Landrin
+25|Sylvain N'Diaye|MF|France|wiki=Sylvain N'Diaye
+27|Fernando D'Amico|MF|Argentina|wiki=Fernando D'Amico
+28|Bruno Cheyrou|MF|France|wiki=Bruno Cheyrou
+30|Laurent Pichon|GK|France

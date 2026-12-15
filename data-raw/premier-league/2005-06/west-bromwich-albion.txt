@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_West_Bromwich_Albion_F.C._season
+# verified: false
+# captain: Kevin Campbell
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Russell Hoult|GK|England|wiki=Russell Hoult
+3|Paul Robinson|DF|England|wiki=Paul Robinson (footballer, born December 1978)
+4|Thomas Gaardsøe|DF|Denmark|wiki=Thomas Gaardsøe
+5|Williams Martínez|DF|Uruguay|wiki=Williams Martínez|club=Defensor Sporting
+6|Neil Clement|DF|England|wiki=Neil Clement
+7|Nigel Quashie|MF|Scotland|wiki=Nigel Quashie
+8|Jonathan Greening|MF|England|wiki=Jonathan Greening
+9|Geoff Horsfield|FW|England|wiki=Geoff Horsfield
+10|Andy Johnson|MF|Wales|wiki=Andy Johnson (Welsh footballer)
+11|Zoltán Gera|MF|Hungary|wiki=Zoltán Gera
+12|Richard Chaplow|MF|England|wiki=Richard Chaplow
+13|Jan Kozak|MF|Slovakia|wiki=Ján Kozák (footballer, born 1980)|club=Artmedia Bratislava
+14|Martin Albrechtsen|DF|Denmark|wiki=Martin Albrechtsen
+15|Diomansy Kamara|FW|Senegal|wiki=Diomansy Kamara
+16|Steve Watson|DF|England|wiki=Steve Watson
+17|Darren Carter|MF|England|wiki=Darren Carter
+19|Curtis Davies|DF|England|wiki=Curtis Davies
+20|Chris Kirkland|GK|England|wiki=Chris Kirkland|club=Liverpool
+21|Kevin Campbell|FW|England|wiki=Kevin Campbell (footballer)
+22|Nathan Ellington|FW|England|wiki=Nathan Ellington
+24|Ronnie Wallwork|DF|England|wiki=Ronnie Wallwork
+25|Nwankwo Kanu|FW|Nigeria|wiki=Nwankwo Kanu
+26|Rob Davies|MF|Wales|wiki=Rob Davies (footballer)
+27|Rob Elvins|FW|England|wiki=Rob Elvins
+28|Jared Hodgkiss|DF|England|wiki=Jared Hodgkiss
+29|Tomasz Kuszczak|GK|Poland|wiki=Tomasz Kuszczak
+30|Brian Smikle|MF|England|wiki=Brian Smikle
+31|Stuart Nicholson|FW|England|wiki=Stuart Nicholson (footballer)
+32|Jeff Forsyth|DF|England
+33|Junichi Inamoto|MF|Japan|wiki=Junichi Inamoto
+[left]
+2|Riccardo Scimeca|DF|England|wiki=Riccardo Scimeca|club=Cardiff City
+5|Darren Moore|DF|Jamaica|wiki=Darren Moore|club=Derby County
+18|Lloyd Dyer|MF|England|wiki=Lloyd Dyer|club=Millwall
+23|Robert Earnshaw|FW|Wales|wiki=Robert Earnshaw|club=Norwich City
+-|Jason Koumas|MF|Wales|wiki=Jason Koumas|club=Cardiff City
+-|Joe Murphy|GK|Republic of Ireland|wiki=Joe Murphy (footballer, born 1981)|club=Sunderland

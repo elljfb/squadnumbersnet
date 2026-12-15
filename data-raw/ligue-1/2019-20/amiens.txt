@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Amiens_SC_season
+# verified: false
+# captain: Prince-Désir Gouano
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Régis Gurtner|GK|France|wiki=Régis Gurtner
+2|Prince-Désir Gouano|DF|France|wiki=Prince-Désir Gouano
+3|Arturo Calabresi|DF|Italy|wiki=Arturo Calabresi|club=Bologna
+4|Nicholas Opoku|DF|Ghana|wiki=Nicholas Opoku|club=Udinese
+5|Eddy Gnahoré|MF|France|wiki=Eddy Gnahoré
+6|Thomas Monconduit|MF|France|wiki=Thomas Monconduit
+7|Saman Ghoddos|MF|Iran|wiki=Saman Ghoddos
+8|Bongani Zungu|MF|South Africa|wiki=Bongani Zungu
+9|Serhou Guirassy|FW|France|wiki=Serhou Guirassy
+10|Gaël Kakuta|FW|DR Congo|wiki=Gaël Kakuta
+11|Juan Ferney Otero|MF|Colombia|wiki=Juan Ferney Otero
+12|Bakaye Dibassy|DF|Mali|wiki=Bakaye Dibassy
+13|Christophe Jallet|DF|France|wiki=Christophe Jallet
+14|Haitam Aleesami|DF|Norway|wiki=Haitam Aleesami
+15|Moussa Konaté|FW|Senegal|wiki=Moussa Konaté (footballer)
+16|Matthieu Dreyer|GK|France|wiki=Matthieu Dreyer
+17|Alexis Blin|MF|France|wiki=Alexis Blin
+18|Sanasi Sy|DF|France|wiki=Sanasi Sy
+19|Chadrac Akolo|MF|DR Congo|wiki=Chadrac Akolo|club=VfB Stuttgart
+20|Stiven Mendoza|FW|Colombia|wiki=Stiven Mendoza
+22|Madih Talal|FW|France|wiki=Madih Talal
+23|Jack Lahne|FW|Sweden|wiki=Jack Lahne
+24|Mathieu Bodmer|MF|France|wiki=Mathieu Bodmer
+27|Aurélien Chedjou|DF|Cameroon|wiki=Aurélien Chedjou
+28|Fousseni Diabaté|FW|Mali|wiki=Fousseni Diabaté|club=Leicester City
+29|Quentin Cornette|FW|France|wiki=Quentin Cornette
+30|Boris Essele|GK|Cameroon
+31|Umit Demirel|MF|France
+32|Darell Tokpa|FW|France
+35|Valentin Gendrey|DF|France
+38|Ulrick Eneme Ella|FW|France|wiki=Ulrick Eneme Ella
+39|Jonathan Bumbu|MF|France|wiki=Jonathan Bumbu
+-|Isaac Mbenza|FW|Belgium|wiki=Isaac Mbenza|club=Huddersfield
+[loaned-out]
+-|Cheick Timité|MF|Ivory Coast|wiki=Cheick Timité|club=Paris FC
+-|Gaoussou Traoré|MF|France|wiki=Gaoussou Traoré|club=Quevilly-Rouen
+-|Jayson Papeau|MF|France|wiki=Jayson Papeau|club=FC Chambly
+-|Jordan Lefort|DF|France|wiki=Jordan Lefort|club=BSC Young Boys
+-|Rafał Kurzawa|MF|Poland|wiki=Rafał Kurzawa|club=Esbjerg fB

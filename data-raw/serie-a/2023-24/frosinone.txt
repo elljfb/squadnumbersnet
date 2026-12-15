@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Frosinone_Calcio_season
+# verified: false
+# captain: Ilario Monterisi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Pierluigi Frattali|GK|Italy|wiki=Pierluigi Frattali
+3|Riccardo Marchizza|DF|Italy|wiki=Riccardo Marchizza
+4|Marco Brescianini|MF|Italy|wiki=Marco Brescianini
+5|Caleb Okoli|DF|Italy|wiki=Caleb Okoli|club=Atalanta
+6|Simone Romagnoli|DF|Italy|wiki=Simone Romagnoli
+7|Jaime Báez|FW|Uruguay|wiki=Jaime Báez
+8|Demba Seck|FW|Senegal|wiki=Demba Seck|club=Torino
+9|Kaio Jorge|FW|Brazil|wiki=Kaio Jorge|club=Juventus
+10|Giuseppe Caso|FW|Italy|wiki=Giuseppe Caso
+11|Marvin Çuni|FW|Albania|wiki=Marvin Çuni
+12|Reinier|MF|Brazil|wiki=Reinier Jesus|club=Real Madrid
+14|Francesco Gelli|MF|Italy|wiki=Francesco Gelli
+15|İsak Vural|MF|Turkey|wiki=İsak Vural
+16|Luca Garritano|MF|Italy|wiki=Luca Garritano
+17|Giorgi Kvernadze|FW|Georgia|wiki=Giorgi Kvernadze|club=Kolkheti Poti
+18|Matías Soulé|FW|Argentina|wiki=Matías Soulé|club=Juventus
+19|Nadir Zortea|MF|Italy|wiki=Nadir Zortea|club=Atalanta
+20|Pol Lirola|DF|Spain|wiki=Pol Lirola|club=Marseille
+21|Abdou Harroui|MF|Morocco|wiki=Abdou Harroui
+22|Anthony Oyono|DF|Gabon|wiki=Anthony Oyono
+23|Sergio Kalaj|DF|Albania|wiki=Sergio Kalaj
+26|Soufiane Bidaoui|FW|Morocco|wiki=Soufiane Bidaoui
+27|Arijon Ibrahimović|MF|Germany|wiki=Arijon Ibrahimović|club=Bayern Munich
+29|Farès Ghedjemis|FW|France|wiki=Farès Ghedjemis
+30|Ilario Monterisi|DF|Italy|wiki=Ilario Monterisi
+31|Michele Cerofolini|GK|Italy|wiki=Michele Cerofolini
+32|Emanuele Valeri|DF|Italy|wiki=Emanuele Valeri
+33|Kevin Bonifazi|DF|Italy|wiki=Kevin Bonifazi|club=Bologna
+36|Luca Mazzitelli|MF|Italy|wiki=Luca Mazzitelli
+45|Enzo Barrenechea|MF|Argentina|wiki=Enzo Barrenechea|club=Juventus
+47|Mateus Lusuardi|DF|Brazil|wiki=Mateus Lusuardi
+70|Walid Cheddira|FW|Morocco|wiki=Walid Cheddira|club=Napoli
+80|Stefano Turati|GK|Italy|wiki=Stefano Turati|club=Sassuolo
+[loaned-out]
+-|Gabriele Bracaglia|DF|Italy|wiki=Gabriele Bracaglia|club=Renate
+-|Gennaro Borrelli|FW|Italy|wiki=Gennaro Borrelli|club=Brescia
+-|Hamza Haoudi|FW|Italy|wiki=Hamza Haoudi|club=Pro Vercelli
+-|Kalifa Kujabi|MF|Gambia|wiki=Kalifa Kujabi|club=Torres
+-|Luigi Canotto|FW|Italy|wiki=Luigi Canotto|club=Cosenza
+-|Michele Avella|GK|Italy|wiki=Michele Avella|club=Brescia
+-|Pierluca Luciani|FW|Italy|club=Messina
+-|Przemysław Szymiński|DF|Poland|wiki=Przemysław Szymiński|club=Reggiana
+-|Simone Cangianiello|MF|Italy|club=Lucchese

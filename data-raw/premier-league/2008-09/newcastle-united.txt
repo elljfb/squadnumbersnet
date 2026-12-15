@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Newcastle_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Fabricio Coloccini|DF|Argentina|wiki=Fabricio Coloccini
+3|José Enrique|DF|Spain|wiki=José Enrique (footballer, born 1986)
+4|Kevin Nolan|MF|England|wiki=Kevin Nolan
+6|Caçapa|DF|Brazil|wiki=Cláudio Caçapa
+7|Joey Barton|MF|England|wiki=Joey Barton
+8|Danny Guthrie|MF|England|wiki=Danny Guthrie
+9|Obafemi Martins|FW|Nigeria|wiki=Obafemi Martins
+10|Michael Owen|FW|England|wiki=Michael Owen
+11|Damien Duff|MF|Republic of Ireland|wiki=Damien Duff
+12|Sébastien Bassong|DF|Cameroon|wiki=Sébastien Bassong
+13|Steve Harper|GK|England|wiki=Steve Harper (footballer)
+15|Nacho Gonzalez|MF|Uruguay|wiki=Ignacio María González|club=Valencia
+16|Ryan Taylor|DF|England|wiki=Ryan Taylor (footballer, born 1984)
+17|Alan Smith|FW|England|wiki=Alan Smith (footballer, born 1980)
+18|Jonás Gutiérrez|MF|Argentina|wiki=Jonás Gutiérrez
+19|Xisco|FW|Spain|wiki=Xisco (footballer, born 1986)
+20|Geremi Njitap|MF|Cameroon|wiki=Geremi Njitap
+21|Habib Beye|DF|Senegal|wiki=Habib Beye
+22|Nicky Butt|MF|England|wiki=Nicky Butt
+23|Shola Ameobi|FW|England|wiki=Shola Ameobi
+24|Peter Løvenkrands|FW|Denmark|wiki=Peter Løvenkrands
+27|Steven Taylor|DF|England|wiki=Steven Taylor (footballer)
+30|David Edgar|DF|Canada|wiki=David Edgar (soccer, born 1987)
+36|Mark Viduka|FW|Australia|wiki=Mark Viduka
+38|Kazenga LuaLua|MF|DR Congo|wiki=Kazenga LuaLua
+39|Andy Carroll|FW|England|wiki=Andy Carroll
+-|Ahmed-Reda Madouni|DF|Algeria|wiki=Ahmed-Reda Madouni
+-|Aleksander Solli|DF|Norway|wiki=Aleksander Solli
+-|András Gosztonyi|MF|Hungary|wiki=András Gosztonyi
+-|Dionatan Teixeira|DF|Brazil|wiki=Dionatan Teixeira
+-|Georgi Terziev|DF|Bulgaria|wiki=Georgi Terziev
+-|Ivan Goranov|DF|Bulgaria|wiki=Ivan Goranov
+-|Jukka Raitala|DF|Finland|wiki=Jukka Raitala
+-|Kamil Zayatte|DF|Guinea|wiki=Kamil Zayatte
+-|Kevin Mensah|FW|Denmark|wiki=Kevin Mensah (footballer)
+-|Ľubomír Korijkov|DF|Slovakia|wiki=Ľubomír Korijkov
+-|Lukasz Kominiak|DF|Poland|wiki=Lukasz Kominiak
+[left]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given|club=Manchester City
+14|Charles N'Zogbia|MF|France|wiki=Charles N'Zogbia|club=Wigan Athletic
+16|James Milner|MF|England|wiki=James Milner (footballer)|club=Aston Villa
+29|Fabio Zamblera|MF|Italy|wiki=Fabio Zamblera|club=Sampdoria

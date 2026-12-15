@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { allCompetitions, playersWithPages, latestLeagueSeason, playersOfLeagueSeason, url } from '../../lib/data';
+
+const total = (await playersWithPages()).length;
+const comps = await allCompetitions();
+const leagues = (await Promise.all(comps.map(async (c) => {
+  const latest = await latestLeagueSeason(c.id);
+  return latest ? { c, latest, count: (await playersOfLeagueSeason(c.id, latest.season.id)).length } : null;
+}))).filter((x) => x !== null);
+---
+<BaseLayout title="Players" description={`Search squad numbers for ${total.toLocaleString('en-GB')} players past and present, or browse players league by league.`}>
+  <div class="wrap">
+    <header class="page-head">
+      <Breadcrumbs items={[{ label: 'Players' }]} />
+      <h1>Players</h1>
+      <p class="lede">Search {total.toLocaleString('en-GB')} players past and present by name, or browse a league A–Z.</p>
+    </header>
+
+    <div class="player-search" data-index={url.playerSearchIndex()}>
+      <input class="search" type="search" placeholder="Search by player name…" aria-label="Search players" autocomplete="off" />
+      <ul class="results" aria-live="polite"></ul>
+    </div>
+
+    <h2>Browse by league</h2>
+    <div class="grid cards">
+      {leagues.map(({ c, latest, count }) => (
+        <a class="card" href={url.leaguePlayers(c)} style="color:inherit">
+          <h3 style="margin:0 0 .25rem">{c.name}</h3>
+          <p class="muted" style="margin:0">{count} players · {latest.season.label}</p>
+        </a>
+      ))}
+    </div>
+  </div>
+
+  <script>
+    type Row = [name: string, url: string, club: string, number: number | null, league: string];
+    const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+    const MAX = 30;
+
+    const box = document.querySelector<HTMLElement>('.player-search')!;
+    const input = box.querySelector('input')!;
+    const out = box.querySelector('.results')!;
+    let index: { row: Row; key: string }[] | undefined;
+    let loading: Promise<void> | undefined;
+
+    // Fetch the index only when someone starts searching.
+    const load = () => (loading ??= fetch(box.dataset.index!)
+      .then((r) => r.json())
+      .then((rows: Row[]) => { index = rows.map((row) => ({ row, key: fold(row[0]) })); }));
+
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
+
+    async function render() {
+      const q = fold(input.value);
+      if (q.length < 2) { out.innerHTML = ''; return; }
+      await load();
+      // Names that start with the query (or a word in them starts with it) rank first.
+      const hits = index!
+        .filter((e) => e.key.includes(q))
+        .sort((a, b) => Number(!a.key.split(/[\s-]/).some((w) => w.startsWith(q))) - Number(!b.key.split(/[\s-]/).some((w) => w.startsWith(q))))
+        .slice(0, MAX);
+      out.innerHTML = hits.length
+        ? hits.map(({ row: [name, href, club, num, league] }) =>
+            `<li><a href="${esc(href)}">${esc(name)}</a> <span class="muted">${num !== null ? `#${num} ` : ''}${esc(club)}${league ? ` · ${esc(league)}` : ''}</span></li>`).join('')
+        : '<li class="muted">No players found.</li>';
+    }
+
+    input.addEventListener('focus', () => void load(), { once: true });
+    input.addEventListener('input', () => {
+      // Keep ?q= in the address bar so a search can be shared or bookmarked.
+      const u = new URL(location.href);
+      if (input.value.trim()) u.searchParams.set('q', input.value.trim()); else u.searchParams.delete('q');
+      history.replaceState(null, '', u);
+      void render();
+    });
+
+    const initial = new URLSearchParams(location.search).get('q');
+    if (initial) { input.value = initial; void render(); }
+  </script>
+</BaseLayout>

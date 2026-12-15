@@ -1,0 +1,52 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Venezia_FC_season
+# verified: false
+# captain: Marco Modolo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Niki Mäenpää|GK|Finland|wiki=Niki Mäenpää
+3|Cristian Molinaro|DF|Italy|wiki=Cristian Molinaro
+5|Antonio Junior Vacca|MF|Italy|wiki=Antonio Junior Vacca
+6|Jacopo Dezi|MF|Italy|wiki=Jacopo Dezi
+7|Pasquale Mazzocchi|MF|Italy|wiki=Pasquale Mazzocchi
+8|Tanner Tessmann|MF|United States|wiki=Tanner Tessmann
+9|Francesco Forte|FW|Italy|wiki=Francesco Forte (footballer, born 1993)
+10|Mattia Aramu|MF|Italy|wiki=Mattia Aramu
+11|Arnór Sigurdsson|MF|Iceland|wiki=Arnór Sigurdsson
+11|Arnór Sigurðsson|MF|Iceland|wiki=Arnór Sigurðsson|club=CSKA Moscow
+12|Luca Lezzerini|GK|Italy|wiki=Luca Lezzerini
+13|Marco Modolo|DF|Italy|wiki=Marco Modolo
+14|Thomas Henry|FW|France|wiki=Thomas Henry (footballer)
+16|Luca Fiordilino|MF|Italy|wiki=Luca Fiordilino
+17|Dennis Johnsen|FW|Norway|wiki=Dennis Johnsen
+18|Daan Heymans|MF|Belgium|wiki=Daan Heymans
+19|Bjarki Steinn Bjarkason|FW|Iceland|wiki=Bjarki Steinn Bjarkason
+20|Francesco Di Mariano|FW|Italy|wiki=Francesco Di Mariano
+20|Nani|MF|Portugal|wiki=Luis Nani
+21|Michaël Cuisance|MF|France|wiki=Michaël Cuisance
+22|Tyronne Ebuehi|DF|Nigeria|wiki=Tyronne Ebuehi|club=Benfica
+23|Sofian Kiyine|MF|Morocco|wiki=Sofian Kiyine|club=Lazio
+27|Gianluca Busio|MF|United States|wiki=Gianluca Busio
+28|David Schnegg|DF|Austria|wiki=David Schnegg
+30|Michael Svoboda|DF|Austria|wiki=Michael Svoboda
+31|Mattia Caldara|DF|Italy|wiki=Mattia Caldara|club=Milan
+32|Pietro Ceccaroni|DF|Italy|wiki=Pietro Ceccaroni
+33|Domen Crnigoj|MF|Slovenia|wiki=Domen Crnigoj
+33|Domen Črnigoj|MF|Slovenia|wiki=Domen Črnigoj
+34|Bruno Bertinato|GK|Italy|wiki=Bruno Bertinato
+38|Jack de Vries|MF|United States|wiki=Jack de Vries (soccer)
+42|Dor Peretz|MF|Israel|wiki=Dor Peretz
+44|Ethan Ampadu|DF|Wales|wiki=Ethan Ampadu|club=Chelsea
+55|Ridgeciano Haps|DF|Suriname|wiki=Ridgeciano Haps
+77|David Okereke|FW|Nigeria|wiki=David Okereke|club=Club Brugge
+88|Sergio Romero|GK|Argentina|wiki=Sergio Romero
+91|Filippo Neri|GK|Italy|wiki=Filippo Neri (footballer)
+-|Nicolas Galazzi|FW|Italy|wiki=Nicolas Galazzi
+[loaned-out]
+-|Domenico Rossi|MF|Italy|wiki=Domenico Rossi (footballer)|club=Vis Pesaro
+-|Filippo Serena|MF|Italy|wiki=Filippo Serena|club=Grosseto
+-|Gian Filippo Felicioli|DF|Italy|wiki=Gian Filippo Felicioli|club=Ascoli
+-|Harvey St Clair|MF|Scotland|wiki=Harvey St Clair|club=Seregno
+-|Mario De Marino|DF|Italy|wiki=Mario De Marino|club=Fidelis Andria
+-|Mirza Hasanbegovic|FW|Bosnia and Herzegovina|wiki=Mirza Hasanbegovic|club=Kallithea
+-|Óttar Magnús Karlsson|FW|Iceland|wiki=Óttar Magnús Karlsson|club=Siena
+-|Riccardo Pigozzo|GK|Italy|wiki=Riccardo Pigozzo|club=Seregno

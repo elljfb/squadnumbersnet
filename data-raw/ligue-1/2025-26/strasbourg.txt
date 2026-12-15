@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_RC_Strasbourg_Alsace_season
+# verified: false
+# captain: Emmanuel Emegha
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Karl-Johan Johnsson|GK|Sweden|wiki=Karl-Johan Johnsson
+2|Andrew Omobamidele|DF|Republic of Ireland|wiki=Andrew Omobamidele
+3|Ben Chilwell|DF|England|wiki=Ben Chilwell
+5|Aarón Anselmino|DF|Argentina|wiki=Aarón Anselmino|club=Chelsea
+6|Ismaël Doukouré|DF|France|wiki=Ismaël Doukouré
+7|Diego Moreira|FW|Belgium|wiki=Diego Moreira
+8|Maxi Oyedele|MF|Poland|wiki=Maxi Oyedele
+9|Joaquín Panichelli|FW|Argentina|wiki=Joaquín Panichelli
+10|Emmanuel Emegha|FW|Netherlands|wiki=Emmanuel Emegha
+11|Sebastian Nanasi|FW|Sweden|wiki=Sebastian Nanasi
+15|David Datro Fofana|FW|Ivory Coast|wiki=David Datro Fofana|club=Chelsea
+17|Mathis Amougou|MF|France|wiki=Mathis Amougou
+19|Julio Enciso|MF|Paraguay|wiki=Julio Enciso (footballer, born 2004)
+20|Martial Godo|FW|Ivory Coast|wiki=Martial Godo
+22|Guéla Doué|DF|Ivory Coast|wiki=Guéla Doué
+24|Lucas Høgsberg|DF|Denmark|wiki=Lucas Høgsberg
+27|Sam Amo-Ameyaw|FW|England|wiki=Sam Amo-Ameyaw
+29|Samir El Mourabet|MF|Morocco|wiki=Samir El Mourabet
+32|Valentín Barco|MF|Argentina|wiki=Valentín Barco
+39|Mike Penders|GK|Belgium|wiki=Mike Penders|club=Chelsea
+42|Abdoul Ouattara|FW|Ivory Coast|wiki=Abdoul Ouattara
+50|Stefan Bajic|GK|France|wiki=Stefan Bajic (footballer, born 2001)
+80|Gessime Yassine|FW|Morocco|wiki=Gessime Yassine
+83|Rafael Luís|MF|Portugal|wiki=Rafael Luís|club=Benfica
+[loaned-out]
+-|Abakar Sylla|DF|Ivory Coast|wiki=Abakar Sylla|club=Nantes
+-|Miloš Luković|FW|Serbia|wiki=Miloš Luković|club=Preston North End
+-|Óscar Perea|FW|Colombia|wiki=Óscar Perea|club=AVS
+-|Pape Demba Diop|MF|Senegal|wiki=Pape Demba Diop|club=Toulouse
+-|Pape Diong|MF|Senegal|wiki=Pape Diong|club=Dunkerque
+-|Rabby Nzingoula|MF|France|wiki=Rabby Nzingoula|club=1. FC Nürnberg
+-|Rayane Messi|FW|France|wiki=Rayane Messi|club=Neom
+-|Saïdou Sow|DF|Guinea|wiki=Saïdou Sow|club=Clermont
+-|Sékou Mara|FW|France|wiki=Sékou Mara|club=Auxerre
+-|Soumaïla Coulibaly|DF|France|wiki=Soumaïla Coulibaly (footballer, born 2003)|club=Brest
+-|Yoni Gomis|DF|France|wiki=Yoni Gomis|club=Beveren

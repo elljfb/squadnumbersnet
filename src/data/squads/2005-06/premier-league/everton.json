@@ -1,0 +1,209 @@
+{
+  "season": "2005-06",
+  "competition": "premier-league",
+  "team": "everton",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Everton_F.C._season",
+  "verified": false,
+  "captain": "r4eg2m",
+  "entries": [
+    {
+      "number": 1,
+      "player": "4j34bg",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "3mjqj9",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "q6grsg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "r3dhvp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "r4eg2m",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tyn9eq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8qnss9",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ppb33m",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6mb9gy",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4xvnh5",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "c22fjc",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "j2xnm3",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "c43wt9",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8pqpz3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "tm8g43",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "43z3cd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ephygk",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "sq8ehz",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wtcdx5",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "jx9vwr",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 21,
+      "player": "57p83x",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ea4s54",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "n35c9w",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "fx3ma9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "kk3ryp",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "4tmrwk",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "kkw3je",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "zpwf7c",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "s3xs59",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "5capdg",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "krxrhs",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "xrsbyw",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "8arvgh",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "b5q59v",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "4thg9h",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "xpetgh",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "dymgsf",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "xq259a",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "c8q25b",
+      "status": "left",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Hull_City_A.F.C._season
+# verified: false
+# captain: Ian Ashbee
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Boaz Myhill|GK|Wales|wiki=Boaz Myhill
+2|Nathan Doyle|DF|England|wiki=Nathan Doyle
+3|Andy Dawson|DF|England|wiki=Andy Dawson (footballer, born 1978)
+4|Ian Ashbee|MF|England|wiki=Ian Ashbee
+6|Michael Turner|DF|England|wiki=Michael Turner (footballer, born 1983)
+7|Craig Fagan|FW|England|wiki=Craig Fagan
+8|Nick Barmby|MF|England|wiki=Nick Barmby
+9|Dean Windass|FW|England|wiki=Dean Windass
+10|Geovanni|MF|Brazil|wiki=Geovanni Deiberson Maurício
+11|Bryan Hughes|MF|England|wiki=Bryan Hughes
+12|Matt Duke|GK|England|wiki=Matt Duke
+13|Ryan France|MF|England|wiki=Ryan France
+14|Richard Garcia|MF|Australia|wiki=Richard Garcia
+15|Bernard Mendy|DF|France|wiki=Bernard Mendy
+16|Péter Halmosi|MF|Hungary|wiki=Péter Halmosi
+17|Kevin Kilbane|MF|Republic of Ireland|wiki=Kevin Kilbane
+18|Caleb Folan|FW|Republic of Ireland|wiki=Caleb Folan
+19|John Welsh|MF|England|wiki=John Welsh (English footballer)
+20|George Boateng|MF|Netherlands|wiki=George Boateng
+21|Sam Ricketts|DF|Wales|wiki=Sam Ricketts
+22|Dean Marney|MF|England|wiki=Dean Marney (footballer)
+24|Kamil Zayatte|DF|Guinea|wiki=Kamil Zayatte
+25|Daniel Cousin|FW|Gabon|wiki=Daniel Cousin
+26|Tony Warner|GK|Trinidad and Tobago|wiki=Tony Warner
+27|Nicky Featherstone|FW|England|wiki=Nicky Featherstone
+28|Manucho|FW|Angola|wiki=Manucho|club=Manchester United
+29|Matty Plummer|DF|England|wiki=Matty Plummer
+30|Anthony Gardner|DF|England|wiki=Anthony Gardner (footballer)
+31|Will Atkinson|MF|England|wiki=Will Atkinson
+32|James Bennett|MF|England|wiki=James Bennett (footballer, born 1988)
+33|Jimmy Bullard|MF|England|wiki=Jimmy Bullard
+35|Liam Cooper|DF|Scotland|wiki=Liam Cooper
+36|Jamie Devitt|MF|Republic of Ireland|wiki=Jamie Devitt
+38|Joe Lamplough|DF|England|wiki=Joe Lamplough
+39|Steve Gardner|DF|England|wiki=Steve Gardner (footballer, born 1990)
+42|Ryan Kendall|FW|England|wiki=Ryan Kendall (footballer)
+43|Tom Woodhead|GK|England|wiki=Tom Woodhead
+-|Michael Bridges|FW|England|wiki=Michael Bridges

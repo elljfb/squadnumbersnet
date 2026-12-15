@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_Nottingham_Forest_F.C._season
+# verified: false
+# captain: Steve Chettle
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Dave Beasant|GK|England|wiki=Dave Beasant
+2|Matthieu Louis-Jean|DF|France|wiki=Matthieu Louis-Jean|club=Le Havre
+3|Alan Rogers|DF|England|wiki=Alan Rogers (footballer, born 1977)
+4|Nigel Quashie|MF|England|wiki=Nigel Quashie
+5|Steve Chettle|DF|England|wiki=Steve Chettle
+6|Jon Olav Hjelde|DF|Norway|wiki=Jon Olav Hjelde
+9|Neil Shipperley|FW|England|wiki=Neil Shipperley
+10|Andy Johnson|MF|Wales|wiki=Andy Johnson (footballer, born 1974)
+11|Chris Bart-Williams|MF|England|wiki=Chris Bart-Williams
+12|Chris Doig|DF|Scotland|wiki=Chris Doig
+13|Mark Crossley|GK|Wales|wiki=Mark Crossley
+14|Dougie Freedman|FW|Scotland|wiki=Dougie Freedman
+15|Richard Gough|DF|Scotland|wiki=Richard Gough|club=San Jose Clash
+16|Geoff Thomas|MF|England|wiki=Geoff Thomas (footballer, born 1964)
+17|Thierry Bonalair|DF|France|wiki=Thierry Bonalair
+18|Ian Woan|MF|England|wiki=Ian Woan
+19|Jean-Claude Darcheville|FW|France|wiki=Jean-Claude Darcheville|club=Rennes
+20|Carlton Palmer|MF|England|wiki=Carlton Palmer
+22|Des Lyttle|DF|England|wiki=Des Lyttle
+23|Bernard Allou|FW|France|wiki=Bernard Allou
+24|Christian Edwards|DF|Wales|wiki=Christian Edwards
+25|Jesper Mattsson|DF|Sweden|wiki=Jesper Mattsson (footballer)
+26|Steve Melton|MF|England|wiki=Steve Melton
+27|Andy Gray|FW|Scotland|wiki=Andy Gray (footballer, born 1977)
+29|Marlon Harewood|FW|England|wiki=Marlon Harewood
+30|John Harkes|MF|United States|wiki=John Harkes|club=D.C. United
+31|Hugo Porfírio|MF|Portugal|wiki=Hugo Porfírio|club=Benfica
+32|Ståle Stensaas|DF|Norway|wiki=Ståle Stensaas|club=Rangers
+40|Pierre van Hooijdonk|FW|Netherlands|wiki=Pierre van Hooijdonk
+-|John Burns|MF|Republic of Ireland|wiki=John Burns (Irish footballer)
+[left]
+7|Steve Stone|MF|England|wiki=Steve Stone (footballer)|club=Aston Villa
+8|Scot Gemmill|MF|Scotland|wiki=Scot Gemmill|club=Everton
+15|Craig Armstrong|DF|England|wiki=Craig Armstrong (footballer)|club=Huddersfield Town
+20|Glyn Hodges|MF|Wales|wiki=Glyn Hodges|club=Scarborough
+23|Andy Dawson|DF|England|wiki=Andy Dawson (footballer, born 1978)|club=Scunthorpe United
+-|Chris Allen|MF|England|wiki=Chris Allen (footballer, born 1972)|club=Port Vale
+-|Paul McGregor|FW|England|wiki=Paul McGregor (footballer)|club=Preston North End
+-|Stuart Thom|DF|England|wiki=Stuart Thom|club=Oldham Athletic

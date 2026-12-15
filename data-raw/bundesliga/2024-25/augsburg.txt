@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Fu%C3%9Fball-Club_Augsburg_1907_2024-2025
+# verified: false
+# captain: Jeffrey Gouweleeuw
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Finn Dahmen|GK|Germany|wiki=Finn Dahmen
+2|Robert Gumny|DF|Poland|wiki=Robert Gumny
+3|Mads Pedersen|DF|Denmark|wiki=Mads Valentin
+4|Reece Oxford|DF|England|wiki=Reece Oxford
+5|Chrislain Matsima|DF|France|wiki=Chrislain Matsima
+6|Jeffrey Gouweleeuw|DF|Netherlands|wiki=Jeffrey Gouweleeuw
+7|Yusuf Kabadayi|FW|Germany|wiki=Yusuf Kabadayı
+8|Elvis Rexhbeçaj|MF|Kosovo|wiki=Elvis Rexhbeçaj
+9|Samuel Essende|FW|DR Congo|wiki=Samuel Essende
+10|Arne Maier|MF|Germany|wiki=Arne Maier
+11|Marius Wolf|DF|Germany|wiki=Marius Wolf
+13|Dīmītrīs Giannoulīs|DF|Greece|wiki=Dimitris Giannoulis
+15|Steve Mounié|FW|France|wiki=Steve Mounié
+16|Cédric Zesiger|DF|Switzerland|wiki=Cédric Zesiger
+17|Kristijan Jakić|MF|Croatia|wiki=Kristijan Jakić
+19|Frank Onyeka|MF|Nigeria|wiki=Frank Onyeka
+20|Alexis Claude-Maurice|MF|France|wiki=Alexis Claude-Maurice
+21|Phillip Tietz|FW|Germany|wiki=Phillip Tietz
+22|Nediljko Labrović|GK|Croatia|wiki=Nediljko Labrović
+24|Fredrik Jensen|MF|Finland|wiki=Fredrik Jensen (footballer, born 1997)
+25|Daniel Klein|GK|Germany
+31|Keven Schlotterbeck|DF|Germany|wiki=Keven Schlotterbeck
+36|Mert Kömür|MF|Germany|wiki=Mert Kömür
+37|Mërgim Berisha|FW|Germany|wiki=Mërgim Berisha
+40|Noahkai Banks|DF|United States|wiki=Noahkai Banks
+42|Mahmut Küçükşahin|MF|Turkey
+44|Henri Koudossou|DF|Germany|wiki=Henri Koudossou
+[left]
+16|Ruben Vargas|FW|Switzerland|wiki=Rubén Vargas
+18|Tim Breithaupt|MF|Germany|wiki=Tim Breithaupt
+23|Maximilian Bauer|DF|Germany|wiki=Maximilian Bauer (footballer, born 2000)
+27|Arne Engels|MF|Germany|wiki=Arne Engels
+30|Niklas Dorsch|MF|Germany|wiki=Niklas Dorsch

@@ -1,0 +1,177 @@
+{
+  "season": "2025-26",
+  "competition": "ligue-1",
+  "team": "rennes",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Stade_Rennais_FC_season",
+  "verified": false,
+  "captain": "9cf5np",
+  "entries": [
+    {
+      "number": 3,
+      "player": "tswh28",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "s4p54m",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "m99j4g",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "pnhqjw",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wmmcv5",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "z5jesb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "gpnzdv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "rmzd97",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "z9p22g",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9cf5np",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "rw77jq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "39sa28",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "9bhc7f",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "p2gsvb",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "5deeew",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "fbn48d",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "383jzx",
+      "status": "squad"
+    },
+    {
+      "number": 65,
+      "player": "3f4ayx",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "gadayg",
+      "status": "squad",
+      "otherClub": "Mainz 05",
+      "otherTeam": "mainz"
+    },
+    {
+      "number": 77,
+      "player": "9z4wfc",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "yh2b9n",
+      "status": "squad",
+      "otherClub": "Galatasaray"
+    },
+    {
+      "number": 97,
+      "player": "79e4dk",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "mcgtnp",
+      "status": "loaned-out",
+      "otherClub": "Hamburger SV",
+      "otherTeam": "hamburger-sv"
+    },
+    {
+      "number": null,
+      "player": "g23bga",
+      "status": "loaned-out",
+      "otherClub": "Montpellier",
+      "otherTeam": "montpellier"
+    },
+    {
+      "number": null,
+      "player": "dvr89h",
+      "status": "loaned-out",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": null,
+      "player": "9r8bs6",
+      "status": "loaned-out",
+      "otherClub": "Bourg-Péronnas"
+    },
+    {
+      "number": null,
+      "player": "7prfzz",
+      "status": "loaned-out",
+      "otherClub": "Leicester City",
+      "otherTeam": "leicester-city"
+    },
+    {
+      "number": null,
+      "player": "6v3em4",
+      "status": "loaned-out",
+      "otherClub": "Cremonese",
+      "otherTeam": "cremonese"
+    },
+    {
+      "number": null,
+      "player": "jg7s6n",
+      "status": "loaned-out",
+      "otherClub": "Nancy",
+      "otherTeam": "nancy"
+    },
+    {
+      "number": null,
+      "player": "6mgk4x",
+      "status": "loaned-out",
+      "otherClub": "Porto"
+    }
+  ]
+}

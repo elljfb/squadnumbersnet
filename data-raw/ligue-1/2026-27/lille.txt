@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/Lille_OSC
+# verified: false
+# captain: Benjamin André
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Berke Özer|GK|Turkey|wiki=Berke Özer
+2|Loun Srdanović|DF|Switzerland|wiki=Loun Srdanović
+3|Nathan Ngoy|DF|Belgium|wiki=Nathan Ngoy
+4|Alexsandro|DF|Brazil|wiki=Alexsandro (footballer, born 1999)
+6|Nabil Bentaleb|MF|Algeria|wiki=Nabil Bentaleb
+7|Dilane Bakwa|FW|France|wiki=Dilane Bakwa|club=Nottingham Forest
+8|Ethan Mbappé|FW|France|wiki=Ethan Mbappé
+9|Olivier Giroud|FW|France|wiki=Olivier Giroud
+10|Hákon Haraldsson|MF|Iceland|wiki=Hákon Haraldsson
+11|Osame Sahraoui|FW|Morocco|wiki=Osame Sahraoui
+12|Orlando Gill|GK|Paraguay|wiki=Orlando Gill
+14|Maurits Kjærgaard|MF|Denmark|wiki=Maurits Kjærgaard
+15|Romain Perraud|DF|France|wiki=Romain Perraud
+17|Ngal'ayel Mukau|MF|DR Congo|wiki=Ngal'ayel Mukau
+18|Ayase Ueda|FW|Japan|wiki=Ayase Ueda
+19|Başar Önal|FW|Turkey|wiki=Başar Önal
+21|Benjamin André|MF|France|wiki=Benjamin André
+22|Tiago Santos|DF|Portugal|wiki=Tiago Santos
+23|Tanguy Nianzou|DF|France|wiki=Tanguy Nianzou
+24|Calvin Verdonk|DF|Indonesia|wiki=Calvin Verdonk
+26|Isaac Cossier|DF|France|wiki=Isaac Cossier
+28|Gaëtan Perrin|FW|France|wiki=Gaëtan Perrin
+29|Hamza Igamane|FW|Morocco|wiki=Hamza Igamane
+35|Soriba Diaoune|FW|France|wiki=Soriba Diaoune
+38|Maxima Goffi|DF|France|wiki=Maxima Goffi
+[loaned-out]
+-|Arnaud Bodart|GK|Belgium|wiki=Arnaud Bodart|club=Le Havre
+-|Félix Correia|FW|Portugal|wiki=Félix Correia|club=Sevilla
+-|Ignacio Miramón|MF|Argentina|wiki=Ignacio Miramón|club=Gimnasia LP
+-|Marius Broholm|FW|Norway|wiki=Marius Broholm|club=Utrecht
+-|Noah Edjouma|FW|France|wiki=Noah Edjouma|club=Brest
+-|Ousmane Touré|DF|France|wiki=Ousmane Touré (footballer)|club=Dunkerque
+-|Rafael Fernandes|DF|Portugal|wiki=Rafael Fernandes (footballer)|club=Marítimo
+-|Stéphane Noumbissie|DF|Cameroon|club=Sigma Olomouc
+-|Younes Lachaab|FW|France|wiki=Younes Lachaab|club=Sabah

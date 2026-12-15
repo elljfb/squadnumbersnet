@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Hertha_BSC_season
+# verified: false
+# captain: Arne Friedrich
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jaroslav Drobný|GK|Czech Republic|wiki=Jaroslav Drobný (footballer)
+3|Arne Friedrich|DF|Germany|wiki=Arne Friedrich
+4|Steve von Bergen|DF|Switzerland|wiki=Steve von Bergen
+5|Sofian Chahed|DF|Germany|wiki=Sofian Chahed
+6|Rudi Skácel|MF|Czech Republic|wiki=Rudi Skácel|club=Southampton
+7|Mineiro|MF|Brazil|wiki=Mineiro (footballer, born 1975)
+8|Pál Dárdai|MF|Hungary|wiki=Pál Dárdai
+9|Marko Pantelić|FW|Serbia|wiki=Marko Pantelić
+10|Raffael|FW|Brazil|wiki=Raffael (footballer)
+12|Christian Fiedler|GK|Germany|wiki=Christian Fiedler
+14|Josip Šimunić|DF|Croatia|wiki=Josip Šimunić
+16|Lúcio|MF|Brazil|wiki=Lúcio Carlos Cajueiro Souza
+17|Bryan Arguez|MF|United States|wiki=Bryan Arguez
+19|Andreas Schmidt|DF|Germany|wiki=Andreas Schmidt (footballer)
+20|Patrick Ebert|MF|Germany|wiki=Patrick Ebert
+21|Solomon Okoronkwo|FW|Nigeria|wiki=Solomon Okoronkwo
+22|Tobias Grahn|MF|Sweden|wiki=Tobias Grahn|club=Gimnàstic de Tarragona
+23|Valeri Domovchiyski|FW|Bulgaria|wiki=Valeri Domovchiyski|club=Levski Sofia
+24|Bilal Çubukçu|MF|Turkey|wiki=Bilal Çubukçu
+26|Łukasz Piszczek|FW|Poland|wiki=Łukasz Piszczek
+27|Amadeus Wallschläger|DF|Germany|wiki=Amadeus Wallschläger
+28|Fabian Lustenberger|MF|Switzerland|wiki=Fabian Lustenberger
+29|Sascha Bigalke|MF|Germany|wiki=Sascha Bigalke
+30|Christopher Gäng|GK|Germany|wiki=Christopher Gäng
+33|André Lima|FW|Brazil|wiki=André Lima (footballer, born May 1985)
+34|Marcus Steinwarth|MF|Germany|wiki=Marcus Steinwarth
+36|Pascal Bieler|DF|Germany|wiki=Pascal Bieler
+38|Ibrahima Traoré|MF|France|wiki=Ibrahima Traoré
+39|Chinedu Ede|MF|Germany|wiki=Chinedu Ede
+40|Sascha Burchert|GK|Germany|wiki=Sascha Burchert
+44|Gojko Kačar|MF|Serbia|wiki=Gojko Kačar

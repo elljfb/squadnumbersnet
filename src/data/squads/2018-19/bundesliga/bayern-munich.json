@@ -1,0 +1,142 @@
+{
+  "season": "2018-19",
+  "competition": "bundesliga",
+  "team": "bayern-munich",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_FC_Bayern_Munich_season",
+  "verified": false,
+  "captain": "r9bejv",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r9bejv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "4yk85a",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "t4demh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fh6cev",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "7kx2a3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "cx2vvz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4b8y8d",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rbd9ny",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "73e68y",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zsgtq3",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 13,
+      "player": "zs6pe7",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bse8f6",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ye8e9f",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8zfds4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5fhsf9",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "qehs8h",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "yqqn8r",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "egdp73",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "v2mk7w",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "z8e7xy",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "nzdcxp",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "meexdn",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "wb97z6",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "j4vtxt",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "p87d3v",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "efag4t",
+      "status": "squad"
+    }
+  ]
+}

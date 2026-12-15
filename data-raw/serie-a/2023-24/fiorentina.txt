@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_ACF_Fiorentina_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Pietro Terracciano|GK|Italy|wiki=Pietro Terracciano
+2|Dodô|DF|Brazil|wiki=Dodô (footballer, born 1998)
+3|Cristiano Biraghi|DF|Italy|wiki=Cristiano Biraghi
+4|Nikola Milenković|DF|Serbia|wiki=Nikola Milenković
+5|Giacomo Bonaventura|MF|Italy|wiki=Giacomo Bonaventura
+6|Arthur|MF|Brazil|wiki=Arthur Melo
+7|Riccardo Sottil|FW|Italy|wiki=Riccardo Sottil
+8|Maxime Lopez|MF|France|wiki=Maxime Lopez
+9|Lucas Beltrán|FW|Argentina|wiki=Lucas Beltrán
+10|Nicolás González|FW|Argentina|wiki=Nicolás González (footballer, born 1998)
+11|Jonathan Ikoné|FW|France|wiki=Jonathan Ikoné
+16|Luca Ranieri|DF|Italy|wiki=Luca Ranieri
+17|Gaetano Castrovilli|MF|Italy|wiki=Gaetano Castrovilli
+18|M'Bala Nzola|FW|Angola|wiki=M'Bala Nzola
+19|Gino Infantino|MF|Argentina|wiki=Gino Infantino
+20|Andrea Belotti|FW|Italy|wiki=Andrea Belotti
+22|Davide Faraoni|DF|Italy|wiki=Davide Faraoni
+26|Yerry Mina|DF|Colombia|wiki=Yerry Mina
+27|Abdelhamid Sabiri|MF|Morocco|wiki=Abdelhamid Sabiri
+28|Lucas Martínez Quarta|DF|Argentina|wiki=Lucas Martínez Quarta
+30|Tommaso Martinelli|GK|Italy|wiki=Tommaso Martinelli (footballer)
+32|Alfred Duncan|MF|Ghana|wiki=Alfred Duncan
+33|Michael Kayode|DF|Italy|wiki=Michael Kayode
+37|Pietro Comuzzo|DF|Italy|wiki=Pietro Comuzzo
+38|Rolando Mandragora|MF|Italy|wiki=Rolando Mandragora
+53|Oliver Christensen|GK|Denmark|wiki=Oliver Christensen
+65|Fabiano Parisi|DF|Italy|wiki=Fabiano Parisi
+70|Niccolò Pierozzi|DF|Italy|wiki=Niccolò Pierozzi
+72|Antonín Barák|MF|Czech Republic|wiki=Antonín Barák
+73|Lorenzo Amatucci|MF|Italy|wiki=Lorenzo Amatucci
+77|Josip Brekalo|MF|Croatia|wiki=Josip Brekalo
+91|Aleksandr Kokorin|FW|Russia|wiki=Aleksandr Kokorin
+99|Christian Kouamé|FW|Ivory Coast|wiki=Christian Kouamé

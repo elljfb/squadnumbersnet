@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_West_Ham_United_F.C._season
+# verified: false
+# captain: Nigel Reo-Coker
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Roy Carroll|GK|Northern Ireland|wiki=Roy Carroll
+2|Lionel Scaloni|DF|Argentina|wiki=Lionel Scaloni|club=Deportivo La Coruña
+2|Tomáš Řepka|DF|Czech Republic|wiki=Tomáš Řepka
+3|Paul Konchesky|DF|England|wiki=Paul Konchesky
+4|Daniel Gabbidon|DF|Wales|wiki=Daniel Gabbidon
+4|Danny Gabbidon|DF|Wales|wiki=Danny Gabbidon
+5|Anton Ferdinand|DF|England|wiki=Anton Ferdinand
+6|Carl Fletcher|MF|Wales|wiki=Carl Fletcher (Welsh footballer)
+7|Christian Dailly|DF|Scotland|wiki=Christian Dailly
+8|Teddy Sheringham|FW|England|wiki=Teddy Sheringham
+9|Dean Ashton|FW|England|wiki=Dean Ashton
+10|Marlon Harewood|FW|England|wiki=Marlon Harewood
+11|Matthew Etherington|MF|England|wiki=Matthew Etherington
+13|Stephen Bywater|GK|England|wiki=Stephen Bywater
+14|Chris Cohen|DF|England|wiki=Chris Cohen (footballer)
+15|Yossi Benayoun|MF|Israel|wiki=Yossi Benayoun
+16|Gavin Williams|MF|Wales|wiki=Gavin Williams (footballer)
+17|Hayden Mullins|MF|England|wiki=Hayden Mullins
+18|Yaniv Katan|FW|Israel|wiki=Yaniv Katan
+19|James Collins|DF|Wales|wiki=James Collins (footballer, born 1983)
+20|Nigel Reo-Coker|MF|England|wiki=Nigel Reo-Coker
+21|David Bellion|FW|France|wiki=David Bellion
+22|Elliott Ward|DF|England|wiki=Elliott Ward
+23|Jimmy Walker|GK|England|wiki=Jimmy Walker (footballer, born 1973)
+24|Mark Noble|MF|England|wiki=Mark Noble
+25|Bobby Zamora|FW|England|wiki=Bobby Zamora
+26|Shaun Newton|MF|England|wiki=Shaun Newton
+29|Hogan Ephraim|MF|England|wiki=Hogan Ephraim
+30|Clive Clarke|DF|Republic of Ireland|wiki=Clive Clarke
+31|Tony Stokes|MF|England|wiki=Tony Stokes
+32|Darren Blewitt|DF|England|wiki=Darren Blewitt
+34|Shaka Hislop|GK|Trinidad and Tobago|wiki=Shaka Hislop
+35|Kyel Reid|MF|England|wiki=Kyel Reid
+39|Jérémie Aliadière|FW|France|wiki=Jérémie Aliadière
+41|Matthew Reed|GK|England|wiki=Matt Reed (footballer)
+[left]
+12|Steve Lomas|MF|Northern Ireland|wiki=Steve Lomas|club=Queens Park Rangers
+18|Youssef Sofiane|FW|France|wiki=Youssef Sofiane|club=Coventry City
+21|Malky Mackay|DF|Scotland|wiki=Malky Mackay|club=Watford
+27|Petr Mikolanda|FW|Czech Republic|wiki=Petr Mikolanda|club=Rushden and Diamonds
+28|Trent McClenahan|MF|Australia|wiki=Trent McClenahan|club=Milton Keynes Dons
+33|Moses Ashikodi|FW|England|wiki=Moses Ashikodi|club=Rangers
+36|Luke Chadwick|MF|England|wiki=Luke Chadwick|club=Stoke City

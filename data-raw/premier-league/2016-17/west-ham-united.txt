@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_West_Ham_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Darren Randolph|GK|Republic of Ireland|wiki=Darren Randolph
+2|Winston Reid|DF|New Zealand|wiki=Winston Reid
+3|Aaron Cresswell|DF|England|wiki=Aaron Cresswell
+4|Håvard Nordtveit|MF|Norway|wiki=Håvard Nordtveit
+5|Álvaro Arbeloa|DF|Spain|wiki=Álvaro Arbeloa
+7|Sofiane Feghouli|MF|Algeria|wiki=Sofiane Feghouli
+8|Cheikhou Kouyaté|MF|Senegal|wiki=Cheikhou Kouyaté
+9|Andy Carroll|FW|England|wiki=Andy Carroll
+10|Manuel Lanzini|MF|Argentina|wiki=Manuel Lanzini
+11|Enner Valencia|FW|Ecuador|wiki=Enner Valencia
+11|Robert Snodgrass|MF|Scotland|wiki=Robert Snodgrass
+11|Simone Zaza|FW|Italy|wiki=Simone Zaza
+13|Adrián|GK|Spain|wiki=Adrián (footballer)
+14|Pedro Obiang|MF|Spain|wiki=Pedro Obiang
+15|Diafra Sakho|FW|Senegal|wiki=Diafra Sakho
+16|Mark Noble|MF|England|wiki=Mark Noble
+17|Gökhan Töre|MF|Turkey|wiki=Gökhan Töre
+19|James Collins|DF|Wales|wiki=James Collins (footballer, born 1983)
+20|André Ayew|FW|Ghana|wiki=André Ayew
+21|Angelo Ogbonna|DF|Italy|wiki=Angelo Ogbonna
+22|Sam Byram|DF|England|wiki=Sam Byram
+23|José Fonte|DF|Portugal|wiki=José Fonte
+24|Ashley Fletcher|FW|England|wiki=Ashley Fletcher
+26|Arthur Masuaku|DF|France|wiki=Arthur Masuaku
+27|Dimitri Payet|MF|France|wiki=Dimitri Payet
+28|Jonathan Calleri|FW|Argentina|wiki=Jonathan Calleri
+30|Michail Antonio|MF|England|wiki=Michail Antonio
+31|Edimilson Fernandes|MF|Switzerland|wiki=Edimilson Fernandes
+32|Reece Burke|DF|England|wiki=Reece Burke
+35|Reece Oxford|DF|England|wiki=Reece Oxford
+36|Domingos Quina|MF|Portugal|wiki=Domingos Quina
+41|Declan Rice|MF|Republic of Ireland|wiki=Declan Rice
+43|Marcus Browne|MF|England|wiki=Marcus Browne (footballer)

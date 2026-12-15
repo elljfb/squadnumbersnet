@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_AS_Saint-%C3%89tienne_season
+# verified: false
+# captain: Wahbi Khazri
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Harold Moukoudi|DF|Cameroon|wiki=Harold Moukoudi
+3|Mickaël Nadé|DF|France|wiki=Mickaël Nadé
+4|Saïdou Sow|DF|Guinea|wiki=Saïdou Sow
+5|Timothée Kolodziejczak|DF|France|wiki=Timothée Kolodziejczak
+6|Lucas Gourna-Douath|MF|France|wiki=Lucas Gourna-Douath
+7|Ryad Boudebouz|MF|Algeria|wiki=Ryad Boudebouz
+8|Mahdi Camara|MF|France|wiki=Mahdi Camara
+9|Sada Thioub|FW|Senegal|wiki=Sada Thioub|club=Angers
+10|Wahbi Khazri|FW|Tunisia|wiki=Wahbi Khazri
+11|Gabriel Silva|DF|Brazil|wiki=Gabriel Silva (footballer, born 1991)
+13|Miguel Trauco|DF|Peru|wiki=Miguel Trauco
+14|Falaye Sacko|DF|Mali|wiki=Falaye Sacko|club=Vitória S.C.
+15|Bilal Benkhedim|MF|France|wiki=Bilal Benkhedim
+16|Boubacar Fall|GK|Senegal
+17|Adil Aouchiche|MF|France|wiki=Adil Aouchiche
+18|Arnaud Nordin|FW|France|wiki=Arnaud Nordin
+19|Yvan Neyou|MF|Cameroon|wiki=Yvan Neyou
+20|Denis Bouanga|MF|Gabon|wiki=Denis Bouanga
+21|Romain Hamouma|FW|France|wiki=Romain Hamouma
+22|Eliaquim Mangala|DF|France|wiki=Eliaquim Mangala
+23|Joris Gnagnon|DF|France|wiki=Joris Gnagnon
+25|Assane Dioussé|MF|Senegal|wiki=Assane Dioussé
+26|Bakary Sako|FW|Mali|wiki=Bakary Sako
+27|Yvann Maçon|DF|France|wiki=Yvann Maçon
+28|Zaydou Youssouf|MF|France|wiki=Zaydou Youssouf
+29|Aïmen Moueffek|MF|France|wiki=Aïmen Moueffek
+30|Maxence Rivera|MF|France|wiki=Maxence Rivera
+31|Enzo Crivelli|FW|France|wiki=Enzo Crivelli|club=İstanbul Başakşehir
+40|Etienne Green|GK|England|wiki=Etienne Green
+50|Paul Bernardoni|GK|France|wiki=Paul Bernardoni|club=Angers
+[loaned-out]
+-|Charles Abi|FW|France|wiki=Charles Abi|club=Guingamp
+-|Jean-Philippe Krasso|FW|Ivory Coast|wiki=Jean-Philippe Krasso|club=AC Ajaccio
+-|Sergi Palencia|DF|Spain|wiki=Sergi Palencia|club=Leganés

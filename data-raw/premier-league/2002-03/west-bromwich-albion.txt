@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_West_Bromwich_Albion_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Russell Hoult|GK|England|wiki=Russell Hoult
+2|Igor Bališ|DF|Slovakia|wiki=Igor Bališ
+3|Neil Clement|DF|England|wiki=Neil Clement
+4|Derek McInnes|MF|Scotland|wiki=Derek McInnes
+5|Darren Moore|DF|Jamaica|wiki=Darren Moore
+6|Phil Gilchrist|DF|England|wiki=Phil Gilchrist
+7|Ronnie Wallwork|MF|England|wiki=Ronnie Wallwork
+9|Daniele Dichio|FW|England|wiki=Daniele Dichio
+9|Danny Dichio|FW|England|wiki=Danny Dichio
+10|Andy Johnson|MF|Wales|wiki=Andy Johnson (Welsh footballer)
+11|Jason Roberts|FW|Grenada|wiki=Jason Roberts (footballer)
+12|Scott Dobie|FW|Scotland|wiki=Scott Dobie
+14|Sean Gregan|MF|England|wiki=Sean Gregan
+15|Bob Taylor|FW|England|wiki=Bob Taylor (footballer, born 1967)
+16|Lee Marshall|MF|England|wiki=Lee Marshall (footballer, born 1979)
+17|Lárus Sigurðsson|DF|Iceland|wiki=Lárus Sigurðsson
+18|Jason Koumas|MF|Wales|wiki=Jason Koumas
+19|Lee Hughes|FW|England|wiki=Lee Hughes
+20|Jordão|MF|Portugal|wiki=Jordão (footballer, born 1971)
+21|Brian Jensen|GK|Denmark|wiki=Brian Jensen (footballer, born 1975)
+22|James Chambers|DF|England|wiki=James Chambers (English footballer)
+23|Adam Chambers|DF|England|wiki=Adam Chambers (footballer)
+24|Ifeanyi Udeze|DF|Nigeria|wiki=Ifeanyi Udeze|club=PAOK Thessaloniki
+25|Des Lyttle|DF|England|wiki=Des Lyttle
+31|Joe Murphy|GK|Republic of Ireland|wiki=Joe Murphy (footballer, born 1981)
+34|Lloyd Dyer|MF|England|wiki=Lloyd Dyer
+[left]
+24|Tony Butler|DF|England|wiki=Tony Butler (footballer)|club=Bristol City
+30|Chris Adamson|GK|England|wiki=Chris Adamson|club=St. Patrick's Athletic

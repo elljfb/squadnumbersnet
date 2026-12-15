@@ -1,0 +1,44 @@
+# source: https://it.wikipedia.org/wiki/Novara_Calcio_2011-2012
+# verified: false
+# captain: Raffaele Rubino
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Samir Ujkani|GK|Kosovo|wiki=Samir Ujkani
+3|Giuseppe Gemiti|DF|Germany|wiki=Giuseppe Gemiti
+4|Andrea Lisuzzo|DF|Italy|wiki=Andrea Lisuzzo
+5|Carlalberto Ludi|DF|Italy|wiki=Carlalberto Ludi
+7|Daniel Jensen|MF|Denmark|wiki=Daniel Jensen
+9|Raffaele Rubino|FW|Italy|wiki=Raffaele Rubino
+10|Marco Rigoni|MF|Italy|wiki=Marco Rigoni
+11|Takayuki Morimoto|FW|Japan|wiki=Takayuki Morimoto
+12|Gabriel Silva|DF|Brazil|wiki=Gabriel Silva (footballer, born 1991)
+14|Michel Morganella|DF|Switzerland|wiki=Michel Morganella
+15|Paolo Hernán Dellafiore|DF|Italy|wiki=Paolo Dellafiore
+16|Mattia Maggio|FW|Italy|wiki=Mattia Maggio
+17|Filippo Porcari|MF|Italy|wiki=Filippo Porcari
+18|Francesco Marianini|MF|Italy|wiki=Francesco Marianini
+21|Andrea Mazzarani|MF|Italy|wiki=Andrea Mazzarani
+22|Simone Pesce|MF|Italy|wiki=Simone Pesce
+23|Ivan Radovanović|MF|Serbia|wiki=Ivan Radovanović
+24|Massimo Paci|DF|Italy|wiki=Massimo Paci
+25|Giuseppe Mascara|FW|Italy|wiki=Giuseppe Mascara
+27|Jeda|FW|Brazil|wiki=Jeda (footballer)
+28|Santiago García|DF|Argentina|wiki=Santiago García (Argentine footballer)
+29|Andrea Caracciolo|FW|Italy|wiki=Andrea Caracciolo
+30|Matteo Centurioni|DF|Italy|wiki=Matteo Centurioni
+31|Alberto Maria Fontana|GK|Italy|wiki=Alberto Fontana (footballer, born 1974)
+32|Jean-Christophe Coubronne|DF|France|wiki=Jean-Christophe Coubronne
+44|Achille Coser|GK|Italy|wiki=Achille Coser
+77|Leandro Rinaudo|DF|Italy|wiki=Leandro Rinaudo
+[left]
+2|Luigi Giorgi|MF|Italy|wiki=Luigi Giorgi (footballer)
+6|Alex Pinardi|MF|Italy|wiki=Alex Pinardi
+7|Rijat Shala|MF|Switzerland|wiki=Rijat Shala
+8|Simone Motta|FW|Italy|wiki=Simone Motta
+13|Alberto Cossentino|DF|Italy
+13|Carlos Labrín|DF|Chile|wiki=Carlos Labrín
+20|Pablo Granoche|FW|Uruguay|wiki=Pablo Granoche
+34|Guillaume Gigliotti|DF|France|wiki=Guillaume Gigliotti
+69|Riccardo Meggiorini|FW|Italy|wiki=Riccardo Meggiorini
+92|Karim Mohamed Ahmed|FW|Italy

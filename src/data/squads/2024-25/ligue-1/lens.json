@@ -1,0 +1,201 @@
+{
+  "season": "2024-25",
+  "competition": "ligue-1",
+  "team": "lens",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_RC_Lens_season",
+  "verified": false,
+  "captain": "gxcb4y",
+  "entries": [
+    {
+      "number": 1,
+      "player": "zdpp2v",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "mw25z5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "vavews",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "b5xp74",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gxcb4y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ae2h3q",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 9,
+      "player": "jnnfxa",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "djt7k6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7zzc5y",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "k56mkg",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3t9sy7",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6vck3n",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "4afd4c",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "anfveg",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "p4bzwq",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rnned4",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "3tbgvt",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "d9njxj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "saqsnm",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "kv6vbt",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wyreb3",
+      "status": "squad",
+      "otherClub": "BK Häcken"
+    },
+    {
+      "number": 26,
+      "player": "m8ky87",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "vvx3fs",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 28,
+      "player": "rptmv6",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "tertf8",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "vtb3zb",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "v56xkv",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "awrwy8",
+      "status": "loaned-out",
+      "otherClub": "Budućnost Podgorica"
+    },
+    {
+      "number": null,
+      "player": "naemac",
+      "status": "loaned-out",
+      "otherClub": "Annecy"
+    },
+    {
+      "number": null,
+      "player": "ew2nme",
+      "status": "loaned-out",
+      "otherClub": "Le Mans",
+      "otherTeam": "le-mans"
+    },
+    {
+      "number": null,
+      "player": "9yabab",
+      "status": "loaned-out",
+      "otherClub": "St. Pauli"
+    },
+    {
+      "number": null,
+      "player": "y7pydj",
+      "status": "loaned-out",
+      "otherClub": "Rangers"
+    },
+    {
+      "number": null,
+      "player": "a7tj9y",
+      "status": "loaned-out",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": null,
+      "player": "382azx",
+      "status": "loaned-out",
+      "otherClub": "Annecy"
+    },
+    {
+      "number": null,
+      "player": "esc9xy",
+      "status": "loaned-out",
+      "otherClub": "Boulogne",
+      "otherTeam": "boulogne"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Watford_F.C._season
+# verified: false
+# captain: Troy Deeney
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Heurelho Gomes|GK|Brazil|wiki=Heurelho Gomes
+2|Daryl Janmaat|DF|Netherlands|wiki=Daryl Janmaat
+3|Miguel Britos|DF|Uruguay|wiki=Miguel Britos
+4|Younès Kaboul|DF|France|wiki=Younès Kaboul
+5|Sebastian Prödl|DF|Austria|wiki=Sebastian Prödl
+6|Adrian Mariappa|DF|Jamaica|wiki=Adrian Mariappa
+7|Gerard Deulofeu|FW|Spain|wiki=Gerard Deulofeu
+7|Nordin Amrabat|MF|Morocco|wiki=Nordin Amrabat
+8|Tom Cleverley|MF|England|wiki=Tom Cleverley
+9|Troy Deeney|FW|England|wiki=Troy Deeney
+10|Isaac Success|FW|Nigeria|wiki=Isaac Success
+11|Richarlison|FW|Brazil|wiki=Richarlison
+12|Didier Ndong|MF|Gabon|wiki=Didier Ibrahim Ndong|club=Sunderland
+13|Molla Wagué|DF|Mali|wiki=Molla Wagué|club=Udinese
+14|Nathaniel Chalobah|MF|England|wiki=Nathaniel Chalobah
+15|Craig Cathcart|DF|Northern Ireland|wiki=Craig Cathcart
+16|Abdoulaye Doucouré|MF|France|wiki=Abdoulaye Doucouré
+17|Jerome Sinclair|FW|England|wiki=Jerome Sinclair
+18|Andre Gray|FW|England|wiki=Andre Gray
+19|Will Hughes|MF|England|wiki=Will Hughes
+20|Dodi Lukebakio|MF|Belgium|wiki=Dodi Lukebakio
+20|Mauro Zárate|FW|Argentina|wiki=Mauro Zárate
+21|Kiko Femenía|DF|Spain|wiki=Kiko Femenía
+22|Marvin Zeegelaar|DF|Netherlands|wiki=Marvin Zeegelaar
+23|Ben Watson|MF|England|wiki=Ben Watson (footballer, born July 1985)
+25|José Holebas|DF|Greece|wiki=José Holebas
+27|Christian Kabasele|DF|Belgium|wiki=Christian Kabasele
+28|André Carrillo|MF|Peru|wiki=André Carrillo|club=Benfica
+29|Étienne Capoue|MF|France|wiki=Étienne Capoue
+30|Costel Pantilimon|GK|Romania|wiki=Costel Pantilimon
+30|Orestis Karnezis|GK|Greece|wiki=Orestis Karnezis|club=Udinese
+31|Tommie Hoban|DF|Republic of Ireland|wiki=Tommie Hoban
+33|Stefano Okaka|FW|Italy|wiki=Stefano Okaka
+35|Daniel Bachmann|GK|Austria|wiki=Daniel Bachmann
+37|Roberto Pereyra|MF|Argentina|wiki=Roberto Pereyra

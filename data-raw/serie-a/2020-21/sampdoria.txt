@@ -1,0 +1,58 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_UC_Sampdoria_season
+# verified: false
+# captain: Fabio Quagliarella
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Emil Audero|GK|Italy|wiki=Emil Audero
+2|Kaique Rocha|DF|Brazil|wiki=Kaique Rocha
+3|Tommaso Augello|DF|Italy|wiki=Tommaso Augello
+4|Ronaldo Vieira|MF|England|wiki=Ronaldo Vieira (footballer, born 1998)
+5|Adrien Silva|MF|Portugal|wiki=Adrien Silva
+5|Jeff Chabot|DF|Germany|wiki=Jeff Chabot
+6|Albin Ekdal|MF|Sweden|wiki=Albin Ekdal
+8|Valerio Verre|MF|Italy|wiki=Valerio Verre
+9|Ernesto Torregrossa|FW|Italy|wiki=Ernesto Torregrossa|club=Brescia
+9|Federico Bonazzoli|FW|Italy|wiki=Federico Bonazzoli
+10|Keita Baldé|FW|Senegal|wiki=Keita Baldé|club=Monaco
+11|Gastón Ramírez|MF|Uruguay|wiki=Gastón Ramírez
+12|Fabio Depaoli|DF|Italy|wiki=Fabio Depaoli
+14|Jakub Jankto|MF|Czech Republic|wiki=Jakub Jankto
+15|Omar Colley|DF|Gambia|wiki=Omar Colley
+16|Kristoffer Askildsen|MF|Norway|wiki=Kristoffer Askildsen
+18|Morten Thorsby|MF|Norway|wiki=Morten Thorsby
+19|Vasco Regini|DF|Italy|wiki=Vasco Regini
+20|Antonino La Gumina|FW|Italy|wiki=Antonino La Gumina
+21|Lorenzo Tonelli|DF|Italy|wiki=Lorenzo Tonelli
+22|Maya Yoshida|DF|Japan|wiki=Maya Yoshida
+23|Manolo Gabbiadini|FW|Italy|wiki=Manolo Gabbiadini
+24|Bartosz Bereszyński|DF|Poland|wiki=Bartosz Bereszyński
+25|Alex Ferrari|DF|Italy|wiki=Alex Ferrari (footballer)
+26|Mehdi Léris|MF|France|wiki=Mehdi Léris
+27|Fabio Quagliarella|FW|Italy|wiki=Fabio Quagliarella
+29|Nicola Murru|DF|Italy|wiki=Nicola Murru
+30|Nicola Ravaglia|GK|Italy|wiki=Nicola Ravaglia
+34|Karlo Letica|GK|Croatia|wiki=Karlo Letica|club=Club Brugge
+35|Lorenzo Avogadri|GK|Italy|club=Atalanta
+38|Mikkel Damsgaard|MF|Denmark|wiki=Mikkel Damsgaard
+87|Antonio Candreva|MF|Italy|wiki=Antonio Candreva|club=Inter Milan
+91|Andrea Bertolacci|MF|Italy|wiki=Andrea Bertolacci
+99|Nik Prelec|FW|Slovenia|wiki=Nik Prelec
+[loaned-out]
+-|Andrea Tessiore|MF|Italy|wiki=Andrea Tessiore|club=Vis Pesaro
+-|Antonio Di Nardo|FW|Italy|wiki=Antonio Di Nardo (footballer, born 1998)|club=Arezzo
+-|Antonio Palumbo|MF|Italy|wiki=Antonio Palumbo|club=Ternana
+-|Axel Campeol|DF|Italy|wiki=Axel Campeol|club=Grosseto
+-|Carlo Romei|DF|Italy|wiki=Carlo Romei|club=Potenza
+-|Cristian Hadžiosmanović|DF|Montenegro|wiki=Cristian Hadžiosmanović|club=Casertana
+-|Erik Gerbi|FW|Italy|wiki=Erik Gerbi|club=Teramo
+-|Felice D'Amico|FW|Italy|wiki=Felice D'Amico|club=Pro Sesto
+-|Gianluca Caprari|FW|Italy|wiki=Gianluca Caprari|club=Benevento
+-|Ibourahima Baldé|FW|Senegal|club=Foggia
+-|Jeison Murillo|DF|Colombia|wiki=Jeison Murillo|club=Celta
+-|Leonardo Benedetti|DF|Italy|wiki=Leonardo Benedetti|club=Vis Pesaro
+-|Lorenzo Sabattini|MF|Italy|club=Imolese
+-|Matteo Raspa|GK|Italy|club=Ravenna
+-|Matteo Stoppa|FW|Italy|wiki=Matteo Stoppa|club=Pistoiese
+-|Ognjen Stijepović|FW|Montenegro|wiki=Ognjen Stijepović|club=Grosseto
+-|Tommaso Farabegoli|DF|Italy|wiki=Tommaso Farabegoli|club=Feralpisalò
+-|Wladimiro Falcone|GK|Italy|wiki=Wladimiro Falcone|club=Cosenza

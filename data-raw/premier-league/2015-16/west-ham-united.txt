@@ -1,0 +1,30 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_West_Ham_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Darren Randolph|GK|Republic of Ireland|wiki=Darren Randolph
+2|Winston Reid|DF|New Zealand|wiki=Winston Reid
+3|Aaron Cresswell|DF|England|wiki=Aaron Cresswell
+4|Alex Song|MF|Cameroon|wiki=Alex Song
+5|James Tomkins|DF|England|wiki=James Tomkins (footballer)
+8|Cheikhou Kouyaté|MF|Senegal|wiki=Cheikhou Kouyaté
+9|Andy Carroll|FW|England|wiki=Andy Carroll
+11|Enner Valencia|FW|Ecuador|wiki=Enner Valencia
+13|Adrián|GK|Spain|wiki=Adrián (footballer)
+14|Pedro Obiang|MF|Spain|wiki=Pedro Obiang
+15|Diafra Sakho|FW|Senegal|wiki=Diafra Sakho
+16|Mark Noble|MF|England|wiki=Mark Noble
+17|Joey O'Brien|DF|Republic of Ireland|wiki=Joey O'Brien
+19|James Collins|DF|Wales|wiki=James Collins (footballer, born 1983)
+20|Victor Moses|MF|Nigeria|wiki=Victor Moses
+21|Angelo Ogbonna|DF|Italy|wiki=Angelo Ogbonna
+22|Sam Byram|DF|England|wiki=Sam Byram
+25|Doneil Henry|DF|Canada|wiki=Doneil Henry
+27|Dimitri Payet|MF|France|wiki=Dimitri Payet
+28|Manuel Lanzini|MF|Argentina|wiki=Manuel Lanzini
+29|Emmanuel Emenike|FW|Nigeria|wiki=Emmanuel Emenike
+30|Michail Antonio|MF|England|wiki=Michail Antonio
+32|Reece Burke|DF|England|wiki=Reece Burke
+33|Stephen Hendrie|DF|Scotland|wiki=Stephen Hendrie
+34|Raphael Spiegel|GK|Switzerland|wiki=Raphael Spiegel
+35|Reece Oxford|DF|England|wiki=Reece Oxford

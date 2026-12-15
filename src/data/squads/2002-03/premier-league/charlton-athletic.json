@@ -1,0 +1,152 @@
+{
+  "season": "2002-03",
+  "competition": "premier-league",
+  "team": "charlton-athletic",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Charlton_Athletic_F.C._season",
+  "verified": false,
+  "captain": "q7kayb",
+  "entries": [
+    {
+      "number": 1,
+      "player": "3xqf6y",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kvg59t",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "d7hp8z",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "q7kayb",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "bm4npw",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "g89bvw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rp2z4x",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "593cj7",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "p8q635",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mbkz29",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qkaaen",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "apxqw5",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "smymem",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "wn7chw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jpyvxs",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "c7az5c",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "w2gy65",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "jbzzgb",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vk4cbs",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dapw9a",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "t9hvbr",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "q4tj37",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "qr9pwp",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ehtphb",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "mwyxfb",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "yw3f5x",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vzmeka",
+      "status": "left",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 14,
+      "player": "m7bcfh",
+      "status": "left"
+    }
+  ]
+}

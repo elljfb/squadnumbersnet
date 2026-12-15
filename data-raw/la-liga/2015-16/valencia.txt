@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Valencia_CF_season
+# verified: false
+# captain: Diego Alves
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Diego Alves|GK|Brazil|wiki=Diego Alves
+2|João Cancelo|DF|Portugal|wiki=João Cancelo
+3|Rúben Vezo|DF|Portugal|wiki=Rúben Vezo
+4|Aderlan Santos|DF|Brazil|wiki=Aderlan Santos
+5|Shkodran Mustafi|DF|Germany|wiki=Shkodran Mustafi
+6|Guilherme Siqueira|DF|Brazil|wiki=Guilherme Siqueira|club=Atlético Madrid
+6|Lucas Orbán|DF|Argentina|wiki=Lucas Orbán
+7|Álvaro Negredo|FW|Spain|wiki=Álvaro Negredo
+8|Sofiane Feghouli|MF|Algeria|wiki=Sofiane Feghouli
+9|Paco Alcácer|FW|Spain|wiki=Paco Alcácer
+10|Dani Parejo|MF|Spain|wiki=Dani Parejo
+11|Pablo Piatti|MF|Argentina|wiki=Pablo Piatti
+12|Danilo|MF|Brazil|wiki=Danilo Barbosa|club=Braga
+13|Jaume Domènech|GK|Spain|wiki=Jaume Domènech
+14|José Luis Gayà|DF|Spain|wiki=José Luis Gayà
+15|Enzo Pérez|MF|Argentina|wiki=Enzo Pérez
+16|Zakaria Bakkali|MF|Belgium|wiki=Zakaria Bakkali
+17|Rodrigo|FW|Spain|wiki=Rodrigo (footballer, born 1991)
+18|Javi Fuego|MF|Spain|wiki=Javi Fuego
+19|Antonio Barragán|DF|Spain|wiki=Antonio Barragán
+20|Rodrigo De Paul|MF|Argentina|wiki=Rodrigo De Paul
+21|André Gomes|MF|Portugal|wiki=André Gomes
+22|Santi Mina|FW|Spain|wiki=Santi Mina
+23|Aymen Abdennour|DF|Tunisia|wiki=Aymen Abdennour
+24|Denis Cheryshev|MF|Russia|wiki=Denis Cheryshev|club=Real Madrid
+25|Mathew Ryan|GK|Australia|wiki=Mathew Ryan
+28|Tropi|MF|Spain|wiki=Tropi (footballer)
+29|Wilfried Zahibo|MF|France|wiki=Wilfried Zahibo
+30|Fran Villalba|MF|Spain|wiki=Fran Villalba
+31|Ibrahim Diallo|DF|Mali|wiki=Ibrahim Diallo (footballer)
+34|Sito|MF|Spain|wiki=Sito (footballer, born 1996)
+36|Toni Lato|DF|Spain|wiki=Toni Lato
+37|Rafa Mir|FW|Spain|wiki=Rafa Mir
+45|Iban Salvador|FW|Equatorial Guinea|wiki=Iban Salvador
+[loaned-out]
+-|Fede Cartabia|MF|Argentina|wiki=Federico Cartabia|club=Deportivo La Coruña
+-|Nando García|MF|Spain|wiki=Fernando García Puchades|club=Córdoba
+-|Robert|MF|Spain|wiki=Robert Ibáñez|club=Granada
+-|Salva Ruiz|DF|Spain|wiki=Salvador Ruiz (footballer)|club=Granada
+-|Vinícius Araújo|FW|Brazil|wiki=Vinícius Araújo|club=Cruzeiro
+-|Yoel|GK|Spain|wiki=Yoel Rodríguez Oterino|club=Rayo Vallecano

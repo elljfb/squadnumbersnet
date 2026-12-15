@@ -1,0 +1,177 @@
+{
+  "season": "2007-08",
+  "competition": "la-liga",
+  "team": "villarreal",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Villarreal_CF_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "82ws8m",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "5j3yvc",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "5dd5dp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "x2b5vv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "z2cwh7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "c3zb9t",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "z894jw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kx8rmp",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "w5dydm",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "bxqw56",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "wkjh7m",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "nentmq",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zhz6bg",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "34msvk",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "zdyjy3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wyvpc4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hp8evn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7zhjbd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mev2ca",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9e2d64",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "sk5hcy",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mh7k3h",
+      "status": "squad",
+      "otherClub": "Hammarby"
+    },
+    {
+      "number": 26,
+      "player": "sc68q9",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "pdf8hq",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "je4j7k",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "xdpmrt",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "7cg637",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "e9nq65",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "gta8bq",
+      "status": "left",
+      "otherClub": "Boca Juniors"
+    },
+    {
+      "number": 23,
+      "player": "tg6rc5",
+      "status": "left",
+      "otherClub": "Real Betis",
+      "otherTeam": "betis"
+    },
+    {
+      "number": 24,
+      "player": "6v3c54",
+      "status": "left",
+      "otherClub": "Lille",
+      "otherTeam": "lille"
+    },
+    {
+      "number": 30,
+      "player": "8378vy",
+      "status": "left",
+      "otherClub": "Granada",
+      "otherTeam": "granada"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_AC_ChievoVerona_season
+# verified: false
+# captain: Sergio Pellissier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Christian Puggioni|GK|Italy|wiki=Christian Puggioni
+2|Dario Dainelli|DF|Italy|wiki=Dario Dainelli
+3|Marco Andreolli|DF|Italy|wiki=Marco Andreolli
+4|Nikos Spyropoulos|DF|Greece|wiki=Nikos Spyropoulos
+5|Roberto Guana|MF|Italy|wiki=Roberto Guana
+6|Marco Rigoni|MF|Italy|wiki=Marco Rigoni
+7|Felipe Seymour|MF|Chile|wiki=Felipe Seymour|club=Genoa
+8|Rinaldo Cruzado|MF|Peru|wiki=Rinaldo Cruzado
+9|Davide Moscardelli|FW|Italy|wiki=Davide Moscardelli
+10|Luciano|MF|Brazil|wiki=Luciano Siqueira de Oliveira
+11|Mamadou Samassa|FW|Mali|wiki=Mamadou Samassa (footballer, born 1986)
+12|Boštjan Cesar|DF|Slovenia|wiki=Boštjan Cesar
+13|Bojan Jokić|DF|Slovenia|wiki=Bojan Jokić
+14|Isaac Cofie|MF|Ghana|wiki=Isaac Cofie
+16|Luca Rigoni|MF|Italy|wiki=Luca Rigoni
+17|David Di Michele|FW|Italy|wiki=David Di Michele
+17|Mario Sampirisi|DF|Italy|wiki=Mario Sampirisi|club=Genoa
+18|Lorenzo Squizzi|GK|Italy|wiki=Lorenzo Squizzi
+20|Gennaro Sardo|DF|Italy|wiki=Gennaro Sardo
+21|Nicolas Frey|DF|France|wiki=Nicolas Frey
+25|Kamil Vacek|MF|Czech Republic|wiki=Kamil Vacek
+26|Pavol Farkaš|DF|Slovakia|wiki=Pavol Farkaš
+27|Gabriel Hauche|FW|Argentina|wiki=Gabriel Hauche|club=Racing Club
+31|Sergio Pellissier|FW|Italy|wiki=Sergio Pellissier
+33|Paul Papp|DF|Romania|wiki=Paul Papp
+39|Adrian Stoian|MF|Romania|wiki=Adrian Stoian
+43|Alberto Paloschi|FW|Italy|wiki=Alberto Paloschi|club=Milan
+51|Francesco Acerbi|DF|Italy|wiki=Francesco Acerbi|club=Genoa
+54|Stefano Sorrentino|GK|Italy|wiki=Stefano Sorrentino
+56|Përparim Hetemaj|MF|Finland|wiki=Përparim Hetemaj
+77|Cyril Théréau|FW|France|wiki=Cyril Théréau
+88|Samir Ujkani|GK|Albania|wiki=Samir Ujkani|club=Palermo
+93|Boukary Dramé|DF|Senegal|wiki=Boukary Dramé
+-|Hristo Popadiyn|DF|Bulgaria|wiki=Hristo Popadiyn|club=Levski
+[loaned-out]
+2|Santiago Morero|DF|Argentina|wiki=Santiago Morero|club=Cesena
+11|Marcos de Paula|FW|Brazil|wiki=Marcos de Paula|club=Vercelli
+23|Sergio Viotti|GK|Italy|wiki=Sergio Viotti (footballer)|club=Cremonese
+50|Alessandro Bassoli|DF|Italy|wiki=Alessandro Bassoli|club=Südtirol
+-|Amadou Samb|FW|Senegal|wiki=Amadou Samb|club=Lumezzane
+-|Amedeo Benedetti|DF|Italy|wiki=Amedeo Benedetti (footballer)|club=Pisa
+-|Andrea La Selva|FW|Italy|club=Chieti
+-|Antimo Iunco|FW|Italy|wiki=Antimo Iunco|club=Bari
+-|Davide Tonani|FW|Italy|wiki=Davide Tonani|club=Fano
+-|Diego Farias|FW|Brazil|wiki=Diego Farias|club=Padova
+-|Ivan Fatić|DF|Montenegro|wiki=Ivan Fatić|club=Lecce
+-|Jordan Pedrocchi|MF|Italy|club=Chieti
+-|Lucas Finazzi|MF|Brazil|wiki=Lucas Finazzi|club=Brescia
+-|Luka Tomaš|DF|Croatia|club=Viareggio
+-|Marco Silvestri|GK|Italy|wiki=Marco Silvestri|club=Padova
+-|Massimo Zamparo|DF|Italy|club=Lumezzane
+-|Nestor Djengoue|DF|Cameroon|wiki=Nestor Djengoue|club=NK Zagreb
+-|Nicola Rigoni|MF|Italy|wiki=Nicola Rigoni|club=Vicenza
+-|Radoslav Kirilov|FW|Bulgaria|wiki=Radoslav Kirilov|club=Lumezzane
+-|Roberto Inglese|FW|Italy|wiki=Roberto Inglese|club=Lumezzane
+-|Salvatore Gallo|MF|Italy|wiki=Salvatore Gallo (footballer)|club=Lumezzane
+-|Valerio Anastasi|FW|Italy|wiki=Valerio Anastasi|club=Santarcangelo

@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/1993%E2%80%9394_Wimbledon_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Hans Segers|GK|Netherlands|wiki=Hans Segers
+2|Warren Barton|DF|England|wiki=Warren Barton
+3|Brian McAllister|DF|Scotland|wiki=Brian McAllister
+4|Vinnie Jones|MF|England|wiki=Vinnie Jones
+5|Dean Blackwell|DF|England|wiki=Dean Blackwell
+6|Scott Fitzgerald|DF|Republic of Ireland|wiki=Scott Fitzgerald (footballer, born 1969)
+7|Andy Clarke|FW|England|wiki=Andy Clarke (footballer)
+8|Robbie Earle|MF|England|wiki=Robbie Earle
+9|John Fashanu|FW|England|wiki=John Fashanu
+10|Dean Holdsworth|FW|England|wiki=Dean Holdsworth
+11|Paul Miller|MF|England|wiki=Paul Miller (footballer, born 1968)
+12|Steve Anthrobus|FW|England|wiki=Steve Anthrobus
+14|Gerald Dobbs|DF|England|wiki=Gerald Dobbs
+15|John Scales|DF|England|wiki=John Scales
+16|Paul McGee|FW|Republic of Ireland|wiki=Paul McGee (footballer, born 1968)
+17|Roger Joseph|DF|England|wiki=Roger Joseph
+18|Steve Talboys|MF|England|wiki=Steve Talboys
+19|Stewart Castledine|MF|England|wiki=Stewart Castledine
+20|Marcus Gayle|FW|England|wiki=Marcus Gayle
+21|Chris Perry|DF|England|wiki=Chris Perry (English footballer)
+22|Aidan Newhouse|MF|England|wiki=Aidan Newhouse
+23|Neil Sullivan|GK|England|wiki=Neil Sullivan
+24|Peter Fear|MF|England|wiki=Peter Fear
+25|Leighton Allen|FW|England|wiki=Leighton Allen
+26|Neal Ardley|MF|England|wiki=Neal Ardley
+27|Justin Skinner|DF|England|wiki=Justin Skinner (footballer, born 1972)
+29|Grant Payne|FW|England
+30|Mark Thomas|MF|England
+31|Marc Cable|DF|England
+32|Neil Fairbairn|GK|England
+33|Gary Elkins|DF|England|wiki=Gary Elkins (footballer)
+35|Alan Kimble|DF|England|wiki=Alan Kimble
+36|Gary Blissett|FW|England|wiki=Gary Blissett
+[left]
+20|Lawrie Sanchez|MF|Northern Ireland|wiki=Lawrie Sanchez|club=Swindon Town
+34|Greg Berry|MF|England|wiki=Greg Berry|club=Millwall
+37|Perry Digweed|GK|England|wiki=Perry Digweed|club=Watford

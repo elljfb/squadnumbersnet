@@ -1,0 +1,190 @@
+{
+  "season": "2021-22",
+  "competition": "la-liga",
+  "team": "getafe",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Getafe_CF_season",
+  "verified": false,
+  "captain": "2xswt7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "zanvaz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "2xswt7",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8shygf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4bpmh9",
+      "status": "squad",
+      "otherClub": "Boston River"
+    },
+    {
+      "number": 5,
+      "player": "ae29nc",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 6,
+      "player": "pq4nrj",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 7,
+      "player": "ybpjpd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "rbp26a",
+      "status": "squad",
+      "otherClub": "Atlético de Madrid"
+    },
+    {
+      "number": 10,
+      "player": "scsnas",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mdp8br",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "r5eset",
+      "status": "squad",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": 13,
+      "player": "6xd3mw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "c2bc8h",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "k883gn",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 16,
+      "player": "5zd9bd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "aqwmew",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "z52bpj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "4zsstr",
+      "status": "squad",
+      "otherClub": "Celta"
+    },
+    {
+      "number": 20,
+      "player": "wmwgry",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "jsna5q",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "a7d3nj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mx482w",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "n5bj2j",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 25,
+      "player": "h4znjk",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 27,
+      "player": "whr23a",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "h4wc7b",
+      "status": "loaned-out",
+      "otherClub": "Eibar",
+      "otherTeam": "eibar"
+    },
+    {
+      "number": null,
+      "player": "2g7ynm",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "k263z7",
+      "status": "loaned-out",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": null,
+      "player": "229kn5",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "44a5vy",
+      "status": "loaned-out",
+      "otherClub": "Racing Santander",
+      "otherTeam": "racing-santander"
+    },
+    {
+      "number": null,
+      "player": "dns94e",
+      "status": "loaned-out",
+      "otherClub": "Burgos"
+    }
+  ]
+}

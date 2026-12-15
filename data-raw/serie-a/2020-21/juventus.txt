@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Juventus_FC_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Wojciech Szczęsny|GK|Poland|wiki=Wojciech Szczęsny
+2|Mattia De Sciglio|DF|Italy|wiki=Mattia De Sciglio
+3|Giorgio Chiellini|DF|Italy|wiki=Giorgio Chiellini
+4|Matthijs de Ligt|DF|Netherlands|wiki=Matthijs de Ligt
+5|Arthur|MF|Brazil|wiki=Arthur Melo
+6|Sami Khedira|MF|Germany|wiki=Sami Khedira
+7|Cristiano Ronaldo|FW|Portugal|wiki=Cristiano Ronaldo
+8|Aaron Ramsey|MF|Wales|wiki=Aaron Ramsey
+9|Álvaro Morata|FW|Spain|wiki=Álvaro Morata
+10|Paulo Dybala|FW|Argentina|wiki=Paulo Dybala
+11|Douglas Costa|FW|Brazil|wiki=Douglas Costa
+12|Alex Sandro|DF|Brazil|wiki=Alex Sandro
+13|Danilo|DF|Brazil|wiki=Danilo (footballer, born July 1991)
+14|Weston McKennie|MF|United States|wiki=Weston McKennie
+16|Juan Cuadrado|DF|Colombia|wiki=Juan Cuadrado
+19|Leonardo Bonucci|DF|Italy|wiki=Leonardo Bonucci
+22|Federico Chiesa|MF|Italy|wiki=Federico Chiesa
+25|Adrien Rabiot|MF|France|wiki=Adrien Rabiot
+28|Merih Demiral|DF|Turkey|wiki=Merih Demiral
+30|Rodrigo Bentancur|MF|Uruguay|wiki=Rodrigo Bentancur
+31|Carlo Pinsoglio|GK|Italy|wiki=Carlo Pinsoglio
+33|Federico Bernardeschi|MF|Italy|wiki=Federico Bernardeschi
+34|Marco Da Graca|FW|Italy|wiki=Marco Da Graca
+36|Alessandro Di Pardo|DF|Italy|wiki=Alessandro Di Pardo
+37|Radu Drăgușin|DF|Romania|wiki=Radu Drăgușin
+38|Gianluca Frabotta|DF|Italy|wiki=Gianluca Frabotta
+39|Manolo Portanova|MF|Italy|wiki=Manolo Portanova
+40|Giacomo Vrioni|FW|Albania|wiki=Giacomo Vrioni
+41|Nicolò Fagioli|MF|Italy|wiki=Nicolò Fagioli
+44|Dejan Kulusevski|MF|Sweden|wiki=Dejan Kulusevski
+50|Hamza Rafia|FW|Tunisia|wiki=Hamza Rafia
+52|Wesley|DF|Brazil|wiki=Wesley David de Oliveira Andrade
+53|Félix Correia|FW|Portugal|wiki=Félix Correia
+77|Gianluigi Buffon|GK|Italy|wiki=Gianluigi Buffon

@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Atalanta_BC_season
+# verified: false
+# captain: Rafael Tolói
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Juan Musso|GK|Argentina|wiki=Juan Musso
+2|Rafael Tolói|DF|Italy|wiki=Rafael Tolói
+3|Joakim Mæhle|DF|Denmark|wiki=Joakim Mæhle
+6|José Luis Palomino|DF|Argentina|wiki=José Luis Palomino
+7|Sam Lammers|FW|Netherlands|wiki=Sam Lammers
+7|Teun Koopmeiners|MF|Netherlands|wiki=Teun Koopmeiners
+8|Robin Gosens|DF|Germany|wiki=Robin Gosens
+9|Luis Muriel|FW|Colombia|wiki=Luis Muriel
+10|Jérémie Boga|MF|Ivory Coast|wiki=Jérémie Boga|club=Sassuolo
+11|Remo Freuler|MF|Switzerland|wiki=Remo Freuler
+13|Giuseppe Pezzella|DF|Italy|wiki=Giuseppe Pezzella|club=Parma
+15|Marten de Roon|MF|Netherlands|wiki=Marten de Roon
+18|Ruslan Malinovskyi|MF|Ukraine|wiki=Ruslan Malinovskyi
+19|Berat Djimsiti|DF|Albania|wiki=Berat Djimsiti
+20|Valentin Mihăilă|FW|Romania|wiki=Valentin Mihăilă|club=Parma
+28|Merih Demiral|DF|Turkey|wiki=Merih Demiral|club=Juventus
+31|Francesco Rossi|GK|Italy|wiki=Francesco Rossi (footballer, born 1991)
+32|Matteo Pessina|MF|Italy|wiki=Matteo Pessina
+33|Hans Hateboer|DF|Netherlands|wiki=Hans Hateboer
+42|Giorgio Scalvini|DF|Italy|wiki=Giorgio Scalvini
+44|Andrea Oliveri|MF|Italy|wiki=Andrea Oliveri
+45|Federico Zuccon|MF|Italy|wiki=Federico Zuccon
+46|Giorgio Cittadini|DF|Italy|wiki=Giorgio Cittadini
+47|Tommaso Bertini|GK|Italy|wiki=Tommaso Bertini
+48|Simone Panada|MF|Italy|wiki=Simone Panada
+49|Samuel Giovane|MF|Italy|wiki=Samuel Giovane
+50|Tommaso De Nipoti|FW|Italy|wiki=Tommaso De Nipoti
+51|Alassane Sidibe|MF|Ivory Coast|wiki=Alassane Sidibe
+57|Marco Sportiello|GK|Italy|wiki=Marco Sportiello
+59|Aleksei Miranchuk|MF|Russia|wiki=Aleksei Miranchuk
+66|Matteo Lovato|DF|Italy|wiki=Matteo Lovato
+72|Josip Iličić|FW|Slovenia|wiki=Josip Iličić
+77|Davide Zappacosta|DF|Italy|wiki=Davide Zappacosta
+88|Mario Pašalić|MF|Croatia|wiki=Mario Pašalić
+91|Duván Zapata|FW|Colombia|wiki=Duván Zapata
+99|Moustapha Cissé|FW|Guinea|wiki=Moustapha Cissé
+99|Roberto Piccoli|FW|Italy|wiki=Roberto Piccoli

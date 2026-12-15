@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Leicester_City_F.C._season
+# verified: false
+# captain: Matt Elliott
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tim Flowers|GK|England|wiki=Tim Flowers
+2|Gary Rowett|DF|England|wiki=Gary Rowett
+3|Frank Sinclair|DF|Jamaica|wiki=Frank Sinclair
+4|Gerry Taggart|DF|Northern Ireland|wiki=Gerry Taggart
+6|Muzzy Izzet|MF|Turkey|wiki=Muzzy Izzet
+7|Matt Jones|MF|Wales|wiki=Matt Jones (footballer, born 1980)
+8|Robbie Savage|MF|Wales|wiki=Robbie Savage
+9|Darren Eadie|FW|England|wiki=Darren Eadie
+11|Steve Guppy|MF|England|wiki=Steve Guppy
+12|Simon Royce|GK|England|wiki=Simon Royce
+13|Arnar Gunnlaugsson|FW|Iceland|wiki=Arnar Gunnlaugsson
+14|Callum Davidson|DF|Scotland|wiki=Callum Davidson
+16|Stuart Campbell|MF|Scotland|wiki=Stuart Campbell (footballer)|club=Grimsby Town
+17|Stefan Oakes|MF|England|wiki=Stefan Oakes
+18|Matt Elliott|DF|Scotland|wiki=Matt Elliott (footballer)
+20|Trevor Benjamin|FW|Jamaica|wiki=Trevor Benjamin
+21|Dean Sturridge|FW|England|wiki=Dean Sturridge
+22|Ade Akinbiyi|FW|Nigeria|wiki=Ade Akinbiyi
+23|Richard Cresswell|FW|England|wiki=Richard Cresswell
+24|Andrew Impey|MF|England|wiki=Andrew Impey
+25|Junior Lewis|MF|England|wiki=Junior Lewis
+26|Lee Marshall|DF|England|wiki=Lee Marshall (footballer, born 1979)
+28|Lawrie Dudfield|FW|England|wiki=Lawrie Dudfield
+29|Damien Delaney|DF|Republic of Ireland|wiki=Damien Delaney
+30|Michael Price|GK|England|wiki=Michael Price (footballer, born 1983)
+32|Matt Piper|MF|England|wiki=Matt Piper
+33|Ian Andrews|GK|England|wiki=Ian Andrews
+35|Kevin Ellison|FW|England|wiki=Kevin Ellison (footballer)
+45|Tim McCann|MF|Northern Ireland
+46|Jordan Stewart|DF|England|wiki=Jordan Stewart (footballer, born 1982)
+[left]
+5|Steve Walsh|DF|England|wiki=Steve Walsh (footballer)|club=Norwich City
+7|Neil Lennon|MF|Northern Ireland|wiki=Neil Lennon|club=Celtic
+10|Roberto Mancini|FW|Italy|wiki=Roberto Mancini
+10|Stan Collymore|FW|England|wiki=Stan Collymore|club=Bradford City
+15|Phil Gilchrist|MF|England|wiki=Phil Gilchrist|club=West Bromwich Albion
+21|Billy McKinlay|MF|Scotland|wiki=Billy McKinlay|club=Blackburn Rovers
+25|Stuart Wilson|MF|England|wiki=Stuart Wilson (footballer)|club=Cambridge United
+27|Tony Cottee|FW|England|wiki=Tony Cottee|club=Norwich City

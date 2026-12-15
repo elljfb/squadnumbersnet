@@ -1,0 +1,36 @@
+# source: https://it.wikipedia.org/wiki/Turn-_und_Sportgemeinschaft_1899_Hoffenheim_2025-2026
+# verified: false
+# captain: Oliver Baumann
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Oliver Baumann|GK|Germany|wiki=Oliver Baumann
+2|Robin Hranáč|DF|Czech Republic|wiki=Robin Hranáč
+5|Ozan Kabak|DF|Turkey|wiki=Ozan Kabak
+6|Grischa Prömel|MF|Germany|wiki=Grischa Prömel
+7|Leon Avdullahu|MF|Switzerland|wiki=Leon Avdullahu
+8|Dennis Geiger|MF|Germany|wiki=Dennis Geiger (footballer, born 1998)
+9|Ihlas Bebou|FW|Togo|wiki=Ihlas Bebou
+10|Muhammed Damar|FW|Germany|wiki=Muhammed Damar
+11|Fisnik Asllani|FW|Kosovo|wiki=Fisnik Asllani
+13|Bernardo|DF|Brazil|wiki=Bernardo (footballer, born 1995)
+15|Valentin Gendrey|DF|France|wiki=Valentin Gendrey
+17|Umut Tohumcu|MF|Germany|wiki=Umut Tohumcu
+18|Wouter Burger|MF|Netherlands|wiki=Wouter Burger
+19|Tim Lemperle|FW|Germany|wiki=Tim Lemperle
+20|Cole Campbell|FW|United States|wiki=Cole Campbell
+21|Albian Hajdari|DF|Switzerland|wiki=Albian Hajdari
+22|Alexander Prass|MF|Austria|wiki=Alexander Prass
+23|Adam Hložek|FW|Czech Republic|wiki=Adam Hložek
+24|David Mokwa|FW|France
+25|Kevin Akpoguma|DF|Nigeria|wiki=Kevin Akpoguma
+27|Andrej Kramarić|FW|Croatia|wiki=Andrej Kramarić
+28|Kōki Machida|DF|Japan|wiki=Kōki Machida
+29|Bazoumana Touré|FW|Ivory Coast|wiki=Bazoumana Touré
+33|Max Moerstedt|FW|Germany|wiki=Max Moerstedt
+34|Vladimír Coufal|DF|Czech Republic|wiki=Vladimír Coufal
+36|Lúkas Petersson|GK|Iceland
+37|Luca Philipp|GK|Germany
+40|Hennes Behrens|MF|Germany
+[left]
+35|Arthur Chaves|DF|Brazil|wiki=Arthur Chaves

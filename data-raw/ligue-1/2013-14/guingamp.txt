@@ -1,0 +1,36 @@
+# source: https://it.wikipedia.org/wiki/En_Avant_de_Guingamp_2013-2014
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Hugo Guichard|GK|France
+3|Paul Babiloni|DF|France
+4|Baïssama Sankoh|DF|Guinea|wiki=Baïssama Sankoh
+5|Moustapha Diallo|MF|Senegal|wiki=Moustapha Diallo (footballer, born 1986)
+6|Jonathan Martins Pereira|DF|France|wiki=Jonathan Martins Pereira
+7|Dorian Lévêque|DF|France|wiki=Dorian Lévêque
+8|Claudio Beauvue|MF|France|wiki=Claudio Beauvue
+9|Mustapha Yatabaré|FW|Mali|wiki=Mustapha Yatabaré
+10|Younousse Sankharé|MF|France|wiki=Younousse Sankharé
+11|Steeven Langil|MF|France|wiki=Steeven Langil
+13|Christophe Mandanne|FW|France|wiki=Christophe Mandanne
+14|Ladislas Douniama|FW|France|wiki=Ladislas Douniama
+15|Jérémy Sorbon|DF|France|wiki=Jérémy Sorbon
+16|Guy N'dy Assembé|GK|Cameroon|wiki=Guy Ndy Assembé
+17|Rachid Alioui|FW|Morocco|wiki=Rachid Alioui
+18|Lionel Mathis|FW|France|wiki=Lionel Mathis
+19|Grégory Cerdan|DF|France|wiki=Grégory Cerdan
+20|Laurent Dos Santos|MF|France|wiki=Laurent Dos Santos
+22|Arthur Delalande|DF|France
+23|Mana Dembélé|FW|Mali|wiki=Mana Dembélé
+25|Reynald Lemaître|DF|France|wiki=Reynald Lemaître
+26|Thibault Giresse|MF|France|wiki=Thibault Giresse
+27|Mathéus Coradini Vivian|DF|Brazil|wiki=Matheus Vivian
+28|Fatih Atık|MF|France|wiki=Fatih Atik
+29|Christophe Kerbrat|DF|France|wiki=Christophe Kerbrat
+30|Mamadou Samassa|GK|Mali|wiki=Mamadou Samassa (footballer, born 1986)
+32|Karim Achahbar|MF|Morocco
+35|Julien Bègue|FW|France|wiki=Julien Bègue
+[left]
+10|Cédric Fauré|FW|France|wiki=Cédric Fauré
+21|Thierry Argelier|DF|France

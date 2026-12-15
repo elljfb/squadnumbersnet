@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Arsenal_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Wojciech Szczęsny|GK|Poland|wiki=Wojciech Szczęsny
+2|Mathieu Debuchy|DF|France|wiki=Mathieu Debuchy
+3|Kieran Gibbs|DF|England|wiki=Kieran Gibbs
+4|Per Mertesacker|DF|Germany|wiki=Per Mertesacker
+5|Gabriel Paulista|DF|Brazil|wiki=Gabriel Paulista
+6|Laurent Koscielny|DF|France|wiki=Laurent Koscielny
+7|Tomáš Rosický|MF|Czech Republic|wiki=Tomáš Rosický
+8|Mikel Arteta|MF|Spain|wiki=Mikel Arteta
+10|Jack Wilshere|MF|England|wiki=Jack Wilshere
+11|Mesut Özil|MF|Germany|wiki=Mesut Özil
+12|Olivier Giroud|FW|France|wiki=Olivier Giroud
+13|David Ospina|GK|Colombia|wiki=David Ospina
+14|Theo Walcott|FW|England|wiki=Theo Walcott
+15|Alex Oxlade-Chamberlain|MF|England|wiki=Alex Oxlade-Chamberlain
+16|Aaron Ramsey|MF|Wales|wiki=Aaron Ramsey
+17|Alexis Sánchez|FW|Chile|wiki=Alexis Sánchez
+18|Nacho Monreal|DF|Spain|wiki=Nacho Monreal
+19|Santi Cazorla|MF|Spain|wiki=Santi Cazorla
+20|Mathieu Flamini|MF|France|wiki=Mathieu Flamini
+21|Calum Chambers|DF|England|wiki=Calum Chambers
+22|Yaya Sanogo|FW|France|wiki=Yaya Sanogo
+23|Danny Welbeck|FW|England|wiki=Danny Welbeck
+24|Héctor Bellerín|DF|Spain|wiki=Héctor Bellerín
+25|Carl Jenkinson|DF|England|wiki=Carl Jenkinson
+26|Emiliano Martínez|GK|Argentina|wiki=Emiliano Martínez
+27|Serge Gnabry|FW|Germany|wiki=Serge Gnabry
+28|Joel Campbell|FW|Costa Rica|wiki=Joel Campbell
+32|Chuba Akpom|FW|England|wiki=Chuba Akpom
+33|Petr Čech|GK|Czech Republic|wiki=Petr Čech
+34|Francis Coquelin|MF|France|wiki=Francis Coquelin
+35|Mohamed Elneny|MF|Egypt|wiki=Mohamed Elneny
+37|Krystian Bielik|MF|Poland|wiki=Krystian Bielik
+42|Isaac Hayden|DF|England|wiki=Isaac Hayden
+45|Alex Iwobi|FW|Nigeria|wiki=Alex Iwobi
+-|Gedion Zelalem|MF|United States|wiki=Gedion Zelalem

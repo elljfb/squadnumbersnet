@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Fulham_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Bernd Leno|GK|Germany|wiki=Bernd Leno
+2|Kenny Tete|DF|Netherlands|wiki=Kenny Tete
+3|Calvin Bassey|DF|Nigeria|wiki=Calvin Bassey
+5|Joachim Andersen|DF|Denmark|wiki=Joachim Andersen (footballer)
+6|Harrison Reed|MF|England|wiki=Harrison Reed (footballer)
+7|Raúl Jiménez|FW|Mexico|wiki=Raúl Jiménez
+8|Harry Wilson|FW|Wales|wiki=Harry Wilson (footballer, born 1997)
+9|Rodrigo Muniz|FW|Brazil|wiki=Rodrigo Muniz (Brazilian footballer)
+10|Tom Cairney|MF|Scotland|wiki=Tom Cairney
+11|Adama Traoré|FW|Spain|wiki=Adama Traoré (footballer, born 1996)
+12|Carlos Vinícius|FW|Brazil|wiki=Carlos Vinícius
+15|Jorge Cuenca|DF|Spain|wiki=Jorge Cuenca
+16|Sander Berge|MF|Norway|wiki=Sander Berge
+17|Alex Iwobi|MF|Nigeria|wiki=Alex Iwobi
+18|Andreas Pereira|MF|Brazil|wiki=Andreas Pereira
+19|Reiss Nelson|FW|England|wiki=Reiss Nelson
+20|Saša Lukić|MF|Serbia|wiki=Saša Lukić
+21|Timothy Castagne|DF|Belgium|wiki=Timothy Castagne
+22|Willian|FW|Brazil|wiki=Willian (footballer, born 1988)
+23|Steven Benda|GK|Germany|wiki=Steven Benda
+24|Joshua King|MF|England|wiki=Joshua King (footballer, born 2007)
+28|Jay Stansfield|FW|England|wiki=Jay Stansfield
+30|Ryan Sessegnon|DF|England|wiki=Ryan Sessegnon
+31|Issa Diop|DF|France|wiki=Issa Diop (footballer)
+32|Emile Smith Rowe|MF|England|wiki=Emile Smith Rowe
+33|Antonee Robinson|DF|United States|wiki=Antonee Robinson
+47|Martial Godo|FW|Ivory Coast|wiki=Martial Godo

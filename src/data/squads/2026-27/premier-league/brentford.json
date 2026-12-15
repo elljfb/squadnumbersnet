@@ -1,0 +1,191 @@
+{
+  "season": "2026-27",
+  "competition": "premier-league",
+  "team": "brentford",
+  "asOf": "2026-08-28",
+  "source": "https://en.wikipedia.org/wiki/Brentford_F.C.",
+  "verified": false,
+  "captain": "x3856q",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r7a7n2",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "mp656e",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "9dxrf6",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "epjk9c",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "3kpr6b",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "dxktps",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "26mb77",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "j564nz",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "bx3shw",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "p2stxh",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "dgem5z",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ckyr9s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "58hgqw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "f78gtc",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "naybc9",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "dshbwj",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "y63bpc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "x3856q",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "bdmw7n",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "rsb3zq",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "fyamyf",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "88t96h",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "gehcwd",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "7qg7nf",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "me6j9h",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "6fxwtf",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "dr88gk",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "krvdm2",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "wq64zs",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "bjz56f",
+      "status": "loaned-out"
+    },
+    {
+      "number": 26,
+      "player": "6jvtn9",
+      "status": "loaned-out"
+    },
+    {
+      "number": 41,
+      "player": "ayp3g8",
+      "status": "loaned-out"
+    },
+    {
+      "number": 43,
+      "player": "xz2nbs",
+      "status": "loaned-out"
+    },
+    {
+      "number": 45,
+      "player": "jsstr3",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "q2vs8n",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "tj5ty4",
+      "status": "loaned-out"
+    }
+  ]
+}

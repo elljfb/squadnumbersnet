@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_UC_Sampdoria_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Luca Castellazzi|GK|Italy|wiki=Luca Castellazzi
+2|Fabio Lamorte|DF|Italy
+3|Reto Ziegler|DF|Switzerland|wiki=Reto Ziegler
+5|Pietro Accardi|DF|Italy|wiki=Pietro Accardi
+6|Stefano Lucchini|DF|Italy|wiki=Stefano Lucchini
+7|Daniele Mannini|MF|Italy|wiki=Daniele Mannini
+8|Luciano Zauri|DF|Italy|wiki=Luciano Zauri|club=Lazio
+9|Nicola Pozzi|FW|Italy|wiki=Nicola Pozzi|club=Empoli
+10|Giampaolo Pazzini|FW|Italy|wiki=Giampaolo Pazzini
+11|Stefan Šćepović|FW|Serbia|wiki=Stefan Šćepović|club=OFK Beograd
+12|Fernando Tissone|MF|Argentina|wiki=Fernando Tissone
+13|Marco Rossi|DF|Italy|wiki=Marco Rossi (footballer born 1987)|club=Parma
+14|Dieter Elsneg|MF|Austria|wiki=Dieter Elsneg|club=Frosinone
+15|Vasco Regini|DF|Italy|wiki=Vasco Regini
+16|Andrea Poli|MF|Italy|wiki=Andrea Poli
+17|Angelo Palombo|MF|Italy|wiki=Angelo Palombo
+18|Stefano Guberti|MF|Italy|wiki=Stefano Guberti|club=Roma
+19|Daniele Franceschini|MF|Italy|wiki=Daniele Franceschini
+20|Marco Padalino|MF|Switzerland|wiki=Marco Padalino
+21|Matteo Guardalben|GK|Italy|wiki=Matteo Guardalben
+22|Fabrizio Cacciatore|DF|Italy|wiki=Fabrizio Cacciatore
+23|Mario Cassano|GK|Italy|wiki=Mario Cassano|club=Piacenza
+27|Marco Costantino|GK|Italy|wiki=Marco Costantino|club=SPAL
+28|Daniele Gastaldello|DF|Italy|wiki=Daniele Gastaldello
+30|Marco Storari|GK|Italy|wiki=Marco Storari|club=Milan
+77|Franco Semioli|MF|Italy|wiki=Franco Semioli
+90|Emanuele Testardi|FW|Italy|wiki=Emanuele Testardi|club=Pescara
+91|Roberto Soriano|MF|Italy|wiki=Roberto Soriano
+92|Daniele Messina|DF|Italy|wiki=Daniele Messina
+99|Antonio Cassano|FW|Italy|wiki=Antonio Cassano
+[left]
+11|Claudio Bellucci|FW|Italy|wiki=Claudio Bellucci|club=Livorno
+23|Marius Stankevičius|DF|Lithuania|wiki=Marius Stankevičius|club=Sevilla
+30|Paolo Sammarco|MF|Italy|wiki=Paolo Sammarco|club=Udinese
+34|Daniele Dessena|MF|Italy|wiki=Daniele Dessena|club=Cagliari
+88|Salvatore Foti|FW|Italy|wiki=Salvatore Foti|club=Piacenza
+89|Guido Marilungo|FW|Italy|wiki=Guido Marilungo|club=Lecce
+90|Vincenzo Fiorillo|GK|Italy|wiki=Vincenzo Fiorillo|club=Reggina

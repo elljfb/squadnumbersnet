@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Sunderland_A.F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Craig Gordon|GK|Scotland|wiki=Craig Gordon
+2|Phil Bardsley|DF|Scotland|wiki=Phil Bardsley
+3|Kieran Richardson|DF|England|wiki=Kieran Richardson
+4|Michael Turner|DF|England|wiki=Michael Turner (footballer, born 1983)
+5|John Mensah|DF|Ghana|wiki=John Mensah
+6|Lee Cattermole|MF|England|wiki=Lee Cattermole
+7|Boudewijn Zenden|MF|Netherlands|wiki=Boudewijn Zenden
+8|Steed Malbranque|MF|France|wiki=Steed Malbranque
+9|Fraizer Campbell|FW|England|wiki=Fraizer Campbell
+10|Jordan Henderson|MF|England|wiki=Jordan Henderson
+11|Darren Bent|FW|England|wiki=Darren Bent
+11|Sulley Muntari|MF|Ghana|wiki=Sulley Muntari
+12|Marcos Angeleri|DF|Argentina|wiki=Marcos Angeleri
+14|Paulo da Silva|DF|Paraguay|wiki=Paulo da Silva
+15|Nedum Onuoha|DF|England|wiki=Nedum Onuoha
+16|Cristian Riveros|MF|Paraguay|wiki=Cristian Riveros
+17|Danny Welbeck|FW|England|wiki=Danny Welbeck
+18|David Meyler|MF|Republic of Ireland|wiki=David Meyler
+19|Titus Bramble|DF|England|wiki=Titus Bramble
+20|Andy Reid|MF|Republic of Ireland|wiki=Andy Reid (Irish footballer)
+22|Simon Mignolet|GK|Belgium|wiki=Simon Mignolet
+24|Trevor Carson|GK|Northern Ireland|wiki=Trevor Carson
+25|Jack Colback|MF|England|wiki=Jack Colback
+26|Jordan Cook|MF|England|wiki=Jordan Cook
+26|Martyn Waghorn|FW|England|wiki=Martyn Waghorn
+27|Ahmed Elmohamady|MF|Egypt|wiki=Ahmed Elmohamady
+28|Stéphane Sessègnon|MF|Benin|wiki=Stéphane Sessègnon
+29|Anton Ferdinand|DF|England|wiki=Anton Ferdinand
+31|Ryan Noble|FW|England|wiki=Ryan Noble
+33|Asamoah Gyan|FW|Ghana|wiki=Asamoah Gyan

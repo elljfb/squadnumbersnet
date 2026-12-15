@@ -1,0 +1,33 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2017-2018_de_l'En_avant_de_Guingamp
+# verified: false
+# captain: Jimmy Briand
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Karl-Johan Johnsson|GK|Sweden|wiki=Karl-Johan Johnsson
+2|Jordan Ikoko|DF|DR Congo|wiki=Jordan Ikoko
+3|Pedro Rebocho|DF|Portugal|wiki=Pedro Rebocho
+4|Benjamin Brou Angoua|DF|Ivory Coast|wiki=Benjamin Angoua
+5|Mustapha Diallo|MF|Senegal|wiki=Moustapha Diallo (footballer, born 1986)
+6|Clément Grenier|MF|France|wiki=Clément Grenier
+7|Ludovic Blas|MF|France|wiki=Ludovic Blas
+8|Lucas Deaux|MF|France|wiki=Lucas Deaux
+9|Abdoul Razzagui Camara|MF|Guinea|wiki=Abdoul Camara
+10|Nicolas Benezet|MF|France|wiki=Nicolas Benezet
+12|Yeni Ngbakoto|MF|DR Congo|wiki=Yeni Ngbakoto
+14|Nathaël Julan|FW|France|wiki=Nathaël Julan
+15|Jérémy Sorbon|DF|France|wiki=Jérémy Sorbon
+16|Marc-Aurèle Caillard|GK|France|wiki=Marc-Aurèle Caillard
+17|Étienne Didot|MF|France|wiki=Étienne Didot
+18|Lebogang Phiri|MF|South Africa|wiki=Lebogang Phiri
+19|Yannis Salibur|MF|France|wiki=Yannis Salibur
+20|Félix Eboa Eboa|DF|Cameroon|wiki=Félix Eboa Eboa
+21|Marcus Thuram|FW|France|wiki=Marcus Thuram
+22|Jonathan Martins Pereira|DF|France|wiki=Jonathan Martins Pereira
+23|Jimmy Briand|FW|France|wiki=Jimmy Briand
+24|Marcus Coco|MF|France|wiki=Marcus Coco
+26|Thibault Giresse|MF|France|wiki=Thibault Giresse
+27|Franck Tabanou|MF|France|wiki=Franck Tabanou
+29|Christophe Kerbrat|DF|France|wiki=Christophe Kerbrat
+30|Denis Petrić|GK|Slovenia|wiki=Denis Petrić
+33|Mattéo Ahlinvi|DF|France|wiki=Mattéo Ahlinvi

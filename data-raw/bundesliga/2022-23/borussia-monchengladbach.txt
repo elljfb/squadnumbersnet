@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Borussia_M%C3%B6nchengladbach_season
+# verified: false
+# captain: Lars Stindl
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jonas Omlin|GK|Switzerland|wiki=Jonas Omlin
+1|Yann Sommer|GK|Switzerland|wiki=Yann Sommer
+3|Ko Itakura|DF|Japan|wiki=Ko Itakura
+4|Mamadou Doucouré|DF|France|wiki=Mamadou Doucouré
+5|Marvin Friedrich|DF|Germany|wiki=Marvin Friedrich
+6|Christoph Kramer|MF|Germany|wiki=Christoph Kramer
+7|Patrick Herrmann|MF|Germany|wiki=Patrick Herrmann
+8|Julian Weigl|MF|Germany|wiki=Julian Weigl|club=Benfica
+10|Marcus Thuram|FW|France|wiki=Marcus Thuram
+11|Hannes Wolf|MF|Austria|wiki=Hannes Wolf (footballer)
+13|Lars Stindl|FW|Germany|wiki=Lars Stindl
+14|Alassane Pléa|FW|France|wiki=Alassane Pléa
+15|Jordan Beyer|DF|Germany|wiki=Jordan Beyer
+17|Manu Koné|MF|France|wiki=Manu Koné
+18|Stefan Lainer|DF|Austria|wiki=Stefan Lainer
+19|Nathan Ngoumou|FW|France|wiki=Nathan Ngoumou
+20|Luca Netz|DF|Germany|wiki=Luca Netz
+21|Tobias Sippel|GK|Germany|wiki=Tobias Sippel
+22|Oscar Fraulo|MF|Denmark|wiki=Oscar Fraulo
+23|Jonas Hofmann|MF|Germany|wiki=Jonas Hofmann
+24|Tony Jantschke|DF|Germany|wiki=Tony Jantschke
+25|Ramy Bensebaini|DF|Algeria|wiki=Ramy Bensebaini
+26|Torben Müsel|MF|Germany|wiki=Torben Müsel
+27|Rocco Reitz|MF|Germany|wiki=Rocco Reitz
+29|Joe Scally|DF|United States|wiki=Joe Scally
+30|Nico Elvedi|DF|Switzerland|wiki=Nico Elvedi
+32|Florian Neuhaus|MF|Germany|wiki=Florian Neuhaus
+33|Moritz Nicolas|GK|Germany|wiki=Moritz Nicolas
+34|Conor Noß|MF|Republic of Ireland|wiki=Conor Noß
+35|Jacob Italiano|MF|Australia|wiki=Jacob Italiano
+38|Yvandro Borges Sanches|MF|Luxembourg|wiki=Yvandro Borges Sanches
+41|Jan Olschowsky|GK|Germany|wiki=Jan Olschowsky
+48|Semir Telalovic|FW|Germany|wiki=Semir Telalovic
+[loaned-out]
+-|Jonas Kersken|GK|Germany|wiki=Jonas Kersken|club=SV Meppen

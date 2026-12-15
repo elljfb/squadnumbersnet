@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Montpellier_HSC_season
+# verified: false
+# captain: Vitorino Hilton
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Laurent Pionnier|GK|France|wiki=Laurent Pionnier
+3|Daniel Congré|DF|France|wiki=Daniel Congré
+4|Vitorino Hilton|DF|Brazil|wiki=Vitorino Hilton
+5|Siaka Tiéné|DF|Ivory Coast|wiki=Siaka Tiéné
+6|Joris Marveaux|MF|France|wiki=Joris Marveaux
+7|Anthony Mounier|FW|France|wiki=Anthony Mounier
+8|Jonas Martin|MF|France|wiki=Jonas Martin
+9|Kévin Bérigaud|FW|France|wiki=Kévin Bérigaud
+10|Lucas Barrios|FW|Paraguay|wiki=Lucas Barrios|club=Spartak Moscow
+12|Florian Sotoca|FW|France
+13|Dylan Gissi|DF|Switzerland|wiki=Dylan Gissi
+14|Bryan Dabo|MF|France|wiki=Bryan Dabo
+16|Geoffrey Jourdren|GK|France|wiki=Geoffrey Jourdren
+17|Paul Lasne|MF|France|wiki=Paul Lasne
+18|Karim Aït-Fana|FW|Morocco|wiki=Karim Aït-Fana
+19|Souleymane Camara|FW|Senegal|wiki=Souleymane Camara
+20|Morgan Sanson|MF|France|wiki=Morgan Sanson
+21|Abdelhamid El Kaoutari|DF|Morocco|wiki=Abdelhamid El Kaoutari
+22|Sébastien Wüthrich|MF|Switzerland|wiki=Sébastien Wüthrich
+23|Jamel Saihi|MF|Tunisia|wiki=Jamel Saihi
+25|Mathieu Deplagne|DF|France|wiki=Mathieu Deplagne
+27|Steve Mounié|FW|France
+28|Djamel Bakar|FW|France|wiki=Djamel Bakar
+29|Gianni Seraf|MF|France
+30|Jonathan Ligali|GK|France|wiki=Jonathan Ligali
+31|Quentin Cornette|FW|France
+32|Nicolas Saint-Ruf|DF|France|wiki=Nicolas Saint-Ruf
+33|Anthony Ribelin|MF|France|wiki=Anthony Ribelin
+[loaned-out]
+-|Jean Deza|FW|Peru|wiki=Jean Deza|club=Alianza Lima
+-|Yassine Jebbour|DF|Morocco|wiki=Yassine Jebbour|club=Varese

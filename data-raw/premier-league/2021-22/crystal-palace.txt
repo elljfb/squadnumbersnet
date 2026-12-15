@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Crystal_Palace_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jack Butland|GK|England|wiki=Jack Butland
+2|Joel Ward|DF|England|wiki=Joel Ward (footballer)
+3|Tyrick Mitchell|DF|England|wiki=Tyrick Mitchell
+4|Luka Milivojević|MF|Serbia|wiki=Luka Milivojević
+5|James Tomkins|DF|England|wiki=James Tomkins (footballer)
+6|Marc Guéhi|DF|England|wiki=Marc Guéhi
+7|Michael Olise|MF|France|wiki=Michael Olise
+8|Cheikhou Kouyaté|MF|Senegal|wiki=Cheikhou Kouyaté
+9|Jordan Ayew|FW|Ghana|wiki=Jordan Ayew
+10|Eberechi Eze|MF|England|wiki=Eberechi Eze
+11|Wilfried Zaha|FW|Ivory Coast|wiki=Wilfried Zaha
+12|Will Hughes|MF|England|wiki=Will Hughes
+13|Vicente Guaita|GK|Spain|wiki=Vicente Guaita
+14|Jean-Philippe Mateta|FW|France|wiki=Jean-Philippe Mateta
+15|Jeffrey Schlupp|MF|Ghana|wiki=Jeffrey Schlupp
+16|Joachim Andersen|DF|Denmark|wiki=Joachim Andersen (footballer)
+17|Nathaniel Clyne|DF|England|wiki=Nathaniel Clyne
+18|James McArthur|MF|Scotland|wiki=James McArthur
+19|Remi Matthews|GK|England|wiki=Remi Matthews
+20|Christian Benteke|FW|Belgium|wiki=Christian Benteke
+22|Odsonne Édouard|FW|France|wiki=Odsonne Édouard
+23|Conor Gallagher|MF|England|wiki=Conor Gallagher
+34|Martin Kelly|DF|England|wiki=Martin Kelly (footballer)
+36|Nathan Ferguson|DF|England|wiki=Nathan Ferguson (footballer, born 2000)
+40|Scott Banks|FW|Scotland|wiki=Scott Banks
+43|Reece Hannam|DF|England
+44|Jaïro Riedewald|MF|Netherlands|wiki=Jaïro Riedewald
+45|Tayo Adaramola|DF|Republic of Ireland|wiki=Tayo Adaramola
+49|Jesurun Rak-Sakyi|MF|England|wiki=Jesurun Rak-Sakyi

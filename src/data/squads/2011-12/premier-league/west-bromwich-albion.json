@@ -1,0 +1,211 @@
+{
+  "season": "2011-12",
+  "competition": "premier-league",
+  "team": "west-bromwich-albion",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_West_Bromwich_Albion_F.C._season",
+  "verified": false,
+  "captain": "6m6skz",
+  "entries": [
+    {
+      "number": 1,
+      "player": "j5rj59",
+      "status": "squad",
+      "otherClub": "Birmingham City",
+      "otherTeam": "birmingham-city"
+    },
+    {
+      "number": 2,
+      "player": "q4ketv",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wsqthp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "jm6bv3",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xm4pw6",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "nm3qth",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5y2sx3",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "xznj6h",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "y53dmk",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6m6skz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "whxc3v",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "yqrp5a",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "r64hxp",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ksqrzj",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "pnzyve",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "b9v7mz",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "kyngzp",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "sms5fc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "pfaeye",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ajn3fd",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5sefmv",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3jafhw",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "dty67w",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9dtbz9",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "2ex234",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ttxhwp",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "csnjad",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "2dsaja",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "88pdwj",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "9b8fws",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "y498bq",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "mhxna9",
+      "status": "loaned-out",
+      "otherClub": "Bristol City"
+    },
+    {
+      "number": 16,
+      "player": "6egwn7",
+      "status": "loaned-out",
+      "otherClub": "Portsmouth",
+      "otherTeam": "portsmouth"
+    },
+    {
+      "number": 34,
+      "player": "tjjk59",
+      "status": "loaned-out",
+      "otherClub": "Barnet"
+    },
+    {
+      "number": 35,
+      "player": "e4kk2z",
+      "status": "loaned-out",
+      "otherClub": "Shrewsbury Town"
+    },
+    {
+      "number": 40,
+      "player": "pf4j73",
+      "status": "loaned-out",
+      "otherClub": "VPS"
+    },
+    {
+      "number": 41,
+      "player": "4kajy8",
+      "status": "loaned-out",
+      "otherClub": "Bury"
+    },
+    {
+      "number": null,
+      "player": "rq2yh3",
+      "status": "loaned-out",
+      "otherClub": "Birmingham City",
+      "otherTeam": "birmingham-city"
+    }
+  ]
+}

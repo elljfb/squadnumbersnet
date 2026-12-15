@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Le_Havre_AC_season
+# verified: false
+# captain: Arouna Sangante
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mathieu Gorgelin|GK|France|wiki=Mathieu Gorgelin
+3|Timothée Pembélé|DF|France|wiki=Timothée Pembélé|club=Sunderland
+4|Gautier Lloris|DF|France|wiki=Gautier Lloris
+6|Étienne Youte Kinkoue|DF|France|wiki=Étienne Youte Kinkoue
+7|Loïc Négo|DF|Hungary|wiki=Loïc Négo
+8|Yassine Kechta|MF|Morocco|wiki=Yassine Kechta
+9|Yann Kitala|FW|DR Congo|wiki=Yann Kitala
+10|Josué Casimir|FW|Guadeloupe|wiki=Josué Casimir
+14|Daler Kuzyayev|MF|Russia|wiki=Daler Kuzyayev
+17|Oualid El Hajjam|DF|Morocco|wiki=Oualid El Hajjam
+18|Yanis Zouaoui|DF|France|wiki=Yanis Zouaoui
+19|Rassoul Ndiaye|MF|Senegal|wiki=Rassoul Ndiaye
+20|Élysée Logbo|FW|France|wiki=Élysée Logbo
+21|Antoine Joujou|FW|France|wiki=Antoine Joujou|club=Parma
+23|Junior Mwanga|MF|France|wiki=Junior Mwanga|club=Strasbourg
+25|Alois Confais|MF|France|wiki=Alois Confais
+28|André Ayew|FW|Ghana|wiki=André Ayew
+30|Arthur Desmas|GK|France|wiki=Arthur Desmas
+34|Mahamadou Diawara|MF|France|wiki=Mahamadou Diawara|club=Lyon
+44|Ismail Bouneb|MF|France|wiki=Ismail Bouneb
+45|Issa Soumaré|DF|Senegal|wiki=Issa Soumaré
+70|Ruben Londja|MF|Switzerland|wiki=Ruben Londja
+93|Arouna Sangante|DF|Senegal|wiki=Arouna Sangante
+94|Abdoulaye Touré|MF|Guinea|wiki=Abdoulaye Touré (footballer)
+97|Fodé Ballo-Touré|DF|Senegal|wiki=Fodé Ballo-Touré
+99|Ahmed Hassan|FW|Egypt|wiki=Ahmed Hassan (footballer, born 1993)
+[loaned-out]
+-|Kandet Diawara|DF|Guinea|wiki=Kandet Diawara|club=Pau
+-|Paul Argney|GK|France|wiki=Paul Argney|club=Francs Borains

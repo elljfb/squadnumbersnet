@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Lille_OSC_season
+# verified: false
+# captain: Ibrahim Amadou
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Adam Jakubech|GK|Slovakia|wiki=Adam Jakubech
+2|Kévin Malcuit|DF|France|wiki=Kévin Malcuit
+3|Júnior Alonso|DF|Paraguay|wiki=Júnior Alonso
+5|Adama Soumaoro|DF|France|wiki=Adama Soumaoro
+6|Ibrahim Amadou|MF|France|wiki=Ibrahim Amadou
+7|Anwar El Ghazi|FW|Netherlands|wiki=Anwar El Ghazi
+8|Xeka|MF|Portugal|wiki=Xeka
+9|Ezequiel Ponce|FW|Argentina|wiki=Ezequiel Ponce|club=Roma
+10|Yassine Benzia|FW|Algeria|wiki=Yassine Benzia
+11|Luiz Araujo|FW|Brazil|wiki=Luiz de Araújo Guimarães Neto
+11|Luiz Araújo|FW|Brazil|wiki=Luiz Araújo (footballer)
+12|Nicolas de Préville|FW|France|wiki=Nicolas de Préville
+14|Imad Faraj|MF|France|wiki=Imad Faraj
+15|Edgar Ié|DF|Portugal|wiki=Edgar Ié
+16|Mike Maignan|GK|France|wiki=Mike Maignan
+17|Valère Pollet|MF|France
+18|Lebo Mothiba|FW|South Africa|wiki=Lebo Mothiba
+19|Nicolas Pépé|FW|Ivory Coast|wiki=Nicolas Pépé
+20|Thiago Maia|MF|Brazil|wiki=Thiago Maia
+21|Yves Bissouma|MF|Mali|wiki=Yves Bissouma
+22|Kouadio-Yves Dabila|DF|Ivory Coast|wiki=Kouadio-Yves Dabila
+23|Thiago Mendes|MF|Brazil|wiki=Thiago Mendes
+24|Boubakary Soumaré|MF|France|wiki=Boubakary Soumaré
+25|Fodé Ballo-Touré|DF|France|wiki=Fodé Ballo-Touré
+26|Farès Bahlouli|MF|France|wiki=Farès Bahlouli
+27|Hamza Mendyl|DF|Morocco|wiki=Hamza Mendyl
+29|Rominigue Kouamé|MF|Mali|wiki=Rominigue Kouamé
+30|Hervé Koffi|GK|Burkina Faso|wiki=Kouakou Hervé Koffi
+-|Benjamin Vérité|DF|France
+-|Scotty Sadzoute|DF|France
+-|Vincent Enyeama|GK|Nigeria|wiki=Vincent Enyeama
+[loaned-out]
+-|Alexis Araujo|MF|Portugal|wiki=Alexis Araujo|club=Gazélec Ajaccio
+-|Eder|FW|Portugal|wiki=Eder (Portuguese footballer)|club=Lokomotiv Moscow
+-|Gabriel|DF|Brazil|wiki=Gabriel dos Santos Magalhães|club=GNK Dinamo Zagreb
+-|Jean Butez|GK|France|wiki=Jean Butez|club=Royal Excel Mouscron
+-|Naïm Sliti|MF|Tunisia|wiki=Naïm Sliti|club=Dijon
+-|Stoppila Sunzu|DF|Zambia|wiki=Stoppila Sunzu|club=Arsenal Tula
+-|Valentin Vanbaleghem|DF|France|club=Les Herbiers
+-|Youssouf Koné|DF|Mali|wiki=Youssouf Koné (footballer, born 1995)|club=Reims

@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Torino_FC_season
+# verified: false
+# captain: Emiliano Moretti
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Daniele Padelli|GK|Italy|wiki=Daniele Padelli
+2|Bruno Peres|DF|Brazil|wiki=Bruno Peres
+3|Cristian Molinaro|DF|Italy|wiki=Cristian Molinaro
+4|Leandro Castán|DF|Brazil|wiki=Leandro Castán|club=Roma
+5|Carlão|DF|Brazil|wiki=Carlão (footballer, born January 1986)
+5|Cesare Bovo|DF|Italy|wiki=Cesare Bovo
+6|Afriyie Acquah|MF|Ghana|wiki=Afriyie Acquah
+7|Davide Zappacosta|DF|Italy|wiki=Davide Zappacosta
+8|Daniele Baselli|MF|Italy|wiki=Daniele Baselli
+9|Andrea Belotti|FW|Italy|wiki=Andrea Belotti
+10|Adem Ljajić|FW|Serbia|wiki=Adem Ljajić
+11|Maxi López|FW|Argentina|wiki=Maxi López
+13|Luca Rossettini|DF|Italy|wiki=Luca Rossettini
+14|Iago Falque|FW|Spain|wiki=Iago Falque
+15|Marco Benassi|MF|Italy|wiki=Marco Benassi
+16|Samuel Gustafson|MF|Sweden|wiki=Samuel Gustafson
+17|Josef Martínez|FW|Venezuela|wiki=Josef Martínez
+18|Mirko Valdifiori|MF|Italy|wiki=Mirko Valdifiori
+19|Juan Iturbe|FW|Paraguay|wiki=Juan Iturbe|club=Roma
+20|Gastón Silva|DF|Uruguay|wiki=Gastón Silva
+20|Giuseppe Vives|MF|Italy|wiki=Giuseppe Vives
+21|Joe Hart|GK|England|wiki=Joe Hart|club=Manchester City
+22|Joel Obi|MF|Nigeria|wiki=Joel Obi
+23|Antonio Barreca|DF|Italy|wiki=Antonio Barreca
+24|Emiliano Moretti|DF|Italy|wiki=Emiliano Moretti
+25|Saša Lukić|MF|Serbia|wiki=Saša Lukić
+26|Danilo Avelar|DF|Brazil|wiki=Danilo Fernando Avelar
+27|Marco Chiosa|DF|Italy|wiki=Marco Chiosa
+29|Lorenzo De Silvestri|DF|Italy|wiki=Lorenzo De Silvestri
+30|Mattia Aramu|FW|Italy|wiki=Mattia Aramu
+31|Lucas Boyé|FW|Argentina|wiki=Lucas Boyé
+93|Arlind Ajeti|DF|Albania|wiki=Arlind Ajeti

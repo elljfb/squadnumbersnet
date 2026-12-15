@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_VfB_Stuttgart_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jens Lehmann|GK|Germany|wiki=Jens Lehmann
+3|Ricardo Osorio|DF|Mexico|wiki=Ricardo Osorio
+4|Khalid Boulahrouz|DF|Netherlands|wiki=Khalid Boulahrouz
+5|Serdar Tasci|DF|Germany|wiki=Serdar Tasci
+6|Georg Niedermeier|DF|Germany|wiki=Georg Niedermeier|club=Bayern Munich II
+7|Martin Lanig|MF|Germany|wiki=Martin Lanig
+8|Jan Šimák|MF|Czech Republic|wiki=Jan Šimák
+9|Ciprian Marica|FW|Romania|wiki=Ciprian Marica
+10|Yıldıray Baştürk|MF|Turkey|wiki=Yıldıray Baştürk
+11|Thomas Hitzlsperger|MF|Germany|wiki=Thomas Hitzlsperger
+12|Alexander Stolz|GK|Germany|wiki=Alexander Stolz
+13|Timo Gebhart|MF|Germany|wiki=Timo Gebhart
+15|Arthur Boka|DF|Ivory Coast|wiki=Arthur Boka
+16|Sebastian Rudy|MF|Germany|wiki=Sebastian Rudy
+17|Matthieu Delpierre|DF|France|wiki=Matthieu Delpierre
+18|Cacau|FW|Germany|wiki=Cacau
+19|Roberto Hilbert|DF|Germany|wiki=Roberto Hilbert
+21|Ludovic Magnin|DF|Switzerland|wiki=Ludovic Magnin
+22|Sven Schipplock|FW|Germany|wiki=Sven Schipplock
+24|Sven Ulreich|GK|Germany|wiki=Sven Ulreich
+25|Élson|MF|Brazil|wiki=Élson
+26|Tobias Feisthammel|DF|Germany|wiki=Tobias Feisthammel
+28|Sami Khedira|MF|Germany|wiki=Sami Khedira
+29|Georges Mandjeck|MF|Cameroon|wiki=Georges Mandjeck
+33|Mario Gómez|FW|Germany|wiki=Mario Gómez
+35|Christian Träsch|DF|Germany|wiki=Christian Träsch
+36|Robin Schuster|DF|Germany|wiki=Robin Schuster
+37|Timo Hammel|GK|Germany|wiki=Timo Hammel
+38|Danijel Ljuboja|FW|Serbia|wiki=Danijel Ljuboja
+39|Julian Schieber|FW|Germany|wiki=Julian Schieber
+40|Marijan Kovačević|MF|Germany|wiki=Marijan Kovačević
+42|Marco Pischorn|DF|Germany|wiki=Marco Pischorn
+45|Sebastian Enderle|DF|Germany|wiki=Sebastian Enderle
+[left]
+13|Pável Pardo|MF|Mexico|wiki=Pável Pardo|club=América
+23|Manuel Fischer|FW|Germany|wiki=Manuel Fischer|club=TuS Koblenz
+31|Matthias Morys|FW|Poland|wiki=Matthias Morys|club=Kickers Offenbach

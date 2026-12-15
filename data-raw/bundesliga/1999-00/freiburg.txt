@@ -1,0 +1,33 @@
+# source: https://it.wikipedia.org/wiki/Sport-Club_Freiburg_1999-2000
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Richard Golz|GK|Germany|wiki=Richard Golz
+2|Daniel Schumann|DF|Germany
+3|Levan Tskitishvili|MF|Georgia|wiki=Levan Tskitishvili
+4|Andreas Zeyer|MF|Germany|wiki=Andreas Zeyer
+5|Oumar Kondé|DF|Switzerland
+6|Steffen Korell|DF|Germany
+7|Zoubaïer Baya|MF|Tunisia|wiki=Zoubeir Baya
+8|Björn Dreyer|MF|Germany
+9|Aleksandr Iashvili|FW|Georgia
+10|Levan K'obiashvili|MF|Georgia|wiki=Levan Kobiashvili
+11|Marco Weißhaupt|MF|Germany
+12|Ralf Kohl|MF|Germany
+13|Stefan Müller|DF|Germany
+14|Abder Ramdane|FW|France|wiki=Abder Ramdane
+16|Lars Hermel|DF|Germany
+17|Boubacar Diarra|DF|Mali|wiki=Boubacar Diarra (footballer, born 1979)
+18|Mehdi Ben Slimane|FW|Tunisia|wiki=Mehdi Ben Slimane
+20|Karsten Neitzel|DF|Germany
+21|Manuel Schoppel|GK|Germany
+23|Florian Bruns|MF|Germany|wiki=Florian Bruns
+24|Timo Reus|GK|Germany
+25|Stefan Hampl|FW|Germany
+26|Timo Böttjer|MF|Germany
+27|Laszlo Kanyuk|MF|Hungary
+28|Andreas Bornemann|MF|Germany
+29|Tobias Willi|MF|Germany
+30|Ali Güneş|MF|Turkey|wiki=Ali Güneş
+32|Adel Sellimi|FW|Tunisia|wiki=Adel Sellimi

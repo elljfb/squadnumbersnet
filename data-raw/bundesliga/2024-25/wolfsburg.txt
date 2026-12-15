@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_VfL_Wolfsburg_season
+# verified: false
+# captain: Maximilian Arnold
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kamil Grabara|GK|Poland|wiki=Kamil Grabara
+2|Kilian Fischer|DF|Germany|wiki=Kilian Fischer
+3|Sebastiaan Bornauw|DF|Belgium|wiki=Sebastiaan Bornauw
+4|Konstantinos Koulierakis|DF|Greece|wiki=Konstantinos Koulierakis
+6|Aster Vranckx|MF|Belgium|wiki=Aster Vranckx
+7|Andreas Skov Olsen|FW|Denmark|wiki=Andreas Skov Olsen
+8|Salih Özcan|MF|Turkey|wiki=Salih Özcan|club=Borussia Dortmund
+9|Mohamed Amoura|FW|Algeria|wiki=Mohamed Amoura|club=Union Saint-Gilloise
+10|Lukas Nmecha|FW|Germany|wiki=Lukas Nmecha
+11|Tiago Tomás|FW|Portugal|wiki=Tiago Tomás
+12|Pavao Pervan|GK|Austria|wiki=Pavao Pervan
+13|Rogério|DF|Brazil|wiki=Rogério (footballer, born 1998)
+14|Bartosz Białek|FW|Poland|wiki=Bartosz Białek
+16|Jakub Kamiński|FW|Poland|wiki=Jakub Kamiński
+17|Kevin Behrens|FW|Germany|wiki=Kevin Behrens
+18|Denis Vavro|DF|Slovakia|wiki=Denis Vavro|club=Copenhagen
+19|Lovro Majer|MF|Croatia|wiki=Lovro Majer
+21|Joakim Mæhle|DF|Denmark|wiki=Joakim Mæhle
+22|Mathys Angely|DF|France|wiki=Mathys Angely
+23|Jonas Wind|FW|Denmark|wiki=Jonas Wind
+24|Bence Dárdai|MF|Germany|wiki=Bence Dárdai
+27|Maximilian Arnold|MF|Germany|wiki=Maximilian Arnold
+29|Marius Müller|GK|Germany|wiki=Marius Müller (footballer, born 1993)
+30|Niklas Klinger|GK|Germany|wiki=Niklas Klinger
+31|Yannick Gerhardt|MF|Germany|wiki=Yannick Gerhardt
+32|Mattias Svanberg|MF|Sweden|wiki=Mattias Svanberg
+39|Patrick Wimmer|FW|Austria|wiki=Patrick Wimmer
+40|Kevin Paredes|MF|United States|wiki=Kevin Paredes
+[left]
+-|Bartol Franjić|MF|Croatia|wiki=Bartol Franjić|club=Shakhtar Donetsk
+-|Dženan Pejčinović|FW|Germany|wiki=Dženan Pejčinović|club=Fortuna Düsseldorf
+-|Kofi Amoako|MF|Germany|wiki=Kofi Amoako (footballer)|club=VfL Osnabrück
+-|Manuel Braun|DF|Germany|club=Waldhof Mannheim
+-|Moritz Jenz|DF|Germany|wiki=Moritz Jenz|club=Mainz 05
+-|Nicolas Cozza|DF|France|wiki=Nicolas Cozza|club=Nantes
+-|Philipp Schulze|GK|Germany|club=SC Verl
+-|Václav Černý|FW|Czech Republic|wiki=Václav Černý (footballer)|club=Rangers

@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Stade_Rennais_FC_season
+# verified: false
+# captain: Romain Danzé
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Benoît Costil|GK|France|wiki=Benoît Costil
+2|Mehdi Zeffane|DF|Algeria|wiki=Mehdi Zeffane
+3|Cheikh M'Bengue|DF|Senegal|wiki=Cheikh M'Bengue
+4|Mexer|DF|Mozambique|wiki=Mexer
+5|Pedro Mendes|DF|Portugal|wiki=Pedro Mendes (footballer, born October 1990)
+6|Gelson Fernandes|MF|Switzerland|wiki=Gelson Fernandes
+7|Paul-Georges Ntep|FW|France|wiki=Paul-Georges Ntep
+9|Kermit Erasmus|FW|South Africa|wiki=Kermit Erasmus
+10|Kamil Grosicki|FW|Poland|wiki=Kamil Grosicki
+11|Juan Quintero|MF|Colombia|wiki=Juan Fernando Quintero|club=Porto
+12|Steven Moreira|DF|France|wiki=Steven Moreira
+13|Giovanni Sio|FW|Ivory Coast|wiki=Giovanni Sio
+14|Fallou Diagne|DF|Senegal|wiki=Fallou Diagne
+16|Olivier Sorin|GK|France|wiki=Olivier Sorin
+17|Jérémie Boga|MF|France|wiki=Jérémie Boga|club=Chelsea
+18|Pedro Henrique|FW|Brazil|wiki=Pedro Henrique Konzen
+19|Dimitri Cavaré|DF|France|wiki=Dimitri Kevin Cavare
+20|Yacouba Sylla|MF|Mali|wiki=Yacouba Sylla
+21|Benjamin André|MF|France|wiki=Benjamin André
+22|Sylvain Armand|DF|France|wiki=Sylvain Armand
+23|Ousmane Dembélé|MF|France|wiki=Ousmane Dembélé
+24|Ludovic Baal|DF|French Guiana|wiki=Ludovic Baal
+28|Yoann Gourcuff|MF|France|wiki=Yoann Gourcuff
+29|Romain Danzé|DF|France|wiki=Romain Danzé
+30|Edvinas Gertmonas|GK|Lithuania|wiki=Edvinas Gertmonas
+35|Nicolas Janvier|MF|France|wiki=Nicolas Janvier
+40|Abdoulaye Diallo|GK|Senegal|wiki=Abdoulaye Diallo
+[loaned-out]
+-|Adrien Hunou|MF|France|wiki=Adrien Hunou|club=Clermont
+-|Cédric Hountondji|DF|France|wiki=Cédric Hountondji|club=Auxerre
+-|Christian Brüls|MF|Belgium|wiki=Christian Brüls|club=Standard Liège
+-|Ermir Lenjani|DF|Albania|wiki=Ermir Lenjani|club=Nantes
+-|Gjoko Zajkov|DF|North Macedonia|wiki=Gjoko Zajkov|club=Charleroi
+-|Ola Toivonen|FW|Sweden|wiki=Ola Toivonen|club=Sunderland
+-|Philipp Hosiner|FW|Austria|wiki=Philipp Hosiner|club=1. FC Köln
+-|Sanjin Prcić|MF|Bosnia and Herzegovina|wiki=Sanjin Prcić|club=Torino
+-|Wesley Saïd|FW|France|wiki=Wesley Saïd|club=Dijon

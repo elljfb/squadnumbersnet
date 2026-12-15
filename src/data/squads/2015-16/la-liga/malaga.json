@@ -1,0 +1,188 @@
+{
+  "season": "2015-16",
+  "competition": "la-liga",
+  "team": "malaga",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_M%C3%A1laga_CF_season",
+  "verified": false,
+  "captain": "h8rdzj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "s9ybm3",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "b5fgbv",
+      "status": "squad",
+      "otherClub": "Derby County",
+      "otherTeam": "derby-county"
+    },
+    {
+      "number": 3,
+      "player": "hjb2nz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "mb2562",
+      "status": "squad",
+      "otherClub": "Elche",
+      "otherTeam": "elche"
+    },
+    {
+      "number": 5,
+      "player": "dpmztw",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "h8rdzj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "k3fbhd",
+      "status": "squad",
+      "otherClub": "Braga"
+    },
+    {
+      "number": 8,
+      "player": "fyq8ac",
+      "status": "squad",
+      "otherClub": "UANL"
+    },
+    {
+      "number": 9,
+      "player": "eeps79",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4466ct",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6q4xjq",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 12,
+      "player": "rp73ap",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "9qt7qz",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "r4v347",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "gtby8e",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zvn8n9",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 17,
+      "player": "qfpq4k",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "y6h93s",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "w4f2vj",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3vr3cs",
+      "status": "squad",
+      "otherClub": "Dinamo Zagreb"
+    },
+    {
+      "number": 21,
+      "player": "8cajy4",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4fzyxz",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "znp8m8",
+      "status": "squad",
+      "otherClub": "Cruz Azul"
+    },
+    {
+      "number": 27,
+      "player": "gfwh7g",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "h93hje",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "k73d7y",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "xvhtr4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "fjks6s",
+      "status": "loaned-out",
+      "otherClub": "Kayserispor"
+    },
+    {
+      "number": null,
+      "player": "wccjvf",
+      "status": "loaned-out",
+      "otherClub": "Quilmes"
+    },
+    {
+      "number": null,
+      "player": "8tdsvd",
+      "status": "loaned-out",
+      "otherClub": "Moreirense"
+    },
+    {
+      "number": null,
+      "player": "x6dw9a",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    },
+    {
+      "number": null,
+      "player": "wp9jxr",
+      "status": "loaned-out",
+      "otherClub": "Murcia",
+      "otherTeam": "murcia"
+    }
+  ]
+}

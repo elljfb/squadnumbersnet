@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_AC_ChievoVerona_season
+# verified: false
+# captain: Sergio Pellissier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Albano Bizzarri|GK|Argentina|wiki=Albano Bizzarri
+3|Dario Dainelli|DF|Italy|wiki=Dario Dainelli
+6|Tomasz Kupisz|MF|Poland|wiki=Tomasz Kupisz
+7|Dejan Lazarević|MF|Slovenia|wiki=Dejan Lazarević (footballer)
+7|Federico Mattiello|DF|Italy|wiki=Federico Mattiello|club=Juventus
+8|Ivan Radovanović|MF|Serbia|wiki=Ivan Radovanović
+9|Nicola Pozzi|FW|Italy|wiki=Nicola Pozzi
+9|Simone Bentivoglio|MF|Italy|wiki=Simone Bentivoglio
+10|Anders Christiansen|MF|Denmark|wiki=Anders Christiansen
+10|Maxi López|FW|Argentina|wiki=Maxi López
+11|Armando Vajushi|MF|Albania|wiki=Armando Vajushi
+11|Roberto Guana|MF|Italy|wiki=Roberto Guana
+12|Boštjan Cesar|DF|Slovenia|wiki=Boštjan Cesar
+13|Mariano Izco|MF|Argentina|wiki=Mariano Julio Izco
+14|Isaac Cofie|MF|Ghana|wiki=Isaac Cofie
+17|Christian Puggioni|GK|Italy|wiki=Christian Puggioni
+18|Giannis Fetfatzidis|MF|Greece|wiki=Giannis Fetfatzidis|club=Genoa
+19|Rubén Botta|FW|Argentina|wiki=Rubén Botta|club=Internazionale
+20|Gennaro Sardo|DF|Italy|wiki=Gennaro Sardo
+21|Nicolas Frey|DF|France|wiki=Nicolas Frey
+24|Ezequiel Schelotto|MF|Italy|wiki=Ezequiel Schelotto
+25|Francesco Bardi|GK|Italy|wiki=Francesco Bardi
+26|Edimar|DF|Brazil|wiki=Edimar (footballer, born 1986)
+26|Edimar Fraga|DF|Brazil|wiki=Edimar Fraga
+31|Sergio Pellissier|FW|Italy|wiki=Sergio Pellissier
+32|Grega Sorčan|GK|Slovenia|wiki=Grega Sorčan
+34|Cristiano Biraghi|DF|Italy|wiki=Cristiano Biraghi
+43|Alberto Paloschi|FW|Italy|wiki=Alberto Paloschi
+55|Alessandro Gamberini|DF|Italy|wiki=Alessandro Gamberini
+56|Përparim Hetemaj|MF|Finland|wiki=Përparim Hetemaj
+63|Nicola Bellomo|MF|Italy|wiki=Nicola Bellomo (footballer)
+69|Riccardo Meggiorini|FW|Italy|wiki=Riccardo Meggiorini
+84|Thomas Mangani|MF|France|wiki=Thomas Mangani
+86|Valter Birsa|MF|Slovenia|wiki=Valter Birsa
+87|Ervin Zukanović|DF|Bosnia and Herzegovina|wiki=Ervin Zukanović
+90|Andrea Seculin|GK|Italy|wiki=Andrea Seculin
+95|Lamin Jallow|MF|Gambia|wiki=Lamin Jallow

@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Empoli_Football_Club_2007-2008
+# verified: false
+# captain: Ighli Vannucchi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Davide Bassi|GK|Italia|wiki=Davide Bassi
+2|Felice Piccolo|DF|Italia|wiki=Felice Piccolo
+3|Nicola Ascoli|DF|Italia|wiki=Nicola Ascoli
+4|Rincón|DF|Brazil|wiki=Rincón (footballer, born 1987)
+5|Davide Moro|MF|Italia|wiki=Davide Moro
+6|Ignazio Abate|DF|Italia|wiki=Ignazio Abate
+7|Vittorio Tosto|DF|Italia|wiki=Vittorio Tosto
+8|Francesco Marianini|MF|Italia|wiki=Francesco Marianini
+9|Nicola Pozzi|FW|Italia|wiki=Nicola Pozzi
+10|Ighli Vannucchi|MF|Italia|wiki=Ighli Vannucchi
+11|Luca Saudati|FW|Italia|wiki=Luca Saudati
+12|Alberto Pelagotti|GK|Italia|wiki=Alberto Pelagotti
+14|Daniele Adani|DF|Italia|wiki=Daniele Adani
+15|Richard Vanigli|DF|Italia|wiki=Richard Vanigli
+16|Lino Marzorati|DF|Italia|wiki=Lino Marzorati
+17|Gianluca Musacci|MF|Italia|wiki=Gianluca Musacci
+18|Guillermo Giacomazzi|MF|Uruguay|wiki=Guillermo Giacomazzi
+19|Claudio Marchisio|MF|Italia|wiki=Claudio Marchisio
+20|Simone Iacoponi|DF|Italia|wiki=Simone Iacoponi
+21|Sebastian Giovinco|FW|Italia|wiki=Sebastian Giovinco
+23|Daniele Balli|GK|Italia|wiki=Daniele Balli
+24|Antonio Buscè|MF|Italia|wiki=Antonio Buscè
+27|Rey Volpato|FW|Italia|wiki=Rej Volpato
+30|Salvatore Caturano|FW|Italia
+32|Alessandro Budel|MF|Italia|wiki=Alessandro Budel
+46|Andrea Raggi|DF|Italia|wiki=Andrea Raggi
+50|Francesco Pratali|DF|Italia|wiki=Francesco Pratali
+77|Luca Antonini|MF|Italia|wiki=Luca Antonini
+90|Levan Mch'edlidze|FW|Georgia|wiki=Levan Mchedlidze
+[left]
+17|Éder|FW|Brazil|wiki=Éder (footballer, born 1986)
+87|Felice Prevete|MF|Italia

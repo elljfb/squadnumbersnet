@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_West_Ham_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shaka Hislop|GK|Trinidad and Tobago|wiki=Shaka Hislop
+2|Gary Charles|DF|England|wiki=Gary Charles
+3|Stuart Pearce|DF|England|wiki=Stuart Pearce
+4|Steve Potts|DF|England|wiki=Steve Potts (footballer)
+5|Igor Štimac|DF|Croatia|wiki=Igor Štimac
+6|Neil Ruddock|DF|England|wiki=Neil Ruddock
+7|Marc Keller|MF|France|wiki=Marc Keller
+8|Trevor Sinclair|MF|England|wiki=Trevor Sinclair
+9|Paul Kitson|FW|England|wiki=Paul Kitson
+10|Paolo Di Canio|FW|Italy|wiki=Paolo Di Canio
+11|Steve Lomas|MF|Northern Ireland|wiki=Steve Lomas
+12|Paulo Wanchope|FW|Costa Rica|wiki=Paulo Wanchope
+13|Marc-Vivien Foé|MF|Cameroon|wiki=Marc-Vivien Foé
+14|Frédéric Kanouté|FW|France|wiki=Frédéric Kanouté|club=Lyon
+15|Rio Ferdinand|DF|England|wiki=Rio Ferdinand
+16|John Moncur|MF|England|wiki=John Moncur
+18|Frank Lampard|MF|England|wiki=Frank Lampard
+19|Ian Pearce|DF|England|wiki=Ian Pearce (footballer)
+20|Scott Minto|DF|England|wiki=Scott Minto
+21|Michael Carrick|MF|England|wiki=Michael Carrick
+22|Craig Forrest|GK|Canada|wiki=Craig Forrest
+26|Joe Cole|MF|England|wiki=Joe Cole
+29|Ian Feuer|GK|United States|wiki=Ian Feuer
+30|Javier Margas|DF|Chile|wiki=Javier Margas
+32|Stephen Bywater|GK|England|wiki=Stephen Bywater
+35|Shaun Byrne|DF|Republic of Ireland|wiki=Shaun Byrne (footballer born 1981)
+38|Adam Newton|DF|England|wiki=Adam Newton
+[left]
+2|Rob Jones|DF|England|wiki=Rob Jones (footballer, born 1971)
+14|Ian Wright|FW|England|wiki=Ian Wright|club=Celtic
+23|Chris Coyne|DF|Australia|wiki=Chris Coyne|club=Dundee
+28|Saša Ilić|GK|FR Yugoslavia|wiki=Saša Ilić (footballer, born 1972)|club=Charlton Athletic

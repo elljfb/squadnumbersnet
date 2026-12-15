@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Levante_UD_season
+# verified: false
+# captain: José Luis Morales
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Koke Vegas|GK|Spain|wiki=Koke Vegas
+2|Son|DF|Spain|wiki=Son (Spanish footballer)
+3|Toño|DF|Spain|wiki=Toño García (footballer, born 1989)
+4|Róber|DF|Spain|wiki=Roberto Suárez Pier
+4|Róber Pier|DF|Spain|wiki=Róber Pier
+5|Nemanja Radoja|MF|Serbia|wiki=Nemanja Radoja
+6|Óscar Duarte|DF|Costa Rica|wiki=Óscar Duarte (footballer, born 1989)
+7|Sergio León|FW|Spain|wiki=Sergio León
+9|Roger Martí|FW|Spain|wiki=Roger Martí
+10|Enis Bardhi|MF|North Macedonia|wiki=Enis Bardhi
+11|José Luis Morales|FW|Spain|wiki=José Luis Morales (footballer, born 1987)
+11|José Luis Morales|FW|Spain|wiki=José Luis Morales Nogales
+12|Mickaël Malsa|MF|Martinique|wiki=Mickaël Malsa
+13|Aitor Fernández|GK|Spain|wiki=Aitor Fernández (footballer, born 1991)
+14|Rúben Vezo|DF|Portugal|wiki=Rúben Vezo
+15|Sergio Postigo|DF|Spain|wiki=Sergio Postigo
+16|Rubén Rochina|MF|Spain|wiki=Rubén Rochina
+17|Nikola Vukčević|MF|Montenegro|wiki=Nikola Vukčević (footballer, born 1991)
+18|Jorge de Frutos|FW|Spain|wiki=Jorge de Frutos
+19|Carlos Clerc|DF|Spain|wiki=Carlos Clerc
+20|Jorge Miramón|DF|Spain|wiki=Jorge Miramón
+21|Dani Gómez|FW|Spain|wiki=Daniel Gómez Alcón
+22|Gonzalo Melero|MF|Spain|wiki=Gonzalo Melero
+23|Coke|DF|Spain|wiki=Coke (footballer)
+24|José Campaña|MF|Spain|wiki=José Campaña
+25|Cheick Doukouré|MF|Ivory Coast|wiki=Cheick Doukouré
+27|Álex Blesa|MF|Spain|wiki=Álex Blesa
+29|Alejandro Cantero|FW|Spain|wiki=Alejandro Cantero
+31|Alfredo Pedraza|MF|Spain
+34|Daniel Cárdenas|GK|Spain|wiki=Daniel Cárdenas
+43|Giorgi Kochorashvili|MF|Georgia|wiki=Giorgi Kochorashvili
+44|Edgar Sevikyan|FW|Russia|wiki=Edgar Sevikyan
+[loaned-out]
+-|Arturo Molina|MF|Spain|wiki=Arturo Molina Tornero|club=Castellón
+-|Hernâni|FW|Portugal|wiki=Hernâni Fortes|club=Al Wehda
+-|Pablo Martínez|MF|Spain|wiki=Pablo Martínez (Spanish footballer)|club=Mirandés
+-|Pepelu|MF|Spain|wiki=José Luis García Vayá|club=Vitória Guimarães

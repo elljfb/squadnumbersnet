@@ -1,0 +1,170 @@
+{
+  "season": "2005-06",
+  "competition": "serie-a",
+  "team": "cagliari",
+  "source": "https://it.wikipedia.org/wiki/Cagliari_Calcio_2005-2006",
+  "verified": false,
+  "captain": "ts635s",
+  "entries": [
+    {
+      "number": 1,
+      "player": "dfmbk8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "7hdhkz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "7jw8gp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "2wm4a9",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "83pgvf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ts635s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "z2agrm",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "xv6qyq",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "kd2cps",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "c6ycdr",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "43npw3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "aqqdvx",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mwmr8n",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "a9axp7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "t8ycv5",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "chd3qy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8kvqac",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zds4z3",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ynf4e3",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wv8x2z",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "vqy22x",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "nt2g7m",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "6g6q5r",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "p4wkkp",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "xvjy7x",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "t66hhq",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "ahhwn4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tydpes",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "776czd",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zvrnh7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "t6fx3z",
+      "status": "left"
+    },
+    {
+      "number": 30,
+      "player": "7yem8g",
+      "status": "left"
+    }
+  ]
+}

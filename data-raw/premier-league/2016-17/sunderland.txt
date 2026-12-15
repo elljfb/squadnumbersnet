@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Sunderland_A.F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Vito Mannone|GK|Italy|wiki=Vito Mannone
+2|Billy Jones|DF|England|wiki=Billy Jones (footballer, born 1987)
+3|Bryan Oviedo|DF|Costa Rica|wiki=Bryan Oviedo
+3|Patrick van Aanholt|DF|Netherlands|wiki=Patrick van Aanholt
+4|Jason Denayer|DF|Belgium|wiki=Jason Denayer
+4|Younès Kaboul|DF|France|wiki=Younès Kaboul
+5|Papy Djilobodji|DF|Senegal|wiki=Papy Djilobodji
+6|Lee Cattermole|MF|England|wiki=Lee Cattermole
+7|Sebastian Larsson|MF|Sweden|wiki=Sebastian Larsson
+8|Jack Rodwell|MF|England|wiki=Jack Rodwell
+9|Fabio Borini|FW|Italy|wiki=Fabio Borini
+10|Wahbi Khazri|MF|Tunisia|wiki=Wahbi Khazri
+12|Mika|GK|Portugal|wiki=Mika (footballer, born 1991)
+13|Jordan Pickford|GK|England|wiki=Jordan Pickford
+14|Duncan Watmore|MF|England|wiki=Duncan Watmore
+15|Joleon Lescott|DF|England|wiki=Joleon Lescott
+16|John O'Shea|DF|Republic of Ireland|wiki=John O'Shea
+17|Didier Ndong|MF|Gabon|wiki=Didier Ndong
+17|Jeremain Lens|MF|Netherlands|wiki=Jeremain Lens
+18|Jermain Defoe|FW|England|wiki=Jermain Defoe
+19|Paddy McNair|DF|Northern Ireland|wiki=Paddy McNair
+20|Steven Pienaar|MF|South Africa|wiki=Steven Pienaar
+21|Javier Manquillo|DF|Spain|wiki=Javier Manquillo
+22|Donald Love|DF|Scotland|wiki=Donald Love
+23|Lamine Koné|DF|Ivory Coast|wiki=Lamine Koné
+24|Darron Gibson|MF|Republic of Ireland|wiki=Darron Gibson
+27|Jan Kirchhoff|MF|Germany|wiki=Jan Kirchhoff
+28|Victor Anichebe|FW|Nigeria|wiki=Victor Anichebe
+29|Joel Asoro|FW|Sweden|wiki=Joel Asoro
+32|Max Stryjek|GK|Poland
+35|Josh Maja|FW|England
+39|George Honeyman|MF|England|wiki=George Honeyman
+44|Adnan Januzaj|MF|Belgium|wiki=Adnan Januzaj
+46|Lynden Gooch|MF|United States|wiki=Lynden Gooch

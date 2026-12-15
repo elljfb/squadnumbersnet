@@ -1,0 +1,30 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Olympique_de_Marseille_season
+# verified: false
+# captain: Lorik Cana
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Cédric Carrasso|GK|France|wiki=Cédric Carrasso
+2|Renato Civelli|DF|Argentina|wiki=Renato Civelli
+3|Taye Taiwo|DF|Nigeria|wiki=Taye Taiwo
+4|Julien Rodríguez|DF|France|wiki=Julien Rodriguez
+5|Alain Cantareil|DF|France|wiki=Alain Cantareil
+6|Garry Bocaly|DF|France|wiki=Garry Bocaly
+7|Franck Ribéry|MF|France|wiki=Franck Ribéry
+8|Wilson Oruma|MF|Nigeria|wiki=Wilson Oruma
+9|Djibril Cissé|FW|France|wiki=Djibril Cissé|club=Liverpool
+10|Mickaël Pagis|FW|France|wiki=Mickaël Pagis
+11|Mamadou Niang|FW|Senegal|wiki=Mamadou Niang
+13|Toifilou Maoulida|FW|France|wiki=Toifilou Maoulida
+14|Salim Arrache|FW|Algeria|wiki=Salim Arrache
+15|Ronald Zubar|DF|France|wiki=Ronald Zubar
+16|Sébastien Hamel|GK|France|wiki=Sébastien Hamel
+17|Modeste M'bami|MF|Cameroon|wiki=Modeste M'bami
+19|Lorik Cana|MF|Albania|wiki=Lorik Cana
+20|Hassoun Camara|DF|France|wiki=Hassoun Camara
+22|Samir Nasri|MF|France|wiki=Samir Nasri
+23|Habib Beye|DF|Senegal|wiki=Habib Beye
+25|Mame N'Diaye|DF|Senegal|wiki=Mame N'Diaye
+26|Boštjan Cesar|DF|Slovenia|wiki=Boštjan Cesar
+27|Salomon Olembe|DF|Cameroon|wiki=Salomon Olembe
+28|Mathieu Valbuena|MF|France|wiki=Mathieu Valbuena
+30|Mehdi Sennaoui|GK|Algeria

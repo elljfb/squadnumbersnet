@@ -1,0 +1,222 @@
+{
+  "season": "2008-09",
+  "competition": "bundesliga",
+  "team": "bochum",
+  "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_VfL_Bochum_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "fxqams",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "qr9nea",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "g2ajbz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4f7q42",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xkdg52",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "nsa4ae",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6sqs9r",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "eq5ka5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "k44er2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5xv62t",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "n93tb8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qm2sr9",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mz2zf3",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zr586s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "vfaefm",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qtc2wt",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "w5xbw6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "yh9bt2",
+      "status": "squad",
+      "otherClub": "Austria Wien"
+    },
+    {
+      "number": 16,
+      "player": "wjsr6j",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "x5whm3",
+      "status": "squad",
+      "otherClub": "Shakhtar Donetsk"
+    },
+    {
+      "number": 17,
+      "player": "78t8t4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "yed6be",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "vergxj",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "v7s4hh",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "j5z78c",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "aeaaed",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6rm9nn",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "g9dajw",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "44swhg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ca746q",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "3hg6sh",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "tj26t8",
+      "status": "squad",
+      "otherClub": "Shakhtar Donetsk"
+    },
+    {
+      "number": 28,
+      "player": "pe6txa",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "zh28dj",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "czh7jy",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "fdh7h8",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "bd6vwq",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "m5d3r9",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "g3chzw",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "h6ce3p",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "6qykxx",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "c6yrzm",
+      "status": "squad"
+    }
+  ]
+}

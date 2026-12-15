@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Rayo_Vallecano_season
+# verified: false
+# captain: Mario Suárez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Luca Zidane|GK|France|wiki=Luca Zidane
+2|Nikola Maraš|DF|Serbia|wiki=Nikola Maraš|club=Almería
+3|Radamel Falcao|FW|Colombia|wiki=Radamel Falcao
+4|Mario Suárez|MF|Spain|wiki=Mario Suárez (footballer)
+5|Alejandro Catena|DF|Spain|wiki=Alejandro Catena
+6|Santi Comesaña|MF|Spain|wiki=Santi Comesaña
+7|Isi Palazón|FW|Spain|wiki=Isi Palazón
+8|Óscar Trejo|FW|Argentina|wiki=Óscar Trejo
+9|Randy Nteka|MF|France|wiki=Randy Nteka
+10|Bebé|FW|Cape Verde|wiki=Bebé
+11|Andrés Martín|FW|Spain|wiki=Andrés Martín (footballer)
+11|Mamadou Sylla|FW|Senegal|wiki=Mamadou Sylla (footballer, born 1994)|club=Alavés
+12|Unai López|MF|Spain|wiki=Unai López
+13|Stole Dimitrievski|GK|North Macedonia|wiki=Stole Dimitrievski
+14|Yacine Qasmi|FW|Morocco|wiki=Yacine Qasmi
+16|Sergi Guardiola|FW|Spain|wiki=Sergi Guardiola|club=Valladolid
+17|Martín Merquelanz|MF|Spain|wiki=Martín Merquelanz|club=Real Sociedad
+18|Álvaro García|MF|Spain|wiki=Álvaro García (footballer, born 1992)
+19|Kévin Rodrigues|DF|Portugal|wiki=Kévin Rodrigues|club=Real Sociedad
+20|Iván Balliu|DF|Albania|wiki=Iván Balliu
+21|Pathé Ciss|MF|Senegal|wiki=Pathé Ciss
+22|José Ángel Pozo|MF|Spain|wiki=José Ángel Pozo
+23|Óscar Valentín|MF|Spain|wiki=Óscar Valentín
+24|Esteban Saveljich|DF|Montenegro|wiki=Esteban Saveljich
+25|Iván Arboleda|GK|Colombia|wiki=Iván Arboleda
+29|Sergio Moreno|FW|Spain|wiki=Sergio Moreno (footballer, born 1999)
+32|Mario Hernández|DF|Spain|wiki=Mario Hernández (footballer, born 1999)
+33|Fran García|DF|Spain|wiki=Fran García (footballer, born 1999)
+34|Vere|FW|Spain|wiki=Vere (footballer)
+[loaned-out]
+-|Joni Montiel|MF|Spain|wiki=Joni Montiel|club=Oviedo
+-|Jorge Moreno|DF|Spain|wiki=Jorge Moreno San Vidal|club=Cultural Leonesa
+-|Lass Bangoura|FW|Guinea|wiki=Lass Bangoura|club=Lamia
+-|Martín Pascual|DF|Spain|wiki=Martín Pascual|club=Villarreal B
+-|Miguel Morro|GK|Spain|wiki=Miguel Morro|club=Fuenlabrada

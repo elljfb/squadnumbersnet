@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_FC_Lorient_season
+# verified: false
+# captain: Laurent Abergel
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alfred Gomis|GK|Senegal|wiki=Alfred Gomis|club=Rennes
+2|Igor Silva|DF|Brazil|wiki=Igor Silva (footballer)
+3|Montassar Talbi|DF|Tunisia|wiki=Montassar Talbi
+4|Loris Mouyokolo|DF|France|wiki=Loris Mouyokolo
+5|Benjamin Mendy|DF|France|wiki=Benjamin Mendy
+8|Bonke Innocent|MF|Nigeria|wiki=Bonke Innocent
+10|Romain Faivre|MF|France|wiki=Romain Faivre|club=Bournemouth
+11|Bamba Dieng|FW|Senegal|wiki=Bamba Dieng
+12|Darlin Yongwa|DF|Cameroon|wiki=Darlin Yongwa
+13|Formose Mendy|DF|Senegal|wiki=Formose Mendy (footballer, born 2001)
+14|Tiémoué Bakayoko|MF|France|wiki=Tiémoué Bakayoko
+15|Julien Laporte|DF|France|wiki=Julien Laporte
+17|Jean-Victor Makengo|MF|France|wiki=Jean-Victor Makengo
+19|Laurent Abergel|MF|France|wiki=Laurent Abergel
+20|Dembo Sylla|DF|Guinea|wiki=Dembo Sylla
+21|Julien Ponceau|MF|France|wiki=Julien Ponceau
+22|Eli Junior Kroupi|FW|France|wiki=Eli Junior Kroupi
+24|Gédéon Kalulu|DF|DR Congo|wiki=Gédéon Kalulu
+25|Vincent Le Goff|DF|France|wiki=Vincent Le Goff
+26|Pablo Pagis|FW|France|wiki=Pablo Pagis
+27|Tosin Aiyegun|FW|Benin|wiki=Tosin Aiyegun
+29|Siriné Doucouré|FW|France|wiki=Siriné Doucouré
+33|Bassirou N'Diaye|FW|Senegal
+37|Théo Le Bris|MF|France|wiki=Théo Le Bris
+38|Yvon Mvogo|GK|Switzerland|wiki=Yvon Mvogo
+44|Ayman Kari|MF|France|wiki=Ayman Kari|club=Paris SG
+77|Adrian Grbić|FW|Austria|wiki=Adrian Grbić
+93|Joel Mvuka|MF|Norway|wiki=Joel Mvuka
+94|Dominique Youfeigane|GK|Central African Republic|wiki=Dominique Youfeigane
+95|Isaak Touré|DF|France|wiki=Isaak Touré
+97|Quentin Boisgard|MF|France|wiki=Quentin Boisgard
+[loaned-out]
+-|Bamo Meïté|DF|Ivory Coast|wiki=Bamo Meïté|club=Marseille
+-|Sambou Soumano|FW|Senegal|wiki=Sambou Soumano|club=Quevilly-Rouen
+-|Stéphane Diarra|MF|Ivory Coast|wiki=Stéphane Diarra|club=Saint-Étienne
+-|Taofeek Ismaheel|FW|Nigeria|wiki=Taofeek Ismaheel|club=Beveren
+-|Yoann Cathline|FW|France|wiki=Yoann Cathline|club=Almere City

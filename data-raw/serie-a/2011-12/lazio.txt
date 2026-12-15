@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_SS_Lazio_season
+# verified: false
+# captain: Tommaso Rocchi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Albano Bizzarri|GK|Argentina|wiki=Albano Bizzarri
+3|André Dias|DF|Brazil|wiki=André Dias
+5|Lionel Scaloni|DF|Argentina|wiki=Lionel Scaloni
+6|Stefano Mauri|MF|Italy|wiki=Stefano Mauri
+8|Hernanes|MF|Brazil|wiki=Hernanes
+9|Tommaso Rocchi|FW|Italy|wiki=Tommaso Rocchi
+11|Matuzalém|MF|Brazil|wiki=Matuzalém
+14|Javier Garrido|DF|Spain|wiki=Javier Garrido
+15|Álvaro González|MF|Uruguay|wiki=Álvaro Rafael González
+16|Alessandro Berardi|GK|Italy
+18|Libor Kozák|FW|Czech Republic|wiki=Libor Kozák
+19|Senad Lulić|MF|Bosnia and Herzegovina|wiki=Senad Lulić
+20|Giuseppe Biava|DF|Italy|wiki=Giuseppe Biava
+21|Modibo Diakité|DF|France|wiki=Modibo Diakité
+22|Federico Marchetti|GK|Italy|wiki=Federico Marchetti
+24|Cristian Ledesma|MF|Italy|wiki=Cristian Daniel Ledesma
+25|Miroslav Klose|FW|Germany|wiki=Miroslav Klose
+26|Ștefan Radu|DF|Romania|wiki=Ștefan Radu
+27|Lorik Cana|MF|Albania|wiki=Lorik Cana
+28|Stephen Makinwa|FW|Nigeria|wiki=Stephen Makinwa
+29|Abdoulay Konko|DF|France|wiki=Abdoulay Konko
+30|Emiliano Alfaro|FW|Uruguay|wiki=Emiliano Alfaro
+32|Cristian Brocchi|MF|Italy|wiki=Cristian Brocchi
+33|Marius Stankevičius|DF|Lithuania|wiki=Marius Stankevičius
+40|Luca Crescenzi|DF|Italy|wiki=Luca Crescenzi
+41|Enrico Zampa|MF|Italy|wiki=Enrico Zampa
+53|Antonio Rozzi|FW|Italy|wiki=Antonio Rozzi
+78|Luciano Zauri|DF|Italy|wiki=Luciano Zauri
+87|Antonio Candreva|MF|Italy|wiki=Antonio Candreva
+-|Federico Chirico|DF|Italy|wiki=Federico Chirico
+-|Ivan Artipoli|DF|Italy|wiki=Ivan Artipoli

@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Leicester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Danny Ward|GK|Wales|wiki=Danny Ward (Welsh footballer)
+2|James Justin|DF|England|wiki=James Justin
+3|Wout Faes|DF|Belgium|wiki=Wout Faes
+4|Conor Coady|DF|England|wiki=Conor Coady
+5|Caleb Okoli|DF|Italy|wiki=Caleb Okoli
+6|Wilfred Ndidi|MF|Nigeria|wiki=Wilfred Ndidi
+7|Abdul Fatawu|FW|Ghana|wiki=Abdul Fatawu
+8|Harry Winks|MF|England|wiki=Harry Winks
+9|Jamie Vardy|FW|England|wiki=Jamie Vardy
+10|Stephy Mavididi|FW|England|wiki=Stephy Mavididi
+11|Bilal El Khannouss|MF|Morocco|wiki=Bilal El Khannouss
+14|Bobby De Cordova-Reid|FW|Jamaica|wiki=Bobby De Cordova-Reid
+16|Victor Kristiansen|DF|Denmark|wiki=Victor Kristiansen
+17|Hamza Choudhury|MF|Bangladesh|wiki=Hamza Choudhury
+18|Jordan Ayew|FW|Ghana|wiki=Jordan Ayew
+20|Patson Daka|FW|Zambia|wiki=Patson Daka
+21|Ricardo Pereira|DF|Portugal|wiki=Ricardo Pereira (footballer, born 1993)
+22|Oliver Skipp|MF|England|wiki=Oliver Skipp
+23|Jannik Vestergaard|DF|Denmark|wiki=Jannik Vestergaard
+24|Boubakary Soumaré|MF|France|wiki=Boubakary Soumaré
+25|Woyo Coulibaly|DF|France|wiki=Woyo Coulibaly
+29|Odsonne Édouard|FW|France|wiki=Odsonne Édouard
+30|Mads Hermansen|GK|Denmark|wiki=Mads Hermansen
+33|Luke Thomas|DF|England|wiki=Luke Thomas (footballer, born 2001)
+34|Michael Golding|MF|England|wiki=Michael Golding (footballer)
+35|Kasey McAteer|MF|Republic of Ireland|wiki=Kasey McAteer
+37|Will Alves|MF|England|wiki=Will Alves
+40|Facundo Buonanotte|MF|Argentina|wiki=Facundo Buonanotte
+41|Jakub Stolarczyk|GK|Poland|wiki=Jakub Stolarczyk
+48|Chris Popov|MF|Wales|wiki=Chris Popov
+77|Olabade Aluko|DF|England|wiki=Olabade Aluko
+91|Jake Evans|FW|England|wiki=Jake Evans (footballer, born 2008)
+93|Jeremy Monga|FW|England|wiki=Jeremy Monga

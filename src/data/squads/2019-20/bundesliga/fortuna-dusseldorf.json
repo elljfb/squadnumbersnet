@@ -1,0 +1,217 @@
+{
+  "season": "2019-20",
+  "competition": "bundesliga",
+  "team": "fortuna-dusseldorf",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Fortuna_D%C3%BCsseldorf_season",
+  "verified": false,
+  "captain": "b3jdq5",
+  "entries": [
+    {
+      "number": 1,
+      "player": "xb9z3n",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "skew9f",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "xfycwn",
+      "status": "squad",
+      "otherClub": "1899 Hoffenheim"
+    },
+    {
+      "number": 5,
+      "player": "fpwghz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "s3gk8s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "b3jdq5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "agasft",
+      "status": "squad",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 9,
+      "player": "83s8hq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "naz7p4",
+      "status": "squad",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 11,
+      "player": "eybhk6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "c28tcv",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6f5bs5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "v6qrq5",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "rqh9mj",
+      "status": "squad",
+      "otherClub": "VfB Stuttgart",
+      "otherTeam": "stuttgart"
+    },
+    {
+      "number": 18,
+      "player": "xvz3ft",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "b9n3rr",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kzc2ek",
+      "status": "squad",
+      "otherClub": "Fenerbahçe"
+    },
+    {
+      "number": 20,
+      "player": "gjmm96",
+      "status": "squad",
+      "otherClub": "Schalke 04",
+      "otherTeam": "schalke-04"
+    },
+    {
+      "number": 22,
+      "player": "g2abwb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "tjngs5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "7ptthe",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 25,
+      "player": "xwxh5t",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "cmwdzp",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "24jxw9",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "w2grx8",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "pyrrjs",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "x6nyxm",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "6kvjqv",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "m333c9",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "fpxk57",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "9gaq9z",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "8rsy9x",
+      "status": "squad",
+      "otherClub": "Schalke 04",
+      "otherTeam": "schalke-04"
+    },
+    {
+      "number": 38,
+      "player": "xpc6wa",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "t9vd4q",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "4w4xzn",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "6ptwxz",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "mdkhkb",
+      "status": "loaned-out",
+      "otherClub": "Holstein Kiel",
+      "otherTeam": "holstein-kiel"
+    },
+    {
+      "number": null,
+      "player": "33nng9",
+      "status": "loaned-out",
+      "otherClub": "Wehen Wiesbaden"
+    }
+  ]
+}

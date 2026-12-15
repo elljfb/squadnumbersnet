@@ -1,0 +1,194 @@
+{
+  "season": "2024-25",
+  "competition": "ligue-1",
+  "team": "nice",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_OGC_Nice_season",
+  "verified": false,
+  "captain": "g2gyc3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "43p2qr",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "wez2ms",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "g2gyc3",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "a6rwjc",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "7sdqjv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6zajaa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "btbgzh",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "39q43w",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "bzdw53",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mbp5fd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "bhktk7",
+      "status": "squad",
+      "otherClub": "Borussia Dortmund",
+      "otherTeam": "borussia-dortmund"
+    },
+    {
+      "number": 19,
+      "player": "p2zv4j",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "t2m7de",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ymx9hw",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "fszy45",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jvp62s",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "csqmqc",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "abrcnw",
+      "status": "squad",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    },
+    {
+      "number": 29,
+      "player": "qbyc7v",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "6twfhk",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "hg2zhp",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "y7dja6",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "dtdvbe",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "s4dne4",
+      "status": "squad"
+    },
+    {
+      "number": 64,
+      "player": "gh4g8e",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "pj5xpx",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "z3xadx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "dyqejj",
+      "status": "loaned-out",
+      "otherClub": "Lausanne-Sport"
+    },
+    {
+      "number": null,
+      "player": "zzjdmn",
+      "status": "loaned-out",
+      "otherClub": "Martigues"
+    },
+    {
+      "number": null,
+      "player": "7hbzdk",
+      "status": "loaned-out",
+      "otherClub": "Sint-Truiden"
+    },
+    {
+      "number": null,
+      "player": "td43pg",
+      "status": "loaned-out",
+      "otherClub": "Dijon",
+      "otherTeam": "dijon"
+    },
+    {
+      "number": null,
+      "player": "6q9s7s",
+      "status": "loaned-out",
+      "otherClub": "West Ham United",
+      "otherTeam": "west-ham-united"
+    },
+    {
+      "number": null,
+      "player": "krx4j3",
+      "status": "loaned-out",
+      "otherClub": "Empoli",
+      "otherTeam": "empoli"
+    },
+    {
+      "number": null,
+      "player": "sbgnba",
+      "status": "loaned-out",
+      "otherClub": "Catanzaro"
+    }
+  ]
+}

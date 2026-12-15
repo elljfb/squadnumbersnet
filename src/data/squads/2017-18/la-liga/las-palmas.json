@@ -1,0 +1,205 @@
+{
+  "season": "2017-18",
+  "competition": "la-liga",
+  "team": "las-palmas",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_UD_Las_Palmas_season",
+  "verified": false,
+  "captain": "cx6h82",
+  "entries": [
+    {
+      "number": 1,
+      "player": "xsp963",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kp4zqr",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wxh68w",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "km384f",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cx6h82",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "55jndj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "4j2k7x",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "32gx6h",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 7,
+      "player": "6ybtrm",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qkxdvp",
+      "status": "squad",
+      "otherClub": "Hamburger SV",
+      "otherTeam": "hamburger-sv"
+    },
+    {
+      "number": 9,
+      "player": "fxbcz7",
+      "status": "squad",
+      "otherClub": "Deportivo Maldonado"
+    },
+    {
+      "number": 10,
+      "player": "mf859w",
+      "status": "squad",
+      "otherClub": "Saint-Étienne",
+      "otherTeam": "saint-etienne"
+    },
+    {
+      "number": 10,
+      "player": "8g9k8n",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fg6fhv",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "259pv3",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "rgxdqz",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "s2qjpd",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "kcsqkk",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "pcyme5",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "24a9c3",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "se8sf6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "q8pex8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ma5b2r",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "gqxxn3",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "58tdyp",
+      "status": "squad",
+      "otherClub": "Deportivo Maldonado"
+    },
+    {
+      "number": 20,
+      "player": "fzfg5z",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rbp26a",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 21,
+      "player": "8kqqbf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "b34b9w",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "hjf5xj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2ktrnd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "agxpgt",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9w23hh",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "feeb72",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "akbr7x",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "k7t2ra",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rh2z2g",
+      "status": "squad"
+    }
+  ]
+}

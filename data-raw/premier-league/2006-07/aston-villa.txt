@@ -1,0 +1,28 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Aston_Villa_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Thomas Sørensen|GK|Denmark|wiki=Thomas Sørensen
+2|Mark Delaney|DF|Wales|wiki=Mark Delaney (footballer)
+3|Jlloyd Samuel|DF|England|wiki=Jlloyd Samuel
+4|Olof Mellberg|DF|Sweden|wiki=Olof Mellberg
+5|Martin Laursen|DF|Denmark|wiki=Martin Laursen
+6|Gareth Barry|MF|England|wiki=Gareth Barry
+8|Gavin McCann|MF|England|wiki=Gavin McCann
+10|John Carew|FW|Norway|wiki=John Carew
+11|Stiliyan Petrov|MF|Bulgaria|wiki=Stiliyan Petrov
+12|Steven Davis|MF|Northern Ireland|wiki=Steven Davis (footballer)
+13|Stuart Taylor|GK|England|wiki=Stuart Taylor (footballer, born 1980)
+15|Gabriel Agbonlahor|FW|England|wiki=Gabriel Agbonlahor
+16|Wilfred Bouma|DF|Netherlands|wiki=Wilfred Bouma
+17|Ashley Young|FW|England|wiki=Ashley Young
+18|Aaron Hughes|DF|Northern Ireland|wiki=Aaron Hughes
+19|Liam Ridgewell|DF|England|wiki=Liam Ridgewell
+20|Chris Sutton|FW|England|wiki=Chris Sutton
+21|Gary Cahill|DF|England|wiki=Gary Cahill
+22|Luke Moore|FW|England|wiki=Luke Moore
+23|Patrik Berger|MF|Czech Republic|wiki=Patrik Berger
+24|Phil Bardsley|DF|England|wiki=Phil Bardsley|club=Manchester United
+26|Craig Gardner|MF|England|wiki=Craig Gardner
+27|Isaiah Osbourne|MF|England|wiki=Isaiah Osbourne
+28|Shaun Maloney|MF|Scotland|wiki=Shaun Maloney

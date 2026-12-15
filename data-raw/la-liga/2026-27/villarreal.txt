@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/Villarreal_CF
+# verified: false
+# captain: Gerard Moreno
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Luiz Júnior|GK|Brazil|wiki=Luiz Júnior (footballer, born 2001)
+2|Logan Costa|DF|Cape Verde|wiki=Logan Costa
+3|Alex Freeman|DF|United States|wiki=Alex Freeman
+5|Alassane Diatta|MF|Senegal|wiki=Alassane Diatta
+6|Pau Navarro|DF|Spain|wiki=Pau Navarro (footballer)
+7|Gerard Moreno|FW|Spain|wiki=Gerard Moreno
+8|Juan Foyth|DF|Argentina|wiki=Juan Foyth
+9|Georges Mikautadze|FW|Georgia|wiki=Georges Mikautadze
+10|Alberto Moleiro|MF|Spain|wiki=Alberto Moleiro
+11|Ilias Akhomach|FW|Morocco|wiki=Ilias Akhomach
+12|Renato Veiga|DF|Portugal|wiki=Renato Veiga
+13|Rubén Gómez|GK|Spain|wiki=Rubén Gómez (footballer, born 2002)
+14|Santi Comesaña|MF|Spain|wiki=Santi Comesaña
+15|Santiago Mouriño|DF|Uruguay|wiki=Santiago Mouriño
+16|Carlos Maciá|MF|Spain|wiki=Carlos Maciá
+17|Tajon Buchanan|MF|Canada|wiki=Tajon Buchanan
+18|Pape Gueye|MF|Senegal|wiki=Pape Gueye
+19|Nicolas Pépé|FW|Ivory Coast|wiki=Nicolas Pépé
+20|Carlos Romero|DF|Spain|wiki=Carlos Romero (footballer, born 2001)
+21|Tani Oluwaseyi|FW|Canada|wiki=Tani Oluwaseyi
+22|Ayoze Pérez|FW|Spain|wiki=Ayoze Pérez
+23|Sergi Cardona|DF|Spain|wiki=Sergi Cardona
+24|Nathan Saliba|MF|Canada|wiki=Nathan Saliba
+25|Péter Gulácsi|GK|Hungary|wiki=Péter Gulácsi
+[loaned-out]
+-|Arnau Tenas|GK|Spain|wiki=Arnau Tenas|club=Mallorca
+-|Dani Budesca|DF|Spain|wiki=Dani Budesca|club=Córdoba
+-|Dani Requena|MF|Spain|wiki=Dani Requena|club=Levante
+-|Diego Conde|GK|Spain|wiki=Diego Conde|club=Real Betis
+-|Hugo López|FW|Spain|wiki=Hugo López (footballer, born 2007)|club=Andorra
+-|Jean Ives Valou|DF|Ivory Coast|wiki=Jean Ives Valou|club=Getafe
+-|Thiago Fernández|FW|Argentina|wiki=Thiago Fernández|club=Levante
+-|Willy Kambwala|DF|DR Congo|wiki=Willy Kambwala|club=Como

@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Fu%C3%9Fball-Club_Bayern_M%C3%BCnchen_2002-2003
+# verified: false
+# captain: Oliver Kahn
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Oliver Kahn|GK|Germany|wiki=Oliver Kahn
+2|Willy Sagnol|DF|France|wiki=Willy Sagnol
+3|Bixente Lizarazu|DF|France|wiki=Bixente Lizarazu
+4|Samuel Kuffour|DF|Ghana|wiki=Samuel Kuffour
+5|Robert Kovač|DF|Croatia|wiki=Robert Kovač
+7|Mehmet Scholl|MF|Germany|wiki=Mehmet Scholl
+8|Niko Kovač|MF|Croatia|wiki=Niko Kovač
+9|Giovane Élber|FW|Brazil|wiki=Giovane Élber
+11|Zé Roberto|MF|Brazil|wiki=Zé Roberto
+13|Michael Ballack|MF|Germany|wiki=Michael Ballack
+14|Claudio Pizarro|FW|Peru|wiki=Claudio Pizarro
+15|Barbaros Barut|MF|Turkey
+16|Jens Jeremies|MF|Germany|wiki=Jens Jeremies
+17|Thorsten Fink|MF|Germany|wiki=Thorsten Fink
+18|Michael Tarnat|MF|Germany|wiki=Michael Tarnat
+20|Hasan Salihamidžić|MF|Bosnia and Herzegovina|wiki=Hasan Salihamidžić
+21|Alexander Zickler|FW|Germany|wiki=Alexander Zickler
+22|Bernd Dreher|GK|Germany|wiki=Bernd Dreher
+23|Owen Hargreaves|MF|England|wiki=Owen Hargreaves
+24|Roque Santa Cruz|FW|Paraguay|wiki=Roque Santa Cruz
+25|Thomas Linke|DF|Germany|wiki=Thomas Linke
+26|Sebastian Deisler|MF|Germany|wiki=Sebastian Deisler
+29|Philipp Lahm|DF|Germany|wiki=Philipp Lahm
+31|Bastian Schweinsteiger|MF|Germany|wiki=Bastian Schweinsteiger
+32|Markus Feulner|MF|Germany|wiki=Markus Feulner
+33|Stefan Wessels|GK|Germany|wiki=Stefan Wessels
+34|Piotr Trochowski|MF|Germany|wiki=Piotr Trochowski
+35|Zvjezdan Misimović|MF|Bosnia and Herzegovina|wiki=Zvjezdan Misimović
+36|Jan Schlösser|GK|Germany

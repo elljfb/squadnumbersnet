@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Olympique_Lyonnais_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Anthony Lopes|GK|Portugal|wiki=Anthony Lopes
+2|Sinaly Diomandé|DF|Ivory Coast|wiki=Sinaly Diomandé
+3|Nicolás Tagliafico|DF|Argentina|wiki=Nicolás Tagliafico
+4|Paul Akouokou|MF|Ivory Coast|wiki=Paul Akouokou
+5|Dejan Lovren|DF|Croatia|wiki=Dejan Lovren
+6|Maxence Caqueret|MF|France|wiki=Maxence Caqueret
+7|Amin Sarr|FW|Sweden|wiki=Amin Sarr
+7|Mama Baldé|FW|Guinea-Bissau|wiki=Mama Baldé
+8|Corentin Tolisso|MF|France|wiki=Corentin Tolisso
+9|Gift Orban|FW|Nigeria|wiki=Gift Orban
+10|Alexandre Lacazette|FW|France|wiki=Alexandre Lacazette
+11|Malick Fofana|FW|Belgium|wiki=Malick Fofana
+11|Tino Kadewere|FW|Zimbabwe|wiki=Tino Kadewere
+12|Jake O'Brien|DF|Republic of Ireland|wiki=Jake O'Brien (footballer)
+14|Adryelson|DF|Brazil|wiki=Adryelson
+15|Achraf Laâziri|DF|Morocco|wiki=Achraf Laâziri
+16|Mathieu Patouillet|GK|France|wiki=Mathieu Patouillet
+17|Rémy Riou|GK|France|wiki=Rémy Riou
+17|Saïd Benrahma|FW|Algeria|wiki=Saïd Benrahma
+18|Rayan Cherki|FW|France|wiki=Rayan Cherki
+19|Diego Moreira|FW|Portugal|wiki=Diego Moreira
+20|Saël Kumbedi|DF|France|wiki=Saël Kumbedi
+21|Henrique|DF|Brazil|wiki=Henrique (footballer, born 1994)
+22|Clinton Mata|DF|Angola|wiki=Clinton Mata
+23|Lucas Perri|GK|Brazil|wiki=Lucas Perri
+24|Johann Lepenant|MF|France|wiki=Johann Lepenant
+25|Orel Mangala|MF|Belgium|wiki=Orel Mangala
+26|Bradley Barcola|FW|France|wiki=Bradley Barcola
+29|Mamadou Sarr|DF|France|wiki=Mamadou Sarr (footballer)
+30|Justin Bengui|GK|France|wiki=Justin Bengui
+31|Nemanja Matić|MF|Serbia|wiki=Nemanja Matić
+33|Chaïm El Djebali|MF|Tunisia|wiki=Chaïm El Djebali
+34|Mahamadou Diawara|MF|France|wiki=Mahamadou Diawara
+37|Ernest Nuamah|FW|Ghana|wiki=Ernest Nuamah
+47|Jeffinho|FW|Brazil|wiki=Jeffinho
+55|Duje Ćaleta-Car|DF|Croatia|wiki=Duje Ćaleta-Car
+77|Jeff Reine-Adélaïde|MF|France|wiki=Jeff Reine-Adélaïde
+80|Skelly Alvero|MF|France|wiki=Skelly Alvero
+84|Mohamed El Arouch|MF|France|wiki=Mohamed El Arouch
+98|Ainsley Maitland-Niles|MF|England|wiki=Ainsley Maitland-Niles
+[loaned-out]
+28|Florent Da Silva|MF|France|wiki=Florent Da Silva|club=Molenbeek
+31|Irvyn Lomani|DF|France|wiki=Irvyn Lomani|club=Laval

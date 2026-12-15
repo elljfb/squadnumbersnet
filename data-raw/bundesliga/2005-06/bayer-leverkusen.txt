@@ -1,0 +1,33 @@
+# source: https://it.wikipedia.org/wiki/Bayer_04_Leverkusen_Fu%C3%9Fball_2005-2006
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Hans-Jörg Butt|GK|Germany|wiki=Hans-Jörg Butt
+2|Fredrik Stenman|DF|Sweden|wiki=Fredrik Stenman
+3|Roque Júnior|DF|Brazil|wiki=Roque Júnior
+4|Juan|DF|Brazil|wiki=Juan (footballer, born 1979)
+5|Jens Nowotny|DF|Germany|wiki=Jens Nowotny
+6|Simon Rolfes|MF|Germany|wiki=Simon Rolfes
+7|Tranquillo Barnetta|MF|Switzerland|wiki=Tranquillo Barnetta
+8|Jacek Krzynówek|MF|Poland|wiki=Jacek Krzynówek
+9|Dimităr Berbatov|FW|Bulgaria|wiki=Dimitar Berbatov
+10|Paul Freier|MF|Germany|wiki=Paul Freier
+12|Andrij Voronin|FW|Ukraine|wiki=Andriy Voronin
+13|Athirson|DF|Brazil|wiki=Athirson
+14|Josip Tadić|FW|Croatia|wiki=Josip Tadić
+17|Clemens Fritz|DF|Germany|wiki=Clemens Fritz
+19|Marko Babić|MF|Croatia|wiki=Marko Babić (footballer)
+20|Benedikt Fernandez|GK|Germany|wiki=Benedikt Fernandez
+22|René Adler|GK|Germany|wiki=René Adler
+23|Ahmed Madouni|DF|Algeria|wiki=Ahmed Madouni
+25|Bernd Schneider|MF|Germany|wiki=Bernd Schneider (footballer)
+26|Michal Papadopulos|FW|Czech Republic|wiki=Michal Papadopulos
+27|Gonzalo Castro|MF|Spain|wiki=Gonzalo Castro
+28|Carsten Ramelow|MF|Germany|wiki=Carsten Ramelow
+29|Jan-Ingwer Callsen-Bracker|DF|Germany|wiki=Jan-Ingwer Callsen-Bracker
+32|Pierre De Wit|MF|Germany|wiki=Pierre de Wit
+33|Ali Çamdalı|MF|Turkey|wiki=Ali Çamdalı
+34|Cataldo Cozza|DF|Italy
+40|Timo Röttger|MF|Germany
+44|Thomas Hübener|DF|Germany

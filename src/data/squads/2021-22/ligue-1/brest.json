@@ -1,0 +1,164 @@
+{
+  "season": "2021-22",
+  "competition": "ligue-1",
+  "team": "brest",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Stade_Brestois_29_season",
+  "verified": false,
+  "captain": "p7bfsp",
+  "entries": [
+    {
+      "number": 1,
+      "player": "n2zwe9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "3pm734",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "tswh28",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zwk8hr",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "k4d9mp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "2spnke",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "epxyac",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "bwqknm",
+      "status": "squad",
+      "otherClub": "Inter"
+    },
+    {
+      "number": 11,
+      "player": "jnnfxa",
+      "status": "squad",
+      "otherClub": "Inter"
+    },
+    {
+      "number": 11,
+      "player": "rzvzg2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "cecc2h",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "p7bfsp",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "n4kmzq",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dfq8md",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "f5rnw7",
+      "status": "squad",
+      "otherClub": "Mainz 05",
+      "otherTeam": "mainz"
+    },
+    {
+      "number": 19,
+      "player": "sp5hhs",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "bkgvft",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ykc6ph",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "zgq9hs",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4dpgre",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "cqg9hy",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "j2rby6",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "xrr8pm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "4etmqz",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "e32ff3",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "gsv3fg",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "93wea8",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "g5f7by",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rqyxyf",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "hhbwx9",
+      "status": "squad"
+    }
+  ]
+}

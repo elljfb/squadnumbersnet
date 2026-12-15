@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Stade_Brestois_29_season
+# verified: false
+# captain: Jean-Kévin Duverne
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gautier Larsonneur|GK|France|wiki=Gautier Larsonneur
+2|Jean-Kévin Duverne|DF|France|wiki=Jean-Kévin Duverne
+3|Lilian Brassier|DF|France|wiki=Lilian Brassier|club=Rennes
+4|Idrissa Dioh|MF|France|wiki=Idrissa Dioh
+5|Brendan Chardonnet|DF|France|wiki=Brendan Chardonnet
+6|Jean Lucas|MF|Brazil|wiki=Jean Lucas Oliveira|club=Lyon
+7|Haris Belkebla|MF|Algeria|wiki=Haris Belkebla
+8|Paul Lasne|MF|France|wiki=Paul Lasne
+9|Franck Honorat|FW|France|wiki=Franck Honorat
+10|Gaëtan Charbonnier|FW|France|wiki=Gaëtan Charbonnier
+12|Romain Philippoteaux|MF|France|wiki=Romain Philippoteaux
+14|Irvin Cardona|FW|France|wiki=Irvin Cardona
+15|Steve Mounié|FW|Benin|wiki=Steve Mounié
+16|Sébastien Cibois|GK|France|wiki=Sébastien Cibois
+17|Dénys Bain|DF|France|wiki=Dénys Bain
+18|Romain Perraud|DF|France|wiki=Romain Perraud
+19|Ferris N'Goma|MF|France|wiki=Ferris N'Goma
+20|Ronaël Pierre-Gabriel|DF|France|wiki=Ronaël Pierre-Gabriel|club=Mainz
+21|Romain Faivre|MF|France|wiki=Romain Faivre
+22|Julien Faussurier|MF|France|wiki=Julien Faussurier
+23|Christophe Hérelle|DF|France|wiki=Christophe Hérelle
+24|Ludovic Baal|DF|French Guiana|wiki=Ludovic Baal
+26|Jérémy Le Douaron|FW|France|wiki=Jérémy Le Douaron
+27|Hugo Magnetti|MF|France|wiki=Hugo Magnetti
+28|Hiang'a Mbock|MF|France|wiki=Hiang'a Mbock
+29|Bandiougou Fadiga|MF|France|wiki=Bandiougou Fadiga|club=Paris Saint-Germain
+30|Mouez Hassen|GK|Tunisia|wiki=Mouez Hassen
+[loaned-out]
+-|Guillaume Buon|DF|France|wiki=Guillaume Buon|club=Bastia-Borgo
+-|Heriberto Tavares|MF|Portugal|wiki=Heriberto Tavares|club=Famalicão
+-|Rafiki Saïd|FW|Comoros|wiki=Rafiki Saïd|club=Stade Briochin

@@ -1,0 +1,155 @@
+{
+  "season": "2020-21",
+  "competition": "ligue-1",
+  "team": "strasbourg",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_RC_Strasbourg_Alsace_season",
+  "verified": false,
+  "captain": "mx482w",
+  "entries": [
+    {
+      "number": 1,
+      "player": "v3fbmz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "z29kmg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "7yv55p",
+      "status": "squad",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 5,
+      "player": "vq3csg",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "msc6hz",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 7,
+      "player": "kb9svw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c2f9a2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2sw9yr",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "je9ssf",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "v868wy",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "mx482w",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gy64py",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "az4q43",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "7xw8np",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "p7raka",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "p82hnd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "px9b2y",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "k5z4qm",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "bvhnj6",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "3k4tef",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "kkkgtf",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "rptmv6",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "52v5ef",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "v62r5j",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "9m98f5",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "epv2vj",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "tsvcva",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qrvzr9",
+      "status": "loaned-out",
+      "otherClub": "Strømsgodset"
+    }
+  ]
+}

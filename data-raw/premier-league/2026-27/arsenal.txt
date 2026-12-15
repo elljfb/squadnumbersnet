@@ -1,0 +1,31 @@
+# asOf: 2026-09-03
+# source: https://en.wikipedia.org/wiki/Arsenal_F.C.
+# verified: false
+# captain: Martin Ødegaard
+[squad]
+1|David Raya|GK|Spain
+2|William Saliba|DF|France
+3|Cristhian Mosquera|DF|Spain
+4|Ben White|DF|England
+5|Piero Hincapié|DF|Ecuador
+6|Gabriel Magalhães|DF|Brazil
+7|Bukayo Saka|FW|England
+8|Martin Ødegaard|MF|Norway
+10|Eberechi Eze|MF|England
+12|Jurriën Timber|DF|Netherlands
+13|Kepa Arrizabalaga|GK|Spain
+14|Viktor Gyökeres|FW|Sweden
+15|Ezri Konsa|DF|England
+17|Christos Tzolis|FW|Greece
+20|Noni Madueke|FW|England
+23|Mikel Merino|MF|Spain
+29|Kai Havertz|FW|Germany
+30|Illan Meslier|GK|France
+33|Riccardo Calafiori|DF|Italy
+36|Martín Zubimendi|MF|Spain
+39|Bruno Guimarães|MF|Brazil
+41|Declan Rice|MF|England
+49|Myles Lewis-Skelly|DF|England
+[loaned-out]
+22|Ethan Nwaneri|FW|England|loan=Borussia Dortmund
+35|Tommy Setford|GK|England|loan=Stevenage

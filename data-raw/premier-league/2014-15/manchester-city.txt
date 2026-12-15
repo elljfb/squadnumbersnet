@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Joe Hart|GK|England|wiki=Joe Hart
+2|Micah Richards|DF|England|wiki=Micah Richards
+3|Bacary Sagna|DF|France|wiki=Bacary Sagna
+4|Vincent Kompany|DF|Belgium|wiki=Vincent Kompany
+5|Pablo Zabaleta|DF|Argentina|wiki=Pablo Zabaleta
+6|Fernando|MF|Brazil|wiki=Fernando (footballer, born 1987)
+7|James Milner|MF|England|wiki=James Milner
+8|Samir Nasri|MF|France|wiki=Samir Nasri
+9|Álvaro Negredo|FW|Spain|wiki=Álvaro Negredo
+10|Edin Džeko|FW|Bosnia and Herzegovina|wiki=Edin Džeko
+11|Aleksandar Kolarov|DF|Serbia|wiki=Aleksandar Kolarov
+12|Scott Sinclair|FW|England|wiki=Scott Sinclair
+13|Willy Caballero|GK|Argentina|wiki=Willy Caballero
+14|Wilfried Bony|FW|Ivory Coast|wiki=Wilfried Bony
+15|Jesús Navas|FW|Spain|wiki=Jesús Navas
+16|Sergio Agüero|FW|Argentina|wiki=Sergio Agüero
+18|Frank Lampard|MF|England|wiki=Frank Lampard
+19|Karim Rekik|DF|Netherlands|wiki=Karim Rekik
+20|Eliaquim Mangala|DF|France|wiki=Eliaquim Mangala
+21|David Silva|MF|Spain|wiki=David Silva
+22|Gaël Clichy|DF|France|wiki=Gaël Clichy
+25|Fernandinho|MF|Brazil|wiki=Fernandinho (footballer, born May 1985)
+26|Martín Demichelis|DF|Argentina|wiki=Martín Demichelis
+29|Richard Wright|GK|England|wiki=Richard Wright (footballer)
+33|Matija Nastasić|DF|Serbia|wiki=Matija Nastasić
+35|Stevan Jovetić|FW|Montenegro|wiki=Stevan Jovetić
+36|Bruno Zuculini|MF|Argentina|wiki=Bruno Zuculini
+38|Dedryck Boyata|DF|Belgium|wiki=Dedryck Boyata
+42|Yaya Touré|MF|Ivory Coast|wiki=Yaya Touré
+60|John Guidetti|FW|Sweden|wiki=John Guidetti
+64|Marcos Lopes|MF|Portugal|wiki=Rony Lopes
+78|José Ángel Pozo|FW|Spain|wiki=José Ángel Pozo

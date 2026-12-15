@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_Derby_County_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Horacio Carbonari|DF|Argentina|wiki=Horacio Carbonari
+3|Stefan Schnoor|DF|Germany|wiki=Stefan Schnoor
+4|Darryl Powell|MF|Jamaica|wiki=Darryl Powell
+5|Tony Dorigo|DF|England|wiki=Tony Dorigo
+6|Lee Morris|FW|England|wiki=Lee Morris (footballer)
+7|Seth Johnson|MF|England|wiki=Seth Johnson (footballer)
+8|Dean Sturridge|FW|England|wiki=Dean Sturridge
+9|Deon Burton|FW|Jamaica|wiki=Deon Burton
+10|Rory Delap|MF|Republic of Ireland|wiki=Rory Delap
+12|Malcolm Christie|FW|England|wiki=Malcolm Christie
+14|Lars Bohinen|MF|Norway|wiki=Lars Bohinen
+15|Marc Bridge-Wilkinson|MF|England|wiki=Marc Bridge-Wilkinson
+16|Jacob Laursen|DF|Denmark|wiki=Jacob Laursen
+18|Richard Jackson|DF|England|wiki=Richard Jackson (footballer, born 1980)
+19|Steve Elliott|DF|England|wiki=Steve Elliott (footballer, born 1978)
+20|Esteban Fuertes|FW|Argentina|wiki=Esteban Fuertes
+21|Mart Poom|GK|Estonia|wiki=Mart Poom
+23|Paul Boertien|MF|England|wiki=Paul Boertien
+24|Andy Oakes|GK|England|wiki=Andy Oakes (footballer)
+25|Mikkel Beck|FW|Denmark|wiki=Mikkel Beck
+26|Marvin Robinson|FW|England|wiki=Marvin Robinson (footballer)
+27|Georgi Kinkladze|MF|Georgia|wiki=Georgi Kinkladze
+28|Adam Murray|MF|England|wiki=Adam Murray
+29|Stefano Eranio|MF|Italy|wiki=Stefano Eranio
+30|Danny Porter|DF|England|wiki=Danny Porter
+31|Chris Riggott|DF|England|wiki=Chris Riggott
+32|Richard Knight|GK|England|wiki=Richard Knight (footballer)
+33|Craig Burley|MF|Scotland|wiki=Craig Burley
+35|Branko Strupar|FW|Belgium|wiki=Branko Strupar
+[left]
+1|Russell Hoult|GK|England|wiki=Russell Hoult|club=Portsmouth
+6|Igor Štimac|DF|Croatia|wiki=Igor Štimac|club=West Ham United
+11|Kevin Harper|MF|Scotland|wiki=Kevin Harper|club=Portsmouth
+13|Avi Nimni|MF|Israel|wiki=Avi Nimni|club=Maccabi Tel Aviv
+17|Spencer Prior|DF|England|wiki=Spencer Prior|club=Manchester City
+22|Vasilios Borbokis|DF|Greece|wiki=Vasilios Borbokis|club=PAOK
+27|Francesco Baiano|FW|Italy|wiki=Francesco Baiano|club=Ternana

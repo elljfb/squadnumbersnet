@@ -1,0 +1,203 @@
+{
+  "season": "2005-06",
+  "competition": "premier-league",
+  "team": "chelsea",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Chelsea_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "23kp29",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "wndp5t",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wb8aqr",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rhnhtz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2wt26n",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ngwh4r",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6rjhh7",
+      "status": "squad",
+      "otherClub": "Dynamo Moscow"
+    },
+    {
+      "number": 8,
+      "player": "mgt7eg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "y8gjpc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "9wyb7j",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "hkzb6p",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3b53t6",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ma2mgj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6mj5wc",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ba56gj",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "73e68y",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "n8p9rz",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ed6rwv",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "d99k28",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "tff6xd",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dq94cj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "nmtqe4",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "5edn4h",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "yeehr9",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "j85vtt",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "w98p9z",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "cpmj9e",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "prqjtk",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "mzfke8",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "wrqtmw",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "zzwyvg",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "9adp22",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "2kwsqb",
+      "status": "left",
+      "otherClub": "Birmingham City",
+      "otherTeam": "birmingham-city"
+    },
+    {
+      "number": 30,
+      "player": "2rb74g",
+      "status": "left",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 32,
+      "player": "2jw9z7",
+      "status": "left",
+      "otherClub": "Swansea City",
+      "otherTeam": "swansea-city"
+    },
+    {
+      "number": null,
+      "player": "qj7nyz",
+      "status": "left",
+      "otherClub": "Dynamo Moscow"
+    },
+    {
+      "number": null,
+      "player": "ahsa3p",
+      "status": "left",
+      "otherClub": "Willem II"
+    }
+  ]
+}

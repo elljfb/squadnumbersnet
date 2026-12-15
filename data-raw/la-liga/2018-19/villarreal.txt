@@ -1,0 +1,52 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Villarreal_CF_season
+# verified: false
+# captain: Bruno
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Asenjo|GK|Spain|wiki=Sergio Asenjo
+2|Mario Gaspar|DF|Spain|wiki=Mario Gaspar
+3|Álvaro|DF|Spain|wiki=Álvaro González Soberón
+4|Ramiro Funes Mori|DF|Argentina|wiki=Ramiro Funes Mori
+5|Santiago Cáseres|MF|Argentina|wiki=Santiago Cáseres
+6|Víctor Ruiz|DF|Spain|wiki=Víctor Ruiz (Spanish footballer)
+7|Gerard|FW|Spain|wiki=Gerard Moreno
+8|Pablo Fornals|MF|Spain|wiki=Pablo Fornals
+9|Carlos Bacca|FW|Colombia|wiki=Carlos Bacca
+10|Nicola Sansone|FW|Italy|wiki=Nicola Sansone
+10|Vicente Iborra|MF|Spain|wiki=Vicente Iborra
+11|Jaume Costa|DF|Spain|wiki=Jaume Costa
+13|Andrés Fernández|GK|Spain|wiki=Andrés Fernández Moreno
+13|Andrés Fernández|GK|Spain|wiki=Andrés Fernández (footballer, born December 1986)
+14|Manu Trigueros|MF|Spain|wiki=Manu Trigueros
+15|Miguelón|DF|Spain|wiki=Miguelón (footballer)
+16|Alfonso Pedraza|MF|Spain|wiki=Alfonso Pedraza
+17|Karl Toko Ekambi|FW|Cameroon|wiki=Karl Toko Ekambi
+18|Javi Fuego|MF|Spain|wiki=Javi Fuego
+19|Santi Cazorla|MF|Spain|wiki=Santi Cazorla
+20|Manuel Iturra|MF|Chile|wiki=Manuel Iturra
+21|Bruno|MF|Spain|wiki=Bruno Soriano
+22|Dani Raba|MF|Spain|wiki=Dani Raba
+23|Daniele Bonera|DF|Italy|wiki=Daniele Bonera
+24|Miguel Layún|DF|Mexico|wiki=Miguel Layún
+25|Mariano Barbosa|GK|Argentina|wiki=Mariano Barbosa
+28|Manu Morlanes|MF|Spain|wiki=Manu Morlanes
+30|Samuel Chukwueze|MF|Nigeria|wiki=Samuel Chukwueze
+33|Pepe Castaño|DF|Spain|wiki=José Castaño Muñoz
+37|Iván Martín|MF|Spain|wiki=Iván Martín Núñez
+38|Andrei Rațiu|DF|Romania|wiki=Andrei Rațiu
+39|Xavi Quintillà|DF|Spain|wiki=Xavi Quintillà
+-|Enes Ünal|FW|Turkey|wiki=Enes Ünal
+-|Leonardo Suárez|FW|Argentina|wiki=Leonardo Suárez
+-|Matías Nahuel|FW|Spain|wiki=Matías Nahuel
+-|Ramiro Guerra|MF|Uruguay|wiki=Ramiro Guerra Pereyra
+[loaned-out]
+-|Akram Afif|FW|Qatar|wiki=Akram Afif|club=Al Sadd
+-|Alfred N'Diaye|MF|Senegal|wiki=Alfred N'Diaye|club=Málaga
+-|Ander Cantero|GK|Spain|wiki=Ander Cantero|club=Rayo Majadahonda
+-|Chuca|MF|Spain|wiki=Chuca|club=Elche
+-|Cristian Espinoza|FW|Argentina|wiki=Cristian Espinoza|club=Boca Juniors
+-|Denis Cheryshev|MF|Russia|wiki=Denis Cheryshev|club=Valencia
+-|Ivan Abramovic|DF|Portugal|wiki=Ivan Abramovic|club=Huesca
+-|Juan Ibiza|DF|Spain|wiki=Juan Ibiza|club=Almería
+-|Pau Torres|DF|Spain|wiki=Pau Torres (footballer, born 1997)|club=Málaga
+-|Roberto Soriano|MF|Italy|wiki=Roberto Soriano|club=Torino

@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_West_Ham_United_F.C._season
+# verified: false
+# captain: Lucas Neill
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Robert Green|GK|England|wiki=Robert Green
+2|Lucas Neill|DF|Australia|wiki=Lucas Neill
+3|George McCartney|DF|Northern Ireland|wiki=George McCartney (footballer)
+4|Daniel Gabbidon|DF|Wales|wiki=Daniel Gabbidon
+4|Danny Gabbidon|DF|Wales|wiki=Danny Gabbidon
+5|Anton Ferdinand|DF|England|wiki=Anton Ferdinand
+6|Matthew Upson|DF|England|wiki=Matthew Upson
+7|Freddie Ljungberg|MF|Sweden|wiki=Freddie Ljungberg
+8|Scott Parker|MF|England|wiki=Scott Parker
+9|Dean Ashton|FW|England|wiki=Dean Ashton
+10|Craig Bellamy|FW|Wales|wiki=Craig Bellamy
+11|Matthew Etherington|MF|England|wiki=Matthew Etherington
+12|Carlton Cole|FW|England|wiki=Carlton Cole
+14|John Paintsil|DF|Ghana|wiki=John Paintsil
+15|Nolberto Solano|MF|Peru|wiki=Nolberto Solano
+16|Mark Noble|MF|England|wiki=Mark Noble
+17|Hayden Mullins|MF|England|wiki=Hayden Mullins
+18|Jonathan Spector|DF|United States|wiki=Jonathan Spector
+19|James Collins|DF|Wales|wiki=James Collins (footballer, born 1983)
+20|Julien Faubert|MF|France|wiki=Julien Faubert
+21|Richard Wright|GK|England|wiki=Richard Wright (footballer)
+22|Tony Stokes|MF|England|wiki=Tony Stokes
+23|Jimmy Walker|GK|England|wiki=Jimmy Walker (footballer, born 1973)
+25|Bobby Zamora|FW|England|wiki=Bobby Zamora
+26|Nigel Quashie|MF|Scotland|wiki=Nigel Quashie
+27|Calum Davenport|DF|England|wiki=Calum Davenport
+28|Kyel Reid|MF|England|wiki=Kyel Reid
+29|Lee Bowyer|MF|England|wiki=Lee Bowyer
+30|James Tomkins|DF|England|wiki=James Tomkins (footballer)
+32|Kieron Dyer|MF|England|wiki=Kieron Dyer
+33|Marek Štěch|GK|Czech Republic|wiki=Marek Štěch
+34|Luis Boa Morte|MF|Portugal|wiki=Luis Boa Morte
+34|Luís Boa Morte|MF|Portugal|wiki=Luís Boa Morte
+37|Henri Camara|FW|Senegal|wiki=Henri Camara|club=Wigan Athletic
+39|Jack Collison|MF|Wales|wiki=Jack Collison
+40|Freddie Sears|FW|England|wiki=Freddie Sears
+45|Jordan Spence|DF|England|wiki=Jordan Spence
+[left]
+24|Christian Dailly|DF|Scotland|wiki=Christian Dailly|club=Rangers
+31|Hogan Ephraim|MF|England|wiki=Hogan Ephraim|club=Queens Park Rangers

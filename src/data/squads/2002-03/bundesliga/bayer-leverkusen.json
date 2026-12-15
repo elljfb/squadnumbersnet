@@ -1,0 +1,220 @@
+{
+  "season": "2002-03",
+  "competition": "bundesliga",
+  "team": "bayer-leverkusen",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Bayer_04_Leverkusen_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "pdwacb",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "5gfsvx",
+      "status": "squad",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 3,
+      "player": "hn3xfj",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qjwky7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zjfaw8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "485hps",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "a5vmr2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "3bpawb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "96rw9d",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "88a6z8",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8r4rnx",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ft2m4m",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "xsjdpb",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4nvhcq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "5j7ewn",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8he5kx",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "c8kcfx",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "2eq379",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "jr2mzj",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wjv7qx",
+      "status": "squad",
+      "otherClub": "Cruzeiro"
+    },
+    {
+      "number": 23,
+      "player": "b8xp3m",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "45kd85",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "2z8pyn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "37chqa",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "98gsdr",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "rm8dmp",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "trxd4e",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "z6mp6q",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "efs6zd",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "dkbx7w",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "mafp35",
+      "status": "squad"
+    },
+    {
+      "number": 51,
+      "player": "42v4pm",
+      "status": "squad"
+    },
+    {
+      "number": 57,
+      "player": "kgh5bn",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "wpd94k",
+      "status": "loaned-out",
+      "otherClub": "St Gallen"
+    },
+    {
+      "number": 24,
+      "player": "88w8dc",
+      "status": "loaned-out",
+      "otherClub": "FC Aarau"
+    },
+    {
+      "number": null,
+      "player": "p7jsdw",
+      "status": "loaned-out",
+      "otherClub": "Arminia Bielefeld",
+      "otherTeam": "arminia-bielefeld"
+    },
+    {
+      "number": null,
+      "player": "kcjag5",
+      "status": "loaned-out",
+      "otherClub": "Karlsruhe"
+    },
+    {
+      "number": null,
+      "player": "dgwkbt",
+      "status": "loaned-out",
+      "otherClub": "San Jose Earthquakes"
+    },
+    {
+      "number": null,
+      "player": "4mx54x",
+      "status": "loaned-out",
+      "otherClub": "LR Ahlen"
+    },
+    {
+      "number": null,
+      "player": "rvgf4b",
+      "status": "loaned-out",
+      "otherClub": "Wolfsburg"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "season": "2020-21",
+  "competition": "serie-a",
+  "team": "cagliari",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Cagliari_Calcio_season",
+  "verified": false,
+  "captain": "kjfrjj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "zvrnh7",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "x2b5vv",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "d7e9wq",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "e7sr76",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 6,
+      "player": "m27xqc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "s26p69",
+      "status": "squad",
+      "otherClub": "Ajax"
+    },
+    {
+      "number": 9,
+      "player": "6q3hmk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "kjfrjj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "wccf5s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "kp9dmx",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ma5kdy",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "rp6c7x",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "vsy2vq",
+      "status": "squad",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": 17,
+      "player": "36wqd9",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "d3cj9r",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mqkfvk",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "qj6fdb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "fmn49g",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9qgek2",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4r2pc5",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7a5fy5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xgheh9",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 24,
+      "player": "tb3n2n",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "z6s9bd",
+      "status": "squad",
+      "otherClub": "Pescara",
+      "otherTeam": "pescara"
+    },
+    {
+      "number": 26,
+      "player": "365bsg",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "f8n5eg",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8zpebf",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "24jssk",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "vrn39g",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "q6fg2g",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 32,
+      "player": "exgpgk",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "wx97jt",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 37,
+      "player": "n5kxdv",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "p97r7b",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "m5nayn",
+      "status": "squad"
+    },
+    {
+      "number": 93,
+      "player": "6b97wg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "nmpkh5",
+      "status": "loaned-out",
+      "otherClub": "Pescara",
+      "otherTeam": "pescara"
+    },
+    {
+      "number": null,
+      "player": "z97k6m",
+      "status": "loaned-out",
+      "otherClub": "Spezia",
+      "otherTeam": "spezia"
+    },
+    {
+      "number": null,
+      "player": "qqtrpn",
+      "status": "loaned-out",
+      "otherClub": "Olbia"
+    },
+    {
+      "number": null,
+      "player": "fbjayx",
+      "status": "loaned-out",
+      "otherClub": "Al-Ain FC"
+    },
+    {
+      "number": null,
+      "player": "83dfm2",
+      "status": "loaned-out",
+      "otherClub": "Olbia"
+    },
+    {
+      "number": null,
+      "player": "3yn7nh",
+      "status": "loaned-out",
+      "otherClub": "Olbia"
+    }
+  ]
+}

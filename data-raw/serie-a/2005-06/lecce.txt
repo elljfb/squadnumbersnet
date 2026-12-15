@@ -1,0 +1,44 @@
+# source: https://it.wikipedia.org/wiki/Unione_Sportiva_Lecce_2005-2006
+# verified: false
+# captain: Lorenzo Stovini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Vincenzo Sicignano|GK|Italy|wiki=Vincenzo Sicignano
+2|Souleymane Diamoutene|DF|Mali|wiki=Souleymane Diamouténé
+3|Erminio Rullo|DF|Italy|wiki=Erminio Rullo
+4|Marco Pecorari|DF|Italy|wiki=Marco Pecorari
+6|Karim Saidi|DF|Tunisia|wiki=Karim Saidi
+7|Alfonso Camorani|MF|Italy|wiki=Alfonso Camorani
+8|Alex Pinardi|MF|Italy|wiki=Alex Pinardi
+9|Mirko Vučinić|FW|Serbia and Montenegro|wiki=Mirko Vučinić
+11|Luca Saudati|FW|Italy|wiki=Luca Saudati
+13|Babú|FW|Brazil|wiki=Babù
+15|Andrea Esposito|DF|Italy|wiki=Andrea Esposito
+16|Philippe Billy|DF|France|wiki=Philippe Billy
+17|Davide Giorgino|MF|Italy|wiki=Davide Giorgino
+18|Guillermo Giacomazzi|MF|Uruguay|wiki=Guillermo Giacomazzi
+19|Giuseppe Cozzolino|MF|Italy|wiki=Giuseppe Cozzolino
+20|Jaime Valdés|MF|Chile|wiki=Jaime Valdés
+21|Lorenzo Stovini|MF|Italy|wiki=Lorenzo Stovini
+22|Luca Anania|GK|Italy|wiki=Luca Anania
+23|Francesco Marianini|MF|Italy|wiki=Francesco Marianini
+24|Cristian Ledesma|MF|Argentina|wiki=Cristian Ledesma (footballer, born 1982)
+25|Axel Konan|FW|Ivory Coast|wiki=Axel Cédric Konan
+30|Alessandro Camisa|DF|Italy|wiki=Alessandro Camisa
+40|Gennaro Delvecchio|MF|Italy|wiki=Gennaro Delvecchio
+77|Marco Cassetti|DF|Italy|wiki=Marco Cassetti
+86|Raffaele Schiavi|DF|Italy|wiki=Raffaele Schiavi
+99|Francesco Benussi|GK|Italy|wiki=Francesco Benussi
+[left]
+5|Gabriel Cichero|DF|Venezuela|wiki=Gabriel Cichero
+5|Giuseppe Abruzzese|DF|Italy|wiki=Giuseppe Abruzzese
+10|Aleksej Alekseevič Erëmenko|MF|Finland|wiki=Alexei Eremenko
+10|Giuseppe Negro|MF|Italy
+26|Ângelo|DF|Brazil|wiki=Ângelo (footballer, born June 1981)
+26|Tiziano Polenghi|DF|Italy|wiki=Tiziano Polenghi
+29|Arnaud Kouyo|DF|Ivory Coast|wiki=Arnaud Kouyo
+29|Davide Petrachi|GK|Italy
+90|Antonio Rosati|GK|Italy|wiki=Antonio Rosati
+90|Graziano Pellè|FW|Italy|wiki=Graziano Pellè
+-|Fabiano Cimino|DF|Italy

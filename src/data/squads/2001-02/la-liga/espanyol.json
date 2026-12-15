@@ -1,0 +1,164 @@
+{
+  "season": "2001-02",
+  "competition": "la-liga",
+  "team": "espanyol",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_RCD_Espanyol_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "8kp939",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gsq9b8",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "g7avgs",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "v7d99w",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "aqf8cf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "74ctaq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5mnhjf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8eggrk",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "45yb5s",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "t79bhr",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "v5ajzq",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "jr8xcr",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "agejb8",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "d29cwe",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9txh63",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "3392z2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2mn34x",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hjxvh9",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5c8m4x",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "8e735q",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "64x3x6",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "gbs88b",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "v4f6bp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "bp2ndv",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "vfnjgj",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ngq9ne",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "jtkzv4",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "rhzgxz",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ban8yj",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "7pccgg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ts6rqb",
+      "status": "squad"
+    }
+  ]
+}

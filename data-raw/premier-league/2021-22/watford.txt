@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Watford_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ben Foster|GK|England|wiki=Ben Foster (footballer)
+2|Jeremy Ngakia|DF|England|wiki=Jeremy Ngakia
+3|Danny Rose|DF|England|wiki=Danny Rose (footballer, born 1990)
+4|Oghenekaro Etebo|MF|Nigeria|wiki=Oghenekaro Etebo
+5|William Troost-Ekong|DF|Nigeria|wiki=William Troost-Ekong
+6|Imrân Louza|MF|Morocco|wiki=Imrân Louza
+7|Joshua King|FW|Norway|wiki=Joshua King (footballer, born 1992)
+8|Tom Cleverley|MF|England|wiki=Tom Cleverley
+10|João Pedro|FW|Brazil|wiki=João Pedro (footballer, born 2001)
+11|Adam Masina|DF|Morocco|wiki=Adam Masina
+12|Ken Sema|FW|Sweden|wiki=Ken Sema
+13|Nicolas Nkoulou|DF|Cameroon|wiki=Nicolas Nkoulou
+14|Hassane Kamara|DF|Ivory Coast|wiki=Hassane Kamara
+15|Craig Cathcart|DF|Northern Ireland|wiki=Craig Cathcart
+16|Dan Gosling|MF|England|wiki=Dan Gosling
+19|Moussa Sissoko|MF|France|wiki=Moussa Sissoko
+21|Kiko Femenía|DF|Spain|wiki=Kiko Femenía
+22|Samir|DF|Brazil|wiki=Samir (footballer, born 1994)
+23|Ismaïla Sarr|FW|Senegal|wiki=Ismaïla Sarr
+25|Emmanuel Dennis|FW|Nigeria|wiki=Emmanuel Dennis
+26|Daniel Bachmann|GK|Austria|wiki=Daniel Bachmann
+27|Christian Kabasele|DF|Belgium|wiki=Christian Kabasele
+28|Samuel Kalu|FW|Nigeria|wiki=Samuel Kalu
+29|Cucho Hernández|FW|Colombia|wiki=Cucho Hernández
+31|Francisco Sierralta|DF|Chile|wiki=Francisco Sierralta
+33|Juraj Kucka|MF|Slovakia|wiki=Juraj Kucka
+34|Kwadwo Baah|FW|Germany|wiki=Kwadwo Baah
+35|Rob Elliot|GK|Republic of Ireland|wiki=Rob Elliot
+39|Edo Kayembe|MF|DR Congo|wiki=Edo Kayembe
+42|James Morris|DF|England|wiki=James Morris (footballer, born 2001)
+45|Kamil Conteh|MF|England|wiki=Kamil Conteh
+47|Shaq Forde|FW|England|wiki=Shaq Forde

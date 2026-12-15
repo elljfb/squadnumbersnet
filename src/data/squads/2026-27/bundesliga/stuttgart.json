@@ -1,0 +1,205 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "stuttgart",
+  "source": "https://en.wikipedia.org/wiki/VfB_Stuttgart",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "rwht3c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "98vjv7",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hjefra",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4zgf8g",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "d3a2e3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8f5w4y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "cbpx5g",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5hhfrt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "yr5jda",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2sh4xg",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "sqnry2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "esf26c",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "tzenta",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "e926d6",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "yckbwq",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vwzyeb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "z3m8kv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ssxngh",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "etsep7",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "db5mse",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8gf285",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "sqv5cs",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "ajga6z",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "kk4t6v",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "bbbw37",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "8ecrgv",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "ta4nk4",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "wtca27",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "j7bhnr",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "kmxrqq",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "p2zv4j",
+      "status": "loaned-out",
+      "otherClub": "Rangers"
+    },
+    {
+      "number": null,
+      "player": "yrfm4d",
+      "status": "loaned-out",
+      "otherClub": "Greuther Fürth",
+      "otherTeam": "greuther-furth"
+    },
+    {
+      "number": null,
+      "player": "exm6ns",
+      "status": "loaned-out",
+      "otherClub": "Estrela da Amadora"
+    },
+    {
+      "number": null,
+      "player": "29wdaf",
+      "status": "loaned-out",
+      "otherClub": "SC Paderborn",
+      "otherTeam": "paderborn"
+    },
+    {
+      "number": null,
+      "player": "w8zhnp",
+      "status": "loaned-out",
+      "otherClub": "Barcelona B"
+    },
+    {
+      "number": null,
+      "player": "7ekpgv",
+      "status": "loaned-out",
+      "otherClub": "SV Elversberg",
+      "otherTeam": "elversberg"
+    },
+    {
+      "number": null,
+      "player": "3phvsh",
+      "status": "loaned-out",
+      "otherClub": "FC Augsburg",
+      "otherTeam": "augsburg"
+    }
+  ]
+}

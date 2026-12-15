@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Aston_Villa_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Thomas Sørensen|GK|Denmark|wiki=Thomas Sørensen
+2|Mark Delaney|DF|Wales|wiki=Mark Delaney (footballer)
+3|Jlloyd Samuel|DF|England|wiki=Jlloyd Samuel
+4|Olof Mellberg|DF|Sweden|wiki=Olof Mellberg
+5|Martin Laursen|DF|Denmark|wiki=Martin Laursen
+6|Gareth Barry|MF|England|wiki=Gareth Barry
+7|Lee Hendrie|MF|England|wiki=Lee Hendrie
+8|Gavin McCann|MF|England|wiki=Gavin McCann
+9|Juan Pablo Ángel|FW|Colombia|wiki=Juan Pablo Ángel
+10|Milan Baroš|FW|Czech Republic|wiki=Milan Baroš
+11|James Milner|MF|England|wiki=James Milner
+11|Nolberto Solano|MF|Peru|wiki=Nolberto Solano
+12|Steven Davis|MF|Northern Ireland|wiki=Steven Davis
+13|Stuart Taylor|GK|England|wiki=Stuart Taylor (footballer, born 1980)
+14|Eric Djemba-Djemba|MF|Cameroon|wiki=Eric Djemba-Djemba
+15|Ulises de la Cruz|DF|Ecuador|wiki=Ulises de la Cruz
+16|Mathieu Berson|MF|France|wiki=Mathieu Berson|club=Auxerre
+16|Wilfred Bouma|DF|Netherlands|wiki=Wilfred Bouma
+17|Peter Whittingham|MF|England|wiki=Peter Whittingham
+18|Aaron Hughes|DF|Northern Ireland|wiki=Aaron Hughes
+19|Liam Ridgewell|DF|England|wiki=Liam Ridgewell
+20|Kevin Phillips|FW|England|wiki=Kevin Phillips (footballer)
+21|Gary Cahill|DF|England|wiki=Gary Cahill
+22|Luke Moore|FW|England|wiki=Luke Moore
+23|Patrik Berger|MF|Czech Republic|wiki=Patrik Berger
+24|Eirik Bakke|MF|Norway|wiki=Eirik Bakke
+25|Wayne Henderson|GK|Republic of Ireland|wiki=Wayne Henderson (footballer)
+26|Craig Gardner|MF|England|wiki=Craig Gardner
+30|Gabriel Agbonlahor|FW|England|wiki=Gabriel Agbonlahor
+-|Stefan Postma|GK|Netherlands|wiki=Stefan Postma
+-|Steven Foley|MF|Republic of Ireland

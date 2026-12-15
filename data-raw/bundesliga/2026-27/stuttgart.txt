@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/VfB_Stuttgart
+# verified: false
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Fabian Bredlow|GK|Germany|wiki=Fabian Bredlow
+2|Ameen Al-Dakhil|DF|Belgium|wiki=Ameen Al-Dakhil
+3|Ramon Hendriks|DF|Netherlands|wiki=Ramon Hendriks
+4|Josha Vagnoman|DF|Germany|wiki=Josha Vagnoman
+6|Angelo Stiller|MF|Germany|wiki=Angelo Stiller
+7|Maximilian Mittelstädt|DF|Germany|wiki=Maximilian Mittelstädt
+8|Tiago Tomás|FW|Portugal|wiki=Tiago Tomás
+9|Ermedin Demirović|FW|Bosnia and Herzegovina|wiki=Ermedin Demirović
+10|Chris Führich|MF|Germany|wiki=Chris Führich
+11|Bilal El Khannouss|MF|Morocco|wiki=Bilal El Khannouss
+14|Luca Jaquez|DF|Switzerland|wiki=Luca Jaquez
+16|Atakan Karazor|MF|Turkey|wiki=Atakan Karazor
+17|Dženan Pejčinović|FW|Germany|wiki=Dženan Pejčinović
+18|Jamie Leweling|FW|Germany|wiki=Jamie Leweling
+20|Leonidas Stergiou|DF|Switzerland|wiki=Leonidas Stergiou
+21|Grischa Prömel|MF|Germany|wiki=Grischa Prömel
+22|Lorenz Assignon|DF|France|wiki=Lorenz Assignon
+23|Dan-Axel Zagadou|DF|France|wiki=Dan-Axel Zagadou
+24|Jeff Chabot|DF|Germany|wiki=Jeff Chabot
+26|Deniz Undav|FW|Germany|wiki=Deniz Undav
+28|Nikolas Nartey|MF|Denmark|wiki=Nikolas Nartey
+29|Finn Jeltsch|DF|Germany|wiki=Finn Jeltsch
+31|Justin Diehl|FW|Germany|wiki=Justin Diehl
+33|Marius Funk|GK|Germany|wiki=Marius Funk
+39|Ertuğrul Yiğit|MF|Germany|wiki=Ertuğrul Yiğit
+41|Dennis Seimen|GK|Germany|wiki=Dennis Seimen
+43|Jarzinho Malanga|FW|Germany|wiki=Jarzinho Malanga
+44|Leo Sauer|FW|Slovakia|wiki=Leo Sauer
+46|Stefan Drljača|GK|Germany|wiki=Stefan Drljača
+47|Yanik Spalt|MF|Austria|wiki=Yanik Spalt
+[loaned-out]
+-|Badredine Bouanani|FW|Algeria|wiki=Badredine Bouanani|club=Rangers
+-|Florian Hellstern|GK|Germany|wiki=Florian Hellstern|club=Greuther Fürth
+-|Jeremy Arévalo|FW|Ecuador|wiki=Jeremy Arévalo|club=Estrela da Amadora
+-|Laurin Ulrich|MF|Germany|wiki=Laurin Ulrich|club=SC Paderborn
+-|Mirza Catovic|MF|Germany|wiki=Mirza Catovic|club=Barcelona B
+-|Noah Darvich|MF|Germany|wiki=Noah Darvich|club=SV Elversberg
+-|Yannik Keitel|MF|Germany|wiki=Yannik Keitel|club=FC Augsburg

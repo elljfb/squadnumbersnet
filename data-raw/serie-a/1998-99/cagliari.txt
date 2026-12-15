@@ -1,0 +1,34 @@
+# source: https://it.wikipedia.org/wiki/Cagliari_Calcio_1998-1999
+# verified: false
+# captain: Matteo Villa
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Alessio Scarpi|GK|Italy|wiki=Alessio Scarpi
+2|Francesco Zanoncelli|DF|Italy|wiki=Francesco Zanoncelli
+3|Gianluca Grassadonia|DF|Italy|wiki=Gianluca Grassadonia
+4|Matteo Villa|DF|Italy
+5|Gianni Cavezzi|MF|Italy|wiki=Gianni Cavezzi
+6|Matteo Centurioni|DF|Italy|wiki=Matteo Centurioni
+7|Gaetano Vasari|MF|Italy|wiki=Gaetano Vasari
+8|Tiziano De Patre|MF|Italy
+9|Patrick Mboma|FW|Cameroon|wiki=Patrick Mboma
+10|Fabián O'Neill|MF|Uruguay|wiki=Fabián O'Neill
+11|Roberto Muzzi|FW|Italy|wiki=Roberto Muzzi
+12|Maurizio Franzone|GK|Italy|wiki=Maurizio Franzone
+13|Fabio Macellari|DF|Italy|wiki=Fabio Macellari
+14|Daniele Berretta|MF|Italy|wiki=Daniele Berretta
+15|Jonathan Zebina|DF|France|wiki=Jonathan Zebina
+16|Andrea Pisanu|FW|Italy|wiki=Andrea Pisanu
+18|Vincenzo Esposito|DF|Italy
+19|David Nyathi|DF|South Africa|wiki=David Nyathi
+20|Mohammed Kallon|FW|Sierra Leone|wiki=Mohamed Kallon
+22|Antonio Castelli|GK|Italy
+23|Eupremio Carruezzo|FW|Italy|wiki=Eupremio Carruezzo
+25|Daniele Corsi|GK|Italy
+26|Diego Luis López|DF|Uruguay|wiki=Diego López (footballer, born August 1974)
+27|Vincenzo Mazzeo|MF|Italy
+28|Nelson Abeijón|MF|Uruguay|wiki=Nelson Abeijón
+29|Cristiano Zanetti|MF|Italy|wiki=Cristiano Zanetti
+[left]
+24|Christian Lønstrup|MF|Denmark|wiki=Christian Lønstrup

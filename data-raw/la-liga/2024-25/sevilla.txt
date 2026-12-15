@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Sevilla_FC_season
+# verified: false
+# captain: Nemanja Gudelj
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Álvaro Fernández|GK|Spain|wiki=Álvaro Fernández (footballer, born 1998)
+2|José Ángel Carmona|DF|Spain|wiki=José Ángel Carmona
+3|Adrià Pedrosa|DF|Spain|wiki=Adrià Pedrosa
+4|Kike Salas|DF|Spain|wiki=Kike Salas
+5|Lucas Ocampos|FW|Argentina|wiki=Lucas Ocampos
+5|Rubén Vargas|FW|Switzerland|wiki=Rubén Vargas
+6|Nemanja Gudelj|MF|Serbia|wiki=Nemanja Gudelj
+7|Isaac Romero|FW|Spain|wiki=Isaac Romero
+8|Pedro Ortiz|MF|Spain|wiki=Pedro Ortiz (footballer, born 2000)
+9|Kelechi Iheanacho|FW|Nigeria|wiki=Kelechi Iheanacho
+10|Suso|FW|Spain|wiki=Suso (footballer)
+11|Dodi Lukébakio|FW|Belgium|wiki=Dodi Lukébakio
+12|Albert Sambi Lokonga|MF|Belgium|wiki=Albert Sambi Lokonga|club=Arsenal
+13|Ørjan Nyland|GK|Norway|wiki=Ørjan Nyland
+14|Peque|FW|Spain|wiki=Gerard Fernández
+15|Akor Adams|FW|Nigeria|wiki=Akor Adams
+15|Gonzalo Montiel|DF|Argentina|wiki=Gonzalo Montiel
+16|Jesús Navas|DF|Spain|wiki=Jesús Navas
+17|Saúl|MF|Spain|wiki=Saúl (footballer, born 1994)|club=3rd captain
+18|Lucien Agoumé|MF|France|wiki=Lucien Agoumé
+19|Valentín Barco|DF|Argentina|wiki=Valentín Barco
+20|Djibril Sow|MF|Switzerland|wiki=Djibril Sow
+21|Chidera Ejuke|FW|Nigeria|wiki=Chidera Ejuke
+22|Loïc Badé|DF|France|wiki=Loïc Badé
+23|Marcão|DF|Brazil|wiki=Marcão (footballer, born 1996)
+24|Tanguy Nianzou|DF|France|wiki=Tanguy Nianzou
+26|Juanlu|DF|Spain|wiki=Juanlu Sánchez
+27|Stanis Idumbo|FW|Belgium|wiki=Stanis Idumbo
+27|Stanis Idumbo|MF|Belgium|wiki=Stanis Idumbo Muzambo
+30|Alberto Collado|DF|Spain
+31|Alberto Flores|GK|Spain|wiki=Alberto Flores
+34|Mateo Mejía|FW|Colombia|wiki=Mateo Mejía
+35|Ramón Martínez|DF|Spain|wiki=Ramón Martínez (footballer, born 2002)
+41|Isra Domínguez|FW|Spain|wiki=Isra Domínguez
+[loaned-out]
+-|Adnan Januzaj|FW|Belgium|wiki=Adnan Januzaj|club=Las Palmas
+-|Federico Gattoni|DF|Argentina|wiki=Federico Gattoni|club=River Plate
+-|Joan Jordán|MF|Spain|wiki=Joan Jordán|club=Alavés
+-|Rafa Mir|FW|Spain|wiki=Rafa Mir|club=Valencia

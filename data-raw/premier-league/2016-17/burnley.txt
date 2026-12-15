@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Burnley_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tom Heaton|GK|England|wiki=Tom Heaton
+2|Matthew Lowton|DF|England|wiki=Matthew Lowton
+3|Daniel Lafferty|DF|Northern Ireland|wiki=Daniel Lafferty
+4|Jon Flanagan|DF|England|wiki=Jon Flanagan
+5|Michael Keane|DF|England|wiki=Michael Keane (footballer, born 1993)
+6|Ben Mee|DF|England|wiki=Ben Mee
+10|Ashley Barnes|FW|England|wiki=Ashley Barnes
+11|Michael Kightly|MF|England|wiki=Michael Kightly
+12|Robbie Brady|MF|Republic of Ireland|wiki=Robbie Brady
+13|Jeff Hendrick|MF|Republic of Ireland|wiki=Jeff Hendrick
+14|David Jones|MF|England|wiki=David Jones (footballer, born 1984)
+15|Patrick Bamford|FW|England|wiki=Patrick Bamford
+16|Steven Defour|MF|Belgium|wiki=Steven Defour
+17|Paul Robinson|GK|England|wiki=Paul Robinson (footballer, born 1979)
+18|Ashley Westwood|MF|England|wiki=Ashley Westwood (footballer, born 1990)
+18|Rouwen Hennings|FW|Germany|wiki=Rouwen Hennings
+19|Joey Barton|MF|England|wiki=Joey Barton
+19|Lukas Jutkiewicz|FW|England|wiki=Lukas Jutkiewicz
+20|Fredrik Ulvestad|MF|Norway|wiki=Fredrik Ulvestad
+21|George Boyd|MF|Scotland|wiki=George Boyd (footballer)
+23|Stephen Ward|DF|Republic of Ireland|wiki=Stephen Ward (footballer)
+24|Chris Long|FW|England|wiki=Chris Long (footballer)
+25|Jóhann Berg Guðmundsson|MF|Iceland|wiki=Jóhann Berg Guðmundsson
+26|James Tarkowski|DF|England|wiki=James Tarkowski
+27|Tendayi Darikwa|DF|Zimbabwe|wiki=Tendayi Darikwa
+28|Kevin Long|DF|Republic of Ireland|wiki=Kevin Long (footballer)
+29|Nick Pope|GK|England|wiki=Nick Pope (footballer)
+32|Dan Agyei|FW|England|wiki=Dan Agyei
+34|Tom Anderson|DF|England|wiki=Tom Anderson (footballer, born 1993)
+36|Conor Mitchell|GK|Northern Ireland
+37|Scott Arfield|MF|Canada|wiki=Scott Arfield
+38|Cameron Dummigan|DF|Northern Ireland|wiki=Cameron Dummigan
+41|Aiden O'Neill|MF|Australia|wiki=Aiden O'Neill
+43|Brad Jackson|MF|England
+46|Ntumba Massanka|FW|England|wiki=Ntumba Massanka

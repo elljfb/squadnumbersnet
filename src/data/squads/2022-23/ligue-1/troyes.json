@@ -1,0 +1,229 @@
+{
+  "season": "2022-23",
+  "competition": "ligue-1",
+  "team": "troyes",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_ES_Troyes_AC_season",
+  "verified": false,
+  "captain": "csz7sp",
+  "entries": [
+    {
+      "number": 1,
+      "player": "b73vvk",
+      "status": "squad",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 2,
+      "player": "9sqygn",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zccj3t",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "s4avqv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vrgg9s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "3z4wap",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bwqknm",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 9,
+      "player": "mfthgr",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "j3yk8p",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ywtqsp",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 12,
+      "player": "8fs3kt",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "4fdb55",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 15,
+      "player": "4ka7pn",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "brywj6",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8kdcs3",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xb3cpq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "52hn6c",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "csz7sp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "4gst78",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "k5e55r",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "y348dn",
+      "status": "squad",
+      "otherClub": "Metz",
+      "otherTeam": "metz"
+    },
+    {
+      "number": 27,
+      "player": "bcvb2t",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "v4cqgb",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "2aernt",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "zqtryx",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "k29hrf",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ekqhme",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "5vd6nt",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "m38v3y",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "jreca9",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "74zgda",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "fqv9gk",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qr5t3f",
+      "status": "loaned-out",
+      "otherClub": "Nancy",
+      "otherTeam": "nancy"
+    },
+    {
+      "number": null,
+      "player": "j4nvx9",
+      "status": "loaned-out",
+      "otherClub": "Lommel"
+    },
+    {
+      "number": null,
+      "player": "jn25b9",
+      "status": "loaned-out",
+      "otherClub": "Lommel"
+    },
+    {
+      "number": null,
+      "player": "gawwkf",
+      "status": "loaned-out",
+      "otherClub": "TSC Bačka Topola"
+    },
+    {
+      "number": null,
+      "player": "3e395b",
+      "status": "loaned-out",
+      "otherClub": "Konyaspor"
+    },
+    {
+      "number": null,
+      "player": "av9yh9",
+      "status": "loaned-out",
+      "otherClub": "Lommel"
+    },
+    {
+      "number": null,
+      "player": "jsj6aj",
+      "status": "loaned-out",
+      "otherClub": "Hibernian"
+    },
+    {
+      "number": null,
+      "player": "vvgvna",
+      "status": "loaned-out",
+      "otherClub": "PSV Eindhoven"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Real_Betis_season
+# verified: false
+# captain: Cristian Tello
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Joel Robles|GK|Spain|wiki=Joel Robles
+2|Francis|DF|Spain|wiki=Francis Guerrero
+3|Javi García|MF|Spain|wiki=Javi García
+4|Zouhair Feddal|DF|Morocco|wiki=Zouhair Feddal
+5|Marc Bartra|DF|Spain|wiki=Marc Bartra
+6|Alfonso Pedraza|DF|Spain|wiki=Alfonso Pedraza|club=Villarreal
+7|Juanmi|FW|Spain|wiki=Juanmi (footballer, born 1993)
+8|Nabil Fekir|MF|France|wiki=Nabil Fekir
+9|Borja Iglesias|FW|Spain|wiki=Borja Iglesias
+10|Sergio Canales|MF|Spain|wiki=Sergio Canales
+11|Cristian Tello|MF|Spain|wiki=Cristian Tello
+12|Sidnei|DF|Brazil|wiki=Sidnei (footballer, born 1989)
+13|Dani Martín|GK|Spain|wiki=Daniel Martín Fernández
+14|William Carvalho|MF|Portugal|wiki=William Carvalho
+15|Álex Moreno|DF|Spain|wiki=Alexandre Moreno Lopera
+16|Loren|FW|Spain|wiki=Loren Morón (footballer, born 1993)
+17|Joaquín|MF|Spain|wiki=Joaquín (footballer, born 1981)
+18|Andrés Guardado|MF|Mexico|wiki=Andrés Guardado
+19|Antonio Barragán|DF|Spain|wiki=Antonio Barragán
+20|Diego Lainez|MF|Mexico|wiki=Diego Lainez
+21|Guido Rodríguez|MF|Argentina|wiki=Guido Rodríguez
+21|Wilfrid Kaptoum|MF|Cameroon|wiki=Wilfrid Kaptoum
+22|Emerson|DF|Brazil|wiki=Emerson Royal
+23|Aïssa Mandi|DF|Algeria|wiki=Aïssa Mandi
+24|Carles Aleñá|MF|Spain|wiki=Carles Aleñá|club=Barcelona
+24|Juanjo Narváez|MF|Colombia|wiki=Juanjo Narváez
+32|Edgar González|DF|Spain|wiki=Edgar González (footballer, born 1997)
+34|Álex Meléndez|MF|Spain
+35|Raúl|FW|Spain|wiki=Raúl García (footballer, born 2000)
+37|Ismael|MF|Spain|wiki=Ismael Gutiérrez Montilla
+[loaned-out]
+-|Aitor Ruibal|FW|Spain|wiki=Aitor Ruibal|club=Leganés
+-|Antonio Sanabria|FW|Paraguay|wiki=Antonio Sanabria|club=Genoa
+-|Giovani Lo Celso|MF|Argentina|wiki=Giovani Lo Celso|club=Tottenham Hotspur
+-|Julio Gracia|MF|Spain|wiki=Julio Gracia Gallardo|club=Badajoz
+-|Víctor Camarasa|MF|Spain|wiki=Víctor Camarasa|club=Alavés
+-|Yassin Fekir|FW|France|wiki=Yassin Fekir|club=CD Guijuelo

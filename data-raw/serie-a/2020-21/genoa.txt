@@ -1,0 +1,76 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Genoa_CFC_season
+# verified: false
+# captain: Mattia Perin
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mattia Perin|GK|Italy|wiki=Mattia Perin|club=3rd captain
+2|Cristián Zapata|DF|Colombia|wiki=Cristián Zapata
+4|Domenico Criscito|DF|Italy|wiki=Domenico Criscito
+5|Edoardo Goldaniga|DF|Italy|wiki=Edoardo Goldaniga|club=Sassuolo
+8|Lukas Lerager|MF|Denmark|wiki=Lukas Lerager
+9|Gianluca Scamacca|FW|Italy|wiki=Gianluca Scamacca|club=Sassuolo
+11|Valon Behrami|MF|Switzerland|wiki=Valon Behrami
+13|Mattia Bani|DF|Italy|wiki=Mattia Bani
+14|Davide Biraschi|DF|Italy|wiki=Davide Biraschi
+15|Filip Jagiełło|MF|Poland|wiki=Filip Jagiełło
+16|Miha Zajc|MF|Slovenia|wiki=Miha Zajc|club=Fenerbahçe
+17|Manolo Portanova|MF|Italy|wiki=Manolo Portanova
+18|Paolo Ghiglione|DF|Italy|wiki=Paolo Ghiglione
+19|Goran Pandev|FW|North Macedonia|wiki=Goran Pandev
+20|Kevin Strootman|MF|Netherlands|wiki=Kevin Strootman|club=Marseille
+20|Lasse Schöne|MF|Denmark|wiki=Lasse Schöne
+21|Ivan Radovanović|MF|Serbia|wiki=Ivan Radovanović
+22|Federico Marchetti|GK|Italy|wiki=Federico Marchetti
+23|Mattia Destro|FW|Italy|wiki=Mattia Destro
+24|Filippo Melegoni|MF|Italy|wiki=Filippo Melegoni|club=Atalanta
+25|Jérôme Onguéné|DF|Cameroon|wiki=Jérôme Onguéné|club=Red Bull Salzburg
+27|Stefano Sturaro|MF|Italy|wiki=Stefano Sturaro
+29|Francesco Cassata|MF|Italy|wiki=Francesco Cassata
+30|Andrea Favilli|FW|Italy|wiki=Andrea Favilli (footballer)
+30|Giuseppe Caso|FW|Italy|wiki=Giuseppe Caso
+32|Alberto Paleari|GK|Italy|wiki=Alberto Paleari|club=Cittadella
+32|Peter Ankersen|DF|Denmark|wiki=Peter Ankersen
+37|Marko Pjaca|FW|Croatia|wiki=Marko Pjaca|club=Juventus
+38|Lukáš Zima|GK|Czech Republic|wiki=Lukáš Zima
+47|Milan Badelj|MF|Croatia|wiki=Milan Badelj
+55|Andrea Masiello|DF|Italy|wiki=Andrea Masiello
+61|Eldor Shomurodov|FW|Uzbekistan|wiki=Eldor Shomurodov
+65|Nicolò Rovella|MF|Italy|wiki=Nicolò Rovella|club=Juventus
+70|Vittorio Parigini|MF|Italy|wiki=Vittorio Parigini
+77|Davide Zappacosta|DF|Italy|wiki=Davide Zappacosta|club=Chelsea
+79|Darian Males|FW|Switzerland|wiki=Darian Males
+88|Luca Pellegrini|DF|Italy|wiki=Luca Pellegrini (footballer, born 1999)|club=Juventus
+89|Steeve-Mike Eboa Ebongue|MF|France|wiki=Steeve-Mike Eboa Ebongue
+90|Daniel Dumbravanu|DF|Moldova|wiki=Daniel Dumbravanu
+91|Yayah Kallon|FW|Sierra Leone|wiki=Yayah Kallon
+99|Andrea Pinamonti|FW|Italy|wiki=Andrea Pinamonti
+99|Lennart Czyborra|MF|Germany|wiki=Lennart Czyborra|club=Atalanta
+[loaned-out]
+-|Andrea Cambiaso|MF|Italy|wiki=Andrea Cambiaso|club=Empoli
+-|Antonio Candela|DF|Italy|wiki=Antonio Candela|club=Pergolettese
+-|Augustinas Klimavičius|FW|Lithuania|club=Empoli
+-|Claudio Spinelli|FW|Argentina|wiki=Claudio Spinelli|club=FC Koper
+-|Claudiu Micovschi|MF|Romania|wiki=Claudiu Micovschi|club=Reggina
+-|Davide Castelli|FW|Italy|wiki=Davide Castelli|club=Pro Patria
+-|Elia Petrelli|FW|Italy|wiki=Elia Petrelli|club=Reggina
+-|Enrico Nespoli|DF|Italy|club=Savoia
+-|Fallou Njie|DF|Gambia|wiki=Fallou Njie|club=Skënderbeu Korce
+-|Federico Valietti|DF|Italy|wiki=Federico Valietti|club=Carrarese
+-|Flavio Bianchi|FW|Italy|wiki=Flavio Bianchi|club=Lucchese
+-|Gabriel Charpentier|FW|France|wiki=Gabriel Charpentier|club=Ascoli
+-|Giacomo Calò|FW|Italy|wiki=Giacomo Calò|club=Pordenone
+-|Giorgio Altare|DF|Italy|wiki=Giorgio Altare|club=Olbia
+-|Jandrei|GK|Brazil|wiki=Jandrei|club=Athletico Paranaense
+-|Kevin Agudelo|MF|Colombia|wiki=Kevin Agudelo|club=Spezia
+-|Leonardo Raggio|DF|Italy|club=Lecco
+-|Luca Chierico|MF|Italy|wiki=Luca Chierico|club=Reggina
+-|Luigi Carillo|DF|Italy|wiki=Luigi Carillo|club=Casertana
+-|Marcos Curado|DF|Argentina|wiki=Marcos Curado|club=Frosinone
+-|Mattia Zennaro|MF|Italy|wiki=Mattia Zennaro|club=Lucchese
+-|Nicholas Rizzo|DF|Italy|club=Feralpisalò
+-|Nicola Dalmonte|FW|Italy|wiki=Nicola Dalmonte|club=Vicenza
+-|Patrizio Masini|MF|Italy|wiki=Patrizio Masini|club=Lecco
+-|Paweł Jaroszyński|DF|Poland|wiki=Paweł Jaroszyński|club=Salernitana
+-|Raúl Asencio|FW|Spain|wiki=Raúl Asencio (footballer, born 1998)|club=SPAL
+-|Riccardo Correnti|FW|Italy|club=Savoia
+-|Rok Vodišek|GK|Slovenia|wiki=Rok Vodišek|club=Triglav Kranj

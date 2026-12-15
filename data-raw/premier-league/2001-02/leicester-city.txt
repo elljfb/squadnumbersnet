@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Leicester_City_F.C._season
+# verified: false
+# captain: Matt Elliott
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tim Flowers|GK|England|wiki=Tim Flowers
+2|Gary Rowett|DF|England|wiki=Gary Rowett
+3|Frank Sinclair|DF|Jamaica|wiki=Frank Sinclair
+4|Gerry Taggart|DF|Northern Ireland|wiki=Gerry Taggart
+5|Alan Rogers|DF|England|wiki=Alan Rogers (footballer, born 1977)
+6|Muzzy Izzet|MF|Turkey|wiki=Muzzy Izzet
+7|Matt Jones|MF|Wales|wiki=Matt Jones (footballer, born 1980)
+8|Robbie Savage|MF|Wales|wiki=Robbie Savage
+9|Darren Eadie|MF|England|wiki=Darren Eadie
+10|James Scowcroft|FW|England|wiki=James Scowcroft
+11|Dennis Wise|MF|England|wiki=Dennis Wise
+12|Simon Royce|GK|England|wiki=Simon Royce
+14|Callum Davidson|DF|Scotland|wiki=Callum Davidson
+15|Damien Delaney|DF|Republic of Ireland|wiki=Damien Delaney
+16|Ian Walker|GK|England|wiki=Ian Walker (footballer)
+17|Stefan Oakes|MF|England|wiki=Stefan Oakes
+18|Matt Elliott|DF|Scotland|wiki=Matt Elliott (footballer)
+20|Trevor Benjamin|FW|Jamaica|wiki=Trevor Benjamin
+21|Jacob Laursen|DF|Denmark|wiki=Jacob Laursen
+22|Paul Dickov|FW|Scotland|wiki=Paul Dickov
+23|Jordan Stewart|MF|England|wiki=Jordan Stewart (footballer, born 1982)
+24|Andy Impey|MF|England|wiki=Andy Impey
+25|Junior Lewis|MF|England|wiki=Junior Lewis
+26|Lee Marshall|MF|England|wiki=Lee Marshall (footballer, born 1979)
+27|Brian Deane|FW|England|wiki=Brian Deane
+28|Matt Heath|DF|England|wiki=Matt Heath (footballer)
+29|Matt Piper|MF|England|wiki=Matt Piper
+30|Michael Price|GK|England|wiki=Michael Price (footballer, born 1983)
+31|Ian Andrews|GK|England|wiki=Ian Andrews
+32|Jon Stevenson|FW|England|wiki=Jon Stevenson
+33|Martin Reeves|MF|England|wiki=Martin Reeves
+35|Jon Ashton|DF|England|wiki=Jon Ashton
+36|Tommy Wright|FW|England|wiki=Tommy Wright (footballer, born 1984)
+38|Tom Williamson|MF|England|wiki=Tom Williamson (English footballer)
+[left]
+13|Arnar Gunnlaugsson|FW|Iceland|wiki=Arnar Gunnlaugsson|club=Stoke City
+21|Dean Sturridge|FW|England|wiki=Dean Sturridge|club=Wolverhampton Wanderers
+22|Ade Akinbiyi|FW|Nigeria|wiki=Ade Akinbiyi|club=Crystal Palace
+35|Kevin Ellison|FW|England|wiki=Kevin Ellison (footballer)|club=Stockport County
+-|Danny Thomas|MF|England|wiki=Danny Thomas (footballer, born 1981)|club=Bournemouth

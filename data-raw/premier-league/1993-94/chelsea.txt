@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/1993%E2%80%9394_Chelsea_F.C._season
+# verified: false
+# captain: Dennis Wise
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Dmitri Kharine|GK|Russia|wiki=Dmitri Kharine
+2|Darren Barnard|DF|Wales|wiki=Darren Barnard
+3|Andy Myers|DF|England|wiki=Andy Myers
+4|David Lee|DF|England|wiki=David Lee (footballer born 1969)
+5|Erland Johnsen|DF|Norway|wiki=Erland Johnsen
+6|Frank Sinclair|DF|England|wiki=Frank Sinclair
+7|John Spencer|FW|Scotland|wiki=John Spencer (Scottish footballer)
+8|Damian Matthew|MF|England|wiki=Damian Matthew
+9|Tony Cascarino|FW|Republic of Ireland|wiki=Tony Cascarino
+10|Gavin Peacock|MF|England|wiki=Gavin Peacock
+11|Dennis Wise|MF|England|wiki=Dennis Wise
+12|Steve Clarke|DF|Scotland|wiki=Steve Clarke
+13|Kevin Hitchcock|GK|England|wiki=Kevin Hitchcock
+14|Gareth Hall|DF|Wales|wiki=Gareth Hall
+15|Mal Donaghy|DF|Northern Ireland|wiki=Mal Donaghy
+16|Robert Fleck|FW|Scotland|wiki=Robert Fleck
+17|Nigel Spackman|MF|England|wiki=Nigel Spackman
+18|Eddie Newton|MF|England|wiki=Eddie Newton
+19|Neil Shipperley|FW|England|wiki=Neil Shipperley
+20|Glenn Hoddle|MF|England|wiki=Glenn Hoddle
+21|Mark Stein|FW|South Africa|wiki=Mark Stein (footballer)
+22|Paul Elliott|DF|England|wiki=Paul Elliott (footballer)
+24|Craig Burley|MF|Scotland|wiki=Craig Burley
+26|Andy Dow|DF|Scotland|wiki=Andy Dow
+27|David Hopkin|MF|Scotland|wiki=David Hopkin
+28|Michael Duberry|DF|England|wiki=Michael Duberry
+29|Anthony Barness|DF|England|wiki=Anthony Barness
+30|Nick Colgan|GK|Republic of Ireland|wiki=Nick Colgan
+31|Zeke Rowe|FW|England|wiki=Zeke Rowe
+32|Muzzy Izzet|MF|England|wiki=Muzzy Izzet
+33|Terry Skiverton|DF|England|wiki=Terry Skiverton
+34|Craig Norman|DF|England
+35|Jakob Kjeldbjerg|DF|Denmark|wiki=Jakob Kjeldbjerg
+[left]
+23|Dave Beasant|GK|England|wiki=Dave Beasant|club=Southampton
+25|Ian Pearce|DF|England|wiki=Ian Pearce (footballer)|club=Blackburn Rovers
+28|Steve Livingstone|DF|England|wiki=Steve Livingstone|club=Grimsby Town

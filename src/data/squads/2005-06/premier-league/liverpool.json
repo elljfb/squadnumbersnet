@@ -1,0 +1,195 @@
+{
+  "season": "2005-06",
+  "competition": "premier-league",
+  "team": "liverpool",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Liverpool_F.C._season",
+  "verified": false,
+  "captain": "5xfcfb",
+  "entries": [
+    {
+      "number": 1,
+      "player": "6gjd2n",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "s3pwtz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hrhdpz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zqmyz7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "b429gg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2es2vv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mbp35d",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "n43sk5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5xfcfb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "fcb7fv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "hqzcrv",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "h5yztb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "mx722t",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "w39mmn",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "bwpzd3",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "xchkc8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "5dd5dp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "zc5zkm",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "yjb34g",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "c6t88s",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "smqjhq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "fmh646",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "dps45d",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "b6mfj9",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "24xpn6",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "jjjqdb",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "2bkkds",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "h8w8r7",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "q68djf",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "qbdba5",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "m97ezn",
+      "status": "left",
+      "otherClub": "Hull City",
+      "otherTeam": "hull-city"
+    },
+    {
+      "number": 33,
+      "player": "hzmqq2",
+      "status": "left",
+      "otherClub": "Wigan Athletic",
+      "otherTeam": "wigan-athletic"
+    },
+    {
+      "number": 35,
+      "player": "79g7pc",
+      "status": "left",
+      "otherClub": "Metz",
+      "otherTeam": "metz"
+    },
+    {
+      "number": null,
+      "player": "r8fera",
+      "status": "left",
+      "otherClub": "Real Sociedad",
+      "otherTeam": "real-sociedad"
+    },
+    {
+      "number": null,
+      "player": "3qs4at",
+      "status": "left",
+      "otherClub": "Portsmouth",
+      "otherTeam": "portsmouth"
+    }
+  ]
+}

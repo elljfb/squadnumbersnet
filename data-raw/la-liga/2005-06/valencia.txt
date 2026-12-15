@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Valencia_CF_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Santiago Cañizares|GK|Spain|wiki=Santiago Cañizares
+2|Miguel|DF|Portugal|wiki=Miguel Monteiro
+3|Fábio Aurélio|DF|Brazil|wiki=Fábio Aurélio
+4|Roberto Ayala|DF|Argentina|wiki=Roberto Ayala
+5|Carlos Marchena|DF|Spain|wiki=Carlos Marchena
+6|David Albelda|MF|Spain|wiki=David Albelda
+7|David Villa|FW|Spain|wiki=David Villa
+8|Rubén Baraja|MF|Spain|wiki=Rubén Baraja
+9|Patrick Kluivert|FW|Netherlands|wiki=Patrick Kluivert
+10|Miguel Ángel Angulo|MF|Spain|wiki=Miguel Ángel Angulo
+11|Mario Regueiro|MF|Uruguay|wiki=Mario Regueiro
+13|Juan Mora|GK|Spain|wiki=Juan Luis Mora (footballer, born 1973)
+14|Vicente|MF|Spain|wiki=Vicente Rodríguez
+15|Amedeo Carboni|DF|Italy|wiki=Amedeo Carboni
+16|Hugo Viana|MF|Portugal|wiki=Hugo Viana
+17|David Navarro|DF|Spain|wiki=David Navarro (footballer)
+18|Jorge López|MF|Spain|wiki=Jorge López Montaña
+19|Francisco Rufete|MF|Spain|wiki=Francisco Rufete
+20|Mista|FW|Spain|wiki=Mista (footballer)
+21|Pablo Aimar|MF|Argentina|wiki=Pablo Aimar
+22|Edu|MF|Brazil|wiki=Edu (footballer, born 1978)
+23|Curro Torres|DF|Spain|wiki=Curro Torres
+24|Emiliano Moretti|DF|Italy|wiki=Emiliano Moretti
+25|Ludovic Butelle|GK|France|wiki=Ludovic Butelle
+27|Pablo Hernández|MF|Spain|wiki=Pablo Hernández (footballer, born 1985)
+33|Raúl Albiol|DF|Spain|wiki=Raúl Albiol
+[left]
+12|Marco Caneira|DF|Portugal|wiki=Marco Caneira|club=Sporting CP
+18|Gonzalo de los Santos|MF|Uruguay|wiki=Gonzalo de los Santos
+22|Marco Di Vaio|FW|Italy|wiki=Marco Di Vaio|club=AS Monaco

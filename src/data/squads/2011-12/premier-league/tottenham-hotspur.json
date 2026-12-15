@@ -1,0 +1,142 @@
+{
+  "season": "2011-12",
+  "competition": "premier-league",
+  "team": "tottenham-hotspur",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Tottenham_Hotspur_F.C._season",
+  "verified": false,
+  "captain": "756rvp",
+  "entries": [
+    {
+      "number": 1,
+      "player": "c8bnka",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "g9rart",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "gypbg3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "b3nqc6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "9m6853",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "rp2z4x",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4jpspj",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 11,
+      "player": "nq756a",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ma2mgj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "82qnqs",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9admwy",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "mynbx8",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "53s7cs",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "23mqhd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "tf8642",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dq94cj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wjxg24",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "t5fag4",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "756rvp",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "3xmbhk",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "m96xq4",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "hdfcjn",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "4jbcmf",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "82yfhv",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "dczabf",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "p4najj",
+      "status": "squad"
+    }
+  ]
+}

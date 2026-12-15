@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/M%C3%A1laga_CF
+# verified: false
+# captain: Ramón Enríquez
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Alfonso Herrero|GK|Spain|wiki=Alfonso Herrero
+2|Jens Cajuste|MF|Sweden|wiki=Jens Cajuste|club=Napoli
+3|Carlos Puga|DF|Spain|wiki=Carlos Puga
+4|Einar Galilea|DF|Spain|wiki=Einar Galilea
+5|Álex Pastor|DF|Spain|wiki=Álex Pastor
+6|Ramón Enríquez|MF|Spain|wiki=Ramón Enríquez
+7|Haitam Abaida|MF|Morocco|wiki=Haitam Abaida
+8|Carlos Dotor|MF|Spain|wiki=Carlos Dotor|club=Celta
+9|Chupete|FW|Spain|wiki=Chupete
+10|David Larrubia|MF|Spain|wiki=David Larrubia
+11|Joaquín Muñoz|MF|Spain|wiki=Joaquín Muñoz (footballer, born 1999)
+12|José Salinas|DF|Spain|wiki=José Salinas (footballer)|club=Espanyol
+13|Carlos López|GK|Spain|wiki=Carlos López (footballer, born 2004)
+14|Rafa|MF|Spain|wiki=Rafa (footballer, born 2003)
+15|Ángel Recio|DF|Spain|wiki=Ángel Recio
+16|Diego Murillo|DF|Spain|wiki=Diego Murillo
+17|Eneko Jauregi|FW|Spain|wiki=Eneko Jauregi
+18|Pablo Martínez|MF|Spain|wiki=Pablo Martínez (Spanish footballer)
+19|Juan Cruz|MF|Spain|wiki=Juan Cruz (footballer, born 2000)|club=Leganés
+20|Fernando Calero|DF|Spain|wiki=Fernando Calero
+21|Adrián Niño|FW|Spain|wiki=Adrián Niño
+22|Dani Lorenzo|MF|Spain|wiki=Dani Lorenzo
+23|Izan Merino|MF|Spain|wiki=Izan Merino
+24|Julen Lobete|MF|Spain|wiki=Julen Lobete
+25|Juan Berrocal|DF|Spain|wiki=Juan Berrocal
+31|Rafita|DF|Spain|wiki=Rafita (footballer, born 2004)
+35|Aarón Ochoa|MF|Republic of Ireland|wiki=Aarón Ochoa
+39|Adam Aznou|DF|Morocco|wiki=Adam Aznou|club=Everton
+[loaned-out]
+-|Pablo Arriaza|DF|Spain|wiki=Pablo Arriaza Jurado|club=Estepona

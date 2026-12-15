@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David de Gea|GK|Spain|wiki=David de Gea
+2|Victor Lindelöf|DF|Sweden|wiki=Victor Lindelöf
+3|Eric Bailly|DF|Ivory Coast|wiki=Eric Bailly
+4|Phil Jones|DF|England|wiki=Phil Jones (footballer, born 1992)
+5|Marcos Rojo|DF|Argentina|wiki=Marcos Rojo
+6|Paul Pogba|MF|France|wiki=Paul Pogba
+7|Alexis Sánchez|FW|Chile|wiki=Alexis Sánchez
+8|Juan Mata|MF|Spain|wiki=Juan Mata
+9|Romelu Lukaku|FW|Belgium|wiki=Romelu Lukaku
+10|Zlatan Ibrahimović|FW|Sweden|wiki=Zlatan Ibrahimović
+11|Anthony Martial|FW|France|wiki=Anthony Martial
+12|Chris Smalling|DF|England|wiki=Chris Smalling
+14|Jesse Lingard|MF|England|wiki=Jesse Lingard
+15|Andreas Pereira|MF|Brazil|wiki=Andreas Pereira
+16|Michael Carrick|MF|England|wiki=Michael Carrick
+17|Daley Blind|DF|Netherlands|wiki=Daley Blind
+18|Ashley Young|MF|England|wiki=Ashley Young
+19|Marcus Rashford|FW|England|wiki=Marcus Rashford
+20|Sergio Romero|GK|Argentina|wiki=Sergio Romero
+21|Ander Herrera|MF|Spain|wiki=Ander Herrera
+22|Henrikh Mkhitaryan|MF|Armenia|wiki=Henrikh Mkhitaryan
+23|Luke Shaw|DF|England|wiki=Luke Shaw
+25|Antonio Valencia|DF|Ecuador|wiki=Antonio Valencia
+27|Marouane Fellaini|MF|Belgium|wiki=Marouane Fellaini
+29|James Wilson|FW|England|wiki=James Wilson (footballer, born 1995)
+31|Nemanja Matić|MF|Serbia|wiki=Nemanja Matić
+35|Demetri Mitchell|DF|England|wiki=Demetri Mitchell
+36|Matteo Darmian|DF|Italy|wiki=Matteo Darmian
+38|Axel Tuanzebe|DF|England|wiki=Axel Tuanzebe
+39|Scott McTominay|MF|Scotland|wiki=Scott McTominay
+40|Joel Castro Pereira|GK|Portugal|wiki=Joel Castro Pereira
+43|Cameron Borthwick-Jackson|DF|England|wiki=Cameron Borthwick-Jackson
+45|Kieran O'Hara|GK|Republic of Ireland|wiki=Kieran O'Hara
+47|Angel Gomes|MF|England|wiki=Angel Gomes
+48|Ethan Hamilton|MF|Scotland|wiki=Ethan Hamilton

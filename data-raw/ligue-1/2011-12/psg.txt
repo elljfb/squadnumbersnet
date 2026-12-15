@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Mamadou Sakho
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Nicolas Douchez|GK|France|wiki=Nicolas Douchez
+2|Ceará|DF|Brazil|wiki=Ceará (footballer)
+3|Mamadou Sakho|DF|France|wiki=Mamadou Sakho
+4|Milan Biševac|DF|Serbia|wiki=Milan Biševac
+5|Siaka Tiéné|DF|Ivory Coast|wiki=Siaka Tiéné
+6|Zoumana Camara|DF|France|wiki=Zoumana Camara
+7|Jérémy Ménez|MF|France|wiki=Jérémy Ménez
+8|Péguy Luyindula|FW|France|wiki=Péguy Luyindula
+9|Guillaume Hoarau|FW|France|wiki=Guillaume Hoarau
+10|Nenê|MF|Brazil|wiki=Nenê (footballer, born 1981)
+12|Mathieu Bodmer|MF|France|wiki=Mathieu Bodmer
+13|Alex|DF|Brazil|wiki=Alex (footballer, born June 1982)
+14|Blaise Matuidi|MF|France|wiki=Blaise Matuidi
+15|Diego Lugano|DF|Uruguay|wiki=Diego Lugano
+16|Alphonse Areola|GK|France|wiki=Alphonse Areola
+17|Maxwell|DF|Brazil|wiki=Maxwell (footballer, born 1981)
+18|Loris Arnaud|FW|France|wiki=Loris Arnaud
+19|Kevin Gameiro|FW|France|wiki=Kevin Gameiro
+20|Clément Chantôme|MF|France|wiki=Clément Chantôme
+21|Jean-Eudes Maurice|FW|France|wiki=Jean-Eudes Maurice
+22|Sylvain Armand|DF|France|wiki=Sylvain Armand
+23|Mohamed Sissoko|MF|Mali|wiki=Mohamed Sissoko
+25|Jean-Christophe Bahebeck|FW|France|wiki=Jean-Christophe Bahebeck
+26|Christophe Jallet|DF|France|wiki=Christophe Jallet
+27|Javier Pastore|MF|Argentina|wiki=Javier Pastore
+28|Loïck Landre|MF|France|wiki=Loïck Landre
+28|Thiago Motta|MF|Italy|wiki=Thiago Motta
+29|Neeskens Kebano|MF|DR Congo|wiki=Neeskens Kebano
+30|Salvatore Sirigu|GK|Italy|wiki=Salvatore Sirigu
+40|Ronan Le Crom|GK|France|wiki=Ronan Le Crom
+-|Apoula Edel|GK|Armenia|wiki=Apoula Edel
+-|Claude Makélélé|MF|France|wiki=Claude Makélélé
+-|Éverton Santos|FW|Brazil|wiki=Éverton Santos
+-|Granddi Ngoyi|MF|France|wiki=Granddi Ngoyi
+-|Grégory Coupet|GK|France|wiki=Grégory Coupet
+-|Jérémy Clément|MF|France|wiki=Jérémy Clément
+-|Ludovic Giuly|FW|France|wiki=Ludovic Giuly
+-|Mevlüt Erdinç|FW|Turkey|wiki=Mevlüt Erdinç
+-|Sammy Traoré|DF|Mali|wiki=Sammy Traoré
+-|Tripy Makonda|DF|France|wiki=Tripy Makonda
+-|Younousse Sankharé|MF|France|wiki=Younousse Sankharé

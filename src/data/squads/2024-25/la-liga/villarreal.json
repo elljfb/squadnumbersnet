@@ -1,0 +1,204 @@
+{
+  "season": "2024-25",
+  "competition": "la-liga",
+  "team": "villarreal",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Villarreal_CF_season",
+  "verified": false,
+  "captain": "c7k3qm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "qtrs4h",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vmefyf",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "c7k3qm",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8fpjyr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "rp2g43",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "w235sa",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "c6feph",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ptrr44",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "7mkqfp",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mnmaj4",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 10,
+      "player": "9q2h88",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "3jt9tz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "4jrkqw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "whr23a",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "sv749k",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4dndfx",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "62d9tm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6fyb9v",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "e4tffg",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xe9y2k",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "nkd5xc",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "fvyned",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "vgpdn9",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ahttnp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "96q9qm",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "2vm255",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "pkh5z2",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "7ednwj",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "tf9cvj",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cwvmeh",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": null,
+      "player": "9rvqp9",
+      "status": "loaned-out",
+      "otherClub": "Levante",
+      "otherTeam": "levante"
+    },
+    {
+      "number": null,
+      "player": "baw372",
+      "status": "loaned-out",
+      "otherClub": "Sint-Truiden"
+    },
+    {
+      "number": null,
+      "player": "amd9kv",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "95a2xf",
+      "status": "loaned-out",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": null,
+      "player": "z5e9ra",
+      "status": "loaned-out",
+      "otherClub": "Elche",
+      "otherTeam": "elche"
+    },
+    {
+      "number": null,
+      "player": "ehm4sf",
+      "status": "loaned-out",
+      "otherClub": "Eibar",
+      "otherTeam": "eibar"
+    }
+  ]
+}

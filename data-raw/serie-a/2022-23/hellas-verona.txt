@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Hellas_Verona_FC_season
+# verified: false
+# captain: Miguel Veloso
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Lorenzo Montipò|GK|Italy|wiki=Lorenzo Montipò
+3|Josh Doig|DF|Scotland|wiki=Josh Doig
+4|Miguel Veloso|MF|Portugal|wiki=Miguel Veloso
+5|Davide Faraoni|DF|Italy|wiki=Davide Faraoni
+6|Isak Hien|DF|Sweden|wiki=Isak Hien
+7|Simone Verdi|MF|Italy|wiki=Simone Verdi|club=Torino
+8|Darko Lazović|MF|Serbia|wiki=Darko Lazović
+9|Thomas Henry|FW|France|wiki=Thomas Henry (footballer)
+10|Ajdin Hrustic|MF|Australia|wiki=Ajdin Hrustic
+11|Kevin Lasagna|FW|Italy|wiki=Kevin Lasagna
+14|Ivan Ilić|MF|Serbia|wiki=Ivan Ilić (footballer, born 2001)
+16|Mattia Chiesa|GK|Italy|wiki=Mattia Chiesa
+17|Federico Ceccherini|DF|Italy|wiki=Federico Ceccherini
+18|Martin Hongla|MF|Cameroon|wiki=Martin Hongla
+19|Milan Đurić|FW|Bosnia and Herzegovina|wiki=Milan Đurić (footballer, born 1990)
+20|Roberto Piccoli|FW|Italy|wiki=Roberto Piccoli|club=Atalanta
+21|Koray Günter|DF|Germany|wiki=Koray Günter
+22|Alessandro Berardi|GK|Italy|wiki=Alessandro Berardi
+23|Giangiacomo Magnani|DF|Italy|wiki=Giangiacomo Magnani
+24|Filippo Terracciano|MF|Italy|wiki=Filippo Terracciano
+27|Paweł Dawidowicz|DF|Poland|wiki=Paweł Dawidowicz
+28|Mateusz Praszelik|MF|Poland|wiki=Mateusz Praszelik|club=Śląsk Wrocław
+29|Fabio Depaoli|DF|Italy|wiki=Fabio Depaoli|club=Sampdoria
+30|Yayah Kallon|FW|Sierra Leone|wiki=Yayah Kallon|club=Genoa
+32|Juan David Cabal|DF|Colombia|wiki=Juan David Cabal
+34|Simone Perilli|GK|Italy|wiki=Simone Perilli
+42|Diego Coppola|DF|Italy|wiki=Diego Coppola
+61|Adrien Tameze|MF|Cameroon|wiki=Adrien Tameze
+70|Davide Bragantini|DF|Italy
+72|Alessandro Cortinovis|MF|Italy|wiki=Alessandro Cortinovis (footballer)|club=Atalanta
+74|Elia Boseggia|GK|Italy
+77|Ibrahim Kakari|MF|Ghana

@@ -1,0 +1,41 @@
+# source: https://it.wikipedia.org/wiki/Cagliari_Calcio_2008-2009
+# verified: false
+# captain: Diego Luis López
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Simone Aresti|GK|Italy|wiki=Simone Aresti
+2|Ignazio Carta|MF|Italy
+5|Daniele Conti|MF|Italy|wiki=Daniele Conti
+6|Diego Luis López|DF|Uruguay|wiki=Diego López (footballer, born August 1974)
+7|Andrea Cossu|MF|Italy|wiki=Andrea Cossu (footballer, born 1980)
+8|Davide Biondini|MF|Italy|wiki=Davide Biondini
+9|Robert Acquafresca|FW|Italy|wiki=Robert Acquafresca
+10|Andrea Lazzari|MF|Italy|wiki=Andrea Lazzari (footballer)
+12|Mauro Vigorito|GK|Italy|wiki=Mauro Vigorito
+13|Davide Astori|DF|Italy|wiki=Davide Astori
+14|Francesco Pisano|DF|Italy|wiki=Francesco Pisano
+15|Luca Di Laura|DF|Italy
+16|Michail Sivakoŭ|MF|Belarus|wiki=Mikhail Sivakow
+18|Andrea Parola|MF|Italy|wiki=Andrea Parola
+20|Paolo Bianco|DF|Italy|wiki=Paolo Bianco
+21|Michele Canini|DF|Italy|wiki=Michele Canini
+22|Federico Marchetti|GK|Italy|wiki=Federico Marchetti
+23|Michele Fini|MF|Italy|wiki=Michele Fini
+24|Cristiano Lupatelli|GK|Italy|wiki=Cristiano Lupatelli
+25|Carlos Matheu|DF|Argentina|wiki=Carlos Matheu
+26|Marco Mancosu|FW|Italy|wiki=Marco Mancosu
+27|Jeda|FW|Brazil|wiki=Jeda (footballer)
+28|Daniele Magliocchetti|DF|Italy|wiki=Daniele Magliocchetti
+29|Mattia Gallon|FW|Italy
+30|Daniele Ragatzu|FW|Italy|wiki=Daniele Ragatzu
+31|Alessandro Agostini|DF|Italy|wiki=Alessandro Agostini
+32|Alessandro Matri|FW|Italy|wiki=Alessandro Matri
+33|Rafael Acosta|MF|Venezuela|wiki=Rafael Acosta (Venezuelan footballer)
+34|Alberto Usai|MF|Italy
+36|Daniele Caschili|FW|Italy
+[left]
+4|Salvatore Burrai|MF|Italy|wiki=Salvatore Burrai
+19|Joaquín Larrivey|FW|Argentina|wiki=Joaquín Larrivey
+26|Claudio Pani|MF|Italy|wiki=Claudio Pani
+29|Michele Ferri|DF|Italy|wiki=Michele Ferri

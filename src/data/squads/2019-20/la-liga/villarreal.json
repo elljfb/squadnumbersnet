@@ -1,0 +1,216 @@
+{
+  "season": "2019-20",
+  "competition": "la-liga",
+  "team": "villarreal",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Villarreal_CF_season",
+  "verified": false,
+  "captain": "kx8rmp",
+  "entries": [
+    {
+      "number": 1,
+      "player": "kj83h8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "cbdqxg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "c7k3qm",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "et3jkt",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "dn7sy5",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "t5js87",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "c6feph",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kx8rmp",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "66cjaj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "j79mwh",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qqv3t2",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7a9bna",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "p7e85s",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "svjpj2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fn6nr3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "zn487s",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ahfghx",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hmdqck",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "r2rfaf",
+      "status": "squad",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    },
+    {
+      "number": 20,
+      "player": "pw5xt2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9e2d64",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "77mts2",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "x7emgr",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "wpsr5b",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xvhtr4",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "bx3drm",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "4vwhkz",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "62d9tm",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "h8xfq6",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "5h8w3p",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "z56cjh",
+      "status": "loaned-out",
+      "otherClub": "Al-Sadd"
+    },
+    {
+      "number": null,
+      "player": "96q9qm",
+      "status": "loaned-out",
+      "otherClub": "Real Betis",
+      "otherTeam": "betis"
+    },
+    {
+      "number": null,
+      "player": "kdtzg5",
+      "status": "loaned-out",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": null,
+      "player": "rv5r9t",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "scsnas",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": null,
+      "player": "9teaw7",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "2hxshf",
+      "status": "loaned-out",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": null,
+      "player": "y4tfsb",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    }
+  ]
+}

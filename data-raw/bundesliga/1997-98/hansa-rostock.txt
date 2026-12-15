@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/1997%E2%80%9398_FC_Hansa_Rostock_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Martin Pieckenhagen|GK|Germany|wiki=Martin Pieckenhagen
+2|Timo Lange|MF|Germany|wiki=Timo Lange
+4|Jens Dowe|MF|Germany|wiki=Jens Dowe
+5|Uwe Ehlers|DF|Germany|wiki=Uwe Ehlers
+7|Martin Groth|MF|Germany|wiki=Martin Groth
+8|Hilmar Weilandt|MF|Germany|wiki=Hilmar Weilandt
+9|Toni Micevski|MF|North Macedonia|wiki=Toni Micevski
+10|Enrico Röver|FW|Germany|wiki=Enrico Röver
+12|Yasser Radwan|DF|Egypt|wiki=Yasser Radwan
+13|Borislav Tomovski|MF|North Macedonia|wiki=Borislav Tomovski
+14|Sergej Barbarez|FW|Bosnia and Herzegovina|wiki=Sergej Barbarez
+15|Ralf Ewen|DF|Germany|wiki=Ralf Ewen
+16|Thomas Gansauge|DF|Germany|wiki=Thomas Gansauge
+17|Heiko März|DF|Germany|wiki=Heiko März
+18|Sławomir Majak|MF|Poland|wiki=Sławomir Majak
+19|Stefan Studer|MF|Germany|wiki=Stefan Studer
+20|Steffen Baumgart|FW|Germany|wiki=Steffen Baumgart
+21|Daniel Klewer|GK|Germany|wiki=Daniel Klewer
+22|Igor Pamić|FW|Croatia|wiki=Igor Pamić
+24|Marco Laaser|DF|Germany|wiki=Marco Laaser
+25|Marco Zallmann|DF|Germany|wiki=Marco Zallmann
+26|Perry Bräutigam|GK|Germany|wiki=Perry Bräutigam
+27|Oliver Neuville|FW|Switzerland|wiki=Oliver Neuville
+33|Marko Rehmer|DF|Germany|wiki=Marko Rehmer
+[left]
+3|Christian Beeck|DF|Germany|wiki=Christian Beeck|club=Fortuna Düsseldorf
+6|Thomas Ziemer|MF|Germany|wiki=Thomas Ziemer|club=1. FC Nürnberg
+11|Sławomir Chałaśkiewicz|MF|Poland|wiki=Sławomir Chałaśkiewicz|club=Carl Zeiss Jena

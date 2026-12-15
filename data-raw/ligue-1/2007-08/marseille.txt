@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Olympique_de_Marseille_season
+# verified: false
+# captain: Lorik Cana
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Cédric Carrasso|GK|France|wiki=Cédric Carrasso
+2|Kanga Akalé|MF|Ivory Coast|wiki=Kanga Akalé|club=Lens
+3|Taye Taiwo|DF|Nigeria|wiki=Taye Taiwo
+4|Julien Rodríguez|DF|France|wiki=Julien Rodriguez
+5|Jacques Faty|DF|France|wiki=Jacques Faty
+6|Karim Ziani|MF|Algeria|wiki=Karim Ziani
+7|Benoît Cheyrou|MF|France|wiki=Benoît Cheyrou
+9|Djibril Cissé|FW|France|wiki=Djibril Cissé
+10|Boudewijn Zenden|MF|Netherlands|wiki=Boudewijn Zenden
+11|Mamadou Niang|FW|Senegal|wiki=Mamadou Niang
+12|Charles Kaboré|MF|Burkina Faso|wiki=Charles Kaboré
+14|Leyti N'Diaye|DF|Senegal|wiki=Leyti N'Diaye
+15|Ronald Zubar|DF|France|wiki=Ronald Zubar
+16|Sébastien Hamel|GK|France|wiki=Sébastien Hamel
+17|Modeste M'bami|MF|Cameroon|wiki=Modeste M'bami
+18|Elliot Grandin|FW|France|wiki=Elliot Grandin
+19|Lorik Cana|MF|Albania|wiki=Lorik Cana
+21|Miloš Krstić|MF|Serbia|wiki=Miloš Krstić (footballer, born 1987)
+22|Samir Nasri|MF|France|wiki=Samir Nasri
+23|Juan Ángel Krupoviesa|DF|Argentina|wiki=Juan Ángel Krupoviesa|club=Boca Juniors
+24|Laurent Bonnart|DF|France|wiki=Laurent Bonnart
+26|Jean-Philippe Sabo|DF|France|wiki=Jean-Philippe Sabo
+27|Pape M'Bow|DF|Senegal|wiki=Pape M'Bow
+28|Mathieu Valbuena|MF|France|wiki=Mathieu Valbuena
+29|André Ayew|FW|Ghana|wiki=André Ayew
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda
+32|Gaël Givet|DF|France|wiki=Gaël Givet
+40|Sébastien Maté|GK|France|wiki=Sébastien Maté

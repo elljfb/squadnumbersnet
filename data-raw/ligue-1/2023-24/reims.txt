@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Stade_de_Reims_season
+# verified: false
+# captain: Yunis Abdelhamid
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Joseph Okumu|DF|Kenya|wiki=Joseph Okumu
+4|Maxime Busi|DF|Belgium|wiki=Maxime Busi
+5|Yunis Abdelhamid|DF|Morocco|wiki=Yunis Abdelhamid
+6|Valentin Atangana|MF|France|wiki=Valentin Atangana
+7|Junya Itō|FW|Japan|wiki=Junya Itō
+8|Amir Richardson|MF|Morocco|wiki=Amir Richardson
+9|Mohamed Daramy|FW|Denmark|wiki=Mohamed Daramy
+10|Teddy Teuma|MF|Malta|wiki=Teddy Teuma
+14|Reda Khadra|MF|Germany|wiki=Reda Khadra
+15|Marshall Munetsi|MF|Zimbabwe|wiki=Marshall Munetsi
+16|Ludovic Butelle|GK|France|wiki=Ludovic Butelle
+17|Keito Nakamura|FW|Japan|wiki=Keito Nakamura
+18|Sergio Akieme|DF|Spain|wiki=Sergio Akieme
+22|Oumar Diakité|FW|Ivory Coast|wiki=Oumar Diakité
+24|Emmanuel Agbadou|DF|Ivory Coast|wiki=Emmanuel Agbadou
+25|Thibault De Smet|DF|Belgium|wiki=Thibault De Smet
+26|Benjamin Stambouli|MF|France|wiki=Benjamin Stambouli
+27|Adama Bojang|FW|Gambia|wiki=Adama Bojang
+32|Thomas Foket|DF|Belgium|wiki=Thomas Foket
+45|Thérence Koudou|DF|France|wiki=Thérence Koudou
+94|Yehvann Diouf|GK|France|wiki=Yehvann Diouf
+96|Alexandre Olliero|GK|France|wiki=Alexandre Olliero
+[loaned-out]
+-|Amine Salama|FW|France|wiki=Amine Salama|club=Caen
+-|Cheick Keita|DF|France|wiki=Cheick Keita (footballer, born 2003)|club=Bastia
+-|Ibrahim Diakité|DF|Guinea|wiki=Ibrahim Diakité|club=Stade Lausanne Ouchy
+-|Kamory Doumbia|MF|Mali|wiki=Kamory Doumbia|club=Brest
+-|Kobi Henry|DF|United States|wiki=Kobi Henry|club=Villefranche
+-|Maiky de la Cruz|DF|Ecuador|wiki=Maiky de la Cruz|club=Union Titus Pétange
+-|Martin Adeline|MF|France|wiki=Martin Adeline|club=Annecy
+-|Mohamed Touré|FW|Australia|wiki=Mohamed Toure (footballer, born 2004)|club=Paris FC

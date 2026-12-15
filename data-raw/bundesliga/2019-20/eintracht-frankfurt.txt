@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Eintracht_Frankfurt_season
+# verified: false
+# captain: Gelson Fernandes
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kevin Trapp|GK|Germany|wiki=Kevin Trapp
+2|Evan Ndicka|DF|France|wiki=Evan Ndicka
+3|Simon Falette|DF|Guinea|wiki=Simon Falette
+3|Stefan Ilsanker|MF|Austria|wiki=Stefan Ilsanker (footballer)
+4|Ante Rebić|FW|Croatia|wiki=Ante Rebić
+5|Gelson Fernandes|MF|Switzerland|wiki=Gelson Fernandes
+6|Jonathan de Guzmán|MF|Netherlands|wiki=Jonathan de Guzmán
+7|Dejan Joveljić|FW|Serbia|wiki=Dejan Joveljić
+8|Djibril Sow|MF|Switzerland|wiki=Djibril Sow
+9|Bas Dost|FW|Netherlands|wiki=Bas Dost
+10|Filip Kostić|MF|Serbia|wiki=Filip Kostić
+11|Mijat Gaćinović|MF|Serbia|wiki=Mijat Gaćinović
+13|Martin Hinteregger|DF|Austria|wiki=Martin Hinteregger
+15|Daichi Kamada|MF|Japan|wiki=Daichi Kamada
+15|Jetro Willems|DF|Netherlands|wiki=Jetro Willems
+16|Lucas Torró|MF|Spain|wiki=Lucas Torró
+17|Sebastian Rode|MF|Germany|wiki=Sebastian Rode
+18|Almamy Touré|DF|France|wiki=Almamy Touré
+19|David Abraham|DF|Argentina|wiki=David Abraham (footballer)
+20|Makoto Hasebe|MF|Japan|wiki=Makoto Hasebe
+21|Marc Stendera|MF|Germany|wiki=Marc Stendera
+22|Timothy Chandler|DF|United States|wiki=Timothy Chandler
+23|Marco Russ|DF|Germany|wiki=Marco Russ
+24|Danny da Costa|DF|Germany|wiki=Danny da Costa
+25|Erik Durm|DF|Germany|wiki=Erik Durm
+26|Nils Stendera|MF|Germany
+27|Nicolai Müller|FW|Germany|wiki=Nicolai Müller
+28|Dominik Kohr|MF|Germany|wiki=Dominik Kohr
+29|Felix Wiedwald|GK|Germany|wiki=Felix Wiedwald
+30|Şahverdi Çetin|MF|Germany|wiki=Şahverdi Çetin
+32|Frederik Rønnow|GK|Denmark|wiki=Frederik Rønnow
+33|André Silva|FW|Portugal|wiki=André Silva (footballer, born 1995)|club=Milan
+33|Taleb Tawatha|DF|Israel|wiki=Taleb Tawatha
+35|Tuta|DF|Brazil|wiki=Tuta (footballer, born 1999)
+37|Jan Zimmermann|GK|Germany|wiki=Jan Zimmermann (footballer, born 1985)
+38|Patrick Finger|MF|Germany
+39|Gonçalo Paciência|FW|Portugal|wiki=Gonçalo Paciência
+42|Marijan Ćavar|MF|Bosnia and Herzegovina|wiki=Marijan Ćavar
+[left]
+-|Aymen Barkok|MF|Germany|wiki=Aymen Barkok|club=Fortuna Düsseldorf
+-|Rodrigo Zalazar|MF|Uruguay|wiki=Rodrigo Zalazar|club=Korona Kielce

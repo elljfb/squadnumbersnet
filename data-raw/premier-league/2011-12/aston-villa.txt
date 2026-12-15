@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Aston_Villa_F.C._season
+# verified: false
+# captain: Gabriel Agbonlahor
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+2|Alan Hutton|DF|Scotland|wiki=Alan Hutton
+3|Stephen Warnock|DF|England|wiki=Stephen Warnock
+5|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne
+6|James Collins|DF|Wales|wiki=James Collins (footballer born 1983)
+7|Stephen Ireland|MF|Republic of Ireland|wiki=Stephen Ireland
+9|Darren Bent|FW|England|wiki=Darren Bent
+10|Charles N'Zogbia|MF|France|wiki=Charles N'Zogbia
+11|Gabriel Agbonlahor|FW|England|wiki=Gabriel Agbonlahor
+12|Marc Albrighton|MF|England|wiki=Marc Albrighton
+14|Nathan Delfouneso|FW|England|wiki=Nathan Delfouneso
+16|Fabian Delph|MF|England|wiki=Fabian Delph
+17|Jean Makoun|MF|Cameroon|wiki=Jean Makoun
+18|Emile Heskey|FW|England|wiki=Emile Heskey
+19|Stiliyan Petrov|MF|Bulgaria|wiki=Stiliyan Petrov
+21|Ciaran Clark|DF|Republic of Ireland|wiki=Ciaran Clark
+22|Brad Guzan|GK|United States|wiki=Brad Guzan
+24|Carlos Cuéllar|DF|Spain|wiki=Carlos Cuéllar
+25|Barry Bannan|MF|Scotland|wiki=Barry Bannan
+26|Andreas Weimann|FW|Austria|wiki=Andreas Weimann
+29|Enda Stevens|DF|Republic of Ireland|wiki=Enda Stevens
+30|Eric Lichaj|DF|United States|wiki=Eric Lichaj
+31|Chris Herd|MF|Australia|wiki=Chris Herd
+32|Nathan Baker|DF|England|wiki=Nathan Baker (footballer)
+33|Andy Marshall|GK|England|wiki=Andy Marshall
+35|Daniel Johnson|MF|Jamaica|wiki=Daniel Johnson (footballer)
+36|Graham Burke|FW|Republic of Ireland|wiki=Graham Burke
+37|Derrick Williams|DF|Republic of Ireland|wiki=Derrick Williams (footballer)
+38|Gary Gardner|MF|England|wiki=Gary Gardner
+40|Samir Carruthers|MF|Republic of Ireland|wiki=Samir Carruthers
+41|Jack Grealish|MF|England|wiki=Jack Grealish
+[left]
+2|Luke Young|DF|England|wiki=Luke Young (footballer born 1979)|club=Queens Park Rangers
+8|Jermaine Jenas|MF|England|wiki=Jermaine Jenas|club=Tottenham Hotspur
+20|Robbie Keane|FW|Republic of Ireland|wiki=Robbie Keane|club=Los Angeles Galaxy
+23|Habib Beye|DF|Senegal|wiki=Habib Beye|club=Doncaster Rovers
+28|Jonathan Hogg|MF|England|wiki=Jonathan Hogg|club=Watford
+34|Shane Lowry|DF|Australia|wiki=Shane Lowry (footballer)|club=Millwall
+43|Elliot Parish|GK|England|wiki=Elliot Parish|club=Cardiff City

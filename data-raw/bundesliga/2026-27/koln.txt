@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/1._FC_K%C3%B6ln
+# verified: false
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Marvin Schwäbe|GK|Germany|wiki=Marvin Schwäbe
+2|Joël Schmied|DF|Switzerland|wiki=Joël Schmied
+3|Borna Sosa|DF|Croatia|wiki=Borna Sosa|club=Crystal Palace
+4|Timo Hübers|DF|Germany|wiki=Timo Hübers
+5|Tom Krauß|MF|Germany|wiki=Tom Krauß
+6|Ellyes Skhiri|MF|Tunisia|wiki=Ellyes Skhiri
+7|Luca Waldschmidt|FW|Germany|wiki=Luca Waldschmidt
+8|Ísak Jóhannesson|MF|Iceland|wiki=Ísak Jóhannesson
+9|Ragnar Ache|FW|Germany|wiki=Ragnar Ache
+10|Said El Mala|MF|Germany|wiki=Said El Mala
+11|Reigan Heskey|FW|England|wiki=Reigan Heskey
+14|Gideon Mensah|DF|Ghana|wiki=Gideon Mensah (footballer, born 1998)
+15|Imad Rondić|FW|Bosnia and Herzegovina|wiki=Imad Rondić
+17|Alessio Castro-Montes|MF|Belgium|wiki=Alessio Castro-Montes
+19|Malek El Mala|FW|Germany|wiki=Malek El Mala
+20|Ron-Robert Zieler|GK|Germany|wiki=Ron-Robert Zieler
+21|Martin James|GK|France|wiki=Martin James (French footballer)
+22|Jahmai Simpson-Pusey|DF|England|wiki=Jahmai Simpson-Pusey
+23|Paul Okon-Engstler|MF|Australia|wiki=Paul Okon-Engstler
+24|Luka Lochoshvili|DF|Georgia|wiki=Luka Lochoshvili
+27|Thijs Dallinga|FW|Netherlands|wiki=Thijs Dallinga|club=Bologna
+28|Sebastian Sebulonsen|DF|Norway|wiki=Sebastian Sebulonsen
+29|Jan Thielmann|MF|Germany|wiki=Jan Thielmann
+30|Marius Bülter|FW|Germany|wiki=Marius Bülter
+31|Gil Neves|MF|Portugal|wiki=Gil Neves
+33|Rav van den Berg|DF|Netherlands|wiki=Rav van den Berg
+34|Fayssal Harchaoui|MF|Germany|wiki=Fayssal Harchaoui
+37|Linton Maina|MF|Germany|wiki=Linton Maina
+44|Matthias Köbbing|GK|Germany|wiki=Matthias Köbbing
+47|Mikey Moore|FW|England|wiki=Mikey Moore|club=Tottenham Hotspur
+49|David Fürst|MF|Germany|wiki=David Fürst
+[left]
+-|Elias Bakatukanda|DF|DR Congo|wiki=Elias Bakatukanda|club=VfL Osnabrück
+-|Fynn Schenten|FW|Germany|wiki=Fynn Schenten|club=Roda JC
+-|Jaka Čuber Potočnik|FW|Slovenia|wiki=Jaka Čuber Potočnik|club=Rot-Weiss Essen
+-|Julian Pauli|DF|Germany|wiki=Julian Pauli|club=OB
+-|Jusuf Gazibegović|DF|Bosnia and Herzegovina|wiki=Jusuf Gazibegović|club=Widzew Łódź
+-|Patrik Kristal|MF|Estonia|wiki=Patrik Kristal|club=Thun
+-|Youssoupha Niang|FW|Germany|wiki=Youssoupha Niang|club=St. Pauli

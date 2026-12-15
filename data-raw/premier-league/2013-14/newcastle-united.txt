@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Newcastle_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tim Krul|GK|Netherlands|wiki=Tim Krul
+2|Fabricio Coloccini|DF|Argentina|wiki=Fabricio Coloccini
+3|Davide Santon|DF|Italy|wiki=Davide Santon
+4|Yohan Cabaye|MF|France|wiki=Yohan Cabaye
+6|Mike Williamson|DF|England|wiki=Mike Williamson (footballer)
+7|Moussa Sissoko|MF|France|wiki=Moussa Sissoko
+8|Vurnon Anita|MF|Netherlands|wiki=Vurnon Anita
+9|Papiss Cissé|FW|Senegal|wiki=Papiss Cissé
+10|Hatem Ben Arfa|MF|France|wiki=Hatem Ben Arfa
+11|Yoan Gouffran|FW|France|wiki=Yoan Gouffran
+13|Mapou Yanga-Mbiwa|DF|France|wiki=Mapou Yanga-Mbiwa
+14|Loïc Rémy|FW|France|wiki=Loïc Rémy
+15|Dan Gosling|MF|England|wiki=Dan Gosling
+18|Jonás Gutiérrez|MF|Argentina|wiki=Jonás Gutiérrez
+18|Luuk de Jong|FW|Netherlands|wiki=Luuk de Jong
+19|Massadio Haïdara|DF|France|wiki=Massadio Haïdara
+20|Gaël Bigirimana|MF|England|wiki=Gaël Bigirimana
+21|Rob Elliot|GK|England|wiki=Rob Elliot
+22|Sylvain Marveaux|MF|France|wiki=Sylvain Marveaux
+23|Shola Ameobi|FW|Nigeria|wiki=Shola Ameobi
+24|Cheick Tioté|MF|Ivory Coast|wiki=Cheick Tioté
+25|Gabriel Obertan|MF|France|wiki=Gabriel Obertan
+26|Mathieu Debuchy|DF|France|wiki=Mathieu Debuchy
+27|Steven Taylor|DF|England|wiki=Steven Taylor (footballer)
+28|Sammy Ameobi|FW|England|wiki=Sammy Ameobi
+29|Haris Vučkić|MF|Slovenia|wiki=Haris Vučkić
+33|Curtis Good|DF|Australia|wiki=Curtis Good
+36|Paul Dummett|DF|Wales|wiki=Paul Dummett
+43|Adam Armstrong|FW|England|wiki=Adam Armstrong (footballer)

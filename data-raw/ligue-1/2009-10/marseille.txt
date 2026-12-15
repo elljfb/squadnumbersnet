@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Olympique_de_Marseille_season
+# verified: false
+# captain: Mamadou Niang
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rudy Riou|GK|France|wiki=Rudy Riou
+2|Garry Bocaly|DF|France|wiki=Garry Bocaly
+3|Taye Taiwo|DF|Nigeria|wiki=Taye Taiwo
+4|Julien Rodriguez|DF|France|wiki=Julien Rodriguez
+5|Hilton|DF|Brazil|wiki=Vitorino Hilton
+6|Édouard Cissé|MF|France|wiki=Édouard Cissé
+7|Benoît Cheyrou|MF|France|wiki=Benoît Cheyrou
+8|Lucho González|MF|Argentina|wiki=Lucho González
+9|Brandão|FW|Brazil|wiki=Brandão (footballer, born 1980)
+10|Hatem Ben Arfa|MF|France|wiki=Hatem Ben Arfa
+11|Mamadou Niang|FW|Senegal|wiki=Mamadou Niang
+12|Charles Kaboré|MF|Burkina Faso|wiki=Charles Kaboré
+14|Bakari Koné|FW|Ivory Coast|wiki=Bakari Koné
+15|Jordan Ayew|MF|Ghana|wiki=Jordan Ayew
+17|Stéphane Mbia|MF|Cameroon|wiki=Stéphane Mbia
+18|Fabrice Abriel|MF|France|wiki=Fabrice Abriel
+19|Gabriel Heinze|DF|Argentina|wiki=Gabriel Heinze
+20|Charley Roussel Fomen|DF|Cameroon|wiki=Charley Roussel Fomen
+21|Souleymane Diawara|DF|Senegal|wiki=Souleymane Diawara
+22|Cyril Rool|DF|France|wiki=Cyril Rool
+23|Fernando Morientes|FW|Spain|wiki=Fernando Morientes
+24|Laurent Bonnart|DF|France|wiki=Laurent Bonnart
+27|Pape M'Bow|DF|Senegal|wiki=Pape M'Bow
+28|Mathieu Valbuena|MF|France|wiki=Mathieu Valbuena
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda
+31|Guy Gnabouyou|FW|France|wiki=Guy Gnabouyou
+32|Alexander N'Doumbou|FW|Gabon|wiki=Alexander N'Doumbou
+34|Kevin Osei|MF|France|wiki=Kevin Osei
+40|Elinton Andrade|GK|Brazil|wiki=Elinton Andrade
+[loaned-out]
+13|Leyti N'Diaye|DF|Senegal|wiki=Leyti N'Diaye|club=Ajaccio
+26|Jean-Philippe Sabo|DF|France|wiki=Jean-Philippe Sabo|club=Ajaccio
+-|André Ayew|FW|Ghana|wiki=André Ayew|club=Arles-Avignon
+-|Cédric D'Ulivo|DF|France|wiki=Cédric D'Ulivo|club=Cassis Carnoux
+-|Mamadou Samassa|FW|Mali|wiki=Mamadou Samassa (footballer born 1986)|club=Valenciennes
+-|Mohamed Amine Dennoun|FW|France|club=Amiens

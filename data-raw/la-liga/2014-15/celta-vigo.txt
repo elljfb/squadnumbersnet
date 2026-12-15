@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Celta_de_Vigo_season
+# verified: false
+# captain: Borja Oubiña
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Álvarez|GK|Spain|wiki=Sergio Álvarez Conde
+2|Hugo Mallo|DF|Spain|wiki=Hugo Mallo
+3|Andreu Fontàs|DF|Spain|wiki=Andreu Fontàs
+4|Borja Oubiña|MF|Spain|wiki=Borja Oubiña
+5|Pablo Hernández|MF|Chile|wiki=Pedro Pablo Hernández
+6|Nemanja Radoja|MF|Serbia|wiki=Nemanja Radoja
+7|Santi Mina|FW|Spain|wiki=Santi Mina
+8|Álex López|MF|Spain|wiki=Álex López (footballer, born 1988)
+9|Charles|FW|Brazil|wiki=Charles (footballer, born 1984)
+10|Nolito|MF|Spain|wiki=Nolito
+11|Joaquín Larrivey|FW|Argentina|wiki=Joaquín Larrivey
+13|Rubén Blanco|GK|Spain|wiki=Rubén Blanco Veiga
+14|Fabián Orellana|MF|Chile|wiki=Fabián Orellana
+15|David Costas|DF|Spain|wiki=David Costas
+17|Lévy Madinda|MF|Gabon|wiki=Lévy Madinda
+18|Théo Bongonda|MF|Belgium|wiki=Théo Bongonda
+19|Jonny|DF|Spain|wiki=Jonathan Castro Otto
+20|Sergi Gómez|DF|Spain|wiki=Sergi Gómez
+21|Carles Planas|DF|Spain|wiki=Carles Planas
+22|Gustavo Cabral|DF|Argentina|wiki=Gustavo Cabral
+23|Michael Krohn-Dehli|MF|Denmark|wiki=Michael Krohn-Dehli
+24|Augusto Fernández|MF|Argentina|wiki=Augusto Fernández
+28|Borja Fernández|MF|Spain|wiki=Borja Fernández (footballer, born 1995)
+31|Samu|DF|Spain|wiki=Samu Araújo
+34|Borja Iglesias|FW|Spain|wiki=Borja Iglesias
+-|Íñigo López|DF|Spain|wiki=Íñigo López Montaña|club=PAOK
+-|Mario Bermejo|FW|Spain|wiki=Mario Bermejo
+-|Rafinha|MF|Brazil|wiki=Rafinha (footballer, born February 1993)|club=Barcelona
+-|Yoel|GK|Spain|wiki=Yoel Rodríguez Oterino|club=Valencia
+[loaned-out]
+-|Samuel Llorca|DF|Spain|wiki=Samuel Llorca|club=Valladolid

@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Montpellier_HSC_season
+# verified: false
+# captain: Mapou Yanga-Mbiwa
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Laurent Pionnier|GK|France|wiki=Laurent Pionnier
+2|Garry Bocaly|DF|France|wiki=Garry Bocaly
+3|Mapou Yanga-Mbiwa|DF|France|wiki=Mapou Yanga-Mbiwa
+4|Hilton|DF|Brazil|wiki=Vitorino Hilton
+5|Henri Bedimo|DF|Cameroon|wiki=Henri Bedimo
+6|Joris Marveaux|MF|France|wiki=Joris Marveaux
+7|John Utaka|FW|Nigeria|wiki=John Utaka
+10|Younès Belhanda|MF|Morocco|wiki=Younès Belhanda
+11|Grégory Lacombe|MF|France|wiki=Grégory Lacombe
+12|Geoffrey Dernis|MF|France|wiki=Geoffrey Dernis
+13|Marco Estrada|MF|Chile|wiki=Marco Estrada (footballer)
+14|Romain Pitau|MF|France|wiki=Romain Pitau
+15|Jonathan Tinhan|MF|France|wiki=Jonathan Tinhan
+16|Geoffrey Jourdren|GK|France|wiki=Geoffrey Jourdren
+17|Olivier Giroud|FW|France|wiki=Olivier Giroud
+18|Karim Aït-Fana|FW|France|wiki=Karim Aït-Fana
+19|Souleymane Camara|FW|Senegal|wiki=Souleymane Camara
+20|Rémy Cabella|MF|France|wiki=Rémy Cabella
+21|Abdel El Kaoutari|DF|Morocco|wiki=Abdelhamid El Kaoutari
+22|Benjamin Stambouli|MF|France|wiki=Benjamin Stambouli
+23|Jamel Saihi|MF|Tunisia|wiki=Jamel Saihi
+25|Mathieu Deplagne|DF|France|wiki=Mathieu Deplagne
+27|Cyril Jeunechamp|DF|France|wiki=Cyril Jeunechamp
+30|Jonathan Ligali|GK|France|wiki=Jonathan Ligali
+40|Baptiste Valette|GK|France|wiki=Baptiste Valette
+[loaned-out]
+8|Guillaume Legras|MF|France|wiki=Guillaume Legras|club=Martigues
+24|Bengali-Fodé Koita|FW|France|wiki=Bengali-Fodé Koita|club=Lens
+28|Jonas Martin|MF|France|wiki=Jonas Martin|club=Amiens
+31|Teddy Mézague|DF|France|wiki=Teddy Mézague|club=Martigues
+32|Adrian Coulomb|MF|France|club=Vannes

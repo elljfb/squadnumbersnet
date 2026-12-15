@@ -1,0 +1,159 @@
+{
+  "season": "2002-03",
+  "competition": "bundesliga",
+  "team": "hamburger-sv",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Hamburger_SV_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "j4qx7n",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "4f7q42",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3k2xhf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "yx62yq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fdxs6j",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "cmmtjd",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "kqgrjr",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "6jxpvy",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "pjv6pt",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "awvjaj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "j88vhq",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "f3gvc2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qy53xj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "m866v5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "cj4b3k",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6frpft",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ax7rrt",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "jejrr8",
+      "status": "squad",
+      "otherClub": "Tadamon Sour"
+    },
+    {
+      "number": 20,
+      "player": "586yj6",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "82md6s",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9dppdp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "dz4re5",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "8mtf53",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "rgwg2g",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "8sj69f",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "9rqcxq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "gr5fzh",
+      "status": "left",
+      "otherClub": "Shanghai Shenhua"
+    },
+    {
+      "number": 23,
+      "player": "2sj67g",
+      "status": "left",
+      "otherClub": "Arminia Bielefeld",
+      "otherTeam": "arminia-bielefeld"
+    },
+    {
+      "number": 30,
+      "player": "n4xazs",
+      "status": "left",
+      "otherClub": "VfB Lübeck"
+    }
+  ]
+}

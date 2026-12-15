@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Chelsea_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kepa Arrizabalaga|GK|Spain|wiki=Kepa Arrizabalaga
+2|Antonio Rüdiger|DF|Germany|wiki=Antonio Rüdiger
+3|Marcos Alonso|DF|Spain|wiki=Marcos Alonso (footballer, born 1990)
+4|Andreas Christensen|DF|Denmark|wiki=Andreas Christensen
+5|Jorginho|MF|Italy|wiki=Jorginho (footballer, born December 1991)
+6|Thiago Silva|DF|Brazil|wiki=Thiago Silva
+7|N'Golo Kanté|MF|France|wiki=N'Golo Kanté
+8|Mateo Kovačić|MF|Croatia|wiki=Mateo Kovačić
+9|Romelu Lukaku|FW|Belgium|wiki=Romelu Lukaku
+10|Christian Pulisic|FW|United States|wiki=Christian Pulisic
+11|Timo Werner|FW|Germany|wiki=Timo Werner
+12|Ruben Loftus-Cheek|MF|England|wiki=Ruben Loftus-Cheek
+13|Marcus Bettinelli|GK|England|wiki=Marcus Bettinelli
+14|Trevoh Chalobah|DF|England|wiki=Trevoh Chalobah
+16|Édouard Mendy|GK|Senegal|wiki=Édouard Mendy
+17|Saúl|MF|Spain|wiki=Saúl Ñíguez
+18|Ross Barkley|MF|England|wiki=Ross Barkley
+19|Mason Mount|MF|England|wiki=Mason Mount
+20|Callum Hudson-Odoi|FW|England|wiki=Callum Hudson-Odoi
+21|Ben Chilwell|DF|England|wiki=Ben Chilwell
+22|Hakim Ziyech|FW|Morocco|wiki=Hakim Ziyech
+23|Kenedy|MF|Brazil|wiki=Kenedy (footballer)
+24|Reece James|DF|England|wiki=Reece James (footballer, born 1999)
+28|César Azpilicueta|DF|Spain|wiki=César Azpilicueta
+29|Kai Havertz|FW|Germany|wiki=Kai Havertz
+31|Malang Sarr|DF|France|wiki=Malang Sarr
+68|Harvey Vale|MF|England|wiki=Harvey Vale

@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Valencia_Club_de_F%C3%BAtbol_2025-2026
+# verified: false
+# captain: José Gayà
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Stole Dimitrievski|GK|North Macedonia|wiki=Stole Dimitrievski
+2|Guido Rodríguez|MF|Argentina|wiki=Guido Rodríguez
+3|José Copete|DF|Spain|wiki=José Manuel Copete
+4|Unai Núñez|DF|Spain|wiki=Unai Nuñez
+5|César Tárrega|DF|Spain|wiki=César Tárrega
+6|Umar Sadiq|FW|Nigeria|wiki=Umar Sadiq
+7|Arnaut Danjuma|FW|Netherlands|wiki=Arnaut Danjuma
+8|Javi Guerra|MF|Spain|wiki=Javi Guerra (footballer, born 2003)
+9|Hugo Duro|FW|Spain|wiki=Hugo Duro
+10|André Almeida|MF|Portugal|wiki=André Almeida (footballer, born 2000)
+11|Luis Rioja|FW|Spain|wiki=Luis Rioja
+12|Thierry Correia|DF|Portugal|wiki=Thierry Correia
+13|Cristian Rivero|GK|Spain
+14|José Gayà|DF|Spain|wiki=José Gayà
+15|Lucas Beltrán|FW|Argentina|wiki=Lucas Beltrán
+16|Diego López|FW|Spain|wiki=Diego López (footballer, born May 2002)
+17|Largie Ramazani|FW|Belgium|wiki=Largie Ramazani
+18|Pepelu|MF|Spain|wiki=Pepelu
+19|Dani Raba|FW|Spain|wiki=Dani Raba
+20|Renzo Saravia|DF|Argentina|wiki=Renzo Saravia
+21|Jesús Vázquez|DF|Spain|wiki=Jesús Vázquez (footballer, born 2003)
+22|Baptiste Santamaria|MF|France|wiki=Baptiste Santamaria
+23|Filip Ugrinic|MF|Switzerland|wiki=Filip Ugrinić
+24|Eray Cömert|DF|Switzerland|wiki=Eray Cömert
+25|Julen Agirrezabala|GK|Spain|wiki=Julen Agirrezabala
+-|Dimitri Foulquier|DF|France|wiki=Dimitri Foulquier
+-|Mouctar Diakhaby|DF|France|wiki=Mouctar Diakhaby
+[left]
+6|Hugo Guillamón|DF|Spain|wiki=Hugo Guillamón
+17|Alberto Marí|FW|Spain|wiki=Alberto Marí
+-|Sergi Canós|FW|Spain|wiki=Sergi Canós

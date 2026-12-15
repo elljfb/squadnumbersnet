@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Angers_SCO_season
+# verified: false
+# captain: Olivier Auriac
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Denis Petrić|GK|Serbia|wiki=Denis Petrić
+2|Gaël Angoula|DF|France|wiki=Gaël Angoula
+3|Arnold Bouka Moutou|DF|Congo|wiki=Arnold Bouka Moutou
+5|Thomas Mangani|MF|France|wiki=Thomas Mangani
+6|Grégory Bourillon|DF|France|wiki=Grégory Bourillon
+7|Olivier Auriac|MF|France|wiki=Olivier Auriac
+8|Ismaël Traoré|DF|Ivory Coast|wiki=Ismaël Traoré
+9|Mohamed Yattara|FW|Guinea|wiki=Mohamed Yattara|club=Standard Liège
+10|Gilles Sunu|FW|France|wiki=Gilles Sunu
+11|Slimane Sissoko|FW|France|wiki=Slimane Sissoko
+12|Jean-Pierre Nsamé|FW|Cameroon|wiki=Jean-Pierre Nsamé
+14|Billy Ketkeophomphone|FW|France|wiki=Billy Ketkeophomphone
+15|Pierrick Capelle|MF|France|wiki=Pierrick Capelle
+17|Cheikh N'Doye|MF|Senegal|wiki=Cheikh N'Doye
+18|Ibrahima Diallo|DF|Guinea|wiki=Ibrahima Diallo (footballer, born 1985)
+19|Mathias Serin|MF|France|wiki=Mathias Serin
+20|Charles Diers|MF|France|wiki=Charles Diers
+21|Yoann Andreu|DF|France|wiki=Yoann Andreu
+22|Goran Karanović|FW|Switzerland|wiki=Goran Karanović
+23|Yohann Eudeline|MF|France|wiki=Yohann Eudeline
+24|Romain Thomas|DF|France|wiki=Romain Thomas
+25|Saïd Benrahma|MF|Algeria|wiki=Saïd Benrahma|club=Nice
+26|Guy Ngosso|MF|Cameroon|wiki=Guy Ngosso
+27|Férébory Doré|FW|Congo|wiki=Férébory Doré
+28|Romain Saïss|MF|Morocco|wiki=Romain Saïss
+29|Vincent Manceau|MF|France|wiki=Vincent Manceau
+30|Alexandre Letellier|GK|France|wiki=Alexandre Letellier
+40|Mattéo Petitgenet|GK|France|wiki=Mattéo Petitgenet
+[loaned-out]
+-|Antar Yahia|DF|Algeria|wiki=Antar Yahia|club=Orléans
+-|Diego Gómez|MF|Argentina|wiki=Diego Gómez (footballer, born 1984)|club=Boulogne
+-|Kalifa Traoré|DF|Mali|wiki=Kalifa Traoré|club=Les Herbiers
+-|Ludovic Ajorque|FW|France|club=Luçon
+-|Nicolas Pépé|FW|France|wiki=Nicolas Pépé|club=Orléans
+-|Pessalli|MF|Brazil|wiki=Pessalli|club=Luçon

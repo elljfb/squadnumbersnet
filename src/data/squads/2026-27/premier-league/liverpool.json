@@ -1,0 +1,194 @@
+{
+  "season": "2026-27",
+  "competition": "premier-league",
+  "team": "liverpool",
+  "asOf": "2026-09-01",
+  "source": "https://en.wikipedia.org/wiki/Liverpool_F.C.",
+  "verified": false,
+  "captain": "qcmfrg",
+  "entries": [
+    {
+      "number": 1,
+      "player": "w9ckms",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "rz5g29",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "7a4wr2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qcmfrg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "79e4dk",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "k4zh98",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5rqcf7",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "pcesy9",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "fqbd5d",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "98n9ed",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "cjkhb6",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gjzd5d",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "sp36w7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "xp5f7e",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "676n3e",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7hs2ns",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "y65dfk",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "nmnpa9",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "k82rhg",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "24y4hh",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "h576gn",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "asd8ny",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 38,
+      "player": "gjrvap",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "2acjat",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "9ktqsy",
+      "status": "squad"
+    },
+    {
+      "number": 53,
+      "player": "r76apg",
+      "status": "squad"
+    },
+    {
+      "number": 56,
+      "player": "76hkff",
+      "status": "squad"
+    },
+    {
+      "number": 67,
+      "player": "tvndjw",
+      "status": "squad"
+    },
+    {
+      "number": 73,
+      "player": "mrhwfd",
+      "status": "squad"
+    },
+    {
+      "number": 76,
+      "player": "3xrc56",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "zkwye7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kgae5y",
+      "status": "loaned-out",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 41,
+      "player": "jjykze",
+      "status": "loaned-out",
+      "otherClub": "TSV Hartberg"
+    },
+    {
+      "number": 47,
+      "player": "qyatqr",
+      "status": "loaned-out",
+      "otherClub": "St Mirren"
+    },
+    {
+      "number": 83,
+      "player": "8cwked",
+      "status": "loaned-out",
+      "otherClub": "Levante",
+      "otherTeam": "levante"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "season": "2002-03",
+  "competition": "bundesliga",
+  "team": "werder-bremen",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_SV_Werder_Bremen_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "z6v36e",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "wbk9vt",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2majsc",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "e6fqff",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "zhha6p",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "j4f32g",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "pnmgce",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8tyxvf",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6j3mcq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "6nm66m",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "cxa8s3",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "4rz8dm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "39bbgb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mnkkxn",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4hdy6e",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "fh76sk",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "er7f3j",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bd26t7",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "6pngtm",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "wvvdjm",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "8qnbtm",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "mr4ykh",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "5qtsdg",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "hjmcd3",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "k9vbkg",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "s8e7rw",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "h7x8y3",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "tg33pv",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "n5t8d5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "xb2q58",
+      "status": "left",
+      "otherClub": "St. Pauli"
+    },
+    {
+      "number": 21,
+      "player": "mfzck5",
+      "status": "left",
+      "otherClub": "Union Berlin",
+      "otherTeam": "union-berlin"
+    },
+    {
+      "number": 25,
+      "player": "d4c3v7",
+      "status": "left",
+      "otherClub": "Dallas Burn"
+    },
+    {
+      "number": 26,
+      "player": "pd9w5w",
+      "status": "left",
+      "otherClub": "SSV Reutlingen 05"
+    },
+    {
+      "number": 29,
+      "player": "vtwjgs",
+      "status": "left",
+      "otherClub": "Waldhof Mannheim"
+    }
+  ]
+}

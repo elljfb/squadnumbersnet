@@ -1,0 +1,151 @@
+{
+  "season": "2005-06",
+  "competition": "la-liga",
+  "team": "cadiz",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_C%C3%A1diz_CF_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "pc7285",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "f5xnrn",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "js7txq",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "k7jq4g",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tjss73",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "8m84z5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "m6tmdr",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "aa4njf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rznpsa",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "c52px7",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 11,
+      "player": "q7s4k3",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "xyf72e",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "rfbyp7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "mhqtj2",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "86efab",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "hq6dzw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6fryg2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dmhrn4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "56cpen",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "krzsd7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ezry46",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "tjta35",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "km79eg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "s3m9bk",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "fxf5k2",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "j63tnv",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3vszg5",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ban8yj",
+      "status": "squad"
+    }
+  ]
+}

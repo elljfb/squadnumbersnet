@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Fulham_F.C._season
+# verified: false
+# captain: Brian McBride
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Moritz Volz|DF|Germany|wiki=Moritz Volz
+3|Carlos Bocanegra|DF|United States|wiki=Carlos Bocanegra
+4|Franck Queudrue|DF|France|wiki=Franck Queudrue
+5|Philippe Christanval|DF|France|wiki=Philippe Christanval
+6|Zat Knight|DF|England|wiki=Zat Knight
+7|Liam Rosenior|DF|England|wiki=Liam Rosenior
+8|Michael Brown|MF|England|wiki=Michael Brown (footballer, born 1977)
+9|Heiðar Helguson|FW|Iceland|wiki=Heiðar Helguson
+10|Björn Runström|FW|Sweden|wiki=Björn Runström
+11|Luís Boa Morte|MF|Portugal|wiki=Luís Boa Morte
+11|Vincenzo Montella|FW|Italy|wiki=Vincenzo Montella
+12|Jan Laštůvka|GK|Czech Republic|wiki=Jan Laštůvka|club=Shakhtar Donetsk
+13|Tomasz Radzinski|FW|Canada|wiki=Tomasz Radzinski
+14|Papa Bouba Diop|MF|Senegal|wiki=Papa Bouba Diop
+15|Collins John|FW|Netherlands|wiki=Collins John
+16|Claus Jensen|MF|Denmark|wiki=Claus Jensen
+18|Gabriel Zakuani|DF|DR Congo|wiki=Gabriel Zakuani
+19|Ian Pearce|DF|England|wiki=Ian Pearce (footballer)
+20|Brian McBride|FW|United States|wiki=Brian McBride
+21|Jimmy Bullard|MF|England|wiki=Jimmy Bullard
+22|Wayne Routledge|MF|England|wiki=Wayne Routledge|club=Tottenham Hotspur
+23|Clint Dempsey|MF|United States|wiki=Clint Dempsey
+23|Michael Timlin|MF|Republic of Ireland|wiki=Michael Timlin
+25|Niclas Jensen|DF|Denmark|wiki=Niclas Jensen
+25|Simon Davies|MF|Wales|wiki=Simon Davies (footballer, born 1979)
+29|Antti Niemi|GK|Finland|wiki=Antti Niemi (footballer)
+30|Tony Warner|GK|Trinidad and Tobago|wiki=Tony Warner
+32|Elliot Omozusi|DF|England|wiki=Elliot Omozusi
+36|Matthew Briggs|DF|England|wiki=Matthew Briggs
+37|Alexei Smertin|MF|Russia|wiki=Alexei Smertin
+37|Alexey Smertin|MF|Russia|wiki=Alexey Smertin
+[left]
+31|Ricardo Batista|GK|Portugal|wiki=Ricardo Batista (footballer)|club=Wycombe Wanderers
+32|Jaroslav Drobný|GK|Czech Republic|wiki=Jaroslav Drobný (footballer)
+-|Steed Malbranque|MF|France|wiki=Steed Malbranque|club=Tottenham Hotspur
+-|Sylvain Legwinski|MF|France|wiki=Sylvain Legwinski|club=Ipswich Town

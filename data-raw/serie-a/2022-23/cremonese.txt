@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_US_Cremonese_season
+# verified: false
+# captain: Daniel Ciofani
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+3|Emanuele Valeri|DF|Italy|wiki=Emanuele Valeri
+4|Emanuel Aiwu|DF|Austria|wiki=Emanuel Aiwu
+5|Johan Vásquez|MF|Mexico|wiki=Johan Vásquez (footballer, born 1998)|club=Genoa
+6|Charles Pickel|MF|DR Congo|wiki=Charles Pickel
+9|Daniel Ciofani|FW|Italy|wiki=Daniel Ciofani
+10|Cristian Buonaiuto|FW|Italy|wiki=Cristian Buonaiuto
+12|Marco Carnesecchi|GK|Italy|wiki=Marco Carnesecchi|club=Atalanta
+13|Gianluca Saro|GK|Italy|wiki=Gianluca Saro
+15|Matteo Bianchetti|DF|Italy|wiki=Matteo Bianchetti
+17|Leonardo Sernicola|DF|Italy|wiki=Leonardo Sernicola
+18|Paolo Ghiglione|DF|Italy|wiki=Paolo Ghiglione
+19|Michele Castagnetti|MF|Italy|wiki=Michele Castagnetti
+20|Felix Afena-Gyan|FW|Ghana|wiki=Felix Afena-Gyan
+21|Vlad Chiricheș|DF|Romania|wiki=Vlad Chiricheș
+22|Dorian Ciężkowski|GK|Poland|wiki=Dorian Ciężkowski
+23|Christian Acella|MF|Italy|wiki=Christian Acella
+24|Alex Ferrari|DF|Italy|wiki=Alex Ferrari (footballer)|club=Sampdoria
+26|Marco Benassi|MF|Italy|wiki=Marco Benassi|club=Fiorentina
+27|Pablo Galdames|MF|Chile|wiki=Pablo Galdames (footballer, born 1996)|club=Genoa
+28|Soualiho Meïté|MF|France|wiki=Soualiho Meïté|club=Benfica
+33|Giacomo Quagliata|DF|Italy|wiki=Giacomo Quagliata
+44|Luka Lochoshvili|DF|Georgia|wiki=Luka Lochoshvili
+45|Fallou Sarr|GK|Senegal|wiki=Fallou Sarr
+74|Frank Tsadjout|FW|Italy|wiki=Frank Tsadjout
+77|David Okereke|FW|Nigeria|wiki=David Okereke
+90|Cyriel Dessers|FW|Nigeria|wiki=Cyriel Dessers
+[loaned-out]
+-|Cedric Gondo|FW|Ivory Coast|wiki=Cedric Gondo|club=Ascoli
+-|Daniel Frey|DF|France|wiki=Daniel Frey|club=Carrarese
+-|Dennis Politic|MF|Romania|wiki=Dennis Politic|club=Port Vale
+-|Fausto Perseu|MF|Italy|wiki=Fausto Perseu|club=Alessandria
+-|Filippo Nardi|MF|Italy|wiki=Filippo Nardi|club=Reggiana
+-|Francesco Cerretelli|MF|Italy|wiki=Francesco Cerretelli|club=Carrarese
+-|Joshua Tenkorang|MF|Italy|wiki=Joshua Tenkorang|club=Virtus Entella
+-|Luca Ravanelli|DF|Italy|wiki=Luca Ravanelli|club=Frosinone
+-|Luca Strizzolo|FW|Italy|wiki=Luca Strizzolo|club=Modena
+-|Luca Valzania|MF|Italy|wiki=Luca Valzania|club=SPAL
+-|Luca Zanimacchia|FW|Italy|wiki=Luca Zanimacchia|club=Parma
+-|Maissa Ndiaye|DF|Senegal|wiki=Maissa Ndiaye|club=Vicenza
+-|Marco Zunno|FW|Italy|wiki=Marco Zunno|club=Piacenza
+-|Matteo Ghisolfi|MF|Italy|wiki=Matteo Ghisolfi|club=Giugliano
+-|Stefano Girelli|MF|Italy|wiki=Stefano Girelli|club=Lecco
+-|Tommaso Milanese|MF|Italy|wiki=Tommaso Milanese|club=Venezia

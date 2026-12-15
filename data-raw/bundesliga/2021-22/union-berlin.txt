@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_1._FC_Union_Berlin_season
+# verified: false
+# captain: Christopher Trimmel
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Andreas Luthe|GK|Germany|wiki=Andreas Luthe
+3|Paul Jaeckel|DF|Germany|wiki=Paul Jaeckel
+5|Marvin Friedrich|DF|Germany|wiki=Marvin Friedrich
+6|Julian Ryerson|MF|Norway|wiki=Julian Ryerson
+7|Levin Öztunalı|MF|Germany|wiki=Levin Öztunalı
+8|Rani Khedira|MF|Germany|wiki=Rani Khedira
+9|Andreas Voglsammer|FW|Germany|wiki=Andreas Voglsammer
+10|Max Kruse|FW|Germany|wiki=Max Kruse
+10|Sven Michel|FW|Germany|wiki=Sven Michel (footballer)
+11|Anthony Ujah|FW|Nigeria|wiki=Anthony Ujah
+12|Jakob Busk|GK|Denmark|wiki=Jakob Busk
+13|András Schäfer|MF|Hungary|wiki=András Schäfer
+14|Taiwo Awoniyi|FW|Nigeria|wiki=Taiwo Awoniyi
+15|Paweł Wszołek|MF|Poland|wiki=Paweł Wszołek
+17|Kevin Behrens|FW|Germany|wiki=Kevin Behrens
+18|Keita Endo|MF|Japan|wiki=Keita Endo
+19|Frederik Rønnow|GK|Denmark|wiki=Frederik Rønnow
+20|Bastian Oczipka|DF|Germany|wiki=Bastian Oczipka
+21|Grischa Prömel|MF|Germany|wiki=Grischa Prömel
+23|Niko Gießelmann|DF|Germany|wiki=Niko Gießelmann
+24|Genki Haraguchi|MF|Japan|wiki=Genki Haraguchi
+25|Timo Baumgartl|DF|Germany|wiki=Timo Baumgartl|club=PSV
+26|Tymoteusz Puchacz|DF|Poland|wiki=Tymoteusz Puchacz
+27|Sheraldo Becker|FW|Suriname|wiki=Sheraldo Becker
+28|Christopher Trimmel|DF|Austria|wiki=Christopher Trimmel
+29|Laurenz Dehl|MF|Germany|wiki=Laurenz Dehl
+30|Kevin Möhwald|MF|Germany|wiki=Kevin Möhwald
+30|Robert Andrich|MF|Germany|wiki=Robert Andrich
+31|Robin Knoche|DF|Germany|wiki=Robin Knoche
+32|Marcus Ingvartsen|FW|Denmark|wiki=Marcus Ingvartsen
+33|Dominique Heintz|DF|Germany|wiki=Dominique Heintz
+36|Cedric Teuchert|FW|Germany|wiki=Cedric Teuchert
+37|Mathis Bruns|DF|Germany|wiki=Mathis Bruns
+39|Suleiman Abdullahi|FW|Nigeria|wiki=Suleiman Abdullahi
+[loaned-out]
+4|Rick van Drongelen|DF|Netherlands|wiki=Rick van Drongelen|club=Mechelen
+38|Leon Dajaku|FW|Germany|wiki=Leon Dajaku|club=Sunderland
+-|Fabio Schneider|MF|Germany|wiki=Fabio Schneider|club=Kuopion Palloseura
+-|Lennart Moser|GK|Germany|wiki=Lennart Moser|club=Austria Klagenfurt
+-|Tim Maciejewski|MF|Germany|wiki=Tim Maciejewski|club=Austria Klagenfurt

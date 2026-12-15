@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Charlton_Athletic_F.C._season
+# verified: false
+# captain: Matt Holland
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Luke Young|DF|England|wiki=Luke Young (footballer, born 1979)
+3|Hermann Hreidarsson|DF|Iceland|wiki=Hermann Hreidarsson
+4|Gonzalo Sorondo|DF|Uruguay|wiki=Gonzalo Sorondo|club=Inter Milan
+5|Chris Perry|DF|England|wiki=Chris Perry (English footballer)
+6|Marcus Bent|FW|England|wiki=Marcus Bent
+7|Radostin Kishishev|DF|Bulgaria|wiki=Radostin Kishishev
+8|Matt Holland|MF|Republic of Ireland|wiki=Matt Holland
+9|Jason Euell|FW|Jamaica|wiki=Jason Euell
+10|Darren Bent|FW|England|wiki=Darren Bent
+11|Francis Jeffers|FW|England|wiki=Francis Jeffers
+12|Kevin Lisbie|FW|Jamaica|wiki=Kevin Lisbie
+14|Jerome Thomas|MF|England|wiki=Jerome Thomas
+16|Stephan Andersen|GK|Denmark|wiki=Stephan Andersen
+17|Shaun Bartlett|FW|South Africa|wiki=Shaun Bartlett
+18|Darren Ambrose|MF|England|wiki=Darren Ambrose
+19|Dennis Rommedahl|MF|Denmark|wiki=Dennis Rommedahl
+20|Bryan Hughes|MF|England|wiki=Bryan Hughes
+22|Chris Powell|DF|England|wiki=Chris Powell
+23|Jonathan Spector|DF|United States|wiki=Jonathan Spector|club=Manchester United
+24|Jonathan Fortune|DF|England|wiki=Jonathan Fortune
+26|Kelly Youga|DF|Central African Republic|wiki=Kelly Youga
+28|Osei Sankofa|DF|England|wiki=Osei Sankofa
+29|Lloyd Sam|MF|England|wiki=Lloyd Sam
+30|Mark Ricketts|DF|England|wiki=Mark Ricketts (footballer)
+31|Alex Varney|FW|England
+32|Barry Fuller|DF|England|wiki=Barry Fuller
+33|Darren Randolph|GK|Republic of Ireland|wiki=Darren Randolph
+34|James Walker|FW|England|wiki=James Walker (footballer, born 1987)
+35|Nathan Ashton|DF|England|wiki=Nathan Ashton
+36|Thomas Myhre|GK|Norway|wiki=Thomas Myhre
+37|Gonçalo Brandão|DF|Portugal|wiki=Gonçalo Brandão|club=Belenenses
+38|Jay Bothroyd|FW|England|wiki=Jay Bothroyd
+39|Rúrik Gíslason|MF|Iceland|wiki=Rúrik Gíslason
+[left]
+1|Dean Kiely|GK|Republic of Ireland|wiki=Dean Kiely|club=Portsmouth
+6|Mark Fish|DF|South Africa|wiki=Mark Fish
+13|Danny Murphy|MF|England|wiki=Danny Murphy (footballer, born 1977)|club=Tottenham Hotspur
+15|Talal El Karkouri|DF|Morocco|wiki=Talal El Karkouri|club=Al Gharafa
+21|Jonatan Johansson|FW|Finland|wiki=Jonatan Johansson (footballer)|club=Norwich City
+25|Alexey Smertin|MF|Russia|wiki=Alexey Smertin|club=Chelsea
+27|Rob Elliot|GK|Republic of Ireland|wiki=Rob Elliot|club=Accrington Stanley

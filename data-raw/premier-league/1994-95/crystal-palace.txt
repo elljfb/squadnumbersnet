@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/1994%E2%80%9395_Crystal_Palace_F.C._season
+# verified: false
+# captain: Gareth Southgate
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Nigel Martyn|GK|England|wiki=Nigel Martyn
+2|John Humphrey|DF|England|wiki=John Humphrey (footballer)
+3|Dean Gordon|DF|England|wiki=Dean Gordon
+4|Gareth Southgate|MF|England|wiki=Gareth Southgate
+5|Eric Young|DF|Wales|wiki=Eric Young (footballer, born 1960)
+6|Chris Coleman|DF|Wales|wiki=Chris Coleman (footballer)
+7|Simon Rodger|MF|England|wiki=Simon Rodger
+8|Iain Dowie|FW|Northern Ireland|wiki=Iain Dowie
+9|Chris Armstrong|FW|England|wiki=Chris Armstrong (footballer born 1971)
+10|Bruce Dyer|FW|England|wiki=Bruce Dyer
+11|John Salako|MF|England|wiki=John Salako
+12|Damian Matthew|MF|England|wiki=Damian Matthew
+14|Richard Shaw|DF|England|wiki=Richard Shaw (footballer)
+15|Bobby Bowry|MF|England|wiki=Bobby Bowry
+16|Darren Pitcher|MF|England|wiki=Darren Pitcher
+17|Paul Williams|FW|England|wiki=Paul Williams (footballer born 1965)
+18|Andy Preece|FW|England|wiki=Andy Preece
+19|Rhys Wilmot|GK|Wales|wiki=Rhys Wilmot
+20|Ray Houghton|MF|Republic of Ireland|wiki=Ray Houghton
+21|Ian Cox|DF|England|wiki=Ian Cox
+22|Darren Patterson|DF|Northern Ireland|wiki=Darren Patterson
+23|Ricky Newman|MF|England|wiki=Ricky Newman
+24|George Ndah|FW|England|wiki=George Ndah
+25|Jimmy Glass|GK|England|wiki=Jimmy Glass
+26|Brian Launders|MF|Republic of Ireland|wiki=Brian Launders
+[left]
+8|Ray Wilkins|MF|England|wiki=Ray Wilkins|club=Queens Park Rangers
+20|Andy Thorn|DF|England|wiki=Andy Thorn (footballer)|club=Wimbledon
+-|Glen Little|MF|England|wiki=Glen Little|club=Derry City

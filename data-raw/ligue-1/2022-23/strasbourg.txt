@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_RC_Strasbourg_Alsace_season
+# verified: false
+# captain: Dimitri Liénard
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Matz Sels|GK|Belgium|wiki=Matz Sels
+2|Colin Dagba|DF|France|wiki=Colin Dagba|club=Paris Saint-Germain
+3|Thomas Delaine|DF|France|wiki=Thomas Delaine
+5|Lucas Perrin|DF|France|wiki=Lucas Perrin
+6|Jean-Eudes Aholou|MF|Ivory Coast|wiki=Jean-Eudes Aholou
+8|Morgan Sanson|MF|France|wiki=Morgan Sanson|club=Aston Villa
+9|Kevin Gameiro|FW|France|wiki=Kevin Gameiro
+11|Dimitri Liénard|MF|France|wiki=Dimitri Liénard
+12|Lebo Mothiba|FW|South Africa|wiki=Lebo Mothiba
+14|Sanjin Prcić|MF|Bosnia and Herzegovina|wiki=Sanjin Prcić
+16|Eiji Kawashima|GK|Japan|wiki=Eiji Kawashima
+17|Jean-Ricner Bellegarde|MF|France|wiki=Jean-Ricner Bellegarde
+18|Yuito Suzuki|MF|Japan|wiki=Yuito Suzuki|club=Shimizu S-Pulse
+19|Habib Diarra|MF|France|wiki=Habib Diarra
+20|Habib Diallo|FW|Senegal|wiki=Habib Diallo
+22|Gerzino Nyamsi|DF|France|wiki=Gerzino Nyamsi
+23|Maxime Le Marchand|DF|France|wiki=Maxime Le Marchand
+24|Alexander Djiku|DF|Ghana|wiki=Alexander Djiku
+27|Ibrahima Sissoko|MF|France|wiki=Ibrahima Sissoko
+29|Ismaël Doukouré|DF|France|wiki=Ismaël Doukouré
+32|Frédéric Guilbert|DF|France|wiki=Frédéric Guilbert
+34|Nordine Kandil|MF|Morocco|wiki=Nordine Kandil
+35|Franci Bouebari|DF|France|wiki=Franci Bouebari
+40|Robin Risser|GK|France|wiki=Robin Risser
+77|Eduard Sobol|DF|Ukraine|wiki=Eduard Sobol
+-|Alexandre Pierre|GK|Haiti|wiki=Alexandre Pierre
+[loaned-out]
+-|Alaa Bellaarouch|GK|Morocco|wiki=Alaa Bellaarouch|club=Stade Briochin
+-|Karol Fila|DF|Poland|wiki=Karol Fila|club=Zulte Waregem
+-|Marvin Elimbi|DF|France|wiki=Marvin Elimbi|club=Orléans
+-|Marvin Senaya|DF|France|wiki=Marvin Senaya|club=Rodez
+-|Maxime Bastian|DF|France|wiki=Maxime Bastian|club=Annecy
+-|Mehdi Chahiri|MF|France|wiki=Mehdi Chahiri|club=Paris FC
+-|Moïse Sahi|FW|Ivory Coast|wiki=Moïse Sahi|club=Annecy

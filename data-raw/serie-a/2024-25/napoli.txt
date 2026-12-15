@@ -1,0 +1,55 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_SSC_Napoli_season
+# verified: false
+# captain: Giovanni Di Lorenzo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alex Meret|GK|Italy|wiki=Alex Meret
+4|Alessandro Buongiorno|DF|Italy|wiki=Alessandro Buongiorno
+5|Juan Jesus|DF|Brazil|wiki=Juan Jesus
+6|Billy Gilmour|MF|Scotland|wiki=Billy Gilmour
+7|David Neres|FW|Brazil|wiki=David Neres
+8|Scott McTominay|MF|Scotland|wiki=Scott McTominay
+9|Noah Okafor|FW|Switzerland|wiki=Noah Okafor|club=Milan
+11|Romelu Lukaku|FW|Belgium|wiki=Romelu Lukaku
+11|Walid Cheddira|FW|Morocco|wiki=Walid Cheddira
+12|Claudio Turi|GK|Italy|wiki=Claudio Turi
+13|Amir Rrahmani|DF|Kosovo|wiki=Amir Rrahmani
+14|Nikita Contini|GK|Italy|wiki=Nikita Contini
+15|Philip Billing|MF|Denmark|wiki=Philip Billing|club=Bournemouth
+16|Rafa Marín|DF|Spain|wiki=Rafa Marín
+17|Mathías Olivera|DF|Uruguay|wiki=Mathías Olivera
+18|Giovanni Simeone|FW|Argentina|wiki=Giovanni Simeone
+21|Matteo Politano|FW|Italy|wiki=Matteo Politano
+22|Giovanni Di Lorenzo|DF|Italy|wiki=Giovanni Di Lorenzo
+23|Alessio Zerbin|FW|Italy|wiki=Alessio Zerbin
+25|Elia Caprile|GK|Italy|wiki=Elia Caprile
+26|Cyril Ngonge|FW|Belgium|wiki=Cyril Ngonge
+29|Luis Hasa|MF|Italy|wiki=Luis Hasa
+30|Pasquale Mazzocchi|DF|Italy|wiki=Pasquale Mazzocchi
+37|Leonardo Spinazzola|DF|Italy|wiki=Leonardo Spinazzola
+68|Stanislav Lobotka|MF|Slovakia|wiki=Stanislav Lobotka
+77|Khvicha Kvaratskhelia|FW|Georgia|wiki=Khvicha Kvaratskhelia
+79|Matija Popović|MF|Serbia|wiki=Matija Popović (footballer)
+81|Giacomo Raspadori|FW|Italy|wiki=Giacomo Raspadori
+90|Michael Folorunsho|MF|Italy|wiki=Michael Folorunsho
+96|Simone Scuffet|GK|Italy|wiki=Simone Scuffet|club=Cagliari
+99|André-Frank Zambo Anguissa|MF|Cameroon|wiki=André-Frank Zambo Anguissa
+[loaned-out]
+-|Alessandro Spavone|MF|Italy|wiki=Alessandro Spavone|club=Guidonia
+-|Alessandro Zanoli|DF|Italy|wiki=Alessandro Zanoli|club=Genoa
+-|Antonio Cioffi|FW|Italy|wiki=Antonio Cioffi|club=Rimini
+-|Antonio Vergara|MF|Italy|wiki=Antonio Vergara|club=Reggiana
+-|Coli Saco|MF|Mali|wiki=Coli Saco|club=Bari
+-|Francesco Mezzoni|DF|Italy|wiki=Francesco Mezzoni|club=Perugia
+-|Gennaro Iaccarino|MF|Italy|wiki=Gennaro Iaccarino|club=Gubbio
+-|Gianluca Gaetano|MF|Italy|wiki=Gianluca Gaetano|club=Cagliari
+-|Giuseppe Ambrosino|FW|Italy|wiki=Giuseppe Ambrosino|club=Frosinone
+-|Giuseppe D'Agostino|FW|Italy|wiki=Giuseppe D'Agostino|club=Giugliano
+-|Jens Cajuste|MF|Sweden|wiki=Jens Cajuste|club=Ipswich Town
+-|Jesper Lindstrøm|MF|Denmark|wiki=Jesper Lindstrøm|club=Everton
+-|Lorenzo Sgarbi|FW|Italy|wiki=Lorenzo Sgarbi|club=Juve Stabia
+-|Luigi D'Avino|DF|Italy|wiki=Luigi D'Avino|club=Gubbio
+-|Matteo Marchisano|MF|Italy|wiki=Matteo Marchisano|club=Cavese
+-|Natan|DF|Brazil|wiki=Natan (footballer, born 2001)|club=Real Betis
+-|Nosa Edward Obaretin|DF|Italy|wiki=:es:Nosa Edward Obaretin|club=Bari
+-|Victor Osimhen|FW|Nigeria|wiki=Victor Osimhen|club=Galatasaray

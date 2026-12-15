@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_AJ_Auxerre_season
+# verified: false
+# captain: Jubal
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+3|Gabriel Osho|DF|Nigeria|wiki=Gabriel Osho
+4|Jubal|DF|Brazil|wiki=Jubal (footballer)
+5|Théo Pellenard|DF|France|wiki=Théo Pellenard
+6|Saad Agouzoul|DF|Morocco|wiki=Saad Agouzoul
+8|Nathan Buayi-Kiala|MF|France|wiki=Nathan Buayi-Kiala
+9|Theo Bair|FW|Canada|wiki=Theo Bair
+10|Gaëtan Perrin|FW|France|wiki=Gaëtan Perrin
+11|Eros Maddy|FW|Netherlands|wiki=Eros Maddy
+14|Gideon Mensah|DF|Ghana|wiki=Gideon Mensah (footballer, born 1998)
+16|Donovan Léon|GK|French Guiana|wiki=Donovan Léon
+17|Lassine Sinayoko|FW|Mali|wiki=Lassine Sinayoko
+18|Assane Dioussé|MF|Senegal|wiki=Assane Dioussé
+19|Florian Ayé|FW|France|wiki=Florian Ayé
+20|Sinaly Diomandé|DF|Ivory Coast|wiki=Sinaly Diomandé
+21|Lasso Coulibaly|MF|Ivory Coast|wiki=Lasso Coulibaly
+23|Ki-Jana Hoever|DF|Netherlands|wiki=Ki-Jana Hoever|club=Wolverhampton Wanderers
+24|Ange-Loïc N'Gatta|DF|Ivory Coast|wiki=Ange-Loïc N'Gatta
+25|Hamed Traorè|MF|Ivory Coast|wiki=Hamed Traorè|club=Bournemouth
+26|Paul Joly|DF|France|wiki=Paul Joly
+27|Kévin Danois|MF|France|wiki=Kévin Danois
+30|Tom Negrel|GK|France
+37|Raphaël Adicéam|GK|France|wiki=Raphaël Adicéam
+40|Théo De Percin|GK|France|wiki=Théo De Percin
+42|Elisha Owusu|MF|Ghana|wiki=Elisha Owusu
+45|Ado Onaiwu|FW|Japan|wiki=Ado Onaiwu
+92|Clément Akpa|DF|Ivory Coast|wiki=Clément Akpa
+97|Rayan Raveloson|MF|Madagascar|wiki=Rayan Raveloson
+[loaned-out]
+-|Ousmane Camara|FW|Guinea|wiki=Ousmane Camara (footballer, born 2001)|club=Annecy

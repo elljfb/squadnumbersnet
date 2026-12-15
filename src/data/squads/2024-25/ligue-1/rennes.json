@@ -1,0 +1,236 @@
+{
+  "season": "2024-25",
+  "competition": "ligue-1",
+  "team": "rennes",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Stade_Rennais_FC_season",
+  "verified": false,
+  "captain": "v5sb7r",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9bhc7f",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "v5sb7r",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4vqses",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tswh28",
+      "status": "squad",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    },
+    {
+      "number": 6,
+      "player": "zwa6ey",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6vb2fm",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "6mgk4x",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "gvs8cj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "z5jesb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "gpnzdv",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6v3em4",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "7prfzz",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "z9p22g",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "j4xk8d",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6b56nz",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "z3m8kv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zqtryx",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "rw77jq",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "g23bga",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kmkgqv",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "hgryne",
+      "status": "squad",
+      "otherClub": "Crystal Palace",
+      "otherTeam": "crystal-palace"
+    },
+    {
+      "number": 33,
+      "player": "dvr89h",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "p2gsvb",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "m99j4g",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "yjh3ze",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "79e4dk",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "fbn48d",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "vryn8f",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "bjc7ps",
+      "status": "squad",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": null,
+      "player": "hs6j87",
+      "status": "loaned-out",
+      "otherClub": "Orléans"
+    },
+    {
+      "number": null,
+      "player": "mcgtnp",
+      "status": "loaned-out",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": null,
+      "player": "abrcnw",
+      "status": "loaned-out",
+      "otherClub": "Nice",
+      "otherTeam": "nice"
+    },
+    {
+      "number": null,
+      "player": "r55ymw",
+      "status": "loaned-out",
+      "otherClub": "Getafe",
+      "otherTeam": "getafe"
+    },
+    {
+      "number": null,
+      "player": "5g293m",
+      "status": "loaned-out",
+      "otherClub": "VfB Stuttgart",
+      "otherTeam": "stuttgart"
+    },
+    {
+      "number": null,
+      "player": "s4p54m",
+      "status": "loaned-out",
+      "otherClub": "Al Shabab"
+    },
+    {
+      "number": null,
+      "player": "wxmzgd",
+      "status": "loaned-out",
+      "otherClub": "Pisa",
+      "otherTeam": "pisa"
+    },
+    {
+      "number": null,
+      "player": "wbgg6k",
+      "status": "loaned-out",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    },
+    {
+      "number": null,
+      "player": "avx5mt",
+      "status": "loaned-out",
+      "otherClub": "TSG Hoffenheim",
+      "otherTeam": "hoffenheim"
+    },
+    {
+      "number": null,
+      "player": "2z6696",
+      "status": "loaned-out",
+      "otherClub": "Amiens",
+      "otherTeam": "amiens"
+    },
+    {
+      "number": null,
+      "player": "3q2pyg",
+      "status": "loaned-out",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    }
+  ]
+}

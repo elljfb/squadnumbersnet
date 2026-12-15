@@ -1,0 +1,187 @@
+{
+  "season": "2003-04",
+  "competition": "bundesliga",
+  "team": "stuttgart",
+  "source": "https://en.wikipedia.org/wiki/2003%E2%80%9304_VfB_Stuttgart_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "f9n37c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jbgm45",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "485hps",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "sj6dnm",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "eye2nz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "73yb87",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "e6f5j8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4nvhcq",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "k78bj8",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "sd5qdr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "sc5fre",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "8ygwaj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qrfehw",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4xc2yx",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "5xcwjx",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "724nz5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "h2km4d",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "4ksvtk",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "shamha",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 22,
+      "player": "dd3kgs",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qexqpp",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ywkx9w",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "bdw69h",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "pdhz4g",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kzb88g",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "68wwtg",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "apfh7m",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "tjy3hd",
+      "status": "squad",
+      "otherClub": "Bayern Munich II"
+    },
+    {
+      "number": 37,
+      "player": "s5h5dz",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "72t36d",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "kpwtge",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "m6geev",
+      "status": "left",
+      "otherClub": "Kaiserslautern"
+    },
+    {
+      "number": 11,
+      "player": "qknfjj",
+      "status": "left",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 24,
+      "player": "s5a7vs",
+      "status": "left",
+      "otherClub": "Greuther Fürth",
+      "otherTeam": "greuther-furth"
+    }
+  ]
+}

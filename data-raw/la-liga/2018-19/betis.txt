@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Real_Betis_season
+# verified: false
+# captain: Javi García
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Joel Robles|GK|Spain|wiki=Joel Robles
+2|Francis|DF|Spain|wiki=Francis Guerrero
+3|Javi García|MF|Spain|wiki=Javi García
+4|Zouhair Feddal|DF|Morocco|wiki=Zouhair Feddal
+5|Marc Bartra|DF|Spain|wiki=Marc Bartra
+6|Sergio Canales|MF|Spain|wiki=Sergio Canales
+7|Sergio León|FW|Spain|wiki=Sergio León
+8|Takashi Inui|MF|Japan|wiki=Takashi Inui
+9|Antonio Sanabria|FW|Paraguay|wiki=Antonio Sanabria
+10|Jesé|FW|Spain|wiki=Jesé
+10|Ryad Boudebouz|MF|Algeria|wiki=Ryad Boudebouz
+11|Cristian Tello|MF|Spain|wiki=Cristian Tello
+12|Sidnei|DF|Brazil|wiki=Sidnei (footballer, born 1989)
+13|Pau López|GK|Spain|wiki=Pau López
+14|William Carvalho|MF|Portugal|wiki=William Carvalho
+16|Loren|FW|Spain|wiki=Loren Morón (footballer, born 1993)
+17|Joaquín|MF|Spain|wiki=Joaquín (footballer, born 1981)
+18|Andrés Guardado|MF|Mexico|wiki=Andrés Guardado
+19|Antonio Barragán|DF|Spain|wiki=Antonio Barragán
+20|Junior Firpo|DF|Spain|wiki=Junior Firpo
+21|Giovani Lo Celso|MF|Argentina|wiki=Giovani Lo Celso|club=Paris Saint-Germain
+22|Diego Lainez|MF|Mexico|wiki=Diego Lainez
+23|Aïssa Mandi|DF|Algeria|wiki=Aïssa Mandi
+24|Emerson Royal|DF|Brazil|wiki=Emerson Royal
+32|Edgar González|DF|Spain|wiki=Edgar González (footballer, born 1997)
+33|Rober|MF|Spain|wiki=Roberto González Bayón
+34|Wilfrid Kaptoum|MF|Cameroon|wiki=Wilfrid Kaptoum
+[loaned-out]
+-|Aitor Ruibal|FW|Spain|wiki=Aitor Ruibal|club=Rayo Majadahonda
+-|Álex Alegría|FW|Spain|wiki=Álex Alegría|club=Rayo Vallecano
+-|Alin Toșca|DF|Romania|wiki=Alin Toșca|club=PAOK
+-|Darko Brašanac|MF|Serbia|wiki=Darko Brašanac|club=Alavés
+-|Juanjo Narváez|MF|Colombia|wiki=Juanjo Narváez|club=Almería
+-|Redru|DF|Spain|wiki=Carlos Redruello Nimo|club=Elche
+-|Víctor Camarasa|MF|Spain|wiki=Víctor Camarasa|club=Cardiff City

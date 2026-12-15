@@ -1,0 +1,240 @@
+[
+  {
+    "id": "2026-27",
+    "label": "2026–27",
+    "startYear": 2026,
+    "endYear": 2027,
+    "current": true
+  },
+  {
+    "id": "2025-26",
+    "label": "2025–26",
+    "startYear": 2025,
+    "endYear": 2026,
+    "current": false
+  },
+  {
+    "id": "2024-25",
+    "label": "2024–25",
+    "startYear": 2024,
+    "endYear": 2025,
+    "current": false
+  },
+  {
+    "id": "2023-24",
+    "label": "2023–24",
+    "startYear": 2023,
+    "endYear": 2024,
+    "current": false
+  },
+  {
+    "id": "2022-23",
+    "label": "2022–23",
+    "startYear": 2022,
+    "endYear": 2023,
+    "current": false
+  },
+  {
+    "id": "2021-22",
+    "label": "2021–22",
+    "startYear": 2021,
+    "endYear": 2022,
+    "current": false
+  },
+  {
+    "id": "2020-21",
+    "label": "2020–21",
+    "startYear": 2020,
+    "endYear": 2021,
+    "current": false
+  },
+  {
+    "id": "2019-20",
+    "label": "2019–20",
+    "startYear": 2019,
+    "endYear": 2020,
+    "current": false
+  },
+  {
+    "id": "2018-19",
+    "label": "2018–19",
+    "startYear": 2018,
+    "endYear": 2019,
+    "current": false
+  },
+  {
+    "id": "2017-18",
+    "label": "2017–18",
+    "startYear": 2017,
+    "endYear": 2018,
+    "current": false
+  },
+  {
+    "id": "2016-17",
+    "label": "2016–17",
+    "startYear": 2016,
+    "endYear": 2017,
+    "current": false
+  },
+  {
+    "id": "2015-16",
+    "label": "2015–16",
+    "startYear": 2015,
+    "endYear": 2016,
+    "current": false
+  },
+  {
+    "id": "2014-15",
+    "label": "2014–15",
+    "startYear": 2014,
+    "endYear": 2015,
+    "current": false
+  },
+  {
+    "id": "2013-14",
+    "label": "2013–14",
+    "startYear": 2013,
+    "endYear": 2014,
+    "current": false
+  },
+  {
+    "id": "2012-13",
+    "label": "2012–13",
+    "startYear": 2012,
+    "endYear": 2013,
+    "current": false
+  },
+  {
+    "id": "2011-12",
+    "label": "2011–12",
+    "startYear": 2011,
+    "endYear": 2012,
+    "current": false
+  },
+  {
+    "id": "2010-11",
+    "label": "2010–11",
+    "startYear": 2010,
+    "endYear": 2011,
+    "current": false
+  },
+  {
+    "id": "2009-10",
+    "label": "2009–10",
+    "startYear": 2009,
+    "endYear": 2010,
+    "current": false
+  },
+  {
+    "id": "2008-09",
+    "label": "2008–09",
+    "startYear": 2008,
+    "endYear": 2009,
+    "current": false
+  },
+  {
+    "id": "2007-08",
+    "label": "2007–08",
+    "startYear": 2007,
+    "endYear": 2008,
+    "current": false
+  },
+  {
+    "id": "2006-07",
+    "label": "2006–07",
+    "startYear": 2006,
+    "endYear": 2007,
+    "current": false
+  },
+  {
+    "id": "2005-06",
+    "label": "2005–06",
+    "startYear": 2005,
+    "endYear": 2006,
+    "current": false
+  },
+  {
+    "id": "2004-05",
+    "label": "2004–05",
+    "startYear": 2004,
+    "endYear": 2005,
+    "current": false
+  },
+  {
+    "id": "2003-04",
+    "label": "2003–04",
+    "startYear": 2003,
+    "endYear": 2004,
+    "current": false
+  },
+  {
+    "id": "2002-03",
+    "label": "2002–03",
+    "startYear": 2002,
+    "endYear": 2003,
+    "current": false
+  },
+  {
+    "id": "2001-02",
+    "label": "2001–02",
+    "startYear": 2001,
+    "endYear": 2002,
+    "current": false
+  },
+  {
+    "id": "2000-01",
+    "label": "2000–01",
+    "startYear": 2000,
+    "endYear": 2001,
+    "current": false
+  },
+  {
+    "id": "1999-00",
+    "label": "1999–2000",
+    "startYear": 1999,
+    "endYear": 2000,
+    "current": false
+  },
+  {
+    "id": "1998-99",
+    "label": "1998–99",
+    "startYear": 1998,
+    "endYear": 1999,
+    "current": false
+  },
+  {
+    "id": "1997-98",
+    "label": "1997–98",
+    "startYear": 1997,
+    "endYear": 1998,
+    "current": false
+  },
+  {
+    "id": "1996-97",
+    "label": "1996–97",
+    "startYear": 1996,
+    "endYear": 1997,
+    "current": false
+  },
+  {
+    "id": "1995-96",
+    "label": "1995–96",
+    "startYear": 1995,
+    "endYear": 1996,
+    "current": false
+  },
+  {
+    "id": "1994-95",
+    "label": "1994–95",
+    "startYear": 1994,
+    "endYear": 1995,
+    "current": false
+  },
+  {
+    "id": "1993-94",
+    "label": "1993–94",
+    "startYear": 1993,
+    "endYear": 1994,
+    "current": false
+  }
+]

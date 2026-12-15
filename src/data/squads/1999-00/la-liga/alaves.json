@@ -1,0 +1,133 @@
+{
+  "season": "1999-00",
+  "competition": "la-liga",
+  "team": "alaves",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Deportivo_Alav%C3%A9s_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "xzdh3p",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vftt3k",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "vtdwt7",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5h5ngq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "6par26",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "t7e6y9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "zpfb3r",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gbs88b",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5xwcwt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "63f3dx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6gb44w",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8eggrk",
+      "status": "squad",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": 16,
+      "player": "nr75ek",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "s382bm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "522mfj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "n2tnk3",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "snzzny",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dtaypg",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "evc8r3",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "md45dn",
+      "status": "squad",
+      "otherClub": "Tenerife",
+      "otherTeam": "tenerife"
+    },
+    {
+      "number": 24,
+      "player": "hkdg3c",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "qjv44x",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "vybcfg",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ngq43v",
+      "status": "squad"
+    }
+  ]
+}

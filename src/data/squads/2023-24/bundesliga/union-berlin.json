@@ -1,0 +1,228 @@
+{
+  "season": "2023-24",
+  "competition": "bundesliga",
+  "team": "union-berlin",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_1._FC_Union_Berlin_season",
+  "verified": false,
+  "captain": "3m7r3w",
+  "entries": [
+    {
+      "number": 1,
+      "player": "26b6tr",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "c6yrzm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "nh68y7",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "f64qcj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3m7r3w",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "9rp4fm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nc9y2k",
+      "status": "squad",
+      "otherClub": "Leeds United",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": 8,
+      "player": "f4vsnf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "g22ktp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "aj4yf7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "aj7vmt",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "99ppv2",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "bedh5t",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "rmyb8s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "7hrxa5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9b3m59",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "52nja9",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "7zab93",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ph88af",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "28dqtm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vmcsrz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "weken6",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "jskwwr",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "6jhfvn",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ggkks5",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "xynsxd",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "c7xt4v",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "k93vcs",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "7tsjxy",
+      "status": "squad",
+      "otherClub": "Spartak Moscow"
+    },
+    {
+      "number": 36,
+      "player": "cfsr2e",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "jrnjmf",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "ks788e",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "gbkmpk",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "b74ff8",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "awfshf",
+      "status": "loaned-out",
+      "otherClub": "VfR Aalen"
+    },
+    {
+      "number": null,
+      "player": "e926d6",
+      "status": "loaned-out",
+      "otherClub": "VfB Stuttgart",
+      "otherTeam": "stuttgart"
+    },
+    {
+      "number": null,
+      "player": "5hr4nf",
+      "status": "loaned-out",
+      "otherClub": "FC Tokyo"
+    },
+    {
+      "number": null,
+      "player": "aj4qqa",
+      "status": "loaned-out",
+      "otherClub": "VfL Osnabrück"
+    },
+    {
+      "number": null,
+      "player": "24w67b",
+      "status": "loaned-out",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": null,
+      "player": "drrany",
+      "status": "loaned-out",
+      "otherClub": "1. FC Kaiserslautern",
+      "otherTeam": "kaiserslautern"
+    },
+    {
+      "number": null,
+      "player": "jbpvfk",
+      "status": "loaned-out",
+      "otherClub": "VfB Lübeck"
+    }
+  ]
+}

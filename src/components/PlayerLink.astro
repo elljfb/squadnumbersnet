@@ -1,0 +1,10 @@
+---
+// A player's name, linked to their page if they have one (see hasPlayerPage in lib/data).
+import { hasPlayerPage, url, type Player } from '../lib/data';
+
+interface Props {
+  player: Player;
+}
+const { player } = Astro.props;
+---
+{hasPlayerPage(player) ? <a href={url.player(player)}>{player.name}</a> : <span>{player.name}</span>}

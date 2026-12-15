@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Angers_SCO_season
+# verified: false
+# captain: Thomas Mangani
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Paul Bernardoni|GK|France|wiki=Paul Bernardoni
+3|Souleyman Doumbia|DF|Ivory Coast|wiki=Souleyman Doumbia
+4|Mateo Pavlović|DF|Croatia|wiki=Mateo Pavlović
+5|Thomas Mangani|MF|France|wiki=Thomas Mangani
+6|Enzo Ebosse|DF|France|wiki=Enzo Ebosse
+7|Rachid Alioui|FW|Morocco|wiki=Rachid Alioui
+8|Ismaël Traoré|DF|Ivory Coast|wiki=Ismaël Traoré
+9|Loïs Diony|FW|France|wiki=Loïs Diony
+10|Angelo Fulgini|MF|France|wiki=Angelo Fulgini
+11|Jimmy Cabot|MF|France|wiki=Jimmy Cabot
+12|Zinédine Ould Khaled|MF|France|wiki=Zinédine Ould Khaled
+13|Sofiane Boufal|MF|Morocco|wiki=Sofiane Boufal
+14|Lassana Coulibaly|MF|Mali|wiki=Lassana Coulibaly
+15|Pierrick Capelle|MF|France|wiki=Pierrick Capelle
+16|Ludovic Butelle|GK|France|wiki=Ludovic Butelle
+18|Ibrahim Amadou|MF|France|wiki=Ibrahim Amadou|club=Sevilla
+19|Stéphane Bahoken|FW|Cameroon|wiki=Stéphane Bahoken
+20|Sada Thioub|FW|Senegal|wiki=Sada Thioub
+21|Mohamed-Ali Cho|FW|France|wiki=Mohamed-Ali Cho
+23|Antonin Bobichon|MF|France|wiki=Antonin Bobichon
+24|Romain Thomas|DF|France|wiki=Romain Thomas
+25|Abdoulaye Bamba|DF|Ivory Coast|wiki=Abdoulaye Bamba
+27|Mathias Pereira Lage|MF|Portugal|wiki=Mathias Pereira Lage
+28|Farid El Melali|FW|Algeria|wiki=Farid El Melali
+29|Vincent Manceau|DF|France|wiki=Vincent Manceau
+30|Danijel Petković|GK|Montenegro|wiki=Danijel Petković
+31|Yassin Fortuné|FW|France|wiki=Yassin Fortuné|club=FC Sion
+32|Thomas Touré|FW|Ivory Coast|wiki=Thomas Touré
+[loaned-out]
+-|Anthony Gomez Mancini|MF|France|club=Burnley
+-|Anthony Mandrea|GK|France|wiki=Anthony Mandrea|club=SO Cholet
+-|Casimir Ninga|FW|Chad|wiki=Casimir Ninga|club=Sivasspor
+-|Kevin Bemanga|MF|France|club=FC Sion
+-|Rayan Aït-Nouri|DF|France|wiki=Rayan Aït-Nouri|club=Wolverhampton

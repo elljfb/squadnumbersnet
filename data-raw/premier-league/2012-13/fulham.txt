@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Fulham_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Schwarzer|GK|Australia|wiki=Mark Schwarzer
+2|Stephen Kelly|DF|Republic of Ireland|wiki=Stephen Kelly (Irish footballer)
+3|John Arne Riise|DF|Norway|wiki=John Arne Riise
+4|Philippe Senderos|DF|Switzerland|wiki=Philippe Senderos
+5|Brede Hangeland|DF|Norway|wiki=Brede Hangeland
+6|Chris Baird|DF|Northern Ireland|wiki=Chris Baird
+7|Steve Sidwell|MF|England|wiki=Steve Sidwell
+8|Pajtim Kasami|MF|Switzerland|wiki=Pajtim Kasami
+9|Dimitar Berbatov|FW|Bulgaria|wiki=Dimitar Berbatov
+10|Mladen Petrić|FW|Croatia|wiki=Mladen Petrić
+11|Bryan Ruiz|FW|Costa Rica|wiki=Bryan Ruiz
+12|Emmanuel Frimpong|MF|Ghana|wiki=Emmanuel Frimpong
+13|David Stockdale|GK|England|wiki=David Stockdale
+14|Giorgos Karagounis|MF|Greece|wiki=Giorgos Karagounis
+15|Kieran Richardson|MF|England|wiki=Kieran Richardson
+16|Damien Duff|MF|Republic of Ireland|wiki=Damien Duff
+17|Matthew Briggs|DF|England|wiki=Matthew Briggs
+18|Aaron Hughes|DF|Northern Ireland|wiki=Aaron Hughes
+19|Mahamadou Diarra|MF|Mali|wiki=Mahamadou Diarra
+20|Hugo Rodallega|FW|Colombia|wiki=Hugo Rodallega
+21|Kerim Frei|MF|Turkey|wiki=Kerim Frei
+22|Csaba Somogyi|GK|Hungary|wiki=Csaba Somogyi
+24|Ashkan Dejagah|MF|Iran|wiki=Ashkan Dejagah
+25|Stanislav Manolev|DF|Bulgaria|wiki=Stanislav Manolev
+27|Sascha Riether|DF|Germany|wiki=Sascha Riether
+28|Urby Emanuelson|MF|Netherlands|wiki=Urby Emanuelson
+29|Simon Davies|MF|Wales|wiki=Simon Davies (footballer, born 1979)
+30|Mousa Dembélé|MF|Belgium|wiki=Mousa Dembélé (Belgian footballer)
+31|Alexander Kačaniklić|MF|Sweden|wiki=Alexander Kačaniklić
+33|Eyong Enoh|MF|Cameroon|wiki=Eyong Enoh
+38|Neil Etheridge|GK|Philippines|wiki=Neil Etheridge
+39|Marcello Trotta|FW|Italy|wiki=Marcello Trotta
+40|Alex Smith|DF|England|wiki=Alex Smith (footballer, born 1991)

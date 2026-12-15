@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Olympique_de_Marseille_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rudy Riou|GK|France|wiki=Rudy Riou
+2|César Azpilicueta|DF|Spain|wiki=César Azpilicueta
+3|Taye Taiwo|DF|Nigeria|wiki=Taye Taiwo
+4|Julien Rodriguez|DF|France|wiki=Julien Rodriguez
+5|Hilton|DF|Brazil|wiki=Vitorino Hilton
+6|Édouard Cissé|MF|France|wiki=Édouard Cissé
+7|Benoît Cheyrou|MF|France|wiki=Benoît Cheyrou
+8|Lucho González|MF|Argentina|wiki=Lucho González
+9|Brandão|FW|Brazil|wiki=Brandão (footballer, born 1980)
+10|André-Pierre Gignac|FW|France|wiki=André-Pierre Gignac
+11|Loïc Rémy|FW|France|wiki=Loïc Rémy
+12|Charles Kaboré|MF|Burkina Faso|wiki=Charles Kaboré
+13|Senah Mango|DF|Togo|wiki=Senah Mango
+14|Leyti N'Diaye|DF|Senegal|wiki=Leyti N'Diaye
+15|Jordan Ayew|FW|Ghana|wiki=Jordan Ayew
+16|Elinton Andrade|GK|Brazil|wiki=Elinton Andrade
+17|Stéphane Mbia|MF|Cameroon|wiki=Stéphane Mbia
+18|Fabrice Abriel|MF|France|wiki=Fabrice Abriel
+19|Gabriel Heinze|DF|Argentina|wiki=Gabriel Heinze
+20|André Ayew|MF|Ghana|wiki=André Ayew
+21|Souleymane Diawara|DF|Senegal|wiki=Souleymane Diawara
+23|Alexander N'Doumbou|MF|Gabon|wiki=Alexander N'Doumbou
+24|Rod Fanni|DF|France|wiki=Rod Fanni
+25|Cédric D'Ulivo|DF|France|wiki=Cédric D'Ulivo
+26|Jean-Philippe Sabo|DF|France|wiki=Jean-Philippe Sabo
+28|Mathieu Valbuena|MF|France|wiki=Mathieu Valbuena
+29|Guy Gnabouyou|FW|France|wiki=Guy Gnabouyou
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda
+40|Jules Goda|GK|Cameroon|wiki=Jules Goda
+[loaned-out]
+20|Charley Fomen|DF|Cameroon|wiki=Charley Fomen|club=Dijon
+27|Pape M'Bow|DF|Senegal|wiki=Pape M'Bow|club=Cannes

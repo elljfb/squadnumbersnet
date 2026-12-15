@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Real_Madrid_CF_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Thibaut Courtois|GK|Belgium|wiki=Thibaut Courtois
+2|Dani Carvajal|DF|Spain|wiki=Dani Carvajal
+3|Éder Militão|DF|Brazil|wiki=Éder Militão
+4|David Alaba|DF|Austria|wiki=David Alaba
+5|Jesús Vallejo|DF|Spain|wiki=Jesús Vallejo
+6|Nacho|DF|Spain|wiki=Nacho (footballer, born 1990)
+7|Eden Hazard|FW|Belgium|wiki=Eden Hazard
+8|Toni Kroos|MF|Germany|wiki=Toni Kroos
+9|Karim Benzema|FW|France|wiki=Karim Benzema
+10|Luka Modrić|MF|Croatia|wiki=Luka Modrić
+11|Marco Asensio|FW|Spain|wiki=Marco Asensio
+12|Marcelo|DF|Brazil|wiki=Marcelo (footballer, born 1988)
+13|Andriy Lunin|GK|Ukraine|wiki=Andriy Lunin
+14|Casemiro|MF|Brazil|wiki=Casemiro
+15|Federico Valverde|MF|Uruguay|wiki=Federico Valverde
+16|Luka Jović|FW|Serbia|wiki=Luka Jović
+17|Lucas Vázquez|FW|Spain|wiki=Lucas Vázquez
+18|Gareth Bale|FW|Wales|wiki=Gareth Bale
+19|Dani Ceballos|MF|Spain|wiki=Dani Ceballos
+20|Vinícius Júnior|FW|Brazil|wiki=Vinícius Júnior
+21|Rodrygo|FW|Brazil|wiki=Rodrygo
+22|Isco|MF|Spain|wiki=Isco
+23|Ferland Mendy|DF|France|wiki=Ferland Mendy
+24|Mariano|FW|Dominican Republic|wiki=Mariano Díaz
+25|Eduardo Camavinga|MF|France|wiki=Eduardo Camavinga
+27|Antonio Blanco|MF|Spain|wiki=Antonio Blanco (footballer)
+29|Juanmi Latasa|FW|Spain|wiki=Juanmi Latasa
+34|Mario Gila|DF|Spain|wiki=Mario Gila
+35|Miguel Gutiérrez|DF|Spain|wiki=Miguel Gutiérrez (footballer, born 2001)
+43|Sergio Santos|DF|Spain|wiki=Sergio Santos (footballer, born 2001)
+44|Peter González|MF|Dominican Republic|wiki=Peter González (footballer)
+-|Álvaro Odriozola|DF|Spain|wiki=Álvaro Odriozola

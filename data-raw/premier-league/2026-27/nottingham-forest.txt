@@ -1,0 +1,38 @@
+# asOf: 2026-09-07
+# source: https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.
+# verified: false
+# captain: Ryan Yates
+[squad]
+2|Ousmane Diomande|DF|Ivory Coast
+3|Neco Williams|DF|Wales
+5|Murillo|DF|Brazil
+6|Ibrahim Sangaré|MF|Ivory Coast
+7|Callum Hudson-Odoi|FW|England
+8|Nicolás Domínguez|MF|Argentina
+9|Chris Wood|FW|New Zealand
+10|Morgan Gibbs-White|MF|England
+11|Igor Jesus|FW|Brazil
+12|John Victor|GK|Brazil
+14|Dan Ndoye|FW|Switzerland
+15|Arnaud Kalimuendo|FW|France
+19|Liam Delap|FW|England
+21|Xaver Schlager|MF|Austria
+22|Ryan Yates|MF|England
+23|Jair Cunha|DF|Brazil
+24|James McAtee|MF|England
+25|Luca Netz|DF|Germany
+26|Matz Sels|GK|Belgium
+27|Daniel Muñoz|DF|Colombia
+31|Nikola Milenković|DF|Serbia
+33|Steven Benda|GK|Germany
+34|Ola Aina|DF|Nigeria
+37|Nicolò Savona|DF|Italy
+[loaned-out]
+4|Morato|DF|Brazil|loan=West Ham United
+17|Eric da Silva Moreira|DF|Germany|loan=Excelsior
+20|Omari Hutchinson|MF|England|loan=AC Milan
+29|Dilane Bakwa|FW|France|loan=Lille
+32|Tyler Bindon|DF|New Zealand|loan=Charlton Athletic
+44|Zach Abbott|DF|England|loan=Southampton
+-|Cuiabano|DF|Brazil|loan=Vasco da Gama
+-|Jota Silva|FW|Portugal|loan=Olympiacos

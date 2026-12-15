@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Stade_de_Reims_season
+# verified: false
+# captain: Aïssa Mandi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Johann Carrasso|GK|France|wiki=Johann Carrasso
+2|Mohamed Fofana|DF|Mali|wiki=Mohamed Fofana (footballer, born March 1985)
+3|Franck Signorino|DF|France|wiki=Franck Signorino
+4|Jaba Kankava|MF|Georgia|wiki=Jaba Kankava
+5|Abdelhamid El Kaoutari|DF|Morocco|wiki=Abdelhamid El Kaoutari|club=Palermo
+6|Antoine Devaux|MF|France|wiki=Antoine Devaux
+7|Odaïr Fortes|FW|Cape Verde|wiki=Odaïr Fortes
+8|Prince Oniangue|MF|Congo|wiki=Prince Oniangue
+9|Thievy Bifouma|FW|Congo|wiki=Thievy Bifouma|club=Granada
+10|Gaëtan Charbonnier|FW|France|wiki=Gaëtan Charbonnier
+11|Diego|MF|Brazil|wiki=Diego Rigonato Rodrigues
+12|Nicolas de Préville|FW|France|wiki=Nicolas de Préville
+13|Hassane Kamara|MF|Gambia|wiki=Hassane Kamara
+14|Lass Bangoura|MF|Guinea|wiki=Lass Bangoura|club=Rayo Vallecano
+15|Atila Turan|DF|Turkey|wiki=Atila Turan
+16|Kossi Agassa|GK|Togo|wiki=Kossi Agassa
+17|Aly Ndom|MF|France
+18|Frédéric Bulot|MF|Gabon|wiki=Frédéric Bulot
+19|Alexi Peuget|MF|France|wiki=Alexi Peuget
+20|Theoson Siebatcheu|FW|United States|wiki=Theoson Siebatcheu
+21|Hugo Rodriguez|MF|France|wiki=Hugo Rodriguez (French footballer)
+22|Mickaël Tacalfred|DF|Guadeloupe|wiki=Mickaël Tacalfred
+23|Aïssa Mandi|DF|Algeria|wiki=Aïssa Mandi
+24|David Ngog|FW|France|wiki=David Ngog
+25|Anthony Weber|DF|France|wiki=Anthony Weber
+26|Omenuke Mfulu|MF|DR Congo|wiki=Omenuke Mfulu
+27|Hamari Traoré|DF|Mali|wiki=Hamary Traore
+28|Antoine Conte|DF|France|wiki=Antoine Conte
+29|Grejohn Kyei|FW|France|wiki=Grejohn Kyei
+30|Johny Placide|GK|Haiti|wiki=Johny Placide
+[loaned-out]
+-|Christopher Glombard|DF|Martinique|wiki=Christopher Glombard|club=Paris FC

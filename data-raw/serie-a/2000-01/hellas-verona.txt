@@ -1,0 +1,44 @@
+# source: https://it.wikipedia.org/wiki/Hellas_Verona_Football_Club_2000-2001
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Fabrizio Ferron|GK|Italy|wiki=Fabrizio Ferron
+2|Massimo Oddo|DF|Italy|wiki=Massimo Oddo
+3|Carlo Teodorani|DF|Italy|wiki=Carlo Teodorani
+4|Marco Franceschetti|DF|Italy|wiki=Marco Franceschetti
+5|Natale Gonnella|DF|Italy|wiki=Natale Gonnella
+6|Mario Cvitanović|DF|Croatia|wiki=Mario Cvitanović
+7|Claudio Ferrarese|MF|Italy|wiki=Claudio Ferrarese
+8|Giuseppe Colucci|MF|Italy|wiki=Giuseppe Colucci (footballer)
+9|Maurizio Lanzaro|DF|Italy|wiki=Maurizio Lanzaro
+10|Adrian Mutu|FW|Romania|wiki=Adrian Mutu
+11|Adaílton|FW|Brazil|wiki=Adaílton (footballer, born 1977)
+12|Alberto Pomini|GK|Italy|wiki=Alberto Pomini
+15|Vincenzo Italiano|MF|Italy|wiki=Vincenzo Italiano
+16|Mauro Camoranesi|MF|Italy|wiki=Mauro Camoranesi
+17|Marco Cassetti|MF|Italy|wiki=Marco Cassetti
+18|Alessandro Mazzola|MF|Italy|wiki=Alessandro Mazzola (footballer, born 1969)
+19|Emiliano Salvetti|MF|Italy|wiki=Emiliano Salvetti
+20|Anthony Šerić|DF|Croatia|wiki=Anthony Šerić
+21|Leonardo Colucci|MF|Italy|wiki=Leonardo Colucci
+22|Domenico Doardo|GK|Italy|wiki=Domenico Doardo
+23|Martin Laursen|DF|Denmark|wiki=Martin Laursen
+24|Michele Cossato|FW|Italy|wiki=Michele Cossato
+26|Luigi Apolloni|DF|Italy|wiki=Luigi Apolloni
+27|Martino Melis|MF|Italy
+28|Emiliano Bonazzoli|FW|Italy|wiki=Emiliano Bonazzoli
+30|Alberto Gilardino|FW|Italy|wiki=Alberto Gilardino
+33|Dario Biasi|DF|Italy|wiki=Dario Biasi
+35|Jess Vanstrattan|GK|Australia
+82|Stefano Todeschini|DF|Italy
+-|Andrea Pisanu|MF|Italy|wiki=Andrea Pisanu
+[left]
+9|Alessandro Sgrigna|FW|Italy|wiki=Alessandro Sgrigna
+12|Gianluca Pegolo|GK|Italy|wiki=Gianluca Pegolo
+13|Davide Zomer|GK|Italy
+14|Elvis Abbruscato|FW|Italy|wiki=Elvis Abbruscato
+25|Andrea Cossu|MF|Italy|wiki=Andrea Cossu (footballer, born 1980)
+34|Giancarlo Filippini|MF|Italy|wiki=Giancarlo Filippini
+40|Marco Piovanelli|MF|Italy
+-|Lampros Vaggelīs|MF|Greece|wiki=Lampros Vangelis

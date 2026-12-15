@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Unione_Sportiva_Lecce_2004-2005
+# verified: false
+# captain: Lorenzo Stovini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Vincenzo Sicignano|GK|Italy|wiki=Vincenzo Sicignano
+2|Souleymane Diamoutene|DF|Mali|wiki=Souleymane Diamouténé
+3|Erminio Rullo|DF|Italy|wiki=Erminio Rullo
+4|Drissa Diarra|MF|Mali|wiki=Drissa Diarra (footballer, born 1985)
+7|Alexei Eremenko|MF|Finland|wiki=Alexei Eremenko
+8|Samuele Dalla Bona|MF|Italy|wiki=Samuele Dalla Bona
+9|Mirko Vučinić|FW|Serbia and Montenegro|wiki=Mirko Vučinić
+13|Ângelo|DF|Brazil|wiki=Ângelo (footballer, born June 1981)
+13|Babù|FW|Brazil|wiki=Babù
+14|Italo Mattioli|FW|Italy
+15|Andrea Esposito|DF|Italy|wiki=Andrea Esposito
+17|Davide Giorgino|MF|Italy|wiki=Davide Giorgino
+18|Guillermo Giacomazzi|MF|Uruguay|wiki=Guillermo Giacomazzi
+19|Giuseppe Cozzolino|FW|Italy|wiki=Giuseppe Cozzolino
+20|Jaime Valdés|MF|Chile|wiki=Jaime Valdés
+21|Lorenzo Stovini|DF|Italy|wiki=Lorenzo Stovini
+22|Antonio Rosati|GK|Italy|wiki=Antonio Rosati
+23|Francesco Marianini|MF|Italy|wiki=Francesco Marianini
+24|Cristian Daniel Ledesma|MF|Argentina|wiki=Cristian Ledesma (footballer, born 1982)
+25|Axel Konan|FW|Ivory Coast|wiki=Axel Cédric Konan
+26|Massimo Paci|DF|Italy|wiki=Massimo Paci
+27|Luca Anania|GK|Italy|wiki=Luca Anania
+28|Saša Bjelanović|FW|Croatia|wiki=Saša Bjelanović
+30|Alessandro Camisa|DF|Italy|wiki=Alessandro Camisa
+31|Alex Pinardi|MF|Italy|wiki=Alex Pinardi
+77|Marco Cassetti|DF|Italy|wiki=Marco Cassetti
+81|Giuseppe Abruzzese|DF|Italy|wiki=Giuseppe Abruzzese
+[left]
+10|Valeri Božinov|FW|Bulgaria|wiki=Valeri Bojinov
+19|Cristian Silvestri|DF|Italy|wiki=Cristian Silvestri
+20|Graziano Pellè|FW|Italy|wiki=Graziano Pellè

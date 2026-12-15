@@ -1,0 +1,26 @@
+# source: https://it.wikipedia.org/wiki/Real_Betis_Balompi%C3%A9_2012-2013
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Casto|GK|Spain|wiki=Casto (footballer)
+2|Javi Chica|DF|Spain|wiki=Javi Chica
+4|Antonio Amaya|DF|Spain|wiki=Antonio Amaya
+6|Álex Martínez|DF|Spain|wiki=Álex Martínez (footballer, born 1990)
+7|Ángel López|MF|Spain|wiki=Ángel López (footballer, born 1981)
+8|Juan Francisco Moreno Fuertes|MF|Spain|wiki=Juanfran (footballer, born 1988)
+9|Jonathan Pereira|FW|Spain|wiki=Jonathan Pereira (footballer)
+12|Paulão|DF|Brazil|wiki=Paulão (footballer, born 1982)
+14|Beñat Etxebarria|MF|Spain|wiki=Beñat Etxebarria
+14|José Alberto Cañas|MF|Spain|wiki=José Cañas
+14|Salva Sevilla|MF|Spain|wiki=Salva Sevilla
+15|Joel Campbell|FW|Costa Rica|wiki=Joel Campbell
+16|Damien Perquis|DF|Poland|wiki=Damien Perquis
+17|Juan Carlos|MF|Spain|wiki=Juan Carlos (footballer, born 1990)
+19|Jorge Molina|FW|Spain|wiki=Jorge Molina (footballer, born 1982)
+20|Nosa Igiebor|MF|Nigeria|wiki=Nosa Igiebor
+23|Nacho|DF|Spain|wiki=Nacho (footballer, born 1980)
+24|Rubén Castro|FW|Spain|wiki=Rubén Castro
+25|Fabricio|GK|Spain|wiki=Fabricio Agosto
+27|Álvaro Vadillo|MF|Spain|wiki=Álvaro Vadillo
+-|Adrián San Miguel del Castillo|GK|Spain|wiki=Adrián (footballer)

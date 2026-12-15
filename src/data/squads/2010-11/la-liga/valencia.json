@@ -1,0 +1,207 @@
+{
+  "season": "2010-11",
+  "competition": "la-liga",
+  "team": "valencia",
+  "source": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Valencia_CF_season",
+  "verified": false,
+  "captain": "jfaqfe",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ekdt2r",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jtkzv4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kehq99",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "q3gx7x",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "942jef",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jfaqfe",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "9kfye4",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "agaxa8",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "z4r8t6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qh8cr6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "spn37e",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8nr7as",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "an35pw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jyfbw8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "mqdbhe",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kfwffg",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "z8gsjp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xvkdaa",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "hn4dw4",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "t62268",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2w65d4",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6skx9d",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "cj9kkg",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "cevca7",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "fpfd88",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ahfghx",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "b7ye9a",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "3na7tg",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "28ng7q",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "srtdjt",
+      "status": "loaned-out",
+      "otherClub": "Recreativo"
+    },
+    {
+      "number": null,
+      "player": "csz7sp",
+      "status": "loaned-out",
+      "otherClub": "Lille",
+      "otherTeam": "lille"
+    },
+    {
+      "number": null,
+      "player": "wb8aqr",
+      "status": "loaned-out",
+      "otherClub": "Levante",
+      "otherTeam": "levante"
+    },
+    {
+      "number": null,
+      "player": "b4hsn5",
+      "status": "loaned-out",
+      "otherClub": "Beşiktaş"
+    },
+    {
+      "number": null,
+      "player": "a5vqd5",
+      "status": "loaned-out",
+      "otherClub": "Deportivo La Coruña"
+    },
+    {
+      "number": null,
+      "player": "embe27",
+      "status": "loaned-out",
+      "otherClub": "Internacional"
+    },
+    {
+      "number": null,
+      "player": "nmpyqk",
+      "status": "loaned-out",
+      "otherClub": "Almería",
+      "otherTeam": "almeria"
+    },
+    {
+      "number": null,
+      "player": "6psbxn",
+      "status": "loaned-out",
+      "otherClub": "Numancia",
+      "otherTeam": "numancia"
+    }
+  ]
+}

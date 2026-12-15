@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_FC_Lorient_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+3|Yrondu Musavu-King|DF|Gabon|wiki=Yrondu Musavu-King|club=Granada
+4|Vincent Le Goff|DF|France|wiki=Vincent Le Goff
+5|Zargo Touré|DF|Senegal|wiki=Zargo Touré
+6|François Bellugou|DF|France|wiki=François Bellugou
+7|Didier Ndong|MF|Gabon|wiki=Didier Ndong
+8|Yann Jouffre|MF|France|wiki=Yann Jouffre
+9|Majeed Waris|FW|Ghana|wiki=Abdul Majeed Waris
+11|Marvin Gakpa|FW|France|wiki=Marvin Gakpa
+12|Benjamin Moukandjo|FW|Cameroon|wiki=Benjamin Moukandjo
+13|Rafidine Abdullah|MF|Comoros|wiki=Rafidine Abdullah
+14|Raphaël Guerreiro|DF|Portugal|wiki=Raphaël Guerreiro
+15|Rémi Mulumba|MF|DR Congo|wiki=Rémi Mulumba
+16|Ibrahima Sy|GK|Senegal
+17|Walid Mesloub|MF|Algeria|wiki=Walid Mesloub
+18|Hamadou Karamoko|DF|France|wiki=Hamadou Karamoko
+19|Romain Philippoteaux|MF|France|wiki=Romain Philippoteaux
+21|Alain Traoré|MF|Burkina Faso|wiki=Alain Traoré
+22|Benjamin Jeannot|FW|France|wiki=Benjamin Jeannot
+23|Moryké Fofana|MF|Ivory Coast|wiki=Moryké Fofana
+24|Wesley Lautoa|DF|New Caledonia|wiki=Wesley Lautoa
+25|Lamine Gassama|DF|Senegal|wiki=Lamine Gassama
+26|Lindsay Rose|DF|France|wiki=Lindsay Rose|club=Lyon
+27|Jimmy Cabot|FW|France|wiki=Jimmy Cabot
+28|Maxime Barthelme|MF|France|wiki=Maxime Barthelme
+29|Pape Paye|DF|France|wiki=Pape Paye
+30|Florent Chaigneau|GK|France|wiki=Florent Chaigneau
+40|Benjamin Lecomte|GK|France|wiki=Benjamin Lecomte
+[loaned-out]
+12|Pierre Lavenant|MF|France|wiki=Pierre Lavenant
+20|Denis Bouanga|MF|France|wiki=Denis Bouanga
+26|Yoann Wachter|DF|France|wiki=Yoann Wachter
+31|Valentin Lavigne|FW|France|wiki=Valentin Lavigne
+-|Maxence Derrien|DF|France|wiki=Maxence Derrien

@@ -1,0 +1,40 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Siena_2009-2010
+# verified: false
+# captain: Simone Vergassola
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+3|Cristiano Del Grosso|DF|Italy|wiki=Cristiano Del Grosso
+5|Francesco Parravicini|MF|Italy|wiki=Francesco Parravicini
+6|Claudio Terzi|DF|Italy|wiki=Claudio Terzi
+7|Reginaldo|FW|Brazil|wiki=Reginaldo (footballer, born 1983)
+8|Simone Vergassola|MF|Italy|wiki=Simone Vergassola
+9|Marco Malagò|DF|Italy|wiki=Marco Malagò
+9|Michele Paolucci|FW|Italy|wiki=Michele Paolucci
+10|Paul Codrea|MF|Romania|wiki=Paul Codrea
+11|Emanuele Calaiò|FW|Italy|wiki=Emanuele Calaiò
+12|Albin Ekdal|MF|Sweden|wiki=Albin Ekdal
+13|Luca Rossettini|DF|Italy|wiki=Luca Rossettini
+14|Filipe Gomes Ribeiro|MF|Brazil|wiki=Filipe (footballer, born 1987)
+15|Gonçalo Jardim Brandão|DF|Portugal|wiki=Gonçalo Brandão
+17|Michele Fini|MF|Italy|wiki=Michele Fini
+18|Abdel Kader Ghezzal|FW|Algeria|wiki=Abdelkader Ghezzal
+21|Andrea Rossi|DF|Italy|wiki=Andrea Rossi (footballer)
+22|Alexandros Tziolīs|MF|Greece|wiki=Alexandros Tziolis
+23|Lukáš Jarolím|MF|Czech Republic|wiki=Lukáš Jarolím
+24|Mato Jajalo|MF|Bosnia and Herzegovina|wiki=Mato Jajalo
+29|Emílson Sánchez Cribari|DF|Brazil|wiki=Emílson Cribari
+31|Gianluca Pegolo|GK|Italy|wiki=Gianluca Pegolo
+32|Massimo Maccarone|FW|Italy|wiki=Massimo Maccarone
+50|Francesco Pratali|DF|Italy|wiki=Francesco Pratali
+53|Anssi Jaakkola|GK|Finland|wiki=Anssi Jaakkola
+63|Marcelo Larrondo|FW|Argentina|wiki=Marcelo Larrondo
+77|Daniele Ficagna|DF|Italy|wiki=Daniele Ficagna
+85|Gianluca Curci|GK|Italy|wiki=Gianluca Curci
+87|Aleandro Rosi|MF|Italy|wiki=Aleandro Rosi
+88|Michael Odibe|DF|Nigeria|wiki=Michael Odibe
+89|Mihail Ivanov|GK|Bulgaria|wiki=Mihail Ivanov
+91|Marcel Büchel|MF|Liechtenstein|wiki=Marcel Büchel
+[left]
+19|Agostino Garofalo|DF|Italy|wiki=Agostino Garofalo
+-|Gaël Genevier|MF|France|wiki=Gaël Genevier

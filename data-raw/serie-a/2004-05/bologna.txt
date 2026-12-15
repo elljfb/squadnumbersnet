@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Bologna_Football_Club_1909_2004-2005
+# verified: false
+# captain: Gianluca Pagliuca
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Gianluca Pagliuca|GK|Italy|wiki=Gianluca Pagliuca
+2|Daniele Daino|DF|Italy|wiki=Daniele Daino
+3|Alessandro Gamberini|DF|Italy|wiki=Alessandro Gamberini
+4|Christian Amoroso|MF|Italy|wiki=Christian Amoroso
+5|Fabio Petruzzi|DF|Italy|wiki=Fabio Petruzzi
+6|Theodōros Zagorakīs|MF|Greece|wiki=Theodoros Zagorakis
+7|Carlo Nervo|MF|Italy|wiki=Carlo Nervo
+8|Federico Giunti|MF|Italy|wiki=Federico Giunti
+9|Igli Tare|FW|Albania|wiki=Igli Tare
+10|Tomas Locatelli|MF|Italy|wiki=Tomas Locatelli
+11|Claudio Bellucci|FW|Italy|wiki=Claudio Bellucci
+12|Andrea Pansera|GK|Italy
+13|Massimo Loviso|MF|Italy|wiki=Massimo Loviso
+14|Jonatan Binotto|MF|Italy|wiki=Jonatan Binotto
+15|Giacomo Cipriani|FW|Italy|wiki=Giacomo Cipriani
+16|Andrea Sussi|DF|Italy|wiki=Andrea Sussi
+17|Juarez|DF|Brazil|wiki=Juárez (footballer)
+18|Mourad Meghni|MF|France|wiki=Mourad Meghni
+19|Leonardo Colucci|MF|Italy|wiki=Leonardo Colucci
+20|Stefano Torrisi|DF|Italy|wiki=Stefano Torrisi
+21|Nicola Legrottaglie|DF|Italy|wiki=Nicola Legrottaglie
+23|Marco Ferrante|FW|Italy|wiki=Marco Ferrante
+24|Luigi Della Rocca|FW|Italy|wiki=Luigi Della Rocca
+24|Pasquale D'Aniello|DF|Italy
+25|Gabriele Paonessa|MF|Italy|wiki=Gabriele Paonessa
+30|Valentin Năstase|DF|Romania|wiki=Valentin Năstase
+31|Vlado Šmit|MF|Serbia|wiki=Vlado Šmit
+32|Ciro Capuano|DF|Italy|wiki=Ciro Capuano
+33|Claudio Terzi|DF|Italy|wiki=Claudio Terzi
+35|Gennaro Fragiello|FW|Italy
+36|Luca Tedeschi|DF|Italy|wiki=Luca Tedeschi
+39|Fabrizio Ferron|GK|Italy|wiki=Fabrizio Ferron

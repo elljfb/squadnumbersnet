@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Stade_Brestois_29_season
+# verified: false
+# captain: Gaëtan Belaud
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gautier Larsonneur|GK|France|wiki=Gautier Larsonneur
+2|Jean-Kévin Duverne|DF|France|wiki=Jean-Kévin Duverne
+5|Brendan Chardonnet|DF|France|wiki=Brendan Chardonnet
+6|Ibrahima Diallo|MF|France|wiki=Ibrahima Diallo (footballer, born 1999)
+7|Haris Belkebla|MF|Algeria|wiki=Haris Belkebla
+8|Yoann Court|MF|France|wiki=Yoann Court
+9|Kévin Mayi|FW|France|wiki=Kévin Mayi
+10|Gaëtan Charbonnier|FW|France|wiki=Gaëtan Charbonnier
+11|Christian Battocchio|MF|Italy|wiki=Christian Battocchio
+12|David Kiki|DF|Benin|wiki=David Kiki
+13|Paul Lasne|MF|France|wiki=Paul Lasne
+14|Irvin Cardona|FW|France|wiki=Irvin Cardona
+15|Alexandre Mendy|FW|France|wiki=Alexandre Mendy (footballer, born 1994)|club=Bordeaux
+16|Donovan Léon|GK|French Guiana|wiki=Donovan Léon
+17|Dénys Bain|DF|France|wiki=Dénys Bain
+18|Romain Perraud|DF|France|wiki=Romain Perraud
+19|Ferris N'Goma|MF|France|wiki=Ferris N'Goma
+20|Gaëtan Belaud|DF|France|wiki=Gaëtan Belaud
+21|Jean-Charles Castelletto|DF|Cameroon|wiki=Jean-Charles Castelletto
+22|Julien Faussurier|MF|France|wiki=Julien Faussurier
+23|Mathias Autret|MF|France|wiki=Mathias Autret
+24|Ludovic Baal|DF|French Guiana|wiki=Ludovic Baal
+25|Samuel Grandsir|FW|France|wiki=Samuel Grandsir|club=Monaco
+27|Hugo Magnetti|MF|France|wiki=Hugo Magnetti
+28|Hiang'a Mbock|MF|France|wiki=Hiang'a Mbock
+30|Sébastien Cibois|GK|France|wiki=Sébastien Cibois
+[loaned-out]
+-|Derick Osei|MF|France|wiki=Derick Osei|club=Béziers
+-|Guillaume Buon|DF|France|club=Avranches

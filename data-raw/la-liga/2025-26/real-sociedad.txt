@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Real_Sociedad_season
+# verified: false
+# captain: Igor Zubeldia
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Álex Remiro|GK|Spain|wiki=Álex Remiro
+2|Jon Aramburu|DF|Venezuela|wiki=Jon Aramburu
+3|Aihen Muñoz|DF|Spain|wiki=Aihen Muñoz
+4|Jon Gorrotxategi|MF|Spain|wiki=Jon Gorrotxategi
+5|Igor Zubeldia|DF|Spain|wiki=Igor Zubeldia
+6|Aritz Elustondo|DF|Spain|wiki=Aritz Elustondo
+7|Ander Barrenetxea|FW|Spain|wiki=Ander Barrenetxea (footballer)
+8|Beñat Turrientes|MF|Spain|wiki=Beñat Turrientes
+9|Orri Óskarsson|FW|Iceland|wiki=Orri Óskarsson
+10|Mikel Oyarzabal|FW|Spain|wiki=Mikel Oyarzabal
+11|Gonçalo Guedes|FW|Portugal|wiki=Gonçalo Guedes
+12|Yangel Herrera|MF|Venezuela|wiki=Yangel Herrera
+13|Unai Marrero|GK|Spain|wiki=Unai Marrero
+14|Takefusa Kubo|MF|Japan|wiki=Takefusa Kubo
+15|Pablo Marín|MF|Spain|wiki=Pablo Marín (footballer, born 2003)
+16|Duje Ćaleta-Car|DF|Croatia|wiki=Duje Ćaleta-Car|club=Lyon
+17|Sergio Gómez|MF|Spain|wiki=Sergio Gómez (footballer, born 2000)
+18|Carlos Soler|MF|Spain|wiki=Carlos Soler
+19|Jon Karrikaburu|FW|Spain|wiki=Jon Karrikaburu
+20|Álvaro Odriozola|DF|Spain|wiki=Álvaro Odriozola
+21|Arsen Zakharyan|MF|Russia|wiki=Arsen Zakharyan
+22|Wesley|FW|Brazil|wiki=Wesley (footballer, born 2005)|club=Al-Nassr
+23|Brais Méndez|MF|Spain|wiki=Brais Méndez
+24|Luka Sučić|MF|Croatia|wiki=Luka Sučić
+31|Jon Martín|DF|Spain|wiki=Jon Martín
+33|Iñaki Rupérez|DF|Spain|wiki=Iñaki Rupérez
+[loaned-out]
+-|Carlos Fernández|FW|Spain|wiki=Carlos Fernández (footballer, born 1996)|club=Mirandés
+-|Javi López|DF|Spain|wiki=Javi López (footballer, born 2002)|club=Oviedo
+-|Jon Pacheco|DF|Spain|wiki=Jon Pacheco|club=Alavés

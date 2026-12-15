@@ -1,0 +1,48 @@
+# source: https://it.wikipedia.org/wiki/Ascoli_Calcio_1898_2006-2007
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Gianluca Pagliuca|GK|Italy|wiki=Gianluca Pagliuca
+3|Stefano Lombardi|DF|Italy|wiki=Stefano Lombardi
+5|Michelangelo Minieri|DF|Italy|wiki=Michelangelo Minieri
+6|Luis Fernando Centi|MF|Italy|wiki=Luis Fernando Centi
+8|Michele Fini|MF|Italy|wiki=Michele Fini
+9|Michele Paolucci|FW|Italy|wiki=Michele Paolucci
+11|Saša Bjelanović|FW|Croatia|wiki=Saša Bjelanović
+12|Daniele Capriotti|GK|Italy
+13|Lorenzo Pasqualini|DF|Italy|wiki=Lorenzo Pasqualini
+14|Luigi Di Biagio|MF|Italy|wiki=Luigi Di Biagio
+15|Edgars Gauračs|FW|Latvia|wiki=Edgars Gauračs
+16|Domenico Giampà|MF|Italy|wiki=Domenico Giampà
+17|Stefano Guberti|MF|Italy|wiki=Stefano Guberti
+18|Simone Pesce|MF|Italy|wiki=Simone Pesce
+19|Alessandro Boccolini|GK|Italy
+20|Giampietro Perrulli|MF|Italy|wiki=Giampietro Perrulli
+21|Viktor Boudianski|MF|Russia|wiki=Viktor Budyanskiy
+22|Gaetano Vastola|DF|Italy|wiki=Gaetano Vastola
+23|Riccardo Corallo|DF|Italy|wiki=Riccardo Corallo
+24|Marco Delvecchio|FW|Italy|wiki=Marco Delvecchio
+25|Massimo Bonanni|MF|Italy|wiki=Massimo Bonanni
+26|Ivano Della Morte|MF|Italy|wiki=Ivano Della Morte
+27|Paolo Zanetti|MF|Italy|wiki=Paolo Zanetti
+31|Paolo Foglio|DF|Italy|wiki=Paolo Foglio
+32|Valentin Năstase|DF|Romania|wiki=Valentin Năstase
+33|Dimitrios Eleftheropoulos|GK|Greece|wiki=Dimitrios Eleftheropoulos
+77|Olivier N'Siabamfumu|MF|DR Congo|wiki=Olivier N'Siabamfumu
+79|Matteo Melara|DF|Italy|wiki=Matteo Melara
+81|Giuseppe Bellusci|DF|Italy|wiki=Giuseppe Bellusci
+84|Thomas Job|MF|Cameroon|wiki=Thomas Job
+89|Davide Raffaello|MF|Italy
+99|Andrea Soncin|FW|Italy|wiki=Andrea Soncin
+-|Alessandro Polinesi|MF|Italy
+[left]
+2|Massimo Gotti|DF|Italy
+3|Aleksandar Luković|DF|Serbia|wiki=Aleksandar Luković
+4|Marco Pecorari|DF|Italy|wiki=Marco Pecorari
+6|Mirko Cudini|DF|Italy|wiki=Mirko Cudini
+7|Gaetano Fontana|MF|Italy|wiki=Gaetano Fontana
+10|Daniele Galloppa|MF|Italy|wiki=Daniele Galloppa
+14|Ervin Skela|MF|Albania|wiki=Ervin Skela
+28|Salvatore Bocchetti|DF|Italy|wiki=Salvatore Bocchetti
+41|Fabio Pecchia|MF|Italy|wiki=Fabio Pecchia

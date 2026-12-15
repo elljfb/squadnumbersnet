@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_ES_Troyes_AC_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ryan Bouallak|GK|France|wiki=Ryan Bouallak
+2|Erik Palmer-Brown|DF|United States|wiki=Erik Palmer-Brown
+3|Youssouf Koné|DF|Mali|wiki=Youssouf Koné (footballer, born 1995)|club=Lyon
+4|Giulian Biancone|DF|France|wiki=Giulian Biancone
+5|Tristan Dingomé|MF|Cameroon|wiki=Tristan Dingomé
+6|Rominigue Kouamé|MF|Mali|wiki=Rominigue Kouamé
+7|Yoann Touzghar|FW|Tunisia|wiki=Yoann Touzghar
+9|Suk Hyun-jun|FW|South Korea|wiki=Suk Hyun-jun
+10|Florian Tardieu|MF|France|wiki=Florian Tardieu
+11|Gerson Rodrigues|FW|Luxembourg|wiki=Gerson Rodrigues (footballer, born 1995)|club=Dynamo Kyiv
+12|Abdu Conté|DF|Portugal|wiki=Abdu Conté
+13|Iké Ugbo|FW|Canada|wiki=Iké Ugbo|club=Genk
+14|Dylan Chambost|MF|France|wiki=Dylan Chambost
+15|Karim Azamoum|MF|France|wiki=Karim Azamoum
+16|Sébastien Renot|GK|France|wiki=Sébastien Renot
+17|Yoann Salmier|DF|French Guiana|wiki=Yoann Salmier
+18|Luka Ilić|MF|Serbia|wiki=Luka Ilić
+19|Oualid El Hajjam|DF|Morocco|wiki=Oualid El Hajjam
+20|Renaud Ripart|MF|France|wiki=Renaud Ripart
+22|Yasser Larouci|DF|Algeria|wiki=Yasser Larouci
+23|Adil Rami|DF|France|wiki=Adil Rami
+24|Xavier Chavalerin|MF|France|wiki=Xavier Chavalerin
+25|Mama Baldé|FW|Guinea-Bissau|wiki=Mama Baldé
+26|Lebo Mothiba|FW|South Africa|wiki=Lebo Mothiba|club=Strasbourg
+27|Brandon Domingues|MF|France|wiki=Brandon Domingues
+28|Nassim Chadli|FW|Morocco|wiki=Nassim Chadli
+29|Issa Kaboré|DF|Burkina Faso|wiki=Issa Kaboré|club=Manchester City
+30|Gauthier Gallon|GK|France|wiki=Gauthier Gallon
+31|Metinho|MF|Brazil|wiki=Metinho
+40|Jessy Moulin|GK|France|wiki=Jessy Moulin
+[loaned-out]
+-|Enrik Ostrc|MF|Slovenia|wiki=Enrik Ostrc|club=Lommel
+-|Gabriel Mutombo|DF|France|wiki=Gabriel Mutombo|club=Vilafranquense
+-|Jimmy Giraudon|DF|France|wiki=Jimmy Giraudon|club=Leganés
+-|Levi Lumeka|FW|England|wiki=Levi Lumeka|club=Vilafranquense
+-|Mahamadou Dembélé|DF|France|wiki=Mahamadou Dembélé|club=Pau FC
+-|Mykola Kukharevych|FW|Ukraine|wiki=Mykola Kukharevych|club=OH Leuven
+-|Rui Pires|MF|Portugal|wiki=Rui Pires|club=Paços de Ferreira

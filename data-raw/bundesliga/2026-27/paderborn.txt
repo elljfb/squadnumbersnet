@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/SC_Paderborn_07
+# verified: false
+# captain: Felix Götze
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Markus Schubert|GK|Germany|wiki=Markus Schubert
+2|Ruben Müller|DF|Germany|wiki=Ruben Müller
+3|Jonah Sticker|DF|Germany|wiki=Jonah Sticker
+4|Nyamekye Awortwie-Grant|DF|Germany|wiki=Nyamekye Awortwie-Grant
+5|Santiago Castañeda|MF|United States|wiki=Santiago Castañeda
+6|Tom Baack|MF|Germany|wiki=Tom Baack
+7|Oliver Batista Meier|MF|Germany|wiki=Oliver Batista Meier
+8|Luka Đurić|MF|Bosnia and Herzegovina|wiki=Luka Đurić
+9|Rayan Philippe|FW|France|wiki=Rayan Philippe|club=Hamburger SV
+11|Sven Michel|FW|Germany|wiki=Sven Michel (footballer)
+15|Nahuel Noll|GK|Germany|wiki=Nahuel Noll|club=TSG Hoffenheim
+17|Laurin Curda|DF|Germany|wiki=Laurin Curda
+18|Marvin Pieringer|FW|Germany|wiki=Marvin Pieringer
+19|Albert Millgramm|FW|Germany|wiki=Albert Millgramm
+20|Felix Götze|DF|Germany|wiki=Felix Götze
+21|Jano ter Horst|DF|Germany|wiki=Jano ter Horst
+22|Mattes Hansen|MF|Germany|wiki=Mattes Hansen
+23|Raphael Obermair|MF|Philippines|wiki=Raphael Obermair
+24|Niklas Mohr|DF|Germany|wiki=Niklas Mohr
+25|Tjark Scheller|DF|Germany|wiki=Tjark Scheller
+26|Sebastian Klaas|MF|Germany|wiki=Sebastian Klaas
+27|Steffen Tigges|FW|Germany|wiki=Steffen Tigges
+28|Laurin Ulrich|MF|Germany|wiki=Laurin Ulrich|club=VfB Stuttgart
+29|Clemens Lippmann|DF|Germany|wiki=Clemens Lippmann
+30|Stefano Marino|FW|Germany|wiki=Stefano Marino
+31|Florian Pruhs|GK|Germany|wiki=Florian Pruhs
+32|Lasse Eickel|FW|Germany|wiki=Lasse Eickel
+33|Marcel Hoffmeier|DF|Germany|wiki=Marcel Hoffmeier
+38|Deniz Zeitler|FW|Germany|wiki=Deniz Zeitler|club=TSG Hoffenheim
+40|Gabriel Vidović|FW|Croatia|wiki=Gabriel Vidović
+44|Timur Gayret|MF|Germany|wiki=Timur Gayret
+46|Tristan Zobel|DF|Germany|wiki=Tristan Zobel
+[loaned-out]
+-|Bennit Bröger|MF|Germany|wiki=Bennit Bröger|club=Fortuna Köln
+-|Georg Ermolaev|FW|Germany|wiki=Georg Ermolaev|club=Alemannia Aachen
+-|Kennedy Okpala|FW|Germany|wiki=Kennedy Okpala|club=Dynamo Dresden
+-|Kevin Krumme|DF|Germany|wiki=Kevin Krumme|club=Fortuna Köln
+-|Marco Wörner|FW|Germany|wiki=Marco Wörner|club=Jahn Regensburg
+-|Martin Ens|DF|Germany|wiki=Martin Ens|club=MSV Duisburg

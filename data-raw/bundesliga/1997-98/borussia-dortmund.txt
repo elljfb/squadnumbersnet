@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/1997%E2%80%9398_Borussia_Dortmund_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Stefan Klos|GK|Germany|wiki=Stefan Klos
+2|Knut Reinhardt|MF|Germany|wiki=Knut Reinhardt
+3|René Schneider|DF|Germany|wiki=René Schneider (footballer)
+4|Steffen Freund|MF|Germany|wiki=Steffen Freund
+5|Júlio César|DF|Brazil|wiki=Júlio César (footballer, born 1963)
+6|Matthias Sammer|MF|Germany|wiki=Matthias Sammer
+7|Stefan Reuter|DF|Germany|wiki=Stefan Reuter
+8|Michael Zorc|MF|Germany|wiki=Michael Zorc
+9|Stéphane Chapuisat|FW|Switzerland|wiki=Stéphane Chapuisat
+10|Andreas Möller|MF|Germany|wiki=Andreas Möller
+11|Heiko Herrlich|FW|Germany|wiki=Heiko Herrlich
+12|Wolfgang de Beer|GK|Germany|wiki=Wolfgang de Beer
+13|Bashiru Gambo|FW|Ghana|wiki=Bashiru Gambo
+15|Jürgen Kohler|DF|Germany|wiki=Jürgen Kohler
+16|Martin Kree|DF|Germany|wiki=Martin Kree
+17|Jörg Heinrich|MF|Germany|wiki=Jörg Heinrich
+18|Lars Ricken|MF|Germany|wiki=Lars Ricken
+21|Christian Timm|FW|Germany|wiki=Christian Timm
+22|Ibrahim Tanko|FW|Ghana|wiki=Ibrahim Tanko
+23|Jörg Sauerland|DF|Germany|wiki=Jörg Sauerland
+24|Harry Decheiver|FW|Netherlands|wiki=Harry Decheiver
+26|Frank Riethmann|MF|Germany|wiki=Frank Riethmann
+27|Wolfgang Feiersinger|DF|Austria|wiki=Wolfgang Feiersinger
+28|Benjamin Knoche|DF|Germany|wiki=Benjamin Knoche
+29|Vladimir But|MF|Russia|wiki=Vladimir But
+30|Jovan Kirovski|FW|United States|wiki=Jovan Kirovski
+31|Steinar Pedersen|DF|Norway|wiki=Steinar Pedersen
+32|Manfred Binz|DF|Germany|wiki=Manfred Binz
+33|Deniz Sahin|DF|Germany|wiki=Deniz Sahin
+34|Björn Mehnert|DF|Germany|wiki=Björn Mehnert
+[left]
+14|Paul Lambert|MF|Scotland|wiki=Paul Lambert|club=Celtic
+19|Paulo Sousa|MF|Portugal|wiki=Paulo Sousa|club=Internazionale
+20|Scott Booth|FW|Scotland|wiki=Scott Booth|club=Utrecht

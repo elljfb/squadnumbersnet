@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_West_Bromwich_Albion_F.C._season
+# verified: false
+# captain: Darren Fletcher
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ben Foster|GK|England|wiki=Ben Foster (footballer)
+3|Jonas Olsson|DF|Sweden|wiki=Jonas Olsson (footballer, born 1983)
+4|James Chester|DF|Wales|wiki=James Chester
+5|Claudio Yacob|MF|Argentina|wiki=Claudio Yacob
+6|Joleon Lescott|DF|England|wiki=Joleon Lescott
+6|Jonny Evans|DF|Northern Ireland|wiki=Jonny Evans
+7|James Morrison|MF|Scotland|wiki=James Morrison (footballer)
+8|Craig Gardner|MF|England|wiki=Craig Gardner
+9|Brown Ideye|FW|Nigeria|wiki=Brown Ideye
+10|Victor Anichebe|FW|Nigeria|wiki=Victor Anichebe
+11|Chris Brunt|MF|Northern Ireland|wiki=Chris Brunt
+13|Boaz Myhill|GK|Wales|wiki=Boaz Myhill
+14|James McClean|MF|Republic of Ireland|wiki=James McClean
+15|Sébastien Pocognoli|DF|Belgium|wiki=Sébastien Pocognoli
+16|Cristian Gamboa|DF|Costa Rica|wiki=Cristian Gamboa
+17|Rickie Lambert|FW|England|wiki=Rickie Lambert
+18|Saido Berahino|FW|England|wiki=Saido Berahino
+19|Callum McManaman|MF|England|wiki=Callum McManaman
+20|Alex Pritchard|MF|England|wiki=Alex Pritchard|club=Tottenham Hotspur
+21|Anders Lindegaard|GK|Denmark|wiki=Anders Lindegaard
+23|Gareth McAuley|DF|Northern Ireland|wiki=Gareth McAuley
+24|Darren Fletcher|MF|Scotland|wiki=Darren Fletcher
+25|Craig Dawson|DF|England|wiki=Craig Dawson
+29|Stephane Sessegnon|MF|Benin|wiki=Stephane Sessegnon
+29|Stéphane Sessègnon|MF|Benin|wiki=Stéphane Sessègnon
+30|Sandro|MF|Brazil|wiki=Sandro (footballer, born 1989)|club=Queens Park Rangers
+31|Serge Gnabry|MF|Germany|wiki=Serge Gnabry
+33|Salomón Rondón|FW|Venezuela|wiki=Salomón Rondón
+38|Jack Rose|GK|England|wiki=Jack Rose (footballer)
+40|Alex Palmer|GK|England|wiki=Alex Palmer
+41|Joe Ward|MF|England|wiki=Joe Ward (footballer, born 1996)
+42|Kyle Edwards|FW|England|wiki=Kyle Edwards (footballer, born 1998)
+43|Callam Jones|DF|England|wiki=Callam Jones
+44|Tyler Roberts|FW|Wales|wiki=Tyler Roberts
+45|Jonathan Leko|FW|England|wiki=Jonathan Leko
+46|Shaun Donnellan|DF|Republic of Ireland|wiki=Shaun Donnellan
+47|Sam Field|MF|England|wiki=Sam Field (footballer)
+47|Sam Field|MF|England|wiki=Sam Field (footballer, born 1998)
+[left]
+20|Liam O'Neil|DF|England|wiki=Liam O'Neil (footballer)|club=Chesterfield
+36|Adil Nabi|MF|England|wiki=Adil Nabi|club=Peterborough United

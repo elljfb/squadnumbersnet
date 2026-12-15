@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Newcastle_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Rob Elliot|GK|Republic of Ireland|wiki=Rob Elliot
+2|Ciaran Clark|DF|Republic of Ireland|wiki=Ciaran Clark
+3|Paul Dummett|DF|Wales|wiki=Paul Dummett
+4|Jack Colback|MF|England|wiki=Jack Colback
+5|Grant Hanley|DF|Scotland|wiki=Grant Hanley
+6|Jamaal Lascelles|DF|England|wiki=Jamaal Lascelles
+7|Jacob Murphy|MF|England|wiki=Jacob Murphy
+8|Jonjo Shelvey|MF|England|wiki=Jonjo Shelvey
+9|Dwight Gayle|FW|England|wiki=Dwight Gayle
+10|Mohamed Diamé|MF|Senegal|wiki=Mohamed Diamé
+11|Matt Ritchie|MF|Scotland|wiki=Matt Ritchie
+12|Martin Dúbravka|GK|Slovakia|wiki=Martin Dúbravka
+13|Islam Slimani|FW|Algeria|wiki=Islam Slimani
+14|Isaac Hayden|MF|England|wiki=Isaac Hayden
+15|Kenedy|MF|Brazil|wiki=Kenedy (footballer)
+16|Rolando Aarons|MF|England|wiki=Rolando Aarons
+17|Ayoze Pérez|FW|Spain|wiki=Ayoze Pérez
+18|Chancel Mbemba|DF|DR Congo|wiki=Chancel Mbemba
+19|Javier Manquillo|DF|Spain|wiki=Javier Manquillo
+20|Florian Lejeune|DF|France|wiki=Florian Lejeune
+21|Joselu|FW|Spain|wiki=Joselu
+22|DeAndre Yedlin|DF|United States|wiki=DeAndre Yedlin
+23|Mikel Merino|MF|Spain|wiki=Mikel Merino
+24|Henri Saivet|MF|Senegal|wiki=Henri Saivet
+25|Massadio Haïdara|DF|France|wiki=Massadio Haïdara
+26|Karl Darlow|GK|England|wiki=Karl Darlow
+27|Jesús Gámez|DF|Spain|wiki=Jesús Gámez
+30|Christian Atsu|MF|Ghana|wiki=Christian Atsu
+33|Achraf Lazaar|DF|Morocco|wiki=Achraf Lazaar
+35|Daniel Barlaser|MF|England|wiki=Daniel Barlaser
+41|Freddie Woodman|GK|England|wiki=Freddie Woodman
+42|Jamie Sterry|DF|England|wiki=Jamie Sterry
+45|Aleksandar Mitrović|FW|Serbia|wiki=Aleksandar Mitrović

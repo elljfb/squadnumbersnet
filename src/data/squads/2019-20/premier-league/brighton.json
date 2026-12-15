@@ -1,0 +1,236 @@
+{
+  "season": "2019-20",
+  "competition": "premier-league",
+  "team": "brighton",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Brighton_%26_Hove_Albion_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "tertf8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "e65gqy",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wd6m8k",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9jf862",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "vr5czk",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "n5b2kh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "3zhzbj",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "zebaqc",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "qx7se4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "98n9ed",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3zc34r",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "89fcdf",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2kwd5s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gmnmxk",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "34mbyp",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "kwwe9y",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kj5yea",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2a8ffh",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7z3jee",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "sa93gd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "znjafr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9frfjx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "f8t36q",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "g4rzgb",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "sz6582",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "kfy3cm",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "y74qpa",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "cpxz9f",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "j73779",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "af5mmj",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "6xt79n",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "kprpq4",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "2mpd3t",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "cv7vqw",
+      "status": "squad"
+    },
+    {
+      "number": 51,
+      "player": "8vx6wf",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "a69c6h",
+      "status": "squad"
+    },
+    {
+      "number": 58,
+      "player": "7d7d3j",
+      "status": "squad"
+    },
+    {
+      "number": 60,
+      "player": "whztrf",
+      "status": "squad"
+    },
+    {
+      "number": 71,
+      "player": "zg5jmm",
+      "status": "squad"
+    },
+    {
+      "number": 72,
+      "player": "4zasyg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "asae9k",
+      "status": "loaned-out",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    },
+    {
+      "number": null,
+      "player": "qawqqc",
+      "status": "loaned-out",
+      "otherClub": "Blackburn Rovers",
+      "otherTeam": "blackburn-rovers"
+    },
+    {
+      "number": null,
+      "player": "dn4xqe",
+      "status": "loaned-out",
+      "otherClub": "Derby County",
+      "otherTeam": "derby-county"
+    },
+    {
+      "number": null,
+      "player": "4bcfaw",
+      "status": "loaned-out",
+      "otherClub": "Club Brugge"
+    }
+  ]
+}

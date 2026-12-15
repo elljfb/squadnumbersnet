@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Deportivo_Alav%C3%A9s_season
+# verified: false
+# captain: Antonio Karmona
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Richard Dutruel|GK|France|wiki=Richard Dutruel
+2|Ivan Tomić|MF|Serbia and Montenegro|wiki=Ivan Tomić|club=Roma
+3|Ibon Begoña|DF|Spain|wiki=Ibon Begoña
+4|Dan Eggen|DF|Norway|wiki=Dan Eggen
+5|Antonio Karmona|DF|Spain|wiki=Antonio Karmona
+6|Óscar Téllez|DF|Spain|wiki=Óscar Téllez
+7|Delfí Geli|DF|Spain|wiki=Delfí Geli
+8|Bogdan Mara|FW|Romania|wiki=Bogdan Mara
+9|Rubén Navarro|FW|Spain|wiki=Rubén Navarro (Spanish footballer)
+10|Pablo Gómez|MF|Spain|wiki=Pablo Gómez (footballer)
+11|Magno|FW|Brazil|wiki=Magno Mocelin
+14|Jordi Cruyff|MF|Netherlands|wiki=Jordi Cruyff
+15|Adrian Ilie|FW|Romania|wiki=Adrian Ilie
+16|Hermes Desio|MF|Argentina|wiki=Hermes Desio
+17|Edu Alonso|MF|Spain|wiki=Edu Alonso
+18|Martín Astudillo|MF|Argentina|wiki=Martín Astudillo
+19|Iván Alonso|FW|Uruguay|wiki=Iván Alonso
+20|Carlos Llorens|DF|Spain|wiki=Carlos Llorens
+21|Jesús Turiel|MF|Spain|wiki=Jesús Turiel
+23|Abelardo Fernández|DF|Spain|wiki=Abelardo Fernández
+24|Luis Helguera|MF|Spain|wiki=Luis Helguera|club=Udinese
+26|Juan Cruz Ochoa|DF|Spain|wiki=Juan Cruz Ochoa
+27|Nacho Fernández|MF|Spain|wiki=Nacho Fernández (footballer, born 1980)
+30|Juan Pablo|GK|Spain|wiki=Juan Pablo (footballer, born 1978)
+-|Mario Rosas|MF|Spain|wiki=Mario Rosas
+-|Pablo Brandán|DF|Argentina|wiki=Pablo Brandán
+[loaned-out]
+28|Josu Sarriegi|DF|Spain|wiki=Josu Sarriegi|club=Eibar

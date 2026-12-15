@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Pauleta
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mickaël Landreau|GK|France|wiki=Mickaël Landreau
+4|David Rozehnal|DF|Czech Republic|wiki=David Rozehnal
+5|Bernard Mendy|DF|France|wiki=Bernard Mendy
+6|Mario Yepes|DF|Colombia|wiki=Mario Yepes
+7|Péguy Luyindula|FW|France|wiki=Péguy Luyindula
+8|Édouard Cissé|MF|France|wiki=Édouard Cissé
+9|Pauleta|FW|Portugal|wiki=Pauleta
+10|Marcelo Gallardo|MF|Argentina|wiki=Marcelo Gallardo
+11|Amara Diané|FW|Ivory Coast|wiki=Amara Diané
+12|Larrys Mabiala|DF|France|wiki=Larrys Mabiala
+13|Pierre-Alain Frau|FW|France|wiki=Pierre-Alain Frau
+14|David Ngog|FW|France|wiki=David Ngog
+15|Bonaventure Kalou|MF|Ivory Coast|wiki=Bonaventure Kalou
+16|Jérôme Alonzo|GK|France|wiki=Jérôme Alonzo
+17|Sammy Traoré|DF|Mali|wiki=Sammy Traoré
+18|Samuel Piètre|FW|France|wiki=Samuel Piètre
+19|Youssouf Mulumbu|FW|France|wiki=Youssouf Mulumbu
+20|Clément Chantôme|MF|France|wiki=Clément Chantôme
+21|Cristian Rodríguez|MF|Uruguay|wiki=Cristian Rodríguez
+22|Sylvain Armand|DF|France|wiki=Sylvain Armand
+23|Jérémy Clément|MF|France|wiki=Jérémy Clément
+24|David Hellebuyck|MF|France|wiki=David Hellebuyck
+25|Jérôme Rothen|MF|France|wiki=Jérôme Rothen
+26|Boukary Dramé|DF|Senegal|wiki=Boukary Dramé
+27|Albert Baning|MF|Cameroon|wiki=Albert Baning
+30|Nicolas Cousin|GK|France|wiki=Nicolas Cousin
+31|Jean-Yves Mvoto|DF|France|wiki=Jean-Yves Mvoto
+32|Yannick Boli|FW|France|wiki=Yannick Boli
+33|Granddi Ngoyi|MF|France|wiki=Granddi Ngoyi
+-|Mamadou Sakho|DF|France|wiki=Mamadou Sakho
+[left]
+7|Fabrice Pancrate|MF|France|wiki=Fabrice Pancrate|club=Real Betis
+10|Vikash Dhorasoo|MF|France|wiki=Vikash Dhorasoo
+12|Jean-Hugues Ateba|DF|Cameroon|wiki=Jean-Hugues Ateba|club=Châteauroux
+19|Franck Dja Djédjé|FW|Ivory Coast|wiki=Franck Dja Djédjé|club=GF38
+20|Carlos Bueno|FW|Uruguay|wiki=Carlos Bueno|club=Sporting CP
+23|Modeste M'bami|MF|Cameroon|wiki=Modeste M'bami|club=Marseille
+28|Paulo César|DF|Brazil|wiki=Paulo César Arruda Parente|club=Toulouse

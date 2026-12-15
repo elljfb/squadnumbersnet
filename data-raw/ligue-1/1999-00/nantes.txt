@@ -1,0 +1,36 @@
+# source: https://fr.wikipedia.org/wiki/Saison_1999-2000_du_FC_Nantes_Atlantique
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Mickaël Landreau|GK|France|wiki=Mickaël Landreau
+2|Néstor Fabbri|DF|Argentina|wiki=Néstor Fabbri
+3|Stéphane Lièvre|DF|France|wiki=Stéphane Lièvre
+4|Samuel Fenillat|MF|France
+5|Nicolas Gillet|DF|France|wiki=Nicolas Gillet
+6|Salomon Olembe|MF|Cameroon|wiki=Salomon Olembé
+7|Alioune Touré|FW|France|wiki=Alioune Touré
+8|Frédéric Da Rocha|MF|France|wiki=Frédéric Da Rocha
+9|Éric Carrière|MF|France|wiki=Eric Carrière
+10|Antoine Sibierski|MF|France|wiki=Antoine Sibierski
+11|Diego Bustos|FW|Argentina|wiki=Diego Bustos (footballer)
+12|Sébastien Piocelle|MF|France|wiki=Sébastien Piocelle
+13|Mathieu Berson|MF|France|wiki=Mathieu Berson
+14|Mehdi Leroy|MF|France|wiki=Mehdi Leroy
+15|Nicolas Savinaud|MF|France|wiki=Nicolas Savinaud
+16|Willy Grondin|GK|France|wiki=Willy Grondin
+17|Samba N'Diaye|FW|Senegal|wiki=Samba N'Diaye
+18|Olivier Monterrubio|MF|France|wiki=Olivier Monterrubio
+19|Jean-Marc Chanelet|DF|France|wiki=Jean-Marc Chanelet
+20|Charles Devineau|MF|France|wiki=Charles Devineau
+21|Pascal Delhommeau|DF|France|wiki=Pascal Delhommeau
+22|John Gope-Fenepej|DF|France
+23|Sébastien Macé|MF|France
+24|Yves Deroff|DF|France|wiki=Yves Deroff
+25|Patrick Suffo|FW|Cameroon|wiki=Patrick Suffo
+27|Pierre Aristouy|FW|France|wiki=Pierre Aristouy
+28|Hassan Ahamada|FW|France|wiki=Hassan Ahamada
+29|Marama Vahirua|FW|France|wiki=Marama Vahirua
+32|Mirza Mešić|FW|Bosnia and Herzegovina
+34|Alain Caveglia|FW|France|wiki=Alain Caveglia
+-|Goran Rubil|MF|Croatia|wiki=Goran Rubil

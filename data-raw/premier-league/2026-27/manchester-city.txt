@@ -1,0 +1,41 @@
+# asOf: 2026-09-02
+# source: https://en.wikipedia.org/wiki/Manchester_City_F.C.
+# verified: false
+# captain: Rúben Dias
+[squad]
+1|Gianluigi Donnarumma|GK|Italy
+3|Rúben Dias|DF|Portugal
+5|Elliot Anderson|MF|England
+6|Marc Guéhi|DF|England
+7|Iliman Ndiaye|FW|Senegal
+8|Mateo Kovačić|MF|Croatia
+9|Erling Haaland|FW|Norway
+10|Rayan Cherki|MF|France
+11|Jérémy Doku|FW|Belgium
+13|Marcus Bettinelli|GK|England
+17|Enzo Fernández|MF|Argentina
+21|Rayan Aït-Nouri|DF|Algeria
+22|Vitor Reis|DF|Brazil
+24|Joško Gvardiol|DF|Croatia
+27|Matheus Nunes|DF|Portugal
+28|Gerónimo Rulli|GK|Argentina
+32|Ayyoub Bouaddi|MF|Morocco
+33|Nico O'Reilly|MF|England
+37|Allan|FW|Brazil
+42|Antoine Semenyo|FW|Ghana
+45|Abdukodir Khusanov|DF|Uzbekistan
+47|Phil Foden|MF|England
+56|Ryan McAidoo|FW|England
+61|Kaden Braithwaite|DF|England
+75|Floyd Samba|MF|Germany
+82|Rico Lewis|DF|England
+[loaned-out]
+18|Jack Grealish|MF|England|loan=Everton
+30|Claudio Echeverri|MF|Argentina
+40|Jeremy Monga|MF|England
+41|Sverre Nypan|MF|Norway
+44|Kalvin Phillips|MF|England
+68|Max Alleyne|DF|England
+-|Pierce Charles|GK|Northern Ireland
+-|Omar Marmoush|FW|Egypt|loan=Tottenham Hotspur
+-|Stephen Mfuni|DF|England|loan=Coventry City

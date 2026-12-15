@@ -1,0 +1,36 @@
+# source: https://it.wikipedia.org/wiki/Cagliari_Calcio_2004-2005
+# verified: false
+# captain: Gianfranco Zola
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+3|Marcello Albino|MF|Italy
+4|Francesco Bega|DF|Italy|wiki=Francesco Bega
+5|Daniele Conti|MF|Italy|wiki=Daniele Conti
+6|Diego Luis López|DF|Uruguay|wiki=Diego López (footballer, born August 1974)
+7|Mauro Esposito|FW|Italy|wiki=Mauro Esposito
+8|Massimo Gobbi|MF|Italy|wiki=Massimo Gobbi
+9|David Suazo|FW|Honduras|wiki=David Suazo
+10|Gianfranco Zola|FW|Italy|wiki=Gianfranco Zola
+13|Rocco Sabato|DF|Italy|wiki=Rocco Sabato
+14|Francesco Pisano|DF|Italy|wiki=Francesco Pisano
+15|Simone Loria|DF|Italy|wiki=Simone Loria
+16|Alessandro Budel|MF|Italy|wiki=Alessandro Budel
+18|Nelson Abeijón|MF|Uruguay|wiki=Nelson Abeijón
+19|Massimo Brambilla|MF|Italy|wiki=Massimo Brambilla
+21|Edgar Álvarez|MF|Honduras|wiki=Édgar Álvarez
+22|Alex Brunner|GK|Italy|wiki=Alex Brunner
+23|Antonio Langella|FW|Italy|wiki=Antonio Langella
+24|Davide Moi|DF|Italy
+27|Claudio Pani|MF|Italy|wiki=Claudio Pani
+28|Fabio Vignati|DF|Italy
+31|Alessandro Agostini|DF|Italy|wiki=Alessandro Agostini
+32|Rolando Bianchi|FW|Italy|wiki=Rolando Bianchi
+34|Gennaro Iezzo|GK|Italy|wiki=Gennaro Iezzo
+35|Roberto Maltagliati|DF|Italy|wiki=Roberto Maltagliati
+39|Luca A. Novelli|MF|Italy
+49|Loris Del Nevo|MF|Italy
+[left]
+1|Theofanīs Katergiannakīs|GK|Greece|wiki=Fanis Katergiannakis
+12|Davide Ugo Capello|GK|Italy
+20|Horacio Peralta|FW|Uruguay|wiki=Horacio Peralta

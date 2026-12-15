@@ -1,0 +1,217 @@
+{
+  "season": "2025-26",
+  "competition": "ligue-1",
+  "team": "marseille",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Olympique_de_Marseille_season",
+  "verified": false,
+  "captain": "tkmhrf",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r9ms5a",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "s6wnbn",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tkmhrf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2b4ngv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "y4bvr5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "3zhzbj",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "b7fdfj",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "x3bsrb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ezav4k",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "znsg2z",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "effy3s",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 12,
+      "player": "gdnpn3",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "bp9mk4",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "mq5v5b",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "s8vn4h",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "x3xpmv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "9jh9bp",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "943r3v",
+      "status": "squad",
+      "otherClub": "RB Leipzig",
+      "otherTeam": "rb-leipzig"
+    },
+    {
+      "number": 19,
+      "player": "tgf5tw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "bs234f",
+      "status": "squad",
+      "otherClub": "Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": 21,
+      "player": "bswnxf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dedzve",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 23,
+      "player": "t7mkbz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "hnfcvt",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "k9qbe7",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "fsdp7e",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "m8qptv",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 29,
+      "player": "85b4xx",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "3t9sy7",
+      "status": "squad",
+      "otherClub": "Lens",
+      "otherTeam": "lens"
+    },
+    {
+      "number": 33,
+      "player": "gsjv2r",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "4xkstt",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "mkp69m",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "z8k8rq",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "hxtc3j",
+      "status": "squad"
+    },
+    {
+      "number": 62,
+      "player": "jf4hm6",
+      "status": "squad"
+    },
+    {
+      "number": 71,
+      "player": "sme8fg",
+      "status": "squad"
+    },
+    {
+      "number": 72,
+      "player": "x229dw",
+      "status": "squad"
+    },
+    {
+      "number": 76,
+      "player": "84pqtm",
+      "status": "squad"
+    },
+    {
+      "number": 78,
+      "player": "wad3g3",
+      "status": "squad"
+    }
+  ]
+}

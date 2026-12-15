@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Deportivo_Alav%C3%A9s_season
+# verified: false
+# captain: Antonio Sivera
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Antonio Sivera|GK|Spain|wiki=Antonio Sivera
+2|Facundo Garcés|DF|Argentina|wiki=Facundo Garcés
+3|Manu Sánchez|DF|Spain|wiki=Manu Sánchez (footballer, born 2000)|club=Celta Vigo
+4|Aleksandar Sedlar|DF|Serbia|wiki=Aleksandar Sedlar
+5|Abdel Abqar|DF|Morocco|wiki=Abdel Abqar
+6|Ander Guevara|MF|Spain|wiki=Ander Guevara
+7|Carlos Vicente|MF|Spain|wiki=Carlos Vicente (footballer)
+8|Antonio Blanco|MF|Spain|wiki=Antonio Blanco (footballer)
+9|Asier Villalibre|FW|Spain|wiki=Asier Villalibre
+10|Tomás Conechny|MF|Argentina|wiki=Tomás Conechny
+11|Toni Martínez|FW|Spain|wiki=Toni Martínez
+12|Santiago Mouriño|DF|Uruguay|wiki=Santiago Mouriño
+13|Jesús Owono|GK|Equatorial Guinea|wiki=Jesús Owono
+14|Nahuel Tenaglia|DF|Argentina|wiki=Nahuel Tenaglia
+15|Carlos Martín|FW|Spain|wiki=Carlos Martín (footballer)|club=Atlético Madrid
+16|Hugo Novoa|DF|Spain|wiki=Hugo Novoa
+17|Kike García|FW|Spain|wiki=Kike García (Spanish footballer)
+18|Jon Guridi|MF|Spain|wiki=Jon Guridi
+19|Pau Cabanes|FW|Spain|wiki=Pau Cabanes|club=Villarreal
+21|Carles Aleñá|MF|Spain|wiki=Carles Aleñá|club=Getafe
+22|Moussa Diarra|DF|Mali|wiki=Moussa Diarra (footballer, born 2000)
+23|Carlos Protesoni|MF|Uruguay|wiki=Carlos Protesoni
+24|Joan Jordán|MF|Spain|wiki=Joan Jordán|club=Sevilla
+31|Adrián Rodríguez|GK|Argentina|wiki=Adrián Rodríguez (footballer, born 2000)
+[loaned-out]
+-|Abde Rebbach|FW|Algeria|wiki=Abde Rebbach|club=Granada
+-|Joaquín Panichelli|FW|Argentina|wiki=Joaquín Panichelli|club=Mirandés
+-|Joseda Álvarez|DF|Spain|wiki=José David Álvarez Adsuar|club=Sestao River
+-|Nikola Maraš|DF|Serbia|wiki=Nikola Maraš|club=Sporting Gijón
+-|Selu Diallo|MF|Guinea|wiki=Selu Diallo|club=Atlético Madrid B
+-|Stephane Keller|DF|Cameroon|wiki=Stephane Keller|club=Istra 1961
+-|Unai Ropero|FW|Spain|wiki=Unai Ropero|club=Eldense
+-|Víctor Parada|DF|Spain|wiki=Víctor Parada|club=Mirandés

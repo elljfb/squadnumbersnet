@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_VfB_Stuttgart_season
+# verified: false
+# captain: Fernando Meira
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Timo Hildebrand|GK|Germany|wiki=Timo Hildebrand
+2|Andreas Beck|DF|Germany|wiki=Andreas Beck (footballer)
+3|Ricardo Osorio|DF|Mexico|wiki=Ricardo Osorio
+5|Markus Babbel|DF|Germany|wiki=Markus Babbel
+6|Fernando Meira|DF|Portugal|wiki=Fernando Meira
+7|Silvio Meißner|MF|Germany|wiki=Silvio Meißner
+8|Daniel Bierofka|MF|Germany|wiki=Daniel Bierofka
+9|Marco Streller|FW|Switzerland|wiki=Marco Streller
+10|Jon Dahl Tomasson|FW|Denmark|wiki=Jon Dahl Tomasson
+11|Thomas Hitzlsperger|MF|Germany|wiki=Thomas Hitzlsperger
+12|Heiko Gerber|DF|Germany|wiki=Heiko Gerber
+13|Pável Pardo|MF|Mexico|wiki=Pável Pardo
+14|Alexander Farnerud|MF|Sweden|wiki=Alexander Farnerud
+15|Arthur Boka|DF|Ivory Coast|wiki=Arthur Boka
+16|Benjamin Lauth|FW|Germany|wiki=Benjamin Lauth|club=Hamburger SV
+17|Matthieu Delpierre|DF|France|wiki=Matthieu Delpierre
+18|Cacau|FW|Brazil|wiki=Cacau
+19|Roberto Hilbert|MF|Germany|wiki=Roberto Hilbert
+21|Ludovic Magnin|DF|Switzerland|wiki=Ludovic Magnin
+22|Christian Gentner|MF|Germany|wiki=Christian Gentner
+23|Dirk Heinen|GK|Germany|wiki=Dirk Heinen
+23|Manuel Fischer|FW|Germany|wiki=Manuel Fischer
+24|Bernd Nehrig|FW|Germany|wiki=Bernd Nehrig
+25|Antônio da Silva|MF|Brazil|wiki=Antônio da Silva (footballer)
+26|Tobias Feisthammel|DF|Germany|wiki=Tobias Feisthammel
+27|Tobias Weis|MF|Germany|wiki=Tobias Weis
+28|Sami Khedira|MF|Germany|wiki=Sami Khedira
+30|José-Alex Ikeng|MF|Germany|wiki=José-Alex Ikeng
+31|Alexander Stolz|GK|Germany|wiki=Alexander Stolz
+33|Mario Gómez|FW|Germany|wiki=Mario Gómez
+35|Serdar Tasci|DF|Germany|wiki=Serdar Tasci
+41|Michael Langer|GK|Austria|wiki=Michael Langer
+[left]
+4|Boris Živković|DF|Croatia|wiki=Boris Živković|club=Hajduk Split
+38|Danijel Ljuboja|FW|Serbia|wiki=Danijel Ljuboja|club=Hamburger SV

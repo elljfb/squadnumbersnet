@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_FC_Barcelona_season
+# verified: false
+# captain: Luis Enrique
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Roberto Bonano|GK|Argentina|wiki=Roberto Bonano
+2|Michael Reiziger|DF|Netherlands|wiki=Michael Reiziger
+3|Frank de Boer|DF|Netherlands|wiki=Frank de Boer
+4|Patrik Andersson|DF|Sweden|wiki=Patrik Andersson
+5|Carles Puyol|DF|Spain|wiki=Carles Puyol
+6|Xavi|MF|Spain|wiki=Xavi (footballer, born 1980)
+7|Javier Saviola|FW|Argentina|wiki=Javier Saviola
+8|Phillip Cocu|MF|Netherlands|wiki=Phillip Cocu
+9|Patrick Kluivert|FW|Netherlands|wiki=Patrick Kluivert
+10|Juan Román Riquelme|MF|Argentina|wiki=Juan Román Riquelme
+11|Marc Overmars|MF|Netherlands|wiki=Marc Overmars
+12|Philippe Christanval|DF|France|wiki=Philippe Christanval
+14|Gerard|MF|Spain|wiki=Gerard López
+15|Fábio Rochemback|MF|Brazil|wiki=Fábio Rochemback
+17|Gaizka Mendieta|MF|Spain|wiki=Gaizka Mendieta
+18|Gabri|MF|Spain|wiki=Gabri García
+19|Dani García|FW|Spain|wiki=Dani García (footballer, born 1974)
+20|Juan Pablo Sorín|DF|Argentina|wiki=Juan Pablo Sorín
+21|Luis Enrique|MF|Spain|wiki=Luis Enrique (footballer)
+22|Geovanni|MF|Brazil|wiki=Geovanni Deiberson Maurício
+25|Robert Enke|GK|Germany|wiki=Robert Enke
+26|Víctor Valdés|GK|Spain|wiki=Víctor Valdés
+31|Thiago Motta|MF|Brazil|wiki=Thiago Motta
+32|Oleguer|DF|Spain|wiki=Oleguer Presas
+33|Dani Tortolero|DF|Spain|wiki=Dani Tortolero
+34|Andrés Iniesta|MF|Spain|wiki=Andrés Iniesta
+35|Fernando Navarro|DF|Spain|wiki=Fernando Navarro (Spanish footballer)
+36|David Sánchez|MF|Spain|wiki=David Sánchez (footballer, born 1982)
+38|Nano|MF|Spain|wiki=Nano (Spanish footballer, born 1982)
+39|Sergio García|FW|Spain|wiki=Sergio García (footballer, born 1983)
+40|Óscar López|DF|Spain|wiki=Óscar López (footballer, born 1980)

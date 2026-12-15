@@ -1,0 +1,182 @@
+{
+  "season": "2004-05",
+  "competition": "premier-league",
+  "team": "crystal-palace",
+  "source": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Crystal_Palace_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "r4grct",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "z4y573",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "9rjh2b",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mq3857",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "7b499s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qwrva2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "xmjpvt",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2hkybd",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "74egy9",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8ehygw",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "7gvgdb",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "39s48d",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "w8s6qs",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "whtcpb",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kz7mzf",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ycq2f4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "bvmp3k",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "adzf84",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ap62kt",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ehxjf2",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "7dqdwv",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "j85tfn",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 27,
+      "player": "mjgysn",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 28,
+      "player": "y9rmdr",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "9hj3z7",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "e25x6q",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "a7v27r",
+      "status": "left",
+      "otherClub": "Leeds United",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": 13,
+      "player": "d3thd4",
+      "status": "left",
+      "otherClub": "RAEC Mons"
+    },
+    {
+      "number": 16,
+      "player": "7p7da8",
+      "status": "left",
+      "otherClub": "Sheffield United",
+      "otherTeam": "sheffield-united"
+    },
+    {
+      "number": 23,
+      "player": "ncra88",
+      "status": "left",
+      "otherClub": "Colchester United"
+    },
+    {
+      "number": 24,
+      "player": "ebwdc9",
+      "status": "left",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 29,
+      "player": "wejeca",
+      "status": "left",
+      "otherClub": "Oxford United"
+    }
+  ]
+}

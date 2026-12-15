@@ -1,0 +1,247 @@
+{
+  "season": "2007-08",
+  "competition": "bundesliga",
+  "team": "bochum",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_VfL_Bochum_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "78crqz",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "bd6vwq",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ynvc7h",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "qr9nea",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "g2ajbz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4f7q42",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xkdg52",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6sqs9r",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "k44er2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5xv62t",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "bbycpd",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "n93tb8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qpkpwx",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qm2sr9",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "pt5jyz",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mz2zf3",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zr586s",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "vfaefm",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "w5xbw6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "yh9bt2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "feqadq",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "7tgsfm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "rrg5w8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "x5whm3",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "yed6be",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "vergxj",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "v7s4hh",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "xt3ppw",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "j5z78c",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "aeaaed",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "5p5prh",
+      "status": "squad",
+      "otherClub": "Panathinaikos"
+    },
+    {
+      "number": 23,
+      "player": "t24r7t",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6rm9nn",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "g9dajw",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "44swhg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "rabjfy",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ca746q",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "jffjs5",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "tj26t8",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "pe6txa",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "crhwmt",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "rmmygs",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "czh7jy",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "fdh7h8",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "m5d3r9",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "k5794w",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "ffyrv3",
+      "status": "squad",
+      "otherClub": "Ipswich Town",
+      "otherTeam": "ipswich-town"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# captain: Manuel Pablo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Germán Lux|GK|Argentina|wiki=Germán Lux
+2|Manuel Pablo|DF|Spain|wiki=Manuel Pablo
+3|Fernando Navarro|DF|Spain|wiki=Fernando Navarro (Spanish footballer)
+4|Álex Bergantiños|MF|Spain|wiki=Álex Bergantiños
+5|Pedro Mosquera|MF|Spain|wiki=Pedro Mosquera
+6|Cani|MF|Spain|wiki=Cani (Spanish footballer)
+7|Lucas Pérez|MF|Spain|wiki=Lucas Pérez
+8|Haris Medunjanin|MF|Bosnia and Herzegovina|wiki=Haris Medunjanin
+9|Oriol Riera|FW|Spain|wiki=Oriol Riera
+10|Juan Domínguez|MF|Spain|wiki=Juan Domínguez Lamas
+11|Juanfran|DF|Spain|wiki=Juanfran (footballer, born 1988)|club=Watford
+12|Sidnei|DF|Brazil|wiki=Sidnei (footballer, born 1989)|club=Benfica
+13|Fabri|GK|Spain|wiki=Fabricio Agosto Ramírez
+14|Alejandro Arribas|DF|Spain|wiki=Alejandro Arribas
+15|Laure|DF|Spain|wiki=Laureano Sanabria Ruiz
+16|Luisinho|DF|Portugal|wiki=Luís Carlos Correia Pinto
+17|Fede Cartabia|MF|Argentina|wiki=Federico Cartabia|club=Valencia
+18|Saúl|DF|Spain|wiki=Saúl García Cabrero
+19|Fayçal Fajr|MF|Morocco|wiki=Fayçal Fajr|club=Elche
+20|Jonathan Rodríguez|FW|Uruguay|wiki=Jonathan Rodríguez (footballer, born 1993)|club=Benfica
+21|Luis Alberto|MF|Spain|wiki=Luis Alberto (footballer, born 1992)|club=Liverpool
+22|Celso Borges|MF|Costa Rica|wiki=Celso Borges
+23|Alberto Lopo|DF|Spain|wiki=Alberto Lopo
+24|Jonás Gutiérrez|MF|Argentina|wiki=Jonás Gutiérrez
+25|Manu Fernández|GK|Spain|wiki=Manuel Fernández Muñiz
+[loaned-out]
+-|Álvaro Queijeiro|MF|Spain|wiki=Álvaro Queijeiro|club=Pontevedra
+-|Bicho|MF|Spain|wiki=Javier Fernández Abruñedo|club=Leganés
+-|Luis Fernández|FW|Spain|wiki=Luis Fernández Teijeiro|club=Huesca
+-|Pablo Insua|DF|Spain|wiki=Pablo Insua|club=Leganés

@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Southampton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Paul Jones|GK|Wales|wiki=Paul Jones (footballer, born 1967)
+2|Jason Dodd|DF|England|wiki=Jason Dodd
+3|Wayne Bridge|DF|England|wiki=Wayne Bridge
+4|Chris Marsden|MF|England|wiki=Chris Marsden
+5|Claus Lundekvam|DF|Norway|wiki=Claus Lundekvam
+6|Dean Richards|DF|England|wiki=Dean Richards (footballer)
+6|Paul Williams|DF|England|wiki=Paul Williams (footballer, born 1971)
+7|Matt Le Tissier|MF|England|wiki=Matt Le Tissier
+8|Matt Oakley|MF|England|wiki=Matt Oakley
+9|James Beattie|FW|England|wiki=James Beattie (footballer)
+10|Kevin Davies|FW|England|wiki=Kevin Davies
+11|Uwe Rösler|FW|Germany|wiki=Uwe Rösler
+12|Anders Svensson|MF|Sweden|wiki=Anders Svensson
+13|Neil Moss|GK|England|wiki=Neil Moss (footballer)
+14|Stuart Ripley|MF|England|wiki=Stuart Ripley
+15|Francis Benali|DF|England|wiki=Francis Benali
+16|Mark Draper|MF|England|wiki=Mark Draper
+17|Marians Pahars|FW|Latvia|wiki=Marians Pahars
+18|Rory Delap|MF|Republic of Ireland|wiki=Rory Delap
+20|Tahar El Khalej|DF|Morocco|wiki=Tahar El Khalej
+21|Jo Tessem|MF|Norway|wiki=Jo Tessem
+22|Adrian Caceres|FW|Argentina|wiki=Adrian Caceres
+23|Jacinto Elá|MF|Equatorial Guinea|wiki=Jacinto Elá
+24|Dan Petrescu|DF|Romania|wiki=Dan Petrescu
+25|Garry Monk|DF|England|wiki=Garry Monk
+26|Imants Bleidelis|MF|Latvia|wiki=Imants Bleidelis
+27|Scott Bevan|GK|England|wiki=Scott Bevan
+28|Kevin Gibbens|MF|England|wiki=Kevin Gibbens
+29|Fabrice Fernandes|MF|France|wiki=Fabrice Fernandes
+29|Paul Murray|MF|England|wiki=Paul Murray (footballer)
+30|Scott McDonald|FW|Australia|wiki=Scott McDonald
+31|Ryan Ashford|DF|England|wiki=Ryan Ashford
+33|Paul Telfer|MF|Scotland|wiki=Paul Telfer (footballer)
+34|Agustín Delgado|FW|Ecuador|wiki=Agustín Delgado
+35|Cléber Chalá|MF|Ecuador|wiki=Cléber Chalá
+36|Brett Ormerod|FW|England|wiki=Brett Ormerod

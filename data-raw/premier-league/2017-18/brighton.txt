@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Brighton_%26_Hove_Albion_F.C._season
+# verified: false
+# captain: Bruno
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mathew Ryan|GK|Australia|wiki=Mathew Ryan
+2|Bruno|DF|Spain|wiki=Bruno (footballer, born 1980)
+3|Gaëtan Bong|DF|Cameroon|wiki=Gaëtan Bong
+4|Uwe Hünemeier|DF|Germany|wiki=Uwe Hünemeier
+5|Lewis Dunk|DF|England|wiki=Lewis Dunk
+6|Dale Stephens|MF|England|wiki=Dale Stephens (footballer)
+7|Beram Kayal|MF|Israel|wiki=Beram Kayal
+8|Jiří Skalák|MF|Czech Republic|wiki=Jiří Skalák
+9|Sam Baldock|FW|England|wiki=Sam Baldock
+10|Tomer Hemed|FW|Israel|wiki=Tomer Hemed
+11|Anthony Knockaert|MF|France|wiki=Anthony Knockaert
+12|Niki Mäenpää|GK|Finland|wiki=Niki Mäenpää
+13|Pascal Groß|MF|Germany|wiki=Pascal Groß
+14|Steve Sidwell|MF|England|wiki=Steve Sidwell
+15|Jamie Murphy|FW|Scotland|wiki=Jamie Murphy (footballer, born 1989)
+16|Leonardo Ulloa|FW|Argentina|wiki=Leonardo Ulloa|club=Leicester City
+17|Glenn Murray|FW|England|wiki=Glenn Murray
+18|Connor Goldson|DF|England|wiki=Connor Goldson
+19|José Izquierdo|MF|Colombia|wiki=José Izquierdo (footballer, born 1992)
+20|Solly March|MF|England|wiki=Solly March
+21|Ezequiel Schelotto|DF|Italy|wiki=Ezequiel Schelotto
+22|Shane Duffy|DF|Republic of Ireland|wiki=Shane Duffy
+23|Liam Rosenior|DF|England|wiki=Liam Rosenior
+24|Davy Pröpper|MF|Netherlands|wiki=Davy Pröpper
+25|Jürgen Locadia|FW|Netherlands|wiki=Jürgen Locadia
+26|Tim Krul|GK|Netherlands|wiki=Tim Krul
+29|Markus Suttner|DF|Austria|wiki=Markus Suttner
+37|Izzy Brown|FW|England|wiki=Izzy Brown
+38|Aleš Matějů|DF|Czech Republic|wiki=Aleš Matějů
+47|Dessie Hutchinson|MF|Republic of Ireland|wiki=Dessie Hutchinson
+49|Jayson Molumby|MF|Republic of Ireland|wiki=Jayson Molumby
+66|Aaron Connolly|FW|Republic of Ireland|wiki=Aaron Connolly (footballer, born 2000)
+70|James Tilley|FW|England|wiki=James Tilley (footballer)
+[loaned-out]
+31|Christian Walton|GK|England|wiki=Christian Walton|club=Wigan Athletic
+34|Rohan Ince|MF|England|wiki=Rohan Ince|club=Bury
+36|Richie Towell|MF|Republic of Ireland|wiki=Richie Towell|club=Rotherham United
+-|Oliver Norwood|MF|Northern Ireland|wiki=Oliver Norwood|club=Fulham
+-|Soufyan Ahannach|MF|Netherlands|wiki=Soufyan Ahannach|club=Sparta Rotterdam

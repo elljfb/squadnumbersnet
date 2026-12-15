@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Chelsea_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kepa Arrizabalaga|GK|Spain|wiki=Kepa Arrizabalaga
+2|Antonio Rüdiger|DF|Germany|wiki=Antonio Rüdiger
+3|Marcos Alonso|DF|Spain|wiki=Marcos Alonso (footballer, born 1990)
+4|Andreas Christensen|DF|Denmark|wiki=Andreas Christensen
+5|Jorginho|MF|Italy|wiki=Jorginho (footballer, born December 1991)
+7|N'Golo Kanté|MF|France|wiki=N'Golo Kanté
+8|Ross Barkley|MF|England|wiki=Ross Barkley
+9|Tammy Abraham|FW|England|wiki=Tammy Abraham
+10|Willian|MF|Brazil|wiki=Willian (footballer, born 1988)
+11|Pedro|MF|Spain|wiki=Pedro (footballer, born 1987)
+12|Ruben Loftus-Cheek|MF|England|wiki=Ruben Loftus-Cheek
+13|Willy Caballero|GK|Argentina|wiki=Willy Caballero
+15|Kurt Zouma|DF|France|wiki=Kurt Zouma
+17|Mateo Kovačić|MF|Croatia|wiki=Mateo Kovačić
+18|Olivier Giroud|FW|France|wiki=Olivier Giroud
+19|Mason Mount|MF|England|wiki=Mason Mount
+20|Callum Hudson-Odoi|MF|England|wiki=Callum Hudson-Odoi
+22|Christian Pulisic|MF|United States|wiki=Christian Pulisic
+23|Michy Batshuayi|FW|Belgium|wiki=Michy Batshuayi
+24|Reece James|DF|England|wiki=Reece James (footballer, born 1999)
+28|César Azpilicueta|DF|Spain|wiki=César Azpilicueta
+29|Fikayo Tomori|DF|England|wiki=Fikayo Tomori
+31|Jamie Cumming|GK|England|wiki=Jamie Cumming
+33|Emerson|DF|Italy|wiki=Emerson Palmieri
+47|Billy Gilmour|MF|Scotland|wiki=Billy Gilmour (footballer)
+55|Tino Anjorin|MF|England|wiki=Tino Anjorin
+57|Armando Broja|FW|Albania|wiki=Armando Broja
+61|Henry Lawrence|DF|England|wiki=Henry Lawrence (footballer)
+63|Ian Maatsen|DF|Netherlands|wiki=Ian Maatsen
+64|Lewis Bate|MF|England|wiki=Lewis Bate
+66|Dynel Simeu|DF|England|wiki=Dynel Simeu

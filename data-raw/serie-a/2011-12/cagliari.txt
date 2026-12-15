@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Cagliari_Calcio_2011-2012
+# verified: false
+# captain: Daniele Conti
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Michael Agazzi|GK|Italy|wiki=Michael Agazzi
+2|Simone Gozzi|DF|Italy|wiki=Simone Gozzi
+3|Lorenzo Ariaudo|DF|Italy|wiki=Lorenzo Ariaudo
+4|Radja Nainggolan|MF|Belgium|wiki=Radja Nainggolan
+5|Daniele Conti|MF|Italy|wiki=Daniele Conti
+7|Andrea Cossu|MF|Italy|wiki=Andrea Cossu (footballer, born 1980)
+9|Joaquín Larrivey|FW|Argentina|wiki=Joaquín Larrivey
+10|Moestafa El Kabir|FW|Morocco|wiki=Moestafa El Kabir
+12|Marco Ruzittu|GK|Italy
+13|Davide Astori|DF|Italy|wiki=Davide Astori
+14|Francesco Pisano|DF|Italy|wiki=Francesco Pisano
+15|Nicolas Bovi|MF|Italy
+16|Sebastian Eriksson|MF|Sweden|wiki=Sebastian Eriksson
+17|Giovanbattista Catalano|FW|Italy
+18|Nenê|FW|Brazil|wiki=Nenê (footballer, born 1983)
+19|Thiago Ribeiro|FW|Brazil|wiki=Thiago Ribeiro
+20|Albin Ekdal|MF|Sweden|wiki=Albin Ekdal
+21|Michele Canini|DF|Italy|wiki=Michele Canini
+23|Víctor Ibarbo|MF|Colombia|wiki=Víctor Ibarbo
+24|Gabriele Perico|DF|Italy|wiki=Gabriele Perico
+25|Vlada Avramov|GK|Serbia|wiki=Vlada Avramov
+27|Daniele Dessena|MF|Italy|wiki=Daniele Dessena
+29|Nicola Murru|DF|Italy|wiki=Nicola Murru
+30|Rui Sampaio|MF|Portugal|wiki=Rui Sampaio
+31|Alessandro Agostini|DF|Italy|wiki=Alessandro Agostini
+32|Pablo Ceppelini|MF|Uruguay|wiki=Pablo Ceppelini
+51|Mauricio Pinilla|FW|Chile|wiki=Mauricio Pinilla
+[left]
+8|Davide Biondini|MF|Italy|wiki=Davide Biondini
+15|Salvatore Burrai|MF|Italy|wiki=Salvatore Burrai
+22|Mauro Vigorito|GK|Italy|wiki=Mauro Vigorito
+26|Paolo Dametto|DF|Italy

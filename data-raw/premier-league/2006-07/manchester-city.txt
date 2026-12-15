@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Andreas Isaksson|GK|Sweden|wiki=Andreas Isaksson
+2|Micah Richards|DF|England|wiki=Micah Richards
+3|Ben Thatcher|DF|Wales|wiki=Ben Thatcher
+3|Michael Ball|DF|England|wiki=Michael Ball (footballer)
+4|Stephen Jordan|DF|England|wiki=Stephen Jordan (footballer)
+5|Ousmane Dabo|MF|France|wiki=Ousmane Dabo
+6|Claudio Reyna|MF|United States|wiki=Claudio Reyna
+7|Stephen Ireland|MF|Republic of Ireland|wiki=Stephen Ireland
+8|Joey Barton|MF|England|wiki=Joey Barton
+9|Émile Mpenza|FW|Belgium|wiki=Émile Mpenza
+10|Djamel Abdoun|MF|France|wiki=Djamel Abdoun|club=Ajaccio
+11|Darius Vassell|FW|England|wiki=Darius Vassell
+12|Nicky Weaver|GK|England|wiki=Nicky Weaver
+14|Paul Dickov|FW|Scotland|wiki=Paul Dickov
+15|Sylvain Distin|DF|France|wiki=Sylvain Distin
+16|Nedum Onuoha|DF|England|wiki=Nedum Onuoha
+17|Sun Jihai|DF|China|wiki=Sun Jihai
+18|Danny Mills|DF|England|wiki=Danny Mills
+20|Georgios Samaras|FW|Greece|wiki=Georgios Samaras
+21|Dietmar Hamann|MF|Germany|wiki=Dietmar Hamann
+22|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne
+24|DaMarcus Beasley|MF|United States|wiki=DaMarcus Beasley|club=PSV
+25|Joe Hart|GK|England|wiki=Joe Hart
+26|Matt Mills|DF|England|wiki=Matt Mills
+27|Hatem Trabelsi|DF|Tunisia|wiki=Hatem Trabelsi
+28|Trevor Sinclair|MF|England|wiki=Trevor Sinclair
+30|Bernardo Corradi|FW|Italy|wiki=Bernardo Corradi
+33|Michael Johnson|MF|England|wiki=Michael Johnson (footballer, born 1988)
+36|Daniel Sturridge|FW|England|wiki=Daniel Sturridge
+43|Ishmael Miller|FW|England|wiki=Ishmael Miller
+[left]
+9|Andrew Cole|FW|England|wiki=Andrew Cole|club=Portsmouth
+10|Antoine Sibierski|MF|France|wiki=Antoine Sibierski|club=Newcastle United

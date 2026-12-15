@@ -1,0 +1,227 @@
+{
+  "season": "2022-23",
+  "competition": "serie-a",
+  "team": "udinese",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Udinese_Calcio_season",
+  "verified": false,
+  "captain": "8gsgq3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "296b28",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "r8beat",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "b4bfjy",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6bzn2w",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fjbxjy",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2k6a7z",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6wy9ma",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "64fcrf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "wbrbh7",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "y7hvs5",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "m57xsb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "j94hyx",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "vkvaqy",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 14,
+      "player": "z8sjex",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "zqpe7w",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "c546r5",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "55fpyq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mdkv4m",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "nr8twp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "357yca",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "gwkkn5",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "7akpw3",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "jyjsep",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "hj35km",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "8gsgq3",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "a7xh69",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "dcs5gh",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "p3vypg",
+      "status": "squad"
+    },
+    {
+      "number": 67,
+      "player": "py7nmm",
+      "status": "squad"
+    },
+    {
+      "number": 72,
+      "player": "7e5333",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "mcn3xv",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "yxpjtj",
+      "status": "squad"
+    },
+    {
+      "number": 93,
+      "player": "f26dvf",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "2dw7s9",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "afbwwc",
+      "status": "loaned-out",
+      "otherClub": "Sporting de Gijón"
+    },
+    {
+      "number": null,
+      "player": "ar6z3x",
+      "status": "loaned-out",
+      "otherClub": "Eintracht Braunschweig",
+      "otherTeam": "eintracht-braunschweig"
+    },
+    {
+      "number": null,
+      "player": "e27t4e",
+      "status": "loaned-out",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": null,
+      "player": "s54shs",
+      "status": "loaned-out",
+      "otherClub": "Trento"
+    },
+    {
+      "number": null,
+      "player": "eak63a",
+      "status": "loaned-out",
+      "otherClub": "Juventus Next Gen"
+    },
+    {
+      "number": null,
+      "player": "krkpjn",
+      "status": "loaned-out",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": null,
+      "player": "7pp7fq",
+      "status": "loaned-out",
+      "otherClub": "Pontedera"
+    }
+  ]
+}

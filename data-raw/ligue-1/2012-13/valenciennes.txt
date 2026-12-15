@@ -1,0 +1,31 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2012-2013_du_Valenciennes_FC
+# verified: false
+# captain: Rudy Mater
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Nicolas Penneteau|GK|France|wiki=Nicolas Penneteau
+2|David Ducourtioux|DF|France|wiki=David Ducourtioux
+5|Benjamin Angoua|DF|Ivory Coast|wiki=Benjamin Angoua
+6|Carlos Sánchez|MF|Colombia|wiki=Carlos Sánchez (footballer, born 1986)
+7|Dusan Djuric|MF|Sweden|wiki=Dusan Djuric
+8|Gaël Danic|MF|France|wiki=Gaël Danic
+9|Vincent Aboubakar|FW|Cameroon|wiki=Vincent Aboubakar
+10|Mathieu Dossevi|MF|France|wiki=Matthieu Dossevi
+11|Pape Abdou Camara|MF|Senegal|wiki=Pape Abdou Camara
+12|Rémi Gomis|MF|Senegal|wiki=Rémi Gomis
+13|Mody Traoré|DF|France|wiki=Mody Traoré
+15|Nicolas Isimat-Mirin|DF|France|wiki=Nicolas Isimat-Mirin
+16|Jean-Louis Leca|GK|France|wiki=Jean-Louis Leca
+17|Loris Néry|DF|France|wiki=Loris Néry
+18|Kenny Lala|DF|France|wiki=Kenny Lala
+19|Anthony Le Tallec|FW|France|wiki=Anthony Le Tallec
+22|Francis Massampu|FW|France
+23|José Saez|MF|France|wiki=José Saez
+24|Gaëtan Bong|DF|Cameroon|wiki=Gaëtan Bong
+25|Rudy Mater|DF|France|wiki=Rudy Mater
+26|Marco Da Silva|MF|France|wiki=Marco da Silva (French footballer)
+28|Grégory Pujol|FW|France|wiki=Grégory Pujol
+32|Opa Nguette|FW|France|wiki=Opa Nguette
+33|Yves-Marie Kerjean|DF|France
+-|Lindsay Rose|DF|France|wiki=Lindsay Rose

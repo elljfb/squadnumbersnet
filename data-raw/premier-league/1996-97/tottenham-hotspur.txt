@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Gary Mabbutt
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ian Walker|GK|England|wiki=Ian Walker (footballer)
+2|Dean Austin|DF|England|wiki=Dean Austin
+3|Justin Edinburgh|DF|England|wiki=Justin Edinburgh
+4|David Howells|MF|England|wiki=David Howells
+5|Colin Calderwood|DF|Scotland|wiki=Colin Calderwood
+6|Gary Mabbutt|DF|England|wiki=Gary Mabbutt
+7|Ruel Fox|MF|Montserrat|wiki=Ruel Fox
+8|Allan Nielsen|MF|Denmark|wiki=Allan Nielsen
+9|Darren Anderton|MF|England|wiki=Darren Anderton
+10|Teddy Sheringham|FW|England|wiki=Teddy Sheringham
+11|Chris Armstrong|FW|England|wiki=Chris Armstrong (footballer born 1971)
+11|Chris Armstrong|FW|England|wiki=Chris Armstrong (footballer, born 1971)
+12|Jason Dozzell|MF|England|wiki=Jason Dozzell
+13|Espen Baardsen|GK|Norway|wiki=Espen Baardsen
+14|Stuart Nethercott|MF|England|wiki=Stuart Nethercott
+15|Clive Wilson|DF|England|wiki=Clive Wilson
+16|Ronny Rosenthal|FW|Israel|wiki=Ronny Rosenthal
+17|John Scales|DF|England|wiki=John Scales
+18|Steffen Iversen|FW|Norway|wiki=Steffen Iversen
+19|Paul McVeigh|MF|Northern Ireland|wiki=Paul McVeigh
+20|Neale Fenn|FW|Republic of Ireland|wiki=Neale Fenn
+21|Danny Hill|MF|England|wiki=Danny Hill (footballer)
+22|David Kerslake|DF|England|wiki=David Kerslake|club=Swindon Town
+23|Sol Campbell|DF|England|wiki=Sol Campbell
+24|Ramon Vega|DF|Switzerland|wiki=Ramon Vega
+25|Stephen Carr|DF|Republic of Ireland|wiki=Stephen Carr
+26|Paul Mahorn|FW|England|wiki=Paul Mahorn
+27|Andy Sinton|MF|England|wiki=Andy Sinton
+28|Jamie Clapham|DF|England|wiki=Jamie Clapham
+29|Rory Allen|FW|England|wiki=Rory Allen
+30|Simon Webb|MF|Republic of Ireland|wiki=Simon Webb (footballer)
+31|Simon Brown|GK|England|wiki=Simon Brown (footballer born 1976)
+32|Garry Brady|MF|Scotland|wiki=Garry Brady
+34|Mark Arber|DF|England|wiki=Mark Arber
+[left]
+17|Andy Turner|MF|Republic of Ireland|wiki=Andy Turner (footballer)|club=Portsmouth
+18|Gerry McMahon|MF|Northern Ireland|wiki=Gerry McMahon|club=Stoke City
+19|Kevin Scott|DF|England|wiki=Kevin Scott (footballer)|club=Norwich City
+24|Jason Cundy|DF|England|wiki=Jason Cundy|club=Ipswich Town

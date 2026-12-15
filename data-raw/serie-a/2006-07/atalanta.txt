@@ -1,0 +1,36 @@
+# source: https://it.wikipedia.org/wiki/Atalanta_Bergamasca_Calcio_2006-2007
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Andrea Ferrari|GK|Italy
+2|Leonardo Talamonti|DF|Argentina|wiki=Leonardo Talamonti
+3|Adriano Pereira da Silva|DF|Brazil|wiki=Adriano (footballer, born April 1982)
+4|Matteo Gentili|DF|Italy|wiki=Matteo Gentili
+5|Massimo Donati|MF|Italy|wiki=Massimo Donati
+6|Gianpaolo Bellini|DF|Italy|wiki=Gianpaolo Bellini
+7|Davide Bombardini|MF|Italy|wiki=Davide Bombardini
+8|Antonino Bernardini|MF|Italy|wiki=Antonino Bernardini
+9|Riccardo Zampagna|FW|Italy|wiki=Riccardo Zampagna
+10|Nicola Ventola|FW|Italy|wiki=Nicola Ventola
+11|Karamoko Cissé|FW|Guinea|wiki=Karamoko Cissé
+15|Simone Loria|DF|Italy|wiki=Simone Loria
+16|Claudio Rivalta|DF|Italy|wiki=Claudio Rivalta
+17|Christian Vieri|FW|Italy|wiki=Christian Vieri
+18|Andrea Ivan|GK|Italy|wiki=Andrea Ivan
+19|Luca Ariatti|MF|Italy|wiki=Luca Ariatti
+21|Fernando Tissone|MF|Argentina|wiki=Fernando Tissone
+23|Nelson Abeijón|MF|Uruguay|wiki=Nelson Abeijón
+25|Kewullay Conteh|DF|Sierra Leone|wiki=Kewullay Conteh
+26|Giulio Migliaccio|MF|Italy|wiki=Giulio Migliaccio
+27|Alex Calderoni|GK|Italy|wiki=Alex Calderoni
+34|Marino Defendi|FW|Italy|wiki=Marino Defendi
+72|Cristiano Doni|MF|Italy|wiki=Cristiano Doni
+79|Adriano Ferreira Pinto|MF|Brazil|wiki=Ferreira Pinto (footballer, born 1979)
+80|Moris Carrozzieri|DF|Italy|wiki=Moris Carrozzieri
+[left]
+12|Daniele Capelli|DF|Italy|wiki=Daniele Capelli
+14|Luis Fernando Centi|MF|Italy|wiki=Luis Fernando Centi
+20|Alessio Manzoni|MF|Italy
+38|Michele Magrin|MF|Italy
+99|Andrea Soncin|FW|Italy|wiki=Andrea Soncin

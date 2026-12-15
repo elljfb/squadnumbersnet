@@ -1,0 +1,199 @@
+{
+  "season": "2018-19",
+  "competition": "la-liga",
+  "team": "valladolid",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Real_Valladolid_season",
+  "verified": false,
+  "captain": "m26ne6",
+  "entries": [
+    {
+      "number": 1,
+      "player": "m26ne6",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "zg9gad",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "5s5wcg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "je4j7k",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nq72qz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "p4ye2a",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "dbaag4",
+      "status": "squad",
+      "otherClub": "Levante",
+      "otherTeam": "levante"
+    },
+    {
+      "number": 7,
+      "player": "qbphsp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "6ppzfs",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "scsnas",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 10,
+      "player": "j89bqw",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zptxga",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 12,
+      "player": "9ayt8j",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8hta7a",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "qfh3fa",
+      "status": "squad",
+      "otherClub": "Eibar",
+      "otherTeam": "eibar"
+    },
+    {
+      "number": 14,
+      "player": "3g52bj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "xmndxf",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jca2e2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "c6gv3b",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8sn874",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "4a6m6t",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2yerdg",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3vr3cs",
+      "status": "squad",
+      "otherClub": "Standard Liège"
+    },
+    {
+      "number": 21,
+      "player": "a5vqd5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7mxt3n",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "y4nspz",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "szmpgr",
+      "status": "squad",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    },
+    {
+      "number": 27,
+      "player": "qytdzx",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "77mts2",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 42,
+      "player": "77c7zy",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "2dh3c8",
+      "status": "loaned-out",
+      "otherClub": "Sabadell"
+    },
+    {
+      "number": null,
+      "player": "fma42j",
+      "status": "loaned-out",
+      "otherClub": "Albacete",
+      "otherTeam": "albacete"
+    },
+    {
+      "number": null,
+      "player": "a2jsfd",
+      "status": "loaned-out",
+      "otherClub": "Alcorcón"
+    },
+    {
+      "number": null,
+      "player": "mqxc2p",
+      "status": "loaned-out",
+      "otherClub": "Granada",
+      "otherTeam": "granada"
+    }
+  ]
+}

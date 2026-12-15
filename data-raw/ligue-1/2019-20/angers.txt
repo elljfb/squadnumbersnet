@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Angers_SCO_season
+# verified: false
+# captain: Thomas Mangani
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Rayan Aït-Nouri|DF|France|wiki=Rayan Aït-Nouri
+3|Ibrahim Cissé|DF|France|wiki=Ibrahim Cissé (footballer, born 1996)
+4|Mateo Pavlović|DF|Croatia|wiki=Mateo Pavlović
+5|Thomas Mangani|MF|France|wiki=Thomas Mangani
+6|Vincent Pajot|MF|France|wiki=Vincent Pajot
+7|Rachid Alioui|FW|Morocco|wiki=Rachid Alioui
+8|Ismaël Traoré|DF|Ivory Coast|wiki=Ismaël Traoré
+10|Angelo Fulgini|MF|France|wiki=Angelo Fulgini
+11|Wilfried Kanga|FW|France|wiki=Wilfried Kanga
+13|Haithem Loucif|DF|Algeria|wiki=Haithem Loucif
+14|Anthony Gomez Mancini|MF|France
+15|Pierrick Capelle|MF|France|wiki=Pierrick Capelle
+16|Ludovic Butelle|GK|France|wiki=Ludovic Butelle
+18|Baptiste Santamaria|MF|France|wiki=Baptiste Santamaria
+19|Stéphane Bahoken|FW|Cameroon|wiki=Stéphane Bahoken
+20|Sada Thioub|MF|Senegal|wiki=Sada Thioub
+21|Casimir Ninga|FW|Chad|wiki=Casimir Ninga
+23|Antonin Bobichon|MF|France|wiki=Antonin Bobichon
+24|Romain Thomas|DF|France|wiki=Romain Thomas
+25|Abdoulaye Bamba|DF|Ivory Coast|wiki=Abdoulaye Bamba
+26|Théo Pellenard|DF|France|wiki=Théo Pellenard
+27|Mathias Pereira Lage|MF|Portugal|wiki=Mathias Pereira Lage
+28|Farid El Melali|FW|Algeria|wiki=Farid El Melali
+29|Vincent Manceau|DF|France|wiki=Vincent Manceau
+30|Danijel Petković|GK|Montenegro|wiki=Danijel Petković
+40|Anthony Mandrea|GK|France|wiki=Anthony Mandrea
+-|Alexandre Letellier|GK|France|wiki=Alexandre Letellier
+[loaned-out]
+-|Baptiste Guillaume|FW|Belgium|wiki=Baptiste Guillaume|club=Valenciennes
+-|Elhadji Pape Diaw|DF|Senegal|wiki=Elhadji Pape Diaw|club=Caen
+-|Harrison Manzala|FW|DR Congo|wiki=Harrison Manzala|club=Le Mans
+-|Lassana Coulibaly|MF|Mali|wiki=Lassana Coulibaly|club=Cercle Brugge
+-|Thomas Touré|FW|Ivory Coast|wiki=Thomas Touré|club=Sochaux

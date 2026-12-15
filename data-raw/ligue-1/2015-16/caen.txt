@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Stade_Malherbe_Caen_season
+# verified: false
+# captain: Julien Féret
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rémy Vercoutre|GK|France|wiki=Rémy Vercoutre
+2|Nicolas Seube|MF|France|wiki=Nicolas Seube
+4|Ismaël Diomande|MF|Ivory Coast|wiki=Ismaël Diomandé (footballer, born 1992)|club=Saint-Étienne
+5|Alaeddine Yahia|DF|Tunisia|wiki=Alaeddine Yahia
+6|Jonathan Delaplace|MF|France|wiki=Jonathan Delaplace
+8|Jordan Nkololo|MF|DR Congo|wiki=Michaël Nkololo
+9|Andy Delort|FW|France|wiki=Andy Delort
+10|Saidi Ntibazonkiza|FW|Burundi|wiki=Saidi Ntibazonkiza
+11|Vincent Bessat|MF|France|wiki=Vincent Bessat
+12|Dennis Appiah|DF|France|wiki=Dennis Appiah
+13|Syam Ben Youssef|DF|Tunisia|wiki=Syam Ben Youssef
+14|Jeff Louis|FW|Haiti|wiki=Jeff Louis
+15|Emmanuel Imorou|DF|Benin|wiki=Emmanuel Imorou
+16|Louis Deschateaux|GK|France
+17|Jean-Victor Makengo|MF|France|wiki=Jean-Victor Makengo
+18|Jordan Adeoti|MF|Benin|wiki=Jordan Adeoti
+19|Jordan Leborgne|MF|France|wiki=Jordan Leborgne
+20|Hervé Bazile|FW|Haiti|wiki=Hervé Bazile
+21|Chaker Alhadhur|DF|Comoros|wiki=Chaker Alhadhur
+22|Alexandre Raineau|DF|France|wiki=Alexandre Raineau
+23|Ronny Rodelin|FW|Réunion|wiki=Ronny Rodelin|club=Lille
+24|Christian Kouakou|FW|Ivory Coast|wiki=Christian Kouakou
+25|Julien Féret|MF|France|wiki=Julien Féret
+26|Jonathan Beaulieu|MF|France|wiki=Jonathan Beaulieu
+28|Damien Da Silva|DF|France|wiki=Damien Da Silva
+29|Florian Le Joncour|DF|France
+30|Paul Reulet|GK|France|wiki=Paul Reulet
+[loaned-out]
+-|Cheik Traoré|DF|France|club=Avranches
+-|Pape Sané|FW|Senegal|wiki=Pape Sané|club=FBBP 01

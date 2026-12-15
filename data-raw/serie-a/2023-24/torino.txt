@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Torino_FC_season
+# verified: false
+# captain: Ricardo Rodriguez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Luca Gemello|GK|Italy|wiki=Luca Gemello
+2|Brian Bayeye|MF|DR Congo|wiki=Brian Bayeye
+3|Perr Schuurs|DF|Netherlands|wiki=Perr Schuurs
+4|Alessandro Buongiorno|DF|Italy|wiki=Alessandro Buongiorno
+5|Adam Masina|DF|Morocco|wiki=Adam Masina
+6|David Zima|DF|Czech Republic|wiki=David Zima
+6|Matteo Lovato|DF|Italy|wiki=Matteo Lovato
+7|Yann Karamoh|FW|France|wiki=Yann Karamoh
+8|Ivan Ilić|MF|Serbia|wiki=Ivan Ilić (footballer, born 2001)
+9|Antonio Sanabria|FW|Paraguay|wiki=Antonio Sanabria
+10|Nemanja Radonjić|FW|Serbia|wiki=Nemanja Radonjić
+11|Pietro Pellegri|FW|Italy|wiki=Pietro Pellegri
+13|Ricardo Rodriguez|DF|Switzerland|wiki=Ricardo Rodriguez (footballer)
+15|Saba Sazonov|DF|Georgia|wiki=Saba Sazonov
+16|Nikola Vlašić|FW|Croatia|wiki=Nikola Vlašić
+17|Wilfried Singo|DF|Ivory Coast|wiki=Wilfried Singo
+19|Raoul Bellanova|MF|Italy|wiki=Raoul Bellanova
+20|Valentino Lazaro|MF|Austria|wiki=Valentino Lazaro
+21|David Okereke|FW|Nigeria|wiki=David Okereke
+23|Demba Seck|FW|Senegal|wiki=Demba Seck
+25|Alessandro Dellavalle|DF|Italy|wiki=Alessandro Dellavalle
+26|Koffi Djidji|DF|Ivory Coast|wiki=Koffi Djidji
+27|Mërgim Vojvoda|MF|Kosovo|wiki=Mërgim Vojvoda
+28|Samuele Ricci|MF|Italy|wiki=Samuele Ricci
+32|Vanja Milinković-Savić|GK|Serbia|wiki=Vanja Milinković-Savić
+61|Adrien Tamèze|DF|France|wiki=Adrien Tameze
+66|Gvidas Gineitis|MF|Lithuania|wiki=Gvidas Gineitis
+71|Mihai Popa|GK|Romania|wiki=Mihai Popa
+77|Karol Linetty|MF|Poland|wiki=Karol Linetty
+79|Zanos Savva|FW|Cyprus|wiki=Zanos Savva
+91|Duván Zapata|FW|Colombia|wiki=Duván Zapata|club=Atalanta
+93|Brandon Soppy|MF|France|wiki=Brandon Soppy|club=Atalanta
+99|Simone Verdi|FW|Italy|wiki=Simone Verdi
+[loaned-out]
+-|Ali Dembélé|DF|France|wiki=Ali Dembélé|club=Venezia
+-|Ange Caumenan N'Guessan|DF|France|wiki=Ange Caumenan N'Guessan|club=Ternana
+-|Ben Lhassine Kone|MF|Ivory Coast|wiki=Ben Lhassine Kone|club=Como
+-|Daouda Weidmann|MF|France|wiki=Daouda Weidmann|club=RKC Waalwijk
+-|Emirhan İlkhan|MF|Turkey|wiki=Emirhan İlkhan|club=İstanbul Başakşehir
+-|Kevin Haveri|DF|Albania|wiki=Kevin Haveri|club=Ascoli
+-|Krisztofer Horváth|MF|Hungary|wiki=Krisztofer Horváth|club=Kecskemét
+-|Lado Akhalaia|FW|Moldova|wiki=Lado Akhalaia (footballer, born 2002)|club=Swift Hesperange
+-|Nicola Rauti|FW|Italy|wiki=Nicola Rauti|club=Sudtirol

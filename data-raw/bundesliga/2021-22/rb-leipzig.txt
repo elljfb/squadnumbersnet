@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_RB_Leipzig_season
+# verified: false
+# captain: Péter Gulácsi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Péter Gulácsi|GK|Hungary|wiki=Péter Gulácsi
+2|Mohamed Simakan|DF|France|wiki=Mohamed Simakan
+3|Angeliño|DF|Spain|wiki=Angeliño
+4|Willi Orbán|DF|Hungary|wiki=Willi Orbán
+7|Marcel Sabitzer|MF|Austria|wiki=Marcel Sabitzer
+8|Amadou Haidara|MF|Mali|wiki=Amadou Haidara
+9|Yussuf Poulsen|FW|Denmark|wiki=Yussuf Poulsen
+10|Emil Forsberg|MF|Sweden|wiki=Emil Forsberg
+11|Hwang Hee-chan|FW|South Korea|wiki=Hwang Hee-chan
+13|Philipp Tschauner|GK|Germany|wiki=Philipp Tschauner
+14|Tyler Adams|MF|United States|wiki=Tyler Adams
+16|Lukas Klostermann|DF|Germany|wiki=Lukas Klostermann
+17|Dominik Szoboszlai|MF|Hungary|wiki=Dominik Szoboszlai
+18|Christopher Nkunku|MF|France|wiki=Christopher Nkunku
+19|Alexander Sørloth|FW|Norway|wiki=Alexander Sørloth
+21|Brian Brobbey|FW|Netherlands|wiki=Brian Brobbey
+22|Nordi Mukiele|DF|France|wiki=Nordi Mukiele
+23|Marcel Halstenberg|DF|Germany|wiki=Marcel Halstenberg
+25|Dani Olmo|MF|Spain|wiki=Dani Olmo
+26|Ilaix Moriba|MF|Guinea|wiki=Ilaix Moriba
+27|Konrad Laimer|MF|Austria|wiki=Konrad Laimer
+31|Josep Martínez|GK|Spain|wiki=Josep Martínez
+32|Joško Gvardiol|DF|Croatia|wiki=Joško Gvardiol
+33|André Silva|FW|Portugal|wiki=André Silva (footballer, born 1995)
+35|Solomon Bonnah|DF|Netherlands|wiki=Solomon Bonnah
+35|Solomon Owusu Bonnah|DF|Netherlands|wiki=Solomon Owusu Bonnah
+37|Sidney Raebiger|MF|Germany|wiki=Sidney Raebiger
+38|Hugo Novoa|FW|Spain|wiki=Hugo Novoa
+39|Benjamin Henrichs|DF|Germany|wiki=Benjamin Henrichs
+41|Ademola Lookman|FW|Nigeria|wiki=Ademola Lookman
+43|Marcelo Saracchi|DF|Uruguay|wiki=Marcelo Saracchi
+44|Kevin Kampl|MF|Slovenia|wiki=Kevin Kampl
+45|Mehmet Ibrahimi|MF|Germany
+46|Ben Klefisch|MF|Germany
+47|Joscha Wosz|MF|Germany|wiki=Joscha Wosz
+[left]
+35|Fabrice Hartmann|FW|Germany|wiki=Fabrice Hartmann|club=Eintracht Braunschweig
+-|Caden Clark|MF|United States|wiki=Caden Clark|club=New York Red Bulls
+-|Dennis Borkowski|FW|Germany|wiki=Dennis Borkowski|club=1. FC Nürnberg
+-|Eric Martel|DF|Germany|wiki=Eric Martel|club=Austria Wien
+-|Frederik Jäkel|DF|Germany|wiki=Frederik Jäkel|club=Oostende
+-|Tim Schreiber|GK|Germany|wiki=Tim Schreiber|club=Hallescher FC
+-|Tom Krauß|MF|Germany|wiki=Tom Krauß|club=1. FC Nürnberg
+-|Yvon Mvogo|GK|Switzerland|wiki=Yvon Mvogo|club=PSV Eindhoven

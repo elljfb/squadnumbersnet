@@ -1,0 +1,165 @@
+{
+  "season": "1999-00",
+  "competition": "serie-a",
+  "team": "reggina",
+  "source": "https://it.wikipedia.org/wiki/Reggina_Calcio_1999-2000",
+  "verified": false,
+  "captain": "defntz",
+  "entries": [
+    {
+      "number": 1,
+      "player": "2wv9c9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "2hg6jd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6pxpsn",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "27s3nf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "7aecby",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "wmjzbm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "m628n9",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fca7qe",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "grr5hz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "t7ykd9",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "fyf79f",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "defntz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8mmw52",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "67gkwn",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "pgbw2v",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "m86mgw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "2qbbxx",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "taw73e",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "3k6h33",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "353yd8",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "syrp78",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "hrhs26",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "b6dtf3",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "zb25ay",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "e982hx",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "2ffmj9",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "dtfftg",
+      "status": "left"
+    },
+    {
+      "number": 3,
+      "player": "8pvvz8",
+      "status": "left"
+    },
+    {
+      "number": 4,
+      "player": "r26mvc",
+      "status": "left"
+    },
+    {
+      "number": 7,
+      "player": "r9ns98",
+      "status": "left"
+    },
+    {
+      "number": 16,
+      "player": "ehef8m",
+      "status": "left"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Norwich_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|John Ruddy|GK|England|wiki=John Ruddy
+2|Russell Martin|DF|Scotland|wiki=Russell Martin (footballer)
+3|Steven Whittaker|DF|Scotland|wiki=Steven Whittaker
+4|Bradley Johnson|MF|England|wiki=Bradley Johnson
+5|Sébastien Bassong|DF|Cameroon|wiki=Sébastien Bassong
+6|Michael Turner|DF|England|wiki=Michael Turner (footballer, born 1983)
+7|Robert Snodgrass|FW|Scotland|wiki=Robert Snodgrass
+8|Jonny Howson|MF|England|wiki=Jonny Howson
+9|Grant Holt|FW|England|wiki=Grant Holt
+10|Simeon Jackson|FW|Canada|wiki=Simeon Jackson
+11|Andrew Surman|MF|England|wiki=Andrew Surman
+12|Anthony Pilkington|FW|Republic of Ireland|wiki=Anthony Pilkington
+13|Declan Rudd|GK|England|wiki=Declan Rudd
+14|Wes Hoolahan|MF|Republic of Ireland|wiki=Wes Hoolahan
+15|David Fox|MF|England|wiki=David Fox (footballer)
+17|Elliott Bennett|FW|England|wiki=Elliott Bennett
+18|Javier Garrido|DF|Spain|wiki=Javier Garrido
+19|Luciano Becchio|FW|Argentina|wiki=Luciano Becchio
+20|Leon Barnett|DF|England|wiki=Leon Barnett
+21|Jacob Butterfield|MF|England|wiki=Jacob Butterfield
+22|Elliott Ward|DF|England|wiki=Elliott Ward
+23|Marc Tierney|DF|England|wiki=Marc Tierney
+24|Ryan Bennett|DF|England|wiki=Ryan Bennett (footballer)
+25|Chris Martin|FW|England|wiki=Chris Martin (footballer, born 1988)
+26|Daniel Ayala|DF|Spain|wiki=Daniel Ayala (footballer)
+27|Alexander Tettey|MF|Norway|wiki=Alexander Tettey
+28|Mark Bunn|GK|England|wiki=Mark Bunn (English footballer)
+31|Jed Steer|GK|England|wiki=Jed Steer
+32|Korey Smith|MF|England|wiki=Korey Smith
+33|George Francomb|DF|England|wiki=George Francomb
+42|Lee Camp|GK|Northern Ireland|wiki=Lee Camp (footballer)
+-|James Vaughan|FW|England|wiki=James Vaughan (footballer, born 1988)
+-|Tom Adeyemi|MF|England|wiki=Tom Adeyemi

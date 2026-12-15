@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Borussia_M%C3%B6nchengladbach_season
+# verified: false
+# captain: Filip Daems
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Yann Sommer|GK|Switzerland|wiki=Yann Sommer
+3|Filip Daems|DF|Belgium|wiki=Filip Daems
+4|Roel Brouwers|DF|Netherlands|wiki=Roel Brouwers
+6|Mahmoud Dahoud|MF|Germany|wiki=Mahmoud Dahoud
+7|Patrick Herrmann|MF|Germany|wiki=Patrick Herrmann
+8|Ibrahima Traoré|MF|Guinea|wiki=Ibrahima Traoré
+10|Max Kruse|FW|Germany|wiki=Max Kruse
+11|Raffael|FW|Brazil|wiki=Raffael (footballer)
+14|Thorben Marx|MF|Germany|wiki=Thorben Marx
+15|Álvaro Domínguez|DF|Spain|wiki=Álvaro Domínguez Soto
+15|Álvaro Domínguez|DF|Spain|wiki=Álvaro Domínguez (footballer, born 1989)
+16|Håvard Nordtveit|MF|Norway|wiki=Håvard Nordtveit
+17|Oscar Wendt|DF|Sweden|wiki=Oscar Wendt
+18|Marvin Schulz|DF|Germany|wiki=Marvin Schulz
+19|Fabian Johnson|DF|United States|wiki=Fabian Johnson
+20|Nico Brandenburger|DF|Germany|wiki=Nico Brandenburger
+21|Janis Blaswich|GK|Germany|wiki=Janis Blaswich
+23|Christoph Kramer|MF|Germany|wiki=Christoph Kramer|club=Bayer Leverkusen
+24|Tony Jantschke|DF|Germany|wiki=Tony Jantschke
+26|Thorgan Hazard|FW|Belgium|wiki=Thorgan Hazard
+27|Julian Korb|DF|Germany|wiki=Julian Korb
+28|André Hahn|FW|Germany|wiki=André Hahn
+31|Branimir Hrgota|FW|Sweden|wiki=Branimir Hrgota
+33|Christofer Heimeroth|GK|Germany|wiki=Christofer Heimeroth
+34|Granit Xhaka|MF|Switzerland|wiki=Granit Xhaka
+39|Martin Stranzl|DF|Austria|wiki=Martin Stranzl
+-|Elias Kachunga|FW|Germany|wiki=Elias Kachunga
+-|Juan Arango|MF|Venezuela|wiki=Juan Arango
+-|Lukas Rupp|MF|Germany|wiki=Lukas Rupp
+-|Luuk de Jong|FW|Netherlands|wiki=Luuk de Jong
+-|Marc-André ter Stegen|GK|Germany|wiki=Marc-André ter Stegen

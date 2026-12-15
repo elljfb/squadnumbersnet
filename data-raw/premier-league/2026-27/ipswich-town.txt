@@ -1,0 +1,41 @@
+# asOf: 2026-09-01
+# source: https://en.wikipedia.org/wiki/Ipswich_Town_F.C.
+# verified: false
+# captain: Dara O'Shea
+[squad]
+1|Alex Palmer|GK|England
+2|Darnell Furlong|DF|England
+3|Leif Davis|DF|England
+4|Cédric Kipré|DF|Ivory Coast
+5|Azor Matusiwa|MF|Netherlands
+6|Issa Diop|DF|Morocco
+7|Abdul Fatawu|FW|Ghana
+8|Sindre Walle Egeli|FW|Norway
+9|Zian Flemming|FW|Netherlands
+10|Julio Enciso|FW|Paraguay
+11|Jaden Philogene|FW|England
+12|Florentino Luís|MF|Portugal
+14|Jack Taylor|MF|Republic of Ireland
+19|Emersonn|FW|Brazil
+20|Kasey McAteer|FW|Republic of Ireland
+23|Saša Lukić|MF|Serbia
+24|Jacob Greaves|DF|England
+25|Exequiel Palacios|MF|Argentina
+26|Dara O'Shea|DF|Republic of Ireland
+27|David Button|GK|England
+28|Christian Walton|GK|England
+29|Chuba Akpom|FW|England
+32|Marcelino Núñez|MF|Chile
+33|Anis Mehmeti|FW|Albania
+37|Kjell Scherpen|GK|Netherlands
+38|Daizen Maeda|FW|Japan
+42|Abdoul Ouattara|DF|Ivory Coast
+47|Jack Clarke|FW|England
+[loaned-out]
+16|Ali Al-Hamadi|FW|Iraq|loan=Sheffield Wednesday
+18|Ben Johnson|DF|England|loan=Stoke City
+21|Chiedozie Ogbene|MF|Republic of Ireland|loan=Lincoln City
+30|Cameron Humphreys|MF|England|loan=Huddersfield Town
+31|Kayne van Oevelen|GK|Netherlands|loan=Valencia
+-|Cieran Slicker|GK|Scotland|loan=Barnsley
+-|Sammie Szmodics|FW|Republic of Ireland|loan=Derby County

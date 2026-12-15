@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Sportiva_Livorno_Calcio_2007-2008
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Marco Amelia|GK|Italy|wiki=Marco Amelia
+3|Antonio Filippini|MF|Italy|wiki=Antonio Filippini
+4|Emanuele Filippini|MF|Italy|wiki=Emanuele Filippini
+6|Fabio Galante|DF|Italy|wiki=Fabio Galante
+7|Nico Pulzetti|MF|Italy|wiki=Nico Pulzetti
+8|Vidigal|MF|Portugal|wiki=José Luís Vidigal
+9|Martin Bergvold|MF|Denmark|wiki=Martin Bergvold
+10|Francesco Tavano|FW|Italy|wiki=Francesco Tavano
+11|Daniele De Vezze|MF|Italy|wiki=Daniele De Vezze
+14|Alfonso De Lucia|GK|Italy|wiki=Alfonso De Lucia
+15|Dario Knežević|DF|Croatia|wiki=Dario Knežević
+16|Giuliano Giannichedda|MF|Italy|wiki=Giuliano Giannichedda
+17|Edgar Álvarez|MF|Honduras|wiki=Édgar Álvarez
+18|Rahman Rezaei|DF|Iran|wiki=Rahman Rezaei
+20|Fausto Rossini|FW|Italy|wiki=Fausto Rossini
+21|Massimo Loviso|MF|Italy|wiki=Massimo Loviso
+22|Diego Tristán|FW|Spain|wiki=Diego Tristán
+23|Alessandro Diamanti|FW|Italy|wiki=Alessandro Diamanti
+24|Filip Krstic|DF|Serbia
+24|Vikash Dhorasoo|MF|France|wiki=Vikash Dhorasoo
+26|Giovanni Pasquale|DF|Italy|wiki=Giovanni Pasquale
+32|Simone Pavan|DF|Italy|wiki=Simone Pavan
+33|Sidny Feitosa dos Santos|DF|Brazil|wiki=Sidny (footballer)
+69|David Balleri|DF|Italy|wiki=David Balleri
+77|Alessandro Grandoni|DF|Italy|wiki=Alessandro Grandoni
+78|Francesco Volpe|FW|Italy|wiki=Francesco Volpe
+79|Matteo Melara|DF|Italy|wiki=Matteo Melara
+81|Erjon Bogdani|FW|Albania|wiki=Erjon Bogdani
+82|Antonio Di Matteo|GK|Italy
+86|Tommaso Vailatti|MF|Italy|wiki=Tommaso Vailatti

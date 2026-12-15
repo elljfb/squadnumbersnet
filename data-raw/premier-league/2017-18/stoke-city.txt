@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Stoke_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jack Butland|GK|England|wiki=Jack Butland
+2|Moritz Bauer|DF|Austria|wiki=Moritz Bauer
+3|Erik Pieters|DF|Netherlands|wiki=Erik Pieters
+4|Joe Allen|MF|Wales|wiki=Joe Allen
+5|Kevin Wimmer|DF|Austria|wiki=Kevin Wimmer
+6|Kurt Zouma|DF|France|wiki=Kurt Zouma
+7|Stephen Ireland|MF|Republic of Ireland|wiki=Stephen Ireland
+8|Glen Johnson|DF|England|wiki=Glen Johnson
+9|Saido Berahino|FW|England|wiki=Saido Berahino
+10|Eric Maxim Choupo-Moting|FW|Cameroon|wiki=Eric Maxim Choupo-Moting
+11|Jesé|FW|Spain|wiki=Jesé
+12|Josh Tymon|DF|England|wiki=Josh Tymon
+14|Ibrahim Afellay|MF|Netherlands|wiki=Ibrahim Afellay
+15|Bruno Martins Indi|DF|Netherlands|wiki=Bruno Martins Indi
+16|Charlie Adam|MF|Scotland|wiki=Charlie Adam
+17|Ryan Shawcross|DF|England|wiki=Ryan Shawcross
+18|Mame Biram Diouf|FW|Senegal|wiki=Mame Biram Diouf
+20|Geoff Cameron|MF|United States|wiki=Geoff Cameron
+21|Kostas Stafylidis|DF|Greece|wiki=Kostas Stafylidis
+22|Xherdan Shaqiri|MF|Switzerland|wiki=Xherdan Shaqiri
+24|Darren Fletcher|MF|Scotland|wiki=Darren Fletcher
+25|Peter Crouch|FW|England|wiki=Peter Crouch
+26|Philipp Wollscheid|DF|Germany|wiki=Philipp Wollscheid
+27|Badou Ndiaye|MF|Senegal|wiki=Badou Ndiaye
+27|Bojan|FW|Spain|wiki=Bojan Krkić
+28|Julien Ngoy|FW|Belgium|wiki=Julien Ngoy
+29|Jakob Haugaard|GK|Denmark|wiki=Jakob Haugaard
+31|Thibaud Verlinden|FW|Belgium|wiki=Thibaud Verlinden
+32|Ramadan Sobhi|MF|Egypt|wiki=Ramadan Sobhi
+33|Lee Grant|GK|England|wiki=Lee Grant (footballer, born 1983)
+36|Harry Souttar|DF|Scotland|wiki=Harry Souttar
+40|Tyrese Campbell|FW|England|wiki=Tyrese Campbell
+42|Tom Edwards|DF|England|wiki=Tom Edwards (footballer, born 1999)
+55|Lasse Sørensen|MF|Denmark|wiki=Lasse Sørensen (footballer, born 1999)

@@ -1,0 +1,183 @@
+{
+  "season": "2009-10",
+  "competition": "premier-league",
+  "team": "hull-city",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Hull_City_A.F.C._season",
+  "verified": false,
+  "captain": "mcjwk4",
+  "entries": [
+    {
+      "number": 1,
+      "player": "rq2yh3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "9ycwm3",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "mcjwk4",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fcqb9m",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "y7pcxe",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "xnr4mz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qvy3se",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ba9xaw",
+      "status": "squad",
+      "otherClub": "Villarreal CF"
+    },
+    {
+      "number": 10,
+      "player": "vt2w75",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "273drg",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "e8rfwn",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "a5v5bh",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "c5r8hw",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ef3n5n",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "64bg3c",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8pqpz3",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "vykfra",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kaqpv8",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "2wqs8m",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "pv873b",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "nf7gvk",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rkcqgh",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "v2jce3",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "8ss9es",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "2xwrah",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "2dtk3b",
+      "status": "squad",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 29,
+      "player": "q5dwtz",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "e596hb",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "sweneq",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "ff5zd8",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "33mfpv",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "g3yzaw",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "23kxp8",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "c5nef6",
+      "status": "squad"
+    }
+  ]
+}

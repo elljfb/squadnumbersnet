@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Sevilla_FC_season
+# verified: false
+# captain: Jesús Navas
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marko Dmitrović|GK|Serbia|wiki=Marko Dmitrović
+2|Federico Gattoni|DF|Argentina|wiki=Federico Gattoni
+2|Kike Salas|DF|Spain|wiki=Kike Salas
+3|Adrià Pedrosa|DF|Spain|wiki=Adrià Pedrosa
+4|Gonzalo Montiel|DF|Argentina|wiki=Gonzalo Montiel
+4|Sergio Ramos|DF|Spain|wiki=Sergio Ramos
+5|Lucas Ocampos|FW|Argentina|wiki=Lucas Ocampos
+6|Nemanja Gudelj|DF|Serbia|wiki=Nemanja Gudelj
+7|Suso|FW|Spain|wiki=Suso (footballer)
+8|Joan Jordán|MF|Spain|wiki=Joan Jordán
+9|Rafa Mir|FW|Spain|wiki=Rafa Mir
+10|Alejo Véliz|FW|Argentina|wiki=Alejo Véliz (footballer)|club=Tottenham Hotspur
+10|Ivan Rakitić|MF|Croatia|wiki=Ivan Rakitić
+11|Dodi Lukebakio|FW|Belgium|wiki=Dodi Lukebakio
+11|Jesús Corona|FW|Mexico|wiki=Jesús Manuel Corona
+12|Mariano|FW|Dominican Republic|wiki=Mariano Díaz
+13|Ørjan Nyland|GK|Norway|wiki=Ørjan Nyland
+13|Yassine Bounou|GK|Morocco|wiki=Yassine Bounou
+14|Tanguy Nianzou|DF|France|wiki=Tanguy Nianzou
+15|Youssef En-Nesyri|FW|Morocco|wiki=Youssef En-Nesyri
+16|Jesús Navas|DF|Spain|wiki=Jesús Navas
+17|Erik Lamela|FW|Argentina|wiki=Erik Lamela
+18|Djibril Sow|MF|Switzerland|wiki=Djibril Sow
+19|Marcos Acuña|DF|Argentina|wiki=Marcos Acuña
+20|Fernando|MF|Brazil|wiki=Fernando (footballer, born 1987)
+20|Isaac Romero|FW|Spain|wiki=Isaac Romero
+21|Óliver Torres|MF|Spain|wiki=Óliver Torres
+22|Loïc Badé|DF|France|wiki=Loïc Badé
+23|Marcão|DF|Brazil|wiki=Marcão (footballer, born 1996)
+24|Boubakary Soumaré|MF|France|wiki=Boubakary Soumaré|club=Leicester City
+25|Adnan Januzaj|FW|Belgium|wiki=Adnan Januzaj
+26|Juanlu|DF|Spain|wiki=Juanlu Sánchez
+28|Manu Bueno|MF|Spain|wiki=Manu Bueno
+29|Darío Benavides|DF|Spain
+31|Alberto Flores|GK|Spain|wiki=Alberto Flores
+36|Oso|FW|Spain|wiki=Joaquín Martínez Gauna
+38|Diego Hormigo|DF|Spain|wiki=Diego Hormigo
+42|Lucien Agoumé|MF|France|wiki=Lucien Agoumé|club=Inter Milan
+46|Hannibal Mejbri|MF|Tunisia|wiki=Hannibal Mejbri|club=Manchester United
+[loaned-out]
+-|José Ángel Carmona|DF|Spain|wiki=José Ángel Carmona|club=Getafe
+-|Ludwig Augustinsson|DF|Sweden|wiki=Ludwig Augustinsson|club=Anderlecht
+-|Luismi Cruz|FW|Spain|wiki=Luismi Cruz|club=Tenerife
+-|Óscar|MF|Spain|wiki=Óscar Rodríguez (footballer, born 1998)|club=Getafe
+-|Thomas Delaney|MF|Denmark|wiki=Thomas Delaney|club=Anderlecht

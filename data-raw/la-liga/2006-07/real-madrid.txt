@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Real_Madrid_CF_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Iker Casillas|GK|Spain|wiki=Iker Casillas
+2|Míchel Salgado|DF|Spain|wiki=Míchel Salgado
+3|Roberto Carlos|DF|Brazil|wiki=Roberto Carlos
+4|Sergio Ramos|DF|Spain|wiki=Sergio Ramos
+5|Fabio Cannavaro|DF|Italy|wiki=Fabio Cannavaro
+6|Mahamadou Diarra|MF|Mali|wiki=Mahamadou Diarra
+7|Raúl|FW|Spain|wiki=Raúl (footballer)
+8|Emerson|MF|Brazil|wiki=Emerson Ferreira
+9|Ronaldo|FW|Brazil|wiki=Ronaldo (Brazilian footballer)
+10|Robinho|FW|Brazil|wiki=Robinho
+11|Cicinho|DF|Brazil|wiki=Cicinho
+12|Marcelo|DF|Brazil|wiki=Marcelo (footballer, born 1988)
+13|Diego López|GK|Spain|wiki=Diego López Rodríguez
+14|Guti|MF|Spain|wiki=Guti
+15|Raúl Bravo|DF|Spain|wiki=Raúl Bravo
+16|Fernando Gago|MF|Argentina|wiki=Fernando Gago
+17|Ruud van Nistelrooy|FW|Netherlands|wiki=Ruud van Nistelrooy
+18|Antonio Cassano|FW|Italy|wiki=Antonio Cassano
+19|José Antonio Reyes|MF|Spain|wiki=José Antonio Reyes
+20|Gonzalo Higuaín|FW|Argentina|wiki=Gonzalo Higuaín
+21|Iván Helguera|DF|Spain|wiki=Iván Helguera
+22|Francisco Pavón|DF|Spain|wiki=Francisco Pavón
+23|David Beckham|MF|England|wiki=David Beckham
+24|Álvaro Mejía|DF|Spain|wiki=Álvaro Mejía Pérez
+25|Oscar Minambres|DF|Spain|wiki=Oscar Minambres
+26|Javi García|DF|Spain|wiki=Javi García
+27|Rubén de la Red|MF|Spain|wiki=Rubén de la Red
+28|Antonio Adán|GK|Spain|wiki=Antonio Adán
+29|Kiko Casilla|GK|Spain|wiki=Kiko Casilla
+30|Alberto Bueno|FW|Spain|wiki=Alberto Bueno
+31|Rayco García|FW|Spain|wiki=Rayco García Dauta
+32|Adrián González|MF|Spain|wiki=Adrián González (Spanish footballer)
+33|Esteban Granero|MF|Spain|wiki=Esteban Granero
+34|Juan Mata|MF|Spain|wiki=Juan Mata
+36|Nieto|MF|Spain|wiki=Miguel Ángel Nieto
+37|Marcos Tébar|FW|Spain|wiki=Marcos Tébar
+38|Miguel Torres|DF|Spain|wiki=Miguel Torres Gómez
+39|Borja Valero|DF|Spain|wiki=Borja Valero
+44|Sergio Díaz|DF|Spain|wiki=Sergio Díaz (footballer, born 1985)
+-|Jonathan Woodgate|DF|England|wiki=Jonathan Woodgate
+-|Júlio Baptista|MF|Brazil|wiki=Júlio Baptista

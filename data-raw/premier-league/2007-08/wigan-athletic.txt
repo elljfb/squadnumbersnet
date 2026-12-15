@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Wigan_Athletic_F.C._season
+# verified: false
+# captain: Mario Melchiot
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Chris Kirkland|GK|England|wiki=Chris Kirkland
+2|Ryan Taylor|DF|England|wiki=Ryan Taylor (footballer born 1984)
+3|Erik Edman|DF|Sweden|wiki=Erik Edman
+5|Wilson Palacios|MF|Honduras|wiki=Wilson Palacios
+6|Antoine Sibierski|FW|France|wiki=Antoine Sibierski
+8|Kevin Kilbane|MF|Republic of Ireland|wiki=Kevin Kilbane
+9|Emile Heskey|FW|England|wiki=Emile Heskey
+10|Jason Koumas|MF|Wales|wiki=Jason Koumas
+11|Michael Brown|MF|England|wiki=Michael Brown (footballer, born 1977)
+12|Mike Pollitt|GK|England|wiki=Mike Pollitt
+14|Marlon King|FW|Jamaica|wiki=Marlon King
+15|Julius Aghahowa|FW|Nigeria|wiki=Julius Aghahowa
+16|Antonio Valencia|MF|Ecuador|wiki=Antonio Valencia
+17|Emmerson Boyce|DF|Barbados|wiki=Emmerson Boyce
+18|Paul Scharner|DF|Austria|wiki=Paul Scharner
+19|Titus Bramble|DF|England|wiki=Titus Bramble
+20|Salomon Olembé|DF|Cameroon|wiki=Salomon Olembé
+21|Tomasz Cywka|MF|Poland|wiki=Tomasz Cywka
+23|Marcus Bent|FW|England|wiki=Marcus Bent|club=Charlton Athletic
+24|Josip Skoko|MF|Australia|wiki=Josip Skoko
+25|Mario Melchiot|DF|Netherlands|wiki=Mario Melchiot
+26|Rachid Bouaouzan|MF|Netherlands|wiki=Rachid Bouaouzan
+27|Tomasz Kupisz|MF|Poland|wiki=Tomasz Kupisz
+31|Maynor Figueroa|DF|Honduras|wiki=Maynor Figueroa|club=Olimpia
+32|Erik Hagen|DF|Norway|wiki=Erik Hagen|club=Zenit St. Petersburg
+[loaned-out]
+4|Andreas Granqvist|DF|Sweden|wiki=Andreas Granqvist|club=Helsingborg
+7|Henri Camara|FW|Senegal|wiki=Henri Camara|club=West Ham United
+13|Carlo Nash|GK|England|wiki=Carlo Nash|club=Stoke City
+22|David Cotterill|MF|Wales|wiki=David Cotterill|club=Sheffield United
+-|Andy Webster|DF|Scotland|wiki=Andy Webster (footballer, born 1982)|club=Rangers

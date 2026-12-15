@@ -1,0 +1,163 @@
+{
+  "season": "2001-02",
+  "competition": "premier-league",
+  "team": "chelsea",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Chelsea_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "6p4zaa",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kzrga4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ys3edc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "mgt7eg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mq5y3g",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fs5fky",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jjjqdb",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "swndbb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ma2mgj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ky2wkf",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "csf4d6",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wm8wbq",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "w3hqpy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ba4aks",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "tff6xd",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dq94cj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "w5vwj5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xmvmd8",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "5edn4h",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "z6js7r",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "yeehr9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "aqhyv7",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "nhbd26",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "6wbx26",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "xqjews",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "ahsa3p",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "3b53t6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "sevjrv",
+      "status": "left"
+    },
+    {
+      "number": 18,
+      "player": "wfvpaq",
+      "status": "left",
+      "otherClub": "Piacenza",
+      "otherTeam": "piacenza"
+    },
+    {
+      "number": 34,
+      "player": "53vnjg",
+      "status": "left",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_TSG_1899_Hoffenheim_season
+# verified: false
+# captain: Oliver Baumann
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oliver Baumann|GK|Germany|wiki=Oliver Baumann
+3|Pavel Kadeřábek|DF|Czech Republic|wiki=Pavel Kadeřábek
+5|Ozan Kabak|DF|Turkey|wiki=Ozan Kabak
+6|Grischa Prömel|MF|Germany|wiki=Grischa Prömel
+7|Mërgim Berisha|FW|Germany|wiki=Mërgim Berisha
+8|Dennis Geiger|MF|Germany|wiki=Dennis Geiger (footballer, born 1998)
+9|Ihlas Bebou|FW|Togo|wiki=Ihlas Bebou
+10|Wout Weghorst|FW|Netherlands|wiki=Wout Weghorst|club=Burnley
+11|Florian Grillitsch|MF|Austria|wiki=Florian Grillitsch
+13|Angelo Stiller|MF|Germany|wiki=Angelo Stiller
+14|Maximilian Beier|FW|Germany|wiki=Maximilian Beier
+15|Kasim Nuhu|DF|Ghana|wiki=Kasim Nuhu
+16|Anton Stach|MF|Germany|wiki=Anton Stach
+17|Julian Justvan|MF|Germany|wiki=Julian Justvan
+18|Diadie Samassékou|MF|Mali|wiki=Diadie Samassékou
+19|David Jurásek|DF|Czech Republic|wiki=David Jurásek|club=Benfica
+20|Finn Ole Becker|MF|Germany|wiki=Finn Ole Becker
+21|Marius Bülter|FW|Germany|wiki=Marius Bülter
+22|Kevin Vogt|DF|Germany|wiki=Kevin Vogt
+23|John Brooks|DF|United States|wiki=John Brooks (soccer player, born 1993)
+23|John Brooks|DF|United States|wiki=John Anthony Brooks
+24|Marco John|MF|Germany|wiki=Marco John
+25|Kevin Akpoguma|DF|Nigeria|wiki=Kevin Akpoguma
+27|Andrej Kramarić|FW|Croatia|wiki=Andrej Kramarić
+29|Robert Skov|FW|Denmark|wiki=Robert Skov
+31|Bambasé Conté|MF|Germany|wiki=Bambasé Conté
+34|Stanley Nsoki|DF|France|wiki=Stanley Nsoki
+35|Muhammed Damar|MF|Germany|wiki=Muhammed Damar
+36|Nahuel Noel|GK|Germany
+36|Nahuel Noll|GK|Germany|wiki=Nahuel Noll
+37|Luca Philipp|GK|Germany
+39|Tom Bischof|MF|Germany|wiki=Tom Bischof
+40|Umut Tohumcu|MF|Germany|wiki=Umut Tohumcu
+41|Attila Szalai|DF|Hungary|wiki=Attila Szalai
+44|Fisnik Asllani|FW|Germany|wiki=Fisnik Asllani
+48|Joshua Quarshie|DF|Germany|wiki=Joshua Quarshie
+[left]
+-|Jacob Bruun Larsen|FW|Denmark|wiki=Jacob Bruun Larsen|club=Burnley

@@ -1,0 +1,171 @@
+{
+  "season": "1994-95",
+  "competition": "premier-league",
+  "team": "sheffield-wednesday",
+  "source": "https://en.wikipedia.org/wiki/1994%E2%80%9395_Sheffield_Wednesday_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "8z7etw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "b89jwp",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "5zzvqw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7m6zze",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "48hycc",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gvpd7b",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "pa9z5r",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "spk42d",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "2re6ye",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "9fnvbr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "arcy7w",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "pghppx",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wn7chw",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "gamkda",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "4cxdrg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "65hqqy",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "e36rap",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7nwvfk",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "mq4j5p",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "pew3yk",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "keh5pd",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ey5wzx",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rtw64b",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "t4nhxm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "rnp557",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "8cqmxw",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "nz45b5",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kqdffk",
+      "status": "left",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 19,
+      "player": "nemn5a",
+      "status": "left",
+      "otherClub": "Notts County"
+    },
+    {
+      "number": 20,
+      "player": "r7szwq",
+      "status": "left",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 28,
+      "player": "k74gsp",
+      "status": "left",
+      "otherClub": "Bolton Wanderers",
+      "otherTeam": "bolton-wanderers"
+    }
+  ]
+}

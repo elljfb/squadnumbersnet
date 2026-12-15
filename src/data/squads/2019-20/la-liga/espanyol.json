@@ -1,0 +1,231 @@
+{
+  "season": "2019-20",
+  "competition": "la-liga",
+  "team": "espanyol",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_RCD_Espanyol_season",
+  "verified": false,
+  "captain": "k3hymn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mdvx46",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ne6zvt",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8fe747",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "v7kknv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "j83v4z",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "x65tqg",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jp6vn9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sb86wa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "nkyp8q",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "vtfkns",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 10,
+      "player": "jkdj3g",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "h4d4ay",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ac4npq",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "fxbcz7",
+      "status": "squad",
+      "otherClub": "Deportivo Maldonado"
+    },
+    {
+      "number": 13,
+      "player": "zhz6bg",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "349na2",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "k3hymn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ftyys2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8zme7c",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ghfw32",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bcz9yq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kyqewh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "tfsxmd",
+      "status": "squad",
+      "otherClub": "Girona",
+      "otherTeam": "girona"
+    },
+    {
+      "number": 21,
+      "player": "ahc7fq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "yes83n",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "kvvv54",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "wj8b2n",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "nq72qz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "cm7pvc",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "8gb8hb",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "sk95a7",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "pp3vdn",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "fpjfd6",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "7jvar9",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "vc47n5",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "42y6jj",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ndz37t",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": null,
+      "player": "j6atfg",
+      "status": "loaned-out",
+      "otherClub": "Horta"
+    },
+    {
+      "number": null,
+      "player": "jcg7d7",
+      "status": "loaned-out",
+      "otherClub": "Sant Andreu"
+    },
+    {
+      "number": null,
+      "player": "9a2ag9",
+      "status": "loaned-out",
+      "otherClub": "L'Hospitalet"
+    },
+    {
+      "number": null,
+      "player": "nvpcvx",
+      "status": "loaned-out",
+      "otherClub": "Horta"
+    },
+    {
+      "number": null,
+      "player": "3f3pxd",
+      "status": "loaned-out",
+      "otherClub": "Pobla Mafumet"
+    }
+  ]
+}

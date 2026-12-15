@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Olympique_Lyonnais_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Anthony Lopes|GK|Portugal|wiki=Anthony Lopes
+1|Lucas Perri|GK|Brazil|wiki=Lucas Perri
+3|Nicolás Tagliafico|DF|Argentina|wiki=Nicolás Tagliafico
+4|Paul Akouokou|MF|Ivory Coast|wiki=Paul Akouokou
+6|Maxence Caqueret|MF|France|wiki=Maxence Caqueret
+7|Jordan Veretout|MF|France|wiki=Jordan Veretout
+7|Mama Baldé|FW|Guinea-Bissau|wiki=Mama Baldé
+8|Corentin Tolisso|MF|France|wiki=Corentin Tolisso
+9|Gift Orban|FW|Nigeria|wiki=Gift Orban
+10|Alexandre Lacazette|FW|France|wiki=Alexandre Lacazette
+11|Malick Fofana|FW|Belgium|wiki=Malick Fofana
+12|Wilfried Zaha|FW|Ivory Coast|wiki=Wilfried Zaha
+14|Adryelson|DF|Brazil|wiki=Adryelson
+15|Tanner Tessmann|MF|United States|wiki=Tanner Tessmann
+16|Abner|DF|Brazil|wiki=Abner Vinícius
+17|Saïd Benrahma|FW|Algeria|wiki=Saïd Benrahma
+18|Rayan Cherki|FW|France|wiki=Rayan Cherki
+19|Moussa Niakhaté|DF|Senegal|wiki=Moussa Niakhaté
+20|Saël Kumbedi|DF|France|wiki=Saël Kumbedi
+22|Clinton Mata|DF|Angola|wiki=Clinton Mata
+23|Thiago Almada|MF|Argentina|wiki=Thiago Almada
+25|Orel Mangala|MF|Belgium|wiki=Orel Mangala
+27|Warmed Omari|DF|Comoros|wiki=Warmed Omari
+29|Enzo Molebe|FW|France|wiki=Enzo Molebe
+30|Justin Bengui|GK|France|wiki=Justin Bengui
+31|Nemanja Matić|MF|Serbia|wiki=Nemanja Matić
+32|Alejandro Gomes Rodríguez|FW|England|wiki=Alejandro Gomes Rodríguez
+34|Mahamadou Diawara|MF|France|wiki=Mahamadou Diawara
+37|Ernest Nuamah|FW|Ghana|wiki=Ernest Nuamah
+40|Rémy Descamps|GK|France|wiki=Rémy Descamps
+41|Téo Barisic|DF|Croatia|wiki=Téo Barisic
+50|Lassine Diarra|GK|Mali|wiki=Lassine Diarra
+53|Mathys De Carvalho|MF|France|wiki=Mathys De Carvalho
+55|Duje Ćaleta-Car|DF|Croatia|wiki=Duje Ćaleta-Car
+69|Georges Mikautadze|FW|Georgia|wiki=Georges Mikautadze
+98|Ainsley Maitland-Niles|MF|England|wiki=Ainsley Maitland-Niles
+[loaned-out]
+-|Achraf Laâziri|DF|Morocco|wiki=Achraf Laâziri|club=RWDM
+-|Amin Sarr|FW|Sweden|wiki=Amin Sarr|club=Hellas Verona
+-|Islam Halifa|MF|France|wiki=Islam Halifa|club=RWDM
+-|Johann Lepenant|MF|France|wiki=Johann Lepenant|club=Nantes
+-|Mathieu Patouillet|GK|France|wiki=Mathieu Patouillet|club=Sochaux

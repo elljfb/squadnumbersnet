@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_FC_Girondins_de_Bordeaux_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Benoît Costil|GK|France|wiki=Benoît Costil
+2|Stian Rode Gregersen|DF|Norway|wiki=Stian Rode Gregersen
+3|Abdeljalil Medioub|DF|Algeria|wiki=Abdeljalil Medioub
+4|Mexer|DF|Mozambique|wiki=Mexer
+5|Anel Ahmedhodžić|DF|Bosnia and Herzegovina|wiki=Anel Ahmedhodžić|club=Malmö
+6|Danylo Ihnatenko|MF|Ukraine|wiki=Danylo Ihnatenko|club=Shakhtar Donetsk
+7|Jimmy Briand|FW|France|wiki=Jimmy Briand
+8|Jean Onana|MF|Cameroon|wiki=Jean Onana
+10|M'Baye Niang|FW|Senegal|wiki=M'Baye Niang
+11|Sékou Mara|FW|France|wiki=Sékou Mara
+12|Ricardo Mangas|DF|Portugal|wiki=Ricardo Mangas|club=Boavista
+13|Fransérgio|MF|Brazil|wiki=Fransérgio Barbosa
+14|Gideon Mensah|DF|Ghana|wiki=Gideon Mensah (footballer, born 1998)|club=Red Bull Salzburg
+15|Marcelo|DF|Brazil|wiki=Marcelo (footballer, born May 1987)
+16|Gaëtan Poussin|GK|France|wiki=Gaëtan Poussin
+17|Mehdi Zerkane|MF|Algeria|wiki=Mehdi Zerkane
+18|Hwang Ui-jo|FW|South Korea|wiki=Hwang Ui-jo
+19|Yacine Adli|MF|France|wiki=Yacine Adli|club=Milan
+20|Issouf Sissokho|MF|Mali|wiki=Issouf Sissokho
+21|Javairô Dilrosun|MF|Netherlands|wiki=Javairô Dilrosun|club=Hertha BSC
+22|Timothée Pembélé|DF|France|wiki=Timothée Pembélé|club=Paris Saint-Germain
+23|Josuha Guilavogui|MF|France|wiki=Josuha Guilavogui|club=VfL Wolfsburg
+24|Paul Baysse|DF|France|wiki=Paul Baysse
+25|Enock Kwateng|DF|France|wiki=Enock Kwateng
+27|Tom Lacoux|MF|France|wiki=Tom Lacoux
+28|Rémi Oudin|FW|France|wiki=Rémi Oudin
+29|Alberth Elis|FW|Honduras|wiki=Alberth Elis|club=Boavista
+30|Davy Rouyard|GK|France|wiki=Davy Rouyard
+31|Amadou Traoré|FW|France|wiki=Amadou Traoré
+32|Dilane Bakwa|FW|France|wiki=Dilane Bakwa
+40|Tidiane Malbec|GK|France
+[loaned-out]
+-|Ismaël Sow|DF|France|club=Mouscron
+-|Josh Maja|FW|Nigeria|wiki=Josh Maja|club=Stoke City
+-|Malcom Bokele|DF|Cameroon|wiki=Malcom Bokele|club=Villefranche
+-|Otávio|MF|Brazil|wiki=Otávio Henrique Santos|club=Atlético Mineiro
+-|Raoul Bellanova|DF|Italy|wiki=Raoul Bellanova|club=Cagliari

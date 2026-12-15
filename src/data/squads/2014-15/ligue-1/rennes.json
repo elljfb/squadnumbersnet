@@ -1,0 +1,194 @@
+{
+  "season": "2014-15",
+  "competition": "ligue-1",
+  "team": "rennes",
+  "source": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Stade_Rennais_FC_season",
+  "verified": false,
+  "captain": "cakz44",
+  "entries": [
+    {
+      "number": 1,
+      "player": "tqgmef",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "m5srdz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "awgkhh",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vbxpsv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8vwag4",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dj97rn",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "j6xkzn",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "zp84z2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "hf7sa7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hz57rw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "f3b9et",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "xrhztw",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "h2wjjz",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "njekrv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "yrxpjd",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "jerg3w",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "55n2jh",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dy2mzv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "x6zmvt",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ymzw96",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "gy64py",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "sechgz",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "x9dq52",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "4etb45",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "cakz44",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "yhvhrr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "w6mw8g",
+      "status": "loaned-out",
+      "otherClub": "Le Havre",
+      "otherTeam": "le-havre"
+    },
+    {
+      "number": null,
+      "player": "zjwx8d",
+      "status": "loaned-out",
+      "otherClub": "Clermont",
+      "otherTeam": "clermont"
+    },
+    {
+      "number": null,
+      "player": "sw52xa",
+      "status": "loaned-out",
+      "otherClub": "Angers",
+      "otherTeam": "angers"
+    },
+    {
+      "number": null,
+      "player": "zbj28e",
+      "status": "loaned-out",
+      "otherClub": "Châteauroux",
+      "otherTeam": "chateauroux"
+    },
+    {
+      "number": null,
+      "player": "kcqtdz",
+      "status": "loaned-out",
+      "otherClub": "Auxerre",
+      "otherTeam": "auxerre"
+    },
+    {
+      "number": null,
+      "player": "r7dmxy",
+      "status": "loaned-out",
+      "otherClub": "Atlantas"
+    },
+    {
+      "number": null,
+      "player": "cvra4a",
+      "status": "loaned-out",
+      "otherClub": "Lorient",
+      "otherTeam": "lorient"
+    },
+    {
+      "number": null,
+      "player": "d9njxj",
+      "status": "loaned-out",
+      "otherClub": "Laval"
+    }
+  ]
+}

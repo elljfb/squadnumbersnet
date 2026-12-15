@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Olympique_Lyonnais_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Dominik Greif|GK|Slovakia|wiki=Dominik Greif
+3|Nicolás Tagliafico|DF|Argentina|wiki=Nicolás Tagliafico
+5|Orel Mangala|MF|Belgium|wiki=Orel Mangala
+6|Tanner Tessmann|MF|United States|wiki=Tanner Tessmann
+7|Adam Karabec|FW|Czech Republic|wiki=Adam Karabec
+8|Corentin Tolisso|MF|France|wiki=Corentin Tolisso
+9|Endrick|FW|Brazil|wiki=Endrick (footballer, born 2006)
+10|Pavel Šulc|MF|Czech Republic|wiki=Pavel Šulc
+11|Malick Fofana|FW|Belgium|wiki=Malick Fofana
+16|Abner|DF|Brazil|wiki=Abner Vinícius
+17|Afonso Moreira|FW|Portugal|wiki=Afonso Moreira
+18|Rachid Ghezzal|FW|Algeria|wiki=Rachid Ghezzal
+19|Moussa Niakhaté|DF|Senegal|wiki=Moussa Niakhaté
+20|Martín Satriano|FW|Uruguay|wiki=Martín Satriano
+20|Saël Kumbedi|DF|France|wiki=Saël Kumbedi
+21|Ruben Kluivert|DF|Netherlands|wiki=Ruben Kluivert
+22|Clinton Mata|DF|Angola|wiki=Clinton Mata
+23|Tyler Morton|MF|England|wiki=Tyler Morton
+29|Enzo Molebe|FW|France|wiki=Enzo Molebe
+32|Alejandro Gomes Rodríguez|FW|England|wiki=Alejandro Gomes Rodríguez
+33|Hans Hateboer|DF|Netherlands|wiki=Hans Hateboer
+34|Adil Hamdani|FW|France|wiki=Adil Hamdani
+37|Ernest Nuamah|FW|Ghana|wiki=Ernest Nuamah
+38|Steeve Kango|DF|France|wiki=Steeve Kango
+39|Mathys De Carvalho|MF|Portugal|wiki=Mathys De Carvalho
+40|Rémy Descamps|GK|France|wiki=Rémy Descamps
+41|Téo Barisic|DF|Croatia|wiki=Téo Barisic
+44|Khalis Merah|MF|France|wiki=Khalis Merah
+45|Rémi Himbert|FW|France|wiki=Rémi Himbert
+46|Tiago Gonçalves|MF|Portugal|wiki=Tiago Gonçalves (footballer, born 2007)
+50|Lassine Diarra|GK|Mali|wiki=Lassine Diarra
+69|Georges Mikautadze|FW|Georgia|wiki=Georges Mikautadze
+77|Roman Yaremchuk|FW|Ukraine|wiki=Roman Yaremchuk
+85|Noham Kamara|DF|France|wiki=Noham Kamara
+98|Ainsley Maitland-Niles|DF|England|wiki=Ainsley Maitland-Niles
+99|Noah Nartey|MF|Denmark|wiki=Noah Nartey
+[loaned-out]
+-|Duje Ćaleta-Car|DF|Croatia|wiki=Duje Ćaleta-Car|club=Real Sociedad
+-|Justin Bengui|GK|France|wiki=Justin Bengui|club=RWDM Brussels
+-|Mahamadou Diawara|MF|France|wiki=Mahamadou Diawara|club=Antwerp
+-|Matt Turner|GK|United States|wiki=Matt Turner (soccer)|club=New England Revolution
+-|Paul Akouokou|MF|Ivory Coast|wiki=Paul Akouokou|club=Zaragoza
+-|Pierre Dorival|MF|Senegal|club=Stade Briochin
+-|Yacine Chaïb|DF|France|club=RWDM Brussels

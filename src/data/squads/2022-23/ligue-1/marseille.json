@@ -1,0 +1,223 @@
+{
+  "season": "2022-23",
+  "competition": "ligue-1",
+  "team": "marseille",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Olympique_de_Marseille_season",
+  "verified": false,
+  "captain": "kmdhm4",
+  "entries": [
+    {
+      "number": 1,
+      "player": "bd2cpg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8fpjyr",
+      "status": "squad",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    },
+    {
+      "number": 4,
+      "player": "hc85mp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tkmhrf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "kmdhm4",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "z3xadx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "efedc8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "y5cfpg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "g5yx2n",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5a38j6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "samjag",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ycf7pg",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "a6wyb7",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "n4ady9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "sa2we4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ddpmka",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "yjsbf2",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ct5pzf",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hj9tgw",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 21,
+      "player": "9cf5np",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "e4tffg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "n8k36r",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "dc8hgx",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "d8zbhp",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 29,
+      "player": "85b4xx",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "hkaesj",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 32,
+      "player": "s93b9b",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ke7fbk",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "z8k8rq",
+      "status": "squad",
+      "otherClub": "Celta Vigo",
+      "otherTeam": "celta-vigo"
+    },
+    {
+      "number": 42,
+      "player": "3a6mrn",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "tnmvjz",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "6z9wxt",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "grb88v",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "756rk3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "bka264",
+      "status": "loaned-out",
+      "otherClub": "Getafe",
+      "otherTeam": "getafe"
+    },
+    {
+      "number": null,
+      "player": "mhqgky",
+      "status": "loaned-out",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": null,
+      "player": "k9fes4",
+      "status": "loaned-out",
+      "otherClub": "Olympiacos"
+    },
+    {
+      "number": null,
+      "player": "83srr8",
+      "status": "loaned-out",
+      "otherClub": "Botafogo"
+    },
+    {
+      "number": null,
+      "player": "meravn",
+      "status": "loaned-out",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    }
+  ]
+}

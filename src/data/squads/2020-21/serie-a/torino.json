@@ -1,0 +1,247 @@
+{
+  "season": "2020-21",
+  "competition": "serie-a",
+  "team": "torino",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Torino_FC_season",
+  "verified": false,
+  "captain": "dqxw7t",
+  "entries": [
+    {
+      "number": 3,
+      "player": "5sd2hw",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "j24vwj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "5ab2jk",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "w99nt6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "d7jpkf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "9796sg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "dqxw7t",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "7bwfgr",
+      "status": "squad",
+      "otherClub": "Dinamo Zagreb"
+    },
+    {
+      "number": 11,
+      "player": "g35mzp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "5pzxgw",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "tygp27",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8dwq9v",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "f9k7h7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "25xzr6",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "kzj8jh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "b8zsem",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "jsqxzf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "rm89hc",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "smy3ec",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "pp962e",
+      "status": "squad",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": 27,
+      "player": "cb2dw4",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "n6hvd7",
+      "status": "squad",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": 32,
+      "player": "p895s8",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "dmbbpx",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "84zqfg",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 39,
+      "player": "jh5h97",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "dyggv5",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "gn34nv",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "gjntxt",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "36qxna",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "5qsyex",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "9hf4vw",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "vc5mwk",
+      "status": "loaned-out",
+      "otherClub": "Cosenza"
+    },
+    {
+      "number": null,
+      "player": "q7skwb",
+      "status": "loaned-out",
+      "otherClub": "Benevento",
+      "otherTeam": "benevento"
+    },
+    {
+      "number": null,
+      "player": "ghz588",
+      "status": "loaned-out",
+      "otherClub": "Crotone",
+      "otherTeam": "crotone"
+    },
+    {
+      "number": null,
+      "player": "jpa9k4",
+      "status": "loaned-out",
+      "otherClub": "Renate"
+    },
+    {
+      "number": null,
+      "player": "hx943f",
+      "status": "loaned-out",
+      "otherClub": "Elche",
+      "otherTeam": "elche"
+    },
+    {
+      "number": null,
+      "player": "6a3s23",
+      "status": "loaned-out",
+      "otherClub": "Imolese"
+    },
+    {
+      "number": null,
+      "player": "95aggn",
+      "status": "loaned-out",
+      "otherClub": "Arezzo"
+    },
+    {
+      "number": null,
+      "player": "d774bx",
+      "status": "loaned-out",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": null,
+      "player": "txzxx2",
+      "status": "loaned-out",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    },
+    {
+      "number": null,
+      "player": "4zakvw",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "ftfnra",
+      "status": "loaned-out",
+      "otherClub": "RKC Waalwijk"
+    }
+  ]
+}

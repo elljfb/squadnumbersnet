@@ -1,0 +1,173 @@
+{
+  "season": "1993-94",
+  "competition": "premier-league",
+  "team": "coventry-city",
+  "source": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Coventry_City_F.C._season",
+  "verified": false,
+  "captain": "dzx3e3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "nrcyq3",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "dzx3e3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cgsfz3",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "b89jwp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "72334b",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "xp7nmc",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "t3d995",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "khgwhw",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "8zjm2f",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "j5zcdt",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "742e4g",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "y7shqm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "retk8h",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "5f496k",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "kgj665",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "8zs75f",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "d9qr2c",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "nmvqgb",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "qqjpr5",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "bxyhvc",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dbmzsb",
+      "status": "squad",
+      "otherClub": "Huddersfield Town",
+      "otherTeam": "huddersfield-town"
+    },
+    {
+      "number": 22,
+      "player": "42dx5g",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "gdn5zh",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "86sf4q",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "trhjak",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "xk4yvt",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "mae244",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "b46tyd",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "eqkg3x",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "6mtppr",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "crpf8b",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "b7xfz4",
+      "status": "left",
+      "otherClub": "Crewe Alexandra"
+    }
+  ]
+}

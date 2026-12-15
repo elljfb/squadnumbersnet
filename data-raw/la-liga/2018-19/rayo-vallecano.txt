@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Rayo_Vallecano_season
+# verified: false
+# captain: Adri Embarba
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alberto García|GK|Spain|wiki=Alberto García (Spanish footballer)
+2|Tito|DF|Spain|wiki=Tito (footballer, born July 1985)
+4|Álvaro Medrán|MF|Spain|wiki=Álvaro Medrán|club=Valencia
+5|Catena|DF|Spain|wiki=Alejandro Catena
+5|José Antonio Dorado|DF|Spain|wiki=José Antonio Dorado
+6|Gorka Elustondo|MF|Spain|wiki=Gorka Elustondo
+7|Álex Moreno|DF|Spain|wiki=Alexandre Moreno Lopera
+8|Óscar Trejo|FW|Argentina|wiki=Óscar Trejo
+9|Raúl de Tomás|FW|Spain|wiki=Raúl de Tomás|club=Real Madrid
+10|Gaël Kakuta|MF|DR Congo|wiki=Gaël Kakuta
+11|Adri Embarba|MF|Spain|wiki=Adri Embarba
+12|Giannelli Imbula|MF|France|wiki=Giannelli Imbula|club=Stoke City
+13|Stole Dimitrievski|GK|North Macedonia|wiki=Stole Dimitrievski|club=Gimnàstic
+14|Bebé|FW|Portugal|wiki=Bebé
+15|Álex Alegría|FW|Spain|wiki=Álex Alegría|club=Betis
+15|Mario Suárez|MF|Spain|wiki=Mario Suárez (footballer)
+16|Jordi Amat|DF|Spain|wiki=Jordi Amat (footballer)
+17|Luis Advíncula|DF|Peru|wiki=Luis Advíncula|club=Tigres
+18|Álvaro García|MF|Spain|wiki=Álvaro García Rivera
+19|Lass Bangoura|MF|Guinea|wiki=Lass Bangoura
+20|Emiliano Velázquez|DF|Uruguay|wiki=Emiliano Velázquez
+21|Abdoulaye Ba|DF|Senegal|wiki=Abdoulaye Ba
+22|José Ángel Pozo|MF|Spain|wiki=José Ángel Pozo
+23|Álex Gálvez|DF|Spain|wiki=Álex Gálvez
+24|Javi Guerra|FW|Spain|wiki=Javi Guerra (footballer, born 1982)
+25|Franco Di Santo|FW|Argentina|wiki=Franco Di Santo
+26|José León|DF|Spain|wiki=José León Bernal
+27|Santi Comesaña|MF|Spain|wiki=Santi Comesaña
+28|Sergio Akieme|DF|Equatorial Guinea|wiki=Sergio Akieme
+29|Sergio Moreno|FW|Spain|wiki=Sergio Moreno Martínez
+30|Miguel Morro|GK|Spain
+32|Javi Rubio|MF|Spain
+[loaned-out]
+-|Joni Montiel|MF|Spain|wiki=Joni Montiel|club=Deportivo Fabril
+-|Joselillo|FW|Spain|wiki=José Antonio Pérez Cruz|club=Antequera
+-|Mario Fernández|DF|Spain|wiki=Mario Hernández Fernández|club=Recreativo
+-|Sergio Benito|FW|Spain|wiki=Sergio Benito Crujera|club=Barakaldo

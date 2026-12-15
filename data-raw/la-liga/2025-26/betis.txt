@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Real_Betis_season
+# verified: false
+# captain: Héctor Bellerín
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Álvaro Valles|GK|Spain|wiki=Álvaro Valles
+2|Héctor Bellerín|DF|Spain|wiki=Héctor Bellerín
+3|Diego Llorente|DF|Spain|wiki=Diego Llorente
+4|Natan|DF|Brazil|wiki=Natan (footballer, born 2001)
+5|Marc Bartra|DF|Spain|wiki=Marc Bartra
+6|Sergi Altimira|MF|Spain|wiki=Sergi Altimira
+7|Antony|FW|Brazil|wiki=Antony (footballer, born 2000)
+8|Pablo Fornals|MF|Spain|wiki=Pablo Fornals
+9|Chimy Ávila|FW|Argentina|wiki=Chimy Ávila
+10|Abde Ezzalzouli|FW|Morocco|wiki=Abde Ezzalzouli
+11|Cédric Bakambu|FW|DR Congo|wiki=Cédric Bakambu
+12|Ricardo Rodriguez|DF|Switzerland|wiki=Ricardo Rodriguez (footballer)
+13|Adrián|GK|Spain|wiki=Adrián (footballer)
+14|Sofyan Amrabat|MF|Morocco|wiki=Sofyan Amrabat|club=Fenerbahçe
+15|Álvaro Fidalgo|MF|Mexico|wiki=Álvaro Fidalgo
+16|Valentín Gómez|DF|Argentina|wiki=Valentín Gómez
+17|Rodrigo Riquelme|FW|Spain|wiki=Rodrigo Riquelme (footballer, born 2000)
+18|Nelson Deossa|MF|Colombia|wiki=Nelson Deossa
+19|Cucho Hernández|FW|Colombia|wiki=Cucho Hernández
+20|Giovani Lo Celso|MF|Argentina|wiki=Giovani Lo Celso
+21|Marc Roca|MF|Spain|wiki=Marc Roca
+22|Isco|MF|Spain|wiki=Isco
+23|Junior Firpo|DF|Dominican Republic|wiki=Junior Firpo
+24|Aitor Ruibal|FW|Spain|wiki=Aitor Ruibal
+25|Pau López|GK|Spain|wiki=Pau López
+27|José Antonio Morante|FW|Spain|wiki=José Antonio Morante (footballer, born 2007)
+36|Darling Bladi|DF|France|wiki=Darling Bladi
+37|Dani Pérez|MF|Spain|wiki=Dani Pérez (footballer)
+40|Ángel Ortiz|DF|Spain|wiki=Ángel Ortiz (footballer, born 2004)
+50|Iván Corralejo|MF|Spain|wiki=Iván Corralejo
+52|Pablo García|FW|Spain|wiki=Pablo García (footballer, born 2006)
+[loaned-out]
+-|Gonzalo Petit|FW|Uruguay|wiki=Gonzalo Petit|club=Granada
+-|Guilherme Fernandes|GK|Portugal|wiki=Guilherme Fernandes|club=Valladolid
+-|Iker Losada|FW|Spain|wiki=Iker Losada|club=Levante
+-|Lamine Gueye|MF|Spain|wiki=Mamadou Lamine Gueye|club=Ourense
+-|Mateo Flores|MF|Spain|wiki=Mateo Flores (footballer)|club=Arouca
+-|Nobel Mendy|DF|Senegal|wiki=Nobel Mendy|club=Rayo Vallecano
+-|Sergio Arribas|DF|Spain|wiki=Sergio Arribas (footballer, born 2003)|club=Huesca

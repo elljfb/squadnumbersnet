@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_VfB_Stuttgart_season
+# verified: false
+# captain: Marc-Oliver Kempf
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gregor Kobel|GK|Switzerland|wiki=Gregor Kobel
+2|Waldemar Anton|DF|Germany|wiki=Waldemar Anton
+3|Wataru Endo|MF|Japan|wiki=Wataru Endo
+4|Marc-Oliver Kempf|DF|Germany|wiki=Marc-Oliver Kempf
+5|Konstantinos Mavropanos|DF|Greece|wiki=Konstantinos Mavropanos|club=Arsenal
+6|Clinton Mola|MF|England|wiki=Clinton Mola
+7|Tanguy Coulibaly|FW|France|wiki=Tanguy Coulibaly
+8|Gonzalo Castro|MF|Germany|wiki=Gonzalo Castro
+9|Saša Kalajdžić|FW|Austria|wiki=Saša Kalajdžić
+10|Daniel Didavi|MF|Germany|wiki=Daniel Didavi
+11|Erik Thommy|MF|Germany|wiki=Erik Thommy
+13|Jens Grahl|GK|Germany|wiki=Jens Grahl
+14|Silas|FW|DR Congo|wiki=Silas Katompa Mvumpa
+15|Pascal Stenzel|DF|Germany|wiki=Pascal Stenzel
+16|Atakan Karazor|MF|Germany|wiki=Atakan Karazor
+17|Maxime Awoudja|DF|Germany|wiki=Maxime Awoudja
+18|Hamadi Al Ghaddioui|FW|Germany|wiki=Hamadi Al Ghaddioui
+19|Darko Churlinov|MF|North Macedonia|wiki=Darko Churlinov
+20|Philipp Förster|MF|Germany|wiki=Philipp Förster
+21|Philipp Klement|MF|Germany|wiki=Philipp Klement
+22|Nicolás González|FW|Argentina|wiki=Nicolás González (footballer, born 1998)
+23|Orel Mangala|MF|Belgium|wiki=Orel Mangala
+24|Borna Sosa|DF|Croatia|wiki=Borna Sosa
+25|Lilian Egloff|MF|Germany|wiki=Lilian Egloff
+26|Antonis Aidonis|DF|Germany|wiki=Antonis Aidonis
+29|Momo Cissé|FW|Guinea|wiki=Momo Cissé
+30|Roberto Massimo|FW|Germany|wiki=Roberto Massimo
+31|Mateo Klimowicz|MF|Germany|wiki=Mateo Klimowicz
+32|Naouirou Ahamada|MF|France|wiki=Naouirou Ahamada|club=Juventus
+33|Fabian Bredlow|GK|Germany|wiki=Fabian Bredlow
+35|Marcin Kamiński|DF|Poland|wiki=Marcin Kamiński
+36|Luca Mack|DF|Germany|wiki=Luca Mack
+39|Ailton|DF|Brazil|wiki=Ailton Ferreira Silva
+44|Mohamed Sankoh|MF|Netherlands|wiki=Mohamed Sankoh
+[loaned-out]
+-|Nikolas Nartey|MF|Denmark|wiki=Nikolas Nartey|club=SV Sandhausen
+-|Pablo Maffeo|DF|Spain|wiki=Pablo Maffeo|club=SD Huesca

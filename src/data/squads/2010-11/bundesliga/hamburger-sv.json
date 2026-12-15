@@ -1,0 +1,179 @@
+{
+  "season": "2010-11",
+  "competition": "bundesliga",
+  "team": "hamburger-sv",
+  "source": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Hamburger_SV_season",
+  "verified": false,
+  "captain": "468wf6",
+  "entries": [
+    {
+      "number": 1,
+      "player": "kxa7s4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "scbqk7",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "468wf6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "b83wrt",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "8rw9n2",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "pqm5nv",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kmcksx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "tkqj3y",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "hq7b4g",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "heqppa",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "batbfg",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "mah3zy",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "c6yk6g",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dgnt6p",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "rfc3gn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "hzhzpx",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "fjreat",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "x8z74b",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "xjcag4",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "36qxna",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "qz8jsn",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "cj4b3k",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "e2yhcr",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "j8h65c",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "52vrwh",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "rvv6gf",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "x5gkmk",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "pqzp5a",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "6wzv5b",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "ffyrv3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "shrv8e",
+      "status": "left",
+      "otherClub": "Lille",
+      "otherTeam": "lille"
+    },
+    {
+      "number": 12,
+      "player": "pfdn4b",
+      "status": "left",
+      "otherClub": "SV Ried"
+    },
+    {
+      "number": 41,
+      "player": "s9y55q",
+      "status": "left",
+      "otherClub": "Willem II"
+    }
+  ]
+}

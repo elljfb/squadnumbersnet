@@ -1,0 +1,166 @@
+{
+  "season": "2012-13",
+  "competition": "la-liga",
+  "team": "mallorca",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_RCD_Mallorca_season",
+  "verified": false,
+  "captain": "xdqy6s",
+  "entries": [
+    {
+      "number": 1,
+      "player": "nm6ncz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "h4c9eh",
+      "status": "squad",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 3,
+      "player": "6r4r43",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "svm92v",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "39vk7k",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "8r2fhw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sdjkbz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c3wv2h",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mynbx8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "28tcdn",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "cyjxtr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "rp73ap",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "d839tc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "maq736",
+      "status": "squad",
+      "otherClub": "1. FC Köln",
+      "otherTeam": "koln"
+    },
+    {
+      "number": 16,
+      "player": "xdqy6s",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ma5b2r",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "csm9ky",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ca5rft",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ddxr4d",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 21,
+      "player": "jzc7v6",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "je5bcs",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "f4e93k",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "7fsfsf",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 25,
+      "player": "z788fx",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "echaz8",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "wwpdjy",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wfapek",
+      "status": "loaned-out",
+      "otherClub": "Gamba Osaka"
+    },
+    {
+      "number": null,
+      "player": "dk5r9t",
+      "status": "loaned-out",
+      "otherClub": "Heerenveen"
+    },
+    {
+      "number": null,
+      "player": "skedp7",
+      "status": "loaned-out",
+      "otherClub": "Standard Liège"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Deportivo_Alav%C3%A9s_season
+# verified: false
+# captain: Manu García
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Fernando Pacheco|GK|Spain|wiki=Fernando Pacheco Flores
+2|Carlos Vigaray|DF|Spain|wiki=Carlos Vigaray
+3|Rubén Duarte|DF|Spain|wiki=Rubén Duarte
+4|Alexis|DF|Spain|wiki=Alexis (footballer, born 1985)
+5|Víctor Laguardia|DF|Spain|wiki=Víctor Laguardia
+6|Guillermo Maripán|DF|Chile|wiki=Guillermo Maripán
+7|Rubén Sobrino|FW|Spain|wiki=Rubén Sobrino
+8|Aleksandar Katai|MF|Serbia|wiki=Aleksandar Katai
+9|Christian Santos|FW|Venezuela|wiki=Christian Santos
+10|John Guidetti|FW|Sweden|wiki=John Guidetti|club=Celta Vigo
+10|Óscar Romero|MF|Paraguay|wiki=Óscar Romero (footballer)
+11|Ibai|MF|Spain|wiki=Ibai Gómez
+12|Rodrigo Ely|DF|Brazil|wiki=Rodrigo Ely
+12|Sergio Llamas|MF|Spain|wiki=Sergio Llamas
+13|Antonio Sivera|GK|Spain|wiki=Antonio Sivera
+14|Burgui|FW|Spain|wiki=Burgui
+15|Bojan|FW|Spain|wiki=Bojan Krkić|club=Stoke City
+16|Daniel Torres|MF|Colombia|wiki=Daniel Alejandro Torres
+17|Alfonso Pedraza|MF|Spain|wiki=Alfonso Pedraza|club=Villarreal
+18|Tomás Pina|MF|Spain|wiki=Tomás Pina Isla|club=Club Brugge
+19|Manu García|MF|Spain|wiki=Manu García (footballer, born 1986)
+20|Héctor|DF|Spain|wiki=Héctor Hernández Ortega|club=Real Sociedad
+21|Enzo Fernández|MF|France|wiki=Enzo Zidane
+21|Hernán Pérez|MF|Paraguay|wiki=Hernán Pérez (footballer, born 1989)|club=Espanyol
+22|Mubarak Wakaso|MF|Ghana|wiki=Mubarak Wakaso
+23|Álvaro Medrán|MF|Spain|wiki=Álvaro Medrán|club=Valencia
+23|Nenad Krstičić|MF|Serbia|wiki=Nenad Krstičić
+24|Munir|FW|Spain|wiki=Munir El Haddadi|club=Barcelona
+26|Adrián Diéguez|DF|Spain|wiki=Adrián Diéguez
+27|Einar Galilea|DF|Spain|wiki=Einar Galilea
+28|Víctor López|MF|Spain|wiki=Víctor López Ibáñez
+29|Ermedin Demirović|FW|Bosnia and Herzegovina|wiki=Ermedin Demirović
+32|Martín Aguirregabiria|DF|Spain|wiki=Martín Aguirregabiria
+[loaned-out]
+-|Anderson Emanuel|FW|Angola|wiki=Anderson Emanuel|club=Rudeš
+-|Antonio Cristian|DF|Spain|wiki=Antonio Cristian Glauder García|club=Rudeš
+-|Juanan Entrena|MF|Spain|wiki=Juanan Entrena|club=Rudeš
+-|Nando|MF|Spain|wiki=Fernando García Puchades|club=Lorca

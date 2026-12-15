@@ -1,0 +1,227 @@
+{
+  "season": "2018-19",
+  "competition": "ligue-1",
+  "team": "saint-etienne",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_AS_Saint-%C3%89tienne_season",
+  "verified": false,
+  "captain": "xtfhpc",
+  "entries": [
+    {
+      "number": 1,
+      "player": "q825d4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "dkcq4y",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cw9xb3",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "97cqfa",
+      "status": "squad",
+      "otherClub": "Tigres"
+    },
+    {
+      "number": 6,
+      "player": "n4yvsz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "bn28jh",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5deeew",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jhf4pg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "b4ynfp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cgepft",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "t4pxj8",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "m5srdz",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "9kkca8",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "8m2c7e",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fzfgrd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ebzqc7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "gadayg",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fpnxmj",
+      "status": "squad",
+      "otherClub": "Guingamp",
+      "otherTeam": "guingamp"
+    },
+    {
+      "number": 21,
+      "player": "g486dp",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4x2abx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "sgk5v9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xtfhpc",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xgz9x5",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "z7gfxg",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bya54m",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "78894q",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "74zgda",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "drbamz",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "pxdp28",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "gjvfbw",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "qj5jjd",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "m7nd5s",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "eqzzzh",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "epxyac",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4tcg7t",
+      "status": "loaned-out",
+      "otherClub": "Mouscron"
+    },
+    {
+      "number": null,
+      "player": "pmz99p",
+      "status": "loaned-out",
+      "otherClub": "Pau"
+    },
+    {
+      "number": null,
+      "player": "vsef6h",
+      "status": "loaned-out",
+      "otherClub": "Metz",
+      "otherTeam": "metz"
+    },
+    {
+      "number": null,
+      "player": "etcj47",
+      "status": "loaned-out",
+      "otherClub": "CSKA Sofia"
+    },
+    {
+      "number": null,
+      "player": "n2f77v",
+      "status": "loaned-out",
+      "otherClub": "Hamburger SV",
+      "otherTeam": "hamburger-sv"
+    },
+    {
+      "number": null,
+      "player": "mf859w",
+      "status": "loaned-out",
+      "otherClub": "FC Utrecht"
+    },
+    {
+      "number": null,
+      "player": "rd2cvv",
+      "status": "loaned-out",
+      "otherClub": "L'Entente SSG"
+    }
+  ]
+}

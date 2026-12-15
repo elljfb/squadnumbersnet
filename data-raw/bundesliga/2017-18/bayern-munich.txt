@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_FC_Bayern_Munich_season
+# verified: false
+# captain: Manuel Neuer
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manuel Neuer|GK|Germany|wiki=Manuel Neuer
+2|Sandro Wagner|FW|Germany|wiki=Sandro Wagner
+4|Niklas Süle|DF|Germany|wiki=Niklas Süle
+5|Mats Hummels|DF|Germany|wiki=Mats Hummels
+6|Thiago|MF|Spain|wiki=Thiago Alcântara
+7|Franck Ribéry|MF|France|wiki=Franck Ribéry
+8|Javi Martínez|DF|Spain|wiki=Javi Martínez
+9|Robert Lewandowski|FW|Poland|wiki=Robert Lewandowski
+10|Arjen Robben|MF|Netherlands|wiki=Arjen Robben
+11|James Rodríguez|MF|Colombia|wiki=James Rodríguez|club=Real Madrid
+13|Rafinha|DF|Brazil|wiki=Rafinha (footballer, born 1985)
+14|Juan Bernat|DF|Spain|wiki=Juan Bernat
+15|Lukas Mai|DF|Germany|wiki=Lukas Mai
+16|Meritan Shabani|MF|Germany|wiki=Meritan Shabani
+17|Jérôme Boateng|DF|Germany|wiki=Jérôme Boateng
+18|Franck Evina|FW|Germany|wiki=Franck Evina
+19|Sebastian Rudy|MF|Germany|wiki=Sebastian Rudy
+20|Felix Götze|DF|Germany|wiki=Felix Götze
+22|Tom Starke|GK|Germany|wiki=Tom Starke
+23|Arturo Vidal|MF|Chile|wiki=Arturo Vidal
+24|Corentin Tolisso|MF|France|wiki=Corentin Tolisso
+25|Thomas Müller|FW|Germany|wiki=Thomas Müller
+26|Sven Ulreich|GK|Germany|wiki=Sven Ulreich
+27|David Alaba|DF|Austria|wiki=David Alaba
+29|Kingsley Coman|MF|France|wiki=Kingsley Coman
+30|Niklas Dorsch|MF|Germany|wiki=Niklas Dorsch
+32|Joshua Kimmich|DF|Germany|wiki=Joshua Kimmich
+36|Christian Früchtl|GK|Germany|wiki=Christian Früchtl
+40|Fabian Benko|MF|Germany|wiki=Fabian Benko

@@ -1,0 +1,187 @@
+{
+  "season": "2012-13",
+  "competition": "serie-a",
+  "team": "lazio",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_SS_Lazio_season",
+  "verified": false,
+  "captain": "x3pgdm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "wapw6x",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "4pxzkt",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "n5hwsc",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "p5f84h",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "x3pgdm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ja5pty",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "928dvd",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2dyenq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "htrqrj",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "9fqdmq",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "886ay2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ct6ahm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "mrybq7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "zgr4h2",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "fqbr44",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "4kk7bz",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7zdbw3",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rq9p9x",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wcj5tk",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "qa7m9a",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ypn5np",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "392gjv",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "9admwy",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "dgw59b",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "q9sfmz",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "kfwffg",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "dbwxtk",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "mnc9y9",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "mn97gp",
+      "status": "squad"
+    },
+    {
+      "number": 84,
+      "player": "fdehyg",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "ar8npd",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 95,
+      "player": "2fa7zq",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "g8hs5y",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7kzf3r",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "2yf9va",
+      "status": "squad"
+    }
+  ]
+}

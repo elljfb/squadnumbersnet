@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Association_Sportive_de_Monaco_Football_Club_1997-1998
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Fabien Barthez|GK|France|wiki=Fabien Barthez
+2|Lilian Martin|DF|France|wiki=Lilian Martin
+3|Christophe Pignol|DF|France|wiki=Christophe Pignol
+4|Martin Djetou|DF|France|wiki=Martin Djetou
+5|Franck Dumas|DF|France|wiki=Franck Dumas
+6|Djibril Diawara|MF|Senegal|wiki=Djibril Diawara
+7|John Collins|MF|Scotland|wiki=John Collins (footballer, born 1968)
+8|Ali Benarbia|MF|Algeria|wiki=Ali Benarbia
+9|David Trezeguet|FW|France|wiki=David Trezeguet
+10|Japhet N'Doram|FW|Chad|wiki=Japhet N'Doram
+11|Stéphane Carnot|MF|France|wiki=Stéphane Carnot
+12|Thierry Henry|FW|France|wiki=Thierry Henry
+14|Fabien Lefèvre|MF|France
+15|Sylvain Legwinski|MF|France|wiki=Sylvain Legwinski
+16|Stéphane Porato|GK|France|wiki=Stéphane Porato
+17|Philippe Léonard|DF|Belgium|wiki=Philippe Léonard
+18|Costinha|MF|Portugal|wiki=Costinha
+19|Willy Sagnol|DF|France|wiki=Willy Sagnol
+20|Ali Maboula Lukunku|FW|DR Congo
+21|Mohammed Konjic|DF|Bosnia and Herzegovina
+22|Robert Špehar|FW|Croatia|wiki=Robert Špehar
+23|Bruno Irles|DF|France|wiki=Bruno Irles
+24|Victor Ikpeba|FW|Nigeria|wiki=Victor Ikpeba
+25|Salif Diao|MF|Senegal|wiki=Salif Diao
+26|Moussa N'Diaye|FW|Senegal|wiki=Moussa N'Diaye (footballer, born 1979)
+28|Philippe Christanval|DF|France|wiki=Philippe Christanval
+29|David Di Tommaso|DF|France|wiki=David Di Tommaso
+30|Tony Sylva|GK|Senegal|wiki=Tony Sylva
+31|Ludovic Giuly|MF|France|wiki=Ludovic Giuly
+32|Uliano Courville|MF|France

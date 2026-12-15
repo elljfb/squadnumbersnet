@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Aston_Villa_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+2|Alan Hutton|DF|Scotland|wiki=Alan Hutton
+4|Ron Vlaar|DF|Netherlands|wiki=Ron Vlaar
+5|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne
+6|Ciaran Clark|DF|Republic of Ireland|wiki=Ciaran Clark
+7|Stephen Ireland|MF|Republic of Ireland|wiki=Stephen Ireland
+8|Karim El Ahmadi|MF|Morocco|wiki=Karim El Ahmadi
+9|Darren Bent|FW|England|wiki=Darren Bent
+10|Charles N'Zogbia|MF|France|wiki=Charles N'Zogbia
+11|Gabriel Agbonlahor|FW|England|wiki=Gabriel Agbonlahor
+12|Marc Albrighton|MF|England|wiki=Marc Albrighton
+14|Brett Holman|MF|Australia|wiki=Brett Holman
+15|Ashley Westwood|MF|England|wiki=Ashley Westwood (footballer, born 1990)
+16|Fabian Delph|MF|England|wiki=Fabian Delph
+17|Jean Makoun|MF|Cameroon|wiki=Jean Makoun
+18|Yacouba Sylla|MF|Mali|wiki=Yacouba Sylla
+19|Stiliyan Petrov|MF|Bulgaria|wiki=Stiliyan Petrov
+20|Christian Benteke|FW|Belgium|wiki=Christian Benteke
+21|Jordan Bowery|FW|England|wiki=Jordan Bowery
+22|Brad Guzan|GK|United States|wiki=Brad Guzan
+23|Nathan Delfouneso|FW|England|wiki=Nathan Delfouneso
+24|Simon Dawkins|FW|England|wiki=Simon Dawkins
+25|Barry Bannan|MF|Scotland|wiki=Barry Bannan
+26|Andreas Weimann|FW|Austria|wiki=Andreas Weimann
+27|Joe Bennett|DF|England|wiki=Joe Bennett (footballer)
+29|Enda Stevens|DF|Republic of Ireland|wiki=Enda Stevens
+30|Eric Lichaj|DF|United States|wiki=Eric Lichaj
+31|Chris Herd|MF|Australia|wiki=Chris Herd
+32|Nathan Baker|DF|England|wiki=Nathan Baker (footballer)
+33|Andy Marshall|GK|England|wiki=Andy Marshall
+34|Matthew Lowton|DF|England|wiki=Matthew Lowton
+36|Graham Burke|FW|Republic of Ireland|wiki=Graham Burke
+37|Derrick Williams|DF|Republic of Ireland|wiki=Derrick Williams (footballer)
+38|Gary Gardner|MF|England|wiki=Gary Gardner
+39|Benjamin Siegrist|GK|Switzerland|wiki=Benjamin Siegrist
+40|Samir Carruthers|MF|Republic of Ireland|wiki=Samir Carruthers

@@ -1,0 +1,201 @@
+{
+  "season": "2010-11",
+  "competition": "premier-league",
+  "team": "blackpool",
+  "source": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Blackpool_F.C._season",
+  "verified": false,
+  "captain": "jhah7w",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jrkdcm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hpax8h",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "y8rzz8",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qrma3m",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "6zxm5f",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bcf4xv",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "bdahb3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "2bj5vg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "tbsmaq",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "dp2xdr",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "bk9snp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "n6t6fc",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "rn97j6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "2xgxz4",
+      "status": "squad",
+      "otherClub": "Derby County",
+      "otherTeam": "derby-county"
+    },
+    {
+      "number": 17,
+      "player": "23qqnb",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "p8q635",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8tfxj3",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xn6wtv",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "b95b9a",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "e9e48d",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "7d556c",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "jhah7w",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "hkmp3m",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "s6hrey",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "3m588s",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "wx7xcz",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "kac3wv",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "yq33ap",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "s3qw75",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "frqq4x",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "vchac9",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "gjj3qm",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "s4z9e6",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "zerx5h",
+      "status": "squad",
+      "otherClub": "Zenit Saint Petersburg"
+    },
+    {
+      "number": 42,
+      "player": "9dfgwn",
+      "status": "squad",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 43,
+      "player": "rjgeg4",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "ppb33m",
+      "status": "squad",
+      "otherClub": "Rangers"
+    }
+  ]
+}

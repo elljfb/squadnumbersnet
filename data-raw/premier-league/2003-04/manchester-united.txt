@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Fabien Barthez|GK|France|wiki=Fabien Barthez
+2|Gary Neville|DF|England|wiki=Gary Neville
+3|Phil Neville|DF|England|wiki=Phil Neville
+5|Rio Ferdinand|DF|England|wiki=Rio Ferdinand
+6|Wes Brown|DF|England|wiki=Wes Brown
+7|Cristiano Ronaldo|MF|Portugal|wiki=Cristiano Ronaldo
+8|Nicky Butt|MF|England|wiki=Nicky Butt
+9|Louis Saha|FW|France|wiki=Louis Saha
+10|Ruud van Nistelrooy|FW|Netherlands|wiki=Ruud van Nistelrooy
+11|Ryan Giggs|MF|Wales|wiki=Ryan Giggs
+12|David Bellion|FW|France|wiki=David Bellion
+13|Roy Carroll|GK|Northern Ireland|wiki=Roy Carroll
+14|Tim Howard|GK|United States|wiki=Tim Howard
+15|Kléberson|MF|Brazil|wiki=José Kléberson
+16|Roy Keane|MF|Republic of Ireland|wiki=Roy Keane
+17|Ricardo|GK|Spain|wiki=Ricardo López Felipe
+18|Paul Scholes|MF|England|wiki=Paul Scholes
+19|Eric Djemba-Djemba|MF|Cameroon|wiki=Eric Djemba-Djemba
+20|Ole Gunnar Solskjær|FW|Norway|wiki=Ole Gunnar Solskjær
+21|Diego Forlán|FW|Uruguay|wiki=Diego Forlán
+22|John O'Shea|DF|Republic of Ireland|wiki=John O'Shea
+23|Kieran Richardson|MF|England|wiki=Kieran Richardson
+24|Darren Fletcher|MF|Scotland|wiki=Darren Fletcher
+25|Quinton Fortune|MF|South Africa|wiki=Quinton Fortune
+26|Danny Pugh|MF|England|wiki=Danny Pugh
+27|Mikaël Silvestre|DF|France|wiki=Mikaël Silvestre
+32|Eddie Johnson|FW|England|wiki=Eddie Johnson (English footballer)
+33|Chris Eagles|MF|England|wiki=Chris Eagles
+34|Phil Bardsley|DF|England|wiki=Phil Bardsley
+36|Daniel Nardiello|FW|England|wiki=Daniel Nardiello
+39|Paul Tierney|DF|Republic of Ireland|wiki=Paul Tierney (footballer)

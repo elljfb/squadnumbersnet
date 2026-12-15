@@ -1,0 +1,219 @@
+{
+  "season": "2013-14",
+  "competition": "la-liga",
+  "team": "valencia",
+  "source": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Valencia_CF_season",
+  "verified": false,
+  "captain": "an35pw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "g8ncjy",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kyqewh",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "w67hz7",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "csz7sp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "k5st56",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "9r5p6n",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vmmy5e",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 7,
+      "player": "z8gsjp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "nmpyqk",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wk845h",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "t62268",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "vmkv5f",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4ex8jq",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "c3bzf9",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "an35pw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "4jrkqw",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "dzz268",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ahfghx",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "tmxgdw",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 17,
+      "player": "8kqqbf",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dgyx2z",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "q68djf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "hn4dw4",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9q2h88",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2w65d4",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "a6keeg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "a5vqd5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jt9kng",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "bs6mj2",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "s2v4ya",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "2dnpf5",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "zbdnyr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "hgd5se",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9v7zp4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "t7paf3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wbz7db",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cf8yq8",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "69x7kc",
+      "status": "loaned-out",
+      "otherClub": "Liverpool",
+      "otherTeam": "liverpool"
+    },
+    {
+      "number": null,
+      "player": "wj5xeg",
+      "status": "loaned-out",
+      "otherClub": "Elche",
+      "otherTeam": "elche"
+    },
+    {
+      "number": null,
+      "player": "x4m7hk",
+      "status": "loaned-out",
+      "otherClub": "Atlético Mineiro"
+    }
+  ]
+}

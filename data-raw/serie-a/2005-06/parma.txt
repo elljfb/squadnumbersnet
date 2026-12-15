@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Parma_Football_Club_2005-2006
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Alfonso De Lucia|GK|Italy|wiki=Alfonso De Lucia
+2|Ferdinand Coly|DF|Senegal|wiki=Ferdinand Coly
+3|Giuseppe Cardone|DF|Italy|wiki=Giuseppe Cardone
+4|Daniele Dessena|MF|Italy|wiki=Daniele Dessena
+5|Daniele Bonera|DF|Italy|wiki=Daniele Bonera
+6|Jorge Bolaño|MF|Colombia|wiki=Jorge Bolaño
+7|Luca Bucci|GK|Italy|wiki=Luca Bucci
+9|Bernardo Corradi|FW|Italy|wiki=Bernardo Corradi
+10|Domenico Morfeo|MF|Italy|wiki=Domenico Morfeo
+13|Vincenzo Grella|MF|Australia|wiki=Vince Grella
+14|Matteo Contini|DF|Italy|wiki=Matteo Contini
+15|Filippo Savi|MF|Italy|wiki=Filippo Savi
+16|Francesco Ruopolo|FW|Italy|wiki=Francesco Ruopolo
+17|Marco Rossi|DF|Italy|wiki=Marco Rossi (footballer, born 1987)
+19|Andrea Pisanu|MF|Italy|wiki=Andrea Pisanu
+21|Luca Cigarini|MF|Italy|wiki=Luca Cigarini
+23|Mark Bresciano|MF|Australia|wiki=Mark Bresciano
+24|Fernando Couto|DF|Portugal|wiki=Fernando Couto
+26|Damiano Ferronetti|DF|Italy|wiki=Damiano Ferronetti
+27|Matteo Mandorlini|MF|Italy|wiki=Matteo Mandorlini
+28|Paolo Cannavaro|DF|Italy|wiki=Paolo Cannavaro
+29|Ibrahima Sory Camara|DF|Guinea|wiki=Ibrahima Camara (footballer, born 1985)
+30|Fábio Simplício|MF|Brazil|wiki=Fábio Simplício
+32|Marco Marchionni|MF|Italy|wiki=Marco Marchionni
+33|Giovanni Pasquale|DF|Italy|wiki=Giovanni Pasquale
+34|Alessandro Bernardini|DF|Italy|wiki=Alessandro Bernardini
+35|Daniele Paponi|FW|Italy|wiki=Daniele Paponi
+36|Marco Delvecchio|FW|Italy|wiki=Marco Delvecchio
+38|Filippo Mattiuzzo|DF|Italy
+99|Matteo Guardalben|GK|Italy|wiki=Matteo Guardalben
+[left]
+18|Zlatko Dedič|FW|Slovenia|wiki=Zlatko Dedić
+22|Cristiano Lupatelli|GK|Italy|wiki=Cristiano Lupatelli
+24|Sebastiano Siviglia|DF|Italy|wiki=Sebastiano Siviglia

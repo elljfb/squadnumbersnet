@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_VfL_Bochum_season
+# verified: false
+# captain: Anthony Losilla
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manuel Riemann|GK|Germany|wiki=Manuel Riemann
+2|Cristian Gamboa|DF|Costa Rica|wiki=Cristian Gamboa
+3|Danilo Soares|DF|Brazil|wiki=Danilo Soares
+4|Erhan Mašović|DF|Serbia|wiki=Erhan Mašović
+5|Jacek Góralski|MF|Poland|wiki=Jacek Góralski
+6|Patrick Osterhage|MF|Germany|wiki=Patrick Osterhage
+7|Kevin Stöger|MF|Austria|wiki=Kevin Stöger
+8|Anthony Losilla|MF|France|wiki=Anthony Losilla
+9|Simon Zoller|FW|Germany|wiki=Simon Zoller
+10|Philipp Förster|MF|Germany|wiki=Philipp Förster
+11|Takuma Asano|FW|Japan|wiki=Takuma Asano
+14|Tim Oermann|DF|Germany|wiki=Tim Oermann
+16|Kostas Stafylidis|DF|Greece|wiki=Kostas Stafylidis
+17|Gerrit Holtmann|FW|Philippines|wiki=Gerrit Holtmann
+18|Jordi Osei-Tutu|DF|England|wiki=Jordi Osei-Tutu
+20|Ivan Ordets|DF|Ukraine|wiki=Ivan Ordets|club=Dynamo Moscow
+21|Michael Esser|GK|Germany|wiki=Michael Esser
+22|Christopher Antwi-Adjei|MF|Ghana|wiki=Christopher Antwi-Adjei
+23|Saidy Janko|DF|Gambia|wiki=Saidy Janko|club=Real Valladolid
+24|Vasilios Lampropoulos|DF|Greece|wiki=Vasilios Lampropoulos
+25|Mohammed Tolba|DF|Germany
+26|Marko Johansson|GK|Sweden|wiki=Marko Johansson|club=Hamburger SV
+28|Pierre Kunde|MF|Cameroon|wiki=Pierre Kunde|club=Olympiacos
+29|Moritz Broschinski|FW|Germany|wiki=Moritz Broschinski
+30|Dominique Heintz|DF|Germany|wiki=Dominique Heintz|club=Union Berlin
+31|Keven Schlotterbeck|DF|Germany|wiki=Keven Schlotterbeck|club=SC Freiburg
+32|Tarsis Bonga|FW|Germany|wiki=Tarsis Bonga
+33|Philipp Hofmann|FW|Germany|wiki=Philipp Hofmann
+34|Paul Grave|GK|Germany
+35|Silvère Ganvoula|FW|Congo|wiki=Silvère Ganvoula
+38|Jannes Horn|DF|Germany|wiki=Jannes Horn
+39|Lys Mousset|FW|France|wiki=Lys Mousset
+[loaned-out]
+-|Luis Hartwig|FW|Germany|wiki=Luis Hartwig|club=St. Pölten
+-|Moritz Römling|DF|Germany|wiki=Moritz Römling|club=RW Essen

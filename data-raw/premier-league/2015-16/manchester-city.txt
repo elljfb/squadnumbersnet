@@ -1,0 +1,30 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Joe Hart|GK|England|wiki=Joe Hart
+3|Bacary Sagna|DF|France|wiki=Bacary Sagna
+4|Vincent Kompany|DF|Belgium|wiki=Vincent Kompany
+5|Pablo Zabaleta|DF|Argentina|wiki=Pablo Zabaleta
+6|Fernando|MF|Brazil|wiki=Fernando (footballer, born 1987)
+7|Raheem Sterling|FW|England|wiki=Raheem Sterling
+8|Samir Nasri|MF|France|wiki=Samir Nasri
+10|Sergio Agüero|FW|Argentina|wiki=Sergio Agüero
+11|Aleksandar Kolarov|DF|Serbia|wiki=Aleksandar Kolarov
+13|Willy Caballero|GK|Argentina|wiki=Willy Caballero
+14|Wilfried Bony|FW|Ivory Coast|wiki=Wilfried Bony
+15|Jesús Navas|FW|Spain|wiki=Jesús Navas
+17|Kevin De Bruyne|MF|Belgium|wiki=Kevin De Bruyne
+18|Fabian Delph|MF|England|wiki=Fabian Delph
+20|Eliaquim Mangala|DF|France|wiki=Eliaquim Mangala
+21|David Silva|MF|Spain|wiki=David Silva
+22|Gaël Clichy|DF|France|wiki=Gaël Clichy
+25|Fernandinho|MF|Brazil|wiki=Fernandinho (footballer, born May 1985)
+26|Martín Demichelis|DF|Argentina|wiki=Martín Demichelis
+27|Patrick Roberts|MF|England|wiki=Patrick Roberts
+28|Jason Denayer|DF|Belgium|wiki=Jason Denayer
+29|Richard Wright|GK|England|wiki=Richard Wright (footballer)
+30|Nicolás Otamendi|DF|Argentina|wiki=Nicolás Otamendi
+36|Bruno Zuculini|MF|Argentina|wiki=Bruno Zuculini
+42|Yaya Touré|MF|Ivory Coast|wiki=Yaya Touré
+72|Kelechi Iheanacho|FW|Nigeria|wiki=Kelechi Iheanacho

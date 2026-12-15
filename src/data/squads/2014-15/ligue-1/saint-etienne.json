@@ -1,0 +1,143 @@
+{
+  "season": "2014-15",
+  "competition": "ligue-1",
+  "team": "saint-etienne",
+  "source": "https://en.wikipedia.org/wiki/2014%E2%80%9315_AS_Saint-%C3%89tienne_season",
+  "verified": false,
+  "captain": "xtfhpc",
+  "entries": [
+    {
+      "number": 1,
+      "player": "gz65km",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "tfqjre",
+      "status": "squad",
+      "otherClub": "Cardiff City",
+      "otherTeam": "cardiff-city"
+    },
+    {
+      "number": 6,
+      "player": "sa76sv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ffdc4k",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "sfxvbk",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "k83y4e",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "g9r8qf",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "amqx2k",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "7tnxan",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "9bhf4d",
+      "status": "squad",
+      "otherClub": "Norwich"
+    },
+    {
+      "number": 14,
+      "player": "fqmd9b",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fzfgrd",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "thvm44",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "pceh7t",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "38fcas",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "g486dp",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4x2abx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "hza6he",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xtfhpc",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "dpewpc",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "zyc7ah",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8j7v28",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ck7qwj",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "74zgda",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ddajne",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ey9pqw",
+      "status": "squad"
+    }
+  ]
+}

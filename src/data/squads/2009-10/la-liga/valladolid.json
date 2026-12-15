@@ -1,0 +1,177 @@
+{
+  "season": "2009-10",
+  "competition": "la-liga",
+  "team": "valladolid",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Real_Valladolid_season",
+  "verified": false,
+  "captain": "ebxea3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "h3g3p7",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "q68djf",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ebxea3",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "2n87m2",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "vwfds3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "4jtyff",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 7,
+      "player": "qtbshk",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "cy8ej9",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ss2byy",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6ppzfs",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mqb23z",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "p6pn3s",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "w29989",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "apy8hm",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wb8aqr",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 16,
+      "player": "4ss8fz",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "w3fdkv",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kyjkrf",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "krzsd7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "vtmaqf",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2kapk7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "q6pbaz",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 23,
+      "player": "5n3try",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "cajw36",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "hxsmng",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "jn6yd8",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "8htf8c",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "wnpffy",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "m9tjvb",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "5986yq",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "szmpgr",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": null,
+      "player": "ayy5j3",
+      "status": "squad"
+    }
+  ]
+}

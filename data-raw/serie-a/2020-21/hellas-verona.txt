@@ -1,0 +1,54 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Hellas_Verona_FC_season
+# verified: false
+# captain: Miguel Veloso
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marco Silvestri|GK|Italy|wiki=Marco Silvestri
+3|Federico Dimarco|DF|Italy|wiki=Federico Dimarco|club=Inter Milan
+4|Miguel Veloso|MF|Portugal|wiki=Miguel Veloso
+5|Davide Faraoni|DF|Italy|wiki=Davide Faraoni
+6|Matteo Lovato|DF|Italy|wiki=Matteo Lovato
+7|Antonín Barák|MF|Czech Republic|wiki=Antonín Barák|club=Udinese
+8|Darko Lazović|MF|Serbia|wiki=Darko Lazović
+9|Eddie Salcedo|FW|Italy|wiki=Eddie Salcedo|club=Inter Milan
+10|Samuel Di Carmine|FW|Italy|wiki=Samuel Di Carmine
+11|Andrea Favilli|FW|Italy|wiki=Andrea Favilli (footballer)|club=Genoa
+12|Nicola Borghetto|GK|Italy|wiki=Nicola Borghetto
+13|Destiny Udogie|DF|Italy|wiki=Destiny Udogie
+14|Ivan Ilić|MF|Serbia|wiki=Ivan Ilić (footballer, born 2001)|club=Manchester City
+15|Mert Çetin|DF|Turkey|wiki=Mert Çetin|club=Roma
+17|Federico Ceccherini|DF|Italy|wiki=Federico Ceccherini|club=Fiorentina
+19|Kevin Rüegg|MF|Switzerland|wiki=Kevin Rüegg
+20|Mattia Zaccagni|MF|Italy|wiki=Mattia Zaccagni
+21|Koray Günter|DF|Germany|wiki=Koray Günter
+22|Alessandro Berardi|GK|Italy|wiki=Alessandro Berardi
+23|Giangiacomo Magnani|DF|Italy|wiki=Giangiacomo Magnani|club=Sassuolo
+24|Marco Benassi|MF|Italy|wiki=Marco Benassi|club=Fiorentina
+25|Ivor Pandur|GK|Croatia|wiki=Ivor Pandur
+26|Ronaldo Vieira|MF|England|wiki=Ronaldo Vieira (footballer, born 1998)|club=Sampdoria
+27|Paweł Dawidowicz|DF|Poland|wiki=Paweł Dawidowicz
+29|Ľubomír Tupta|FW|Slovakia|wiki=Ľubomír Tupta
+29|Nikola Kalinić|FW|Croatia|wiki=Nikola Kalinić (footballer)
+33|Alan Empereur|DF|Brazil|wiki=Alan Empereur
+33|Stefano Sturaro|MF|Italy|wiki=Stefano Sturaro|club=Genoa
+36|Bruno Amione|DF|Argentina|wiki=Bruno Amione
+40|Daniel Bessa|MF|Italy|wiki=Daniel Bessa
+45|Philip Yeboah|FW|Ghana|wiki=Philip Yeboah
+61|Adrien Tameze|MF|France|wiki=Adrien Tameze
+72|Andrea Danzi|MF|Italy|wiki=Andrea Danzi
+90|Ebrima Colley|FW|Gambia|wiki=Ebrima Colley|club=Atalanta
+92|Kevin Lasagna|FW|Italy|wiki=Kevin Lasagna|club=Udinese
+99|Lorenzo Bertini|FW|Italy|wiki=Lorenzo Bertini (footballer)
+[loaned-out]
+-|Adama Sane|FW|Senegal|wiki=Adama Sane|club=Mantova
+-|Antonino Ragusa|FW|Italy|wiki=Antonino Ragusa|club=Brescia
+-|Karim Laribi|MF|Tunisia|wiki=Karim Laribi|club=Reggiana
+-|Lucas Felippe|MF|Brazil|wiki=Lucas Felippe|club=Mantova
+-|Marash Kumbulla|DF|Albania|wiki=Marash Kumbulla|club=Roma
+-|Mariusz Stępiński|FW|Poland|wiki=Mariusz Stępiński|club=Lecce
+-|Mattia Chiesa|GK|Italy|wiki=Mattia Chiesa|club=Virtus Verona
+-|Michele Vano|FW|Italy|wiki=Michele Vano|club=Perugia
+-|Nicolò Casale|DF|Italy|wiki=Nicolò Casale|club=Empoli
+-|Nunzio Brandi|MF|Italy|club=Turris
+-|Rayyan Baniya|DF|Italy|wiki=Rayyan Baniya|club=Mantova
+-|Salvatore Bocchetti|DF|Italy|wiki=Salvatore Bocchetti|club=Pescara

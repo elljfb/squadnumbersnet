@@ -1,0 +1,229 @@
+{
+  "season": "2019-20",
+  "competition": "la-liga",
+  "team": "valladolid",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Real_Valladolid_season",
+  "verified": false,
+  "captain": "m26ne6",
+  "entries": [
+    {
+      "number": 1,
+      "player": "m26ne6",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nwnzep",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 3,
+      "player": "a4bhjf",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "48trmt",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "je4j7k",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "57ajq5",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "p4ye2a",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "stya7d",
+      "status": "squad",
+      "otherClub": "Getafe",
+      "otherTeam": "getafe"
+    },
+    {
+      "number": 7,
+      "player": "8hta7a",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "y4nspz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "crfqf8",
+      "status": "squad",
+      "otherClub": "Palmeiras"
+    },
+    {
+      "number": 9,
+      "player": "scsnas",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 10,
+      "player": "j89bqw",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jca2e2",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hk7n3y",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "wjqr6v",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "fma42j",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3g52bj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wx8hbg",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mqxc2p",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8sn874",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "4a6m6t",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2yerdg",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "r5eset",
+      "status": "squad",
+      "otherClub": "Everton",
+      "otherTeam": "everton"
+    },
+    {
+      "number": 21,
+      "player": "a5vqd5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7mxt3n",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qbphsp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "zg9gad",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "232gzb",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ksd8tb",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "f5krmw",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "qytdzx",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "e56y96",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "77c7zy",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "q3hdse",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "etayxc",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "6hx2ks",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9ayt8j",
+      "status": "loaned-out",
+      "otherClub": "Badajoz"
+    },
+    {
+      "number": null,
+      "player": "kxpmwn",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "5s5wcg",
+      "status": "loaned-out",
+      "otherClub": "Racing Santander",
+      "otherTeam": "racing-santander"
+    },
+    {
+      "number": null,
+      "player": "6hcdfh",
+      "status": "loaned-out",
+      "otherClub": "Fuenlabrada"
+    }
+  ]
+}

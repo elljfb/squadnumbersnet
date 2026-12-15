@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Tottenham_Hotspur_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Heurelho Gomes|GK|Brazil|wiki=Heurelho Gomes
+2|Alan Hutton|DF|Scotland|wiki=Alan Hutton
+3|Gareth Bale|DF|Wales|wiki=Gareth Bale
+4|Didier Zokora|MF|Ivory Coast|wiki=Didier Zokora
+5|David Bentley|MF|England|wiki=David Bentley
+6|Tom Huddlestone|MF|England|wiki=Tom Huddlestone
+7|Aaron Lennon|MF|England|wiki=Aaron Lennon
+8|Jermaine Jenas|MF|England|wiki=Jermaine Jenas
+9|Dimitar Berbatov|FW|Bulgaria|wiki=Dimitar Berbatov
+9|Roman Pavlyuchenko|FW|Russia|wiki=Roman Pavlyuchenko
+10|Darren Bent|FW|England|wiki=Darren Bent
+11|Gilberto|MF|Brazil|wiki=Gilberto (footballer, born 1976)
+12|Wilson Palacios|MF|Honduras|wiki=Wilson Palacios
+14|Luka Modrić|MF|Croatia|wiki=Luka Modrić
+15|Robbie Keane|FW|Republic of Ireland|wiki=Robbie Keane
+16|Chris Gunter|DF|Wales|wiki=Chris Gunter
+17|Giovani dos Santos|FW|Mexico|wiki=Giovani dos Santos
+18|Fraizer Campbell|FW|England|wiki=Fraizer Campbell
+19|Adel Taarabt|MF|Morocco|wiki=Adel Taarabt
+20|Michael Dawson|DF|England|wiki=Michael Dawson (footballer)
+21|César Sánchez|GK|Spain|wiki=César Sánchez
+21|Pascal Chimbonda|DF|France|wiki=Pascal Chimbonda
+22|Vedran Corluka|DF|Croatia|wiki=Vedran Corluka
+23|Carlo Cudicini|GK|Italy|wiki=Carlo Cudicini
+23|Kevin-Prince Boateng|MF|Ghana|wiki=Kevin-Prince Boateng
+24|Jamie O'Hara|MF|England|wiki=Jamie O'Hara (footballer)
+25|Jermain Defoe|FW|England|wiki=Jermain Defoe
+26|Ledley King|DF|England|wiki=Ledley King
+27|Ben Alnwick|GK|England|wiki=Ben Alnwick
+32|Benoît Assou-Ekotto|DF|Cameroon|wiki=Benoît Assou-Ekotto
+36|Simon Dawkins|MF|England|wiki=Simon Dawkins
+39|Jonathan Woodgate|DF|England|wiki=Jonathan Woodgate
+51|John Bostock|MF|England|wiki=John Bostock
+52|Dean Parrett|MF|England|wiki=Dean Parrett
+77|Ryan Mason|MF|England|wiki=Ryan Mason
+80|Jonathan Obika|FW|England|wiki=Jonathan Obika

@@ -1,0 +1,216 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "paderborn",
+  "source": "https://en.wikipedia.org/wiki/SC_Paderborn_07",
+  "verified": false,
+  "captain": "vp3t3t",
+  "entries": [
+    {
+      "number": 1,
+      "player": "pc8xnv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "dnmxaw",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "g66s4v",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "sm35ex",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "b8w87z",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "h42gdj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "936qve",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "m5ftf3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5r7jve",
+      "status": "squad",
+      "otherClub": "Hamburger SV",
+      "otherTeam": "hamburger-sv"
+    },
+    {
+      "number": 11,
+      "player": "jt4ap5",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "nywx8r",
+      "status": "squad",
+      "otherClub": "TSG Hoffenheim",
+      "otherTeam": "hoffenheim"
+    },
+    {
+      "number": 17,
+      "player": "kd6e3p",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9fnz29",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mgcvc2",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "vp3t3t",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "cwma59",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "3v42tr",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "s9x3j3",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "mb2pzj",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "692dxa",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "6gvasd",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "pkv3dh",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "29wdaf",
+      "status": "squad",
+      "otherClub": "VfB Stuttgart",
+      "otherTeam": "stuttgart"
+    },
+    {
+      "number": 29,
+      "player": "7tst4q",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "abqfmg",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "anxvk3",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "7evppe",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "yz57e5",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "efrj3q",
+      "status": "squad",
+      "otherClub": "TSG Hoffenheim",
+      "otherTeam": "hoffenheim"
+    },
+    {
+      "number": 40,
+      "player": "xkhdxy",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "tt8b7r",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "a6vrm2",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "gkb6qd",
+      "status": "loaned-out",
+      "otherClub": "Fortuna Köln"
+    },
+    {
+      "number": null,
+      "player": "8n4zz3",
+      "status": "loaned-out",
+      "otherClub": "Alemannia Aachen",
+      "otherTeam": "alemannia-aachen"
+    },
+    {
+      "number": null,
+      "player": "cfdqyn",
+      "status": "loaned-out",
+      "otherClub": "Dynamo Dresden"
+    },
+    {
+      "number": null,
+      "player": "7z9w5g",
+      "status": "loaned-out",
+      "otherClub": "Fortuna Köln"
+    },
+    {
+      "number": null,
+      "player": "bjw2nx",
+      "status": "loaned-out",
+      "otherClub": "Jahn Regensburg"
+    },
+    {
+      "number": null,
+      "player": "2h3r5j",
+      "status": "loaned-out",
+      "otherClub": "MSV Duisburg",
+      "otherTeam": "msv-duisburg"
+    }
+  ]
+}

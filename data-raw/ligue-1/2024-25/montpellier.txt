@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Montpellier_HSC_season
+# verified: false
+# captain: Benjamin Lecomte
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Belmin Dizdarević|GK|Bosnia and Herzegovina|wiki=Belmin Dizdarević
+2|Bamo Meïté|DF|Ivory Coast|wiki=Bamo Meïté|club=Marseille
+3|Issiaga Sylla|DF|Guinea|wiki=Issiaga Sylla
+4|Boubakar Kouyaté|DF|Mali|wiki=Boubakar Kouyaté
+5|Modibo Sagnan|DF|Mali|wiki=Modibo Sagnan
+6|Christopher Jullien|DF|France|wiki=Christopher Jullien
+9|Andy Delort|FW|Algeria|wiki=Andy Delort|club=MC Alger
+10|Wahbi Khazri|FW|Tunisia|wiki=Wahbi Khazri
+11|Téji Savanier|MF|France|wiki=Téji Savanier
+12|Jordan Ferri|MF|France|wiki=Jordan Ferri
+13|Joris Chotard|MF|France|wiki=Joris Chotard
+14|Othmane Maamma|FW|Morocco|wiki=Othmane Maamma
+16|Dimitry Bertaud|GK|DR Congo|wiki=Dimitry Bertaud
+17|Théo Sainte-Luce|DF|France|wiki=Théo Sainte-Luce
+18|Nicolas Pays|MF|France|wiki=Nicolas Pays
+19|Rabby Nzingoula|MF|France|wiki=Rabby Nzingoula|club=Strasbourg
+21|Lucas Mincarelli|DF|France|wiki=Lucas Mincarelli
+22|Khalil Fayad|MF|Morocco|wiki=Khalil Fayad
+27|Bećir Omeragić|DF|Switzerland|wiki=Bećir Omeragić
+28|Glenn Ngosso|FW|Cameroon
+29|Enzo Tchato|DF|Cameroon|wiki=Enzo Tchato
+40|Benjamin Lecomte|GK|France|wiki=Benjamin Lecomte
+52|Nikola Maksimović|DF|Serbia|wiki=Nikola Maksimović
+70|Tanguy Coulibaly|FW|France|wiki=Tanguy Coulibaly
+77|Falaye Sacko|DF|Mali|wiki=Falaye Sacko
+[loaned-out]
+-|Birama Touré|MF|Mali|wiki=Birama Touré|club=Manisa

@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_AFC_Bournemouth_season
+# verified: false
+# captain: Simon Francis
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Artur Boruc|GK|Poland|wiki=Artur Boruc
+2|Simon Francis|DF|England|wiki=Simon Francis (footballer)
+3|Steve Cook|DF|England|wiki=Steve Cook (footballer)
+4|Dan Gosling|MF|England|wiki=Dan Gosling
+5|Nathan Aké|DF|Netherlands|wiki=Nathan Aké
+6|Andrew Surman|MF|England|wiki=Andrew Surman
+7|Marc Pugh|MF|England|wiki=Marc Pugh
+8|Harry Arter|MF|Republic of Ireland|wiki=Harry Arter
+9|Benik Afobe|FW|DR Congo|wiki=Benik Afobe
+10|Max Gradel|FW|Ivory Coast|wiki=Max Gradel
+11|Charlie Daniels|DF|England|wiki=Charlie Daniels (footballer)
+12|Aaron Ramsdale|GK|England|wiki=Aaron Ramsdale
+13|Callum Wilson|FW|England|wiki=Callum Wilson (footballer, born 1992)
+14|Brad Smith|DF|Australia|wiki=Brad Smith (soccer, born 1994)
+15|Adam Smith|DF|England|wiki=Adam Smith (footballer, born 1991)
+16|Lewis Cook|MF|England|wiki=Lewis Cook (footballer, born 1997)
+17|Joshua King|MF|Norway|wiki=Joshua King (footballer, born 1992)
+18|Jermain Defoe|FW|England|wiki=Jermain Defoe
+19|Junior Stanislas|MF|England|wiki=Junior Stanislas
+22|Emerson Hyndman|MF|United States|wiki=Emerson Hyndman
+23|Connor Mahoney|MF|England|wiki=Connor Mahoney
+24|Ryan Fraser|MF|Scotland|wiki=Ryan Fraser
+26|Tyrone Mings|DF|England|wiki=Tyrone Mings
+27|Asmir Begović|GK|Bosnia and Herzegovina|wiki=Asmir Begović
+29|Rhoys Wiggins|DF|Wales|wiki=Rhoys Wiggins
+31|Lys Mousset|FW|France|wiki=Lys Mousset
+32|Adam Federici|GK|Australia|wiki=Adam Federici
+33|Jordon Ibe|MF|England|wiki=Jordon Ibe
+36|Matt Butcher|MF|England|wiki=Matt Butcher (footballer)
+38|Baily Cargill|DF|England|wiki=Baily Cargill
+42|Jack Simpson|DF|England|wiki=Jack Simpson (footballer)
+58|Kyle Taylor|MF|England

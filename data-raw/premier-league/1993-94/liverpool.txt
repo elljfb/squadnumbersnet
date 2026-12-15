@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/1993%E2%80%9394_Liverpool_F.C._season
+# verified: false
+# captain: Ian Rush
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Bruce Grobbelaar|GK|Zimbabwe|wiki=Bruce Grobbelaar
+2|Rob Jones|DF|England|wiki=Rob Jones (footballer, born 1971)
+3|Julian Dicks|DF|England|wiki=Julian Dicks
+4|Steve Nicol|DF|Scotland|wiki=Steve Nicol
+5|Mark Wright|DF|England|wiki=Mark Wright (footballer, born 1963)
+6|Don Hutchison|MF|Scotland|wiki=Don Hutchison
+7|Nigel Clough|FW|England|wiki=Nigel Clough
+8|Paul Stewart|FW|England|wiki=Paul Stewart (footballer, born 1964)
+9|Ian Rush|FW|Wales|wiki=Ian Rush
+10|John Barnes|MF|England|wiki=John Barnes
+11|Mark Walters|MF|England|wiki=Mark Walters
+12|Ronnie Whelan|MF|Republic of Ireland|wiki=Ronnie Whelan
+13|David James|GK|England|wiki=David James (footballer, born 1970)
+14|Jan Mølby|MF|Denmark|wiki=Jan Mølby
+15|Jamie Redknapp|MF|England|wiki=Jamie Redknapp
+16|Michael Thomas|MF|England|wiki=Michael Thomas (footballer, born 1967)
+17|Steve McManaman|MF|England|wiki=Steve McManaman
+18|Phil Charnock|MF|England|wiki=Phil Charnock
+19|Torben Piechnik|DF|Denmark|wiki=Torben Piechnik
+20|Stig Inge Bjørnebye|DF|Norway|wiki=Stig Inge Bjørnebye
+21|Dominic Matteo|MF|England|wiki=Dominic Matteo
+22|Steve Harkness|DF|England|wiki=Steve Harkness
+23|Robbie Fowler|FW|England|wiki=Robbie Fowler
+25|Neil Ruddock|DF|England|wiki=Neil Ruddock
+27|Mark Gayle|GK|England|wiki=Mark Gayle|club=Crewe Alexandra
+-|David Burrows|DF|England|wiki=David Burrows (footballer)
+-|Mike Marsh|MF|England|wiki=Mike Marsh (footballer)
+-|Ronny Rosenthal|FW|Israel|wiki=Ronny Rosenthal
+[left]
+24|Mike Hooper|GK|England|wiki=Mike Hooper (footballer)

@@ -1,0 +1,227 @@
+{
+  "season": "2005-06",
+  "competition": "premier-league",
+  "team": "west-ham-united",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_West_Ham_United_F.C._season",
+  "verified": false,
+  "captain": "6wp2my",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jrdw5m",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "p5f84h",
+      "status": "squad",
+      "otherClub": "Deportivo La Coruña"
+    },
+    {
+      "number": 2,
+      "player": "yshey8",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "c7az5c",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "r94adp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mb7fgm",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6wtgwy",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ktnp83",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "wf5gmg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "nrzt5a",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "bdahb3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7bvhkj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2rtkcq",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "pwrej5",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "epye2e",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ccsa6a",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "3n7pax",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2ybkrq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bnckm7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6wp2my",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8a8wnk",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "n3e94c",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nfkj9y",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "mxs8rx",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "z9ba3q",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "8vvxzc",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "e48rg9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "95kg8f",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "29jaxy",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "z8459d",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "xan4be",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "xfqy4z",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "qbgt3r",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "qvg9k8",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "snqcsn",
+      "status": "left",
+      "otherClub": "Queens Park Rangers",
+      "otherTeam": "queens-park-rangers"
+    },
+    {
+      "number": 18,
+      "player": "3myeg5",
+      "status": "left",
+      "otherClub": "Coventry City",
+      "otherTeam": "coventry-city"
+    },
+    {
+      "number": 21,
+      "player": "cnkhw5",
+      "status": "left",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 27,
+      "player": "edkmwt",
+      "status": "left",
+      "otherClub": "Rushden and Diamonds"
+    },
+    {
+      "number": 28,
+      "player": "9dhbxe",
+      "status": "left",
+      "otherClub": "Milton Keynes Dons"
+    },
+    {
+      "number": 33,
+      "player": "rkq675",
+      "status": "left",
+      "otherClub": "Rangers"
+    },
+    {
+      "number": 36,
+      "player": "x322ge",
+      "status": "left",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    }
+  ]
+}

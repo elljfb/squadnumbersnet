@@ -1,0 +1,187 @@
+{
+  "season": "2004-05",
+  "competition": "la-liga",
+  "team": "real-madrid",
+  "source": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Real_Madrid_CF_season",
+  "verified": false,
+  "captain": "qje8bc",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ywrtfq",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ck7gda",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "qsnw6r",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6ppzfs",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "d5za98",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "n6e44q",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qje8bc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "zc5zkm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "h2n2eh",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6gve5z",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qqz2kx",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ekdt2r",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8tctja",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "krf82g",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "s2czhr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "b86yyy",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "26xmxm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bam9dw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "bj3znx",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "yvtghk",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "cdq3ap",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "vbfwwj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "nreqah",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "zhz6bg",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "wvx6rs",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "xfr33w",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "4qrwzr",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "5cd4hr",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "jfb4vk",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "fsr8ck",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "z4r8t6",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "eyg4ec",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "vd7bej",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "63epe9",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "wzy8a2",
+      "status": "left",
+      "otherClub": "Arminia Bielefeld",
+      "otherTeam": "arminia-bielefeld"
+    }
+  ]
+}

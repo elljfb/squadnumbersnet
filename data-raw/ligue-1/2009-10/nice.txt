@@ -1,0 +1,34 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2009-2010_de_l'OGC_Nice
+# verified: false
+# captain: Olivier Echouafni
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|David Ospina|GK|Colombia|wiki=David Ospina
+2|Renato Civelli|DF|Argentina|wiki=Renato Civelli
+3|Alain Cantareil|DF|France|wiki=Alain Cantareil
+4|Onyekachi Apam|DF|Nigeria|wiki=Onyekachi Apam
+5|Larrys Mabiala|DF|RDC|wiki=Larrys Mabiala
+6|Olivier Echouafni|MF|France|wiki=Olivier Echouafni
+7|Loïc Rémy|FW|France|wiki=Loïc Rémy
+8|David Hellebuyck|MF|France|wiki=David Hellebuyck
+9|Mickaël Poté|FW|Benin|wiki=Mickaël Poté
+10|Mahamane Traoré|MF|Mali|wiki=Mahamane Traoré
+11|Eric Mouloungui|FW|Gabon|wiki=Éric Mouloungui
+12|Abeiku Quansah|FW|Ghana|wiki=Abeiku Quansah
+14|Emerse Faé|MF|Ivory Coast|wiki=Emerse Faé
+15|Kafoumba Coulibaly|MF|Ivory Coast|wiki=Kafoumba Coulibaly
+16|Lionel Letizi|GK|France|wiki=Lionel Letizi
+17|Chaouki Ben Saada|MF|Tunisia|wiki=Chaouki Ben Saada
+18|Ismaël Gace|DF|France|wiki=Ismaël Gace
+19|Jonathan Quartey|DF|Ghana|wiki=Jonathan Quartey (footballer, born 1988)
+20|Mamadou Bagayoko (footballeur malien)|FW|Mali|wiki=Mamadou Bagayoko
+21|Habib Bamogo|FW|BUR|wiki=Habib Bamogo
+22|Didier Digard|MF|France|wiki=Didier Digard
+23|Drissa Diakité (footballeur)|MF|Mali|wiki=Drissa Diakité
+24|Gerald Cid|DF|France|wiki=Gérald Cid
+26|Anthony Mounier|MF|France|wiki=Anthony Mounier
+27|Julien Sablé|MF|France|wiki=Julien Sablé
+28|Grégory Paisley|DF|France|wiki=Grégory Paisley
+29|Enoch Adu|MF|Ghana|wiki=Enoch Kofi Adu
+30|Jérémy Moreau|GK|France

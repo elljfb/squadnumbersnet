@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_SV_Werder_Bremen_season
+# verified: false
+# captain: Clemens Fritz
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Raphael Wolf|GK|Germany|wiki=Raphael Wolf
+2|Santiago García|DF|Argentina|wiki=Santiago García (Argentine footballer)
+3|Luca Caldirola|DF|Italy|wiki=Luca Caldirola
+4|Robert Bauer|DF|Germany|wiki=Robert Bauer (footballer)
+5|Sambou Yatabaré|MF|Mali|wiki=Sambou Yatabaré
+6|Thomas Delaney|MF|Denmark|wiki=Thomas Delaney
+7|Florian Kainz|MF|Austria|wiki=Florian Kainz
+8|Clemens Fritz|MF|Germany|wiki=Clemens Fritz
+9|Aron Jóhannsson|FW|United States|wiki=Aron Jóhannsson
+10|Max Kruse|FW|Germany|wiki=Max Kruse
+11|Lennart Thy|FW|Germany|wiki=Lennart Thy
+13|Miloš Veljković|DF|Serbia|wiki=Miloš Veljković
+14|Claudio Pizarro|FW|Peru|wiki=Claudio Pizarro
+15|Izet Hajrović|MF|Bosnia and Herzegovina|wiki=Izet Hajrović
+16|Zlatko Junuzović|MF|Austria|wiki=Zlatko Junuzović
+17|Justin Eilers|FW|Germany|wiki=Justin Eilers (footballer)
+18|Niklas Moisander|DF|Finland|wiki=Niklas Moisander
+19|Luca-Milan Zander|DF|Germany|wiki=Luca-Milan Zander
+20|Ulisses Garcia|DF|Switzerland|wiki=Ulisses Garcia
+21|Fallou Diagne|DF|Senegal|wiki=Fallou Diagne
+22|Fin Bartels|MF|Germany|wiki=Fin Bartels
+23|Theodor Gebre Selassie|DF|Czech Republic|wiki=Theodor Gebre Selassie
+24|Johannes Eggestein|FW|Germany|wiki=Johannes Eggestein
+25|Athanasios Petsos|MF|Greece|wiki=Athanasios Petsos
+26|Lamine Sané|DF|Senegal|wiki=Lamine Sané
+27|Florian Grillitsch|MF|Austria|wiki=Florian Grillitsch
+28|Melvyn Lorenzen|FW|Uganda|wiki=Melvyn Lorenzen
+29|Serge Gnabry|FW|Germany|wiki=Serge Gnabry
+30|Michael Zetterer|GK|Germany|wiki=Michael Zetterer
+33|Jaroslav Drobný|GK|Czech Republic|wiki=Jaroslav Drobný (footballer)
+35|Maximilian Eggestein|MF|Germany|wiki=Maximilian Eggestein
+37|Janek Sternberg|DF|Germany|wiki=Janek Sternberg
+38|Niklas Schmidt|MF|Germany|wiki=Niklas Schmidt
+39|Lukas Fröde|MF|Germany|wiki=Lukas Fröde
+42|Felix Wiedwald|GK|Germany|wiki=Felix Wiedwald
+44|Philipp Bargfrede|MF|Germany|wiki=Philipp Bargfrede
+47|Ousman Manneh|FW|Gambia|wiki=Ousman Manneh

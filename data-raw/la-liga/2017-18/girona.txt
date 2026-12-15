@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Girona_FC_season
+# verified: false
+# captain: Álex Granell
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gorka Iraizoz|GK|Spain|wiki=Gorka Iraizoz
+2|Bernardo Espinosa|DF|Colombia|wiki=Bernardo Espinosa
+3|Johan Mojica|DF|Colombia|wiki=Johan Mojica|club=Rayo Vallecano
+4|Jonás Ramalho|DF|Spain|wiki=Jonás Ramalho
+5|Pedro Alcalá|DF|Spain|wiki=Pedro Alcalá
+6|Álex Granell|MF|Spain|wiki=Álex Granell
+7|Cristhian Stuani|FW|Uruguay|wiki=Cristhian Stuani
+8|Pere Pons|MF|Spain|wiki=Pere Pons
+9|Portu|MF|Spain|wiki=Portu
+10|Eloi Amagat|MF|Spain|wiki=Eloi Amagat
+11|Aday|MF|Spain|wiki=Aday Benítez
+12|Douglas Luiz|MF|Brazil|wiki=Douglas Luiz|club=Manchester City
+13|Yassine Bounou|GK|Morocco|wiki=Yassine Bounou
+14|Michael Olunga|FW|Kenya|wiki=Michael Olunga
+15|Juanpe|DF|Spain|wiki=Juanpe (footballer, born 1991)
+16|David Timor|MF|Spain|wiki=David Timor
+17|Marlos Moreno|FW|Colombia|wiki=Marlos Moreno|club=Manchester City
+18|Olarenwaju Kayode|FW|Nigeria|wiki=Olarenwaju Kayode|club=Manchester City
+19|Anthony Lozano|FW|Honduras|wiki=Anthony Lozano
+19|Farid Boulaya|MF|France|wiki=Farid Boulaya
+20|Marc Muniesa|DF|Spain|wiki=Marc Muniesa|club=Stoke City
+21|Carles Planas|DF|Spain|wiki=Carles Planas
+23|Aleix García|MF|Spain|wiki=Aleix García|club=Manchester City
+24|Borja García|MF|Spain|wiki=Borja García (footballer, born November 1990)
+25|Pablo Maffeo|DF|Spain|wiki=Pablo Maffeo|club=Manchester City
+29|Pedro Porro|FW|Spain|wiki=Pedro Porro
+30|José Aurelio Suárez|GK|Spain|wiki=José Aurelio Suárez
+36|Marcel Lizak|GK|Poland

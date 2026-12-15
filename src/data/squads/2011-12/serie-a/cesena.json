@@ -1,0 +1,160 @@
+{
+  "season": "2011-12",
+  "competition": "serie-a",
+  "team": "cesena",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_AC_Cesena_season",
+  "verified": false,
+  "captain": "hmrcdj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "m6wsba",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "as93p9",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "twts3w",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "w5a5wr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "yex2qr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "cxeqag",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "3tshzb",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ar8npd",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 9,
+      "player": "ncavtp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "afz5mv",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2fpab9",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 13,
+      "player": "jcqqqy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "hmrcdj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "b6v4t5",
+      "status": "squad",
+      "otherClub": "Catania",
+      "otherTeam": "catania"
+    },
+    {
+      "number": 16,
+      "player": "6snf6g",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "gac245",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hg725p",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "mnr77k",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "q4tbkt",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "2pv25r",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "rhgcyk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "fkkvre",
+      "status": "squad",
+      "otherClub": "Bari",
+      "otherTeam": "bari"
+    },
+    {
+      "number": 55,
+      "player": "h7ba7s",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 70,
+      "player": "b6dtf3",
+      "status": "squad"
+    },
+    {
+      "number": 71,
+      "player": "jnxsf9",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "d7ff6a",
+      "status": "squad"
+    },
+    {
+      "number": 86,
+      "player": "k9gt5n",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "qkngjn",
+      "status": "squad"
+    }
+  ]
+}

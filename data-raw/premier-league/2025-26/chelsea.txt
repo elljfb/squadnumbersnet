@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Chelsea_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Robert Sánchez|GK|Spain|wiki=Robert Sánchez
+3|Marc Cucurella|DF|Spain|wiki=Marc Cucurella
+4|Tosin Adarabioyo|DF|England|wiki=Tosin Adarabioyo
+5|Benoît Badiashile|DF|France|wiki=Benoît Badiashile
+6|Levi Colwill|DF|England|wiki=Levi Colwill
+7|Pedro Neto|FW|Portugal|wiki=Pedro Neto
+8|Enzo Fernández|MF|Argentina|wiki=Enzo Fernández
+9|Liam Delap|FW|England|wiki=Liam Delap
+10|Cole Palmer|MF|England|wiki=Cole Palmer
+11|Jamie Gittens|FW|England|wiki=Jamie Gittens
+12|Filip Jörgensen|GK|Denmark|wiki=Filip Jörgensen
+14|Dário Essugo|MF|Portugal|wiki=Dário Essugo
+17|Andrey Santos|MF|Brazil|wiki=Andrey Santos
+19|Mamadou Sarr|DF|Senegal|wiki=Mamadou Sarr
+20|João Pedro|FW|Brazil|wiki=João Pedro (footballer, born 2001)
+21|Jorrel Hato|DF|Netherlands|wiki=Jorrel Hato
+23|Trevoh Chalobah|DF|England|wiki=Trevoh Chalobah
+24|Reece James|DF|England|wiki=Reece James
+25|Moisés Caicedo|MF|Ecuador|wiki=Moisés Caicedo
+27|Malo Gusto|DF|France|wiki=Malo Gusto
+28|Teddy Sharman-Lowe|GK|England|wiki=Teddy Sharman-Lowe
+29|Wesley Fofana|DF|France|wiki=Wesley Fofana (footballer)
+34|Josh Acheampong|DF|England|wiki=Josh Acheampong
+38|Marc Guiu|FW|Spain|wiki=Marc Guiu
+41|Estêvão|FW|Brazil|wiki=Estêvão (footballer, born 2007)
+44|Gabriel Slonina|GK|United States|wiki=Gabriel Slonina
+45|Roméo Lavia|MF|Belgium|wiki=Roméo Lavia
+46|Reggie Walsh|MF|England|wiki=Reggie Walsh
+49|Alejandro Garnacho|FW|Argentina|wiki=Alejandro Garnacho
+55|Jesse Derry|FW|England|wiki=Jesse Derry
+62|Shim Mheuka|FW|England|wiki=Shim Mheuka
+76|Ryan Kavuma-McQueen|MF|England|wiki=Ryan Kavuma-McQueen
+-|Facundo Buonanotte|MF|Argentina|wiki=Facundo Buonanotte
+-|Mykhailo Mudryk|FW|Ukraine|wiki=Mykhailo Mudryk
+-|Tyrique George|FW|England|wiki=Tyrique George

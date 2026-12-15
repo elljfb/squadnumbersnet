@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_FC_Lorient_season
+# verified: false
+# captain: Fabien Lemoine
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Matthieu Dreyer|GK|France|wiki=Matthieu Dreyer
+2|Andreaw Gravillon|DF|Guadeloupe|wiki=Andreaw Gravillon|club=Inter
+4|Tiago Ilori|DF|Portugal|wiki=Tiago Ilori|club=Sporting CP
+5|Thomas Fontaine|DF|Madagascar|wiki=Thomas Fontaine
+6|Laurent Abergel|MF|France|wiki=Laurent Abergel
+7|Stéphane Diarra|FW|Ivory Coast|wiki=Stéphane Diarra
+8|Trevoh Chalobah|MF|England|wiki=Trevoh Chalobah|club=Chelsea
+10|Enzo Le Fée|MF|France|wiki=Enzo Le Fée
+11|Quentin Boisgard|MF|France|wiki=Quentin Boisgard
+12|Sylvain Marveaux|MF|France|wiki=Sylvain Marveaux
+13|Terem Moffi|FW|Nigeria|wiki=Terem Moffi
+14|Jérôme Hergault|DF|France|wiki=Jérôme Hergault
+15|Julien Laporte|DF|France|wiki=Julien Laporte
+16|Teddy Bartouche|GK|France|wiki=Teddy Bartouche
+17|Houboulang Mendes|DF|France|wiki=Houboulang Mendes
+18|Fabien Lemoine|MF|France|wiki=Fabien Lemoine
+19|Yoane Wissa|FW|DR Congo|wiki=Yoane Wissa
+20|Matthieu Saunier|DF|France|wiki=Matthieu Saunier
+21|Jérémy Morel|DF|Madagascar|wiki=Jérémy Morel
+22|Jonathan Delaplace|MF|France|wiki=Jonathan Delaplace
+23|Thomas Monconduit|MF|France|wiki=Thomas Monconduit
+24|Franklin Wadja|MF|Cameroon|wiki=Franklin Wadja
+25|Vincent Le Goff|DF|France|wiki=Vincent Le Goff
+27|Adrian Grbić|FW|Austria|wiki=Adrian Grbić
+28|Armand Laurienté|FW|France|wiki=Armand Laurienté
+29|Pierre-Yves Hamel|FW|France|wiki=Pierre-Yves Hamel
+30|Paul Nardi|GK|France|wiki=Paul Nardi
+31|Yoann Étienne|DF|France|wiki=Yoann Étienne
+40|Thomas Callens|GK|France|wiki=Thomas Callens
+-|Josué Homawoo|DF|Togo|wiki=Josué Homawoo
+[loaned-out]
+-|Julien Ponceau|MF|France|wiki=Julien Ponceau|club=Rodez
+-|Junior Burban|FW|France|club=Saint-Priest
+-|Maxime Pattier|GK|France|wiki=Maxime Pattier|club=Saint-Brieuc
+-|Quentin Lecoeuche|DF|France|wiki=Quentin Lecoeuche|club=Ajaccio
+-|Samuel Loric|FW|France|wiki=Samuel Loric|club=Avranches
+-|Tom Renaud|DF|France|club=Cholet
+-|Umut Bozok|FW|Turkey|wiki=Umut Bozok|club=Troyes

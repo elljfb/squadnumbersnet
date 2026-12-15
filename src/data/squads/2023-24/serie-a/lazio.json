@@ -1,0 +1,144 @@
+{
+  "season": "2023-24",
+  "competition": "serie-a",
+  "team": "lazio",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_SS_Lazio_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 3,
+      "player": "6mj22t",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vc8rzv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "yxffst",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "z9bmbe",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jx8y3c",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kmdhm4",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "3hwr3e",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "sqajhs",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "a66r7h",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "cvtzaj",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "mv3zsq",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "yrstg5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "swx4k9",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "je2ed4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "a73b33",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pfywjc",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "zzn9es",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "2b2aw7",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "75ysen",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ca92cn",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "egxhy8",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "vh356m",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "g4s2qw",
+      "status": "squad"
+    },
+    {
+      "number": 65,
+      "player": "wwhbtw",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "5y39b6",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "d4b765",
+      "status": "squad"
+    },
+    {
+      "number": 94,
+      "player": "n7qemt",
+      "status": "squad"
+    }
+  ]
+}

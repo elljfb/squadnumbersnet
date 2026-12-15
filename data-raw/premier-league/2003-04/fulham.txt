@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Fulham_F.C._season
+# verified: false
+# captain: Lee Clark
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Edwin van der Sar|GK|Netherlands|wiki=Edwin van der Sar
+2|Moritz Volz|DF|Germany|wiki=Moritz Volz
+3|Jon Harley|DF|England|wiki=Jon Harley
+4|Andy Melville|DF|Wales|wiki=Andy Melville
+5|Sylvain Legwinski|DF|France|wiki=Sylvain Legwinski
+6|Junichi Inamoto|MF|Japan|wiki=Junichi Inamoto
+7|Mark Pembridge|MF|Wales|wiki=Mark Pembridge
+7|Steve Marlet|FW|France|wiki=Steve Marlet
+8|Brian McBride|FW|United States|wiki=Brian McBride
+8|Louis Saha|FW|France|wiki=Louis Saha
+9|Facundo Sava|FW|Argentina|wiki=Facundo Sava
+10|Lee Clark|MF|England|wiki=Lee Clark (footballer)
+11|Luís Boa Morte|FW|Portugal|wiki=Luís Boa Morte
+12|Mark Crossley|GK|Wales|wiki=Mark Crossley
+14|Steed Malbranque|MF|France|wiki=Steed Malbranque
+15|Barry Hayles|FW|Jamaica|wiki=Barry Hayles
+16|Zat Knight|DF|England|wiki=Zat Knight
+17|Martin Djetou|DF|France|wiki=Martin Djetou
+18|Jérôme Bonnissel|DF|France|wiki=Jérôme Bonnissel
+22|Dean Leacock|DF|England|wiki=Dean Leacock
+23|Sean Davis|MF|England|wiki=Sean Davis (footballer, born 1979)
+24|Alain Goma|DF|France|wiki=Alain Goma
+25|Malik Buari|DF|England|wiki=Malik Buari
+26|Bobby Petta|MF|Netherlands|wiki=Bobby Petta|club=Celtic
+27|Andrejs Štolcers|FW|Latvia|wiki=Andrejs Štolcers
+28|Zesh Rehman|DF|England|wiki=Zesh Rehman
+30|Adam Green|DF|England|wiki=Adam Green (footballer)
+31|Darren Pratley|MF|England|wiki=Darren Pratley
+34|Carlos Bocanegra|DF|United States|wiki=Carlos Bocanegra
+35|Ian Pearce|DF|England|wiki=Ian Pearce (footballer)
+36|Collins John|FW|Netherlands|wiki=Collins John
+[left]
+26|Calum Willock|FW|Saint Kitts and Nevis|wiki=Calum Willock|club=Peterborough United
+-|Maik Taylor|GK|Northern Ireland|wiki=Maik Taylor|club=Birmingham City

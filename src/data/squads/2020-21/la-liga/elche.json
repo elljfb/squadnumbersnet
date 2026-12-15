@@ -1,0 +1,169 @@
+{
+  "season": "2020-21",
+  "competition": "la-liga",
+  "team": "elche",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Elche_CF_season",
+  "verified": false,
+  "captain": "jyrvj3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "hp33jx",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 2,
+      "player": "gkfq4k",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "e7bya7",
+      "status": "squad",
+      "otherClub": "Boca Juniors"
+    },
+    {
+      "number": 5,
+      "player": "jyrvj3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "kvakm5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "54mh5v",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ddmpd8",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hx943f",
+      "status": "squad",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": 10,
+      "player": "jshgdv",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "xnxkm7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "zk4fy9",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "tgzyag",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ahx6t4",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "p4ye2a",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "268qqk",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "geper7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2gfjkx",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "q68djf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "kyqewh",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "kxm4gq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2vpamd",
+      "status": "squad",
+      "otherClub": "Zenit Saint Petersburg"
+    },
+    {
+      "number": 23,
+      "player": "mb2562",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "b5qb8n",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wsfv2s",
+      "status": "squad",
+      "otherClub": "Girona",
+      "otherTeam": "girona"
+    },
+    {
+      "number": null,
+      "player": "95bb8h",
+      "status": "loaned-out",
+      "otherClub": "Alcoyano"
+    },
+    {
+      "number": null,
+      "player": "2j8y62",
+      "status": "loaned-out",
+      "otherClub": "Celta Vigo B"
+    },
+    {
+      "number": null,
+      "player": "efby5t",
+      "status": "loaned-out",
+      "otherClub": "Alcoyano"
+    },
+    {
+      "number": null,
+      "player": "g85s85",
+      "status": "loaned-out",
+      "otherClub": "Lorca Deportiva"
+    },
+    {
+      "number": null,
+      "player": "kervqz",
+      "status": "loaned-out",
+      "otherClub": "Tenerife",
+      "otherTeam": "tenerife"
+    }
+  ]
+}

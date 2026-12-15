@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_CA_Osasuna_season
+# verified: false
+# captain: David García
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Herrera|GK|Spain|wiki=Sergio Herrera (footballer, born 1993)
+2|Nacho Vidal|DF|Spain|wiki=Nacho Vidal (footballer)
+3|Juan Cruz|DF|Spain|wiki=Juan Cruz (footballer, born 1992)
+4|Unai García|DF|Spain|wiki=Unai García
+5|David García|DF|Spain|wiki=David García (footballer, born 1994)
+6|Lucas Torró|MF|Spain|wiki=Lucas Torró
+7|Jon Moncayola|MF|Spain|wiki=Jon Moncayola
+8|Darko Brašanac|MF|Serbia|wiki=Darko Brašanac
+9|Chimy Ávila|FW|Argentina|wiki=Chimy Ávila
+10|Roberto Torres|MF|Spain|wiki=Roberto Torres (footballer, born 1989)
+11|Kike Barja|MF|Spain|wiki=Kike Barja
+12|Abde Ezzalzouli|FW|Morocco|wiki=Abde Ezzalzouli|club=Barcelona
+14|Rubén García|MF|Spain|wiki=Rubén García (footballer, born 1993)
+15|Rubén Peña|DF|Spain|wiki=Rubén Peña
+16|Moi Gómez|MF|Spain|wiki=Moi Gómez
+17|Ante Budimir|FW|Croatia|wiki=Ante Budimir
+18|Kike García|FW|Spain|wiki=Kike García (Spanish footballer)
+19|Pablo Ibáñez|MF|Spain|wiki=Pablo Ibáñez (footballer, born 1998)
+20|Manu Sánchez|DF|Spain|wiki=Manu Sánchez (footballer, born 2000)|club=Atlético Madrid
+22|Aimar Oroz|MF|Spain|wiki=Aimar Oroz
+23|Aridane Hernández|DF|Spain|wiki=Aridane Hernández
+25|Aitor Fernández|GK|Spain|wiki=Aitor Fernández (footballer, born 1991)
+31|Jorge Herrando|DF|Spain|wiki=Jorge Herrando
+33|Iker Benito|FW|Spain|wiki=Iker Benito
+34|Iker Muñoz|MF|Spain|wiki=Iker Muñoz
+35|Diego Moreno|DF|Spain|wiki=Diego Moreno (footballer, born 2001)

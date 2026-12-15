@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Levante_UD_season
+# verified: false
+# captain: Coke
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Koke Vegas|GK|Spain|wiki=Koke Vegas
+2|Borja Mayoral|FW|Spain|wiki=Borja Mayoral|club=Real Madrid
+3|Toño|DF|Spain|wiki=Toño García (footballer, born 1989)
+4|Róber|DF|Spain|wiki=Roberto Suárez Pier|club=Deportivo La Coruña
+5|Cheick Doukouré|MF|Ivory Coast|wiki=Cheick Doukouré
+6|Chema|DF|Spain|wiki=Chema (footballer, born 1992)
+7|Moses Simon|FW|Nigeria|wiki=Moses Simon
+8|Sanjin Prcić|MF|Bosnia and Herzegovina|wiki=Sanjin Prcić
+9|Roger|FW|Spain|wiki=Roger Martí
+10|Enis Bardhi|MF|North Macedonia|wiki=Enis Bardhi
+11|José Luis Morales|MF|Spain|wiki=José Luis Morales Nogales
+12|Coke|DF|Spain|wiki=Coke (footballer)
+13|Oier|GK|Spain|wiki=Oier Olazábal
+14|Rúben Vezo|DF|Portugal|wiki=Rúben Vezo
+14|Samu|MF|Spain|wiki=Samuel García Sánchez
+15|Sergio Postigo|DF|Spain|wiki=Sergio Postigo
+16|Rubén Rochina|FW|Spain|wiki=Rubén Rochina
+17|Nikola Vukčević|MF|Montenegro|wiki=Nikola Vukčević (footballer, born 1991)
+18|Erick Cabaco|DF|Uruguay|wiki=Erick Cabaco
+19|Pedro López|DF|Spain|wiki=Pedro López Muñoz
+20|Raphael Dwamena|FW|Ghana|wiki=Raphael Dwamena
+21|Emmanuel Boateng|FW|Ghana|wiki=Emmanuel Boateng (footballer, born 1996)
+22|Antonio Luna|DF|Spain|wiki=Antonio Luna (footballer)
+23|Jason|MF|Spain|wiki=Jason (Spanish footballer)
+24|José Campaña|MF|Spain|wiki=José Campaña
+25|Aitor Fernández|GK|Spain|wiki=Aitor Fernández (footballer, born 1991)
+27|Fran Manzanara|MF|Spain|wiki=Fran Manzanara
+-|Armando Sadiku|FW|Albania|wiki=Armando Sadiku
+[loaned-out]
+-|Aly Abeid|DF|Mauritania|wiki=Aly Abeid|club=Alcorcón
+-|Esteban Saveljich|DF|Montenegro|wiki=Esteban Saveljich|club=Almería
+-|Iván López|DF|Spain|wiki=Iván López (footballer, born 1993)|club=Gimnàstic
+-|Ivi|FW|Spain|wiki=Ivi (footballer)|club=Valladolid
+-|Shaq Moore|DF|United States|wiki=Shaquell Moore|club=Reus
+-|Youssouf Yalike|MF|Ivory Coast|wiki=Youssouf Yalike|club=Torre Levante

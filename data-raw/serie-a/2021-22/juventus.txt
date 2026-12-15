@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Juventus_FC_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Wojciech Szczęsny|GK|Poland|wiki=Wojciech Szczęsny
+2|Mattia De Sciglio|DF|Italy|wiki=Mattia De Sciglio
+3|Giorgio Chiellini|DF|Italy|wiki=Giorgio Chiellini
+4|Matthijs de Ligt|DF|Netherlands|wiki=Matthijs de Ligt
+5|Arthur|MF|Brazil|wiki=Arthur Melo
+6|Danilo|DF|Brazil|wiki=Danilo (footballer, born July 1991)
+7|Cristiano Ronaldo|FW|Portugal|wiki=Cristiano Ronaldo
+7|Dušan Vlahović|FW|Serbia|wiki=Dušan Vlahović
+8|Aaron Ramsey|MF|Wales|wiki=Aaron Ramsey
+9|Álvaro Morata|FW|Spain|wiki=Álvaro Morata
+10|Paulo Dybala|FW|Argentina|wiki=Paulo Dybala
+11|Juan Cuadrado|DF|Colombia|wiki=Juan Cuadrado
+12|Alex Sandro|DF|Brazil|wiki=Alex Sandro
+14|Weston McKennie|MF|United States|wiki=Weston McKennie
+17|Luca Pellegrini|DF|Italy|wiki=Luca Pellegrini (footballer, born 1999)
+18|Moise Kean|FW|Italy|wiki=Moise Kean
+19|Leonardo Bonucci|DF|Italy|wiki=Leonardo Bonucci
+20|Federico Bernardeschi|MF|Italy|wiki=Federico Bernardeschi
+21|Kaio Jorge|FW|Brazil|wiki=Kaio Jorge
+22|Federico Chiesa|MF|Italy|wiki=Federico Chiesa
+23|Carlo Pinsoglio|GK|Italy|wiki=Carlo Pinsoglio
+24|Daniele Rugani|DF|Italy|wiki=Daniele Rugani
+25|Adrien Rabiot|MF|France|wiki=Adrien Rabiot
+27|Manuel Locatelli|MF|Italy|wiki=Manuel Locatelli
+28|Denis Zakaria|MF|Switzerland|wiki=Denis Zakaria
+30|Rodrigo Bentancur|MF|Uruguay|wiki=Rodrigo Bentancur
+36|Mattia Perin|GK|Italy|wiki=Mattia Perin
+38|Marley Aké|FW|France|wiki=Marley Aké
+43|Marco Da Graca|FW|Italy|wiki=Marco Da Graca
+44|Dejan Kulusevski|MF|Sweden|wiki=Dejan Kulusevski
+45|Koni De Winter|DF|Belgium|wiki=Koni De Winter
+46|Matías Soulé|FW|Argentina|wiki=Matías Soulé
+47|Fabio Miretti|MF|Italy|wiki=Fabio Miretti
+56|Martin Palumbo|MF|Norway|wiki=Martin Palumbo

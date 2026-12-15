@@ -1,0 +1,246 @@
+{
+  "season": "2012-13",
+  "competition": "serie-a",
+  "team": "bologna",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Bologna_FC_1909_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "5wpth8",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "e2a58a",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "hawaee",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "p9bx8k",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "h3yxyy",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "86xbbg",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8jz2jj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ndbvwa",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xdf3f4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "cpa4fz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hf2jbs",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "43daqd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "3t5rch",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "v8ah2r",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "p9qfms",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "dmt4ze",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wrqvsk",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ybrmdh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rp9dhe",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "tvx36k",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "g2hrzm",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "9kz4kk",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "243jpw",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "jtnb2g",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "5znw26",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "63nrcx",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "yq25xh",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "76wvjx",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "nbwban",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "y5c8g6",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "2aw5dk",
+      "status": "loaned-out",
+      "otherClub": "Frosinone",
+      "otherTeam": "frosinone"
+    },
+    {
+      "number": null,
+      "player": "eq9atb",
+      "status": "loaned-out",
+      "otherClub": "Foligno"
+    },
+    {
+      "number": null,
+      "player": "33vazm",
+      "status": "loaned-out",
+      "otherClub": "Pontedera"
+    },
+    {
+      "number": null,
+      "player": "egd2km",
+      "status": "loaned-out",
+      "otherClub": "Cagliari",
+      "otherTeam": "cagliari"
+    },
+    {
+      "number": null,
+      "player": "z6f3pc",
+      "status": "loaned-out",
+      "otherClub": "Internazionale"
+    },
+    {
+      "number": null,
+      "player": "jf6p47",
+      "status": "loaned-out",
+      "otherClub": "Gubbio"
+    },
+    {
+      "number": null,
+      "player": "htmahk",
+      "status": "loaned-out",
+      "otherClub": "Giacomense"
+    },
+    {
+      "number": null,
+      "player": "dqg622",
+      "status": "loaned-out",
+      "otherClub": "Hellas Verona",
+      "otherTeam": "hellas-verona"
+    },
+    {
+      "number": null,
+      "player": "wekedz",
+      "status": "loaned-out",
+      "otherClub": "Carrarese"
+    },
+    {
+      "number": null,
+      "player": "avtm2z",
+      "status": "loaned-out",
+      "otherClub": "Giacomense"
+    },
+    {
+      "number": null,
+      "player": "9zkw8s",
+      "status": "loaned-out",
+      "otherClub": "Nocerina"
+    },
+    {
+      "number": null,
+      "player": "48akrx",
+      "status": "loaned-out",
+      "otherClub": "Fano"
+    },
+    {
+      "number": null,
+      "player": "77h7dk",
+      "status": "loaned-out",
+      "otherClub": "San Marino"
+    },
+    {
+      "number": null,
+      "player": "6fth25",
+      "status": "loaned-out",
+      "otherClub": "Südtirol"
+    }
+  ]
+}

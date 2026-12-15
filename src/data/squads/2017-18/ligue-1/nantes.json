@@ -1,0 +1,186 @@
+{
+  "season": "2017-18",
+  "competition": "ligue-1",
+  "team": "nantes",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_FC_Nantes_season",
+  "verified": false,
+  "captain": "xtrqgn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "6twfhk",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "scb7jz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "anhw8r",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "v4zzdg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ghz588",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "j2dxdb",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "kpxswg",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "rptmv6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "vjeakv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8hyaeq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mh5sxz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "bt8qdy",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 13,
+      "player": "qgj4w7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "34yvhw",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "xtrqgn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "m2qrrr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dwebj3",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "xd9cgk",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xx9b8c",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "sk4jag",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hawaee",
+      "status": "squad",
+      "otherClub": "Granada",
+      "otherTeam": "granada"
+    },
+    {
+      "number": 22,
+      "player": "eqeyfq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "fe4z8g",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "96h7ha",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "7546mx",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "fxchcx",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "9cf5np",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ssm4g6",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "g4vbmy",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "w32p4g",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "6ym53a",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "9amg7a",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "mk4382",
+      "status": "loaned-out",
+      "otherClub": "Chievo Verona"
+    },
+    {
+      "number": null,
+      "player": "tcf29f",
+      "status": "loaned-out",
+      "otherClub": "Oldham Athletic",
+      "otherTeam": "oldham-athletic"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "season": "2005-06",
+  "competition": "la-liga",
+  "team": "deportivo-a-coruna",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Deportivo_de_La_Coru%C3%B1a_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "w6aw53",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hd229t",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ewd9gg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9fsg9z",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xhkr79",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "rrsxwn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8ktk6m",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c79tb8",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "9wwkn5",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "je5bcs",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fg6fhv",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "xas23q",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "p5f84h",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "aq2qzh",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 13,
+      "player": "68ry4v",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wx8jms",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "z2cwh7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "8znakq",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pefgs9",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "c72xrn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "q7cy5c",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "qz257z",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "b2hnz6",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2ptsmv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "5s4yhv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "z4cfrm",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "588nh6",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "j3pswa",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "fmhzyc",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "yw37rh",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "ytqqbc",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "eh4388",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "mshy7t",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "gr3ndc",
+      "status": "squad"
+    }
+  ]
+}

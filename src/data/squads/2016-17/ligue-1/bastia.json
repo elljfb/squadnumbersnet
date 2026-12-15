@@ -1,0 +1,192 @@
+{
+  "season": "2016-17",
+  "competition": "ligue-1",
+  "team": "bastia",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_SC_Bastia_season",
+  "verified": false,
+  "captain": "r5rtqn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "p3tb6j",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "cvra4a",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ra2jqv",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "nb6c25",
+      "status": "squad",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": 5,
+      "player": "4dbfcs",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "t59vnb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "b945rc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "7tnxan",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 11,
+      "player": "vm935k",
+      "status": "squad",
+      "otherClub": "Lille",
+      "otherTeam": "lille"
+    },
+    {
+      "number": 12,
+      "player": "jnsw6g",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "kjsy55",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "5k8jr4",
+      "status": "squad",
+      "otherClub": "Wolverhampton Wanderers",
+      "otherTeam": "wolverhampton-wanderers"
+    },
+    {
+      "number": 16,
+      "player": "bgqm83",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "qvknpz",
+      "status": "squad",
+      "otherClub": "Lorient",
+      "otherTeam": "lorient"
+    },
+    {
+      "number": 18,
+      "player": "r5rtqn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "sw52xa",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "zghya5",
+      "status": "squad",
+      "otherClub": "Mainz 05",
+      "otherTeam": "mainz"
+    },
+    {
+      "number": 21,
+      "player": "9e2434",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "w9nh8w",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3k4tef",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "2mj5m8",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xz7yzr",
+      "status": "squad",
+      "otherClub": "Bordeaux",
+      "otherTeam": "bordeaux"
+    },
+    {
+      "number": 28,
+      "player": "d6dhy3",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "aczps9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ny7s8t",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "f2m88g",
+      "status": "loaned-out",
+      "otherClub": "Tarbes"
+    },
+    {
+      "number": null,
+      "player": "7wscmy",
+      "status": "loaned-out",
+      "otherClub": "Sparta Rotterdam"
+    },
+    {
+      "number": null,
+      "player": "tj8m6r",
+      "status": "loaned-out",
+      "otherClub": "Engordany"
+    },
+    {
+      "number": null,
+      "player": "73gb4q",
+      "status": "loaned-out",
+      "otherClub": "Pau"
+    },
+    {
+      "number": null,
+      "player": "jpsetg",
+      "status": "loaned-out",
+      "otherClub": "Roda JC Kerkrade"
+    },
+    {
+      "number": null,
+      "player": "s698jr",
+      "status": "loaned-out",
+      "otherClub": "Paris FC",
+      "otherTeam": "paris-fc"
+    },
+    {
+      "number": null,
+      "player": "eqy69e",
+      "status": "loaned-out",
+      "otherClub": "Croix"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_FC_Crotone_season
+# verified: false
+# captain: Alex Cordaz
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alex Cordaz|GK|Italy|wiki=Alex Cordaz
+3|Giuseppe Cuomo|DF|Italy|wiki=Giuseppe Cuomo
+5|Vladimir Golemić|DF|Serbia|wiki=Vladimir Golemić
+6|Lisandro Magallán|DF|Argentina|wiki=Lisandro Magallán|club=Ajax
+7|Adam Ounas|FW|Algeria|wiki=Adam Ounas|club=Napoli
+8|Luca Cigarini|MF|Italy|wiki=Luca Cigarini
+10|Ahmad Benali|MF|Libya|wiki=Ahmad Benali
+11|Denis Drăguș|FW|Romania|wiki=Denis Drăguș|club=Standard Liège
+13|Sebastiano Luperto|DF|Italy|wiki=Sebastiano Luperto|club=Napoli
+14|Giovanni Crociata|MF|Italy|wiki=Giovanni Crociata
+16|Marco Festa|GK|Italy|wiki=Marco Festa
+17|Salvatore Molina|MF|Italy|wiki=Salvatore Molina
+20|Luis Rojas|MF|Chile|wiki=Luis Rojas (footballer, born 2002)
+21|Niccolò Zanellato|MF|Italy|wiki=Niccolò Zanellato
+22|Gian Marco Crespi|GK|Italy|wiki=Gian Marco Crespi
+23|Antonio Mazzotta|MF|Italy|wiki=Antonio Mazzotta
+25|Simy|FW|Nigeria|wiki=Simeon Nwankwo
+26|Koffi Djidji|DF|Ivory Coast|wiki=Koffi Djidji|club=Torino
+26|Luca Siligardi|MF|Italy|wiki=Luca Siligardi
+30|Junior Messias|MF|Brazil|wiki=Junior Messias
+32|Pedro Pereira|DF|Portugal|wiki=Pedro Pereira (footballer, born 1998)|club=Benfica
+33|Andrea Rispoli|DF|Italy|wiki=Andrea Rispoli
+34|Luca Marrone|DF|Italy|wiki=Luca Marrone
+44|Jacopo Petriccione|MF|Italy|wiki=Jacopo Petriccione
+54|Samuel Di Carmine|FW|Italy|wiki=Samuel Di Carmine|club=Verona
+69|Arkadiusz Reca|DF|Poland|wiki=Arkadiusz Reca|club=Atalanta
+77|Miloš Vulić|MF|Serbia|wiki=Miloš Vulić
+95|Eduardo|MF|Brazil|wiki=Eduardo Henrique|club=Sporting
+97|Emmanuel Rivière|FW|Martinique|wiki=Emmanuel Rivière
+[loaned-out]
+-|Aniello Viscovo|GK|Italy|wiki=Aniello Viscovo|club=Fano
+-|Augustus Kargbo|FW|Sierra Leone|wiki=Augustus Kargbo|club=Reggiana
+-|Francesco Rodio|MF|Italy|wiki=Francesco Rodio|club=Fano
+-|Giovanni Bruzzaniti|FW|Italy|wiki=Giovanni Bruzzaniti|club=Pro Vercelli
+-|Giuseppe Borello|FW|Italy|wiki=Giuseppe Borello|club=Cesena
+-|Jean Lambert Evans|MF|France|wiki=Jean Lambert Evans|club=Livorno
+-|Jeremy Petris|MF|France|wiki=Jeremy Petris|club=Pro Vercelli
+-|Nicola Nanni|FW|San Marino|wiki=Nicola Nanni|club=Cesena
+-|Pasquale Giannotti|MF|Italy|wiki=Pasquale Giannotti|club=Virtus Francavilla
+-|Zak Ruggiero|FW|England|wiki=Zak Ruggiero|club=Pro Sesto

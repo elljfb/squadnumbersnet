@@ -1,0 +1,184 @@
+{
+  "season": "2016-17",
+  "competition": "serie-a",
+  "team": "bologna",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Bologna_FC_1909_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "rf92x5",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kcev7z",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "e2a58a",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qzpg2m",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "epjxnp",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "s2x2c5",
+      "status": "squad",
+      "otherClub": "Verona"
+    },
+    {
+      "number": 7,
+      "player": "bnzp3g",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "h3yxyy",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rm89hc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mecp2s",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "r4bpwb",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "aknt8c",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 14,
+      "player": "kqa5q8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "kfwxkc",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "s88wbs",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "c86e7j",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bfrjk4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6adhpn",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 20,
+      "player": "s282ge",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "bm97my",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "nkmtmr",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6tmn5e",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "jp7hwv",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "mskc93",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "b4bfjy",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "g8hs5y",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "q84ph5",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "cjbv4c",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "sjjgvt",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "53efat",
+      "status": "squad"
+    },
+    {
+      "number": 83,
+      "player": "fcg9ne",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "na5fjq",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "643sap",
+      "status": "squad"
+    },
+    {
+      "number": 98,
+      "player": "em392m",
+      "status": "squad"
+    }
+  ]
+}

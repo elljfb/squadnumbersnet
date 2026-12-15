@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Olympique_de_Marseille_season
+# verified: false
+# captain: Steve Mandanda
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Simon Ngapandouetnbu|GK|Cameroon|wiki=Simon Ngapandouetnbu
+2|Hiroki Sakai|DF|Japan|wiki=Hiroki Sakai
+3|Álvaro|DF|Spain|wiki=Álvaro González (footballer, born 1990)
+4|Boubacar Kamara|MF|France|wiki=Boubacar Kamara
+5|Leonardo Balerdi|DF|Argentina|wiki=Leonardo Balerdi|club=Borussia Dortmund
+6|Kevin Strootman|MF|Netherlands|wiki=Kevin Strootman
+7|Nemanja Radonjić|MF|Serbia|wiki=Nemanja Radonjić
+8|Morgan Sanson|MF|France|wiki=Morgan Sanson
+8|Olivier Ntcham|MF|France|wiki=Olivier Ntcham|club=Celtic
+9|Darío Benedetto|FW|Argentina|wiki=Darío Benedetto
+10|Dimitri Payet|FW|France|wiki=Dimitri Payet
+11|Luis Henrique|FW|Brazil|wiki=Luis Henrique (footballer, born 2001)
+12|Bamba Dieng|FW|Senegal|wiki=Bamba Dieng
+15|Duje Ćaleta-Car|DF|Croatia|wiki=Duje Ćaleta-Car
+16|Yohann Pelé|GK|France|wiki=Yohann Pelé
+17|Bouna Sarr|DF|France|wiki=Bouna Sarr
+17|Michaël Cuisance|MF|France|wiki=Michaël Cuisance|club=Bayern Munich
+18|Jordan Amavi|DF|France|wiki=Jordan Amavi
+19|Arkadiusz Milik|FW|Poland|wiki=Arkadiusz Milik|club=Napoli
+20|Christopher Rocchia|DF|France|wiki=Christopher Rocchia
+21|Valentin Rongier|MF|France|wiki=Valentin Rongier
+22|Pape Gueye|MF|France|wiki=Pape Gueye
+23|Marley Aké|FW|France|wiki=Marley Aké
+24|Saîf-Eddine Khaoui|MF|Tunisia|wiki=Saîf-Eddine Khaoui
+25|Yuto Nagatomo|DF|Japan|wiki=Yuto Nagatomo
+26|Florian Thauvin|FW|France|wiki=Florian Thauvin
+27|Maxime Lopez|MF|France|wiki=Maxime Lopez
+28|Valère Germain|FW|France|wiki=Valère Germain
+29|Florian Chabrolle|FW|France|wiki=Florian Chabrolle
+29|Pol Lirola|DF|Spain|wiki=Pol Lirola|club=Fiorentina
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda
+31|Franco Tongya|MF|Italy|wiki=Franco Tongya
+32|Lucas Perrin|DF|France|wiki=Lucas Perrin
+34|Alexandre Philiponeau|MF|France
+34|Alexandre Phliponeau|MF|France|wiki=Alexandre Phliponeau
+36|Kostas Mitroglou|FW|Greece|wiki=Kostas Mitroglou
+37|Aaron Kamardin|DF|France
+38|Ugo Bertelli|MF|France
+39|Jores Rahou|FW|France
+41|Cheick Souaré|MF|France|wiki=Cheick Souaré
+42|Richecard Richard|DF|France
+43|Nassim Ahmed|MF|France|wiki=Nassim Ahmed
+[loaned-out]
+-|Abdallah Ali Mohamed|DF|Comoros|wiki=Abdallah Ali Mohamed|club=Zulte Waregem
+-|Ahmadou Dia|GK|France|club=Dordrecht

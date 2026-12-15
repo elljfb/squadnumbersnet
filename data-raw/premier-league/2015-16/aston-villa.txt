@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Aston_Villa_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Brad Guzan|GK|United States|wiki=Brad Guzan
+3|Joe Bennett|DF|England|wiki=Joe Bennett (footballer)
+4|Micah Richards|DF|England|wiki=Micah Richards
+5|Jores Okore|DF|Denmark|wiki=Jores Okore
+6|Ciaran Clark|DF|Republic of Ireland|wiki=Ciaran Clark
+7|Leandro Bacuna|MF|Curaçao|wiki=Leandro Bacuna
+8|Idrissa Gueye|MF|Senegal|wiki=Idrissa Gueye
+9|Scott Sinclair|FW|England|wiki=Scott Sinclair
+11|Gabriel Agbonlahor|FW|England|wiki=Gabriel Agbonlahor
+13|Jed Steer|GK|England|wiki=Jed Steer
+15|Ashley Westwood|MF|England|wiki=Ashley Westwood (footballer, born 1990)
+16|Joleon Lescott|DF|England|wiki=Joleon Lescott
+17|Jordan Veretout|MF|France|wiki=Jordan Veretout
+18|Kieran Richardson|FW|England|wiki=Kieran Richardson
+19|Jordan Ayew|FW|Ghana|wiki=Jordan Ayew
+20|Adama Traoré|FW|Spain|wiki=Adama Traoré (footballer, born 1996)
+21|Alan Hutton|DF|Scotland|wiki=Alan Hutton
+22|Gary Gardner|MF|England|wiki=Gary Gardner
+23|Jordan Amavi|DF|France|wiki=Jordan Amavi
+24|Carlos Sánchez|MF|Colombia|wiki=Carlos Sánchez (footballer, born 1986)
+25|Carles Gil|MF|Spain|wiki=Carles Gil
+26|Lewis Kinsella|DF|England|wiki=Lewis Kinsella
+27|Libor Kozák|FW|Czech Republic|wiki=Libor Kozák
+28|Charles N'Zogbia|FW|France|wiki=Charles N'Zogbia
+31|Mark Bunn|GK|England|wiki=Mark Bunn (English footballer)
+32|Janoi Donacien|DF|Saint Lucia|wiki=Janoi Donacien
+33|José Ángel Crespo|DF|Spain|wiki=José Ángel Crespo
+37|Callum Robinson|FW|England|wiki=Callum Robinson
+38|Jordan Lyden|MF|Australia|wiki=Jordan Lyden
+39|Rudy Gestede|FW|Benin|wiki=Rudy Gestede
+40|Jack Grealish|FW|England|wiki=Jack Grealish
+43|Aly Cissokho|DF|France|wiki=Aly Cissokho
+-|Nathan Baker|DF|England|wiki=Nathan Baker (footballer)

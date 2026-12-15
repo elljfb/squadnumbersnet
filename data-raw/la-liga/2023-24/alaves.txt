@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Deportivo_Alav%C3%A9s_season
+# verified: false
+# captain: Luis Rioja
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Antonio Sivera|GK|Spain|wiki=Antonio Sivera
+2|Andoni Gorosabel|DF|Spain|wiki=Andoni Gorosabel
+3|Rubén Duarte|DF|Spain|wiki=Rubén Duarte
+4|Aleksandar Sedlar|DF|Serbia|wiki=Aleksandar Sedlar
+5|Abdel Abqar|DF|Morocco|wiki=Abdel Abqar
+6|Ander Guevara|MF|Spain|wiki=Ander Guevara
+7|Álex Sola|MF|Spain|wiki=Álex Sola|club=Real Sociedad
+8|Antonio Blanco|MF|Spain|wiki=Antonio Blanco (footballer)
+10|Ianis Hagi|MF|Romania|wiki=Ianis Hagi|club=Rangers
+11|Luis Rioja|MF|Spain|wiki=Luis Rioja
+14|Nahuel Tenaglia|DF|Argentina|wiki=Nahuel Tenaglia
+15|Kike García|FW|Spain|wiki=Kike García (Spanish footballer)
+16|Rafa Marín|DF|Spain|wiki=Rafa Marín|club=Real Madrid
+17|Xeber Alkain|MF|Spain|wiki=Xeber Alkain
+18|Jon Guridi|MF|Spain|wiki=Jon Guridi
+19|Nikola Maraš|DF|Serbia|wiki=Nikola Maraš
+20|Giuliano Simeone|FW|Argentina|wiki=Giuliano Simeone|club=Atlético Madrid
+21|Abde Rebbach|FW|Algeria|wiki=Abde Rebbach
+22|Carlos Vicente|FW|Spain|wiki=Carlos Vicente (footballer)
+23|Carlos Benavídez|MF|Uruguay|wiki=Carlos Benavídez
+26|Joseda Álvarez|DF|Spain|wiki=José David Álvarez Adsuar
+27|Javi López|DF|Spain|wiki=Javi López (footballer, born 2002)
+29|Joaquín Panichelli|FW|Argentina|wiki=Joaquín Panichelli
+31|Jesús Owono|GK|Equatorial Guinea|wiki=Jesús Owono
+32|Samu Omorodion|FW|Spain|wiki=Samu Omorodion|club=Atlético Madrid
+33|Adrián Rodríguez|GK|Argentina|wiki=Adrián Rodríguez Giménez
+[loaned-out]
+-|Abdallahi Mahmoud|MF|Mauritania|wiki=Abdallahi Mahmoud|club=Bellinzona
+-|Alan Godoy|FW|Spain|wiki=Alan Godoy|club=Mirandés
+-|Álex Balboa|MF|Equatorial Guinea|wiki=Álex Balboa|club=Huesca
+-|Miguel de la Fuente|FW|Spain|wiki=Miguel de la Fuente|club=Leganés

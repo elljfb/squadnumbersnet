@@ -1,0 +1,171 @@
+{
+  "season": "2020-21",
+  "competition": "ligue-1",
+  "team": "reims",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Stade_de_Reims_season",
+  "verified": false,
+  "captain": "nmzr3c",
+  "entries": [
+    {
+      "number": 1,
+      "player": "eqwpkm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "4wz55v",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yhpp8a",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nmzr3c",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "4gst78",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4tyenh",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "y9qpfr",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "z4fm83",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "rqzds4",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "naz7p4",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "s48zqt",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "hxsqpx",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "5hw9xw",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "gfhyxq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jqx8pk",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "w95v88",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "25hs2g",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "n792fs",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "rvqjcq",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "x653zj",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "7as59p",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "v3av5m",
+      "status": "loaned-out",
+      "otherClub": "Le Mans",
+      "otherTeam": "le-mans"
+    },
+    {
+      "number": null,
+      "player": "5whdcc",
+      "status": "loaned-out",
+      "otherClub": "Aberdeen"
+    },
+    {
+      "number": null,
+      "player": "7hs2ns",
+      "status": "loaned-out",
+      "otherClub": "Vejle BK"
+    },
+    {
+      "number": null,
+      "player": "pmcgze",
+      "status": "loaned-out",
+      "otherClub": "Dunkerque"
+    },
+    {
+      "number": null,
+      "player": "vmefyf",
+      "status": "loaned-out",
+      "otherClub": "Le Mans",
+      "otherTeam": "le-mans"
+    },
+    {
+      "number": null,
+      "player": "fwjarj",
+      "status": "loaned-out",
+      "otherClub": "Quevilly-Rouen"
+    },
+    {
+      "number": null,
+      "player": "xncmtd",
+      "status": "loaned-out",
+      "otherClub": "Quevilly-Rouen"
+    },
+    {
+      "number": null,
+      "player": "87j52f",
+      "status": "loaned-out",
+      "otherClub": "VVV-Venlo"
+    },
+    {
+      "number": null,
+      "player": "mys48h",
+      "status": "loaned-out",
+      "otherClub": "AaB"
+    }
+  ]
+}

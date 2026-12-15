@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_ACF_Fiorentina_season
+# verified: false
+# captain: Dario Dainelli
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sébastien Frey|GK|France|wiki=Sébastien Frey
+2|Per Krøldrup|DF|Denmark|wiki=Per Krøldrup
+3|Dario Dainelli|DF|Italy|wiki=Dario Dainelli
+4|Marco Donadel|MF|Italy|wiki=Marco Donadel
+5|Alessandro Gamberini|DF|Italy|wiki=Alessandro Gamberini
+6|Alessandro Potenza|DF|Italy|wiki=Alessandro Potenza
+7|Federico Balzaretti|DF|Italy|wiki=Federico Balzaretti
+7|Franco Semioli|MF|Italy|wiki=Franco Semioli
+8|Michele Pazienza|MF|Italy|wiki=Michele Pazienza
+9|Dani Osvaldo|FW|Italy|wiki=Dani Osvaldo
+10|Adrian Mutu|FW|Romania|wiki=Adrian Mutu
+11|Fabio Liverani|MF|Italy|wiki=Fabio Liverani
+12|Cristiano Lupatelli|GK|Italy|wiki=Cristiano Lupatelli
+13|Anthony Vanden Borre|DF|Belgium|wiki=Anthony Vanden Borre
+14|Arturo Lupoli|FW|Italy|wiki=Arturo Lupoli
+15|Ondřej Mazuch|DF|Czech Republic|wiki=Ondřej Mazuch
+16|Jan Hable|MF|Czech Republic|wiki=Jan Hable
+17|Papa Waigo|FW|Senegal|wiki=Papa Waigo
+18|Riccardo Montolivo|MF|Italy|wiki=Riccardo Montolivo
+19|Massimo Gobbi|MF|Italy|wiki=Massimo Gobbi
+20|Martin Jørgensen|MF|Denmark|wiki=Martin Jørgensen
+21|Tomáš Ujfaluši|DF|Czech Republic|wiki=Tomáš Ujfaluši
+22|Zdravko Kuzmanović|MF|Serbia|wiki=Zdravko Kuzmanović
+23|Manuel Pasqual|DF|Italy|wiki=Manuel Pasqual
+24|Mario Santana|MF|Argentina|wiki=Mario Santana
+25|Vlada Avramov|GK|Serbia|wiki=Vlada Avramov
+26|Alex|DF|Brazil|wiki=Alex (footballer, born 1989)
+27|Samuel Di Carmine|FW|Italy|wiki=Samuel Di Carmine
+29|Giampaolo Pazzini|FW|Italy|wiki=Giampaolo Pazzini
+31|Edoardo Pazzagli|GK|Italy|wiki=Edoardo Pazzagli
+32|Christian Vieri|FW|Italy|wiki=Christian Vieri
+33|Massimiliano Tagliani|DF|Italy|wiki=Massimiliano Tagliani
+34|Matthias Lepiller|FW|France|wiki=Matthias Lepiller
+35|Pape Diakhaté|MF|Senegal|wiki=Pape Diakhaté
+54|Manuel da Costa|DF|Portugal|wiki=Manuel da Costa (footballer, born 1986)
+99|Daniele Cacia|FW|Italy|wiki=Daniele Cacia

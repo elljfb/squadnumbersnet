@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Norwich_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tim Krul|GK|Netherlands|wiki=Tim Krul
+2|Max Aarons|DF|England|wiki=Max Aarons
+3|Sam Byram|DF|England|wiki=Sam Byram
+4|Ben Godfrey|MF|England|wiki=Ben Godfrey
+5|Grant Hanley|DF|Scotland|wiki=Grant Hanley
+6|Christoph Zimmermann|DF|Germany|wiki=Christoph Zimmermann
+7|Lukas Rupp|MF|Germany|wiki=Lukas Rupp
+7|Patrick Roberts|MF|England|wiki=Patrick Roberts
+8|Mario Vrančić|MF|Bosnia and Herzegovina|wiki=Mario Vrančić
+10|Moritz Leitner|MF|Germany|wiki=Moritz Leitner
+11|Onel Hernández|MF|Cuba|wiki=Onel Hernández
+12|Jamal Lewis|DF|Northern Ireland|wiki=Jamal Lewis (footballer)
+14|Todd Cantwell|MF|England|wiki=Todd Cantwell
+15|Timm Klose|DF|Switzerland|wiki=Timm Klose
+16|Philip Heise|DF|Germany|wiki=Philip Heise
+17|Emi Buendía|MF|Argentina|wiki=Emi Buendía
+18|Marco Stiepermann|MF|Germany|wiki=Marco Stiepermann
+19|Tom Trybull|MF|Germany|wiki=Tom Trybull
+20|Josip Drmić|FW|Switzerland|wiki=Josip Drmić
+21|Ralf Fährmann|GK|Germany|wiki=Ralf Fährmann
+22|Teemu Pukki|FW|Finland|wiki=Teemu Pukki
+23|Kenny McLean|MF|Scotland|wiki=Kenny McLean
+24|Ibrahim Amadou|MF|France|wiki=Ibrahim Amadou
+25|Ondrej Duda|MF|Slovakia|wiki=Ondrej Duda
+27|Alexander Tettey|MF|Norway|wiki=Alexander Tettey
+32|Dennis Srbeny|FW|Germany|wiki=Dennis Srbeny
+33|Michael McGovern|GK|Northern Ireland|wiki=Michael McGovern (footballer)
+34|Louis Thompson|MF|Wales|wiki=Louis Thompson
+35|Adam Idah|FW|Republic of Ireland|wiki=Adam Idah
+38|Aston Oxborough|GK|England
+41|Jordan Thomas|DF|England|wiki=Jordan Thomas (footballer)
+43|Akin Famewo|DF|England|wiki=Akin Famewo
+46|Daniel Adshead|MF|England|wiki=Daniel Adshead
+56|Josh Martin|MF|England|wiki=Josh Martin (footballer)
+60|Archie Mair|GK|Scotland
+-|Ben Marshall|MF|England|wiki=Ben Marshall (footballer)
+-|Carlton Morris|FW|England|wiki=Carlton Morris
+-|James Husband|DF|England|wiki=James Husband (footballer)
+-|Nélson Oliveira|FW|Portugal|wiki=Nélson Oliveira
+-|Sean Raggett|DF|England|wiki=Sean Raggett

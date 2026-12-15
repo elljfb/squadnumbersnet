@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Olympique_Lyonnais_season
+# verified: false
+# captain: Maxime Gonalons
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rémy Vercoutre|GK|France|wiki=Rémy Vercoutre
+2|Mehdi Zeffane|DF|France|wiki=Mehdi Zeffane
+4|Bakary Koné|DF|Burkina Faso|wiki=Bakary Koné
+5|Dejan Lovren|DF|Croatia|wiki=Dejan Lovren
+6|Gueïda Fofana|MF|France|wiki=Gueïda Fofana
+7|Clément Grenier|MF|France|wiki=Clément Grenier
+8|Yoann Gourcuff|MF|France|wiki=Yoann Gourcuff
+9|Lisandro López|FW|Argentina|wiki=Lisandro López (footballer, born 1983)
+10|Alexandre Lacazette|FW|France|wiki=Alexandre Lacazette
+12|Jordan Ferri|MF|France|wiki=Jordan Ferri
+13|Anthony Réveillère|DF|France|wiki=Anthony Réveillère
+14|Mouhamadou Dabo|DF|France|wiki=Mouhamadou Dabo
+15|Milan Biševac|DF|Serbia|wiki=Milan Biševac
+16|Anthony Lopes|GK|Portugal|wiki=Anthony Lopes
+17|Steed Malbranque|MF|France|wiki=Steed Malbranque
+18|Bafétimbi Gomis|FW|France|wiki=Bafétimbi Gomis
+19|Jimmy Briand|FW|France|wiki=Jimmy Briand
+21|Maxime Gonalons|MF|France|wiki=Maxime Gonalons
+23|Samuel Umtiti|DF|France|wiki=Samuel Umtiti
+24|Clinton N'Jie|FW|Cameroon|wiki=Clinton N'Jie
+25|Yassine Benzia|FW|France|wiki=Yassine Benzia
+26|Anthony Martial|FW|France|wiki=Anthony Martial
+27|Alassane Pléa|FW|France|wiki=Alassane Pléa
+28|Arnold Mvuemba|MF|DR Congo|wiki=Arnold Mvuemba
+31|Rachid Ghezzal|MF|France|wiki=Rachid Ghezzal
+40|Mathieu Gorgelin|GK|France|wiki=Mathieu Gorgelin
+[loaned-out]
+11|Michel Bastos|MF|Brazil|wiki=Michel Bastos|club=Schalke 04
+20|Fabián Monzón|DF|Argentina|wiki=Luciano Fabián Monzón|club=Fluminense
+22|Sidy Koné|MF|Mali|wiki=Sidy Koné|club=SM Caen
+29|Mohamed Yattara|FW|Guinea|wiki=Mohamed Yattara|club=ESTAC
+30|Théo Defourny|GK|Belgium|club=FC Rouen
+36|Harry Novillo|FW|France|wiki=Harry Novillo|club=Gazélec Ajaccio

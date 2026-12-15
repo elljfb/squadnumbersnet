@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_RCD_Espanyol_season
+# verified: false
+# captain: Leandro Cabrera
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Joan García|GK|Spain|wiki=Joan García
+2|Óscar Gil|DF|Spain|wiki=Óscar Gil (footballer, born 1998)
+3|Adrià Pedrosa|DF|Spain|wiki=Adrià Pedrosa
+4|Leandro Cabrera|DF|Uruguay|wiki=Leandro Cabrera
+5|Fernando Calero|DF|Spain|wiki=Fernando Calero
+6|Denis Suárez|MF|Spain|wiki=Denis Suárez
+6|Pol Lozano|MF|Spain|wiki=Pol Lozano
+7|Javi Puado|FW|Spain|wiki=Javi Puado
+8|Keidi Bare|MF|Albania|wiki=Keidi Bare
+9|Joselu|FW|Spain|wiki=Joselu
+10|Sergi Darder|MF|Spain|wiki=Sergi Darder
+12|Vinícius Souza|MF|Brazil|wiki=Vinícius Souza|club=Lommel
+13|Benjamin Lecomte|GK|France|wiki=Benjamin Lecomte
+13|Fernando Pacheco|GK|Spain|wiki=Fernando Pacheco
+14|Brian Oliván|DF|Spain|wiki=Brian Oliván
+15|José Gragera|MF|Spain|wiki=José Gragera
+16|José Carlos Lazo|MF|Spain|wiki=José Carlos Lazo
+17|Martin Braithwaite|FW|Denmark|wiki=Martin Braithwaite
+19|Dani Gómez|FW|Spain|wiki=Dani Gómez (footballer, born 1998)|club=Levante
+20|Edu Expósito|MF|Spain|wiki=Edu Expósito
+21|Nico Melamed|MF|Spain|wiki=Nico Melamed
+22|Aleix Vidal|DF|Spain|wiki=Aleix Vidal
+23|César Montes|DF|Mexico|wiki=César Montes
+24|Sergi Gómez|DF|Spain|wiki=Sergi Gómez
+25|Álvaro Fernández|GK|Spain|wiki=Álvaro Fernández (footballer, born 1998)|club=Huesca
+26|Omar El Hilali|DF|Morocco|wiki=Omar El Hilali
+27|Rubén Sánchez|DF|Spain|wiki=Rubén Sánchez (footballer, born 2001)
+28|Simo|DF|Spain|wiki=Simo (footballer)
+30|Luca Koleosho|MF|Italy|wiki=Luca Koleosho
+31|Dani Villahermosa|MF|Spain|wiki=Dani Villahermosa
+32|Nabil Touaizi|FW|Morocco|wiki=Nabil Touaizi
+33|Kenneth Soler|FW|Spain
+35|Roger Martínez|MF|Spain|wiki=Roger Martínez (footballer, born 2004)
+-|Ronaël Pierre-Gabriel|DF|France|wiki=Ronaël Pierre-Gabriel|club=Mainz
+[loaned-out]
+-|Álvaro García|DF|Spain|wiki=Álvaro García (footballer, born 2000)|club=Ibiza
+-|Álvaro Vadillo|FW|Spain|wiki=Álvaro Vadillo|club=Eibar
+-|Jofre Carreras|FW|Spain|wiki=Jofre Carreras|club=Mirandés
+-|Landry Dimata|FW|Belgium|wiki=Landry Dimata|club=NEC Nijmegen
+-|Max Svensson|FW|Spain|wiki=Max Svensson (footballer, born 2001)|club=Deportivo La Coruña
+-|Miguelón|DF|Spain|wiki=Miguelón (footballer)|club=Cartagena
+-|Tonny Vilhena|MF|Netherlands|wiki=Tonny Vilhena|club=Salernitana
+-|Víctor Gómez|DF|Spain|wiki=Víctor Gómez (footballer)|club=Braga

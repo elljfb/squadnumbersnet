@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_OGC_Nice_season
+# verified: false
+# captain: Dante
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Stanley Nsoki|DF|France|wiki=Stanley Nsoki
+3|Gautier Lloris|DF|France|wiki=Gautier Lloris
+4|Dante|DF|Brazil|wiki=Dante (footballer)
+5|Adrien Tameze|DF|Cameroon|wiki=Adrien Tameze
+6|Rémi Walter|MF|France|wiki=Rémi Walter
+7|Myziane Maolida|FW|France|wiki=Myziane Maolida
+8|Pierre Lees-Melou|MF|France|wiki=Pierre Lees-Melou
+9|Kasper Dolberg|FW|Denmark|wiki=Kasper Dolberg
+10|Adam Ounas|FW|Algeria|wiki=Adam Ounas|club=Napoli
+11|Bassem Srarfi|MF|Tunisia|wiki=Bassem Srarfi
+12|Racine Coly|DF|Senegal|wiki=Racine Coly
+14|Ignatius Ganago|FW|Cameroon|wiki=Ignatius Ganago
+15|Patrick Burner|DF|France|wiki=Patrick Burner
+16|Yannis Clementia|GK|France|wiki=Yannis Clementia
+18|Alexis Claude-Maurice|MF|France|wiki=Alexis Claude-Maurice
+19|Khéphren Thuram|MF|France|wiki=Khéphren Thuram
+20|Youcef Atal|DF|Algeria|wiki=Youcef Atal
+20|Youcef Attal|DF|Algeria|wiki=Youcef Attal
+21|Danilo Barbosa|MF|Brazil|wiki=Danilo Barbosa
+22|Arnaud Lusamba|MF|France|wiki=Arnaud Lusamba
+23|Malang Sarr|DF|France|wiki=Malang Sarr
+24|Andy Pelmard|DF|France|wiki=Andy Pelmard
+25|Wylan Cyprien|MF|France|wiki=Wylan Cyprien
+27|Riza Durmisi|DF|Denmark|wiki=Riza Durmisi
+28|Hicham Boudaoui|MF|Algeria|wiki=Hicham Boudaoui
+29|Christophe Hérelle|DF|France|wiki=Christophe Hérelle
+30|Yoan Cardinale|GK|France|wiki=Yoan Cardinale
+34|Ibrahim Cissé|DF|Ivory Coast|wiki=Ibrahim Cissé (footballer, born 1999)
+40|Walter Benítez|GK|Argentina|wiki=Walter Daniel Benítez
+-|Evann Guessand|FW|France|wiki=Evann Guessand
+[loaned-out]
+-|Eddy Sylvestre|MF|France|wiki=Eddy Sylvestre|club=Auxerre
+-|Ihsan Sacko|FW|France|wiki=Ihsan Sacko|club=Troyes
+-|Jean-Victor Makengo|MF|France|wiki=Jean-Victor Makengo|club=Toulouse
+-|Yanis Hamache|DF|France|club=Red Star

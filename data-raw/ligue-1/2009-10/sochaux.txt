@@ -1,0 +1,35 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2009-2010_du_FC_Sochaux-Montb%C3%A9liard
+# verified: false
+# captain: Teddy Richert
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Pierrick Cros|GK|France|wiki=Pierrick Cros (footballer, born 1991)
+2|Frédéric Duplus|DF|France|wiki=Frédéric Duplus
+3|Ivan Stevanović|DF|Serbia|wiki=Ivan Stevanović (footballer)
+4|Boukary Dramé|DF|Senegal|wiki=Boukary Dramé
+5|Jacques Faty|DF|Senegal|wiki=Jacques Faty
+7|Geoffrey Tulasne|MF|France|wiki=Geoffrey Tulasne
+8|Carlão|MF|Brazil|wiki=Carlão (footballer, born January 1986)
+9|Charlie Davies|FW|United States|wiki=Charlie Davies
+10|Ryad Boudebouz|MF|Algeria|wiki=Ryad Boudebouz
+11|Sloan Privat|FW|France|wiki=Sloan Privat
+12|Brown Ideye|FW|Nigeria|wiki=Brown Ideye
+13|Jérémie Bréchet|DF|France|wiki=Jérémie Bréchet
+15|Serdar Gurler|MF|Turkey|wiki=Serdar Gürler
+16|Teddy Richert|GK|France|wiki=Teddy Richert
+17|Maxime Josse|DF|France|wiki=Maxime Josse
+18|Stéphane Dalmat|MF|France|wiki=Stéphane Dalmat
+19|Benjamin Gavanon|MF|France|wiki=Benjamin Gavanon
+20|Édouard Butin|FW|France|wiki=Édouard Butin
+21|Vincent Nogueira|MF|France|wiki=Vincent Nogueira
+22|Yassin Mikari|DF|Tunisia|wiki=Yassin Mikari
+24|Damien Perquis|DF|France|wiki=Damien Perquis
+25|Vaclav Svěrkoš|FW|Czech Republic|wiki=Václav Svěrkoš
+26|Marvin Martin|MF|France|wiki=Marvin Martin
+27|Loïc Poujol|MF|France|wiki=Loïc Poujol
+28|Nicolas Maurice-Belay|MF|France|wiki=Nicolas Maurice-Belay
+29|Mathieu Peybernes|DF|France|wiki=Mathieu Peybernes
+30|Matthieu Dreyer|GK|France|wiki=Matthieu Dreyer
+33|Rafaël Dias|MF|France|wiki=Rafaël Dias
+-|Manassé Enza-Yamissi|DF|Central African Republic|wiki=Manassé Enza-Yamissi

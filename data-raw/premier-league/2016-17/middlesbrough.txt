@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Middlesbrough_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Dimitrios Konstantopoulos|GK|Greece|wiki=Dimitrios Konstantopoulos
+2|Fábio|DF|Brazil|wiki=Fábio Pereira da Silva
+3|George Friend|DF|England|wiki=George Friend
+4|Daniel Ayala|DF|Spain|wiki=Daniel Ayala
+5|Bernardo Espinosa|DF|Colombia|wiki=Bernardo Espinosa
+6|Ben Gibson|DF|England|wiki=Ben Gibson (footballer)
+7|Grant Leadbitter|MF|England|wiki=Grant Leadbitter
+8|Adam Clayton|MF|England|wiki=Adam Clayton (footballer)
+10|Álvaro Negredo|FW|Spain|wiki=Álvaro Negredo
+11|Viktor Fischer|FW|Denmark|wiki=Viktor Fischer
+12|Brad Guzan|GK|United States|wiki=Brad Guzan
+14|Marten de Roon|MF|Netherlands|wiki=Marten de Roon
+17|Antonio Barragán|DF|Spain|wiki=Antonio Barragán
+18|Cristhian Stuani|MF|Uruguay|wiki=Cristhian Stuani
+19|Stewart Downing|MF|England|wiki=Stewart Downing
+20|Patrick Bamford|FW|England|wiki=Patrick Bamford
+21|Gastón Ramírez|MF|Uruguay|wiki=Gastón Ramírez
+22|Dael Fry|DF|England|wiki=Dael Fry
+25|Calum Chambers|DF|England|wiki=Calum Chambers
+26|Victor Valdes|GK|Spain|wiki=Victor Valdes
+27|Adlène Guedioura|MF|Algeria|wiki=Adlène Guedioura
+29|Rudy Gestede|FW|Benin|wiki=Rudy Gestede
+34|Adam Forshaw|MF|England|wiki=Adam Forshaw
+37|Adama Traoré|FW|Spain|wiki=Adama Traoré (footballer, born 1996)
+40|James Husband|DF|England|wiki=James Husband (footballer)
+-|Alex Pattison|MF|England|wiki=Alex Pattison
+-|Jordan McGhee|DF|Scotland|wiki=Jordan McGhee
+-|Lewis Maloney|MF|Northern Ireland|wiki=Lewis Maloney
+-|Nathan McGinley|DF|England|wiki=Nathan McGinley

@@ -1,0 +1,174 @@
+{
+  "season": "2004-05",
+  "competition": "premier-league",
+  "team": "chelsea",
+  "source": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Chelsea_F.C._season",
+  "verified": false,
+  "captain": "5edn4h",
+  "entries": [
+    {
+      "number": 1,
+      "player": "23kp29",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "wndp5t",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kzrga4",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rhnhtz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qj7nyz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ngwh4r",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "afz5mv",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "mgt7eg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "bzhvyz",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "9wyb7j",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "hkzb6p",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ma2mgj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6mj5wc",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ba56gj",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "73e68y",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "n8p9rz",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "rp2z4x",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "d99k28",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "tff6xd",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dq94cj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "6wbx26",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "5edn4h",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "2kwsqb",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "yeehr9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "2rb74g",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "pcycyq",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "2jw9z7",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "jw6mss",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "w98p9z",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "prqjtk",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "zkmgsd",
+      "status": "left",
+      "otherClub": "Sheffield Wednesday",
+      "otherTeam": "sheffield-wednesday"
+    },
+    {
+      "number": 27,
+      "player": "kraar8",
+      "status": "left",
+      "otherClub": "Brighton & Hove Albion",
+      "otherTeam": "brighton"
+    }
+  ]
+}

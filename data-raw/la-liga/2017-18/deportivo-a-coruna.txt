@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# captain: Pedro Mosquera
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Przemysław Tytoń|GK|Poland|wiki=Przemysław Tytoń
+2|Juanfran|DF|Spain|wiki=Juanfran (footballer, born 1988)
+3|Fernando Navarro|DF|Spain|wiki=Fernando Navarro (Spanish footballer)
+4|Eneko Bóveda|DF|Spain|wiki=Eneko Bóveda
+4|Saúl|DF|Spain|wiki=Saúl García Cabrero
+5|Pedro Mosquera|MF|Spain|wiki=Pedro Mosquera
+6|Raúl Albentosa|DF|Spain|wiki=Raúl Albentosa
+7|Lucas Pérez|FW|Spain|wiki=Lucas Pérez|club=Arsenal
+8|Emre Çolak|MF|Turkey|wiki=Emre Çolak
+9|Fede Cartabia|MF|Argentina|wiki=Federico Cartabia
+10|Florin Andone|FW|Romania|wiki=Florin Andone
+11|Carles Gil|MF|Spain|wiki=Carles Gil|club=Aston Villa
+12|Sidnei|DF|Brazil|wiki=Sidnei (footballer, born 1989)
+13|Rubén|GK|Spain|wiki=Rubén Iván Martínez
+14|Alejandro Arribas|DF|Spain|wiki=Alejandro Arribas
+14|Maksym Koval|GK|Ukraine|wiki=Maksym Koval (footballer)
+14|Michael Krohn-Dehli|MF|Denmark|wiki=Michael Krohn-Dehli
+15|Adrián|FW|Spain|wiki=Adrián López|club=Porto
+16|Luisinho|DF|Portugal|wiki=Luís Carlos Correia Pinto
+17|Fede Valverde|MF|Uruguay|wiki=Federico Valverde|club=Real Madrid
+18|Zakaria Bakkali|MF|Belgium|wiki=Zakaria Bakkali|club=Valencia
+19|Borja Valle|MF|Spain|wiki=Borja Valle
+20|Guilherme|MF|Brazil|wiki=Guilherme dos Santos Torres
+21|Bruno Gama|MF|Portugal|wiki=Bruno Gama
+22|Celso Borges|MF|Costa Rica|wiki=Celso Borges
+23|Gerard Valentín|DF|Spain|wiki=Gerard Valentín
+24|Fabian Schär|DF|Switzerland|wiki=Fabian Schär
+25|Costel Pantilimon|GK|Romania|wiki=Costel Pantilimon|club=Watford
+26|Francis Uzoho|GK|Nigeria|wiki=Francis Uzoho
+27|Edu Expósito|MF|Spain|wiki=Edu Expósito
+28|Pinchi|FW|Spain|wiki=Pinchi
+29|Ismael Díaz|FW|Panama|wiki=Ismael Díaz (Panamanian footballer)
+33|Steve One|DF|Cameroon|wiki=Steve Aldo One
+34|Mujaid|DF|Spain|wiki=Mujaid Sadick
+-|Bicho|MF|Spain|wiki=Bicho (footballer, born 1996)

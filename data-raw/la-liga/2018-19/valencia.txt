@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Valencia_CF_season
+# verified: false
+# captain: Dani Parejo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jaume Domènech|GK|Spain|wiki=Jaume Domènech
+3|Rúben Vezo|DF|Portugal|wiki=Rúben Vezo
+4|Facundo Roncaglia|DF|Argentina|wiki=Facundo Roncaglia|club=Celta Vigo
+4|Jeison Murillo|DF|Colombia|wiki=Jeison Murillo
+5|Gabriel|DF|Brazil|wiki=Gabriel Paulista
+6|Geoffrey Kondogbia|MF|Central African Republic|wiki=Geoffrey Kondogbia
+7|Gonçalo Guedes|MF|Portugal|wiki=Gonçalo Guedes
+8|Carlos Soler|MF|Spain|wiki=Carlos Soler (footballer)
+9|Kevin Gameiro|FW|France|wiki=Kevin Gameiro
+10|Dani Parejo|MF|Spain|wiki=Dani Parejo
+11|Denis Cheryshev|MF|Russia|wiki=Denis Cheryshev|club=Villarreal
+12|Mouctar Diakhaby|DF|France|wiki=Mouctar Diakhaby
+13|Neto|GK|Brazil|wiki=Neto (footballer, born 1989)
+14|José Gayà|DF|Spain|wiki=José Gayà
+15|Toni Lato|DF|Spain|wiki=Toni Lato
+16|Lee Kang-in|MF|South Korea|wiki=Lee Kang-in
+16|Nacho Gil|MF|Spain|wiki=Nacho Gil
+17|Francis Coquelin|MF|France|wiki=Francis Coquelin
+18|Daniel Wass|MF|Denmark|wiki=Daniel Wass
+19|Rodrigo|FW|Spain|wiki=Rodrigo (footballer, born 1991)
+20|Ferran Torres|MF|Spain|wiki=Ferran Torres
+21|Cristiano Piccini|DF|Italy|wiki=Cristiano Piccini
+22|Santi Mina|FW|Spain|wiki=Santi Mina
+23|Michy Batshuayi|FW|Belgium|wiki=Michy Batshuayi
+23|Rubén Sobrino|FW|Spain|wiki=Rubén Sobrino
+24|Ezequiel Garay|DF|Argentina|wiki=Ezequiel Garay
+26|Uroš Račić|MF|Serbia|wiki=Uroš Račić
+30|Álex Blanco|FW|Spain|wiki=Álex Blanco (footballer, born 1998)
+[loaned-out]
+-|Aderlan Santos|DF|Brazil|wiki=Aderlan Santos|club=Vitória
+-|Álvaro Medrán|MF|Spain|wiki=Álvaro Medrán|club=Rayo Vallecano
+-|Aymen Abdennour|DF|Tunisia|wiki=Aymen Abdennour|club=Marseille
+-|Fran Villalba|MF|Spain|wiki=Fran Villalba|club=Numancia
+-|Simone Zaza|FW|Italy|wiki=Simone Zaza|club=Torino

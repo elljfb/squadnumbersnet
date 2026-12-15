@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Sol Campbell
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ian Walker|GK|England|wiki=Ian Walker (footballer)
+2|Stephen Carr|DF|Republic of Ireland|wiki=Stephen Carr
+3|Paolo Tramezzani|DF|Italy|wiki=Paolo Tramezzani
+4|Nicola Berti|MF|Italy|wiki=Nicola Berti
+4|Steffen Freund|MF|Germany|wiki=Steffen Freund
+5|Colin Calderwood|DF|Scotland|wiki=Colin Calderwood
+5|Roger Nilsen|DF|Norway|wiki=Roger Nilsen
+6|Allan Nielsen|MF|Denmark|wiki=Allan Nielsen
+7|Ruel Fox|MF|Montserrat|wiki=Ruel Fox
+8|Moussa Saib|MF|Algeria|wiki=Moussa Saib
+8|Moussa Saïb|MF|Algeria|wiki=Moussa Saïb
+9|Darren Anderton|MF|England|wiki=Darren Anderton
+10|Les Ferdinand|FW|England|wiki=Les Ferdinand
+11|Chris Armstrong|FW|England|wiki=Chris Armstrong (footballer, born 1971)
+12|Justin Edinburgh|DF|England|wiki=Justin Edinburgh
+13|Espen Baardsen|GK|Norway|wiki=Espen Baardsen
+14|David Ginola|MF|France|wiki=David Ginola
+15|Ramon Vega|DF|Switzerland|wiki=Ramon Vega
+16|Clive Wilson|DF|England|wiki=Clive Wilson
+17|John Scales|DF|England|wiki=John Scales
+18|Steffen Iversen|FW|Norway|wiki=Steffen Iversen
+19|Mauricio Taricco|DF|Argentina|wiki=Mauricio Taricco
+20|José Dominguez|MF|Portugal|wiki=José Dominguez
+21|Rory Allen|FW|England|wiki=Rory Allen
+22|Andy Sinton|MF|England|wiki=Andy Sinton
+23|Sol Campbell|DF|England|wiki=Sol Campbell
+24|Tim Sherwood|MF|England|wiki=Tim Sherwood
+25|Stephen Clemence|MF|England|wiki=Stephen Clemence
+26|Ledley King|DF|England|wiki=Ledley King
+29|Paul McVeigh|FW|Northern Ireland|wiki=Paul McVeigh
+30|Hans Segers|GK|Netherlands|wiki=Hans Segers
+31|Simon Brown|GK|England|wiki=Simon Brown (footballer, born 1976)
+32|Luke Young|DF|England|wiki=Luke Young (footballer, born 1979)
+33|Mark Gower|MF|England|wiki=Mark Gower
+35|Alton Thelwell|DF|England|wiki=Alton Thelwell
+[left]
+24|Neale Fenn|FW|England|wiki=Neale Fenn|club=Lincoln City
+34|Peter Gain|MF|England|wiki=Peter Gain|club=Lincoln City
+-|Mark Arber|DF|England|wiki=Mark Arber|club=Barnet

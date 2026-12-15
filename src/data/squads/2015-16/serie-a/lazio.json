@@ -1,0 +1,146 @@
+{
+  "season": "2015-16",
+  "competition": "serie-a",
+  "team": "lazio",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_SS_Lazio_season",
+  "verified": false,
+  "captain": "kd4ydj",
+  "entries": [
+    {
+      "number": 2,
+      "player": "6cf4wp",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "4gsf49",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vc8rzv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fpbg27",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "x3pgdm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "4rhmgs",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dcgkme",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "kk24jf",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jx8y3c",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "9fqdmq",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "p99p2b",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6y5vcj",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "hg725p",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "5v9y6j",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 18,
+      "player": "w45y3d",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "zgr4h2",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "kd4ydj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "c34fw6",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7zdbw3",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rq9p9x",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ypn5np",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "dgw59b",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "75ysen",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "x6sdd5",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "ar8npd",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "sc89p5",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "maqerf",
+      "status": "squad"
+    }
+  ]
+}

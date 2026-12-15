@@ -1,0 +1,29 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Swansea_City_A.F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Łukasz Fabiański|GK|Poland|wiki=Łukasz Fabiański
+2|Wilfried Bony|FW|Ivory Coast|wiki=Wilfried Bony
+4|Ki Sung-yueng|MF|South Korea|wiki=Ki Sung-yueng
+5|Mike van der Hoorn|DF|Netherlands|wiki=Mike van der Hoorn
+6|Alfie Mawson|DF|England|wiki=Alfie Mawson
+7|Leon Britton|MF|England|wiki=Leon Britton
+8|Leroy Fer|MF|Netherlands|wiki=Leroy Fer
+10|Tammy Abraham|FW|England|wiki=Tammy Abraham
+11|Luciano Narsingh|MF|Netherlands|wiki=Luciano Narsingh
+12|Nathan Dyer|MF|England|wiki=Nathan Dyer
+13|Kristoffer Nordfeldt|GK|Sweden|wiki=Kristoffer Nordfeldt
+14|Tom Carroll|MF|England|wiki=Tom Carroll (English footballer)
+15|Wayne Routledge|MF|England|wiki=Wayne Routledge
+16|Martin Olsson|DF|Sweden|wiki=Martin Olsson
+17|Sam Clucas|MF|England|wiki=Sam Clucas
+18|Jordan Ayew|FW|Ghana|wiki=Jordan Ayew
+22|C|DF|Spain|wiki=Captain (association football)
+25|Erwin Mulder|GK|Netherlands|wiki=Erwin Mulder
+26|Kyle Naughton|DF|England|wiki=Kyle Naughton
+27|Kyle Bartley|DF|England|wiki=Kyle Bartley
+33|Federico Fernández|DF|Argentina|wiki=Federico Fernández (footballer)
+35|Renato Sanches|MF|Portugal|wiki=Renato Sanches
+51|Roque Mesa|MF|Spain|wiki=Roque Mesa
+56|Jay Fulton|MF|Scotland|wiki=Jay Fulton
+62|Oli McBurnie|FW|Scotland|wiki=Oli McBurnie

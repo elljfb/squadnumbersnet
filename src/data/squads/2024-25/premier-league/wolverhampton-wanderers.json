@@ -1,0 +1,241 @@
+{
+  "season": "2024-25",
+  "competition": "premier-league",
+  "team": "wolverhampton-wanderers",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Wolverhampton_Wanderers_F.C._season",
+  "verified": false,
+  "captain": "xw674z",
+  "entries": [
+    {
+      "number": 1,
+      "player": "4p7kge",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nswa3s",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "qhwxef",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "jtwmr8",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nxab9e",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "s48zqt",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5664bz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "enrdjx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "sxw67q",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "faw9jm",
+      "status": "squad",
+      "otherClub": "Celta Vigo",
+      "otherTeam": "celta-vigo"
+    },
+    {
+      "number": 10,
+      "player": "ec2nrv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4wwc63",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "sg84mh",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "dw28mv",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jrgbf7",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "3jafhw",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "76at38",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "b6cn23",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "z3kf63",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "jgzq5e",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "xw674z",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "t7bws4",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ryfr3z",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tc2pd3",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "jhg547",
+      "status": "squad",
+      "otherClub": "Ajax"
+    },
+    {
+      "number": 27,
+      "player": "7xw8np",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "egs66r",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "nnk4tb",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "pp7vq5",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "byyy22",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "rfgybg",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "bc8trx",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "m3rxpw",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "fg6agk",
+      "status": "squad"
+    },
+    {
+      "number": 59,
+      "player": "az7kah",
+      "status": "squad"
+    },
+    {
+      "number": 63,
+      "player": "jaqa9c",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "cn9ccd",
+      "status": "loaned-out",
+      "otherClub": "Feyenoord"
+    },
+    {
+      "number": 28,
+      "player": "a72hge",
+      "status": "loaned-out",
+      "otherClub": "Huddersfield Town",
+      "otherTeam": "huddersfield-town"
+    },
+    {
+      "number": 32,
+      "player": "5smaj3",
+      "status": "loaned-out",
+      "otherClub": "Huddersfield Town",
+      "otherTeam": "huddersfield-town"
+    },
+    {
+      "number": 33,
+      "player": "3vjfb8",
+      "status": "loaned-out",
+      "otherClub": "Huddersfield Town",
+      "otherTeam": "huddersfield-town"
+    },
+    {
+      "number": 35,
+      "player": "pkkqj3",
+      "status": "loaned-out",
+      "otherClub": "Auxerre",
+      "otherTeam": "auxerre"
+    },
+    {
+      "number": 77,
+      "player": "sy6r7d",
+      "status": "loaned-out",
+      "otherClub": "Reading",
+      "otherTeam": "reading"
+    },
+    {
+      "number": null,
+      "player": "tdfv43",
+      "status": "loaned-out",
+      "otherClub": "Las Palmas",
+      "otherTeam": "las-palmas"
+    }
+  ]
+}

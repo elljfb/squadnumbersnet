@@ -1,0 +1,45 @@
+# source: https://it.wikipedia.org/wiki/Parma_Calcio_1913_2025-2026
+# verified: false
+# captain: Enrico Delprato
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+3|Abdoulaye Ndiaye|DF|Senegal|wiki=Abdoulaye Ndiaye (footballer)
+5|Lautaro Valenti|DF|Argentina|wiki=Lautaro Valenti
+7|Gabriel Strefezza|FW|Brazil|wiki=Gabriel Strefezza
+8|Nahuel Estévez|MF|Argentina|wiki=Nahuel Estévez
+9|Mateo Pellegrino|FW|Argentina|wiki=Mateo Pellegrino
+10|Adrián Bernabé|MF|Spain|wiki=Adrián Bernabé
+11|Pontus Almqvist|MF|Sweden|wiki=Pontus Almqvist
+14|Emanuele Valeri|DF|Italy|wiki=Emanuele Valeri
+15|Enrico Delprato|DF|Italy|wiki=Enrico Del Prato
+16|Mandela Keita|MF|Belgium|wiki=Mandela Keita
+17|Jacob Ondrejka|FW|Sweden|wiki=Jacob Ondrejka
+20|Matija Frigan|FW|Croatia|wiki=Matija Frigan
+21|Gaetano Oristanio|MF|Italy|wiki=Gaetano Oristanio
+22|Oliver Sørensen|MF|Denmark|wiki=Oliver Sørensen
+23|Nesta Elphege|FW|France|wiki=Nesta Elphege
+24|Christian Ordoñez|MF|Argentina|wiki=Christian Ordóñez
+25|Benjamin Cremaschi|MF|United States|wiki=Benjamin Cremaschi
+27|Sascha Britschgi|DF|Switzerland|wiki=Sascha Britschgi
+29|Franco Carboni|FW|Argentina|wiki=Franco Carboni
+31|Zion Suzuki|GK|Japan|wiki=Zion Suzuki
+37|Mariano Troilo|DF|Argentina|wiki=Mariano Troilo
+39|Alessandro Circati|DF|Australia|wiki=Alessandro Circati
+40|Edoardo Corvi|GK|Italy|wiki=Edoardo Corvi
+41|Hans Nicolussi Caviglia|MF|Italy|wiki=Hans Nicolussi Caviglia
+63|Marlon Mena|DF|Dominican Republic
+64|Gianluca Astaldi|GK|Italy
+65|Elia Plicco|MF|Italy
+66|Filippo Rinaldi|GK|Italy
+67|Gabriele Casentini|GK|Italy
+76|Daniel Mikołajewski|FW|Poland
+[left]
+7|Adrian Benedyczak|FW|Poland|wiki=Adrian Benedyczak
+13|Vicente Guaita|GK|Spain|wiki=Vicente Guaita
+18|Mathias Løvik|DF|Norway|wiki=Mathias Løvik
+19|Tjaš Begić|MF|Slovenia|wiki=Tjaš Begić
+23|Hernani|MF|Brazil|wiki=Hernani (footballer, born 1994)
+30|Milan Đurić|FW|Bosnia and Herzegovina|wiki=Milan Đurić (footballer, born 1990)
+32|Patrick Cutrone|FW|Italy|wiki=Patrick Cutrone
+63|Nicolas Trabucchi|DF|Italy

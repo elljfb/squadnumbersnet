@@ -1,0 +1,325 @@
+{
+  "season": "2021-22",
+  "competition": "serie-a",
+  "team": "salernitana",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_US_Salernitana_1919_season",
+  "verified": false,
+  "captain": "cx2vvz",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jwnkdy",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "99bt3w",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 3,
+      "player": "vdanj5",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 4,
+      "player": "kmsmqz",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 5,
+      "player": "wc7jp5",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jpt7zs",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "cx2vvz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "fyr4kn",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "pp962e",
+      "status": "squad",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": 10,
+      "player": "rm89hc",
+      "status": "squad",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": 11,
+      "player": "c4bbta",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "b2nz5x",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "hmayvg",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "srqt6k",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "3ad4hc",
+      "status": "squad",
+      "otherClub": "CSKA Moscow"
+    },
+    {
+      "number": 16,
+      "player": "cd9twb",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "fehahn",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2mj5m8",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "qr6zpk",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 20,
+      "player": "gv5pkh",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 21,
+      "player": "aq998h",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 22,
+      "player": "f86bkz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mh33by",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "87h25x",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tez3mh",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 28,
+      "player": "p38tzc",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "myfrph",
+      "status": "squad",
+      "otherClub": "Venezia",
+      "otherTeam": "venezia"
+    },
+    {
+      "number": 31,
+      "player": "frcs32",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "zhc2te",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 55,
+      "player": "ca92cn",
+      "status": "squad",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": 63,
+      "player": "ac7xpv",
+      "status": "squad"
+    },
+    {
+      "number": 72,
+      "player": "eyaqra",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "6vdb89",
+      "status": "squad",
+      "otherClub": "Sport Recife"
+    },
+    {
+      "number": 88,
+      "player": "ptesxp",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "eczz62",
+      "status": "squad",
+      "otherClub": "Sheffield United",
+      "otherTeam": "sheffield-united"
+    },
+    {
+      "number": null,
+      "player": "k4ty9b",
+      "status": "loaned-out",
+      "otherClub": "Paganese"
+    },
+    {
+      "number": null,
+      "player": "8js9zy",
+      "status": "loaned-out",
+      "otherClub": "Reggina",
+      "otherTeam": "reggina"
+    },
+    {
+      "number": null,
+      "player": "fxxd65",
+      "status": "loaned-out",
+      "otherClub": "Paganese"
+    },
+    {
+      "number": null,
+      "player": "3mx3ep",
+      "status": "loaned-out",
+      "otherClub": "Ancona-Matelica"
+    },
+    {
+      "number": null,
+      "player": "cm5tet",
+      "status": "loaned-out",
+      "otherClub": "Teramo"
+    },
+    {
+      "number": null,
+      "player": "bb7f7p",
+      "status": "loaned-out",
+      "otherClub": "Alessandria"
+    },
+    {
+      "number": null,
+      "player": "xwa9an",
+      "status": "loaned-out",
+      "otherClub": "Seregno"
+    },
+    {
+      "number": null,
+      "player": "btvx6p",
+      "status": "loaned-out",
+      "otherClub": "Seregno"
+    },
+    {
+      "number": null,
+      "player": "s8dwcb",
+      "status": "loaned-out",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": null,
+      "player": "bnj2bg",
+      "status": "loaned-out",
+      "otherClub": "Cosenza"
+    },
+    {
+      "number": null,
+      "player": "9fe7wq",
+      "status": "loaned-out",
+      "otherClub": "Seregno"
+    },
+    {
+      "number": null,
+      "player": "7mgny8",
+      "status": "loaned-out",
+      "otherClub": "Ternana"
+    },
+    {
+      "number": null,
+      "player": "dpkehb",
+      "status": "loaned-out",
+      "otherClub": "Vicenza",
+      "otherTeam": "vicenza"
+    },
+    {
+      "number": null,
+      "player": "sy5qag",
+      "status": "loaned-out",
+      "otherClub": "Mantova"
+    },
+    {
+      "number": null,
+      "player": "w88cx2",
+      "status": "loaned-out",
+      "otherClub": "Cosenza"
+    },
+    {
+      "number": null,
+      "player": "z7y4yp",
+      "status": "loaned-out",
+      "otherClub": "Cosenza"
+    },
+    {
+      "number": null,
+      "player": "4mv6zv",
+      "status": "loaned-out",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": null,
+      "player": "vtj79y",
+      "status": "loaned-out",
+      "otherClub": "Alessandria"
+    }
+  ]
+}

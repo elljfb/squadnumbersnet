@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_RCD_Espanyol_season
+# verified: false
+# captain: Sergio García
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Pau|GK|Spain|wiki=Pau López
+2|Marc Navarro|DF|Spain|wiki=Marc Navarro
+3|Aarón Martín|DF|Spain|wiki=Aarón Martín (footballer, born 1997)
+4|Víctor Sánchez|MF|Spain|wiki=Víctor Sánchez (footballer, born 1987)
+5|Naldo|DF|Brazil|wiki=Naldo (footballer, born 1988)
+6|Óscar Duarte|DF|Costa Rica|wiki=Óscar Duarte (Costa Rican footballer)
+7|Gerard|FW|Spain|wiki=Gerard Moreno (footballer)
+8|Álvaro Vázquez|FW|Spain|wiki=Álvaro Vázquez
+8|Carlos Sánchez|MF|Colombia|wiki=Carlos Sánchez Moreno
+9|Sergio García|FW|Spain|wiki=Sergio García (footballer, born 1983)
+10|José Manuel Jurado|MF|Spain|wiki=José Manuel Jurado
+11|Léo Baptistão|FW|Brazil|wiki=Léo Baptistão
+12|Dídac Vilà|DF|Spain|wiki=Dídac Vilà
+13|Diego López|GK|Spain|wiki=Diego López (footballer, born 3 November 1981)
+14|Óscar Melendo|MF|Spain|wiki=Óscar Melendo
+15|David López|MF|Spain|wiki=David López (footballer, born 1989)
+16|Javi López|DF|Spain|wiki=Javi López (footballer, born 1986)
+17|Hernán Pérez|MF|Paraguay|wiki=Hernán Pérez (footballer, born 1989)
+18|Javi Fuego|MF|Spain|wiki=Javi Fuego
+19|Pablo Piatti|MF|Argentina|wiki=Pablo Piatti
+20|Pape Diop|MF|Senegal|wiki=Papakouli Diop
+22|Mario Hermoso|DF|Spain|wiki=Mario Hermoso
+23|Esteban Granero|MF|Spain|wiki=Esteban Granero
+24|Marc Roca|MF|Spain|wiki=Marc Roca (footballer)
+24|Sergio Sánchez|DF|Spain|wiki=Sergio Sánchez Ortega
+25|Sergi Darder|MF|Spain|wiki=Sergi Darder
+35|Adrián López|GK|Spain|wiki=Adrián López
+-|Jairo Morillas|FW|Spain|wiki=Jairo Morillas

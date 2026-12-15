@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+2|Micah Richards|DF|England|wiki=Micah Richards
+3|Wayne Bridge|DF|England|wiki=Wayne Bridge
+4|Nedum Onuoha|DF|England|wiki=Nedum Onuoha
+5|Pablo Zabaleta|DF|Argentina|wiki=Pablo Zabaleta
+6|Michael Johnson|MF|England|wiki=Michael Johnson (footballer, born 1988)
+7|Stephen Ireland|MF|Republic of Ireland|wiki=Stephen Ireland
+8|Shaun Wright-Phillips|MF|England|wiki=Shaun Wright-Phillips
+10|Robinho|FW|Brazil|wiki=Robinho
+11|Adam Johnson|MF|England|wiki=Adam Johnson (footballer)
+12|Stuart Taylor|GK|England|wiki=Stuart Taylor (footballer, born 1980)
+14|Roque Santa Cruz|FW|Paraguay|wiki=Roque Santa Cruz
+15|Javier Garrido|DF|Spain|wiki=Javier Garrido
+16|Sylvinho|DF|Brazil|wiki=Sylvinho
+17|Martin Petrov|MF|Bulgaria|wiki=Martin Petrov
+18|Gareth Barry|MF|England|wiki=Gareth Barry
+19|Joleon Lescott|DF|England|wiki=Joleon Lescott
+22|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne
+24|Patrick Vieira|MF|France|wiki=Patrick Vieira
+25|Emmanuel Adebayor|FW|Togo|wiki=Emmanuel Adebayor
+27|Benjani|FW|Zimbabwe|wiki=Benjani Mwaruwari
+28|Kolo Touré|DF|Ivory Coast|wiki=Kolo Touré
+32|Carlos Tevez|FW|Argentina|wiki=Carlos Tevez
+33|Vincent Kompany|DF|Belgium|wiki=Vincent Kompany
+34|Nigel de Jong|MF|Netherlands|wiki=Nigel de Jong
+37|Gunnar Nielsen|GK|Faroe Islands|wiki=Gunnar Nielsen (Faroese footballer)
+38|Márton Fülöp|GK|Hungary|wiki=Márton Fülöp
+39|Craig Bellamy|FW|Wales|wiki=Craig Bellamy
+40|Vladimír Weiss|MF|Slovakia|wiki=Vladimír Weiss (footballer, born 1989)
+44|Dedryck Boyata|DF|Belgium|wiki=Dedryck Boyata
+45|Greg Cunningham|DF|Republic of Ireland|wiki=Greg Cunningham
+48|Abdisalam Ibrahim|MF|Norway|wiki=Abdisalam Ibrahim
+52|Alex Nimely|FW|England|wiki=Alex Nimely

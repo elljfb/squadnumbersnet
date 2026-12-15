@@ -1,0 +1,239 @@
+{
+  "season": "2021-22",
+  "competition": "bundesliga",
+  "team": "hoffenheim",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_TSG_1899_Hoffenheim_season",
+  "verified": false,
+  "captain": "k2c9b8",
+  "entries": [
+    {
+      "number": 1,
+      "player": "22ky9c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nztttc",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8jetsf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "dhvcnz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "wrpvmq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "xt2tbg",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jjf2ny",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "fpsnyh",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "kvpqkq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "feftb9",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "mvyes4",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "d3a2e3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wrs4kk",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "xfycwn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "669dz3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ab6vhh",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "m3y48f",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6966pm",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ymm2gp",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "k2c9b8",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "c6yrzm",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qaj78e",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "7vxjhd",
+      "status": "squad",
+      "otherClub": "FC Dallas"
+    },
+    {
+      "number": 25,
+      "player": "rqpy69",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "hh2eaa",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "qyfqpn",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 29,
+      "player": "f56673",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "5nznfb",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "zy75z5",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "88vzfb",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "c6ddz8",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "bb5559",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "nywx8r",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "wqswvs",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "etg5kf",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "8xta9z",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "f4acyk",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "esbv6r",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "cjgddt",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "jzk4kt",
+      "status": "left",
+      "otherClub": "Jahn Regensburg"
+    },
+    {
+      "number": null,
+      "player": "dp2n9m",
+      "status": "left",
+      "otherClub": "Admira Wacker"
+    },
+    {
+      "number": null,
+      "player": "4wj2va",
+      "status": "left",
+      "otherClub": "Sint-Truiden"
+    },
+    {
+      "number": null,
+      "player": "2shj8k",
+      "status": "left",
+      "otherClub": "VfL Bochum",
+      "otherTeam": "bochum"
+    },
+    {
+      "number": null,
+      "player": "h3h8dv",
+      "status": "left",
+      "otherClub": "Ceará"
+    }
+  ]
+}

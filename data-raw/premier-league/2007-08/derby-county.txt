@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Derby_County_F.C._season
+# verified: false
+# captain: Robbie Savage
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Lewis Price|GK|Wales|wiki=Lewis Price
+2|Marc Edworthy|DF|England|wiki=Marc Edworthy
+4|Jay McEveley|DF|Scotland|wiki=Jay McEveley
+5|Dean Leacock|DF|England|wiki=Dean Leacock
+6|Michael Johnson|DF|Jamaica|wiki=Michael Johnson (footballer, born 1973)
+7|David Jones|MF|England|wiki=David Jones (footballer, born 1984)
+8|Alan Stubbs|DF|England|wiki=Alan Stubbs
+9|Emanuel Villa|FW|Argentina|wiki=Emanuel Villa
+10|Robert Earnshaw|FW|Wales|wiki=Robert Earnshaw
+14|Kenny Miller|FW|Scotland|wiki=Kenny Miller
+15|Eddie Lewis|MF|United States|wiki=Eddie Lewis (American soccer)
+16|Gary Teale|MF|Scotland|wiki=Gary Teale
+17|Andy Todd|DF|England|wiki=Andy Todd (footballer, born 1974)
+19|Claude Davis|DF|Jamaica|wiki=Claude Davis
+20|Lee Holmes|MF|England|wiki=Lee Holmes
+21|Mile Sterjovski|MF|Australia|wiki=Mile Sterjovski
+22|Benny Feilhaber|MF|United States|wiki=Benny Feilhaber
+23|Darren Moore|DF|Jamaica|wiki=Darren Moore
+24|Tyrone Mears|DF|Jamaica|wiki=Tyrone Mears
+25|Stephen Pearson|MF|Scotland|wiki=Stephen Pearson
+28|Giles Barnes|MF|Jamaica|wiki=Giles Barnes
+29|Ben Hinchliffe|GK|England|wiki=Ben Hinchliffe
+30|Lewin Nyatanga|DF|Wales|wiki=Lewin Nyatanga
+31|Roy Carroll|GK|Northern Ireland|wiki=Roy Carroll
+32|Miles Addison|DF|England|wiki=Miles Addison
+33|Mitchell Hanson|DF|England|wiki=Mitchell Hanson
+34|Matthew Richards|MF|England|wiki=Matt Richards (footballer, born 1989)
+35|Jason Beardsley|DF|England|wiki=Jason Beardsley
+40|Hossam Ghaly|MF|Egypt|wiki=Hossam Ghaly|club=Tottenham
+41|Paris Simmons|FW|England|wiki=Paris Simmons
+44|Robbie Savage|MF|Wales|wiki=Robbie Savage
+-|Ruben Zadkovich|MF|Australia|wiki=Ruben Zadkovich
+[left]
+3|Mo Camara|DF|Guinea|wiki=Mo Camara|club=Norwich City
+8|Matt Oakley|MF|England|wiki=Matt Oakley|club=Leicester City
+9|Steve Howard|FW|Scotland|wiki=Steve Howard|club=Leicester City
+11|Craig Fagan|MF|England|wiki=Craig Fagan|club=Hull City
+12|Jon Macken|FW|Republic of Ireland|wiki=Jon Macken|club=Barnsley
+18|Andy Griffin|DF|England|wiki=Andy Griffin|club=Stoke City
+21|Bob Malcolm|DF|Scotland|wiki=Bob Malcolm|club=Motherwell
+26|Laurent Robert|MF|France|wiki=Laurent Robert|club=Toronto FC
+27|Danny Mills|DF|England|wiki=Danny Mills|club=Manchester City
+43|Stephen Bywater|GK|England|wiki=Stephen Bywater|club=Ipswich Town

@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_Tottenham_Hotspur_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ian Walker|GK|England|wiki=Ian Walker (footballer)
+2|Stephen Carr|DF|Republic of Ireland|wiki=Stephen Carr
+3|Mauricio Taricco|DF|Argentina|wiki=Mauricio Taricco
+4|Steffen Freund|MF|Germany|wiki=Steffen Freund
+5|Sol Campbell|DF|England|wiki=Sol Campbell
+6|Chris Perry|DF|England|wiki=Chris Perry (English footballer)
+7|Darren Anderton|MF|England|wiki=Darren Anderton
+8|Tim Sherwood|MF|England|wiki=Tim Sherwood
+9|Les Ferdinand|FW|England|wiki=Les Ferdinand
+10|Steffen Iversen|FW|Norway|wiki=Steffen Iversen
+11|Willem Korsten|MF|Netherlands|wiki=Willem Korsten
+12|Gary Doherty|DF|Republic of Ireland|wiki=Gary Doherty
+12|Justin Edinburgh|DF|England|wiki=Justin Edinburgh
+14|David Ginola|MF|France|wiki=David Ginola
+15|Ramon Vega|DF|Switzerland|wiki=Ramon Vega
+16|Chris Armstrong|FW|England|wiki=Chris Armstrong (footballer, born 1971)
+17|Øyvind Leonhardsen|MF|Norway|wiki=Øyvind Leonhardsen
+18|Ruel Fox|MF|England|wiki=Ruel Fox
+19|John Scales|DF|England|wiki=John Scales
+20|José Dominguez|FW|Portugal|wiki=José Dominguez
+21|Luke Young|DF|England|wiki=Luke Young (footballer, born 1979)
+22|Allan Nielsen|MF|Denmark|wiki=Allan Nielsen
+23|Dave McEwen|FW|England|wiki=Dave McEwen
+25|Stephen Clemence|MF|England|wiki=Stephen Clemence
+26|Ledley King|DF|England|wiki=Ledley King
+28|Matthew Etherington|MF|England|wiki=Matthew Etherington
+29|Simon Davies|MF|Wales|wiki=Simon Davies (footballer, born 1979)
+32|John Piercy|FW|England|wiki=John Piercy
+[left]
+24|Paolo Tramezzani|DF|Italy|wiki=Paolo Tramezzani|club=Pistoiese
+31|Paul McVeigh|FW|Northern Ireland|wiki=Paul McVeigh|club=Norwich City
+33|Moussa Saïb|MF|Algeria|wiki=Moussa Saïb|club=Al Nassr
+34|Simon Webb|DF|Republic of Ireland|wiki=Simon Webb (footballer)|club=Leyton Orient

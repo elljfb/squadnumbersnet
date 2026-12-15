@@ -1,0 +1,36 @@
+# asOf: 2026-09-02
+# source: https://en.wikipedia.org/wiki/Fulham_F.C.
+# verified: false
+# captain: Tom Cairney
+[squad]
+1|Bernd Leno|GK|Germany
+2|Kenny Tete|DF|Netherlands
+3|Calvin Bassey|DF|Nigeria
+4|Jorge Cuenca|DF|Spain
+5|Joachim Andersen|DF|Denmark
+6|Harrison Reed|MF|England
+7|Gonzalo García|FW|Spain
+8|César Palacios|MF|Spain
+9|Rodrigo Muniz|FW|Brazil
+10|Tom Cairney|MF|Scotland
+11|Kevin|FW|Brazil
+14|Oscar Bobb|FW|Norway
+15|Hugo Larsson|MF|Sweden|loan=Eintracht Frankfurt
+16|Sander Berge|MF|Norway
+17|Alex Iwobi|MF|Nigeria
+18|Jonah Kusi-Asare|FW|Sweden
+19|Shea Charles|MF|Northern Ireland
+20|Manuel Ángel|MF|Spain
+21|Timothy Castagne|DF|Belgium
+22|David Affengruber|DF|Austria
+23|Benjamin Lecomte|GK|France
+24|Josh King|MF|England
+30|Ryan Sessegnon|MF|England
+32|Emile Smith Rowe|MF|England
+33|Antonee Robinson|DF|United States
+36|Alex Borto|GK|United States
+[loaned-out]
+-|Alfie McNally|GK|England|loan=York City
+-|Luc de Fougerolles|DF|Canada|loan=Real Salt Lake
+-|Luke Harris|MF|Wales|loan=Wigan Athletic
+-|Aaron Loupalo-Bi|FW|England|loan=Fleetwood Town

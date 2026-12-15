@@ -1,0 +1,246 @@
+{
+  "season": "2025-26",
+  "competition": "bundesliga",
+  "team": "rb-leipzig",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_RB_Leipzig_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "e7p33d",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "87mxxt",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "38dpcz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "9mz68v",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "yx26vz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "9jv43r",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mkj557",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qj5gd8",
+      "status": "squad",
+      "otherClub": "Brighton & Hove Albion",
+      "otherTeam": "brighton"
+    },
+    {
+      "number": 10,
+      "player": "3ypcn7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "nzpc8g",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "dmmmdm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "538eve",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wrs4kk",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "b8jppm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "zs37zm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "nf4mff",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5wf5gn",
+      "status": "squad",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 20,
+      "player": "73krwm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "wh3vcj",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ab6vhh",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "bs4bea",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "528zra",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jq6ztc",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "g33tsq",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "p39x49",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "ny4w9p",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "txfdw3",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "r58rt3",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "bzq5pw",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "jewkaq",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "7q9dhb",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "9nh7qw",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "8jrkrv",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "smanns",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "6gy2eq",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "msst5q",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rgk8b5",
+      "status": "left",
+      "otherClub": "Reims",
+      "otherTeam": "reims"
+    },
+    {
+      "number": null,
+      "player": "943r3v",
+      "status": "left",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": null,
+      "player": "naj5p6",
+      "status": "left",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": null,
+      "player": "pmwn4f",
+      "status": "left",
+      "otherClub": "Eintracht Braunschweig",
+      "otherTeam": "eintracht-braunschweig"
+    },
+    {
+      "number": null,
+      "player": "kyvpbe",
+      "status": "left",
+      "otherClub": "Fredrikstad"
+    },
+    {
+      "number": null,
+      "player": "w8vssk",
+      "status": "left",
+      "otherClub": "New York Red Bulls"
+    },
+    {
+      "number": null,
+      "player": "cbqz8y",
+      "status": "left",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": null,
+      "player": "mabhkr",
+      "status": "left",
+      "otherClub": "SV Sandhausen"
+    }
+  ]
+}

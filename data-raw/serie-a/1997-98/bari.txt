@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Sportiva_Bari_1997-1998
+# verified: false
+# captain: Klas Ingesson
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Francesco Mancini|GK|Italy|wiki=Francesco Mancini (footballer, born 1968)
+2|Luigi Garzya|DF|Italy|wiki=Luigi Garzya
+3|Gianluca Sordo|MF|Italy|wiki=Gianluca Sordo
+4|Gaetano De Rosa|DF|Italy|wiki=Gaetano De Rosa
+5|Gian Paolo Manighetti|MF|Italy|wiki=Gian Paolo Manighetti
+7|Mauro Bressan|MF|Italy|wiki=Mauro Bressan
+8|Klas Ingesson|MF|Sweden|wiki=Klas Ingesson
+9|Nicola Ventola|FW|Italy|wiki=Nicola Ventola
+10|Thomas Doll|MF|Germany|wiki=Thomas Doll
+11|Phil Masinga|FW|South Africa|wiki=Phil Masinga
+12|Luca Gentili|GK|Italy|wiki=Luca Gentili (footballer, born 1972)
+13|Michele Marcolini|MF|Italy|wiki=Michele Marcolini
+14|Sergio Volpi|MF|Italy|wiki=Sergio Volpi
+15|Diego De Ascentis|MF|Italy|wiki=Diego De Ascentis
+16|Roberto Cau|MF|Italy
+17|Miguel Ángel Guerrero|FW|Colombia|wiki=Miguel Guerrero
+18|Davide Olivares|MF|Italy|wiki=Davide Olivares
+19|Gianluca Zambrotta|MF|Italy|wiki=Gianluca Zambrotta
+20|Lorenzo Sibilano|DF|Italy|wiki=Lorenzo Sibilano
+21|Rodolfo Giorgetti|MF|Italy|wiki=Rodolfo Giorgetti
+22|Luigi Sala|DF|Italy|wiki=Luigi Sala
+24|Nicola Legrottaglie|DF|Italy|wiki=Nicola Legrottaglie
+25|Carlo Cardascio|MF|Italy
+26|Paolo Giometti|FW|Italy
+27|Giovanni Indiveri|GK|Italy|wiki=Giovanni Indiveri
+28|Rachid Neqrouz|DF|Morocco|wiki=Rachid Neqrouz
+29|Marcus Allbäck|MF|Sweden|wiki=Marcus Allbäck
+30|Grégory Campi|MF|MCO|wiki=Grégory Campi
+31|Rocco Roberto Paris|DF|Italy
+32|Francesco Labariali|FW|Italy
+[left]
+6|Roberto Ripa|DF|Italy
+23|Carlo Sassarini|DF|Italy

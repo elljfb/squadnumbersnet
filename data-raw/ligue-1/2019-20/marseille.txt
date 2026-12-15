@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Olympique_de_Marseille_season
+# verified: false
+# captain: Steve Mandanda
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Simon Ngapandouentnbu|GK|Cameroon|wiki=Simon Ngapandouentnbu
+1|Simon Ngapandouetnbu|GK|Cameroon|wiki=Simon Ngapandouetnbu
+2|Hiroki Sakai|DF|Japan|wiki=Hiroki Sakai
+3|Álvaro|DF|Spain|wiki=Álvaro González (footballer, born 1990)|club=Villarreal
+4|Boubacar Kamara|MF|France|wiki=Boubacar Kamara
+7|Nemanja Radonjić|MF|Serbia|wiki=Nemanja Radonjić
+8|Morgan Sanson|MF|France|wiki=Morgan Sanson
+9|Darío Benedetto|FW|Argentina|wiki=Darío Benedetto
+10|Dimitri Payet|FW|France|wiki=Dimitri Payet
+12|Kevin Strootman|MF|Netherlands|wiki=Kevin Strootman
+15|Duje Ćaleta-Car|DF|Croatia|wiki=Duje Ćaleta-Car
+16|Yohann Pelé|GK|France|wiki=Yohann Pelé
+17|Bouna Sarr|DF|Senegal|wiki=Bouna Sarr
+18|Jordan Amavi|DF|France|wiki=Jordan Amavi
+19|Luiz Gustavo|MF|Brazil|wiki=Luiz Gustavo
+21|Valentin Rongier|MF|France|wiki=Valentin Rongier
+22|Grégory Sertic|MF|France|wiki=Grégory Sertic
+24|Saîf-Eddine Khaoui|MF|Tunisia|wiki=Saîf-Eddine Khaoui
+26|Florian Thauvin|FW|France|wiki=Florian Thauvin
+27|Maxime Lopez|MF|France|wiki=Maxime Lopez
+28|Valère Germain|FW|France|wiki=Valère Germain
+29|Florian Chabrolle|FW|France|wiki=Florian Chabrolle
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda
+31|Abdallah Ali Mohamed|DF|Comoros|wiki=Abdallah Ali Mohamed
+32|Lucas Perrin|DF|France|wiki=Lucas Perrin
+34|Alexandre Philiponeau|MF|France
+34|Alexandre Phliponeau|MF|France|wiki=Alexandre Phliponeau
+36|Marley Aké|FW|France|wiki=Marley Aké
+38|Isaac Lihadji|FW|France|wiki=Isaac Lihadji
+40|Ahmadou Dia|GK|France
+[loaned-out]
+11|Kostas Mitroglou|FW|Greece|wiki=Konstantinos Mitroglou|club=PSV Eindhoven
+20|Christopher Rocchia|DF|France|wiki=Christopher Rocchia|club=Sochaux

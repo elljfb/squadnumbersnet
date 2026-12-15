@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Hertha_BSC_season
+# verified: false
+# captain: Dedryck Boyata
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alexander Schwolow|GK|Germany|wiki=Alexander Schwolow
+2|Peter Pekarík|DF|Slovakia|wiki=Peter Pekarík
+4|Karim Rekik|DF|Netherlands|wiki=Karim Rekik
+5|Niklas Stark|DF|Germany|wiki=Niklas Stark
+6|Vladimír Darida|MF|Czech Republic|wiki=Vladimír Darida
+7|Mathew Leckie|FW|Australia|wiki=Mathew Leckie
+8|Matteo Guendouzi|MF|France|wiki=Matteo Guendouzi|club=Arsenal
+9|Krzysztof Piątek|FW|Poland|wiki=Krzysztof Piątek
+10|Matheus Cunha|FW|Brazil|wiki=Matheus Cunha
+10|Ondrej Duda|MF|Slovakia|wiki=Ondrej Duda
+11|Dodi Lukebakio|FW|Belgium|wiki=Dodi Lukebakio
+12|Nils Körber|GK|Germany|wiki=Nils Körber
+13|Lukas Klünter|DF|Germany|wiki=Lukas Klünter
+14|Omar Alderete|DF|Paraguay|wiki=Omar Alderete
+15|Jhon Córdoba|FW|Colombia|wiki=Jhon Córdoba
+16|Javairô Dilrosun|MF|Netherlands|wiki=Javairô Dilrosun
+17|Maximilian Mittelstädt|DF|Germany|wiki=Maximilian Mittelstädt
+18|Santiago Ascacíbar|MF|Argentina|wiki=Santiago Ascacíbar
+20|Dedryck Boyata|DF|Belgium|wiki=Dedryck Boyata
+21|Marvin Plattenhardt|DF|Germany|wiki=Marvin Plattenhardt
+22|Rune Jarstein|GK|Norway|wiki=Rune Jarstein
+23|Arne Maier|MF|Germany|wiki=Arne Maier
+23|Eduard Löwen|MF|Germany|wiki=Eduard Löwen
+24|Nemanja Radonjić|FW|Serbia|wiki=Nemanja Radonjić|club=Marseille
+25|Jordan Torunarigha|DF|Germany|wiki=Jordan Torunarigha
+27|Jessic Ngankam|FW|Germany|wiki=Jessic Ngankam
+28|Sami Khedira|MF|Germany|wiki=Sami Khedira
+29|Lucas Tousart|MF|France|wiki=Lucas Tousart
+31|Márton Dárdai|DF|Germany|wiki=Márton Dárdai
+32|Luca Netz|DF|Germany|wiki=Luca Netz
+33|Daishawn Redan|FW|Netherlands|wiki=Daishawn Redan
+35|Marten Winkler|MF|Germany|wiki=Marten Winkler
+39|Julian Albrecht|MF|Germany
+40|Jonas Dirkner|MF|Germany|wiki=Jonas Dirkner
+40|Jonas Michelbrink|MF|Germany|wiki=Jonas Michelbrink
+42|Deyovaisio Zeefuik|DF|Netherlands|wiki=Deyovaisio Zeefuik
+-|Ruwen Werthmüller|FW|Switzerland
+[left]
+-|Davie Selke|FW|Germany|wiki=Davie Selke|club=Werder Bremen
+-|Dennis Jastrzembski|FW|Poland|wiki=Dennis Jastrzembski|club=Waldhof Mannheim

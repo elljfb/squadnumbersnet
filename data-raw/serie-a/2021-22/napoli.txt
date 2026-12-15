@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_SSC_Napoli_season
+# verified: false
+# captain: Dries Mertens
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alex Meret|GK|Italy|wiki=Alex Meret
+2|Kévin Malcuit|DF|France|wiki=Kévin Malcuit
+3|Axel Tuanzebe|DF|England|wiki=Axel Tuanzebe|club=Manchester United
+4|Diego Demme|MF|Germany|wiki=Diego Demme
+5|Juan Jesus|DF|Brazil|wiki=Juan Jesus
+6|Mário Rui|DF|Portugal|wiki=Mário Rui
+7|Eljif Elmas|MF|North Macedonia|wiki=Eljif Elmas
+8|Fabián Ruiz|MF|Spain|wiki=Fabián Ruiz
+9|Victor Osimhen|FW|Nigeria|wiki=Victor Osimhen
+11|Hirving Lozano|FW|Mexico|wiki=Hirving Lozano
+12|Davide Marfella|GK|Italy|wiki=Davide Marfella
+13|Amir Rrahmani|DF|Kosovo|wiki=Amir Rrahmani
+14|Dries Mertens|FW|Belgium|wiki=Dries Mertens
+20|Piotr Zieliński|MF|Poland|wiki=Piotr Zieliński
+21|Matteo Politano|FW|Italy|wiki=Matteo Politano
+22|Giovanni Di Lorenzo|DF|Italy|wiki=Giovanni Di Lorenzo
+24|Lorenzo Insigne|FW|Italy|wiki=Lorenzo Insigne
+25|David Ospina|GK|Colombia|wiki=David Ospina
+26|Kalidou Koulibaly|DF|Senegal|wiki=Kalidou Koulibaly
+31|Faouzi Ghoulam|DF|Algeria|wiki=Faouzi Ghoulam
+33|Adam Ounas|FW|Algeria|wiki=Adam Ounas
+37|Andrea Petagna|FW|Italy|wiki=Andrea Petagna
+38|Davide Costanzo|DF|Italy|wiki=Davide Costanzo
+44|Kostas Manolas|DF|Greece|wiki=Kostas Manolas
+46|Hubert Idasiak|GK|Poland|wiki=Hubert Idasiak
+58|Antonio Cioffi|FW|Italy|wiki=Antonio Cioffi
+59|Alessandro Zanoli|DF|Italy|wiki=Alessandro Zanoli
+68|Stanislav Lobotka|MF|Slovakia|wiki=Stanislav Lobotka
+70|Gianluca Gaetano|MF|Italy|wiki=Gianluca Gaetano
+99|André-Frank Zambo Anguissa|MF|Cameroon|wiki=André-Frank Zambo Anguissa|club=Fulham
+[loaned-out]
+-|Alessio Zerbin|FW|Italy|wiki=Alessio Zerbin|club=Frosinone
+-|Eugenio D'Ursi|FW|Italy|wiki=Eugenio D'Ursi|club=Pescara
+-|Filippo Costa|MF|Italy|wiki=Filippo Costa|club=Parma
+-|Francesco Marrazzo|MF|Italy
+-|Francesco Mezzoni|DF|Italy|wiki=Francesco Mezzoni|club=Pistoiese
+-|Franco Ferrari|FW|Argentina|wiki=Franco Ferrari (footballer, born 1995)|club=Pescara
+-|Gennaro Tutino|FW|Italy|wiki=Gennaro Tutino|club=Parma
+-|Karim Zedadka|MF|France|wiki=Karim Zedadka|club=Charleroi
+-|Leonardo Candellone|FW|Italy|wiki=Leonardo Candellone|club=Südtirol
+-|Luca Palmiero|MF|Italy|wiki=Luca Palmiero|club=Cosenza
+-|Michael Folorunsho|FW|Italy|wiki=Michael Folorunsho|club=Pordenone
+-|Nikita Contini|GK|Italy|wiki=Nikita Contini Baranovsky|club=Crotone
+-|Sebastiano Luperto|DF|Italy|wiki=Sebastiano Luperto|club=Empoli
+-|Zinédine Machach|MF|France|wiki=Zinédine Machach|club=Honvéd

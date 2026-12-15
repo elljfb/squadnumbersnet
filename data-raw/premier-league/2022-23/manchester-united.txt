@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David de Gea|GK|Spain|wiki=David de Gea
+2|Victor Lindelöf|DF|Sweden|wiki=Victor Lindelöf
+3|Eric Bailly|DF|Ivory Coast|wiki=Eric Bailly
+4|Phil Jones|DF|England|wiki=Phil Jones (footballer, born 1992)
+5|Harry Maguire|DF|England|wiki=Harry Maguire
+6|Lisandro Martínez|DF|Argentina|wiki=Lisandro Martínez
+7|Cristiano Ronaldo|FW|Portugal|wiki=Cristiano Ronaldo
+8|Bruno Fernandes|MF|Portugal|wiki=Bruno Fernandes
+9|Anthony Martial|FW|France|wiki=Anthony Martial
+10|Marcus Rashford|FW|England|wiki=Marcus Rashford
+11|Mason Greenwood|FW|England|wiki=Mason Greenwood
+12|Tyrell Malacia|DF|Netherlands|wiki=Tyrell Malacia
+14|Christian Eriksen|MF|Denmark|wiki=Christian Eriksen
+15|Marcel Sabitzer|MF|Austria|wiki=Marcel Sabitzer
+16|Amad Diallo|FW|Ivory Coast|wiki=Amad Diallo
+17|Fred|MF|Brazil|wiki=Fred (footballer, born 1993)
+18|Casemiro|MF|Brazil|wiki=Casemiro
+19|Raphaël Varane|DF|France|wiki=Raphaël Varane
+20|Diogo Dalot|DF|Portugal|wiki=Diogo Dalot
+21|Antony|FW|Brazil|wiki=Antony (footballer, born 2000)
+22|Tom Heaton|GK|England|wiki=Tom Heaton
+23|Luke Shaw|DF|England|wiki=Luke Shaw
+25|Jadon Sancho|FW|England|wiki=Jadon Sancho
+27|Wout Weghorst|FW|Netherlands|wiki=Wout Weghorst
+28|Facundo Pellistri|MF|Uruguay|wiki=Facundo Pellistri
+29|Aaron Wan-Bissaka|DF|England|wiki=Aaron Wan-Bissaka
+30|Nathan Bishop|GK|England|wiki=Nathan Bishop
+31|Jack Butland|GK|England|wiki=Jack Butland
+31|Martin Dúbravka|GK|Slovakia|wiki=Martin Dúbravka
+33|Brandon Williams|DF|England|wiki=Brandon Williams (footballer)
+34|Donny van de Beek|MF|Netherlands|wiki=Donny van de Beek
+36|Anthony Elanga|FW|Sweden|wiki=Anthony Elanga
+38|Axel Tuanzebe|DF|England|wiki=Axel Tuanzebe
+39|Scott McTominay|MF|Scotland|wiki=Scott McTominay
+43|Teden Mengi|DF|England|wiki=Teden Mengi
+46|Hannibal Mejbri|MF|Tunisia|wiki=Hannibal Mejbri
+47|Shola Shoretire|FW|England|wiki=Shola Shoretire
+49|Alejandro Garnacho|FW|Argentina|wiki=Alejandro Garnacho
+50|Radek Vítek|GK|Czech Republic|wiki=Radek Vítek
+55|Zidane Iqbal|MF|Iraq|wiki=Zidane Iqbal
+56|Charlie McNeill|FW|England|wiki=Charlie McNeill (footballer)
+63|Marc Jurado|DF|Spain|wiki=Marc Jurado
+66|Rhys Bennett|DF|England
+73|Kobbie Mainoo|MF|England|wiki=Kobbie Mainoo
+80|Tyler Fredricson|DF|England

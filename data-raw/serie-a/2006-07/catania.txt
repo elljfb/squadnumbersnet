@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Calcio_Catania_2006-2007
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Armando Pantanelli|GK|Italy|wiki=Armando Pantanelli
+2|Gennaro Sardo|DF|Italy|wiki=Gennaro Sardo
+3|Gianluca Falsini|DF|Italy|wiki=Gianluca Falsini
+4|Andrea Sottil|DF|Italy|wiki=Andrea Sottil
+5|Mauro Minelli|DF|Italy|wiki=Mauro Minelli
+6|Lorenzo Stovini|DF|Italy|wiki=Lorenzo Stovini
+7|Juan Vargas|DF|Peru|wiki=Juan Manuel Vargas
+8|Mark Edusei|MF|Ghana|wiki=Mark Edusei
+9|Giorgio Corona|FW|Italy|wiki=Giorgio Corona
+10|Giuseppe Mascara|FW|Italy|wiki=Giuseppe Mascara
+11|Gianvito Plasmati|FW|Italy|wiki=Gianvito Plasmati
+12|Vincenzo Ferrante|GK|Italy
+13|Mariano Izco|MF|Argentina|wiki=Mariano Izco
+14|Mattia Biso|MF|Italy|wiki=Mattia Biso
+15|Takayuki Morimoto|FW|Japan|wiki=Takayuki Morimoto
+17|Davide Baiocco|MF|Italy|wiki=Davide Baiocco
+18|Giorgio Lucenti|MF|Italy|wiki=Giorgio Lucenti
+19|Marco Biagianti|MF|Italy|wiki=Marco Biagianti
+20|Fausto Rossini|FW|Italy|wiki=Fausto Rossini
+21|Cristian Silvestri|DF|Italy|wiki=Cristian Silvestri
+22|Vitangelo Spadavecchia|GK|Italy|wiki=Vitangelo Spadavecchia
+23|Giuseppe Colucci|MF|Italy|wiki=Giuseppe Colucci (footballer)
+24|Gionatha Spinesi|FW|Italy|wiki=Gionatha Spinesi
+25|Francesco Millesi|MF|Italy|wiki=Francesco Millesi
+26|Fabio Caserta|MF|Italy|wiki=Fabio Caserta
+34|César|DF|Brazil|wiki=César (footballer, born May 1979)
+[left]
+11|Umberto Del Core|FW|Italy|wiki=Umberto Del Core
+16|Ciro Polito|GK|Italy|wiki=Ciro Polito
+32|Walter García|DF|Argentina|wiki=Walter García
+33|Maurizio Anastasi|MF|Italy|wiki=Maurizio Anastasi
+-|Renato Olive|MF|Italy|wiki=Renato Olive
+-|Riccardo Nardini|MF|Italy|wiki=Riccardo Nardini

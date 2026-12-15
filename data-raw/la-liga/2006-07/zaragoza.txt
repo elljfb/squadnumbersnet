@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Real_Zaragoza_season
+# verified: false
+# captain: Gabriel Milito
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|César Sánchez|GK|Spain|wiki=César Sánchez
+2|Carlos Diogo|DF|Uruguay|wiki=Carlos Diogo|club=Real Madrid
+3|Agustín Aranzábal|DF|Spain|wiki=Agustín Aranzábal
+4|Luis Cuartero|DF|Spain|wiki=Luis Carlos Cuartero
+5|Óscar|MF|Spain|wiki=Óscar González Marcos
+6|Gabriel Milito|DF|Argentina|wiki=Gabriel Milito
+7|José María Movilla|MF|Spain|wiki=José María Movilla
+8|Pablo Aimar|MF|Argentina|wiki=Pablo Aimar
+9|Sergio García|FW|Spain|wiki=Sergio García (footballer, born 1983)
+10|Andrés D'Alessandro|MF|Argentina|wiki=Andrés D'Alessandro|club=Wolfsburg
+11|Juanfran|DF|Spain|wiki=Juanfran (footballer, born 1976)
+13|Miguel|GK|Spain|wiki=Miguel Martínez (Spanish footballer)
+14|Gustavo Nery|DF|Brazil|wiki=Gustavo Nery|club=Corinthians
+15|Ángel Lafita|MF|Spain|wiki=Ángel Lafita
+16|Albert Celades|MF|Spain|wiki=Albert Celades
+17|Ewerthon|FW|Brazil|wiki=Ewerthon
+18|Gerard Piqué|DF|Spain|wiki=Gerard Piqué|club=Manchester United
+20|Antonio Longás|MF|Spain|wiki=Antonio Longás
+21|Alberto Zapater|MF|Spain|wiki=Alberto Zapater
+22|Diego Milito|FW|Argentina|wiki=Diego Milito|club=Genoa
+23|Sergio|DF|Spain|wiki=Sergio (footballer, born 1977)
+24|Chus Herrero|DF|Spain|wiki=Jesús María Herrero
+26|Carmelo|MF|Spain|wiki=Carmelo Yuste Yuste
+27|Adrián Ripa|DF|Spain|wiki=Adrián Ripa
+28|Óscar Valero|DF|Spain|wiki=Óscar Valero Navarro
+29|Eneko|MF|Spain|wiki=Eneko Fernández
+30|Jorge Zaparaín|GK|Spain|wiki=Jorge Zaparaín
+31|Raúl Goni|DF|Spain|wiki=Raúl Goni
+33|José Carlos Gil Solano|DF|Spain|wiki=José Carlos Gil Solano
+[left]
+14|Leonardo Ponzio|MF|Argentina|wiki=Leonardo Ponzio|club=River Plate
+19|César Jiménez|DF|Spain|wiki=César Jiménez Jiménez

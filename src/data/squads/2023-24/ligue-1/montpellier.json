@@ -1,0 +1,157 @@
+{
+  "season": "2023-24",
+  "competition": "ligue-1",
+  "team": "montpellier",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Montpellier_HSC_season",
+  "verified": false,
+  "captain": "x256bm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "psns5h",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8vbftg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "ryr6wj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "eq6s2c",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "fmben8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gadayg",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "te2e9d",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "gpnzdv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cgepft",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "x256bm",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "vq5xdj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7chve5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9xsezt",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "r7gd46",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6peh5g",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "e95seh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "qw6r3n",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "skbnbb",
+      "status": "squad",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": 27,
+      "player": "j72we9",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "4mywee",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "6fbxca",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "ewdtap",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 39,
+      "player": "c4vzph",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "3ws4eg",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "hhcpy2",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "9bwqrh",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "vcz9w6",
+      "status": "loaned-out",
+      "otherClub": "Concarneau"
+    },
+    {
+      "number": null,
+      "player": "h75tzd",
+      "status": "loaned-out",
+      "otherClub": "Burnley",
+      "otherTeam": "burnley"
+    }
+  ]
+}

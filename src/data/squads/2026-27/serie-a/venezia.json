@@ -1,0 +1,302 @@
+{
+  "season": "2026-27",
+  "competition": "serie-a",
+  "team": "venezia",
+  "source": "https://en.wikipedia.org/wiki/Venezia_FC",
+  "verified": false,
+  "captain": "cbx3h9",
+  "entries": [
+    {
+      "number": 1,
+      "player": "6z42tc",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gs8qhb",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 3,
+      "player": "bjvxxg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vcxnpz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4qb5vk",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "cbx3h9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gydjp2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "cq4gxf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "h5aq79",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "yyqrp5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wg83pb",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wpkf2n",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "2pxrrq",
+      "status": "squad",
+      "otherClub": "IF Elfsborg"
+    },
+    {
+      "number": 17,
+      "player": "kvejgm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5dk5cq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3z6a2n",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 20,
+      "player": "nnsgbz",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ft4bex",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ddz37y",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "cvx9ev",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "zzn9es",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7wc69f",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "hqn33r",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "awca8n",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "q6fg2g",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "mxf2jc",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "dda756",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "te2e9d",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "p7wv7f",
+      "status": "squad"
+    },
+    {
+      "number": 56,
+      "player": "acw8v8",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "myfrph",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 71,
+      "player": "f5krmw",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "cfsm92",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 95,
+      "player": "6qecvw",
+      "status": "squad"
+    },
+    {
+      "number": 96,
+      "player": "5946zt",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "vyms4y",
+      "status": "loaned-out",
+      "otherClub": "Vitória de Guimarães"
+    },
+    {
+      "number": null,
+      "player": "tp9yjx",
+      "status": "loaned-out",
+      "otherClub": "Südtirol"
+    },
+    {
+      "number": null,
+      "player": "w2j58g",
+      "status": "loaned-out",
+      "otherClub": "Südtirol"
+    },
+    {
+      "number": null,
+      "player": "pwcdq7",
+      "status": "loaned-out",
+      "otherClub": "Sporting Gijón",
+      "otherTeam": "sporting-gijon"
+    },
+    {
+      "number": null,
+      "player": "gyfnvy",
+      "status": "loaned-out",
+      "otherClub": "Rijeka"
+    },
+    {
+      "number": null,
+      "player": "zjk46j",
+      "status": "loaned-out",
+      "otherClub": "Avellino"
+    },
+    {
+      "number": null,
+      "player": "c649rr",
+      "status": "loaned-out",
+      "otherClub": "Vis Pesaro"
+    },
+    {
+      "number": null,
+      "player": "3ad4hc",
+      "status": "loaned-out",
+      "otherClub": "Cesena",
+      "otherTeam": "cesena"
+    },
+    {
+      "number": null,
+      "player": "s4jv4n",
+      "status": "loaned-out",
+      "otherClub": "Vis Pesaro"
+    },
+    {
+      "number": null,
+      "player": "6egnmq",
+      "status": "loaned-out",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": null,
+      "player": "kh6zt2",
+      "status": "loaned-out",
+      "otherClub": "Spezia",
+      "otherTeam": "spezia"
+    },
+    {
+      "number": null,
+      "player": "ks4yxn",
+      "status": "loaned-out",
+      "otherClub": "Trento"
+    },
+    {
+      "number": null,
+      "player": "fqy754",
+      "status": "loaned-out",
+      "otherClub": "Hellas Verona",
+      "otherTeam": "hellas-verona"
+    },
+    {
+      "number": null,
+      "player": "pt8sc4",
+      "status": "loaned-out",
+      "otherClub": "Avellino"
+    },
+    {
+      "number": null,
+      "player": "qqcndn",
+      "status": "loaned-out",
+      "otherClub": "Vis Pesaro"
+    },
+    {
+      "number": null,
+      "player": "3pcdqz",
+      "status": "loaned-out",
+      "otherClub": "NK Rudeš"
+    },
+    {
+      "number": null,
+      "player": "9hcsmq",
+      "status": "loaned-out",
+      "otherClub": "Hellas Verona",
+      "otherTeam": "hellas-verona"
+    }
+  ]
+}

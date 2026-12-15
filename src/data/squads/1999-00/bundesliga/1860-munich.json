@@ -1,0 +1,157 @@
+{
+  "season": "1999-00",
+  "competition": "bundesliga",
+  "team": "1860-munich",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_TSV_1860_Munich_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "2phpac",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kgqch2",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ehg6dr",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9xkydf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6m3qag",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "eke4k2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "rkjwys",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rzdysx",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "y3n6nz",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "w5hnr7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "x55gbr",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "scge9m",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "7a5646",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "fabm7x",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5nbnby",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ax75rj",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qffxcd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "n4p5hp",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "pvswgd",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3vtwrt",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "53ygcm",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "bqdbdv",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "7np3fb",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "3jav32",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "mrycqm",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "fddka7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xgtevc",
+      "status": "left"
+    },
+    {
+      "number": 16,
+      "player": "se9z6k",
+      "status": "left",
+      "otherClub": "Energie Cottbus",
+      "otherTeam": "energie-cottbus"
+    },
+    {
+      "number": 32,
+      "player": "9ta8zq",
+      "status": "left",
+      "otherClub": "Magdeburg"
+    }
+  ]
+}

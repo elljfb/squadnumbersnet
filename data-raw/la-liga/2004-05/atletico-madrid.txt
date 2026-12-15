@@ -1,0 +1,32 @@
+# source: https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid_2004-2005
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+2|Juan Velasco Damas|DF|Spain|wiki=Juan Velasco (footballer)
+3|Antonio López|DF|Spain|wiki=Antonio López (footballer, born 1981)
+4|Gonzalo Colsa|MF|Spain|wiki=Gonzalo Colsa
+5|José Antonio García Calvo|DF|Spain|wiki=José García Calvo
+6|José Ignacio Zahínos|MF|Spain|wiki=José Zahínos
+7|Marcelo Sosa|MF|Uruguay|wiki=Marcelo Sosa
+8|Richard Núñez|FW|Uruguay|wiki=Richard Núñez
+9|Fernando Torres|FW|Spain|wiki=Fernando Torres
+10|Jorge Larena-Avellaneda Roig|FW|Spain|wiki=Jorge Larena
+11|Jesper Grønkjær|MF|Denmark|wiki=Jesper Grønkjær
+12|Sergi Barjuan|DF|Spain|wiki=Sergi Barjuán
+14|Diego Simeone|MF|Argentina|wiki=Diego Simeone
+15|Carlos Aguilera Martín|DF|Spain|wiki=Carlos Aguilera (Spanish footballer)
+17|Nano|MF|Spain|wiki=Nano (footballer, born 1982)
+18|Ariel Ibagaza|MF|Spain|wiki=Ariel Ibagaza
+19|Salvador Ballesta|FW|Spain|wiki=Salva Ballesta
+20|Veljko Paunović|DF|Serbia and Montenegro|wiki=Veljko Paunović
+21|Luis Perea|DF|Colombia|wiki=Luis Amaranto Perea
+22|Pablo Ibáñez|DF|Spain|wiki=Pablo Ibáñez
+23|Peter Luccin|MF|France|wiki=Peter Luccin
+24|Álvaro Novo|MF|Spain|wiki=Álvaro Novo
+25|Leo Franco|GK|Argentina|wiki=Leo Franco
+27|Iván Cuéllar|GK|Spain|wiki=Iván Cuéllar
+28|Braulio Nóbrega|FW|Spain|wiki=Braulio Nóbrega
+[left]
+6|Santiago Denia|DF|Spain|wiki=Santi Denia
+8|Kiki Musampa|MF|Netherlands|wiki=Kiki Musampa

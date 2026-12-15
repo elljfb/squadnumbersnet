@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_SSC_Napoli_season
+# verified: false
+# captain: Alex Meret
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alex Meret|GK|Italy|wiki=Alex Meret
+3|Kim Min-jae|DF|South Korea|wiki=Kim Min-jae (footballer)
+4|Diego Demme|MF|Germany|wiki=Diego Demme
+5|Juan Jesus|DF|Brazil|wiki=Juan Jesus
+6|Mário Rui|DF|Portugal|wiki=Mário Rui
+7|Eljif Elmas|MF|North Macedonia|wiki=Eljif Elmas
+9|Victor Osimhen|FW|Nigeria|wiki=Victor Osimhen
+11|Hirving Lozano|FW|Mexico|wiki=Hirving Lozano
+12|Davide Marfella|GK|Italy|wiki=Davide Marfella
+13|Amir Rrahmani|DF|Kosovo|wiki=Amir Rrahmani
+16|Hubert Idasiak|GK|Poland
+17|Mathías Olivera|DF|Uruguay|wiki=Mathías Olivera
+18|Giovanni Simeone|FW|Argentina|wiki=Giovanni Simeone|club=Hellas Verona
+19|Bartosz Bereszyński|DF|Poland|wiki=Bartosz Bereszyński|club=Sampdoria
+20|Piotr Zieliński|MF|Poland|wiki=Piotr Zieliński
+21|Matteo Politano|FW|Italy|wiki=Matteo Politano
+22|Giovanni Di Lorenzo|DF|Italy|wiki=Giovanni Di Lorenzo
+23|Alessio Zerbin|FW|Italy|wiki=Alessio Zerbin
+30|Salvatore Sirigu|GK|Italy|wiki=Salvatore Sirigu
+31|Karim Zedadka|MF|Algeria|wiki=Karim Zedadka
+33|Adam Ounas|FW|Algeria|wiki=Adam Ounas
+55|Leo Skiri Østigård|DF|Norway|wiki=Leo Skiri Østigård
+59|Alessandro Zanoli|DF|Italy|wiki=Alessandro Zanoli
+68|Stanislav Lobotka|MF|Slovakia|wiki=Stanislav Lobotka
+70|Gianluca Gaetano|MF|Italy|wiki=Gianluca Gaetano
+77|Khvicha Kvaratskhelia|FW|Georgia|wiki=Khvicha Kvaratskhelia
+81|Giacomo Raspadori|FW|Italy|wiki=Giacomo Raspadori|club=Sassuolo
+91|Tanguy Ndombele|MF|France|wiki=Tanguy Ndombele|club=Tottenham Hotspur
+95|Pierluigi Gollini|GK|Italy|wiki=Pierluigi Gollini|club=Atalanta
+99|André-Frank Zambo Anguissa|MF|Cameroon|wiki=André-Frank Zambo Anguissa

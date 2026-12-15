@@ -1,0 +1,169 @@
+{
+  "season": "2017-18",
+  "competition": "ligue-1",
+  "team": "marseille",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Olympique_de_Marseille_season",
+  "verified": false,
+  "captain": "samjag",
+  "entries": [
+    {
+      "number": 1,
+      "player": "txa6jv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "xctjzf",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "4dmxdq",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rejc7y",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tkbqwt",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "pej296",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "bn28jh",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "mbp5fd",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "samjag",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ncycsj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3wfnd5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "pnxbqr",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 14,
+      "player": "eajy4g",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "j2mkp7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "feyjja",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xq9jp7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bka264",
+      "status": "squad",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 19,
+      "player": "2a5d6t",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "cj86a7",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ngdr92",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "yf77xy",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "csz7sp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "km5y8d",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "2r56hz",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "7akpw3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "yhh8tc",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "kfarye",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "r2rfaf",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kmkgqv",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "8my453",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "pbp9xb",
+      "status": "squad"
+    }
+  ]
+}

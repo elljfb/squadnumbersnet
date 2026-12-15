@@ -1,0 +1,196 @@
+{
+  "season": "2019-20",
+  "competition": "ligue-1",
+  "team": "nantes",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_FC_Nantes_season",
+  "verified": false,
+  "captain": "xx9b8c",
+  "entries": [
+    {
+      "number": 1,
+      "player": "cfnhj4",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 2,
+      "player": "d6nkqc",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6thzv4",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "v4zzdg",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "md9a4t",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fxchcx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ne3ge2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "edpq29",
+      "status": "squad",
+      "otherClub": "Pyramids FC"
+    },
+    {
+      "number": 11,
+      "player": "jn494q",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "adkk8a",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "txxder",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "nwtj7a",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "398dnz",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "m2qrrr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "z5jesb",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "xd9cgk",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xx9b8c",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "sk4jag",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hawaee",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "xnwzy2",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "sz52da",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "yyrf82",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "89qxac",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "apm8ks",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bdpz5m",
+      "status": "squad",
+      "otherClub": "Levante",
+      "otherTeam": "levante"
+    },
+    {
+      "number": 28,
+      "player": "zq4a32",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "svcnsv",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "zdpp2v",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "t2y85n",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "pewbpc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ys6hqj",
+      "status": "loaned-out",
+      "otherClub": "Aris"
+    },
+    {
+      "number": null,
+      "player": "yxzeck",
+      "status": "loaned-out",
+      "otherClub": "Vitoria SC"
+    },
+    {
+      "number": null,
+      "player": "6twfhk",
+      "status": "loaned-out",
+      "otherClub": "Clermont Foot"
+    },
+    {
+      "number": null,
+      "player": "9amg7a",
+      "status": "loaned-out",
+      "otherClub": "Niort"
+    },
+    {
+      "number": null,
+      "player": "dn34dp",
+      "status": "loaned-out",
+      "otherClub": "Boulogne",
+      "otherTeam": "boulogne"
+    }
+  ]
+}

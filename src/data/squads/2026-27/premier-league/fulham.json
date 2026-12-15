@@ -1,0 +1,168 @@
+{
+  "season": "2026-27",
+  "competition": "premier-league",
+  "team": "fulham",
+  "asOf": "2026-09-02",
+  "source": "https://en.wikipedia.org/wiki/Fulham_F.C.",
+  "verified": false,
+  "captain": "c5nef6",
+  "entries": [
+    {
+      "number": 1,
+      "player": "grp7a6",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vtd8g2",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "557m25",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "k883gn",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "appj9x",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ehkcpw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "v4p4z6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "6zdsd5",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "8vk2g2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "c5nef6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zkp3nm",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "5573hs",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "j49j76",
+      "status": "squad",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 16,
+      "player": "5ky9n9",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "mjhxgz",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "64maka",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "dgmy53",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "vrmczm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "a5ctgs",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wzbd55",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3ws4eg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ztwrn4",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "brdhbn",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "hpfmh9",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "jvcg93",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "r32fr4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wqz2mr",
+      "status": "loaned-out",
+      "otherClub": "York City"
+    },
+    {
+      "number": null,
+      "player": "bbnehj",
+      "status": "loaned-out",
+      "otherClub": "Real Salt Lake"
+    },
+    {
+      "number": null,
+      "player": "9yy79q",
+      "status": "loaned-out",
+      "otherClub": "Wigan Athletic",
+      "otherTeam": "wigan-athletic"
+    },
+    {
+      "number": null,
+      "player": "7f8wde",
+      "status": "loaned-out",
+      "otherClub": "Fleetwood Town"
+    }
+  ]
+}

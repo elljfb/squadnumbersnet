@@ -1,0 +1,219 @@
+{
+  "season": "2019-20",
+  "competition": "ligue-1",
+  "team": "saint-etienne",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_AS_Saint-%C3%89tienne_season",
+  "verified": false,
+  "captain": "xtfhpc",
+  "entries": [
+    {
+      "number": 1,
+      "player": "q825d4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "fn8neh",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "n2f77v",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cw9xb3",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 5,
+      "player": "97cqfa",
+      "status": "squad",
+      "otherClub": "Tigres"
+    },
+    {
+      "number": 6,
+      "player": "n4yvsz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5rvxj6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5deeew",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "b4ynfp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cgepft",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "t4pxj8",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "xx9nfn",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "epxyac",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wceb9g",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fzfgrd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "msc6hz",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 18,
+      "player": "gadayg",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8cevkj",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "j56x5a",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "g486dp",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4x2abx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mv22gk",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xtfhpc",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xgz9x5",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "z7gfxg",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bya54m",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "3kbjk7",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "kre8y9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "74zgda",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "qj5jjd",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "gjvfbw",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "6wez5z",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "eqzzzh",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4tcg7t",
+      "status": "loaned-out",
+      "otherClub": "Atromitos"
+    },
+    {
+      "number": null,
+      "player": "pmz99p",
+      "status": "loaned-out",
+      "otherClub": "Pau"
+    },
+    {
+      "number": null,
+      "player": "drbamz",
+      "status": "loaned-out",
+      "otherClub": "Châteauroux",
+      "otherTeam": "chateauroux"
+    },
+    {
+      "number": null,
+      "player": "9kkca8",
+      "status": "loaned-out",
+      "otherClub": "Nancy",
+      "otherTeam": "nancy"
+    },
+    {
+      "number": null,
+      "player": "rd2cvv",
+      "status": "loaned-out",
+      "otherClub": "Servette"
+    },
+    {
+      "number": null,
+      "player": "czchxg",
+      "status": "loaned-out",
+      "otherClub": "Nancy",
+      "otherTeam": "nancy"
+    }
+  ]
+}

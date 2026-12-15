@@ -1,0 +1,197 @@
+{
+  "season": "2009-10",
+  "competition": "bundesliga",
+  "team": "koln",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_1._FC_K%C3%B6ln_season",
+  "verified": false,
+  "captain": "dapsyw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "kkrd3c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "c83ra8",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "dapsyw",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "j4h6pe",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "brqz8b",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "xgae7y",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "pbdj2c",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6sf63d",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "q7b2zw",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "6rjhh7",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "keec35",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "arwyw7",
+      "status": "squad",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    },
+    {
+      "number": 15,
+      "player": "k23e3c",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "3bkkze",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "gvtb9v",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "e85hj8",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "k4w2kd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ttvpzj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "maq736",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "gyw6yg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "9398bf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "npaadx",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "kswq38",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "aqx7mr",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "hfpvyz",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "rnhb4e",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "5n6egv",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "aqnsex",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "dnebyx",
+      "status": "squad",
+      "otherClub": "Hajduk Split"
+    },
+    {
+      "number": 35,
+      "player": "bhjq6p",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "fy5zn4",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "3ksvs9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "ntg3fy",
+      "status": "left",
+      "otherClub": "Karlsruhe"
+    },
+    {
+      "number": 14,
+      "player": "zq9h5f",
+      "status": "left",
+      "otherClub": "Urawa Red Diamonds"
+    },
+    {
+      "number": 26,
+      "player": "xktvkm",
+      "status": "left",
+      "otherClub": "Borussia Dortmund II"
+    },
+    {
+      "number": 30,
+      "player": "x5ydb4",
+      "status": "left",
+      "otherClub": "Carl Zeiss Jena"
+    }
+  ]
+}

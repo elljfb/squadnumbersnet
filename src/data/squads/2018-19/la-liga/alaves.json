@@ -1,0 +1,262 @@
+{
+  "season": "2018-19",
+  "competition": "la-liga",
+  "team": "alaves",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Deportivo_Alav%C3%A9s_season",
+  "verified": false,
+  "captain": "wg2dh7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "fb778z",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hcexvg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yxmaph",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "m5mhxh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7m5579",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "avknwp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rfskby",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sx9mpa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "39vk7k",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ex8ak6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4s54gq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "s7b948",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "pab4nz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "fxbcz7",
+      "status": "squad",
+      "otherClub": "Deportivo Maldonado"
+    },
+    {
+      "number": 13,
+      "player": "3m3bbw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "5x54bx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "b34b9w",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "weywrh",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "5z3qew",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9z9vek",
+      "status": "squad",
+      "otherClub": "Swansea City",
+      "otherTeam": "swansea-city"
+    },
+    {
+      "number": 19,
+      "player": "wg2dh7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5tt5cx",
+      "status": "squad",
+      "otherClub": "Real Betis",
+      "otherTeam": "betis"
+    },
+    {
+      "number": 21,
+      "player": "263nvw",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bvk6x6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "d6cxtn",
+      "status": "squad",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    },
+    {
+      "number": 24,
+      "player": "96xj2s",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "jsdnsr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "8msnnj",
+      "status": "loaned-out",
+      "otherClub": "Istra"
+    },
+    {
+      "number": null,
+      "player": "4bdh99",
+      "status": "loaned-out",
+      "otherClub": "Sochaux",
+      "otherTeam": "sochaux"
+    },
+    {
+      "number": null,
+      "player": "fqdjr7",
+      "status": "loaned-out",
+      "otherClub": "Fuenlabrada"
+    },
+    {
+      "number": null,
+      "player": "p39y45",
+      "status": "loaned-out",
+      "otherClub": "San Ignacio"
+    },
+    {
+      "number": null,
+      "player": "eh5sex",
+      "status": "loaned-out",
+      "otherClub": "Istra"
+    },
+    {
+      "number": null,
+      "player": "nwedxc",
+      "status": "loaned-out",
+      "otherClub": "San Ignacio"
+    },
+    {
+      "number": null,
+      "player": "5jr84r",
+      "status": "loaned-out",
+      "otherClub": "Istra"
+    },
+    {
+      "number": null,
+      "player": "gaetkj",
+      "status": "loaned-out",
+      "otherClub": "Sochaux",
+      "otherTeam": "sochaux"
+    },
+    {
+      "number": null,
+      "player": "zh8m8v",
+      "status": "loaned-out",
+      "otherClub": "Istra"
+    },
+    {
+      "number": null,
+      "player": "5hhfrt",
+      "status": "loaned-out",
+      "otherClub": "Sochaux",
+      "otherTeam": "sochaux"
+    },
+    {
+      "number": null,
+      "player": "ye55b3",
+      "status": "loaned-out",
+      "otherClub": "Istra"
+    },
+    {
+      "number": null,
+      "player": "wyftdh",
+      "status": "loaned-out",
+      "otherClub": "Oviedo",
+      "otherTeam": "oviedo"
+    },
+    {
+      "number": null,
+      "player": "fsq2jn",
+      "status": "loaned-out",
+      "otherClub": "San Ignacio"
+    },
+    {
+      "number": null,
+      "player": "bs82kc",
+      "status": "loaned-out",
+      "otherClub": "Sochaux",
+      "otherTeam": "sochaux"
+    },
+    {
+      "number": null,
+      "player": "g5x534",
+      "status": "loaned-out",
+      "otherClub": "Sochaux",
+      "otherTeam": "sochaux"
+    },
+    {
+      "number": null,
+      "player": "evdwx4",
+      "status": "loaned-out",
+      "otherClub": "Sochaux",
+      "otherTeam": "sochaux"
+    },
+    {
+      "number": null,
+      "player": "a4qead",
+      "status": "loaned-out",
+      "otherClub": "Logroñés",
+      "otherTeam": "logrones"
+    }
+  ]
+}

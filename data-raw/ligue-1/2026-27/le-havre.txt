@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/Le_Havre_AC
+# verified: false
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+5|Ahmed Touba|DF|Algeria|wiki=Ahmed Touba|club=Panathinaikos
+6|Junior Mwanga|MF|France|wiki=Junior Mwanga
+7|Amir Richardson|MF|Morocco|wiki=Amir Richardson|club=Fiorentina
+9|Josh Maja|FW|Nigeria|wiki=Josh Maja
+10|Felix Mambimbi|MF|Switzerland|wiki=Felix Mambimbi
+12|Elias Jelert|DF|Denmark|wiki=Elias Jelert|club=Galatasaray
+14|Rassoul Ndiaye|MF|Senegal|wiki=Rassoul Ndiaye
+15|Ayumu Seko|DF|Japan|wiki=Ayumu Seko
+16|Arnaud Bodart|GK|Belgium|wiki=Arnaud Bodart|club=Lille
+17|Kaito Mizuta|MF|Japan|wiki=Kaito Mizuta
+19|Joan Tincres|FW|France|wiki=Joan Tincres
+20|Djibril Ouziad|DF|France|wiki=Djibril Ouziad
+23|Vincent Sasso|DF|France|wiki=Vincent Sasso
+24|Guy-Noël Zohouri|MF|Ivory Coast
+25|Mbwana Samatta|FW|Tanzania|wiki=Mbwana Samatta
+26|Simon Ebonog|MF|France|wiki=Simon Ebonog
+27|Enzo Koffi|FW|France|wiki=Enzo Koffi
+29|Stephan Zagadou|DF|France|wiki=Stephan Zagadou
+30|Sōta Nakamura|FW|Japan|wiki=Sōta Nakamura|club=Sanfrecce Hiroshima
+32|Timothée Pembélé|DF|France|wiki=Timothée Pembélé
+38|Rayan Fofana|FW|Ivory Coast|wiki=Rayan Fofana|club=Lens
+44|Ismaïl Bouneb|MF|France|wiki=Ismaïl Bouneb
+50|Paul Argney|GK|France|wiki=Paul Argney
+77|Lionel Mpasi|GK|DR Congo|wiki=Lionel Mpasi
+78|Daren Mosengo|MF|France|wiki=Daren Mosengo
+93|Gauthier Gallon|GK|France|wiki=Gauthier Gallon
+-|Élysée Logbo|FW|France|wiki=Élysée Logbo
+[loaned-out]
+-|Noam Obougou|FW|France|wiki=Noam Obougou|club=Nancy

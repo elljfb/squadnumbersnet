@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Cagliari_Calcio_season
+# verified: false
+# captain: Elia Caprile
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Elia Caprile|GK|Italy|wiki=Elia Caprile
+2|Marco Palestra|DF|Italy|wiki=Marco Palestra|club=Atalanta
+3|Riyad Idrissi|DF|Italy|wiki=Riyad Idrissi
+4|Luca Mazzitelli|MF|Italy|wiki=Luca Mazzitelli|club=Como
+8|Michel Adopo|MF|France|wiki=Michel Ndary Adopo
+9|Semih Kılıçsoy|FW|Turkey|wiki=Semih Kılıçsoy|club=Beşiktaş
+10|Gianluca Gaetano|MF|Italy|wiki=Gianluca Gaetano
+12|Alen Sherri|GK|Albania|wiki=Alen Sherri
+14|Alessandro Deiola|MF|Italy|wiki=Alessandro Deiola
+15|Juan Rodríguez|DF|Uruguay|wiki=Juan Rodríguez (footballer, born 2005)
+17|Mattia Felici|FW|Italy|wiki=Mattia Felici
+18|Othniël Raterink|DF|Netherlands|wiki=Othniël Raterink
+19|Andrea Belotti|FW|Italy|wiki=Andrea Belotti
+20|Agustin Albarracin|FW|Uruguay|wiki=Agustin Albarracin
+22|Alberto Dossena|DF|Italy|wiki=Alberto Dossena|club=Como
+24|Giuseppe Ciocci|GK|Italy|wiki=Giuseppe Ciocci
+25|Ibrahim Sulemana|MF|Ghana|wiki=Ibrahim Sulemana (footballer, born 2003)|club=Atalanta
+26|Yerry Mina|DF|Colombia|wiki=Yerry Mina
+27|Joseph Liteta|MF|Zambia|wiki=Joseph Liteta
+28|Gabriele Zappa|DF|Italy|wiki=Gabriele Zappa
+29|Gennaro Borrelli|FW|Italy|wiki=Gennaro Borrelli
+30|Leonardo Pavoletti|FW|Italy|wiki=Leonardo Pavoletti
+32|Zé Pedro|DF|Portugal|wiki=Zé Pedro (footballer, born June 1997)
+33|Adam Obert|DF|Slovakia|wiki=Adam Obert
+37|Yael Trepy|FW|France|wiki=Yael Trepy
+90|Michael Folorunsho|MF|Italy|wiki=Michael Folorunsho|club=Napoli
+94|Sebastiano Esposito|FW|Italy|wiki=Sebastiano Esposito|club=Inter Milan

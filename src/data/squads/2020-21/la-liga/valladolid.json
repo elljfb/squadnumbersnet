@@ -1,0 +1,269 @@
+{
+  "season": "2020-21",
+  "competition": "la-liga",
+  "team": "valladolid",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Real_Valladolid_season",
+  "verified": false,
+  "captain": "a5vqd5",
+  "entries": [
+    {
+      "number": 1,
+      "player": "m26ne6",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "e38evn",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "z2mczc",
+      "status": "squad",
+      "otherClub": "Athletic Bilbao",
+      "otherTeam": "athletic-bilbao"
+    },
+    {
+      "number": 4,
+      "player": "je4j7k",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "57ajq5",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "cnsadd",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8hta7a",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "f5krmw",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "w2erdq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "j89bqw",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jca2e2",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ecfr3r",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "26bzsw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3g52bj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "q8xvxf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "kxpmwn",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8sn874",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6vt5ee",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "z9he6w",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2yerdg",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mqxc2p",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "a5vqd5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7mxt3n",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qbphsp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "zg9gad",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "49xz73",
+      "status": "squad",
+      "otherClub": "Boca Juniors"
+    },
+    {
+      "number": 26,
+      "player": "232gzb",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "f8dd8b",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "9yp682",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "j346pd",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "dns94e",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "4rpktt",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 41,
+      "player": "4cb8g2",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "meapwk",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "stya7d",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wx8hbg",
+      "status": "loaned-out",
+      "otherClub": "Fuenlabrada"
+    },
+    {
+      "number": null,
+      "player": "y4nspz",
+      "status": "loaned-out",
+      "otherClub": "APOEL"
+    },
+    {
+      "number": null,
+      "player": "hy6979",
+      "status": "loaned-out",
+      "otherClub": "Ponferradina"
+    },
+    {
+      "number": null,
+      "player": "9ayt8j",
+      "status": "loaned-out",
+      "otherClub": "Lugo"
+    },
+    {
+      "number": null,
+      "player": "e56y96",
+      "status": "loaned-out",
+      "otherClub": "Lugo"
+    },
+    {
+      "number": null,
+      "player": "q3hdse",
+      "status": "loaned-out",
+      "otherClub": "Lugo"
+    },
+    {
+      "number": null,
+      "player": "fma42j",
+      "status": "loaned-out",
+      "otherClub": "Ponferradina"
+    },
+    {
+      "number": null,
+      "player": "qytdzx",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": null,
+      "player": "5s5wcg",
+      "status": "loaned-out",
+      "otherClub": "Ponferradina"
+    },
+    {
+      "number": null,
+      "player": "etayxc",
+      "status": "loaned-out",
+      "otherClub": "Numancia",
+      "otherTeam": "numancia"
+    },
+    {
+      "number": null,
+      "player": "6hcdfh",
+      "status": "loaned-out",
+      "otherClub": "Fuenlabrada"
+    },
+    {
+      "number": null,
+      "player": "77c7zy",
+      "status": "loaned-out",
+      "otherClub": "Independiente"
+    },
+    {
+      "number": null,
+      "player": "6hx2ks",
+      "status": "loaned-out",
+      "otherClub": "Sabadell"
+    }
+  ]
+}

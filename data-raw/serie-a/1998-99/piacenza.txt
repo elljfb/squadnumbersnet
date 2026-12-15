@@ -1,0 +1,37 @@
+# source: https://it.wikipedia.org/wiki/Piacenza_Football_Club_1998-1999
+# verified: false
+# captain: Alessandro Mazzola
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Valerio Fiori|GK|Italy|wiki=Valerio Fiori
+2|Gianluca Lamacchi|DF|Italy|wiki=Gianluca Lamacchi
+3|Gian Paolo Manighetti|DF|Italy|wiki=Gian Paolo Manighetti
+4|Alessandro Mazzola|MF|Italy|wiki=Alessandro Mazzola (footballer, born 1969)
+5|Pietro Vierchowod|DF|Italy|wiki=Pietro Vierchowod
+6|Alessandro Lucarelli|DF|Italy|wiki=Alessandro Lucarelli
+7|Massimo Rastelli|FW|Italy|wiki=Massimo Rastelli
+8|Paolo Cristallini|MF|Italy|wiki=Paolo Cristallini
+9|Davide Dionigi|FW|Italy|wiki=Davide Dionigi
+10|Giovanni Stroppa|MF|Italy|wiki=Giovanni Stroppa
+11|Gianpietro Piovani|FW|Italy|wiki=Gianpiero Piovani
+12|Mirco Scrocchi|GK|Italy
+13|Stefano Sacchetti|DF|Italy|wiki=Stefano Sacchetti
+14|Renato Buso|MF|Italy|wiki=Renato Buso
+15|Daniele Delli Carri|DF|Italy|wiki=Daniele Delli Carri
+16|Giordano Caini|DF|Italy|wiki=Giordano Caini
+17|Andrea Giuliani|MF|Italy
+19|Ruggero Rizzitelli|FW|Italy|wiki=Ruggiero Rizzitelli
+20|Simone Inzaghi|FW|Italy|wiki=Simone Inzaghi
+21|Cleto Polonia|DF|Italy|wiki=Cleto Polonia
+22|Sergio Marcon|GK|Italy|wiki=Sergio Marcon
+23|Stefano Turi|MF|Italy
+24|Michele Nicoletti|GK|Italy
+25|Adolfo Daniele Speranza|MF|Italy
+26|Francesco Varrenti|DF|Italy
+27|Daniele Cozzi|DF|Italy
+28|Mauro Barberini|DF|Italy
+29|Andrea Maccagni|DF|Italy
+30|Francesco Statuto|MF|Italy|wiki=Francesco Statuto
+[left]
+18|Daniele Moretti|MF|Italy

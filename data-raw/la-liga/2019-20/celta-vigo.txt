@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_RC_Celta_de_Vigo_season
+# verified: false
+# captain: Sergio
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio|GK|Spain|wiki=Sergio Álvarez (footballer, born 1986)
+1|Sergio|GK|Spain|wiki=Sergio Álvarez Conde
+2|Hugo Mallo|DF|Spain|wiki=Hugo Mallo
+3|David Costas|DF|Spain|wiki=David Costas
+3|Nolito|FW|Spain|wiki=Nolito
+4|Néstor Araujo|DF|Mexico|wiki=Néstor Araujo
+5|Okay Yokuşlu|MF|Turkey|wiki=Okay Yokuşlu
+6|Denis Suárez|MF|Spain|wiki=Denis Suárez
+7|Juan Hernández|FW|Spain|wiki=Juan Hernández García
+8|Fran Beltrán|MF|Spain|wiki=Fran Beltrán
+9|Claudio Beauvue|FW|Guadeloupe|wiki=Claudio Beauvue
+9|Fyodor Smolov|FW|Russia|wiki=Fyodor Smolov|club=Lokomotiv Moscow
+10|Iago Aspas|FW|Spain|wiki=Iago Aspas
+11|Pione Sisto|MF|Denmark|wiki=Pione Sisto
+12|Rafinha|MF|Brazil|wiki=Rafinha (footballer, born February 1993)|club=Barcelona
+13|Rubén Blanco|GK|Spain|wiki=Rubén Blanco
+14|Filip Bradarić|MF|Croatia|wiki=Filip Bradarić|club=Cagliari
+14|Stanislav Lobotka|MF|Slovakia|wiki=Stanislav Lobotka
+15|Lucas Olaza|DF|Uruguay|wiki=Lucas Olaza|club=Boca Juniors
+16|Jorge|DF|Spain|wiki=Jorge Sáenz de Miera Colmeiro|club=Valencia
+17|David Juncà|DF|Spain|wiki=David Juncà
+18|Joseph Aidoo|DF|Ghana|wiki=Joseph Aidoo (Ghanaian footballer)
+19|Gabriel Fernández|FW|Uruguay|wiki=Gabriel Fernández (footballer, born 1994)
+20|Kevin|DF|Spain|wiki=Kevin Vázquez Comesaña
+21|Jeison Murillo|DF|Colombia|wiki=Jeison Murillo|club=Sampdoria
+22|Santi Mina|FW|Spain|wiki=Santi Mina
+23|Brais Méndez|MF|Spain|wiki=Brais Méndez
+24|Pape Cheikh|MF|Spain|wiki=Pape Cheikh Diop|club=Lyon
+25|Iván Villar|GK|Spain|wiki=Iván Villar
+28|Sergio Bermejo|MF|Spain|wiki=Sergio Bermejo Lillo
+29|Jacobo González|MF|Spain|wiki=Jacobo González Rodrigáñez
+31|José Fontán|DF|Spain|wiki=José Fontán
+32|Sergio Carreira|DF|Spain
+36|Iker Losada|FW|Spain|wiki=Iker Losada
+[loaned-out]
+-|Emre Mor|FW|Turkey|wiki=Emre Mor|club=Olympiacos
+-|Jozabed|MF|Spain|wiki=Jozabed|club=Girona
+-|Róbert Mazáň|DF|Slovakia|wiki=Róbert Mazáň|club=Tenerife

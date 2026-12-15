@@ -1,0 +1,251 @@
+{
+  "season": "2026-27",
+  "competition": "serie-a",
+  "team": "genoa",
+  "source": "https://en.wikipedia.org/wiki/Genoa_CFC",
+  "verified": false,
+  "captain": "b94p7z",
+  "entries": [
+    {
+      "number": 1,
+      "player": "c4rjgq",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "sq7xnr",
+      "status": "squad",
+      "otherClub": "Al-Ittihad"
+    },
+    {
+      "number": 3,
+      "player": "mdkv4m",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9k4shh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "avx5mt",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "pgrqgv",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 9,
+      "player": "5a38j6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wkvr98",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6kb3mk",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "669q5a",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "adxm6p",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cgdnzd",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "r6xqsg",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3ch68s",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "b94p7z",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "bs234f",
+      "status": "squad",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": 27,
+      "player": "b8gtg9",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "83wzmd",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "rwcbt4",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "tmjhye",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "kkk3ew",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "9py2cp",
+      "status": "squad"
+    },
+    {
+      "number": 71,
+      "player": "6jjd6t",
+      "status": "squad"
+    },
+    {
+      "number": 76,
+      "player": "cbd2my",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "spfmma",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "7kb9vs",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "h4vh7z",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "y48xvt",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "62zrgh",
+      "status": "loaned-out",
+      "otherClub": "Iraklis"
+    },
+    {
+      "number": null,
+      "player": "btqkpp",
+      "status": "loaned-out",
+      "otherClub": "Cesena",
+      "otherTeam": "cesena"
+    },
+    {
+      "number": null,
+      "player": "emqxg8",
+      "status": "loaned-out",
+      "otherClub": "Rapid București"
+    },
+    {
+      "number": null,
+      "player": "3m964g",
+      "status": "loaned-out",
+      "otherClub": "Gubbio"
+    },
+    {
+      "number": null,
+      "player": "zx5ca8",
+      "status": "loaned-out",
+      "otherClub": "Dolomiti Bellunesi"
+    },
+    {
+      "number": null,
+      "player": "bfspxy",
+      "status": "loaned-out",
+      "otherClub": "Frosinone",
+      "otherTeam": "frosinone"
+    },
+    {
+      "number": null,
+      "player": "zb6f7t",
+      "status": "loaned-out",
+      "otherClub": "Crema"
+    },
+    {
+      "number": null,
+      "player": "zmcnxq",
+      "status": "loaned-out",
+      "otherClub": "Treviso",
+      "otherTeam": "treviso"
+    },
+    {
+      "number": null,
+      "player": "b4saxx",
+      "status": "loaned-out",
+      "otherClub": "Celta Vigo B"
+    },
+    {
+      "number": null,
+      "player": "dnp74z",
+      "status": "loaned-out",
+      "otherClub": "Rapid București"
+    },
+    {
+      "number": null,
+      "player": "yfecyz",
+      "status": "loaned-out",
+      "otherClub": "Team Altamura"
+    },
+    {
+      "number": null,
+      "player": "ym6dts",
+      "status": "loaned-out",
+      "otherClub": "Frosinone",
+      "otherTeam": "frosinone"
+    },
+    {
+      "number": null,
+      "player": "qrhd3h",
+      "status": "loaned-out",
+      "otherClub": "Frosinone",
+      "otherTeam": "frosinone"
+    },
+    {
+      "number": null,
+      "player": "rcm8gc",
+      "status": "loaned-out",
+      "otherClub": "Vado"
+    },
+    {
+      "number": null,
+      "player": "72dd7b",
+      "status": "loaned-out",
+      "otherClub": "Livorno",
+      "otherTeam": "livorno"
+    }
+  ]
+}

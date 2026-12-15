@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Bologna_FC_1909_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gianluca Curci|GK|Italy|wiki=Gianluca Curci
+3|Archimede Morleo|DF|Italy|wiki=Archimede Morleo
+4|Rene Krhin|MF|Slovenia|wiki=Rene Krhin
+5|Mikael Antonsson|DF|Sweden|wiki=Mikael Antonsson
+6|Saphir Taïder|MF|Algeria|wiki=Saphir Taïder
+7|Henry Giménez|FW|Uruguay|wiki=Henry Damián Giménez
+8|György Garics|DF|Austria|wiki=György Garics
+9|Robert Acquafresca|FW|Italy|wiki=Robert Acquafresca
+10|Alberto Gilardino|FW|Italy|wiki=Alberto Gilardino
+11|Marco Motta|DF|Italy|wiki=Marco Motta
+12|Andrea Pisanu|MF|Italy|wiki=Andrea Pisanu
+13|Nico Pulzetti|MF|Italy|wiki=Nico Pulzetti
+15|Diego Pérez|MF|Uruguay|wiki=Diego Pérez (footballer)
+17|Tiberio Guarente|MF|Italy|wiki=Tiberio Guarente
+18|Manolo Gabbiadini|FW|Italy|wiki=Manolo Gabbiadini
+19|Federico Rodriguez|FW|Uruguay|wiki=Federico Rodriguez
+19|Mathías Abero|DF|Uruguay|wiki=Mathías Abero
+21|Nicolò Cherubin|DF|Italy|wiki=Nicolò Cherubin
+22|Filippo Lombardi|GK|Italy|wiki=Filippo Lombardi (footballer)
+23|Alessandro Diamanti|FW|Italy|wiki=Alessandro Diamanti
+24|Daniele Paponi|FW|Italy|wiki=Daniele Paponi
+25|Federico Agliardi|GK|Italy|wiki=Federico Agliardi
+28|Martí Riverola|MF|Spain|wiki=Martí Riverola
+30|Michele Pazienza|MF|Italy|wiki=Michele Pazienza
+32|Dejan Stojanović|GK|North Macedonia|wiki=Dejan Stojanović (footballer)
+33|Panagiotis Kone|MF|Greece|wiki=Panagiotis Kone
+43|Frederik Sørensen|DF|Denmark|wiki=Frederik Sørensen
+45|Roger Carvalho|DF|Brazil|wiki=Roger Carvalho
+77|Cristian Pasquato|FW|Italy|wiki=Cristian Pasquato
+90|Daniele Portanova|DF|Italy|wiki=Daniele Portanova
+[loaned-out]
+-|Alessandro Marchi|MF|Italy|wiki=Alessandro Marchi|club=Frosinone
+-|Andrea Ingegneri|DF|Italy|club=Foligno
+-|Angelo Gregorio|DF|Italy|wiki=Angelo Gregorio|club=Pontedera
+-|Federico Casarini|MF|Italy|wiki=Federico Casarini|club=Cagliari
+-|Gaby Mudingayi|MF|Belgium|wiki=Gaby Mudingayi|club=Internazionale
+-|Giacomo Venturi|GK|Italy|wiki=Giacomo Venturi|club=Gubbio
+-|Giuseppe Nazzani|DF|Italy|wiki=Giuseppe Nazzani|club=Giacomense
+-|José Ángel Crespo|DF|Spain|wiki=José Ángel Crespo|club=Hellas Verona
+-|Juan Cruz|DF|Spain|club=Carrarese
+-|Kadir Caidi|DF|Italy|wiki=Kadir Caidi|club=Giacomense
+-|Manuel Gavilán|FW|Spain|club=Nocerina
+-|Matteo Boccaccini|DF|Italy|wiki=Matteo Boccaccini|club=Fano
+-|Nicola Capellini|MF|Italy|club=San Marino
+-|Riccardo Pasi|FW|Italy|wiki=Riccardo Pasi|club=Südtirol

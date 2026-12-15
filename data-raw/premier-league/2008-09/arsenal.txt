@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Arsenal_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Manuel Almunia|GK|Spain|wiki=Manuel Almunia
+2|Abou Diaby|MF|France|wiki=Abou Diaby
+3|Bacary Sagna|DF|France|wiki=Bacary Sagna
+4|Cesc Fàbregas|MF|Spain|wiki=Cesc Fàbregas
+5|Kolo Touré|DF|Ivory Coast|wiki=Kolo Touré
+7|Tomáš Rosický|MF|Czech Republic|wiki=Tomáš Rosický
+8|Samir Nasri|MF|France|wiki=Samir Nasri
+9|Eduardo|FW|Brazil|wiki=Eduardo da Silva
+10|William Gallas|DF|France|wiki=William Gallas
+11|Robin van Persie|FW|Netherlands|wiki=Robin van Persie
+12|Carlos Vela|FW|Mexico|wiki=Carlos Vela
+14|Theo Walcott|FW|England|wiki=Theo Walcott
+15|Denílson|MF|Brazil|wiki=Denílson Pereira Neves
+16|Aaron Ramsey|MF|Wales|wiki=Aaron Ramsey
+17|Alex Song|DF|Cameroon|wiki=Alex Song
+18|Mikaël Silvestre|DF|France|wiki=Mikaël Silvestre
+19|Jack Wilshere|MF|England|wiki=Jack Wilshere
+20|Johan Djourou|DF|Ivory Coast|wiki=Johan Djourou
+21|Łukasz Fabiański|GK|Poland|wiki=Łukasz Fabiański
+22|Gaël Clichy|DF|France|wiki=Gaël Clichy
+23|Andrey Arshavin|MF|Russia|wiki=Andrey Arshavin
+24|Vito Mannone|GK|Italy|wiki=Vito Mannone
+25|Emmanuel Adebayor|FW|Togo|wiki=Emmanuel Adebayor
+26|Nicklas Bendtner|FW|Denmark|wiki=Nicklas Bendtner
+27|Emmanuel Eboué|MF|Ivory Coast|wiki=Emmanuel Eboué
+28|Amaury Bischoff|MF|France|wiki=Amaury Bischoff
+35|Francis Coquelin|MF|France|wiki=Francis Coquelin
+39|Rui Fonte|FW|Portugal|wiki=Rui Fonte
+40|Kieran Gibbs|DF|England|wiki=Kieran Gibbs
+41|Gavin Hoyte|DF|England|wiki=Gavin Hoyte
+42|Henri Lansbury|MF|England|wiki=Henri Lansbury
+43|Fran Mérida|MF|Spain|wiki=Fran Mérida
+47|Mark Randall|MF|England|wiki=Mark Randall (footballer)
+49|Paul Rodgers|DF|England|wiki=Paul Rodgers (footballer)
+50|Jay Simpson|FW|England|wiki=Jay Simpson

@@ -1,0 +1,42 @@
+# source: https://it.wikipedia.org/wiki/Calcio_Catania_2010-2011
+# verified: false
+# captain: Matías Silvestre
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Tomáš Košický|GK|Slovakia|wiki=Tomáš Košický
+2|Alessandro Potenza|DF|Italy|wiki=Alessandro Potenza
+3|Nicolás Spolli|DF|Argentina|wiki=Nicolás Spolli
+5|Ezequiel Carboni|MF|Argentina|wiki=Ezequiel Carboni
+6|Matías Silvestre|DF|Argentina|wiki=Matías Silvestre
+7|Ezequiel Schelotto|MF|Italy|wiki=Ezequiel Schelotto
+8|Pablo Ledesma|MF|Argentina|wiki=Pablo Ledesma
+9|Gonzalo Bergessio|FW|Argentina|wiki=Gonzalo Bergessio
+10|Francesco Lodi|FW|Italy|wiki=Francesco Lodi
+11|Maxi López|FW|Argentina|wiki=Maxi López
+12|Giovanni Marchese|DF|Italy|wiki=Giovanni Marchese (footballer)
+13|Mariano Julio Izco|MF|Argentina|wiki=Mariano Izco
+14|Giuseppe Bellusci|DF|Italy|wiki=Giuseppe Bellusci
+15|Takayuki Morimoto|FW|Japan|wiki=Takayuki Morimoto
+16|Cristian Llama|MF|Argentina|wiki=Cristian Llama
+17|Alejandro Gómez|MF|Argentina|wiki=Papu Gómez
+18|Błażej Augustyn|DF|Poland|wiki=Błażej Augustyn
+19|Adrián Ricchiuti|MF|Argentina|wiki=Adrián Ricchiuti
+20|Raphael Martinho|MF|Brazil|wiki=Raphael Martinho
+21|Mariano Andújar|GK|Argentina|wiki=Mariano Andújar
+22|Pablo Sebastián Álvarez|DF|Argentina|wiki=Pablo Álvarez (Argentine footballer)
+23|Christian Terlizzi|DF|Italy|wiki=Christian Terlizzi
+24|Simone Pesce|MF|Italy|wiki=Simone Pesce
+26|Fabio Sciacca|MF|Italy|wiki=Fabio Sciacca
+27|Marco Biagianti|MF|Italy|wiki=Marco Biagianti
+29|Marco Cuomo|MF|Italy
+30|Andrea Campagnolo|GK|Italy|wiki=Andrea Campagnolo
+32|Alessandro Malafronte|FW|Italy
+33|Ciro Capuano|DF|Italy|wiki=Ciro Capuano
+35|Gerardo Strumbo|DF|Italy
+-|Gianvito Plasmati|FW|Italy|wiki=Gianvito Plasmati
+[left]
+4|Gennaro Delvecchio|MF|Italy|wiki=Gennaro Delvecchio
+7|Giuseppe Mascara|FW|Italy|wiki=Giuseppe Mascara
+9|Mirko Antenucci|FW|Italy|wiki=Mirco Antenucci
+10|Pablo Barrientos|MF|Argentina|wiki=Pablo Barrientos

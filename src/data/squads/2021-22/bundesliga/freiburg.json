@@ -1,0 +1,188 @@
+{
+  "season": "2021-22",
+  "competition": "bundesliga",
+  "team": "freiburg",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_SC_Freiburg_season",
+  "verified": false,
+  "captain": "etmbfm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mvqsdf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gaj4mb",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "w224xy",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "nkd53z",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "peaxdd",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "w74zb4",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "abrcnw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "n2x6tr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xz2ysw",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "5hhfrt",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3phvsh",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "zysbwt",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "s2q6mm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ph88af",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "dxktps",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "4y6saa",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rxphk6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "xafznq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5ccsyr",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "shvftz",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "hkgsbg",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "gn3ssz",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "5fhsf9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "etmbfm",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "aydhm7",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "6dwxw7",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "fjn3ed",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "zg7a2w",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "78nam8",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "krnke2",
+      "status": "loaned-out",
+      "otherClub": "Jahn Regensburg"
+    },
+    {
+      "number": null,
+      "player": "k43fmd",
+      "status": "loaned-out",
+      "otherClub": "1. FC Nürnberg",
+      "otherTeam": "nurnberg"
+    },
+    {
+      "number": null,
+      "player": "4cf89r",
+      "status": "loaned-out",
+      "otherClub": "Greuther Fürth",
+      "otherTeam": "greuther-furth"
+    },
+    {
+      "number": null,
+      "player": "9fnz29",
+      "status": "loaned-out",
+      "otherClub": "Schalke 04",
+      "otherTeam": "schalke-04"
+    },
+    {
+      "number": null,
+      "player": "2e8rxf",
+      "status": "loaned-out",
+      "otherClub": "SC Verl"
+    }
+  ]
+}

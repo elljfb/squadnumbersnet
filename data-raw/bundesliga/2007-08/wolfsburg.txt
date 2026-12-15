@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_VfL_Wolfsburg_season
+# verified: false
+# captain: Josué
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Simon Jentzsch|GK|Germany|wiki=Simon Jentzsch
+2|Facundo Quiroga|DF|Argentina|wiki=Facundo Hernán Quiroga
+3|Peter Van der Heyden|DF|Belgium|wiki=Peter Van der Heyden
+4|Marcel Schäfer|DF|Germany|wiki=Marcel Schäfer
+5|Ricardo Costa|DF|Portugal|wiki=Ricardo Costa (footballer, born 1981)
+6|Jan Šimůnek|DF|Czech Republic|wiki=Jan Šimůnek
+7|Josué|MF|Brazil|wiki=Josué Anunciado de Oliveira
+8|Daniel Baier|MF|Germany|wiki=Daniel Baier
+9|Edin Džeko|FW|Bosnia and Herzegovina|wiki=Edin Džeko
+10|Jacek Krzynówek|MF|Poland|wiki=Jacek Krzynówek
+11|Alexander Laas|MF|Germany|wiki=Alexander Laas
+12|André Lenz|GK|Germany|wiki=André Lenz
+13|Makoto Hasebe|MF|Japan|wiki=Makoto Hasebe
+14|Jonathan Santana|MF|Paraguay|wiki=Jonathan Santana
+16|Diego Benaglio|GK|Switzerland|wiki=Diego Benaglio
+17|Alexander Madlung|DF|Germany|wiki=Alexander Madlung
+18|Cédric Makiadi|MF|DR Congo|wiki=Cédric Makiadi
+20|Sascha Riether|DF|Germany|wiki=Sascha Riether
+22|Alex|MF|Portugal|wiki=Alex (footballer, born 1979)
+23|Grafite|FW|Brazil|wiki=Grafite
+24|Ashkan Dejagah|MF|Germany|wiki=Ashkan Dejagah
+25|Christian Gentner|MF|Germany|wiki=Christian Gentner|club=Stuttgart
+26|Sergej Evljuskin|MF|Germany|wiki=Sergej Evljuskin
+27|Pablo Thiam|MF|Guinea|wiki=Pablo Thiam
+28|Kamani Hill|FW|United States|wiki=Kamani Hill
+30|Valdet Rama|MF|Kosovo|wiki=Valdet Rama
+31|Emre Öztürk|MF|Germany|wiki=Emre Öztürk (footballer, born 1986)
+32|Marcelinho Paraíba|MF|Brazil|wiki=Marcelinho Paraíba
+33|Daniel Reiche|DF|Germany|wiki=Daniel Reiche
+34|Jonas Deumeland|GK|Germany|wiki=Jonas Deumeland
+36|Mame Niang|FW|Senegal|wiki=Mame Niang
+37|Sergei Karimov|DF|Kazakhstan|wiki=Sergei Karimov
+38|Philipp Kreuels|MF|Germany|wiki=Philipp Kreuels
+40|Danijel Ljuboja|FW|Serbia|wiki=Danijel Ljuboja|club=Stuttgart
+41|Marvin Karow|GK|Germany|wiki=Marvin Karow
+[left]
+7|Juan Carlos Menseguez|FW|Argentina|wiki=Juan Carlos Menseguez|club=San Lorenzo
+13|Isaac Boakye|FW|Ghana|wiki=Isaac Boakye|club=Mainz
+15|Christopher Lamprecht|DF|Germany|wiki=Christopher Lamprecht|club=Kaiserslautern
+16|Uwe Möhrle|DF|Germany|wiki=Uwe Möhrle|club=Augsburg
+19|Vlad Munteanu|MF|Romania|wiki=Vlad Munteanu|club=Auxerre
+21|Patrick Platins|GK|Germany|wiki=Patrick Platins|club=Augsburg
+29|Sergiu Radu|FW|Romania|wiki=Sergiu Radu|club=Stuttgart

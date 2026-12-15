@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Eintracht_Frankfurt_season
+# verified: false
+# captain: Sebastian Rode
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kevin Trapp|GK|Germany|wiki=Kevin Trapp
+2|Evan Ndicka|DF|France|wiki=Evan Ndicka
+3|Stefan Ilsanker|MF|Austria|wiki=Stefan Ilsanker
+6|Kristijan Jakić|MF|Croatia|wiki=Kristijan Jakić|club=Dinamo Zagreb
+7|Ajdin Hrustic|MF|Australia|wiki=Ajdin Hrustic
+8|Djibril Sow|MF|Switzerland|wiki=Djibril Sow
+9|Sam Lammers|FW|Netherlands|wiki=Sam Lammers|club=Atalanta
+10|Filip Kostić|MF|Serbia|wiki=Filip Kostić
+11|Steven Zuber|MF|Switzerland|wiki=Steven Zuber
+13|Martin Hinteregger|DF|Austria|wiki=Martin Hinteregger
+15|Daichi Kamada|MF|Japan|wiki=Daichi Kamada
+17|Sebastian Rode|MF|Germany|wiki=Sebastian Rode
+18|Almamy Touré|DF|Mali|wiki=Almamy Touré
+19|Rafael Santos Borré|FW|Colombia|wiki=Rafael Santos Borré
+20|Makoto Hasebe|MF|Japan|wiki=Makoto Hasebe
+21|Ragnar Ache|FW|Germany|wiki=Ragnar Ache
+22|Timothy Chandler|DF|United States|wiki=Timothy Chandler
+23|Jens Petter Hauge|MF|Norway|wiki=Jens Petter Hauge|club=AC Milan
+24|Danny da Costa|DF|Germany|wiki=Danny da Costa
+25|Christopher Lenz|DF|Germany|wiki=Christopher Lenz
+27|Aymen Barkok|MF|Morocco|wiki=Aymen Barkok
+28|Fabio Blanco|MF|Spain|wiki=Fabio Blanco
+29|Jesper Lindstrøm|MF|Denmark|wiki=Jesper Lindstrøm
+31|Jens Grahl|GK|Germany|wiki=Jens Grahl
+32|Amin Younes|MF|Germany|wiki=Amin Younes
+35|Tuta|DF|Brazil|wiki=Tuta (footballer, born 1999)
+36|Ansgar Knauff|MF|Germany|wiki=Ansgar Knauff|club=Borussia Dortmund
+37|Erik Durm|DF|Germany|wiki=Erik Durm
+38|Enrique Herrera|MF|Spain
+38|Enrique Herrero|MF|Spain
+39|Gonçalo Paciência|FW|Portugal|wiki=Gonçalo Paciência
+40|Diant Ramaj|GK|Germany|wiki=Diant Ramaj
+42|Felix Irorere|DF|Germany|wiki=Felix Irorere
+45|Martin Pečar|MF|Slovenia|wiki=Martin Pečar
+46|Antonio Foti|MF|Cyprus
+47|Jan Schröder|DF|Germany
+48|Gianluca Schäfer|FW|Germany
+[left]
+-|Ali Akman|FW|Turkey|wiki=Ali Akman|club=NEC Nijmegen
+-|Dominik Kohr|MF|Germany|wiki=Dominik Kohr|club=Mainz 05
+-|Elias Bördner|GK|Germany|wiki=Elias Bördner|club=Viktoria Köln
+-|Fynn Otto|DF|Germany|wiki=Fynn Otto|club=Hallescher FC
+-|Igor Matanović|FW|Germany|wiki=Igor Matanović|club=FC St. Pauli
+-|Rodrigo Zalazar|MF|Uruguay|wiki=Rodrigo Zalazar|club=Schalke 04

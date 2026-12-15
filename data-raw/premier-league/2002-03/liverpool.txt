@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Liverpool_F.C._season
+# verified: false
+# captain: Sami Hyypiä
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jerzy Dudek|GK|Poland|wiki=Jerzy Dudek
+2|Stéphane Henchoz|DF|Switzerland|wiki=Stéphane Henchoz
+3|Abel Xavier|DF|Portugal|wiki=Abel Xavier
+4|Sami Hyypiä|DF|Finland|wiki=Sami Hyypiä
+5|Milan Baroš|FW|Czech Republic|wiki=Milan Baroš
+6|Markus Babbel|DF|Germany|wiki=Markus Babbel
+7|Vladimír Šmicer|MF|Czech Republic|wiki=Vladimír Šmicer
+8|Emile Heskey|FW|England|wiki=Emile Heskey
+9|El Hadji Diouf|FW|Senegal|wiki=El Hadji Diouf
+10|Michael Owen|FW|England|wiki=Michael Owen
+13|Danny Murphy|MF|England|wiki=Danny Murphy (footballer born 1977)
+13|Danny Murphy|MF|England|wiki=Danny Murphy (footballer, born 1977)
+14|Vegard Heggem|DF|Norway|wiki=Vegard Heggem
+15|Patrik Berger|MF|Czech Republic|wiki=Patrik Berger
+16|Dietmar Hamann|MF|Germany|wiki=Dietmar Hamann
+17|Steven Gerrard|MF|England|wiki=Steven Gerrard
+18|John Arne Riise|DF|Norway|wiki=John Arne Riise
+19|Pegguy Arphexad|GK|Guadeloupe|wiki=Pegguy Arphexad
+21|Salif Diao|MF|Senegal|wiki=Salif Diao
+22|Chris Kirkland|GK|England|wiki=Chris Kirkland
+23|Jamie Carragher|DF|England|wiki=Jamie Carragher
+24|Bernard Diomède|MF|France|wiki=Bernard Diomède
+25|Igor Bišćan|MF|Croatia|wiki=Igor Bišćan
+26|Richie Partridge|MF|Republic of Ireland|wiki=Richie Partridge
+27|Gregory Vignal|DF|France|wiki=Gregory Vignal
+27|Grégory Vignal|DF|France|wiki=Grégory Vignal
+28|Bruno Cheyrou|MF|France|wiki=Bruno Cheyrou
+30|Djimi Traoré|DF|France|wiki=Djimi Traoré
+31|Alou Diarra|DF|France|wiki=Alou Diarra
+32|John Welsh|MF|England|wiki=John Welsh (English footballer)
+33|Neil Mellor|FW|England|wiki=Neil Mellor
+34|Daniel Sjölund|MF|Finland|wiki=Daniel Sjölund
+35|Stephen Warnock|DF|England|wiki=Stephen Warnock
+36|Jon Otsemobor|DF|England|wiki=Jon Otsemobor
+38|Michael Foley-Sheridan|MF|Republic of Ireland
+39|Patrice Luzi|GK|France|wiki=Patrice Luzi
+40|Robbie Foy|MF|Scotland|wiki=Robbie Foy
+[left]
+20|Nick Barmby|MF|England|wiki=Nick Barmby|club=Leeds United
+29|Stephen Wright|DF|England|wiki=Stephen Wright (English footballer)|club=Sunderland
+37|Jari Litmanen|MF|Finland|wiki=Jari Litmanen|club=Ajax

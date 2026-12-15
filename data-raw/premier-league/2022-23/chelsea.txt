@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Chelsea_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kepa Arrizabalaga|GK|Spain|wiki=Kepa Arrizabalaga
+4|Benoît Badiashile|DF|France|wiki=Benoît Badiashile
+5|Enzo Fernández|MF|Argentina|wiki=Enzo Fernández
+6|Thiago Silva|DF|Brazil|wiki=Thiago Silva
+7|N'Golo Kanté|MF|France|wiki=N'Golo Kanté
+8|Mateo Kovačić|MF|Croatia|wiki=Mateo Kovačić
+9|Pierre-Emerick Aubameyang|FW|Gabon|wiki=Pierre-Emerick Aubameyang
+10|Christian Pulisic|FW|United States|wiki=Christian Pulisic
+11|João Félix|FW|Portugal|wiki=João Félix
+12|Ruben Loftus-Cheek|MF|England|wiki=Ruben Loftus-Cheek
+13|Marcus Bettinelli|GK|England|wiki=Marcus Bettinelli
+14|Trevoh Chalobah|DF|England|wiki=Trevoh Chalobah
+15|Mykhailo Mudryk|FW|Ukraine|wiki=Mykhailo Mudryk
+16|Édouard Mendy|GK|Senegal|wiki=Édouard Mendy
+17|Raheem Sterling|FW|England|wiki=Raheem Sterling
+18|Armando Broja|FW|Albania|wiki=Armando Broja
+19|Mason Mount|MF|England|wiki=Mason Mount
+20|Denis Zakaria|MF|Switzerland|wiki=Denis Zakaria
+21|Ben Chilwell|DF|England|wiki=Ben Chilwell
+22|Hakim Ziyech|FW|Morocco|wiki=Hakim Ziyech
+23|Conor Gallagher|MF|England|wiki=Conor Gallagher
+24|Reece James|DF|England|wiki=Reece James (footballer, born 1999)
+26|Kalidou Koulibaly|DF|Senegal|wiki=Kalidou Koulibaly
+27|David Datro Fofana|FW|Ivory Coast|wiki=David Datro Fofana
+28|César Azpilicueta|DF|Spain|wiki=César Azpilicueta
+29|Kai Havertz|FW|Germany|wiki=Kai Havertz
+30|Carney Chukwuemeka|MF|Austria|wiki=Carney Chukwuemeka
+31|Noni Madueke|FW|England|wiki=Noni Madueke
+32|Marc Cucurella|DF|Spain|wiki=Marc Cucurella
+33|Wesley Fofana|DF|France|wiki=Wesley Fofana (footballer)
+36|Gabriel Slonina|GK|United States|wiki=Gabriel Slonina
+56|Omari Hutchinson|MF|Jamaica|wiki=Omari Hutchinson
+67|Lewis Hall|MF|England|wiki=Lewis Hall (footballer)

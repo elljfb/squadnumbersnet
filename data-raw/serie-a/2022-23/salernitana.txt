@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_US_Salernitana_1919_season
+# verified: false
+# captain: Federico Fazio
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Vincenzo Fiorillo|GK|Italy|wiki=Vincenzo Fiorillo
+2|Dylan Bronn|DF|Tunisia|wiki=Dylan Bronn
+3|Domagoj Bradarić|DF|Croatia|wiki=Domagoj Bradarić
+5|Flavius Daniliuc|DF|Austria|wiki=Flavius Daniliuc
+6|Junior Sambia|MF|France|wiki=Junior Sambia
+8|Emil Bohinen|MF|Norway|wiki=Emil Bohinen
+9|Federico Bonazzoli|FW|Italy|wiki=Federico Bonazzoli
+10|Tonny Vilhena|MF|Netherlands|wiki=Tonny Vilhena|club=Espanyol
+11|Erik Botheim|FW|Norway|wiki=Erik Botheim
+13|Guillermo Ochoa|GK|Mexico|wiki=Guillermo Ochoa
+14|Diego Valencia|FW|Chile|wiki=Diego Valencia
+16|Ivan Radovanović|MF|Serbia|wiki=Ivan Radovanović
+17|Federico Fazio|DF|Argentina|wiki=Federico Fazio
+18|Lassana Coulibaly|MF|Mali|wiki=Lassana Coulibaly
+19|Julian Kristoffersen|FW|Norway|wiki=Julian Kristoffersen
+20|Grigoris Kastanos|MF|Cyprus|wiki=Grigoris Kastanos
+23|Norbert Gyömbér|DF|Slovakia|wiki=Norbert Gyömbér
+25|Giulio Maggiore|MF|Italy|wiki=Giulio Maggiore
+26|Sanasi Sy|DF|France|wiki=Sanasi Sy
+28|Leonardo Capezzi|MF|Italy|wiki=Leonardo Capezzi
+29|Boulaye Dia|FW|Senegal|wiki=Boulaye Dia|club=Villarreal
+30|Pasquale Mazzocchi|MF|Italy|wiki=Pasquale Mazzocchi
+33|Luigi Sepe|GK|Italy|wiki=Luigi Sepe
+41|Hans Nicolussi|MF|Italy|wiki=Hans Nicolussi|club=Juventus
+66|Matteo Lovato|DF|Italy|wiki=Matteo Lovato
+71|Jacopo De Matteis|GK|Italy
+87|Antonio Candreva|MF|Italy|wiki=Antonio Candreva|club=Sampdoria
+98|Lorenzo Pirola|DF|Italy|wiki=Lorenzo Pirola|club=Internazionale
+99|Krzysztof Piątek|FW|Poland|wiki=Krzysztof Piątek|club=Hertha BSC

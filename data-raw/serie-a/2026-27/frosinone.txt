@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/Frosinone_Calcio
+# verified: false
+# captain: Ilario Monterisi
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+2|Giorgio Cittadini|DF|Italy|wiki=Giorgio Cittadini|club=Atalanta
+3|Gabriele Calvani|DF|Italy|wiki=Gabriele Calvani|club=Genoa
+4|Ben Lhassine Kone|MF|Ivory Coast|wiki=Ben Lhassine Kone
+5|Wisdom Amey|DF|Italy|wiki=Wisdom Amey|club=Bologna
+7|Farès Ghedjemis|FW|Algeria|wiki=Farès Ghedjemis
+9|Antonio Raimondo|FW|Italy|wiki=Antonio Raimondo|club=Bologna
+10|Romano Schmid|MF|Austria|wiki=Romano Schmid
+11|Daniel Bîrligea|FW|Romania|wiki=Daniel Bîrligea|club=FCSB
+12|Matteo Pisseri|GK|Italy|wiki=Matteo Pisseri
+14|Giacomo Calò|MF|Italy|wiki=Giacomo Calò
+16|Matteo Cichella|MF|Italy|wiki=Matteo Cichella
+17|Giorgi Kvernadze|FW|Georgia|wiki=Giorgi Kvernadze
+20|Anthony Oyono|DF|Gabon|wiki=Anthony Oyono
+22|Lorenzo Palmisani|GK|Italy|wiki=Lorenzo Palmisani
+24|Alessio Zerbin|FW|Italy|wiki=Alessio Zerbin
+25|Kevin Akpoguma|DF|Nigeria|wiki=Kevin Akpoguma
+27|Florian Grillitsch|MF|Austria|wiki=Florian Grillitsch
+30|Ilario Monterisi|DF|Italy|wiki=Ilario Monterisi
+34|Anouar El Azzouzi|MF|Morocco|wiki=Anouar El Azzouzi
+40|Seydou Fini|FW|Italy|wiki=Seydou Fini|club=Genoa
+70|Luis Hasa|FW|Albania|wiki=Luis Hasa
+71|Aleksa Terzić|DF|Serbia|wiki=Aleksa Terzić
+73|Patrizio Masini|MF|Italy|wiki=Patrizio Masini|club=Genoa
+74|Omar Fayed|DF|Egypt|wiki=Omar Fayed (footballer)
+79|Gabriele Bracaglia|DF|Italy|wiki=Gabriele Bracaglia
+89|Tomáš Bobček|FW|Slovakia|wiki=Tomáš Bobček
+90|Enzo Tchato|DF|Cameroon|wiki=Enzo Tchato
+91|Sebastiano Desplanches|GK|Italy|wiki=Sebastiano Desplanches|club=Palermo
+96|Francesco Gelli|MF|Italy|wiki=Francesco Gelli
+-|Eldin Lolić|GK|Bosnia and Herzegovina|wiki=Eldin Lolić
+[loaned-out]
+-|Alejandro Cichero|FW|Venezuela|wiki=Alejandro Cichero (footballer, born 2006)|club=Paradiso
+-|Damar Dixon|FW|Canada|wiki=Damar Dixon|club=Toronto FC II
+-|Filippo Grosso|MF|Italy|wiki=Filippo Grosso|club=Crotone
+-|Jacopo Gelli|MF|Italy|wiki=Jacopo Gelli|club=Cesena
+-|Jérémy Oyono|DF|Gabon|wiki=Jérémy Oyono|club=Spezia
+-|Kevin Barcella|MF|Italy|wiki=Kevin Barcella|club=Crotone
+-|Lorenzo Befani|FW|Italy|wiki=Lorenzo Befani|club=Torino U19
+-|Lorenzo Gori|FW|Italy|wiki=Lorenzo Gori|club=Grosseto
+-|Muhammed Colley|FW|Gambia|wiki=Muhammed Colley|club=Casertana
+-|Niccolò Corrado|DF|Italy|wiki=Niccolò Corrado|club=Empoli

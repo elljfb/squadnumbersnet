@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Olympique_Lyonnais_season
+# verified: false
+# captain: Memphis Depay
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Anthony Lopes|GK|Portugal|wiki=Anthony Lopes
+2|Sinaly Diomandé|DF|Ivory Coast|wiki=Sinaly Diomandé
+3|Djamel Benlamri|DF|Algeria|wiki=Djamel Benlamri
+3|Joachim Andersen|DF|Denmark|wiki=Joachim Andersen (footballer)
+4|Jean Lucas|MF|Brazil|wiki=Jean Lucas Oliveira
+5|Jason Denayer|DF|Belgium|wiki=Jason Denayer
+6|Marcelo|DF|Brazil|wiki=Marcelo (footballer, born May 1987)
+7|Karl Toko Ekambi|FW|Cameroon|wiki=Karl Toko Ekambi
+8|Houssem Aouar|MF|France|wiki=Houssem Aouar
+9|Moussa Dembélé|FW|France|wiki=Moussa Dembélé (French footballer)
+10|Memphis Depay|FW|Netherlands|wiki=Memphis Depay
+11|Tino Kadewere|FW|Zimbabwe|wiki=Tino Kadewere
+12|Lucas Paquetá|MF|Brazil|wiki=Lucas Paquetá
+14|Léo Dubois|DF|France|wiki=Léo Dubois
+17|Jeff Reine-Adélaïde|MF|France|wiki=Jeff Reine-Adélaïde
+17|Malo Gusto|DF|France|wiki=Malo Gusto
+18|Rayan Cherki|FW|France|wiki=Rayan Cherki
+19|Cenk Özkaçar|DF|Turkey|wiki=Cenk Özkaçar
+20|Islam Slimani|FW|Algeria|wiki=Islam Slimani
+20|Marçal|DF|Brazil|wiki=Fernando Marçal
+22|Mattia De Sciglio|DF|Italy|wiki=Mattia De Sciglio|club=Juventus
+23|Kenny Tete|DF|Netherlands|wiki=Kenny Tete
+23|Thiago Mendes|MF|Brazil|wiki=Thiago Mendes
+25|Maxence Caqueret|MF|France|wiki=Maxence Caqueret
+26|Melvin Bard|DF|France|wiki=Melvin Bard
+27|Maxwel Cornet|DF|Ivory Coast|wiki=Maxwel Cornet
+28|Florent Da Silva|MF|France|wiki=Florent Da Silva
+29|Yaya Soumaré|FW|France|wiki=Yaya Soumaré
+30|Julian Pollersbeck|GK|Germany|wiki=Julian Pollersbeck
+33|Habib Keita|MF|Mali|wiki=Habib Keita
+39|Bruno Guimarães|MF|Brazil|wiki=Bruno Guimarães
+[loaned-out]
+-|Boris Essele|GK|Cameroon|club=FBBP 01
+-|Héritier Deyonge|DF|Belgium|club=Utrecht U23
+-|Lenny Pintor|FW|France|wiki=Lenny Pintor|club=Troyes
+-|Nicolas Fontaine|FW|France|club=Las Rozas
+-|Ousseynou Ndiaye|MF|Senegal|club=FBBP 01
+-|Pape Cheikh Diop|MF|Senegal|wiki=Pape Cheikh Diop|club=Dijon
+-|Youssouf Koné|DF|Mali|wiki=Youssouf Koné (footballer, born 1995)|club=Hatayspor

@@ -1,0 +1,219 @@
+{
+  "season": "1998-99",
+  "competition": "premier-league",
+  "team": "blackburn-rovers",
+  "source": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Blackburn_Rovers_F.C._season",
+  "verified": false,
+  "captain": "p823pz",
+  "entries": [
+    {
+      "number": 1,
+      "player": "bc5z6j",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gw9862",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "f6kw2y",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qtsfqp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "9gxexr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "pfp2yh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "552g9c",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jp6hsd",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "dwdrak",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wneeyd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "p823pz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hkzb6p",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "fxyeh7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3e2kgy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "pk5z6w",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "43z3cd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "5ypkn9",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "28bfsy",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "cz3bm2",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hyqtar",
+      "status": "squad",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 19,
+      "player": "byb6y4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "9mw5gy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "q7p5ba",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "jt266s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ktnp83",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "gvy3xp",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "a23w37",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "4jvd9b",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "s92c4n",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "p7p33q",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "bhdnpj",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "fn8h2h",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "e6khdy",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "epadja",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "a7w3yn",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "8ehqzf",
+      "status": "left",
+      "otherClub": "Aalborg"
+    },
+    {
+      "number": 24,
+      "player": "zp3en9",
+      "status": "left",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 25,
+      "player": "f7aggf",
+      "status": "left",
+      "otherClub": "Dundee United"
+    },
+    {
+      "number": null,
+      "player": "edcbp2",
+      "status": "left",
+      "otherClub": "Livingston"
+    },
+    {
+      "number": null,
+      "player": "fdb9wt",
+      "status": "left",
+      "otherClub": "Bolton Wanderers",
+      "otherTeam": "bolton-wanderers"
+    }
+  ]
+}

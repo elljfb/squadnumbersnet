@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Olympique_de_Marseille_season
+# verified: false
+# captain: Franck Leboeuf
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Vedran Runje|GK|Croatia|wiki=Vedran Runje
+2|Joseph Yobo|DF|Nigeria|wiki=Joseph Yobo
+3|Manuel dos Santos|DF|France|wiki=Manuel dos Santos (footballer)
+4|Daniel Van Buyten|DF|Belgium|wiki=Daniel Van Buyten
+5|Eduardo Tuzzio|DF|Argentina|wiki=Eduardo Tuzzio
+6|Brahim Hemdani|MF|Algeria|wiki=Brahim Hemdani
+7|Piotr Świerczewski|MF|Poland|wiki=Piotr Świerczewski
+8|Ibrahim Ba|MF|France|wiki=Ibrahim Ba|club=Milan
+9|Fernandão|FW|Brazil|wiki=Fernandão (footballer, born 1978)
+10|Ibrahima Bakayoko|FW|Ivory Coast|wiki=Ibrahima Bakayoko
+11|Stefano Torrisi|DF|Italy|wiki=Stefano Torrisi|club=Parma
+12|Abdoulaye Méïté|DF|Ivory Coast|wiki=Abdoulaye Méïté
+13|Dimas|DF|Portugal|wiki=Dimas (footballer)|club=Sporting CP
+14|Karim Dahou|FW|France|wiki=Karim Dahou
+15|Franck Jurietti|DF|France|wiki=Franck Jurietti|club=Monaco
+16|Damien Grégorini|GK|France|wiki=Damien Grégorini
+17|Delfim|MF|Portugal|wiki=Delfim Teixeira
+18|Franck Leboeuf|DF|France|wiki=Franck Leboeuf
+19|Djamel Belmadi|MF|Algeria|wiki=Djamel Belmadi
+20|Salomon Olembé|MF|Cameroon|wiki=Salomon Olembé
+21|Lamine Sakho|FW|Senegal|wiki=Lamine Sakho
+22|Pascal Nouma|FW|France|wiki=Pascal Nouma
+23|Guillaume Deschamps|FW|France|wiki=Guillaume Deschamps
+24|Alberto Rivera|MF|Spain|wiki=Alberto Rivera (footballer)|club=Real Madrid
+25|Fabien Laurenti|DF|France|wiki=Fabien Laurenti
+27|Wilfried Dalmat|MF|France|wiki=Wilfried Dalmat|club=Nantes
+28|André Luiz|MF|Brazil|wiki=André Luiz (footballer, born 1974)|club=Corinthians
+29|Alfonso|FW|Spain|wiki=Alfonso Pérez|club=Barcelona
+30|Claudio Gentile|GK|Switzerland
+32|Cyril Chapuis|FW|France|wiki=Cyril Chapuis
+-|Camille Borios|DF|France
+[left]
+13|Fabrice Fernandes|MF|France|wiki=Fabrice Fernandes|club=Southampton
+21|Zoumana Camara|DF|France|wiki=Zoumana Camara|club=Lens
+22|Dill|FW|Brazil|wiki=Dill (footballer)|club=São Paulo
+23|Jérôme Leroy|MF|France|wiki=Jérôme Leroy (footballer)|club=Paris Saint-Germain
+24|Jurgen Cavens|FW|Belgium|wiki=Jurgen Cavens|club=Standard Liège

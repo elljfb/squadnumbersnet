@@ -1,0 +1,170 @@
+{
+  "season": "1999-00",
+  "competition": "serie-a",
+  "team": "bari",
+  "source": "https://it.wikipedia.org/wiki/Associazione_Sportiva_Bari_1999-2000",
+  "verified": false,
+  "captain": "heethx",
+  "entries": [
+    {
+      "number": 1,
+      "player": "6bdpc4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "heethx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "bf4khx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "na5zgd",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "c6b4xw",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jx9vwr",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qq966z",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "awrbw2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "vmcnex",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cr32vk",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "595rjr",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7e23bk",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "grdzc4",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9hm4tt",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "xm625t",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "rfqzda",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cw9ecc",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "b5fdry",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3es782",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "pp3sgm",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "k7qc9q",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "btj9hs",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "qgs53z",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "x5rq8j",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "xycdbe",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "nst3ps",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "tp75r4",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "tfjxre",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "vcdtme",
+      "status": "left"
+    },
+    {
+      "number": 20,
+      "player": "f2tq74",
+      "status": "left"
+    },
+    {
+      "number": 23,
+      "player": "w9psg3",
+      "status": "left"
+    },
+    {
+      "number": 29,
+      "player": "7f39gf",
+      "status": "left"
+    }
+  ]
+}

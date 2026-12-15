@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Bologna_FC_1909_season
+# verified: false
+# captain: Riccardo Orsolini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Łukasz Skorupski|GK|Poland|wiki=Łukasz Skorupski
+2|Emil Holm|DF|Sweden|wiki=Emil Holm (footballer)
+5|Martin Erlić|DF|Croatia|wiki=Martin Erlić
+6|Nikola Moro|MF|Croatia|wiki=Nikola Moro
+7|Riccardo Orsolini|FW|Italy|wiki=Riccardo Orsolini
+8|Remo Freuler|MF|Switzerland|wiki=Remo Freuler
+9|Santiago Castro|FW|Argentina|wiki=Santiago Castro (footballer, born 2004)
+11|Dan Ndoye|FW|Switzerland|wiki=Dan Ndoye
+14|Davide Calabria|DF|Italy|wiki=Davide Calabria|club=Milan
+15|Nicolò Casale|DF|Italy|wiki=Nicolò Casale|club=Lazio
+17|Oussama El Azzouzi|MF|Morocco|wiki=Oussama El Azzouzi
+18|Tommaso Pobega|MF|Italy|wiki=Tommaso Pobega|club=Milan
+19|Lewis Ferguson|MF|Scotland|wiki=Lewis Ferguson
+20|Michel Aebischer|MF|Switzerland|wiki=Michel Aebischer
+21|Jens Odgaard|FW|Denmark|wiki=Jens Odgaard
+22|Charalampos Lykogiannis|DF|Greece|wiki=Charalampos Lykogiannis
+23|Nicola Bagnolini|GK|Italy|wiki=Nicola Bagnolini
+24|Thijs Dallinga|FW|Netherlands|wiki=Thijs Dallinga
+26|Jhon Lucumí|DF|Colombia|wiki=Jhon Lucumí
+28|Nicolò Cambiaghi|FW|Italy|wiki=Nicolò Cambiaghi
+29|Lorenzo De Silvestri|DF|Italy|wiki=Lorenzo De Silvestri
+30|Benjamín Domínguez|FW|Argentina|wiki=Benjamín Domínguez
+31|Sam Beukema|DF|Netherlands|wiki=Sam Beukema
+33|Juan Miranda|DF|Spain|wiki=Juan Miranda (footballer)
+34|Federico Ravaglia|GK|Italy|wiki=Federico Ravaglia
+39|Estanis Pedrola|FW|Spain|wiki=Estanis Pedrola|club=Sampdoria
+80|Giovanni Fabbian|MF|Italy|wiki=Giovanni Fabbian
+[loaned-out]
+-|Andrea Mazia|FW|Italy|wiki=Andrea Mazia|club=Varesina
+-|Antonio Raimondo|FW|Italy|wiki=Antonio Raimondo|club=Salernitana
+-|Gennaro Anatriello|FW|Italy|wiki=Gennaro Anatriello|club=Trapani
+-|Gianmarco Cangiano|FW|Italy|wiki=Gianmarco Cangiano|club=Pescara
+-|Jesper Karlsson|FW|Sweden|wiki=Jesper Karlsson|club=Lecce
+-|Joaquín Sosa|DF|Uruguay|wiki=Joaquín Sosa|club=Reggiana
+-|Kacper Urbański|MF|Poland|wiki=Kacper Urbański|club=Monza
+-|Kevin Bonifazi|DF|Italy|wiki=Kevin Bonifazi|club=Sassuolo
+-|Manuel Rosetti|MF|Italy|wiki=Manuel Rosetti|club=Sestri Levante
+-|Mattia Motolese|DF|Italy|wiki=Mattia Motolese|club=Latina
+-|Mihajlo Ilić|DF|Serbia|wiki=Mihajlo Ilić|club=Partizan
+-|Niklas Pyyhtiä|MF|Finland|wiki=Niklas Pyyhtiä|club=Südtirol
+-|Orji Okwonkwo|FW|Nigeria|wiki=Orji Okwonkwo|club=Cittadella
+-|Riccardo Stivanello|DF|Italy|wiki=Riccardo Stivanello|club=Juventus Next Gen
+-|Stefan Posch|DF|Austria|wiki=Stefan Posch|club=Atalanta
+-|Tommaso Corazza|DF|Italy|wiki=Tommaso Corazza|club=Salernitana

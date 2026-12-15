@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Richard Edghill|DF|England|wiki=Richard Edghill
+3|Michael Frontzeck|DF|Germany|wiki=Michael Frontzeck
+4|Steve Lomas|MF|Northern Ireland|wiki=Steve Lomas
+5|Keith Curle|DF|England|wiki=Keith Curle
+6|Giuseppe Mazzarelli|DF|Switzerland|wiki=Giuseppe Mazzarelli|club=FC Zürich
+7|Georgi Kinkladze|MF|Georgia|wiki=Georgi Kinkladze
+8|Gerry Creaney|FW|Scotland|wiki=Gerry Creaney
+9|Niall Quinn|FW|Republic of Ireland|wiki=Niall Quinn
+11|Peter Beagrie|MF|England|wiki=Peter Beagrie
+12|Ian Brightwell|DF|England|wiki=Ian Brightwell
+13|Martyn Margetson|GK|Wales|wiki=Martyn Margetson
+14|Kit Symons|DF|Wales|wiki=Kit Symons
+15|Alan Kernaghan|DF|Republic of Ireland|wiki=Alan Kernaghan
+16|Nicky Summerbee|MF|England|wiki=Nicky Summerbee
+17|Michael Brown|MF|England|wiki=Michael Brown (footballer, born 1977)
+18|Nigel Clough|FW|England|wiki=Nigel Clough
+19|Martin Phillips|MF|England|wiki=Martin Phillips (footballer)
+20|Lee Crooks|DF|England|wiki=Lee Crooks
+21|Eike Immel|GK|Germany|wiki=Eike Immel
+23|David Kerr|MF|Scotland|wiki=David Kerr (footballer)
+24|Scott Hiley|DF|England|wiki=Scott Hiley|club=Birmingham City
+25|Andy Dibble|GK|Wales|wiki=Andy Dibble
+26|Scott Thomas|MF|England|wiki=Scott Thomas (footballer)
+27|Rae Ingram|DF|England|wiki=Rae Ingram
+28|Uwe Rösler|FW|Germany|wiki=Uwe Rösler
+29|John Foster|DF|England|wiki=John Foster (footballer)
+30|Chris Beech|DF|England|wiki=Chris Beech (footballer born 1975)
+31|Aled Rowlands|MF|Wales
+32|Mikheil Kavelashvili|FW|Georgia|wiki=Mikheil Kavelashvili
+[left]
+1|Tony Coton|GK|England|wiki=Tony Coton|club=Manchester United
+2|Andy Hill|DF|England|wiki=Andy Hill (footballer)|club=Port Vale
+3|Ronnie Ekelund|MF|Denmark|wiki=Ronnie Ekelund|club=Barcelona
+3|Terry Phelan|DF|Republic of Ireland|wiki=Terry Phelan|club=Chelsea
+6|Michel Vonk|DF|Netherlands|wiki=Michel Vonk|club=Sheffield United
+8|Paul Walsh|FW|England|wiki=Paul Walsh|club=Portsmouth
+10|Garry Flitcroft|MF|England|wiki=Garry Flitcroft|club=Blackburn Rovers
+14|Carl Griffiths|FW|Wales|wiki=Carl Griffiths|club=Portsmouth
+18|David Brightwell|DF|England|wiki=David Brightwell|club=Bradford City
+19|Fitzroy Simpson|FW|Jamaica|wiki=Fitzroy Simpson|club=Portsmouth
+24|Adie Mike|FW|England|wiki=Adie Mike|club=Stockport County
+31|Paul Lake|MF|England|wiki=Paul Lake
+32|Eduard Abazaj|DF|Albania|wiki=Eduard Abazaj|club=Benfica

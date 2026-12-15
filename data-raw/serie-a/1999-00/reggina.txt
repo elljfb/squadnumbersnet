@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Reggina_Calcio_1999-2000
+# verified: false
+# captain: Simone Giacchetta
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Massimo Taibi|GK|Italy|wiki=Massimo Taibi
+2|Mohamed Kallon|FW|Sierra Leone|wiki=Mohamed Kallon
+4|Jorge Vargas|DF|Chile|wiki=Jorge Vargas (footballer, born 1976)
+5|Bruno Cirillo|DF|Italy|wiki=Bruno Cirillo
+6|Giovanni Morabito|DF|Italy|wiki=Giovanni Morabito
+8|Roberto Baronio|MF|Italy|wiki=Roberto Baronio
+9|Alessandro Iannuzzi|FW|Italy|wiki=Alessandro Iannuzzi
+10|Francesco Cozza|MF|Italy|wiki=Francesco Cozza (footballer)
+11|Davide Possanzini|FW|Italy|wiki=Davide Possanzini
+12|Antonio Castelli|GK|Italy
+13|Giandomenico Mesto|MF|Italy|wiki=Giandomenico Mesto
+14|Simone Giacchetta|DF|Italy|wiki=Simone Giacchetta
+15|Wladimiro Sbaglia|DF|Italy
+17|Salvatore Vicari|MF|Italy|wiki=Salvatore Vicari
+18|Paolo Foglio|DF|Italy|wiki=Paolo Foglio
+19|Joseph Dayo Oshadogan|DF|Italy|wiki=Joseph Dayo Oshadogan
+20|Ezio Brevi|MF|Italy|wiki=Ezio Brevi
+21|Lorenzo Stovini|DF|Italy|wiki=Lorenzo Stovini
+22|Emanuele Belardi|GK|Italy|wiki=Emanuele Belardi
+23|Andrea Bernini|MF|Italy|wiki=Andrea Bernini
+24|Riccardo Marrocolo|MF|Italy
+25|Serge Dié|MF|Ivory Coast|wiki=Serge Dié
+27|Erjon Bogdani|FW|Albania|wiki=Erjon Bogdani
+28|Gustavo Reggi|FW|Argentina|wiki=Gustavo Reggi
+29|Nenad Pralija|MF|Croatia|wiki=Nenad Pralija
+30|Andrea Pirlo|MF|Italy|wiki=Andrea Pirlo
+[left]
+1|Paolo Orlandoni|GK|Italy|wiki=Paolo Orlandoni
+3|Maurizio Poli|DF|Italy|wiki=Maurizio Poli
+4|Arnauld Mercier|DF|France|wiki=Arnauld Mercier
+7|Tonino Martino|DF|Italy|wiki=Tonino Martino
+16|Massimo Campo|MF|Italy

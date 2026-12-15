@@ -1,0 +1,263 @@
+{
+  "season": "2013-14",
+  "competition": "ligue-1",
+  "team": "monaco",
+  "source": "https://en.wikipedia.org/wiki/2013%E2%80%9314_AS_Monaco_FC_season",
+  "verified": false,
+  "captain": "kfarye",
+  "entries": [
+    {
+      "number": 1,
+      "player": "rf9mvx",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "q8txa6",
+      "status": "squad",
+      "otherClub": "Rio Ave"
+    },
+    {
+      "number": 3,
+      "player": "pqy8em",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zh56y7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "pnxbqr",
+      "status": "squad",
+      "otherClub": "Toulouse",
+      "otherTeam": "toulouse"
+    },
+    {
+      "number": 6,
+      "player": "ngwh4r",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ezaq4r",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "h92xnw",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "jbcchk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "zsgtq3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "tkbqwt",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "md3bcq",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8r4rnx",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "kwwnm3",
+      "status": "squad",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": 17,
+      "player": "j9zsxr",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kfarye",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "44wg72",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "cj47xt",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "h9ncfn",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "mvp43f",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "m6c455",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2rmk78",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xnranp",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "mefbn3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "tgf5tw",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "d7daft",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "dmy6mw",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "7pvmbh",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "yxx4nv",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "vmvxcx",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "xs6rnc",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "y548hc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "eq5ky2",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "8hvh4a",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9axzsp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "79g7pc",
+      "status": "loaned-out",
+      "otherClub": "Valenciennes",
+      "otherTeam": "valenciennes"
+    },
+    {
+      "number": 13,
+      "player": "yzqf5b",
+      "status": "loaned-out",
+      "otherClub": "FC Brussels"
+    },
+    {
+      "number": 16,
+      "player": "ssbdnb",
+      "status": "loaned-out",
+      "otherClub": "FC Brussels"
+    },
+    {
+      "number": 21,
+      "player": "4fzkw8",
+      "status": "loaned-out",
+      "otherClub": "Valenciennes",
+      "otherTeam": "valenciennes"
+    },
+    {
+      "number": 25,
+      "player": "d95yzq",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": 26,
+      "player": "944raw",
+      "status": "loaned-out",
+      "otherClub": "Châteauroux",
+      "otherTeam": "chateauroux"
+    },
+    {
+      "number": 28,
+      "player": "22vybx",
+      "status": "loaned-out",
+      "otherClub": "Lens",
+      "otherTeam": "lens"
+    },
+    {
+      "number": null,
+      "player": "frkmwv",
+      "status": "loaned-out",
+      "otherClub": "Bastia",
+      "otherTeam": "bastia"
+    },
+    {
+      "number": null,
+      "player": "d5865p",
+      "status": "loaned-out",
+      "otherClub": "Stade Brestois"
+    },
+    {
+      "number": null,
+      "player": "q27rqy",
+      "status": "loaned-out",
+      "otherClub": "Bastia",
+      "otherTeam": "bastia"
+    },
+    {
+      "number": null,
+      "player": "ejard3",
+      "status": "loaned-out",
+      "otherClub": "Le Havre",
+      "otherTeam": "le-havre"
+    }
+  ]
+}

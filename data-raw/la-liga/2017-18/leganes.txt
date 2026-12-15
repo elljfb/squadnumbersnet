@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_CD_Legan%C3%A9s_season
+# verified: false
+# captain: Martín Mantovani
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Iván Cuéllar|GK|Spain|wiki=Iván Cuéllar
+2|Tito|DF|Spain|wiki=Tito (footballer, born July 1985)
+3|Unai Bustinza|DF|Spain|wiki=Unai Bustinza
+4|Erik Morán|MF|Spain|wiki=Erik Morán
+5|Martín Mantovani|DF|Argentina|wiki=Martín Mantovani
+6|Gerard Gumbau|MF|Spain|wiki=Gerard Gumbau
+7|Mamadou Koné|FW|Ivory Coast|wiki=Mamadou Koné (footballer, born 1991)
+8|Gabriel|MF|Brazil|wiki=Gabriel Appelt Pires
+9|Miguel Ángel Guerrero|FW|Spain|wiki=Miguel Ángel Guerrero
+10|Nabil El Zhar|MF|Morocco|wiki=Nabil El Zhar
+11|Alexander Szymanowski|MF|Argentina|wiki=Alexander Szymanowski
+12|Claudio Beauvue|FW|Guadeloupe|wiki=Claudio Beauvue|club=Celta Vigo
+13|Nereo Champagne|GK|Argentina|wiki=Nereo Champagne|club=Olimpo
+14|Raúl García|DF|Spain|wiki=Raúl García Carnero
+15|Diego Rico|DF|Spain|wiki=Diego Rico
+16|Mauro dos Santos|DF|Argentina|wiki=Mauro dos Santos
+17|Javier Eraso|MF|Spain|wiki=Javier Eraso
+18|José Naranjo|FW|Spain|wiki=José Manuel García Naranjo|club=Genk
+19|Ezequiel Muñoz|DF|Argentina|wiki=Ezequiel Muñoz
+20|Joseba Zaldúa|DF|Spain|wiki=Joseba Zaldúa|club=Real Sociedad
+21|Rubén Pérez|MF|Spain|wiki=Rubén Pérez del Mármol|club=Granada
+22|Dimitris Siovas|DF|Greece|wiki=Dimitris Siovas
+23|Omar Ramos|MF|Spain|wiki=Omar Ramos
+24|Darko Brašanac|MF|Serbia|wiki=Darko Brašanac|club=Real Betis
+25|Nordin Amrabat|FW|Morocco|wiki=Nordin Amrabat|club=Watford
+28|Álex Mozo|MF|Spain|wiki=Álex Mozo
+29|Sergio Arribas|MF|Spain|wiki=Sergio Arribas (footballer, born 1995)
+30|Jaime Sierra|MF|Spain|wiki=Jaime Sierra
+-|Jon Ander Serantes|GK|Spain|wiki=Jon Ander Serantes

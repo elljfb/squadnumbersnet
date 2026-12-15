@@ -1,0 +1,281 @@
+{
+  "season": "2019-20",
+  "competition": "ligue-1",
+  "team": "monaco",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_AS_Monaco_FC_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "rf9mvx",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jnr633",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "avknwp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "n7y4tp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "5a8jda",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "84fg6e",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "25ck3q",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ywtqsp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "43tht5",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "q2xtk7",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xbp5ke",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "j7tr4m",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "mw25z5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6y5vcj",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wq56dq",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ax29gs",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "d3r2eh",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "6hycx5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7djs9v",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ntw3q5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "58mekm",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rm6jk9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "aetqja",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "mrd9rm",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "nx576k",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "q55pf6",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "fw22ne",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "te7e3w",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "74trrx",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "7q9dhb",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "3ws4eg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "95t9h6",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "7a6v2y",
+      "status": "loaned-out",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": null,
+      "player": "de9vnn",
+      "status": "loaned-out",
+      "otherClub": "Everton",
+      "otherTeam": "everton"
+    },
+    {
+      "number": null,
+      "player": "7dx7tx",
+      "status": "loaned-out",
+      "otherClub": "Volendam"
+    },
+    {
+      "number": null,
+      "player": "279z96",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "msc6hz",
+      "status": "loaned-out",
+      "otherClub": "Saint-Étienne",
+      "otherTeam": "saint-etienne"
+    },
+    {
+      "number": null,
+      "player": "f5pe32",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "hp6gnx",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "9pxbsz",
+      "status": "loaned-out",
+      "otherClub": "Metz",
+      "otherTeam": "metz"
+    },
+    {
+      "number": null,
+      "player": "44efx8",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "6jaemd",
+      "status": "loaned-out",
+      "otherClub": "Anderlecht"
+    },
+    {
+      "number": null,
+      "player": "7rksk4",
+      "status": "loaned-out",
+      "otherClub": "Reading",
+      "otherTeam": "reading"
+    },
+    {
+      "number": null,
+      "player": "sjysn6",
+      "status": "loaned-out",
+      "otherClub": "Legia Warsaw"
+    },
+    {
+      "number": null,
+      "player": "mqw6ja",
+      "status": "loaned-out",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    },
+    {
+      "number": null,
+      "player": "bzdw53",
+      "status": "loaned-out",
+      "otherClub": "Sochaux",
+      "otherTeam": "sochaux"
+    },
+    {
+      "number": null,
+      "player": "t4dhtc",
+      "status": "loaned-out",
+      "otherClub": "Partizan"
+    },
+    {
+      "number": null,
+      "player": "5pyrv5",
+      "status": "loaned-out",
+      "otherClub": "Laval"
+    },
+    {
+      "number": null,
+      "player": "jhf4pg",
+      "status": "loaned-out",
+      "otherClub": "Bordeaux",
+      "otherTeam": "bordeaux"
+    }
+  ]
+}

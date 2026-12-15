@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_CA_Osasuna_season
+# verified: false
+# captain: Oier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Herrera|GK|Spain|wiki=Sergio Herrera Pirón
+2|Nacho Vidal|DF|Spain|wiki=Ignacio Vidal Miralles
+3|Raúl Navas|DF|Spain|wiki=Raúl Rodríguez Navas|club=Real Sociedad
+4|Unai García|DF|Spain|wiki=Unai García
+5|David García|DF|Spain|wiki=David García (footballer, born 1994)
+6|Oier|DF|Spain|wiki=Oier Sanjurjo
+7|Marc Cardona|FW|Spain|wiki=Marc Cardona
+8|Fran Mérida|MF|Spain|wiki=Fran Mérida
+9|Chimy Ávila|FW|Argentina|wiki=Ezequiel Ávila
+10|Roberto Torres|MF|Spain|wiki=Roberto Torres Morales
+11|Brandon|FW|Spain|wiki=Brandon Thomas (footballer)
+11|Enric Gallego|FW|Spain|wiki=Enric Gallego|club=Getafe
+12|Facundo Roncaglia|DF|Argentina|wiki=Facundo Roncaglia
+13|Rubén Martínez|GK|Spain|wiki=Rubén Iván Martínez
+14|Rubén García|MF|Spain|wiki=Rubén García (footballer, born 1993)
+15|Toni Lato|DF|Spain|wiki=Toni Lato|club=Valencia
+16|Lillo|DF|Spain|wiki=Lillo (footballer)
+17|Rober|MF|Spain|wiki=Robert Ibáñez
+18|Juan Villar|FW|Spain|wiki=Juan Villar
+19|Kike Barja|MF|Spain|wiki=Kike Barja
+20|Darko Brašanac|MF|Serbia|wiki=Darko Brašanac
+21|Iñigo Pérez|MF|Spain|wiki=Iñigo Pérez
+22|Adrián|FW|Spain|wiki=Adrián López
+23|Aridane|DF|Spain|wiki=Aridane Hernández
+26|Juan Pérez|GK|Spain|wiki=Juan Manuel Pérez Ruiz
+27|Jon Moncayola|MF|Spain|wiki=Jon Moncayola
+28|Luis Perea|MF|Spain|wiki=Luis Perea Hernández
+29|Endika Irigoien|DF|Spain|wiki=Endika Irigoien
+30|Pervis Estupiñán|DF|Ecuador|wiki=Pervis Estupiñán|club=Watford
+33|Javier Martínez|MF|Spain|wiki=Javier Martínez Calvo
+34|Aimar Oroz|MF|Spain|wiki=Aimar Oroz
+37|Iñaki Álvarez|GK|Spain
+39|Gorka Zabarte|DF|Spain
+-|José Arnaiz|MF|Spain|wiki=José Arnaiz|club=Leganés
+[loaned-out]
+-|Antonio Otegui|MF|Spain|wiki=Antonio Otegui|club=Numancia
+-|Jaume Grau|MF|Spain|wiki=Jaume Grau|club=Lugo

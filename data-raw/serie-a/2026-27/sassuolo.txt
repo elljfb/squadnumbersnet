@@ -1,0 +1,56 @@
+# source: https://en.wikipedia.org/wiki/US_Sassuolo_Calcio
+# verified: false
+# captain: Domenico Berardi
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+3|Josh Doig|DF|Scotland|wiki=Josh Doig
+5|Fali Candé|DF|Guinea-Bissau|wiki=Fali Candé
+6|Sebastian Walukiewicz|DF|Poland|wiki=Sebastian Walukiewicz
+7|Cristian Volpato|FW|Australia|wiki=Cristian Volpato
+8|Andrea Ghion|MF|Italy|wiki=Andrea Ghion
+9|Kieron Bowie|FW|Scotland|wiki=Kieron Bowie|club=Hellas Verona
+10|Domenico Berardi|FW|Italy|wiki=Domenico Berardi
+11|Daniel Boloca|MF|Romania|wiki=Daniel Boloca
+12|Giacomo Satalino|GK|Italy|wiki=Giacomo Satalino
+15|Duje Ćaleta-Car|DF|Croatia|wiki=Duje Ćaleta-Car
+16|Fedde Leysen|DF|Belgium|wiki=Fedde Leysen|club=Union SG
+17|Vasilije Adžić|MF|Montenegro|wiki=Vasilije Adžić|club=Juventus
+18|Nemanja Matić|MF|Serbia|wiki=Nemanja Matić
+19|Laurs Skjellerup|FW|Denmark|wiki=Laurs Skjellerup
+20|Ignace Van Der Brempt|DF|Belgium|wiki=Ignace Van Der Brempt|club=Como
+21|Jay Idzes|DF|Indonesia|wiki=Jay Idzes
+22|Lorenzo Nyarko|GK|Italy|wiki=Lorenzo Nyarko
+25|Benja Domínguez|FW|Argentina|wiki=Benjamín Domínguez|club=Bologna
+26|Cas Odenthal|DF|Netherlands|wiki=Cas Odenthal
+27|Yeferson Paz|DF|Colombia|wiki=Yeferson Paz
+33|Rafa Obrador|DF|Spain|wiki=Rafael Obrador|club=Benfica
+35|Luca Lipani|MF|Italy|wiki=Luca Lipani
+36|Giorgio Vezzosi|DF|Italy|wiki=Giorgio Vezzosi
+42|Kristian Thorstvedt|MF|Norway|wiki=Kristian Thorstvedt
+45|Armand Laurienté|FW|France|wiki=Armand Laurienté
+46|Simone Cinquegrano|DF|Italy|wiki=Simone Cinquegrano
+49|Arijanet Muric|GK|Kosovo|wiki=Arijanet Muric
+50|Darryl Bakola|MF|France|wiki=Darryl Bakola
+55|Ibrahim Sulemana|MF|Ghana|wiki=Ibrahim Sulemana (footballer, born 2003)|club=Atalanta
+77|Nicholas Pierini|FW|Italy|wiki=Nicholas Pierini
+80|Stefano Turati|GK|Italy|wiki=Stefano Turati
+90|Ismaël Koné|MF|Canada|wiki=Ismaël Koné
+94|Sebastiano Esposito|FW|Italy|wiki=Sebastiano Esposito|club=Cagliari
+[loaned-out]
+-|Agustín Álvarez|FW|Uruguay|wiki=Agustín Álvarez (footballer, born May 2001)|club=Talleres
+-|Alessandro Di Bitonto|DF|Italy|wiki=Alessandro Di Bitonto|club=Avellino
+-|Amoako Minta|FW|Ghana|wiki=Amoako Minta|club=Gubbio
+-|Filippo Missori|DF|Italy|wiki=Filippo Missori|club=Avellino
+-|Flavio Russo|FW|Italy|wiki=Flavio Russo|club=Catania
+-|Francesco Corradini|DF|Italy|wiki=Francesco Corradini|club=Pineto
+-|Gioele Zacchi|GK|Italy|wiki=Gioele Zacchi|club=Union Brescia
+-|Janis Antiste|FW|Martinique|wiki=Janis Antiste|club=Górnik Zabrze
+-|Justin Kumi|MF|Italy|wiki=Justin Kumi|club=Juve Stabia
+-|Kevin Bruno|MF|Italy|wiki=Kevin Bruno|club=Vado
+-|Kevin Leone|MF|Italy|wiki=Kevin Leone|club=Arezzo
+-|Kevin Miranda|DF|Italy|wiki=Kevin Miranda|club=Cerignola
+-|Luca D'Andrea|FW|Italy|wiki=Luca D'Andrea|club=Cesena
+-|Patrick Nuamah|MF|Italy|wiki=Patrick Nuamah|club=Sabadell
+-|Riccardo Ciervo|FW|Italy|wiki=Riccardo Ciervo|club=Cagliari
+-|Samuele Mulattieri|FW|Italy|wiki=Samuele Mulattieri|club=Hellas Verona
+-|Tommaso Macchioni|DF|Italy|wiki=Tommaso Macchioni|club=Carrarese

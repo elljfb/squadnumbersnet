@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_2025-2026
+# verified: false
+# captain: Johan Vásquez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Nicola Leali|GK|Italy|wiki=Nicola Leali
+3|Aarón Martín|DF|Spain|wiki=Aarón Martín (footballer, born 1997)
+4|Alexsandro Amorim|MF|Brazil|wiki=Alex Amorim
+5|Leo Østigård|DF|Norway|wiki=Leo Østigård
+8|Tommaso Baldanzi|MF|Italy|wiki=Tommaso Baldanzi
+9|Vitinha|FW|Portugal|wiki=Vitinha (footballer, born March 2000)
+10|Junior Messias|FW|Brazil|wiki=Junior Messias
+13|Nils Zätterström|DF|Sweden|wiki=Nils Zätterström
+14|Jean Onana|MF|Cameroon|wiki=Jean Onana
+15|Brooke Norton-Cuffy|DF|England|wiki=Brooke Norton-Cuffy
+16|Justin Bijlow|GK|Netherlands|wiki=Justin Bijlow
+17|Ruslan Malinovs'kyj|MF|Ukraine|wiki=Ruslan Malinovskyi
+18|Caleb Ekuban|FW|Ghana|wiki=Caleb Ekuban
+20|Stefano Sabelli|DF|Italy|wiki=Stefano Sabelli
+21|Jeff Ekhator|FW|Italy|wiki=Jeff Ekhator
+22|Johan Vásquez|DF|Mexico|wiki=Johan Vásquez (footballer, born 1998)
+27|Alessandro Marcandalli|DF|Italy|wiki=Alessandro Marcandalli
+29|Lorenzo Colombo|FW|Italy|wiki=Lorenzo Colombo
+31|Benjamin Siegrist|GK|Switzerland|wiki=Benjamin Siegrist
+32|Morten Frendrup|MF|Denmark|wiki=Morten Frendrup
+34|Sebastian Otoa|DF|Denmark|wiki=Sebastian Otoa
+39|Daniele Sommariva|GK|Italy
+70|Maxwel Cornet|FW|Ivory Coast|wiki=Maxwel Cornet
+73|Patrizio Masini|MF|Italy|wiki=Patrizio Masini
+77|Mikael Ellertsson|MF|Iceland|wiki=Mikael Egill Ellertsson
+[left]
+2|Morten Thorsby|MF|Norway|wiki=Morten Thorsby
+8|Nicolae Stanciu|MF|Romania|wiki=Nicolae Stanciu (footballer, born 1993)
+11|Albert Grønbæk|MF|Denmark|wiki=Albert Grønbæk
+23|Valentín Carboni|MF|Argentina|wiki=Valentín Carboni
+30|Hugo Cuenca|FW|Paraguay|wiki=Hugo Cuenca (footballer)
+40|Seydou Fini|FW|Italy|wiki=Seydou Fini
+76|Lorenzo Venturino|FW|Italy|wiki=Lorenzo Venturino

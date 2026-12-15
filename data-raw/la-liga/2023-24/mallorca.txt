@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_RCD_Mallorca_season
+# verified: false
+# captain: Antonio Raíllo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Predrag Rajković|GK|Serbia|wiki=Predrag Rajković
+2|Matija Nastasić|DF|Serbia|wiki=Matija Nastasić
+3|Toni Lato|DF|Spain|wiki=Toni Lato
+4|Siebe Van der Heyden|DF|Belgium|wiki=Siebe Van der Heyden
+5|Omar Mascarell|MF|Equatorial Guinea|wiki=Omar Mascarell
+6|José Manuel Copete|DF|Spain|wiki=José Manuel Copete
+7|Vedat Muriqi|FW|Kosovo|wiki=Vedat Muriqi
+8|Manu Morlanes|MF|Spain|wiki=Manu Morlanes
+9|Abdón Prats|FW|Spain|wiki=Abdón Prats
+10|Sergi Darder|MF|Spain|wiki=Sergi Darder
+11|Jaume Costa|DF|Spain|wiki=Jaume Costa
+12|Samú Costa|MF|Portugal|wiki=Samú Costa
+13|Dominik Greif|GK|Slovakia|wiki=Dominik Greif
+14|Dani Rodríguez|MF|Spain|wiki=Dani Rodríguez (footballer, born 1988)
+15|Pablo Maffeo|DF|Argentina|wiki=Pablo Maffeo
+17|Cyle Larin|FW|Canada|wiki=Cyle Larin
+18|Antonio Sánchez|MF|Spain|wiki=Antonio Sánchez (footballer, born 1997)
+19|Javi Llabrés|FW|Spain|wiki=Javier Llabrés
+20|Giovanni González|DF|Uruguay|wiki=Giovanni González
+21|Antonio Raíllo|DF|Spain|wiki=Antonio Raíllo
+22|Nacho Vidal|DF|Spain|wiki=Nacho Vidal (footballer)|club=Osasuna
+23|Nemanja Radonjić|FW|Serbia|wiki=Nemanja Radonjić|club=Torino
+24|Martin Valjent|DF|Slovakia|wiki=Martin Valjent
+25|Iván Cuéllar|GK|Spain|wiki=Iván Cuéllar
+[loaned-out]
+-|Amath Ndiaye|FW|Senegal|wiki=Amath Ndiaye|club=Valladolid
+-|Daniel Luna|MF|Colombia|wiki=Daniel Luna|club=Mirandés
+-|David López|DF|Spain|wiki=David López (footballer, born 2003)|club=Elche
+-|Iddrisu Baba|MF|Ghana|wiki=Iddrisu Baba|club=Almería
+-|Josep Gayá|DF|Spain|wiki=Josep Gayá|club=Amorebieta
+-|Leo Román|GK|Spain|wiki=Leo Román|club=Oviedo
+-|Pere García|GK|Spain|wiki=Pere Joan García Bauzà|club=Sestao River

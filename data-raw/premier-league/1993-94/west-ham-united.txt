@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/1993%E2%80%9394_West_Ham_United_F.C._season
+# verified: false
+# captain: Steve Potts
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Luděk Mikloško|GK|Czech Republic|wiki=Luděk Mikloško
+2|Tim Breacker|DF|England|wiki=Tim Breacker
+3|Julian Dicks|DF|England|wiki=Julian Dicks
+4|Steve Potts|DF|England|wiki=Steve Potts (footballer)
+5|Simon Webster|DF|England|wiki=Simon Webster (footballer)
+6|Martin Allen|MF|England|wiki=Martin Allen
+7|Mark Robson|MF|England|wiki=Mark Robson (footballer)
+8|Peter Butler|MF|England|wiki=Peter Butler (footballer born 1966)
+8|Peter Butler|MF|England|wiki=Peter Butler (footballer, born 1966)
+9|Trevor Morley|FW|England|wiki=Trevor Morley
+10|Clive Allen|FW|England|wiki=Clive Allen
+11|Dale Gordon|MF|England|wiki=Dale Gordon
+12|Tony Gale|DF|England|wiki=Tony Gale
+13|Gary Kelly|GK|Republic of Ireland|wiki=Gary Kelly (footballer, born 1966)|club=Bury
+14|Ian Bishop|MF|England|wiki=Ian Bishop (footballer)
+15|Kenny Brown|DF|England|wiki=Kenny Brown (footballer born 1967)
+15|Kenny Brown|DF|England|wiki=Kenny Brown (footballer, born 1967)
+16|Matty Holmes|MF|England|wiki=Matty Holmes
+17|Steve Jones|FW|England|wiki=Steve Jones (footballer born March 1970)
+17|Steve Jones|FW|England|wiki=Steve Jones (footballer, born March 1970)
+18|Alvin Martin|DF|England|wiki=Alvin Martin
+20|Danny Williamson|MF|England|wiki=Danny Williamson (footballer)
+21|Matt Holland|MF|Republic of Ireland|wiki=Matt Holland
+22|Colin Foster|DF|England|wiki=Colin Foster
+23|Keith Rowland|DF|Northern Ireland|wiki=Keith Rowland
+24|Paul Mitchell|MF|England|wiki=Paul Mitchell (footballer born 1971)
+25|Lee Chapman|FW|England|wiki=Lee Chapman
+27|Paul Marquis|DF|England|wiki=Paul Marquis
+28|Matthew Rush|MF|England|wiki=Matthew Rush (footballer)
+29|Scott Canham|MF|England|wiki=Scott Canham
+30|Darren Currie|MF|England|wiki=Darren Currie
+32|David Pratt|FW|England
+33|David Burrows|DF|England|wiki=David Burrows (footballer)
+34|Mike Marsh|MF|England|wiki=Mike Marsh (footballer)
+35|Jeroen Boere|FW|Netherlands|wiki=Jeroen Boere
+36|Martin Peat|GK|England
+[left]
+13|Gerry Peyton|GK|Republic of Ireland|wiki=Gerry Peyton
+19|Alex Bunbury|FW|Canada|wiki=Alex Bunbury|club=Marítimo
+26|Mike Basham|DF|England|wiki=Mike Basham|club=Swansea City
+31|Paul Whitmarsh|FW|England|club=Doncaster Rovers
+-|Mike Small|FW|England|wiki=Mike Small (footballer)|club=Wolverhampton Wanderers

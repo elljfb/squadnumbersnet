@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Stade_Malherbe_Caen_season
+# verified: false
+# captain: Julien Féret
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rémy Vercoutre|GK|France|wiki=Rémy Vercoutre
+2|Nicolas Seube|MF|France|wiki=Nicolas Seube
+3|Yannick M'Bone|MF|France|wiki=Yannick M'Bone
+5|Alaeddine Yahia|DF|Tunisia|wiki=Alaeddine Yahia
+7|Nicolas Benezet|MF|France|wiki=Nicolas Benezet|club=Évian
+9|Sloan Privat|FW|French Guiana|wiki=Sloan Privat|club=Gent
+10|Lenny Nangis|FW|France|wiki=Lenny Nangis
+11|Bengali-Fodé Koita|FW|France|wiki=Bengali-Fodé Koita
+12|Dennis Appiah|DF|France|wiki=Dennis Appiah
+14|Emiliano Sala|FW|Argentina|wiki=Emiliano Sala|club=Bordeaux
+15|Emmanuel Imorou|DF|Benin|wiki=Emmanuel Imorou
+16|Damien Perquis|GK|France|wiki=Damien Perquis (footballer, born 1986)
+17|N'Golo Kanté|MF|France|wiki=N'Golo Kanté
+18|Jordan Adéoti|MF|Benin|wiki=Jordan Adéoti
+19|Felipe Saad|DF|Brazil|wiki=Felipe Saad
+20|Hervé Bazile|FW|France|wiki=Hervé Bazile
+21|José Saez|MF|France|wiki=José Saez
+22|Alexandre Raineau|DF|France|wiki=Alexandre Raineau
+23|Jean Calvé|DF|France|wiki=Jean Calvé
+25|Julien Féret|MF|France|wiki=Julien Féret
+26|Jonathan Beaulieu|MF|France|wiki=Jonathan Beaulieu
+27|Thomas Lemar|MF|France|wiki=Thomas Lemar
+28|Damien Da Silva|DF|France|wiki=Damien Da Silva
+29|Yrondu Musavu-King|DF|Gabon|wiki=Yrondu Musavu-King
+30|Paul Reulet|GK|France|wiki=Paul Reulet
+[loaned-out]
+7|Mathieu Duhamel|FW|France|wiki=Mathieu Duhamel|club=Évian Thonon Gaillard F.C.
+13|Jean-Jacques Pierre|DF|Haiti|wiki=Jean-Jacques Pierre|club=Angers SCO
+24|Florian Raspentino|FW|France|wiki=Florian Raspentino|club=Dijon FCO

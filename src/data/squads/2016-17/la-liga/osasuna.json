@@ -1,0 +1,167 @@
+{
+  "season": "2016-17",
+  "competition": "la-liga",
+  "team": "osasuna",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_CA_Osasuna_season",
+  "verified": false,
+  "captain": "5n7vd7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "m2ddyx",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "eeaarc",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "29bs4s",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5n7vd7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2prby7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tk3y44",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "yrbk7q",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "xgkehc",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hb624t",
+      "status": "squad",
+      "otherClub": "Deportivo La Coruña"
+    },
+    {
+      "number": 10,
+      "player": "d2wynd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "22x4f9",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "dmy6mw",
+      "status": "squad",
+      "otherClub": "Newcastle United",
+      "otherTeam": "newcastle-united"
+    },
+    {
+      "number": 13,
+      "player": "qsvra8",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "cgpsb3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "tq49yh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "3s993z",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xyn4bp",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "g47d56",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "z2mczc",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "zhsdg8",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "35a8qc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "jgttsf",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "9vjnt3",
+      "status": "squad",
+      "otherClub": "Real Betis",
+      "otherTeam": "betis"
+    },
+    {
+      "number": 24,
+      "player": "hzaf2h",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jh5h97",
+      "status": "squad",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 31,
+      "player": "7mreer",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "7js5eq",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "nsah3k",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "wwhfqs",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "m93n4r",
+      "status": "squad"
+    }
+  ]
+}

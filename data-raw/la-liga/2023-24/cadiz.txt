@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_C%C3%A1diz_CF_season
+# verified: false
+# captain: Conan Ledesma
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Conan Ledesma|GK|Argentina|wiki=Conan Ledesma
+2|Joseba Zaldúa|DF|Spain|wiki=Joseba Zaldúa
+3|Fali|DF|Spain|wiki=Fali (footballer, born 1993)
+4|Rubén Alcaraz|MF|Spain|wiki=Rubén Alcaraz
+5|Víctor Chust|DF|Spain|wiki=Víctor Chust
+6|Diadie Samassékou|MF|Mali|wiki=Diadie Samassékou|club=TSG Hoffenheim
+7|Rubén Sobrino|FW|Spain|wiki=Rubén Sobrino
+8|Álex Fernández|MF|Spain|wiki=Álex Fernández (footballer, born 1992)
+9|Juanmi|FW|Spain|wiki=Juanmi (footballer, born 1993)|club=Real Betis
+10|Brian Ocampo|FW|Uruguay|wiki=Brian Ocampo
+11|Iván Alejo|FW|Spain|wiki=Iván Alejo
+12|Rominigue Kouamé|MF|Mali|wiki=Rominigue Kouamé
+13|David Gil|GK|Spain|wiki=David Gil (footballer)
+14|Momo Mbaye|DF|Senegal|wiki=Momo Mbaye
+15|Javi Hernández|DF|Spain|wiki=Javi Hernández (footballer, born 1998)|club=Leganés
+16|Chris Ramos|FW|Spain|wiki=Chris Ramos
+17|Gonzalo Escalante|MF|Argentina|wiki=Gonzalo Escalante
+18|Darwin Machís|FW|Venezuela|wiki=Darwin Machís|club=Valladolid
+19|Sergi Guardiola|FW|Spain|wiki=Sergi Guardiola
+20|Iza Carcelén|DF|Spain|wiki=Isaac Carcelén
+21|Roger Martí|FW|Spain|wiki=Roger Martí
+22|Jorge Meré|DF|Spain|wiki=Jorge Meré|club=América
+23|Luis Hernández|DF|Spain|wiki=Luis Hernández (footballer, born 1989)
+24|Aiham Ousou|DF|Syria|wiki=Aiham Ousou|club=Slavia Prague
+25|Maxi Gómez|FW|Uruguay|wiki=Maxi Gómez|club=Trabzonspor
+27|Robert Navarro|MF|Spain|wiki=Robert Navarro (footballer)|club=Real Sociedad
+33|Lucas Pires|DF|Brazil|wiki=Lucas Pires (footballer)|club=Santos
+-|Fede San Emeterio|MF|Spain|wiki=Fede San Emeterio
+-|José Mari|MF|Spain|wiki=José Mari (footballer, born 1987)
+[loaned-out]
+-|Álvaro Bastida|MF|Spain|wiki=Álvaro Bastida|club=Atlético Sanluqueño
+-|Álvaro Jiménez|FW|Spain|wiki=Álvaro Jiménez (Spanish footballer)|club=Tenerife
+-|Carlos García-Die|DF|Spain|wiki=Carlos García-Die|club=Córdoba
+-|Francisco Mwepu|MF|Zambia|wiki=Francisco Mwepu|club=Atlético Sanluqueño
+-|Martín Calderón|MF|Spain|wiki=Martín Calderón (footballer, born 1999)|club=Atlético Sanluqueño
+-|Peru Ruiz|FW|Spain|wiki=Peru Ruiz Irisarri|club=Real Unión
+-|Rafa Llorente|FW|Spain|wiki=Rafa Llorente|club=Linares
+-|Santiago Arzamendia|DF|Paraguay|wiki=Santiago Arzamendia|club=Cerro Porteño
+-|Tomás Alarcón|MF|Chile|wiki=Tomás Alarcón|club=Cartagena

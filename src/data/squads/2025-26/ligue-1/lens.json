@@ -1,0 +1,244 @@
+{
+  "season": "2025-26",
+  "competition": "ligue-1",
+  "team": "lens",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_RC_Lens_season",
+  "verified": false,
+  "captain": "gxcb4y",
+  "entries": [
+    {
+      "number": 1,
+      "player": "92nkdf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "mw25z5",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "b5xp74",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "awrwy8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jtyzd6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gxcb4y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "naybc9",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "7tnxan",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "7akpw3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ehwyvf",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "b49s75",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "t8hntd",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "h65cdn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2vmbmc",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rnned4",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9jv43r",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "d9njxj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pwp3wm",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 24,
+      "player": "kv6vbt",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "naemac",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "qedhad",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xwbqfa",
+      "status": "squad",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": 28,
+      "player": "rptmv6",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "gykj86",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "tcvbwy",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "pbmxc5",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "8ae28d",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "dxmp5w",
+      "status": "squad"
+    },
+    {
+      "number": 60,
+      "player": "jkfe33",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3tbgvt",
+      "status": "loaned-out",
+      "otherClub": "Panathinaikos"
+    },
+    {
+      "number": null,
+      "player": "7zzc5y",
+      "status": "loaned-out",
+      "otherClub": "Al-Taawoun"
+    },
+    {
+      "number": null,
+      "player": "3t9sy7",
+      "status": "loaned-out",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": null,
+      "player": "twzjxq",
+      "status": "loaned-out",
+      "otherClub": "Boulogne",
+      "otherTeam": "boulogne"
+    },
+    {
+      "number": null,
+      "player": "p4bzwq",
+      "status": "loaned-out",
+      "otherClub": "Angers",
+      "otherTeam": "angers"
+    },
+    {
+      "number": null,
+      "player": "4afd4c",
+      "status": "loaned-out",
+      "otherClub": "Angers",
+      "otherTeam": "angers"
+    },
+    {
+      "number": null,
+      "player": "wyreb3",
+      "status": "loaned-out",
+      "otherClub": "BK Häcken"
+    },
+    {
+      "number": null,
+      "player": "k56mkg",
+      "status": "loaned-out",
+      "otherClub": "Sparta Prague"
+    },
+    {
+      "number": null,
+      "player": "ew2nme",
+      "status": "loaned-out",
+      "otherClub": "Quevilly-Rouen"
+    },
+    {
+      "number": null,
+      "player": "z2de7y",
+      "status": "loaned-out",
+      "otherClub": "Padova",
+      "otherTeam": "padova"
+    },
+    {
+      "number": null,
+      "player": "v56xkv",
+      "status": "loaned-out",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    },
+    {
+      "number": null,
+      "player": "xbfach",
+      "status": "loaned-out",
+      "otherClub": "Caen",
+      "otherTeam": "caen"
+    },
+    {
+      "number": null,
+      "player": "esc9xy",
+      "status": "loaned-out",
+      "otherClub": "Francs Borains"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Borussia_Dortmund_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Stefan Klos|GK|Germany|wiki=Stefan Klos
+2|Knut Reinhardt|MF|Germany|wiki=Knut Reinhardt
+3|Bodo Schmidt|DF|Germany|wiki=Bodo Schmidt
+4|Steffen Freund|MF|Germany|wiki=Steffen Freund
+5|Júlio César|DF|Brazil|wiki=Júlio César (footballer, born 1963)
+6|Matthias Sammer|DF|Germany|wiki=Matthias Sammer
+7|Stefan Reuter|DF|Germany|wiki=Stefan Reuter
+8|Michael Zorc|MF|Germany|wiki=Michael Zorc
+9|Stéphane Chapuisat|FW|Switzerland|wiki=Stéphane Chapuisat
+10|Andreas Möller|MF|Germany|wiki=Andreas Möller
+11|Heiko Herrlich|FW|Germany|wiki=Heiko Herrlich
+12|Wolfgang De Beer|GK|Germany|wiki=Wolfgang De Beer
+13|Karl-Heinz Riedle|FW|Germany|wiki=Karl-Heinz Riedle
+14|Patrik Berger|MF|Czech Republic|wiki=Patrik Berger
+15|Jürgen Kohler|DF|Germany|wiki=Jürgen Kohler
+16|Martin Kree|DF|Germany|wiki=Martin Kree
+17|Jörg Heinrich|DF|Germany|wiki=Jörg Heinrich
+18|Lars Ricken|MF|Germany|wiki=Lars Ricken
+20|Günter Kutowski|DF|Germany|wiki=Günter Kutowski
+21|Carsten Wolters|DF|Germany|wiki=Carsten Wolters
+22|Ibrahim Tanko|FW|Ghana|wiki=Ibrahim Tanko
+23|René Tretschok|MF|Germany|wiki=René Tretschok
+24|Thomas Franck|MF|Germany|wiki=Thomas Franck (footballer)
+27|Rubén Sosa|FW|Uruguay|wiki=Rubén Sosa
+[left]
+19|Marco Kurz|DF|Germany|wiki=Marco Kurz|club=Schalke
+25|Ned Zelic|DF|Australia|wiki=Ned Zelic|club=Queens Park Rangers
+26|Marc Arnold|MF|South Africa|wiki=Marc Arnold|club=Hertha Berlin

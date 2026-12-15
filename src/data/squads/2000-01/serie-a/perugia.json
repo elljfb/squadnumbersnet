@@ -1,0 +1,175 @@
+{
+  "season": "2000-01",
+  "competition": "serie-a",
+  "team": "perugia",
+  "source": "https://it.wikipedia.org/wiki/Associazione_Calcio_Perugia_2000-2001",
+  "verified": false,
+  "captain": "nhpbgj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "cv3hfm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "3279av",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pycn88",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9dvwdq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "yvmweb",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "wa9nak",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "epd6hn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qe7h9b",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "44mt23",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mh5wdx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "a4tbmz",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "w5vvnj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8pjsry",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "nm6tkt",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zebps6",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "eh4n28",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "v76rrp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "hqk84e",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rj6xdc",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nhpbgj",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "5vrejm",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "qxrgwv",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "92mceh",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "n3jke8",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ak7nz2",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "74b7qy",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "de77d6",
+      "status": "squad"
+    },
+    {
+      "number": 76,
+      "player": "gnmx2j",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "jjtx8c",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "aqrs3e",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "bbw6vv",
+      "status": "left"
+    },
+    {
+      "number": 14,
+      "player": "sshe8j",
+      "status": "left"
+    },
+    {
+      "number": 19,
+      "player": "663tmf",
+      "status": "left"
+    }
+  ]
+}

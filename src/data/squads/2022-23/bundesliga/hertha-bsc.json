@@ -1,0 +1,241 @@
+{
+  "season": "2022-23",
+  "competition": "bundesliga",
+  "team": "hertha-bsc",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Hertha_BSC_season",
+  "verified": false,
+  "captain": "sbebme",
+  "entries": [
+    {
+      "number": 1,
+      "player": "cewb37",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "sbebme",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wgaw6h",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "q8fhb8",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "yt654d",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "x95sr9",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "f2x7q7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "nv8ds2",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5gxs5d",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nt5bxf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qbpegz",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "vp9wvt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "vxkkz8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3xkec4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "pywgxa",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "bg87mp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8cy9se",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "y3xwqa",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8f5w4y",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "rdjcj3",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xbp5ke",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "d9rqhd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ksnbfp",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "8kyx5s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "g5rstf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "zdawq6",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "j8x4hb",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "y9qmva",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "efwmdg",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "xynsxd",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "tke488",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "n32hpx",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "39xnfg",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "m8q6qe",
+      "status": "squad",
+      "otherClub": "Birmingham City",
+      "otherTeam": "birmingham-city"
+    },
+    {
+      "number": 35,
+      "player": "fp765r",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "vm3c6t",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "583bzf",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "q24a8n",
+      "status": "squad",
+      "otherClub": "CSKA Moscow"
+    },
+    {
+      "number": 41,
+      "player": "wjr6gv",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "2j9dt4",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "3gngch",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "qpn8w6",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "2hjt2z",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "jrnjmf",
+      "status": "left",
+      "otherClub": "Schalke 04",
+      "otherTeam": "schalke-04"
+    },
+    {
+      "number": null,
+      "player": "mmbtw4",
+      "status": "left",
+      "otherClub": "Estudiantes"
+    }
+  ]
+}

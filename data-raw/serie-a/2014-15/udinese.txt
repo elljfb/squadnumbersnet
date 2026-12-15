@@ -1,0 +1,53 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Udinese_Calcio_season
+# verified: false
+# captain: Antonio Di Natale
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Željko Brkić|GK|Serbia|wiki=Željko Brkić
+2|Molla Wagué|DF|Mali|wiki=Molla Wagué|club=Granada
+3|Masahudu Alhassan|DF|Ghana|wiki=Masahudu Alhassan
+4|Naldo|DF|Brazil|wiki=Naldo (footballer, born 1988)
+5|Danilo|DF|Brazil|wiki=Danilo Larangeira
+6|Allan|MF|Brazil|wiki=Allan (footballer, born 1991)
+7|Emmanuel Agyemang-Badu|MF|Ghana|wiki=Emmanuel Agyemang-Badu
+8|Bruno Fernandes|MF|Portugal|wiki=Bruno Fernandes (footballer, born 1994)
+9|Nicolás López|FW|Uruguay|wiki=Nicolás López (footballer, born 1993)
+9|Stipe Perica|FW|Croatia|wiki=Stipe Perica
+10|Antonio Di Natale|FW|Italy|wiki=Antonio Di Natale
+11|Maurizio Domizzi|DF|Italy|wiki=Maurizio Domizzi
+13|Alexis Zapata|MF|Colombia|wiki=Alexis Zapata
+14|Nicola Belmonte|DF|Italy|wiki=Nicola Belmonte
+15|Paweł Bochniewicz|DF|Poland|wiki=Paweł Bochniewicz
+16|Douglas Santos|DF|Brazil|wiki=Douglas Santos (footballer, born 1994)
+17|Albert Riera|MF|Spain|wiki=Albert Riera
+18|Igor Bubnjić|DF|Croatia|wiki=Igor Bubnjić
+19|Guilherme|MF|Brazil|wiki=Guilherme dos Santos Torres
+20|Jaime Romero|MF|Spain|wiki=Jaime Romero
+21|Edenílson|DF|Brazil|wiki=Edenílson
+21|Melker Hallberg|MF|Sweden|wiki=Melker Hallberg
+22|Simone Scuffet|GK|Italy|wiki=Simone Scuffet
+23|Jadson|MF|Brazil|wiki=Jadson Alves dos Santos
+24|Luis Muriel|FW|Colombia|wiki=Luis Muriel
+25|Andrea Coda|DF|Italy|wiki=Andrea Coda
+26|Giovanni Pasquale|DF|Italy|wiki=Giovanni Pasquale
+27|Silvan Widmer|DF|Switzerland|wiki=Silvan Widmer
+29|Alexandre Coeff|DF|France|wiki=Alexandre Coeff
+30|Ivan Kelava|GK|Croatia|wiki=Ivan Kelava
+32|Davide Faraoni|DF|Italy|wiki=Davide Faraoni
+33|Orestis Karnezis|GK|Greece|wiki=Orestis Karnezis
+33|Panagiotis Kone|MF|Greece|wiki=Panagiotis Kone
+34|Gabriel Silva|DF|Brazil|wiki=Gabriel Silva (footballer, born 1991)
+49|Simone Pontisso|MF|Italy|wiki=Simone Pontisso
+66|Giampiero Pinzi|MF|Italy|wiki=Giampiero Pinzi
+75|Thomas Heurtaux|DF|France|wiki=Thomas Heurtaux
+77|Cyril Théréau|FW|France|wiki=Cyril Théréau
+82|Alexandre Geijo|FW|Spain|wiki=Alexandre Geijo
+88|Frano Mlinar|MF|Croatia|wiki=Frano Mlinar
+89|Iván Piris|DF|Paraguay|wiki=Iván Piris|club=Deportivo Maldonado
+90|Daniele Mori|DF|Italy|wiki=Daniele Mori
+94|Piotr Zieliński|MF|Poland|wiki=Piotr Zieliński
+94|Rodrigo Aguirre|FW|Uruguay|wiki=Rodrigo Aguirre
+95|Lucas Evangelista|MF|Brazil|wiki=Lucas Evangelista
+96|Nabil Jaadi|MF|Morocco|wiki=Nabil Jaadi
+97|Alex Meret|GK|Italy|wiki=Alex Meret
+99|Francesco Benussi|GK|Italy|wiki=Francesco Benussi

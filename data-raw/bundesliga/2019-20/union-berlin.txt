@@ -1,0 +1,51 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_1._FC_Union_Berlin_season
+# verified: false
+# captain: Christopher Trimmel
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rafał Gikiewicz|GK|Poland|wiki=Rafał Gikiewicz
+3|Neven Subotić|DF|Serbia|wiki=Neven Subotić
+4|Lars Dietz|DF|Germany|wiki=Lars Dietz|club=FC Viktoria Köln
+5|Marvin Friedrich|DF|Germany|wiki=Marvin Friedrich
+6|Julian Ryerson|MF|Norway|wiki=Julian Ryerson
+7|Akaki Gogia|MF|Germany|wiki=Akaki Gogia
+7|Marcel Hartel|MF|Germany|wiki=Marcel Hartel
+8|Joshua Mees|MF|Germany|wiki=Joshua Mees
+9|Sebastian Polter|FW|Germany|wiki=Sebastian Polter
+10|Sebastian Andersson|FW|Sweden|wiki=Sebastian Andersson
+11|Anthony Ujah|FW|Nigeria|wiki=Anthony Ujah
+12|Jakob Busk|GK|Denmark|wiki=Jakob Busk
+13|Peter Kurzweg|DF|Germany|wiki=Peter Kurzweg
+14|Ken Reichel|DF|Germany|wiki=Ken Reichel
+15|Marc Torrejón|DF|Spain|wiki=Marc Torrejón
+15|Marius Bülter|FW|Germany|wiki=Marius Bülter|club=1. FC Magdeburg
+16|Laurenz Dehl|FW|Germany|wiki=Laurenz Dehl
+17|Carlos Mané|FW|Portugal|wiki=Carlos Mané|club=Sporting CP
+17|Florian Flecker|MF|Austria|wiki=Florian Flecker
+18|Nicolai Rapp|DF|Germany|wiki=Nicolai Rapp|club=SV Darmstadt 98
+18|Yunus Mallı|MF|Turkey|wiki=Yunus Mallı|club=VfL Wolfsburg
+19|Florian Hübner|DF|Germany|wiki=Florian Hübner
+20|Suleiman Abdullahi|FW|Nigeria|wiki=Suleiman Abdullahi
+21|Grischa Prömel|MF|Germany|wiki=Grischa Prömel
+23|Felix Kroos|MF|Germany|wiki=Felix Kroos
+24|Manuel Schmiedebach|MF|Germany|wiki=Manuel Schmiedebach
+25|Christopher Lenz|DF|Germany|wiki=Christopher Lenz
+26|Julius Kade|MF|Germany|wiki=Julius Kade
+27|Eroll Zejnullahu|MF|Kosovo|wiki=Eroll Zejnullahu
+27|Sheraldo Becker|FW|Netherlands|wiki=Sheraldo Becker
+28|Christopher Trimmel|DF|Austria|wiki=Christopher Trimmel
+29|Michael Parensen|DF|Germany|wiki=Michael Parensen
+30|Lennart Moser|GK|Germany|wiki=Lennart Moser|club=FC Energie Cottbus
+30|Robert Andrich|MF|Germany|wiki=Robert Andrich
+31|Berkan Taz|MF|Turkey|wiki=Berkan Taz|club=FC Energie Cottbus
+31|Keven Schlotterbeck|DF|Germany|wiki=Keven Schlotterbeck|club=SC Freiburg
+32|Marcus Ingvartsen|FW|Denmark|wiki=Marcus Ingvartsen
+32|Robert Žulj|MF|Austria|wiki=Robert Žulj|club=1899 Hoffenheim
+33|Lennard Maloney|DF|United States|wiki=Lennard Maloney|club=Chemnitzer FC
+34|Christian Gentner|MF|Germany|wiki=Christian Gentner
+34|Fabian Schönheim|DF|Germany|wiki=Fabian Schönheim
+35|Moritz Nicolas|GK|Germany|wiki=Moritz Nicolas|club=Borussia Mönchengladbach
+36|Cihan Kahraman|DF|Turkey|wiki=Cihan Kahraman
+39|Leo Oppermann|GK|Germany|wiki=Leo Oppermann
+40|Maurice Arcones|MF|Germany|wiki=Maurice Arcones
+-|Tim Maciejewski|FW|Germany|wiki=Tim Maciejewski

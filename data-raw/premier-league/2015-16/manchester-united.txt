@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David de Gea|GK|Spain|wiki=David de Gea
+4|Phil Jones|DF|England|wiki=Phil Jones (footballer, born 1992)
+5|Marcos Rojo|DF|Argentina|wiki=Marcos Rojo
+6|Jonny Evans|DF|Northern Ireland|wiki=Jonny Evans
+7|Memphis Depay|FW|Netherlands|wiki=Memphis Depay
+8|Juan Mata|MF|Spain|wiki=Juan Mata
+9|Anthony Martial|FW|France|wiki=Anthony Martial
+10|Wayne Rooney|FW|England|wiki=Wayne Rooney
+11|Adnan Januzaj|MF|Belgium|wiki=Adnan Januzaj
+12|Chris Smalling|DF|England|wiki=Chris Smalling
+13|Anders Lindegaard|GK|Denmark|wiki=Anders Lindegaard
+14|Javier Hernández|FW|Mexico|wiki=Javier Hernández
+16|Michael Carrick|MF|England|wiki=Michael Carrick
+17|Daley Blind|MF|Netherlands|wiki=Daley Blind
+18|Ashley Young|MF|England|wiki=Ashley Young
+19|James Wilson|FW|England|wiki=James Wilson (footballer, born 1995)
+20|Sergio Romero|GK|Argentina|wiki=Sergio Romero
+21|Ander Herrera|MF|Spain|wiki=Ander Herrera
+22|Nick Powell|MF|England|wiki=Nick Powell
+23|Luke Shaw|DF|England|wiki=Luke Shaw
+25|Antonio Valencia|MF|Ecuador|wiki=Antonio Valencia
+27|Marouane Fellaini|MF|Belgium|wiki=Marouane Fellaini
+28|Morgan Schneiderlin|MF|France|wiki=Morgan Schneiderlin
+30|Guillermo Varela|MF|Uruguay|wiki=Guillermo Varela
+31|Bastian Schweinsteiger|MF|Germany|wiki=Bastian Schweinsteiger
+33|Paddy McNair|DF|Northern Ireland|wiki=Paddy McNair
+34|Dean Henderson|GK|England|wiki=Dean Henderson
+35|Jesse Lingard|MF|England|wiki=Jesse Lingard
+36|Matteo Darmian|DF|Italy|wiki=Matteo Darmian
+37|Donald Love|DF|Scotland|wiki=Donald Love
+38|Axel Tuanzebe|DF|England|wiki=Axel Tuanzebe
+39|Marcus Rashford|FW|England|wiki=Marcus Rashford
+40|Joel Castro Pereira|GK|Portugal|wiki=Joel Castro Pereira
+41|Regan Poole|DF|Wales|wiki=Regan Poole
+42|Tyler Blackett|DF|England|wiki=Tyler Blackett
+43|Cameron Borthwick-Jackson|DF|England|wiki=Cameron Borthwick-Jackson
+44|Andreas Pereira|MF|Brazil|wiki=Andreas Pereira
+45|Sean Goss|MF|England|wiki=Sean Goss
+46|Joe Rothwell|MF|England|wiki=Joe Rothwell
+47|James Weir|MF|England|wiki=James Weir (footballer)
+48|Will Keane|FW|England|wiki=Will Keane
+49|Joe Riley|MF|England|wiki=Joe Riley (footballer, born 1996)
+50|Sam Johnstone|GK|England|wiki=Sam Johnstone
+51|Timothy Fosu-Mensah|DF|Netherlands|wiki=Timothy Fosu-Mensah
+52|Ro-Shaun Williams|DF|England|wiki=Ro-Shaun Williams

@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Southampton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Alex McCarthy|GK|England|wiki=Alex McCarthy
+2|Cédric Soares|DF|Portugal|wiki=Cédric Soares
+3|Maya Yoshida|DF|Japan|wiki=Maya Yoshida
+4|Jannik Vestergaard|DF|Denmark|wiki=Jannik Vestergaard
+5|Jack Stephens|DF|England|wiki=Jack Stephens (footballer)
+7|Shane Long|FW|Republic of Ireland|wiki=Shane Long
+9|Danny Ings|FW|England|wiki=Danny Ings
+10|Ché Adams|FW|England|wiki=Ché Adams
+12|Moussa Djenepo|MF|Mali|wiki=Moussa Djenepo
+14|Oriol Romeu|MF|Spain|wiki=Oriol Romeu
+16|James Ward-Prowse|MF|England|wiki=James Ward-Prowse
+17|Stuart Armstrong|MF|Scotland|wiki=Stuart Armstrong
+19|Sofiane Boufal|MF|Morocco|wiki=Sofiane Boufal
+20|Michael Obafemi|FW|Republic of Ireland|wiki=Michael Obafemi
+21|Ryan Bertrand|DF|England|wiki=Ryan Bertrand
+22|Nathan Redmond|FW|England|wiki=Nathan Redmond
+23|Pierre-Emile Højbjerg|MF|Denmark|wiki=Pierre-Emile Højbjerg
+24|Kyle Walker-Peters|DF|England|wiki=Kyle Walker-Peters
+27|Will Smallbone|MF|Republic of Ireland|wiki=Will Smallbone
+28|Angus Gunn|GK|England|wiki=Angus Gunn
+29|Jake Vokins|DF|England|wiki=Jake Vokins
+35|Jan Bednarek|DF|Poland|wiki=Jan Bednarek (footballer)
+36|Jacob Maddox|MF|England|wiki=Jacob Maddox
+38|Kevin Danso|DF|Austria|wiki=Kevin Danso
+40|Dan N'Lundulu|FW|England|wiki=Dan N'Lundulu
+41|Harry Lewis|GK|England|wiki=Harry Lewis (footballer, born 1997)
+43|Yan Valery|DF|France|wiki=Yan Valery
+45|Sam McQueen|DF|England|wiki=Sam McQueen
+47|Will Ferry|MF|Republic of Ireland
+52|Nathan Tella|MF|England|wiki=Nathan Tella
+64|Alex Jankewitz|MF|Switzerland|wiki=Alex Jankewitz

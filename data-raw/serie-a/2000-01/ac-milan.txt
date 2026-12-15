@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_AC_Milan_season
+# verified: false
+# captain: Paolo Maldini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sebastiano Rossi|GK|Italy|wiki=Sebastiano Rossi
+2|Thomas Helveg|DF|Denmark|wiki=Thomas Helveg
+3|Paolo Maldini|DF|Italy|wiki=Paolo Maldini
+4|Demetrio Albertini|MF|Italy|wiki=Demetrio Albertini
+5|Alessandro Costacurta|DF|Italy|wiki=Alessandro Costacurta
+7|Andriy Shevchenko|FW|Ukraine|wiki=Andriy Shevchenko
+8|Gennaro Gattuso|MF|Italy|wiki=Gennaro Gattuso
+9|Gianni Comandini|FW|Italy|wiki=Gianni Comandini
+10|Zvonimir Boban|MF|Croatia|wiki=Zvonimir Boban
+11|José Mari|FW|Spain|wiki=José Mari (footballer, born 1978)
+12|Christian Abbiati|GK|Italy|wiki=Christian Abbiati
+13|Kakha Kaladze|DF|Georgia|wiki=Kakha Kaladze
+16|Fernando Redondo|MF|Argentina|wiki=Fernando Redondo
+18|Leonardo|MF|Brazil|wiki=Leonardo Araújo
+19|José Chamot|DF|Argentina|wiki=José Chamot
+20|Oliver Bierhoff|FW|Germany|wiki=Oliver Bierhoff
+21|Federico Giunti|MF|Italy|wiki=Federico Giunti
+23|Massimo Ambrosini|MF|Italy|wiki=Massimo Ambrosini
+24|Guly|MF|Argentina|wiki=Andrés Guglielminpietro
+25|Roque Júnior|DF|Brazil|wiki=Roque Júnior
+26|Luigi Sala|DF|Italy|wiki=Luigi Sala
+27|Serginho|DF|Brazil|wiki=Serginho (footballer, born 1971)
+29|Marco Donadel|MF|Italy|wiki=Marco Donadel
+31|Lorenzo Rossetti|MF|Italy|wiki=Lorenzo Rossetti
+32|Dida|GK|Brazil|wiki=Dida (footballer, born 1973)
+33|Ibrahim Ba|MF|France|wiki=Ibrahim Ba
+36|Michele Ferri|DF|Italy|wiki=Michele Ferri
+40|Valerio Fiori|GK|Italy|wiki=Valerio Fiori
+41|Saudati|FW|Italy|wiki=Luca Saudati
+55|Pablo García|MF|Uruguay|wiki=Pablo Gabriel García
+77|Francesco Coco|DF|Italy|wiki=Francesco Coco
+79|Daniele Daino|DF|Italy|wiki=Daniele Daino
+-|Brncic|MF|Croatia|wiki=Drazen Brncic
+-|Julio Cesar|DF|Brazil|wiki=Julio Cesar Santos Correia

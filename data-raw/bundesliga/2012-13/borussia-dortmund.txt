@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Borussia_Dortmund_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Roman Weidenfeller|GK|Germany|wiki=Roman Weidenfeller
+2|Julian Koch|DF|Germany|wiki=Julian Koch|club=MSV Duisburg
+3|Marc Hornschuh|DF|Germany|wiki=Marc Hornschuh
+4|Neven Subotić|DF|Serbia|wiki=Neven Subotić
+5|Sebastian Kehl|MF|Germany|wiki=Sebastian Kehl
+6|Florian Kringe|MF|Germany|wiki=Florian Kringe
+6|Sven Bender|MF|Germany|wiki=Sven Bender
+7|Moritz Leitner|MF|Germany|wiki=Moritz Leitner
+8|Antônio da Silva|MF|Brazil|wiki=Antônio da Silva (footballer)
+8|İlkay Gündoğan|MF|Germany|wiki=İlkay Gündoğan
+9|Robert Lewandowski|FW|Poland|wiki=Robert Lewandowski
+10|Mario Götze|MF|Germany|wiki=Mario Götze
+11|Marco Reus|FW|Germany|wiki=Marco Reus
+15|Mats Hummels|DF|Germany|wiki=Mats Hummels
+16|Jakub Błaszczykowski|MF|Poland|wiki=Jakub Błaszczykowski
+18|Lucas Barrios|FW|Paraguay|wiki=Lucas Barrios
+18|Nuri Şahin|MF|Turkey|wiki=Nuri Şahin
+19|Kevin Großkreutz|MF|Germany|wiki=Kevin Großkreutz
+20|Mitchell Langerak|GK|Australia|wiki=Mitchell Langerak
+21|Oliver Kirch|DF|Germany|wiki=Oliver Kirch
+22|Patrick Owomoyela|DF|Germany|wiki=Patrick Owomoyela
+23|Julian Schieber|FW|Germany|wiki=Julian Schieber
+23|Shinji Kagawa|MF|Japan|wiki=Shinji Kagawa
+24|Chris Löwe|DF|Germany|wiki=Chris Löwe
+25|Thomas Meißner|DF|Germany|wiki=Thomas Meißner
+26|Łukasz Piszczek|DF|Poland|wiki=Łukasz Piszczek
+27|Felipe Santana|DF|Brazil|wiki=Felipe Santana
+28|Mustafa Amini|MF|Australia|wiki=Mustafa Amini
+29|Marcel Schmelzer|DF|Germany|wiki=Marcel Schmelzer
+31|Marvin Bakalorz|MF|Germany|wiki=Marvin Bakalorz
+32|Leonardo Bittencourt|MF|Germany|wiki=Leonardo Bittencourt
+33|Zlatan Alomerović|GK|Germany|wiki=Zlatan Alomerović
+34|Marvin Ducksch|FW|Germany|wiki=Marvin Ducksch
+35|Jonas Hofmann|MF|Germany|wiki=Jonas Hofmann
+37|Terrence Boyd|FW|United States|wiki=Terrence Boyd
+38|Bálint Bajner|MF|Hungary|wiki=Bálint Bajner
+41|Johannes Focher|GK|Germany|wiki=Johannes Focher
+-|Daniel Ginczek|FW|Germany|wiki=Daniel Ginczek|club=FC St. Pauli
+-|Dimitar Rangelov|FW|Bulgaria|wiki=Dimitar Rangelov|club=Luzern
+-|Ivan Perišić|MF|Croatia|wiki=Ivan Perišić
+-|Lasse Sobiech|DF|Germany|wiki=Lasse Sobiech|club=Greuther Fürth
+-|Marco Stiepermann|FW|Germany|wiki=Marco Stiepermann|club=Energie Cottbus

@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_M%C3%A1laga_CF_season
+# verified: false
+# captain: Carlos Kameni
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Carlos Kameni|GK|Cameroon|wiki=Carlos Kameni
+2|Bakary Koné|DF|Burkina Faso|wiki=Bakary Koné
+3|Weligton|DF|Brazil|wiki=Weligton Oliveira
+4|Mikel Villanueva|DF|Venezuela|wiki=Mikel Villanueva
+5|Diego Llorente|DF|Spain|wiki=Diego Llorente|club=Real Madrid
+6|Ignacio Camacho|MF|Spain|wiki=Ignacio Camacho
+7|Juan Carlos|MF|Spain|wiki=Juan Carlos (footballer, born 1990)|club=Braga
+8|Michael Santos|FW|Uruguay|wiki=Michael Santos (footballer)
+9|Charles|FW|Brazil|wiki=Charles (footballer, born 1984)
+10|Juanpi|MF|Venezuela|wiki=Juanpi
+11|Chory Castro|MF|Uruguay|wiki=Chory Castro
+13|Denys Boyko|GK|Ukraine|wiki=Denys Boyko|club=Beşiktaş
+14|Recio|MF|Spain|wiki=Recio (footballer)
+15|Federico Ricca|DF|Uruguay|wiki=Federico Ricca
+16|Adalberto Peñaranda|MF|Venezuela|wiki=Adalberto Peñaranda|club=Watford
+17|Duda|MF|Portugal|wiki=Duda (Portuguese footballer)
+18|Roberto Rosales|DF|Venezuela|wiki=Roberto Rosales
+19|Sandro|FW|Spain|wiki=Sandro Ramírez
+20|Keko|MF|Spain|wiki=Keko (footballer, born 1991)
+21|Jony|MF|Spain|wiki=Jony Rodríguez
+22|Zdravko Kuzmanović|MF|Serbia|wiki=Zdravko Kuzmanović|club=Basel
+23|Miguel Torres|DF|Spain|wiki=Miguel Torres Gómez
+26|Youssef En-Nesyri|FW|Morocco|wiki=Youssef En-Nesyri
+27|Aarón Escandell|GK|Spain|wiki=Aarón Escandell
+29|Luis Muñoz|DF|Spain|wiki=José Luis Muñoz León
+31|Pablo Fornals|MF|Spain|wiki=Pablo Fornals
+39|Javi Ontiveros|MF|Spain|wiki=Javier Ontiveros

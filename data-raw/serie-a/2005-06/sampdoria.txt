@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_UC_Sampdoria_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Luca Castellazzi|GK|Italy|wiki=Luca Castellazzi
+2|Luca Calzolaio|DF|Italy|wiki=Luca Calzolaio
+3|Marco Zamboni|DF|Italy|wiki=Marco Zamboni|club=Reggina
+4|Sergio Volpi|MF|Italy|wiki=Sergio Volpi
+6|Bruno Mota|MF|Switzerland|wiki=Bruno Mota|club=Chiasso
+7|Andrea Gasbarroni|FW|Italy|wiki=Andrea Gasbarroni|club=Palermo
+8|Samuele Dalla Bona|MF|Italy|wiki=Samuele Dalla Bona|club=Milan
+9|Fabio Bazzani|FW|Italy|wiki=Fabio Bazzani
+10|Francesco Flachi|FW|Italy|wiki=Francesco Flachi
+11|Mattia Marchesetti|MF|Italy|wiki=Mattia Marchesetti|club=Cremonese
+12|Gianluca Di Gennaro|GK|Italy
+13|Vitali Kutuzov|FW|Belarus|wiki=Vitali Kutuzov
+14|Marcello Castellini|DF|Italy|wiki=Marcello Castellini
+15|Luigi Sala|DF|Italy|wiki=Luigi Sala
+16|Danilo Soddimo|MF|Italy|wiki=Danilo Soddimo
+17|Angelo Palombo|MF|Italy|wiki=Angelo Palombo
+18|Emiliano Bonazzoli|FW|Italy|wiki=Emiliano Bonazzoli|club=Reggina
+19|Giulio Falcone|DF|Italy|wiki=Giulio Falcone
+21|Francesco Antonioli|GK|Italy|wiki=Francesco Antonioli
+22|Max Tonetto|MF|Italy|wiki=Max Tonetto
+23|Paolo Castellazzi|MF|Italy|wiki=Paolo Castellazzi
+26|Marco Pisano|DF|Italy|wiki=Marco Pisano
+27|Corrado Colombo|FW|Italy|wiki=Corrado Colombo
+28|Mark Iuliano|DF|Italy|wiki=Mark Iuliano
+29|Gionata Mingozzi|MF|Italy|wiki=Gionata Mingozzi
+32|Simone Pavan|DF|Italy|wiki=Simone Pavan
+34|Aimo Diana|MF|Italy|wiki=Aimo Diana
+50|Pietro Arnulfo|FW|Italy|wiki=Pietro Arnulfo
+77|Cristian Zenoni|DF|Italy|wiki=Cristian Zenoni
+86|Michele Mangiapelo|GK|Italy|wiki=Michele Mangiapelo
+88|Salvatore Foti|FW|Italy|wiki=Salvatore Foti
+[left]
+6|Mark Edusei|MF|Ghana|wiki=Mark Edusei|club=Torino
+7|Thomas Job|MF|Cameroon|wiki=Thomas Job|club=Cremonese
+11|Marco Borriello|FW|Italy|wiki=Marco Borriello|club=Milan
+20|Lamberto Zauli|MF|Italy|wiki=Lamberto Zauli|club=Bologna
+40|Gennaro Delvecchio|MF|Italy|wiki=Gennaro Delvecchio|club=Lecce
+45|Ignazio Abate|MF|Italy|wiki=Ignazio Abate|club=Milan

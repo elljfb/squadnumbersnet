@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/1994%E2%80%9395_Coventry_City_F.C._season
+# verified: false
+# captain: Brian Borrows
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Steve Ogrizovic|GK|England|wiki=Steve Ogrizovic
+2|Brian Borrows|DF|England|wiki=Brian Borrows
+3|Steve Morgan|DF|England|wiki=Steve Morgan (footballer, born 1968)
+4|Julian Darby|MF|England|wiki=Julian Darby
+5|David Rennie|DF|Scotland|wiki=David Rennie (footballer)
+6|Steven Pressley|DF|Scotland|wiki=Steven Pressley
+7|Sean Flynn|MF|England|wiki=Sean Flynn (footballer)
+8|Roy Wegerle|FW|United States|wiki=Roy Wegerle
+9|Peter Ndlovu|FW|Zimbabwe|wiki=Peter Ndlovu
+10|Micky Quinn|FW|England|wiki=Micky Quinn
+11|Willie Boland|MF|Republic of Ireland|wiki=Willie Boland
+12|John Williams|FW|England|wiki=John Williams (footballer born 1968)
+13|Jonathan Gould|GK|Scotland|wiki=Jonathan Gould (goalkeeper)
+14|Leigh Jenkinson|MF|England|wiki=Leigh Jenkinson
+15|Paul Cook|MF|England|wiki=Paul Cook (footballer)
+16|Paul Williams|DF|England|wiki=Paul Williams (footballer born 1969)
+17|Ally Pickering|DF|England|wiki=Ally Pickering
+18|Sandy Robertson|MF|Scotland|wiki=Sandy Robertson (footballer born 1971)
+19|Dion Dublin|FW|England|wiki=Dion Dublin
+20|David Busst|DF|England|wiki=David Busst
+21|Tony Sheridan|MF|Republic of Ireland|wiki=Tony Sheridan (footballer)
+22|Gary Gillespie|DF|Scotland|wiki=Gary Gillespie
+23|Martin Davies|GK|Wales|wiki=Martin Davies (footballer born 1974)
+24|Cobi Jones|MF|United States|wiki=Cobi Jones
+25|Marcus Hall|DF|England|wiki=Marcus Hall
+26|Gavin O'Toole|MF|Republic of Ireland|wiki=Gavin O'Toole
+27|Mike Marsh|MF|England|wiki=Mike Marsh (footballer)
+28|Kevin Richardson|MF|England|wiki=Kevin Richardson (footballer)
+29|David Burrows|DF|England|wiki=David Burrows (footballer)
+30|John Filan|GK|Australia|wiki=John Filan
+31|Gordon Strachan|MF|Scotland|wiki=Gordon Strachan
+[left]
+6|Phil Babb|DF|Republic of Ireland|wiki=Phil Babb|club=Liverpool

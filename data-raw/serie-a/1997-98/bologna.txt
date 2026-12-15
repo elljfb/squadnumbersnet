@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/1997%E2%80%9398_Bologna_FC_1909_season
+# verified: false
+# captain: Roberto Baggio
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Francesco Antonioli|GK|Italy|wiki=Francesco Antonioli
+2|Daniele Carnasciali|DF|Italy|wiki=Daniele Carnasciali
+3|Michele Paramatti|DF|Italy|wiki=Michele Paramatti
+5|Giancarlo Marocchi|MF|Italy|wiki=Giancarlo Marocchi
+6|Paolo Cristallini|MF|Italy|wiki=Paolo Cristallini
+8|Massimo Brambilla|MF|Italy|wiki=Massimo Brambilla
+9|Igor Kolyvanov|FW|Russia|wiki=Igor Kolyvanov
+10|Roberto Baggio|FW|Italy|wiki=Roberto Baggio
+11|Oscar Magoni|MF|Italy|wiki=Oscar Magoni
+11|Oscar Magoni|MF|Italy|wiki=:it:Oscar Magoni
+12|Andrea Ferrari|GK|Italy
+12|Ferrari|GK|Italy
+13|Antonio Maschio|MF|Italy|wiki=Antonio Maschio
+13|Maschio|DF|Italy
+14|Igor Shalimov|MF|Russia|wiki=Igor Shalimov
+16|Carlo Nervo|MF|Italy|wiki=Carlo Nervo
+17|Antonio Foschini|MF|Italy|wiki=Antonio Foschini
+18|Davide Fontolan|MF|Italy|wiki=Davide Fontolan
+19|Kennet Andersson|FW|Sweden|wiki=Kennet Andersson
+20|Mauro Bonomi|DF|Italy|wiki=Mauro Bonomi
+21|Dall'Igna|FW|Italy
+21|Giovanni Dall'Igna|DF|Italy|wiki=Giovanni Dall'Igna
+22|Alex Brunner|GK|Italy|wiki=Alex Brunner
+23|Cristiano Pavone|DF|Italy|wiki=Cristiano Pavone
+24|Amedeo Mangone|DF|Italy|wiki=Amedeo Mangone
+25|Mohamed Kallon|FW|Sierra Leone|wiki=Mohamed Kallon
+27|Stefano Torrisi|DF|Italy|wiki=Stefano Torrisi
+29|Giuliano Gentilini|MF|Italy|wiki=Giuliano Gentilini
+30|Massimo Paganin|DF|Italy|wiki=Massimo Paganin
+31|Giorgio Sterchele|GK|Italy|wiki=Giorgio Sterchele
+33|Massimo Tarantino|DF|Italy|wiki=Massimo Tarantino
+35|Andrés Martínez|MF|Uruguay|wiki=Andrés Martínez (footballer)
+-|Pierpaolo Bresciani|FW|Italy|wiki=Pierpaolo Bresciani
+-|Seno|MF|Italy

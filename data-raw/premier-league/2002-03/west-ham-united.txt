@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_West_Ham_United_F.C._season
+# verified: false
+# captain: Joe Cole
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David James|GK|England|wiki=David James (footballer, born 1970)
+2|Tomáš Řepka|DF|Czech Republic|wiki=Tomáš Řepka
+3|Nigel Winterburn|DF|England|wiki=Nigel Winterburn
+4|Don Hutchison|MF|Scotland|wiki=Don Hutchison
+5|Lee Bowyer|MF|England|wiki=Lee Bowyer
+5|Vladimír Labant|DF|Slovakia|wiki=Vladimír Labant
+6|Michael Carrick|MF|England|wiki=Michael Carrick
+7|Christian Dailly|DF|Scotland|wiki=Christian Dailly
+8|Trevor Sinclair|MF|England|wiki=Trevor Sinclair
+9|Jermain Defoe|FW|England|wiki=Jermain Defoe
+10|Paolo Di Canio|FW|Italy|wiki=Paolo Di Canio
+11|Steve Lomas|MF|Northern Ireland|wiki=Steve Lomas
+14|Frédéric Kanouté|FW|France|wiki=Frédéric Kanouté
+15|Gary Breen|DF|Republic of Ireland|wiki=Gary Breen
+16|John Moncur|MF|England|wiki=John Moncur
+17|Raimond van der Gouw|GK|Netherlands|wiki=Raimond van der Gouw
+18|Youssef Sofiane|FW|France|wiki=Youssef Sofiane
+19|Ian Pearce|DF|England|wiki=Ian Pearce (footballer)
+20|Scott Minto|DF|England|wiki=Scott Minto
+21|Richard Garcia|MF|Australia|wiki=Richard Garcia
+22|Les Ferdinand|FW|England|wiki=Les Ferdinand
+23|Glen Johnson|DF|England|wiki=Glen Johnson (English footballer)
+23|Glen Johnson|DF|England|wiki=Glen Johnson
+24|Rufus Brevett|DF|England|wiki=Rufus Brevett
+25|Édouard Cissé|MF|France|wiki=Édouard Cissé|club=Paris Saint-Germain
+26|Joe Cole|MF|England|wiki=Joe Cole
+27|Shaun Byrne|MF|Republic of Ireland|wiki=Shaun Byrne (footballer, born 1981)
+28|David Noble|MF|England|wiki=David Noble (footballer, born 1982)
+29|Titi Camara|FW|Guinea|wiki=Titi Camara
+30|Sebastien Schemmel|DF|France|wiki=Sebastien Schemmel
+30|Sébastien Schemmel|DF|France|wiki=Sébastien Schemmel
+31|David Forde|GK|Republic of Ireland|wiki=David Forde (footballer)
+32|Stephen Bywater|GK|England|wiki=Stephen Bywater
+34|Clive Delaney|DF|Republic of Ireland|wiki=Clive Delaney
+35|Anton Ferdinand|DF|England|wiki=Anton Ferdinand
+36|Daryl McMahon|MF|Republic of Ireland|wiki=Daryl McMahon
+37|Leon Britton|MF|England|wiki=Leon Britton
+38|James Allen|FW|England
+39|Izzy Iriekpen|DF|England|wiki=Izzy Iriekpen
+[left]
+22|Brent Rahim|MF|Trinidad and Tobago|wiki=Brent Rahim|club=Levski Sofia
+28|Laurent Courtois|MF|France|wiki=Laurent Courtois|club=Istres
+33|Billy Mehmet|FW|England|wiki=Billy Mehmet|club=Dunfermline Athletic
+34|Grant McCann|MF|Northern Ireland|wiki=Grant McCann|club=Cheltenham Town
+35|Louis Riddle|DF|England|club=Stevenage Borough

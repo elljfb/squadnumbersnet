@@ -1,0 +1,309 @@
+{
+  "season": "2023-24",
+  "competition": "serie-a",
+  "team": "genoa",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Genoa_CFC_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "8b9hw5",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "24w67b",
+      "status": "squad",
+      "otherClub": "Union Berlin",
+      "otherTeam": "union-berlin"
+    },
+    {
+      "number": 3,
+      "player": "87agme",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vdx5q2",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 5,
+      "player": "3ad4hc",
+      "status": "squad",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": 8,
+      "player": "mhqgky",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5a38j6",
+      "status": "squad",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": 10,
+      "player": "wkvr98",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fdfqwf",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "kja7vy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ztjrmh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "kxtw6x",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "hj9tgw",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "shf9zs",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ct2vjh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3ch68s",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "b94p7z",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "x859tt",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 30,
+      "player": "29qeeb",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "tmjhye",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ysa96e",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "9py2cp",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "wfr77q",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "4qb5vk",
+      "status": "squad",
+      "otherClub": "Venezia",
+      "otherTeam": "venezia"
+    },
+    {
+      "number": 90,
+      "player": "qzp9pk",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 99,
+      "player": "y48xvt",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "93n5d5",
+      "status": "loaned-out",
+      "otherClub": "WSG Tirol"
+    },
+    {
+      "number": null,
+      "player": "b8gtg9",
+      "status": "loaned-out",
+      "otherClub": "Reggiana",
+      "otherTeam": "reggiana"
+    },
+    {
+      "number": null,
+      "player": "nww34x",
+      "status": "loaned-out",
+      "otherClub": "Ternana"
+    },
+    {
+      "number": null,
+      "player": "kabeke",
+      "status": "loaned-out",
+      "otherClub": "Legnago"
+    },
+    {
+      "number": null,
+      "player": "p6xykh",
+      "status": "loaned-out",
+      "otherClub": "Sestri Levante"
+    },
+    {
+      "number": null,
+      "player": "qe2ksm",
+      "status": "loaned-out",
+      "otherClub": "Fermana"
+    },
+    {
+      "number": null,
+      "player": "c55866",
+      "status": "loaned-out",
+      "otherClub": "Pescara",
+      "otherTeam": "pescara"
+    },
+    {
+      "number": null,
+      "player": "swxwqb",
+      "status": "loaned-out",
+      "otherClub": "Taranto"
+    },
+    {
+      "number": null,
+      "player": "mmdycv",
+      "status": "loaned-out",
+      "otherClub": "Spezia",
+      "otherTeam": "spezia"
+    },
+    {
+      "number": null,
+      "player": "ra262a",
+      "status": "loaned-out",
+      "otherClub": "Reggiana",
+      "otherTeam": "reggiana"
+    },
+    {
+      "number": null,
+      "player": "7hb449",
+      "status": "loaned-out",
+      "otherClub": "Spezia",
+      "otherTeam": "spezia"
+    },
+    {
+      "number": null,
+      "player": "68y2q9",
+      "status": "loaned-out",
+      "otherClub": "Bari",
+      "otherTeam": "bari"
+    },
+    {
+      "number": null,
+      "player": "7gj9ga",
+      "status": "loaned-out",
+      "otherClub": "Fatih Karagümrük"
+    },
+    {
+      "number": null,
+      "player": "2xhqxn",
+      "status": "loaned-out",
+      "otherClub": "Standard Liège"
+    },
+    {
+      "number": null,
+      "player": "r45q93",
+      "status": "loaned-out",
+      "otherClub": "PEC Zwolle"
+    },
+    {
+      "number": null,
+      "player": "debbz2",
+      "status": "loaned-out",
+      "otherClub": "Gubbio"
+    },
+    {
+      "number": null,
+      "player": "9mz28x",
+      "status": "loaned-out",
+      "otherClub": "Reggiana",
+      "otherTeam": "reggiana"
+    },
+    {
+      "number": null,
+      "player": "6b97wg",
+      "status": "loaned-out",
+      "otherClub": "Reggiana",
+      "otherTeam": "reggiana"
+    },
+    {
+      "number": null,
+      "player": "m9mg25",
+      "status": "loaned-out",
+      "otherClub": "Cremonese",
+      "otherTeam": "cremonese"
+    },
+    {
+      "number": null,
+      "player": "5yhx86",
+      "status": "loaned-out",
+      "otherClub": "Bari",
+      "otherTeam": "bari"
+    },
+    {
+      "number": null,
+      "player": "2kf8xc",
+      "status": "loaned-out",
+      "otherClub": "Red Star"
+    },
+    {
+      "number": null,
+      "player": "ym6dts",
+      "status": "loaned-out",
+      "otherClub": "Ascoli",
+      "otherTeam": "ascoli"
+    },
+    {
+      "number": null,
+      "player": "qrhd3h",
+      "status": "loaned-out",
+      "otherClub": "Standard Liège"
+    },
+    {
+      "number": null,
+      "player": "ewdtap",
+      "status": "loaned-out",
+      "otherClub": "Montpellier",
+      "otherTeam": "montpellier"
+    }
+  ]
+}

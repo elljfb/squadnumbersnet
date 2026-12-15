@@ -1,0 +1,207 @@
+{
+  "season": "2004-05",
+  "competition": "premier-league",
+  "team": "portsmouth",
+  "source": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Portsmouth_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "xan4be",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nsjzcx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "vt23b4",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "639ad5",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "rdrb5t",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qzszph",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ze7hjp",
+      "status": "squad",
+      "otherClub": "Egaleo"
+    },
+    {
+      "number": 14,
+      "player": "x4zjm6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "443z6s",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "b377kr",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "pcyz84",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "hkszdg",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2fe42f",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bjv8kb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zqwqgg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "7me4jq",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "b23bgy",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "2ck22a",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ccr6yg",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "tv4wy7",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "vjgqc9",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "nv63jv",
+      "status": "squad",
+      "otherClub": "Montpellier",
+      "otherTeam": "montpellier"
+    },
+    {
+      "number": 7,
+      "player": "xy79wp",
+      "status": "left",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 10,
+      "player": "gegc86",
+      "status": "left"
+    },
+    {
+      "number": 11,
+      "player": "fm2dpm",
+      "status": "left",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 13,
+      "player": "m4qcjg",
+      "status": "left",
+      "otherClub": "Luton Town",
+      "otherTeam": "luton-town"
+    },
+    {
+      "number": 15,
+      "player": "24ywc5",
+      "status": "left",
+      "otherClub": "Newcastle United",
+      "otherTeam": "newcastle-united"
+    },
+    {
+      "number": 25,
+      "player": "2tby62",
+      "status": "left",
+      "otherClub": "Vitesse Arnhem"
+    },
+    {
+      "number": 27,
+      "player": "7j29qs",
+      "status": "left",
+      "otherClub": "AFC Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": 28,
+      "player": "3hj7p5",
+      "status": "left",
+      "otherClub": "Nottingham Forest",
+      "otherTeam": "nottingham-forest"
+    },
+    {
+      "number": 29,
+      "player": "2ac5ja",
+      "status": "left",
+      "otherClub": "Hearts"
+    },
+    {
+      "number": 31,
+      "player": "xsjtbb",
+      "status": "left"
+    },
+    {
+      "number": 33,
+      "player": "afr8es",
+      "status": "left",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 36,
+      "player": "thz2mf",
+      "status": "left",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 37,
+      "player": "zjqyyr",
+      "status": "left",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    }
+  ]
+}

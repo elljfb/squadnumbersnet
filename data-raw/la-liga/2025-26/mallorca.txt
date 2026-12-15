@@ -1,0 +1,32 @@
+# source: https://it.wikipedia.org/wiki/Real_Club_Deportivo_Mallorca_2025-2026
+# verified: false
+# captain: Antonio Raíllo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Leo Román|GK|Spain|wiki=Leo Román
+2|Mateu Morey|DF|Spain|wiki=Mateu Morey
+3|Toni Lato|DF|Spain|wiki=Toni Lato
+4|Marash Kumbulla|DF|Albania|wiki=Marash Kumbulla
+5|Omar Mascarell|MF|Equatorial Guinea|wiki=Omar Mascarell
+6|Antonio Sánchez|MF|Spain|wiki=Antonio Sánchez (footballer, born 1997)
+7|Vedat Muriqi|FW|Kosovo|wiki=Vedat Muriqi
+8|Manu Morlanes|MF|Spain|wiki=Manu Morlanes
+9|Abdón Prats|FW|Spain|wiki=Abdón Prats
+10|Sergi Darder|MF|Spain|wiki=Sergi Darder
+11|Takuma Asano|FW|Japan|wiki=Takuma Asano
+12|Samú Costa|DF|Portugal|wiki=Samú Costa
+13|Lucas Bergström|GK|Finland|wiki=Lucas Bergström
+14|Dani Rodríguez|MF|Spain|wiki=Dani Rodríguez (footballer, born 1988)
+17|Jan Virgili|FW|Spain|wiki=Jan Virgili
+18|Mateo Joseph|FW|Spain|wiki=Mateo Joseph
+19|Javier Llabrés|MF|Spain|wiki=Javier Llabrés
+20|Pablo Torre|FW|Spain|wiki=Pablo Torre (footballer)
+21|Antonio Raíllo|DF|Spain|wiki=Antonio Raíllo
+22|Johan Mojica|DF|Colombia|wiki=Johan Mojica
+23|Pablo Maffeo|DF|Argentina|wiki=Pablo Maffeo
+24|Martin Valjent|DF|Slovakia|wiki=Martin Valjent
+25|Iván Cuéllar|GK|Spain|wiki=Iván Cuéllar
+27|David López|DF|Spain|wiki=David López (footballer, born 2003)
+[left]
+30|Marc Domènech|FW|Spain|wiki=Marc Domènech (footballer, born 2006)

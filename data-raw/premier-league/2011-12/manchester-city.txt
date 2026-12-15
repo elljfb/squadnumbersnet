@@ -1,0 +1,28 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Micah Richards|DF|England|wiki=Micah Richards
+3|Wayne Bridge|DF|England|wiki=Wayne Bridge
+4|Vincent Kompany|DF|Belgium|wiki=Vincent Kompany
+5|Pablo Zabaleta|DF|Argentina|wiki=Pablo Zabaleta
+6|Joleon Lescott|DF|England|wiki=Joleon Lescott
+7|James Milner|MF|England|wiki=James Milner
+10|Edin Džeko|FW|Bosnia and Herzegovina|wiki=Edin Džeko
+11|Adam Johnson|MF|England|wiki=Adam Johnson (footballer)
+12|Stuart Taylor|GK|England|wiki=Stuart Taylor (footballer born 1980)
+13|Aleksandar Kolarov|DF|Serbia|wiki=Aleksandar Kolarov
+15|Stefan Savić|DF|Montenegro|wiki=Stefan Savić
+16|Sergio Agüero|FW|Argentina|wiki=Sergio Agüero
+18|Gareth Barry|MF|England|wiki=Gareth Barry
+19|Samir Nasri|MF|France|wiki=Samir Nasri
+20|Owen Hargreaves|MF|England|wiki=Owen Hargreaves
+21|David Silva|MF|Spain|wiki=David Silva
+22|Gaël Clichy|DF|France|wiki=Gaël Clichy
+25|Joe Hart|GK|England|wiki=Joe Hart
+28|Kolo Touré|DF|Ivory Coast|wiki=Kolo Touré
+30|Costel Pantilimon|GK|Romania|wiki=Costel Pantilimon
+32|Carlos Tevez|FW|Argentina|wiki=Carlos Tevez
+34|Nigel de Jong|MF|Netherlands|wiki=Nigel de Jong
+42|Yaya Touré|MF|Ivory Coast|wiki=Yaya Touré
+45|Mario Balotelli|FW|Italy|wiki=Mario Balotelli

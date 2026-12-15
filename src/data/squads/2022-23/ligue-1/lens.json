@@ -1,0 +1,182 @@
+{
+  "season": "2022-23",
+  "competition": "ligue-1",
+  "team": "lens",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_RC_Lens_season",
+  "verified": false,
+  "captain": "6mgk4x",
+  "entries": [
+    {
+      "number": 1,
+      "player": "awt9df",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "vavews",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "g6a7hz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "aacjz7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gxcb4y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "6mgk4x",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ccvv4v",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "djt7k6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "dmmmdm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "pbzn4p",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3t9sy7",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2nwya3",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bgqm83",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "vgnbm4",
+      "status": "squad",
+      "otherClub": "Nice",
+      "otherTeam": "nice"
+    },
+    {
+      "number": 19,
+      "player": "rcxtqd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7zzc5y",
+      "status": "squad",
+      "otherClub": "Mainz 05",
+      "otherTeam": "mainz"
+    },
+    {
+      "number": 21,
+      "player": "c4gbnt",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "d9njxj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "m7nmqe",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "kv6vbt",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "khpytd",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "a7tj9y",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "rptmv6",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "yh2b9n",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "9bhc7f",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "v56xkv",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "s22x4f",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "fktqj9",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "esc9xy",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "p27m7w",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "kj7jap",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "xwajzg",
+      "status": "loaned-out",
+      "otherClub": "Annecy"
+    },
+    {
+      "number": null,
+      "player": "he7jnw",
+      "status": "loaned-out",
+      "otherClub": "Bastia",
+      "otherTeam": "bastia"
+    }
+  ]
+}

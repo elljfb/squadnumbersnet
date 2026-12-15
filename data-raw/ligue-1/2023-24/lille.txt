@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Lille_OSC_season
+# verified: false
+# captain: Benjamin André
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Vito Mannone|GK|Italy|wiki=Vito Mannone
+3|Tiago Djaló|DF|Portugal|wiki=Tiago Djaló
+4|Alexsandro|DF|Brazil|wiki=Alexsandro (footballer, born 1999)
+5|Gabriel Gudmundsson|DF|Sweden|wiki=Gabriel Gudmundsson
+6|Nabil Bentaleb|MF|Algeria|wiki=Nabil Bentaleb
+7|Hákon Arnar Haraldsson|MF|Iceland|wiki=Hákon Arnar Haraldsson
+8|Angel Gomes|MF|England|wiki=Angel Gomes
+9|Jonathan David|FW|Canada|wiki=Jonathan David
+10|Rémy Cabella|MF|France|wiki=Rémy Cabella
+11|Adam Ounas|FW|Algeria|wiki=Adam Ounas
+12|Yusuf Yazıcı|MF|Turkey|wiki=Yusuf Yazıcı
+13|Akim Zedadka|DF|Algeria|wiki=Akim Zedadka
+14|Samuel Umtiti|DF|France|wiki=Samuel Umtiti
+15|Leny Yoro|DF|France|wiki=Leny Yoro
+16|Adam Jakubech|GK|Slovakia|wiki=Adam Jakubech
+17|Ivan Cavaleiro|FW|Portugal|wiki=Ivan Cavaleiro
+18|Bafodé Diakité|DF|France|wiki=Bafodé Diakité
+19|Tiago Morais|FW|Portugal|wiki=Tiago Morais
+20|Ignacio Miramón|MF|Argentina|wiki=Ignacio Miramón
+21|Benjamin André|MF|France|wiki=Benjamin André
+22|Tiago Santos|DF|Portugal|wiki=Tiago Santos
+23|Edon Zhegrova|MF|Kosovo|wiki=Edon Zhegrova
+24|Andrej Ilić|FW|Serbia|wiki=Andrej Ilić
+26|Alan Virginius|FW|France|wiki=Alan Virginius
+28|Rafael Fernandes|DF|Portugal|wiki=Rafael Fernandes (footballer)
+30|Lucas Chevalier|GK|France|wiki=Lucas Chevalier
+31|Ismaily|DF|Brazil|wiki=Ismaily (footballer)
+32|Ayyoub Bouaddi|MF|France|wiki=Ayyoub Bouaddi
+33|Trévis Dago|FW|France|wiki=Trévis Dago
+34|Aaron Malouda|FW|France|wiki=Aaron Malouda
+35|Adame Faïz|MF|France|wiki=Adame Faïz
+37|Amine Messoussa|FW|France|wiki=Amine Messoussa
+38|Ichem Ferrah|FW|France|wiki=Ichem Ferrah
+42|Joffrey Bazié|FW|Burkina Faso|wiki=Joffrey Bazié
+[loaned-out]
+-|Mohamed Bayo|FW|Guinea|wiki=Mohamed Bayo|club=Le Havre
+-|Ugo Raghouber|MF|France|club=Le Mans

@@ -1,0 +1,374 @@
+{
+  "season": "2021-22",
+  "competition": "serie-a",
+  "team": "sassuolo",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_US_Sassuolo_Calcio_season",
+  "verified": false,
+  "captain": "kj48z5",
+  "entries": [
+    {
+      "number": 3,
+      "player": "vxr49x",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kj48z5",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fpwghz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "s9xzwr",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "mfg3np",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6zajaa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "yhh8tc",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ma7cyy",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "p679s3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "dp9nyr",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 13,
+      "player": "tcjq6j",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "7g5gsb",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ed9q9m",
+      "status": "squad",
+      "otherClub": "Rosenborg"
+    },
+    {
+      "number": 16,
+      "player": "w9qdcw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dfmfkx",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5kwg46",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "aqxkvk",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "q95kpe",
+      "status": "squad",
+      "otherClub": "Sparta Rotterdam"
+    },
+    {
+      "number": 21,
+      "player": "whe4wg",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "73kkv7",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "bs234f",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "8w9zcc",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "mgv7yv",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ncg6vm",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "6qg6xm",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "77jjx2",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "5m4qv9",
+      "status": "squad"
+    },
+    {
+      "number": 56,
+      "player": "zx9ajb",
+      "status": "squad"
+    },
+    {
+      "number": 68,
+      "player": "szwsmk",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "j4r3br",
+      "status": "squad"
+    },
+    {
+      "number": 91,
+      "player": "6dm4ax",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "wj287c",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "skpstw",
+      "status": "squad",
+      "otherClub": "Grêmio"
+    },
+    {
+      "number": null,
+      "player": "n3b723",
+      "status": "loaned-out",
+      "otherClub": "Montevarchi"
+    },
+    {
+      "number": null,
+      "player": "kec9n4",
+      "status": "loaned-out",
+      "otherClub": "Mantova"
+    },
+    {
+      "number": null,
+      "player": "p44cbd",
+      "status": "loaned-out",
+      "otherClub": "Sint-Truiden"
+    },
+    {
+      "number": null,
+      "player": "c7fs7m",
+      "status": "loaned-out",
+      "otherClub": "Perugia",
+      "otherTeam": "perugia"
+    },
+    {
+      "number": null,
+      "player": "ceq784",
+      "status": "loaned-out",
+      "otherClub": "Pontedera"
+    },
+    {
+      "number": null,
+      "player": "ahspz6",
+      "status": "loaned-out",
+      "otherClub": "Cremonese",
+      "otherTeam": "cremonese"
+    },
+    {
+      "number": null,
+      "player": "thcede",
+      "status": "loaned-out",
+      "otherClub": "ACR Messina"
+    },
+    {
+      "number": null,
+      "player": "b4rwdg",
+      "status": "loaned-out",
+      "otherClub": "Reggina",
+      "otherTeam": "reggina"
+    },
+    {
+      "number": null,
+      "player": "pdzqxv",
+      "status": "loaned-out",
+      "otherClub": "Renate"
+    },
+    {
+      "number": null,
+      "player": "kw9e75",
+      "status": "loaned-out",
+      "otherClub": "Albacete",
+      "otherTeam": "albacete"
+    },
+    {
+      "number": null,
+      "player": "dxhav6",
+      "status": "loaned-out",
+      "otherClub": "Benevento",
+      "otherTeam": "benevento"
+    },
+    {
+      "number": null,
+      "player": "269ctx",
+      "status": "loaned-out",
+      "otherClub": "Grosseto"
+    },
+    {
+      "number": null,
+      "player": "xje457",
+      "status": "loaned-out",
+      "otherClub": "Frosinone",
+      "otherTeam": "frosinone"
+    },
+    {
+      "number": null,
+      "player": "bk4yzs",
+      "status": "loaned-out",
+      "otherClub": "Gubbio"
+    },
+    {
+      "number": null,
+      "player": "tbzcrv",
+      "status": "loaned-out",
+      "otherClub": "Pordenone"
+    },
+    {
+      "number": null,
+      "player": "add9jn",
+      "status": "loaned-out",
+      "otherClub": "RKC Waalwijk"
+    },
+    {
+      "number": null,
+      "player": "c4w2j2",
+      "status": "loaned-out",
+      "otherClub": "Cremonese",
+      "otherTeam": "cremonese"
+    },
+    {
+      "number": null,
+      "player": "6kj9za",
+      "status": "loaned-out",
+      "otherClub": "Catania",
+      "otherTeam": "catania"
+    },
+    {
+      "number": null,
+      "player": "hqq7mg",
+      "status": "loaned-out",
+      "otherClub": "Sparta Prague"
+    },
+    {
+      "number": null,
+      "player": "347xh8",
+      "status": "loaned-out",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": null,
+      "player": "jpdtg9",
+      "status": "loaned-out",
+      "otherClub": "Pordenone"
+    },
+    {
+      "number": null,
+      "player": "nw2kzz",
+      "status": "loaned-out",
+      "otherClub": "Crotone",
+      "otherTeam": "crotone"
+    },
+    {
+      "number": null,
+      "player": "pqang3",
+      "status": "loaned-out",
+      "otherClub": "Spezia",
+      "otherTeam": "spezia"
+    },
+    {
+      "number": null,
+      "player": "gverxv",
+      "status": "loaned-out",
+      "otherClub": "Vis Pesaro"
+    },
+    {
+      "number": null,
+      "player": "x4mf83",
+      "status": "loaned-out",
+      "otherClub": "NK Krško"
+    },
+    {
+      "number": null,
+      "player": "82km7q",
+      "status": "loaned-out",
+      "otherClub": "Vis Pesaro"
+    },
+    {
+      "number": null,
+      "player": "f9qq77",
+      "status": "loaned-out",
+      "otherClub": "Spezia",
+      "otherTeam": "spezia"
+    },
+    {
+      "number": null,
+      "player": "4eqwdk",
+      "status": "loaned-out",
+      "otherClub": "Empoli",
+      "otherTeam": "empoli"
+    },
+    {
+      "number": null,
+      "player": "gvxhj6",
+      "status": "loaned-out",
+      "otherClub": "Vis Pesaro"
+    },
+    {
+      "number": null,
+      "player": "x5437d",
+      "status": "loaned-out",
+      "otherClub": "Reggina",
+      "otherTeam": "reggina"
+    }
+  ]
+}

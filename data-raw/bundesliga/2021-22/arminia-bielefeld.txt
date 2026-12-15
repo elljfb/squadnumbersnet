@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Arminia_Bielefeld_season
+# verified: false
+# captain: Fabian Klos
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Stefan Ortega|GK|Germany|wiki=Stefan Ortega
+2|Amos Pieper|DF|Germany|wiki=Amos Pieper
+3|Guilherme Ramos|DF|Portugal|wiki=Guilherme Ramos
+4|Joakim Nilsson|DF|Sweden|wiki=Joakim Nilsson (footballer, born 1994)
+5|Jacob Barrett Laursen|DF|Denmark|wiki=Jacob Barrett Laursen
+7|Gonzalo Castro|MF|Germany|wiki=Gonzalo Castro
+8|Alessandro Schöpf|MF|Austria|wiki=Alessandro Schöpf
+9|Fabian Klos|FW|Germany|wiki=Fabian Klos
+10|Bryan Lasme|FW|France|wiki=Bryan Lasme
+11|Masaya Okugawa|MF|Japan|wiki=Masaya Okugawa
+13|Stefanos Kapino|GK|Greece|wiki=Stefanos Kapino
+15|Nathan de Medina|DF|Belgium|wiki=Nathan de Medina
+16|Fabian Kunze|MF|Germany|wiki=Fabian Kunze
+17|Burak İnce|MF|Turkey|wiki=Burak İnce
+18|Florian Krüger|FW|Germany|wiki=Florian Krüger
+19|Manuel Prietl|MF|Austria|wiki=Manuel Prietl
+20|Patrick Wimmer|MF|Austria|wiki=Patrick Wimmer
+21|Robin Hack|FW|Germany|wiki=Robin Hack
+23|Janni Serra|FW|Germany|wiki=Janni Serra
+24|George Bello|DF|United States|wiki=George Bello
+27|Cédric Brunner|DF|Switzerland|wiki=Cédric Brunner
+30|Andrés Andrade|DF|Panama|wiki=Andrés Andrade (footballer, born 1998)|club=LASK
+34|Oscar Linnér|GK|Sweden|wiki=Oscar Linnér
+35|Arne Schulz|GK|Germany
+37|Vladislav Cherny|MF|Russia
+39|Sebastian Vasiliadis|MF|Greece|wiki=Sebastian Vasiliadis
+[loaned-out]
+-|Christian Gebauer|MF|Austria|wiki=Christian Gebauer|club=Ingolstadt
+-|Jomaine Consbruch|MF|Germany|wiki=Jomaine Consbruch|club=Eintracht Braunschweig
+-|Mike van der Hoorn|DF|Netherlands|wiki=Mike van der Hoorn|club=FC Utrecht
+-|Noel Niemann|MF|Germany|wiki=Noel Niemann|club=TSV Hartberg
+-|Sebastian Müller|FW|Germany|wiki=Sebastian Müller|club=Eintracht Braunschweig

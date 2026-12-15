@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Juventus_FC_season
+# verified: false
+# captain: Antonio Conte
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Angelo Peruzzi|GK|Italy|wiki=Angelo Peruzzi
+2|Ciro Ferrara|DF|Italy|wiki=Ciro Ferrara
+3|Moreno Torricelli|DF|Italy|wiki=Moreno Torricelli
+4|Paolo Montero|DF|Uruguay|wiki=Paolo Montero
+5|Sergio Porrini|DF|Italy|wiki=Sergio Porrini
+6|Dimas|DF|Portugal|wiki=Dimas (footballer)
+6|Dimas|DF|Portugal|wiki=Dimas Teixeira
+7|Angelo Di Livio|MF|Italy|wiki=Angelo Di Livio
+8|Antonio Conte|MF|Italy|wiki=Antonio Conte
+9|Alen Bokšić|FW|Croatia|wiki=Alen Bokšić
+10|Alessandro Del Piero|FW|Italy|wiki=Alessandro Del Piero
+11|Michele Padovano|FW|Italy|wiki=Michele Padovano
+12|Michelangelo Rampulla|GK|Italy|wiki=Michelangelo Rampulla
+13|Mark Iuliano|DF|Italy|wiki=Mark Iuliano
+14|Didier Deschamps|MF|France|wiki=Didier Deschamps
+15|Christian Vieri|FW|Italy|wiki=Christian Vieri
+16|Nicola Amoruso|FW|Italy|wiki=Nicola Amoruso
+17|Davide Falcioni|GK|Italy|wiki=Davide Falcioni
+18|Vladimir Jugović|MF|FR Yugoslavia|wiki=Vladimir Jugović
+19|Attilio Lombardo|MF|Italy|wiki=Attilio Lombardo
+20|Alessio Tacchinardi|MF|Italy|wiki=Alessio Tacchinardi
+21|Zinedine Zidane|MF|France|wiki=Zinedine Zidane
+22|Gianluca Pessotto|DF|Italy|wiki=Gianluca Pessotto
+28|Ivano Trotta|MF|Italy|wiki=Ivano Trotta
+29|Davide Andorno|MF|Italy
+30|Cingolani|MF|Italy
+30|Nicola Cingolani|MF|Italy
+31|Ametrano|MF|Italy|wiki=Raffaele Ametrano
+31|Paolo Chivaroli|MF|Italy

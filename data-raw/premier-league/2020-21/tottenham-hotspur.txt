@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Tottenham_Hotspur_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Hugo Lloris|GK|France|wiki=Hugo Lloris
+2|Matt Doherty|DF|Republic of Ireland|wiki=Matt Doherty (footballer, born 1992)
+3|Sergio Reguilón|DF|Spain|wiki=Sergio Reguilón
+4|Toby Alderweireld|DF|Belgium|wiki=Toby Alderweireld
+5|Pierre-Emile Højbjerg|MF|Denmark|wiki=Pierre-Emile Højbjerg
+6|Davinson Sánchez|DF|Colombia|wiki=Davinson Sánchez
+7|Son Heung-min|FW|South Korea|wiki=Son Heung-min
+8|Harry Winks|MF|England|wiki=Harry Winks
+9|Gareth Bale|FW|Wales|wiki=Gareth Bale
+10|Harry Kane|FW|England|wiki=Harry Kane
+11|Erik Lamela|FW|Argentina|wiki=Erik Lamela
+12|Joe Hart|GK|England|wiki=Joe Hart
+14|Joe Rodon|DF|Wales|wiki=Joe Rodon
+15|Eric Dier|DF|England|wiki=Eric Dier
+17|Moussa Sissoko|MF|France|wiki=Moussa Sissoko
+18|Giovani Lo Celso|MF|Argentina|wiki=Giovani Lo Celso
+20|Dele Alli|MF|England|wiki=Dele Alli
+22|Paulo Gazzaniga|GK|Argentina|wiki=Paulo Gazzaniga
+23|Steven Bergwijn|FW|Netherlands|wiki=Steven Bergwijn
+24|Serge Aurier|DF|Ivory Coast|wiki=Serge Aurier
+25|Japhet Tanganga|DF|England|wiki=Japhet Tanganga
+27|Lucas Moura|FW|Brazil|wiki=Lucas Moura
+28|Tanguy Ndombele|MF|France|wiki=Tanguy Ndombele
+33|Ben Davies|DF|Wales|wiki=Ben Davies (footballer, born 1993)
+41|Alfie Whiteman|GK|England|wiki=Alfie Whiteman
+45|Carlos Vinícius|FW|Brazil|wiki=Carlos Vinícius
+-|Danny Rose|DF|England|wiki=Danny Rose (footballer, born 1990)

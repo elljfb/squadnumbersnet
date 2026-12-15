@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Sevilla_FC_season
+# verified: false
+# captain: Sergio Escudero
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Rico|GK|Spain|wiki=Sergio Rico
+2|Sébastien Corchia|DF|France|wiki=Sébastien Corchia
+3|Miguel Layún|DF|Mexico|wiki=Miguel Layún|club=loan
+4|Simon Kjær|DF|Denmark|wiki=Simon Kjær
+5|Clément Lenglet|DF|France|wiki=Clément Lenglet
+6|Daniel Carriço|DF|Portugal|wiki=Daniel Carriço
+7|Michael Krohn-Dehli|MF|Denmark|wiki=Michael Krohn-Dehli
+7|Roque Mesa|MF|Spain|wiki=Roque Mesa|club=Swansea City
+8|Guilherme Arana|DF|Brazil|wiki=Guilherme Arana
+8|Walter Montoya|MF|Argentina|wiki=Walter Montoya
+9|Wissam Ben Yedder|FW|France|wiki=Wissam Ben Yedder
+10|Éver Banega|MF|Argentina|wiki=Éver Banega
+11|Joaquín Correa|MF|Argentina|wiki=Joaquín Correa
+12|Johannes Geis|MF|Germany|wiki=Johannes Geis|club=Schalke 04
+13|David Soria|GK|Spain|wiki=David Soria
+14|Guido Pizarro|MF|Argentina|wiki=Guido Pizarro
+15|Steven Nzonzi|MF|France|wiki=Steven Nzonzi
+16|Jesús Navas|FW|Spain|wiki=Jesús Navas
+17|Pablo Sarabia|MF|Spain|wiki=Pablo Sarabia
+18|Sergio Escudero|DF|Spain|wiki=Sergio Escudero (footballer, born 1989)
+19|Paulo Henrique Ganso|MF|Brazil|wiki=Paulo Henrique Ganso
+20|Luis Muriel|FW|Colombia|wiki=Luis Muriel
+21|Nicolás Pareja|DF|Argentina|wiki=Nicolás Pareja
+22|Franco Vázquez|MF|Italy|wiki=Franco Vázquez
+23|Borja Lasso|MF|Spain|wiki=Borja Lasso
+23|Sandro Ramírez|FW|Spain|wiki=Sandro Ramírez|club=Everton
+24|Nolito|FW|Spain|wiki=Nolito
+25|Gabriel Mercado|DF|Argentina|wiki=Gabriel Mercado
+30|Carlos Fernández|FW|Spain|wiki=Carlos Fernández Luna
+32|Juan Soriano|GK|Spain|wiki=Juan Soriano Oropesa
+36|José Alonso|MF|Spain|wiki=José Alonso Lara
+-|Lionel Carole|DF|France|wiki=Lionel Carole|club=Galatasaray

@@ -1,0 +1,33 @@
+# source: https://it.wikipedia.org/wiki/Football_Club_Nantes-Atlantique_1997-1998
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+2|Serge Le Dizet|DF|France
+3|Stéphane Lièvre|DF|France|wiki=Stéphane Lièvre
+4|Bruno Carotti|DF|France|wiki=Bruno Carotti
+5|Laurent Guyot|DF|France|wiki=Laurent Guyot
+6|Jean-Michel Ferri|MF|France|wiki=Jean-Michel Ferri
+7|Christophe Le Roux|MF|France
+8|Nicolas Savinaud|MF|France|wiki=Nicolas Savinaud
+9|Samba N'Diaye|FW|Senegal|wiki=Samba N'Diaye
+10|Jocelyn Gourvennec|MF|France|wiki=Jocelyn Gourvennec
+12|Gaetano Giallanza|FW|Switzerland
+14|Frédéric Da Rocha|MF|France|wiki=Frédéric Da Rocha
+15|Éric Carrière|MF|France|wiki=Eric Carrière
+16|Fabrice Grange|GK|France
+17|Éric Decroix|MF|France
+18|David Andréani|FW|France
+19|Jean-Marc Chanelet|DF|France|wiki=Jean-Marc Chanelet
+20|Medhi Leroy|MF|France|wiki=Mehdi Leroy
+21|Mickaël Landreau|GK|France|wiki=Mickaël Landreau
+22|Nicolas Gillet|DF|France|wiki=Nicolas Gillet
+24|Salomon Olembé|MF|Cameroon|wiki=Salomon Olembé
+25|Olivier Monterrubio|MF|France|wiki=Olivier Monterrubio
+26|Patrick Suffo|FW|Cameroon|wiki=Patrick Suffo
+27|Alioune Touré|FW|France|wiki=Alioune Touré
+28|Josselin Ngah|MF|France
+29|Franck Renou|FW|France|wiki=Franck Renou
+32|Sébastien Piocelle|MF|France|wiki=Sébastien Piocelle
+[left]
+13|Adel Sellimi|FW|Tunisia|wiki=Adel Sellimi

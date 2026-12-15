@@ -1,0 +1,227 @@
+{
+  "season": "2007-08",
+  "competition": "ligue-1",
+  "team": "lyon",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Olympique_Lyonnais_season",
+  "verified": false,
+  "captain": "ey4b2n",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ewxckf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ck7qwj",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wjv7qx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vxtzxa",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mkmxqr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3h5ynm",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "8z3pqx",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "2es2vv",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ey4b2n",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "k4dgka",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wta9em",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "rd77sz",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "nqreka",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "q894mq",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "t4gyhm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "48trmt",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ky8d8s",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "2642j8",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mvp43f",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "3vn4m2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "b29h68",
+      "status": "squad",
+      "otherClub": "Sedan",
+      "otherTeam": "sedan"
+    },
+    {
+      "number": 21,
+      "player": "2rb74g",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "a83e9e",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9pxwf5",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "849dsq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "p3q46m",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2w4e5p",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "hxa4kq",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bnzp3g",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "d7daft",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "4dbfcs",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "5n4w89",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "anz92t",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "pw5qdh",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "y6k7a4",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "2tfsph",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "qtjfkv",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ja5pty",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "xbwe8w",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "6ybtrm",
+      "status": "left",
+      "otherClub": "Lens",
+      "otherTeam": "lens"
+    },
+    {
+      "number": 15,
+      "player": "tyq5cz",
+      "status": "left",
+      "otherClub": "Grenoble",
+      "otherTeam": "grenoble"
+    },
+    {
+      "number": 26,
+      "player": "k5st96",
+      "status": "left",
+      "otherClub": "São Paulo"
+    }
+  ]
+}

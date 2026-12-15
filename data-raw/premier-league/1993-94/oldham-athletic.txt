@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/1993%E2%80%9394_Oldham_Athletic_A.F.C._season
+# verified: false
+# captain: Mike Milligan
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Paul Gerrard|GK|England|wiki=Paul Gerrard
+2|Craig Fleming|DF|England|wiki=Craig Fleming
+3|Neil Pointon|DF|England|wiki=Neil Pointon
+4|Nick Henry|MF|England|wiki=Nick Henry
+5|Richard Jobson|DF|England|wiki=Richard Jobson (footballer)
+6|Steve Redmond|DF|England|wiki=Steve Redmond
+7|Gunnar Halle|DF|Norway|wiki=Gunnar Halle
+8|Andy Ritchie|MF|England|wiki=Andy Ritchie (English footballer)
+9|Ian Olney|FW|England|wiki=Ian Olney
+10|Mike Milligan|MF|Republic of Ireland|wiki=Mike Milligan (footballer)
+11|Paul Bernard|MF|Scotland|wiki=Paul Bernard (footballer)
+13|Jon Hallworth|GK|England|wiki=Jon Hallworth
+14|Graeme Sharp|FW|Scotland|wiki=Graeme Sharp
+15|Andy Barlow|DF|England|wiki=Andy Barlow (footballer)
+16|Tore Pedersen|DF|Norway|wiki=Tore Pedersen
+17|Darren Beckford|FW|England|wiki=Darren Beckford
+18|Neil McDonald|DF|England|wiki=Neil McDonald (footballer)
+19|Roger Palmer|FW|England|wiki=Roger Palmer (footballer)
+20|Mark Brennan|MF|England|wiki=Mark Brennan (English footballer)
+21|Sean McCarthy|FW|Wales|wiki=Sean McCarthy (Welsh footballer)
+22|Chris Makin|DF|England|wiki=Chris Makin
+23|Richard Graham|DF|England|wiki=Richard Graham (footballer, born 1974)
+24|Andy Woods|GK|England
+25|Rick Holden|MF|England|wiki=Rick Holden
+27|David Beresford|MF|England|wiki=David Beresford
+28|John Eyre|FW|England|wiki=John Eyre (footballer)
+29|Stephen Price|MF|England
+[left]
+12|Neil Adams|MF|England|wiki=Neil Adams (footballer)|club=Norwich City
+21|Neil Tolson|FW|England|wiki=Neil Tolson|club=Bradford City
+26|Lance Key|GK|England|wiki=Lance Key|club=Sheffield Wednesday
+30|Gary Walsh|GK|England|wiki=Gary Walsh|club=Manchester United

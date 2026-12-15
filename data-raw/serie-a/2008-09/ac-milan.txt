@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_AC_Milan_season
+# verified: false
+# captain: Paolo Maldini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Dida|GK|Brazil|wiki=Dida (footballer, born 1973)
+2|Felipe Mattioni|DF|Brazil|wiki=Felipe Mattioni|club=Grêmio
+3|Paolo Maldini|DF|Italy|wiki=Paolo Maldini
+4|Kakha Kaladze|DF|Georgia|wiki=Kakha Kaladze
+5|Emerson|MF|Brazil|wiki=Emerson (footballer, born 1976)
+7|Alexandre Pato|FW|Brazil|wiki=Alexandre Pato
+8|Gennaro Gattuso|MF|Italy|wiki=Gennaro Gattuso
+9|Filippo Inzaghi|FW|Italy|wiki=Filippo Inzaghi
+10|Clarence Seedorf|MF|Netherlands|wiki=Clarence Seedorf
+11|Marco Borriello|FW|Italy|wiki=Marco Borriello
+12|Christian Abbiati|GK|Italy|wiki=Christian Abbiati
+13|Alessandro Nesta|DF|Italy|wiki=Alessandro Nesta
+14|Cardaccio|MF|Uruguay|wiki=Mathias Cardaccio
+14|Mathias Cardacio|MF|Uruguay|wiki=Mathias Cardacio
+15|Gianluca Zambrotta|DF|Italy|wiki=Gianluca Zambrotta
+16|Zeljko Kalac|GK|Australia|wiki=Zeljko Kalac
+18|Marek Jankulovski|DF|Czech Republic|wiki=Marek Jankulovski
+19|Giuseppe Favalli|DF|Italy|wiki=Giuseppe Favalli
+20|Tabaré Viúdez|MF|Uruguay|wiki=Tabaré Viúdez
+21|Andrea Pirlo|MF|Italy|wiki=Andrea Pirlo
+22|Kaká|MF|Brazil|wiki=Kaká
+23|Massimo Ambrosini|MF|Italy|wiki=Massimo Ambrosini
+24|Philippe Senderos|DF|Switzerland|wiki=Philippe Senderos|club=Arsenal
+25|Daniele Bonera|DF|Italy|wiki=Daniele Bonera
+32|David Beckham|MF|England|wiki=David Beckham|club=Los Angeles Galaxy
+36|Matteo Darmian|DF|Italy|wiki=Matteo Darmian
+51|Rodney Strasser|MF|Sierra Leone|wiki=Rodney Strasser
+76|Andriy Shevchenko|FW|Ukraine|wiki=Andriy Shevchenko|club=Chelsea
+77|Luca Antonini|DF|Italy|wiki=Luca Antonini
+80|Ronaldinho|MF|Brazil|wiki=Ronaldinho
+84|Mathieu Flamini|MF|France|wiki=Mathieu Flamini

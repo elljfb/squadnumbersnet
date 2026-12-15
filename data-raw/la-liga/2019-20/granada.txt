@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Granada_CF_season
+# verified: false
+# captain: Víctor Díaz
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rui Silva|GK|Portugal|wiki=Rui Silva (footballer, born 1994)
+1|Rui Silva|GK|Portugal|wiki=Rui Tiago Dantas Silva
+2|Bernardo|DF|Spain|wiki=Bernardo Cruz
+2|Dimitri Foulquier|DF|Guadeloupe|wiki=Dimitri Foulquier|club=Watford
+3|Álex Martínez|DF|Spain|wiki=Álex Martínez (footballer, born 1990)
+4|Maxime Gonalons|MF|France|wiki=Maxime Gonalons|club=Roma
+5|José Martínez|DF|Spain|wiki=José Antonio Martínez Gil|club=Eibar
+6|Germán|DF|Spain|wiki=Germán Sánchez Barahona
+7|Álvaro Vadillo|MF|Spain|wiki=Álvaro Vadillo
+8|Yan Eteki|MF|Cameroon|wiki=Yan Eteki
+9|Roberto Soldado|FW|Spain|wiki=Roberto Soldado
+10|Antonio Puertas|FW|Spain|wiki=Antonio Puertas
+11|İsmail Köybaşı|DF|Turkey|wiki=İsmail Köybaşı
+12|Ramon Azeez|MF|Nigeria|wiki=Ramon Azeez
+13|Aarón|GK|Spain|wiki=Aarón Escandell
+14|Fede Vico|MF|Spain|wiki=Fede Vico
+15|Carlos Neva|DF|Spain|wiki=Carlos Neva
+16|Víctor Díaz|DF|Spain|wiki=Víctor Díaz (footballer, born 1988)
+17|Gil Dias|MF|Portugal|wiki=Gil Dias
+17|Quini|DF|Spain|wiki=Quini (footballer, born 1989)
+18|Antoñín|FW|Spain|wiki=Antoñín
+18|Neyder Lozano|DF|Colombia|wiki=Neyder Lozano
+19|Ángel Montoro|MF|Spain|wiki=Ángel Montoro Sánchez
+20|Adrián Ramos|FW|Colombia|wiki=Adrián Ramos
+20|Jesús Vallejo|DF|Spain|wiki=Jesús Vallejo|club=Real Madrid
+21|Yangel Herrera|MF|Venezuela|wiki=Yangel Herrera|club=Manchester City
+22|Domingos Duarte|DF|Portugal|wiki=Domingos Duarte
+23|Darwin Machís|FW|Venezuela|wiki=Darwin Machís
+24|Carlos Fernández|FW|Spain|wiki=Carlos Fernández (footballer, born 1996)|club=Sevilla
+26|Antonio Aranda|MF|Spain
+29|Isma|MF|Spain
+31|Mario Rodríguez|MF|Spain
+39|Pepe|DF|Spain
+[loaned-out]
+-|José Antonio González|MF|Spain|wiki=José Antonio González Estrada|club=Córdoba

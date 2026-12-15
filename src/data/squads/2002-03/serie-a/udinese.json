@@ -1,0 +1,184 @@
+{
+  "season": "2002-03",
+  "competition": "serie-a",
+  "team": "udinese",
+  "source": "https://it.wikipedia.org/wiki/Udinese_Calcio_2002-2003",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "98f4fa",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "7tqdg5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6qj9b9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "7qbeq8",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "a3kyaf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "w7tmhn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "eqphyn",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2p85cj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "9wfc7j",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fvhbpc",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "vs53a2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "haqes9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "3mjqj9",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "yy9fvs",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mprtja",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "bhm9fv",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2b2wpd",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "58789m",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "r3rfvw",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "2tvey8",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "qxrgwv",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "tm2p79",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "qrazqd",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "rg2ybg",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "qbwh8b",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "dgveb8",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "q8vexb",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "s5y8xg",
+      "status": "squad"
+    },
+    {
+      "number": 67,
+      "player": "f9ektn",
+      "status": "squad"
+    },
+    {
+      "number": 79,
+      "player": "cyt5rf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "58bax7",
+      "status": "left"
+    },
+    {
+      "number": 12,
+      "player": "ktxyr5",
+      "status": "left"
+    },
+    {
+      "number": 16,
+      "player": "hw98qp",
+      "status": "left"
+    },
+    {
+      "number": 17,
+      "player": "8xx8gw",
+      "status": "left"
+    },
+    {
+      "number": 23,
+      "player": "wqnvs2",
+      "status": "left"
+    }
+  ]
+}

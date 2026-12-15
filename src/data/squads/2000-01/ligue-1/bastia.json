@@ -1,0 +1,144 @@
+{
+  "season": "2000-01",
+  "competition": "ligue-1",
+  "team": "bastia",
+  "source": "https://en.wikipedia.org/wiki/2000%E2%80%9301_SC_Bastia_season",
+  "verified": false,
+  "captain": "8xjff5",
+  "entries": [
+    {
+      "number": 1,
+      "player": "2vq84m",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "aw9fd6",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8xjff5",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cxe545",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "w9jedj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "v428hk",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "stb78e",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "9by4pr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "t69hv6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "v25qg9",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "tpckc8",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "5zha5x",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3f8e5p",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "zdwdvn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "23msg8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "asbm5a",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 18,
+      "player": "v4kmst",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "tst7vh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rt8s5y",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2j6xy3",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rk93x7",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "2wt26n",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "t5cqvf",
+      "status": "squad",
+      "otherClub": "Nantes",
+      "otherTeam": "nantes"
+    },
+    {
+      "number": 27,
+      "player": "79dmpa",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "zgjmef",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "vy85yx",
+      "status": "squad"
+    }
+  ]
+}

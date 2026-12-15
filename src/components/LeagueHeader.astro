@@ -1,0 +1,34 @@
+---
+// Title block and tab bar shared by every page in a league's section.
+import Breadcrumbs from './Breadcrumbs.astro';
+import { url, type Competition } from '../lib/data';
+
+interface Props {
+  competition: Competition;
+  /** Which tab is active. */
+  active: 'overview' | 'teams' | 'players' | 'numbers' | 'season';
+  title: string;
+  lede?: string;
+  /** Extra breadcrumb items after the league. */
+  crumbs?: { label: string; href?: string }[];
+}
+const { competition: c, active, title, lede, crumbs = [] } = Astro.props;
+const tabs = [
+  { key: 'overview', label: 'Overview', href: url.league(c) },
+  { key: 'teams', label: 'Teams', href: url.leagueTeams(c) },
+  { key: 'players', label: 'Players', href: url.leaguePlayers(c) },
+  { key: 'numbers', label: 'Numbers', href: url.leagueNumbers(c) },
+] as const;
+---
+<header class="page-head">
+  <Breadcrumbs items={[
+    { label: 'Leagues', href: url.leagues() },
+    { label: c.name, href: crumbs.length || active !== 'overview' ? url.league(c) : undefined },
+    ...crumbs,
+  ]} />
+  <h1>{title}</h1>
+  {lede && <p class="lede">{lede}</p>}
+  <nav class="tabs" aria-label={`${c.name} sections`}>
+    {tabs.map((t) => <a href={t.href} aria-current={active === t.key ? 'page' : undefined}>{t.label}</a>)}
+  </nav>
+</header>

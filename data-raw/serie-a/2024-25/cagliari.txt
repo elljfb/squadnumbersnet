@@ -1,0 +1,29 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Cagliari_Calcio_season
+# verified: false
+# captain: Leonardo Pavoletti
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Giuseppe Ciocci|GK|Italy|wiki=Giuseppe Ciocci
+3|Tommaso Augello|DF|Italy|wiki=Tommaso Augello
+6|Sebastiano Luperto|DF|Italy|wiki=Sebastiano Luperto
+8|Michel Adopo|MF|France|wiki=Michel Ndary Adopo|club=Atalanta
+9|Florinel Coman|FW|Romania|wiki=Florinel Coman|club=Al-Gharafa
+10|Nicolas Viola|MF|Italy|wiki=Nicolas Viola
+14|Alessandro Deiola|MF|Italy|wiki=Alessandro Deiola
+16|Matteo Prati|MF|Italy|wiki=Matteo Prati
+18|Răzvan Marin|MF|Romania|wiki=Răzvan Marin
+19|Nadir Zortea|MF|Italy|wiki=Nadir Zortea
+21|Jakub Jankto|MF|Czech Republic|wiki=Jakub Jankto
+24|José Luis Palomino|DF|Argentina|wiki=José Luis Palomino
+25|Elia Caprile|GK|Italy|wiki=Elia Caprile|club=Napoli
+26|Yerry Mina|DF|Colombia|wiki=Yerry Mina
+28|Gabriele Zappa|DF|Italy|wiki=Gabriele Zappa
+29|Antoine Makoumbou|MF|Congo|wiki=Antoine Makoumbou
+30|Leonardo Pavoletti|FW|Italy|wiki=Leonardo Pavoletti
+33|Adam Obert|DF|Slovakia|wiki=Adam Obert
+70|Gianluca Gaetano|MF|Italy|wiki=Gianluca Gaetano|club=Napoli
+71|Alen Sherri|GK|Albania|wiki=Alen Sherri
+77|Zito Luvumbo|FW|Angola|wiki=Zito Luvumbo
+80|Kingstone Mutandwa|FW|Zambia|wiki=Kingstone Mutandwa
+91|Roberto Piccoli|FW|Italy|wiki=Roberto Piccoli|club=Atalanta
+97|Mattia Felici|FW|Italy|wiki=Mattia Felici

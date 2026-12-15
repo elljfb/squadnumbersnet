@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_Leicester_City_F.C._season
+# verified: false
+# captain: Matt Elliott
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tim Flowers|GK|England|wiki=Tim Flowers
+3|Frank Sinclair|DF|Jamaica|wiki=Frank Sinclair
+4|Gerry Taggart|DF|Northern Ireland|wiki=Gerry Taggart
+5|Steve Walsh|DF|England|wiki=Steve Walsh (footballer)
+6|Muzzy Izzet|MF|Turkey|wiki=Muzzy Izzet
+7|Neil Lennon|MF|Northern Ireland|wiki=Neil Lennon
+8|Stan Collymore|FW|England|wiki=Stan Collymore
+10|Darren Eadie|FW|England|wiki=Darren Eadie
+11|Steve Guppy|MF|England|wiki=Steve Guppy
+13|Arnar Gunnlaugsson|FW|Iceland|wiki=Arnar Gunnlaugsson
+14|Robbie Savage|MF|Wales|wiki=Robbie Savage
+15|Phil Gilchrist|DF|England|wiki=Phil Gilchrist
+16|Stuart Campbell|MF|Scotland|wiki=Stuart Campbell (footballer)
+18|Matt Elliott|DF|Scotland|wiki=Matt Elliott (footballer)
+19|Robert Ullathorne|DF|England|wiki=Robert Ullathorne
+20|Ian Marshall|FW|England|wiki=Ian Marshall (English footballer)
+21|Graham Fenton|MF|England|wiki=Graham Fenton
+22|Pegguy Arphexad|GK|Guadeloupe|wiki=Pegguy Arphexad
+24|Andrew Impey|DF|England|wiki=Andrew Impey
+25|Stuart Wilson|MF|England|wiki=Stuart Wilson (footballer)
+27|Tony Cottee|FW|England|wiki=Tony Cottee
+28|Lawrie Dudfield|FW|England|wiki=Lawrie Dudfield
+29|Stefan Oakes|MF|England|wiki=Stefan Oakes
+30|Michael Price|GK|England|wiki=Michael Price (footballer born 1983)
+32|John Hodges|GK|England|wiki=John Hodges (footballer)
+34|Danny Thomas|MF|England|wiki=Danny Thomas (footballer born 1981)
+37|Theodoros Zagorakis|MF|Greece|wiki=Theodoros Zagorakis
+38|Tommy Goodwin|DF|England|wiki=Tommy Goodwin (footballer)
+45|Tim McCann|MF|Northern Ireland|wiki=Tim McCann (footballer born 1980)
+46|Jordan Stewart|DF|England|wiki=Jordan Stewart (footballer born 1982)
+[left]
+8|Scott Taylor|MF|England|wiki=Scott Taylor (footballer born 1970)|club=Wolverhampton Wanderers
+9|Emile Heskey|FW|England|wiki=Emile Heskey|club=Liverpool
+34|Alan Fettis|GK|Northern Ireland|wiki=Alan Fettis|club=Blackburn Rovers

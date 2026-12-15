@@ -1,0 +1,170 @@
+{
+  "season": "2020-21",
+  "competition": "ligue-1",
+  "team": "brest",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Stade_Brestois_29_season",
+  "verified": false,
+  "captain": "3pm734",
+  "entries": [
+    {
+      "number": 1,
+      "player": "n2zwe9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "3pm734",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "tswh28",
+      "status": "squad",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    },
+    {
+      "number": 4,
+      "player": "sj6d9q",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zwk8hr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "a22cjk",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 7,
+      "player": "k4d9mp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "2spnke",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "epxyac",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "2zs7wa",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "rzvzg2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "cecc2h",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "p7bfsp",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "n4kmzq",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dfq8md",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6hhqxd",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5ymnw7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "f5rnw7",
+      "status": "squad",
+      "otherClub": "Mainz"
+    },
+    {
+      "number": 21,
+      "player": "ykc6ph",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "zgq9hs",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4dpgre",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jxwdtb",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "xrr8pm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "4etmqz",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "e32ff3",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "7h4wzq",
+      "status": "squad",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 30,
+      "player": "e3hxd6",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "fwt9eg",
+      "status": "loaned-out",
+      "otherClub": "Bastia-Borgo"
+    },
+    {
+      "number": null,
+      "player": "catn3v",
+      "status": "loaned-out",
+      "otherClub": "Famalicão"
+    },
+    {
+      "number": null,
+      "player": "sp5hhs",
+      "status": "loaned-out",
+      "otherClub": "Stade Briochin"
+    }
+  ]
+}

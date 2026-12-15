@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/1997%E2%80%9398_Newcastle_United_F.C._season
+# verified: false
+# captain: Rob Lee
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+2|Warren Barton|DF|England|wiki=Warren Barton
+4|David Batty|MF|England|wiki=David Batty
+5|Darren Peacock|DF|England|wiki=Darren Peacock
+6|Steve Howey|DF|England|wiki=Steve Howey (footballer)
+7|Rob Lee|MF|England|wiki=Rob Lee
+8|Ian Rush|FW|Wales|wiki=Ian Rush
+9|Alan Shearer|FW|England|wiki=Alan Shearer
+10|John Barnes|MF|England|wiki=John Barnes (footballer)
+11|Gary Speed|MF|Wales|wiki=Gary Speed
+12|Stuart Pearce|DF|England|wiki=Stuart Pearce
+14|Temuri Ketsbaia|MF|Georgia|wiki=Temuri Ketsbaia
+15|Shaka Hislop|GK|Trinidad and Tobago|wiki=Shaka Hislop
+16|Jon Dahl Tomasson|FW|Denmark|wiki=Jon Dahl Tomasson
+18|Keith Gillespie|MF|Northern Ireland|wiki=Keith Gillespie
+19|Steve Watson|DF|England|wiki=Steve Watson
+21|Pavel Srníček|GK|Czech Republic|wiki=Pavel Srníček
+22|Des Hamilton|MF|England|wiki=Des Hamilton
+23|Alessandro Pistone|DF|Italy|wiki=Alessandro Pistone
+27|Philippe Albert|DF|Belgium|wiki=Philippe Albert
+28|Aaron Hughes|DF|Northern Ireland|wiki=Aaron Hughes
+34|Nikos Dabizas|DF|Greece|wiki=Nikos Dabizas
+38|Andy Griffin|DF|England|wiki=Andy Griffin
+40|Andreas Andersson|FW|Sweden|wiki=Andreas Andersson (footballer, born 1974)
+[left]
+3|John Beresford|DF|England|wiki=John Beresford (footballer)|club=Southampton
+8|Peter Beardsley|MF|England|wiki=Peter Beardsley|club=Bolton Wanderers
+11|Faustino Asprilla|FW|Colombia|wiki=Faustino Asprilla|club=Parma
+17|Jimmy Crawford|MF|Republic of Ireland|wiki=Jim Crawford (footballer)|club=Reading
+25|Paul Brayson|FW|England|wiki=Paul Brayson|club=Reading

@@ -1,0 +1,235 @@
+{
+  "season": "2014-15",
+  "competition": "bundesliga",
+  "team": "hoffenheim",
+  "source": "https://en.wikipedia.org/wiki/2014%E2%80%9315_TSG_1899_Hoffenheim_season",
+  "verified": false,
+  "captain": "mtq78e",
+  "entries": [
+    {
+      "number": 1,
+      "player": "22ky9c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "mtq78e",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "dhvcnz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "669dz3",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "cckgky",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "kyafpp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "m9vtsh",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "w2as4w",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "fpt7yn",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2tqkny",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "rjmphb",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "73kkv7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bvhraa",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "cj9nc5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "rq428f",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wk7sq9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "rqpy69",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "785eyy",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "vk6m32",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "t4demh",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ph88af",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "84qkp3",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "s55tfd",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ryt9g2",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "jwwxyp",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "aj4yf7",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rr8wwv",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "6h243k",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "8v25e4",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "a4979t",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "9532tc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "96dfze",
+      "status": "left",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": null,
+      "player": "5jgy27",
+      "status": "left",
+      "otherClub": "Lechia Gdańsk"
+    },
+    {
+      "number": null,
+      "player": "rxbpyp",
+      "status": "left",
+      "otherClub": "Lechia Gdańsk"
+    },
+    {
+      "number": null,
+      "player": "cw8dqv",
+      "status": "left",
+      "otherClub": "Santa Cruz Futebol Clube"
+    },
+    {
+      "number": null,
+      "player": "4rqxcq",
+      "status": "left",
+      "otherClub": "Hertha BSC",
+      "otherTeam": "hertha-bsc"
+    },
+    {
+      "number": null,
+      "player": "8nw7ra",
+      "status": "left",
+      "otherClub": "Vitória de Setúbal"
+    },
+    {
+      "number": null,
+      "player": "sg4kv4",
+      "status": "left",
+      "otherClub": "Sporting Cristal"
+    },
+    {
+      "number": null,
+      "player": "qq7529",
+      "status": "left",
+      "otherClub": "VfL Bochum",
+      "otherTeam": "bochum"
+    },
+    {
+      "number": null,
+      "player": "93fk4r",
+      "status": "left",
+      "otherClub": "FC Aarau"
+    },
+    {
+      "number": null,
+      "player": "mzkh4y",
+      "status": "left",
+      "otherClub": "VfL Bochum",
+      "otherTeam": "bochum"
+    },
+    {
+      "number": null,
+      "player": "6dwxw7",
+      "status": "left",
+      "otherClub": "FSV Frankfurt"
+    }
+  ]
+}

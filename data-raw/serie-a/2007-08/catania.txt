@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Calcio_Catania_2007-2008
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Albano Bizzarri|GK|Argentina|wiki=Albano Bizzarri
+2|Gennaro Sardo|DF|Italy|wiki=Gennaro Sardo
+3|Rocco Sabato|DF|Italy|wiki=Rocco Sabato
+4|Andrea Sottil|DF|Italy|wiki=Andrea Sottil
+5|Matías Silvestre|DF|Argentina|wiki=Matías Silvestre
+6|Lorenzo Stovini|DF|Italy|wiki=Lorenzo Stovini
+7|Juan Manuel Vargas|DF|Peru|wiki=Juan Manuel Vargas
+8|Mark Edusei|MF|Ghana|wiki=Mark Edusei
+9|Giuseppe Colucci|FW|Italy|wiki=Giuseppe Colucci (footballer)
+10|Giuseppe Mascara|FW|Italy|wiki=Giuseppe Mascara
+11|Piá|FW|Brazil|wiki=Piá (footballer, born 1982)
+13|Mariano Julio Izco|MF|Argentina|wiki=Mariano Izco
+15|Takayuki Morimoto|FW|Giappone|wiki=Takayuki Morimoto
+16|Ciro Polito|GK|Italy|wiki=Ciro Polito
+17|Davide Baiocco|MF|Italy|wiki=Davide Baiocco
+18|Generoso Rossi|GK|Italy|wiki=Generoso Rossi
+19|Giacomo Tedesco|MF|Italy|wiki=Giacomo Tedesco
+20|Marcello Gazzola|DF|Italy|wiki=Marcello Gazzola
+21|Cristian Silvestri|DF|Italy|wiki=Cristian Silvestri
+22|Pablo Sebastián Álvarez|DF|Argentina|wiki=Pablo Álvarez (Argentine footballer)
+23|Christian Terlizzi|DF|Italy|wiki=Christian Terlizzi
+24|Gionatha Spinesi|FW|Italy|wiki=Gionatha Spinesi
+25|Jorge Andrés Martínez|MF|Uruguay|wiki=Jorge Martínez (footballer, born April 1983)
+27|Marco Biagianti|MF|Italy|wiki=Marco Biagianti
+[left]
+14|Babú|FW|Brazil|wiki=Babù
+22|Cristian Llama|MF|Argentina|wiki=Cristian Llama
+30|Francesco Millesi|MF|Italy|wiki=Francesco Millesi
+32|Riccardo Nardini|MF|Italy|wiki=Riccardo Nardini
+-|Mauro Minelli|MF|Italy|wiki=Mauro Minelli

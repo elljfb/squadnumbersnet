@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Valencia_CF_season
+# verified: false
+# captain: David Albelda
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Diego Alves|GK|Brazil|wiki=Diego Alves
+3|Aly Cissokho|DF|France|wiki=Aly Cissokho
+4|Adil Rami|DF|France|wiki=Adil Rami
+6|David Albelda|MF|Spain|wiki=David Albelda
+7|Jonas|FW|Brazil|wiki=Jonas (footballer, born 1984)
+8|Sofiane Feghouli|MF|Algeria|wiki=Sofiane Feghouli
+9|Roberto Soldado|FW|Spain|wiki=Roberto Soldado
+10|Éver Banega|MF|Argentina|wiki=Éver Banega
+11|Pablo Piatti|MF|Argentina|wiki=Pablo Piatti
+12|João Pereira|DF|Portugal|wiki=João Pereira (footballer, born 1984)
+13|Vicente Guaita|GK|Spain|wiki=Vicente Guaita
+14|Antonio Barragán|DF|Spain|wiki=Antonio Barragán
+15|Jonathan Viera|MF|Spain|wiki=Jonathan Viera
+16|Nelson Valdez|FW|Paraguay|wiki=Nelson Valdez
+17|Andrés Guardado|MF|Mexico|wiki=Andrés Guardado
+18|Víctor Ruiz|DF|Spain|wiki=Víctor Ruiz (Spanish footballer)
+20|Ricardo Costa|DF|Portugal|wiki=Ricardo Costa (footballer, born 1981)
+21|Dani Parejo|MF|Spain|wiki=Dani Parejo
+22|Jérémy Mathieu|DF|France|wiki=Jérémy Mathieu
+23|Sergio Canales|MF|Spain|wiki=Sergio Canales
+24|Tino Costa|MF|Argentina|wiki=Tino Costa
+26|Felipe Ramos|GK|Spain|wiki=Felipe Ramos Sánchez
+28|Juan Bernat|MF|Spain|wiki=Juan Bernat
+29|Álex Quintanilla|DF|Spain|wiki=Álex Quintanilla
+30|Carlos Delgado|DF|Spain|wiki=Carlos Javier Delgado Rodríguez
+31|Albert Dalmau|DF|Spain|wiki=Albert Dalmau
+32|Portu|MF|Spain|wiki=Cristian Portugués Manzanera
+33|Salva Ruiz|DF|Spain|wiki=Salvador Ruiz (footballer)
+36|José Luis Gayà|DF|Spain|wiki=José Luis Gayà
+38|Mario Arqués|MF|Spain|wiki=Mario Arqués
+[loaned-out]
+5|Fernando Gago|MF|Argentina|wiki=Fernando Gago|club=Vélez Sársfield
+-|Carles Gil|MF|Spain|wiki=Carles Gil|club=Elche
+-|Paco Alcácer|FW|Spain|wiki=Paco Alcácer|club=Getafe

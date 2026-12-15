@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+3|Rúben Dias|DF|Portugal|wiki=Rúben Dias
+5|John Stones|DF|England|wiki=John Stones
+6|Nathan Aké|DF|Netherlands|wiki=Nathan Aké
+7|Omar Marmoush|FW|Egypt|wiki=Omar Marmoush
+8|Mateo Kovačić|MF|Croatia|wiki=Mateo Kovačić
+9|Erling Haaland|FW|Norway|wiki=Erling Haaland
+10|Jack Grealish|FW|England|wiki=Jack Grealish
+11|Jérémy Doku|FW|Belgium|wiki=Jérémy Doku
+14|Nico González|MF|Spain|wiki=Nico González (footballer, born 2002)
+16|Rodri|MF|Spain|wiki=Rodri (footballer, born 1996)
+17|Kevin De Bruyne|MF|Belgium|wiki=Kevin De Bruyne
+18|Stefan Ortega|GK|Germany|wiki=Stefan Ortega
+19|İlkay Gündoğan|MF|Germany|wiki=İlkay Gündoğan
+20|Bernardo Silva|MF|Portugal|wiki=Bernardo Silva
+22|Vitor Reis|DF|Brazil|wiki=Vitor Reis
+24|Joško Gvardiol|DF|Croatia|wiki=Joško Gvardiol
+25|Manuel Akanji|DF|Switzerland|wiki=Manuel Akanji
+26|Savinho|FW|Brazil|wiki=Savinho
+27|Matheus Nunes|MF|Portugal|wiki=Matheus Nunes
+30|Claudio Echeverri|MF|Argentina|wiki=Claudio Echeverri
+31|Ederson|GK|Brazil|wiki=Ederson (footballer, born 1993)
+33|Scott Carson|GK|England|wiki=Scott Carson
+45|Abdukodir Khusanov|DF|Uzbekistan|wiki=Abdukodir Khusanov
+47|Phil Foden|MF|England|wiki=Phil Foden
+52|Oscar Bobb|FW|Norway|wiki=Oscar Bobb
+75|Nico O'Reilly|DF|England|wiki=Nico O'Reilly
+82|Rico Lewis|DF|England|wiki=Rico Lewis
+87|James McAtee|MF|England|wiki=James McAtee

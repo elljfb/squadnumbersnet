@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Thiago Silva
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Nicolas Douchez|GK|France|wiki=Nicolas Douchez
+2|Thiago Silva|DF|Brazil|wiki=Thiago Silva
+3|Mamadou Sakho|DF|France|wiki=Mamadou Sakho
+5|Siaka Tiéné|DF|Ivory Coast|wiki=Siaka Tiéné
+6|Zoumana Camara|DF|France|wiki=Zoumana Camara
+7|Jérémy Ménez|MF|France|wiki=Jérémy Ménez
+10|Zlatan Ibrahimović|FW|Sweden|wiki=Zlatan Ibrahimović
+11|Ezequiel Lavezzi|FW|Argentina|wiki=Ezequiel Lavezzi
+13|Alex|DF|Brazil|wiki=Alex (footballer, born June 1982)
+14|Blaise Matuidi|MF|France|wiki=Blaise Matuidi
+16|Alphonse Areola|GK|France|wiki=Alphonse Areola
+17|Maxwell|DF|Brazil|wiki=Maxwell (footballer, born 1981)
+19|Kevin Gameiro|FW|France|wiki=Kevin Gameiro
+20|Clément Chantôme|MF|France|wiki=Clément Chantôme
+22|Sylvain Armand|DF|France|wiki=Sylvain Armand
+23|Gregory van der Wiel|DF|Netherlands|wiki=Gregory van der Wiel
+24|Marco Verratti|MF|Italy|wiki=Marco Verratti
+26|Christophe Jallet|DF|France|wiki=Christophe Jallet
+27|Javier Pastore|MF|Argentina|wiki=Javier Pastore
+28|Thiago Motta|MF|Italy|wiki=Thiago Motta
+29|Lucas Moura|MF|Brazil|wiki=Lucas Moura
+30|Salvatore Sirigu|GK|Italy|wiki=Salvatore Sirigu
+32|David Beckham|MF|England|wiki=David Beckham
+40|Ronan Le Crom|GK|France|wiki=Ronan Le Crom
+-|Ceará|DF|Brazil|wiki=Ceará (footballer)
+-|Éverton Santos|FW|Brazil|wiki=Éverton Santos
+-|Granddi Ngoyi|MF|DR Congo|wiki=Granddi Ngoyi
+-|Guillaume Hoarau|FW|France|wiki=Guillaume Hoarau
+-|Loris Arnaud|FW|France|wiki=Loris Arnaud
+-|Milan Biševac|DF|Serbia|wiki=Milan Biševac
+-|Nenê|MF|Brazil|wiki=Nenê (footballer, born 1981)
+-|Péguy Luyindula|FW|France|wiki=Péguy Luyindula
+[loaned-out]
+-|Adrien Rabiot|MF|France|wiki=Adrien Rabiot|club=Toulouse
+-|Diego Lugano|DF|Uruguay|wiki=Diego Lugano|club=Málaga
+-|Jean-Christophe Bahebeck|FW|France|wiki=Jean-Christophe Bahebeck|club=Troyes
+-|Jean-Eudes Maurice|FW|Haiti|wiki=Jean-Eudes Maurice|club=Le Mans
+-|Loïck Landre|DF|France|wiki=Loïck Landre|club=Gazélec Ajaccio
+-|Mathieu Bodmer|MF|France|wiki=Mathieu Bodmer|club=Saint-Étienne
+-|Mohamed Sissoko|MF|Mali|wiki=Mohamed Sissoko|club=Fiorentina
+-|Neeskens Kebano|MF|DR Congo|wiki=Neeskens Kebano|club=Caen

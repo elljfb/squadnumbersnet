@@ -1,0 +1,35 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2010-2011_de_l'AC_Arles_Avignon
+# verified: false
+# captain: Sébastien Piocelle
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Vincent Planté|GK|France|wiki=Vincent Planté
+2|Álvaro Pérez Mejía|DF|Spain|wiki=Álvaro Mejía (footballer)
+3|Francisco Pavón|DF|Spain|wiki=Francisco Pavón
+4|Elamin Erbate|DF|Morocco|wiki=Amin Erbati
+5|Bakary Soro|DF|Ivory Coast|wiki=Bakary Soro
+6|Jamel Aït Ben Idir|MF|France|wiki=Jamel Aït Ben Idir
+7|Benjamin Psaume|MF|France|wiki=Benjamin Psaume
+8|Sébastien Piocelle|MF|France|wiki=Sébastien Piocelle
+9|Ángelos Charistéas|FW|Greece|wiki=Angelos Charisteas
+10|Kamel Ghilas|MF|Algeria|wiki=Kamel Ghilas
+11|Hameur Bouazza|MF|Algeria|wiki=Hamer Bouazza
+12|Deme N'Diaye|MF|Senegal|wiki=Deme N'Diaye
+13|Loïc Abenzoar|DF|France
+14|Chafik Najih|MF|Morocco|wiki=Chafik Najih
+15|Fabien Laurenti|DF|France|wiki=Fabien Laurenti
+16|Cyrille Merville|GK|France|wiki=Cyrille Merville
+17|Thomas Ayasse|MF|France|wiki=Thomas Ayasse
+18|Yann Kermorgant|FW|France|wiki=Yann Kermorgant
+19|Kaba Diawara|FW|Guinea|wiki=Kaba Diawara
+20|Rémy Cabella|MF|France|wiki=Rémy Cabella
+21|Anthony Guise|FW|France
+21|Driss Himmes|MF|France
+22|Gaël Germany|DF|France|wiki=Gaël Germany
+23|Jean-Alain Fanchone|DF|France|wiki=Jean-Alain Fanchone
+24|Emmanuel Corrèze|MF|France|wiki=Emmanuel Corrèze
+26|Ángelos Basinás|MF|Greece|wiki=Angelos Basinas
+28|Camel Meriem|MF|France|wiki=Camel Meriem
+29|Franck Dja Djédjé|FW|France|wiki=Franck Dja Djédjé
+-|Naby-Moussa Yattara|GK|Guinea|wiki=Naby Yattara

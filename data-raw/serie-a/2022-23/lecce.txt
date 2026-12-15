@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_US_Lecce_season
+# verified: false
+# captain: Morten Hjulmand
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marco Bleve|GK|Italy|wiki=Marco Bleve
+3|Kastriot Dermaku|DF|Albania|wiki=Kastriot Dermaku
+5|Marin Pongračić|DF|Croatia|wiki=Marin Pongračić|club=VfL Wolfsburg
+6|Federico Baschirotto|DF|Italy|wiki=Federico Baschirotto
+7|Kristoffer Askildsen|MF|Norway|wiki=Kristoffer Askildsen|club=Sampdoria
+9|Lorenzo Colombo|FW|Italy|wiki=Lorenzo Colombo|club=AC Milan
+11|Federico Di Francesco|FW|Italy|wiki=Federico Di Francesco
+13|Alessandro Tuia|DF|Italy|wiki=Alessandro Tuia
+14|Þórir Jóhann Helgason|MF|Iceland|wiki=Þórir Jóhann Helgason
+16|Joan Gonzàlez|DF|Spain|wiki=Joan Gonzàlez
+17|Valentin Gendrey|DF|France|wiki=Valentin Gendrey
+19|Marcin Listkowski|FW|Poland|wiki=Marcin Listkowski
+20|Daniel Samek|MF|Czech Republic|wiki=Daniel Samek
+21|Federico Brancolini|GK|Italy|wiki=Federico Brancolini
+22|Lameck Banda|FW|Zambia|wiki=Lameck Banda
+23|John Björkengren|MF|Sweden|wiki=John Björkengren
+25|Antonino Gallo|DF|Italy|wiki=Antonino Gallo
+27|Gabriel Strefezza|MF|Brazil|wiki=Gabriel Strefezza
+28|Rémi Oudin|MF|France|wiki=Rémi Oudin|club=Bordeaux
+29|Alexis Blin|MF|France|wiki=Alexis Blin
+30|Wladimiro Falcone|GK|Italy|wiki=Wladimiro Falcone|club=Sampdoria
+31|Joel Voelkerling Persson|FW|Sweden|wiki=Joel Voelkerling Persson
+32|Youssef Maleh|MF|Morocco|wiki=Youssef Maleh|club=Fiorentina
+36|Jasper Samooja|GK|Finland
+42|Morten Hjulmand|MF|Denmark|wiki=Morten Hjulmand
+77|Assan Ceesay|FW|Gambia|wiki=Assan Ceesay
+80|Medon Berisha|MF|Albania
+83|Mats Lemmens|DF|Belgium
+93|Samuel Umtiti|DF|France|wiki=Samuel Umtiti|club=Barcelona
+97|Giuseppe Pezzella|DF|Italy|wiki=Giuseppe Pezzella|club=Parma
+99|Pablo Rodríguez|FW|Spain|wiki=Pablo Rodríguez (footballer, born 2001)
+-|Tommaso Cassandro|DF|Italy|wiki=Tommaso Cassandro
+[loaned-out]
+-|Alessio Piazza|MF|Italy|wiki=Alessio Piazza|club=Messina
+-|Fabio Lucioni|DF|Italy|wiki=Fabio Lucioni|club=Frosinone
+-|Ilario Monterisi|DF|Italy|wiki=Ilario Monterisi|club=Frosinone
+-|Roberto Pierno|DF|Italy|wiki=Roberto Pierno|club=Virtus Francavilla

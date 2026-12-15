@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Everton_F.C._season
+# verified: false
+# captain: Lucas Digne
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jordan Pickford|GK|England|wiki=Jordan Pickford
+2|Jonjoe Kenny|DF|England|wiki=Jonjoe Kenny
+4|Mason Holgate|DF|England|wiki=Mason Holgate
+5|Michael Keane|DF|England|wiki=Michael Keane (footballer, born 1993)
+6|Allan|MF|Brazil|wiki=Allan (footballer, born 1991)
+7|Richarlison|FW|Brazil|wiki=Richarlison
+8|Fabian Delph|MF|England|wiki=Fabian Delph
+9|Dominic Calvert-Lewin|FW|England|wiki=Dominic Calvert-Lewin
+10|Gylfi Sigurðsson|MF|Iceland|wiki=Gylfi Sigurðsson
+11|Joshua King|FW|Norway|wiki=Joshua King (footballer, born 1992)
+11|Theo Walcott|FW|England|wiki=Theo Walcott
+12|Lucas Digne|DF|France|wiki=Lucas Digne
+13|Yerry Mina|DF|Colombia|wiki=Yerry Mina
+14|Cenk Tosun|FW|Turkey|wiki=Cenk Tosun
+16|Abdoulaye Doucouré|MF|Mali|wiki=Abdoulaye Doucouré
+17|Alex Iwobi|MF|Nigeria|wiki=Alex Iwobi
+18|Niels Nkounkou|DF|France|wiki=Niels Nkounkou
+19|James Rodríguez|MF|Colombia|wiki=James Rodríguez
+20|Bernard|FW|Brazil|wiki=Bernard (footballer)
+21|André Gomes|MF|Portugal|wiki=André Gomes
+22|Ben Godfrey|DF|England|wiki=Ben Godfrey
+23|Séamus Coleman|DF|Republic of Ireland|wiki=Séamus Coleman
+24|Anthony Gordon|FW|England|wiki=Anthony Gordon (footballer)
+25|Jean-Philippe Gbamin|MF|Ivory Coast|wiki=Jean-Philippe Gbamin
+26|Tom Davies|MF|England|wiki=Tom Davies (footballer, born 1998)
+27|Moise Kean|FW|Italy|wiki=Moise Kean
+31|João Virgínia|GK|Portugal|wiki=João Virgínia
+32|Jarrad Branthwaite|DF|England|wiki=Jarrad Branthwaite
+33|Robin Olsen|GK|Sweden|wiki=Robin Olsen|club=Roma
+34|Nathan Broadhead|FW|Wales|wiki=Nathan Broadhead
+49|Jonas Lössl|GK|Denmark|wiki=Jonas Lössl
+51|Thierry Small|MF|England|wiki=Thierry Small
+62|Tyler Onyango|MF|England|wiki=Tyler Onyango

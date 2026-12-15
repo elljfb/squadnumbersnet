@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Newcastle_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tim Krul|GK|Netherlands|wiki=Tim Krul
+2|Fabricio Coloccini|DF|Argentina|wiki=Fabricio Coloccini
+3|Paul Dummett|DF|Wales|wiki=Paul Dummett
+4|Jack Colback|MF|England|wiki=Jack Colback
+5|Georginio Wijnaldum|MF|Netherlands|wiki=Georginio Wijnaldum
+6|Mike Williamson|DF|England|wiki=Mike Williamson (footballer)
+7|Moussa Sissoko|MF|France|wiki=Moussa Sissoko
+8|Vurnon Anita|MF|Netherlands|wiki=Vurnon Anita
+9|Papiss Cissé|FW|Senegal|wiki=Papiss Cissé
+10|Siem de Jong|MF|Netherlands|wiki=Siem de Jong
+11|Yoan Gouffran|MF|France|wiki=Yoan Gouffran
+12|Jonjo Shelvey|MF|England|wiki=Jonjo Shelvey
+14|Gabriel Obertan|MF|France|wiki=Gabriel Obertan
+15|Jamaal Lascelles|DF|England|wiki=Jamaal Lascelles
+16|Rolando Aarons|MF|England|wiki=Rolando Aarons
+17|Ayoze Pérez|FW|Spain|wiki=Ayoze Pérez
+18|Chancel Mbemba|DF|DR Congo|wiki=Chancel Mbemba
+19|Massadio Haïdara|DF|France|wiki=Massadio Haïdara
+20|Florian Thauvin|MF|France|wiki=Florian Thauvin
+21|Rob Elliot|GK|Republic of Ireland|wiki=Rob Elliot
+22|Daryl Janmaat|DF|Netherlands|wiki=Daryl Janmaat
+23|Henri Saivet|MF|Senegal|wiki=Henri Saivet
+24|Cheick Tioté|MF|Ivory Coast|wiki=Cheick Tioté
+25|Andros Townsend|MF|England|wiki=Andros Townsend
+26|Karl Darlow|GK|England|wiki=Karl Darlow
+27|Steven Taylor|DF|England|wiki=Steven Taylor (footballer)
+28|Seydou Doumbia|FW|Ivory Coast|wiki=Seydou Doumbia
+29|Emmanuel Rivière|FW|France|wiki=Emmanuel Rivière
+36|Ivan Toney|FW|England|wiki=Ivan Toney
+42|Jamie Sterry|DF|England|wiki=Jamie Sterry
+43|Kevin Mbabu|DF|Switzerland|wiki=Kevin Mbabu
+45|Aleksandar Mitrović|FW|Serbia|wiki=Aleksandar Mitrović (footballer)

@@ -1,0 +1,206 @@
+{
+  "season": "2015-16",
+  "competition": "premier-league",
+  "team": "west-bromwich-albion",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_West_Bromwich_Albion_F.C._season",
+  "verified": false,
+  "captain": "zn3ady",
+  "entries": [
+    {
+      "number": 1,
+      "player": "j5rj59",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wsqthp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "n84emw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "q7r8gn",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2ehqjj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jyk6df",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5y2sx3",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "243ggm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hqd6kc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xpetgh",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6m6skz",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "rq2yh3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2p49yw",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "eannaa",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "gxfhff",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bv2p5w",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "xtdcar",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "dfp3cp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "n8venb",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 21,
+      "player": "9gn2cv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ajn3fd",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "zn3ady",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3jafhw",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "fbaqnn",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "hdfcjn",
+      "status": "squad",
+      "otherClub": "Queens Park Rangers",
+      "otherTeam": "queens-park-rangers"
+    },
+    {
+      "number": 31,
+      "player": "qehs8h",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "wbqhbd",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "fnjptj",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "pv5ymq",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "pgjhtb",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "3pkxr6",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "5vs5hz",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "by2jpe",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "rfc4rz",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "s4vm6e",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "59am3d",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "pf4j73",
+      "status": "left",
+      "otherClub": "Chesterfield"
+    },
+    {
+      "number": 36,
+      "player": "d6tm78",
+      "status": "left",
+      "otherClub": "Peterborough United"
+    }
+  ]
+}

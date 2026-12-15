@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_VfB_Stuttgart_season
+# verified: false
+# captain: Waldemar Anton
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Fabian Bredlow|GK|Germany|wiki=Fabian Bredlow
+2|Waldemar Anton|DF|Germany|wiki=Waldemar Anton
+3|Wataru Endō|MF|Japan|wiki=Wataru Endō
+4|Josha Vagnoman|DF|Germany|wiki=Josha Vagnoman
+5|Konstantinos Mavropanos|DF|Greece|wiki=Konstantinos Mavropanos
+5|Mahmoud Dahoud|MF|Syria|wiki=Mahmoud Dahoud|club=Brighton & Hove Albion
+6|Angelo Stiller|MF|Germany|wiki=Angelo Stiller
+7|Maximilian Mittelstädt|DF|Germany|wiki=Maximilian Mittelstädt
+8|Enzo Millot|MF|France|wiki=Enzo Millot
+9|Serhou Guirassy|FW|Guinea|wiki=Serhou Guirassy
+10|Jeong Woo-yeong|MF|South Korea|wiki=Jeong Woo-yeong
+14|Silas|FW|DR Congo|wiki=Silas Katompa Mvumpa
+15|Pascal Stenzel|DF|Germany|wiki=Pascal Stenzel
+16|Atakan Karazor|MF|Germany|wiki=Atakan Karazor
+17|Genki Haraguchi|MF|Japan|wiki=Genki Haraguchi
+18|Jamie Leweling|FW|Germany|wiki=Jamie Leweling|club=Union Berlin
+19|Jovan Milošević|FW|Serbia|wiki=Jovan Milošević
+20|Leonidas Stergiou|DF|Switzerland|wiki=Leonidas Stergiou|club=St. Gallen
+20|Luca Pfeiffer|FW|Germany|wiki=Luca Pfeiffer
+21|Hiroki Ito|DF|Japan|wiki=Hiroki Ito (footballer, born 1999)
+21|Hiroki Itō|DF|Japan|wiki=Hiroki Itō (footballer, born 1999)
+22|Thomas Kastanaras|FW|Germany|wiki=Thomas Kastanaras
+23|Dan-Axel Zagadou|DF|France|wiki=Dan-Axel Zagadou
+24|Borna Sosa|DF|Croatia|wiki=Borna Sosa
+25|Lilian Egloff|MF|Germany|wiki=Lilian Egloff
+26|Deniz Undav|FW|Germany|wiki=Deniz Undav|club=Brighton & Hove Albion
+27|Chris Führich|MF|Germany|wiki=Chris Führich
+28|Nikolas Nartey|MF|Denmark|wiki=Nikolas Nartey
+29|Anthony Rouault|DF|France|wiki=Anthony Rouault
+31|Gil Dias|FW|Portugal|wiki=Gil Dias
+32|Roberto Massimo|MF|Germany|wiki=Roberto Massimo
+33|Alexander Nübel|GK|Germany|wiki=Alexander Nübel|club=Bayern Munich
+35|Clinton Mola|MF|England|wiki=Clinton Mola
+36|Laurin Ulrich|MF|Germany|wiki=Laurin Ulrich
+40|Luca Raimund|MF|Germany|wiki=Luca Raimund
+41|Dennis Seimen|GK|Germany|wiki=Dennis Seimen
+42|Fabian Schock|GK|Germany|wiki=Fabian Schock
+42|Florian Schock|GK|Germany
+44|Mohamed Sankoh|FW|Netherlands|wiki=Mohamed Sankoh
+46|Samuele Di Benedetto|MF|Germany|wiki=Samuele Di Benedetto
+[loaned-out]
+-|Juan José Perea|FW|Colombia|wiki=Juan José Perea|club=Hansa Rostock
+-|Matej Maglica|DF|Croatia|wiki=Matej Maglica|club=Darmstadt 98
+-|Ömer Faruk Beyaz|MF|Turkey|wiki=Ömer Faruk Beyaz|club=Hatayspor
+-|Wahid Faghir|FW|Denmark|wiki=Wahid Faghir|club=SV Elversberg

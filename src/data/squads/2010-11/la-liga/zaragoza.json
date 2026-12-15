@@ -1,0 +1,129 @@
+{
+  "season": "2010-11",
+  "competition": "la-liga",
+  "team": "zaragoza",
+  "source": "https://it.wikipedia.org/wiki/Real_Zaragoza_2010-2011",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "g3b8fd",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "h7tazz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "sw29gt",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "wxwqye",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "cysz37",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tzq6yz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "q36ahe",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ndtkr5",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "fyq8ac",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6s64zm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "dps45d",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wayfwm",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "b3tj6r",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jxdwmf",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "qj2jpb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qy5mtx",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2kwsqb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "579kqj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "a95jeb",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "4nt488",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4vpzvx",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "7m5579",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "bwypjc",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "mn77vf",
+      "status": "loaned-out"
+    }
+  ]
+}

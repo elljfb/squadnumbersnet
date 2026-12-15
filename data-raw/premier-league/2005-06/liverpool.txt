@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Liverpool_F.C._season
+# verified: false
+# captain: Steven Gerrard
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jerzy Dudek|GK|Poland|wiki=Jerzy Dudek
+2|Jan Kromkamp|DF|Netherlands|wiki=Jan Kromkamp
+3|Steve Finnan|DF|Republic of Ireland|wiki=Steve Finnan
+4|Sami Hyypiä|DF|Finland|wiki=Sami Hyypiä
+5|Daniel Agger|DF|Denmark|wiki=Daniel Agger
+5|Milan Baroš|FW|Czech Republic|wiki=Milan Baroš
+6|John Arne Riise|DF|Norway|wiki=John Arne Riise
+7|Harry Kewell|MF|Australia|wiki=Harry Kewell
+8|Steven Gerrard|MF|England|wiki=Steven Gerrard
+9|Djibril Cissé|FW|France|wiki=Djibril Cissé
+10|Luis García|MF|Spain|wiki=Luis García (footballer, born 1978)
+11|Robbie Fowler|FW|England|wiki=Robbie Fowler
+13|Anthony Le Tallec|MF|France|wiki=Anthony Le Tallec
+14|Xabi Alonso|MF|Spain|wiki=Xabi Alonso
+15|Peter Crouch|FW|England|wiki=Peter Crouch
+16|Dietmar Hamann|MF|Germany|wiki=Dietmar Hamann
+17|Josemi|DF|Spain|wiki=Josemi
+19|Fernando Morientes|FW|Spain|wiki=Fernando Morientes
+20|Scott Carson|GK|England|wiki=Scott Carson
+21|Djimi Traoré|DF|Mali|wiki=Djimi Traoré
+22|Mohamed Sissoko|MF|Mali|wiki=Mohamed Sissoko
+23|Jamie Carragher|DF|England|wiki=Jamie Carragher
+24|Florent Sinama Pongolle|FW|France|wiki=Florent Sinama Pongolle
+25|Pepe Reina|GK|Spain|wiki=Pepe Reina
+28|Stephen Warnock|DF|England|wiki=Stephen Warnock
+30|Bolo Zenden|MF|Netherlands|wiki=Bolo Zenden
+30|Boudewijn Zenden|MF|Netherlands|wiki=Boudewijn Zenden
+31|David Raven|DF|England|wiki=David Raven (footballer)
+34|Darren Potter|MF|Republic of Ireland|wiki=Darren Potter
+36|Antonio Barragán|DF|Spain|wiki=Antonio Barragán
+37|Zak Whitbread|DF|United States|wiki=Zak Whitbread
+[left]
+32|John Welsh|DF|England|wiki=John Welsh (English footballer)|club=Hull City
+33|Neil Mellor|FW|England|wiki=Neil Mellor|club=Wigan Athletic
+35|Carl Medjani|DF|France|wiki=Carl Medjani|club=Metz
+-|Mark González|MF|Chile|wiki=Mark González|club=Real Sociedad
+-|Salif Diao|MF|Senegal|wiki=Salif Diao|club=Portsmouth

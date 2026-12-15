@@ -1,0 +1,120 @@
+{
+  "season": "1997-98",
+  "competition": "ligue-1",
+  "team": "lens",
+  "source": "https://en.wikipedia.org/wiki/1997%E2%80%9398_RC_Lens_season",
+  "verified": false,
+  "captain": "p23nyg",
+  "entries": [
+    {
+      "number": 1,
+      "player": "3ekpp8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "x5n83n",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "sfkrm8",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kzptee",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mv925z",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nkner5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "p23nyg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "p4p7tp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "gdn4tc",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "xjxxgz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "qcedr7",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6mmjn6",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "33mpv6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "d3thd4",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "9jqt4n",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "yw3bwb",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "r94zma",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "hpygt6",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "r54wtb",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ywd2gj",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "f8c62c",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "e8hpbe",
+      "status": "squad"
+    }
+  ]
+}

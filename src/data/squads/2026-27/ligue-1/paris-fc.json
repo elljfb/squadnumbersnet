@@ -1,0 +1,155 @@
+{
+  "season": "2026-27",
+  "competition": "ligue-1",
+  "team": "paris-fc",
+  "source": "https://en.wikipedia.org/wiki/Paris_FC",
+  "verified": false,
+  "captain": "bjyvje",
+  "entries": [
+    {
+      "number": 1,
+      "player": "hg3qrn",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hx85yj",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "shhn46",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qpesta",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "kr2rah",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "wnqnve",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "hcgf8n",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ar38ff",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "pmcgze",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jm4p4b",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "7f8p7k",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "fkmxe3",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "4bdxj4",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "zkgazr",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "b5tca7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "qdsyq9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "yhh8tc",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "jpscd3",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "r3bg83",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bdpz5m",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "n792fs",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "32a43j",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "bjyvje",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "w4rdsw",
+      "status": "squad"
+    },
+    {
+      "number": 93,
+      "player": "k8b2dy",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "33ae8v",
+      "status": "loaned-out",
+      "otherClub": "Le Puy"
+    },
+    {
+      "number": null,
+      "player": "kzjn6y",
+      "status": "loaned-out",
+      "otherClub": "Clermont",
+      "otherTeam": "clermont"
+    },
+    {
+      "number": null,
+      "player": "8h9ety",
+      "status": "loaned-out",
+      "otherClub": "Nancy",
+      "otherTeam": "nancy"
+    }
+  ]
+}

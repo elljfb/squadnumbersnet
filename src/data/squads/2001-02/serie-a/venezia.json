@@ -1,0 +1,179 @@
+{
+  "season": "2001-02",
+  "competition": "serie-a",
+  "team": "venezia",
+  "source": "https://it.wikipedia.org/wiki/Associazione_Calcio_Venezia_2001-2002",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "e4tnrv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "sk2zqf",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "2raa9p",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "xnpdy5",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tkcprr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "x7zsar",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "4dzkaf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "rqwep6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ppp9mx",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "nazssm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "vmqph7",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ghbbre",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qzvk62",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "c7nyfz",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "7esjyx",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "nt4v75",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7neev5",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ar7x8t",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "gfyrq2",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pnyyas",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "acd5cq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "awrbw2",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "myhk4v",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "f77q9f",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "e6qqjd",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "jctef3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "mgejyh",
+      "status": "left"
+    },
+    {
+      "number": 14,
+      "player": "mttejk",
+      "status": "left"
+    },
+    {
+      "number": 20,
+      "player": "bvbzmf",
+      "status": "left"
+    },
+    {
+      "number": 22,
+      "player": "qfz29p",
+      "status": "left"
+    },
+    {
+      "number": 24,
+      "player": "mzcehf",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "4f7rdy",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "e9gfek",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "6s6k53",
+      "status": "left"
+    }
+  ]
+}

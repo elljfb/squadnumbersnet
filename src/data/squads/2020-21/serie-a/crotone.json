@@ -1,0 +1,232 @@
+{
+  "season": "2020-21",
+  "competition": "serie-a",
+  "team": "crotone",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_FC_Crotone_season",
+  "verified": false,
+  "captain": "fvzmr5",
+  "entries": [
+    {
+      "number": 1,
+      "player": "fvzmr5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hdaya9",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tpyp54",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "nncjjy",
+      "status": "squad",
+      "otherClub": "Ajax"
+    },
+    {
+      "number": 7,
+      "player": "n5kxdv",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 8,
+      "player": "agbfr4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "9gvvnj",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "5kwxrp",
+      "status": "squad",
+      "otherClub": "Standard Liège"
+    },
+    {
+      "number": 13,
+      "player": "zazfw7",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 14,
+      "player": "v4ps8c",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bgg6bp",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "z4mz2e",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "vqrk7y",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "z44rvd",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9n2k4z",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rv65f3",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4mv6zv",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ghz588",
+      "status": "squad",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": 26,
+      "player": "xn78yw",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "wkvr98",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "sseqvh",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 33,
+      "player": "hzcte7",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "766qsm",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "dkn84p",
+      "status": "squad"
+    },
+    {
+      "number": 54,
+      "player": "qahkm4",
+      "status": "squad",
+      "otherClub": "Verona"
+    },
+    {
+      "number": 69,
+      "player": "cs7tw2",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 77,
+      "player": "fej5yq",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "7qshxs",
+      "status": "squad",
+      "otherClub": "Sporting"
+    },
+    {
+      "number": 97,
+      "player": "dmy6mw",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3xqcmd",
+      "status": "loaned-out",
+      "otherClub": "Fano"
+    },
+    {
+      "number": null,
+      "player": "2hyn6f",
+      "status": "loaned-out",
+      "otherClub": "Reggiana",
+      "otherTeam": "reggiana"
+    },
+    {
+      "number": null,
+      "player": "8dw2tx",
+      "status": "loaned-out",
+      "otherClub": "Fano"
+    },
+    {
+      "number": null,
+      "player": "ra78rn",
+      "status": "loaned-out",
+      "otherClub": "Pro Vercelli"
+    },
+    {
+      "number": null,
+      "player": "x6gzh7",
+      "status": "loaned-out",
+      "otherClub": "Cesena",
+      "otherTeam": "cesena"
+    },
+    {
+      "number": null,
+      "player": "228d6y",
+      "status": "loaned-out",
+      "otherClub": "Livorno",
+      "otherTeam": "livorno"
+    },
+    {
+      "number": null,
+      "player": "qtqj9a",
+      "status": "loaned-out",
+      "otherClub": "Pro Vercelli"
+    },
+    {
+      "number": null,
+      "player": "zegr9s",
+      "status": "loaned-out",
+      "otherClub": "Cesena",
+      "otherTeam": "cesena"
+    },
+    {
+      "number": null,
+      "player": "e3chgq",
+      "status": "loaned-out",
+      "otherClub": "Virtus Francavilla"
+    },
+    {
+      "number": null,
+      "player": "vy2n6v",
+      "status": "loaned-out",
+      "otherClub": "Pro Sesto"
+    }
+  ]
+}

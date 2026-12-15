@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Olympique_Lyonnais_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Lloris|GK|France|wiki=Hugo Lloris
+2|Gassama|DF|Senegal|wiki=Lamine Gassama
+3|Cris|DF|Brazil|wiki=Cris (footballer, born 1977)
+4|Diakhaté|DF|Senegal|wiki=Pape Diakhaté
+5|Lovren|DF|Croatia|wiki=Dejan Lovren
+6|Källström|MF|Sweden|wiki=Kim Källström
+7|Briand|FW|France|wiki=Jimmy Briand
+8|Pjanić|MF|Bosnia and Herzegovina|wiki=Miralem Pjanić
+9|López|FW|Argentina|wiki=Lisandro López (footballer, born 1983)
+10|Ederson|MF|Brazil|wiki=Ederson Honorato Campos
+11|Bastos|MF|Brazil|wiki=Michel Bastos
+12|Kolodziejczak|DF|France|wiki=Timothée Kolodziejczak
+13|Réveillère|DF|France|wiki=Anthony Réveillère
+15|Novillo|FW|France|wiki=Harry Novillo
+17|Jean Makoun|MF|Cameroon|wiki=Jean Makoun
+18|Gomis|FW|France|wiki=Bafétimbi Gomis
+19|Delgado|MF|Argentina|wiki=César Delgado
+20|Cissokho|DF|France|wiki=Aly Cissokho
+21|Gonalons|MF|France|wiki=Maxime Gonalons
+22|Grenier|MF|France|wiki=Clément Grenier
+24|Pied|FW|France|wiki=Jérémy Pied
+28|Toulalan|MF|France|wiki=Jérémy Toulalan
+29|Gourcuff|MF|France|wiki=Yoann Gourcuff
+30|Vercoutre|GK|France|wiki=Rémy Vercoutre
+38|Lacazette|FW|France|wiki=Alexandre Lacazette
+39|Belfodil|FW|France|wiki=Ishak Belfodil
+45|Gorgelin|GK|France|wiki=Mathieu Gorgelin
+48|Reale|MF|France|wiki=Enzo Reale

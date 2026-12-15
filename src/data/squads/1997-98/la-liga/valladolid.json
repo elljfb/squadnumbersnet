@@ -1,0 +1,155 @@
+{
+  "season": "1997-98",
+  "competition": "la-liga",
+  "team": "valladolid",
+  "source": "https://en.wikipedia.org/wiki/1997%E2%80%9398_Real_Valladolid_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "ekdt2r",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "zmmgee",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ebxea3",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xchhqd",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "3sz8at",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "pncvxs",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "db8tz5",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "x8t57b",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zn6c8p",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "pz849c",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "nyt4z6",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6fjwjn",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "fwawk3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ghn4ek",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "q7rc3c",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 20,
+      "player": "wcx9wc",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ytsa2z",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "t2agfa",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "86efab",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "qtc2wt",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "9qtv74",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ervdd5",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "zee4d2",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "w8649z",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "gzwh4v",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6emabk",
+      "status": "left",
+      "otherClub": "Levante",
+      "otherTeam": "levante"
+    },
+    {
+      "number": 16,
+      "player": "pheknv",
+      "status": "left",
+      "otherClub": "Rayo Vallecano",
+      "otherTeam": "rayo-vallecano"
+    },
+    {
+      "number": 18,
+      "player": "c7935r",
+      "status": "left"
+    }
+  ]
+}

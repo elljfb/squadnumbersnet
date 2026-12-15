@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Valencia_CF_season
+# verified: false
+# captain: Dani Parejo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Diego Alves|GK|Brazil|wiki=Diego Alves
+2|João Cancelo|DF|Portugal|wiki=João Cancelo|club=Benfica
+3|Rúben Vezo|DF|Portugal|wiki=Rúben Vezo
+4|Filipe Augusto|MF|Brazil|wiki=Filipe Augusto|club=Rio Ave
+5|Shkodran Mustafi|DF|Germany|wiki=Shkodran Mustafi
+6|Lucas Orbán|DF|Argentina|wiki=Lucas Orbán
+7|Álvaro Negredo|FW|Spain|wiki=Álvaro Negredo|club=Manchester City
+8|Sofiane Feghouli|MF|Algeria|wiki=Sofiane Feghouli
+9|Paco Alcácer|FW|Spain|wiki=Paco Alcácer
+10|Dani Parejo|MF|Spain|wiki=Dani Parejo
+11|Pablo Piatti|MF|Argentina|wiki=Pablo Piatti
+12|João Pereira|DF|Portugal|wiki=João Pereira (footballer, born 1984)
+13|Yoel|GK|Spain|wiki=Yoel Rodríguez Oterino|club=Celta Vigo
+15|Enzo Pérez|MF|Argentina|wiki=Enzo Pérez
+16|Bruno Zuculini|MF|Argentina|wiki=Bruno Zuculini
+17|Rodrigo|FW|Spain|wiki=Rodrigo (footballer, born 1991)
+18|Javi Fuego|MF|Spain|wiki=Javi Fuego
+19|Antonio Barragán|DF|Spain|wiki=Antonio Barragán
+20|Rodrigo De Paul|MF|Argentina|wiki=Rodrigo De Paul
+21|André Gomes|MF|Portugal|wiki=André Gomes
+22|Carles Gil|MF|Spain|wiki=Carles Gil
+23|Nicolás Otamendi|DF|Argentina|wiki=Nicolás Otamendi
+27|Robert Ibáñez|MF|Spain|wiki=Robert Ibáñez
+28|Tropi|MF|Spain|wiki=Tropi (footballer)
+31|José Luis Gayà|DF|Spain|wiki=José Luis Gayà
+[loaned-out]
+-|Andrés Guardado|MF|Mexico|wiki=Andrés Guardado|club=PSV
+-|Federico Cartabia|MF|Argentina|wiki=Federico Cartabia|club=Córdoba
+-|Víctor Ruiz|DF|Spain|wiki=Víctor Ruiz (Spanish footballer)|club=Villarreal
+-|Vinícius Araújo|FW|Brazil|wiki=Vinícius Araújo|club=Standard Liège

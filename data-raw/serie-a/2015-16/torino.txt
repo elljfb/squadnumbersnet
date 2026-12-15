@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Torino_FC_season
+# verified: false
+# captain: Kamil Glik
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Daniele Padelli|GK|Italy|wiki=Daniele Padelli
+3|Cristian Molinaro|DF|Italy|wiki=Cristian Molinaro
+4|Joel Obi|MF|Nigeria|wiki=Joel Obi
+5|Cesare Bovo|DF|Italy|wiki=Cesare Bovo
+6|Afriyie Acquah|MF|Ghana|wiki=Afriyie Acquah
+7|Davide Zappacosta|DF|Italy|wiki=Davide Zappacosta
+8|Alexander Farnerud|MF|Sweden|wiki=Alexander Farnerud
+9|Andrea Belotti|FW|Italy|wiki=Andrea Belotti
+10|Ciro Immobile|FW|Italy|wiki=Ciro Immobile|club=Sevilla
+11|Maxi López|FW|Argentina|wiki=Maxi López
+13|Luca Castellazzi|GK|Italy|wiki=Luca Castellazzi
+14|Alessandro Gazzi|MF|Italy|wiki=Alessandro Gazzi
+15|Marco Benassi|MF|Italy|wiki=Marco Benassi
+16|Daniele Baselli|MF|Italy|wiki=Daniele Baselli
+17|Josef Martínez|FW|Venezuela|wiki=Josef Martínez
+18|Pontus Jansson|DF|Sweden|wiki=Pontus Jansson
+19|Nikola Maksimović|DF|Serbia|wiki=Nikola Maksimović
+20|Giuseppe Vives|MF|Italy|wiki=Giuseppe Vives
+21|Gastón Silva|DF|Uruguay|wiki=Gastón Silva
+22|Amauri|FW|Italy|wiki=Amauri
+23|Sanjin Prcić|MF|Bosnia and Herzegovina|wiki=Sanjin Prcić
+24|Emiliano Moretti|DF|Italy|wiki=Emiliano Moretti
+25|Kamil Glik|DF|Poland|wiki=Kamil Glik
+26|Danilo Avelar|DF|Brazil|wiki=Danilo Fernando Avelar
+27|Fabio Quagliarella|FW|Italy|wiki=Fabio Quagliarella
+28|Salvador Ichazo|GK|Uruguay|wiki=Salvador Ichazo
+33|Bruno Peres|DF|Brazil|wiki=Bruno Peres
+44|Vasyl Pryima|DF|Ukraine|wiki=Vasyl Pryima
+90|Simone Edera|MF|Italy|wiki=Simone Edera
+96|Valerio Mantovani|DF|Italy|wiki=Valerio Mantovani

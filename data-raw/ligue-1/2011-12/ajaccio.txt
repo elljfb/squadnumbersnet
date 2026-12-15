@@ -1,0 +1,34 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2011-2012_de_l'AC_Ajaccio
+# verified: false
+# captain: Jean-Baptiste Pierazzi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Guillermo Ochoa|GK|Mexico|wiki=Guillermo Ochoa
+3|Jackson Mendy|DF|Senegal|wiki=Jackson Mendy
+4|Leyti N'Diaye|DF|Senegal|wiki=Leyti N'Diaye
+5|Mickaël Charvet|DF|France
+6|Carl Medjani|MF|Algeria|wiki=Carl Medjani
+7|Benjamin André|MF|France|wiki=Benjamin André
+8|Jean-Baptiste Pierazzi|MF|France|wiki=Jean-Baptiste Pierazzi
+9|Andy Delort|FW|France|wiki=Andy Delort
+10|Christian Kinkela|MF|RDC|wiki=Christian Kinkela
+11|Karim El Hany|MF|France|wiki=Karim El Hany
+12|Frédéric Sammaritano|MF|France|wiki=Frédéric Sammaritano
+13|Fabrice Begeorgi|FW|France|wiki=Fabrice Begeorgi
+14|Mehdi Mostefa|MF|Algeria|wiki=Mehdi Mostefa
+16|Thierry Debès|GK|France|wiki=Thierry Debès
+17|Yoann Poulard|DF|France|wiki=Yoann Poulard
+18|Johan Cavalli|MF|France|wiki=Johan Cavalli
+19|Paul Lasne|MF|France|wiki=Paul Lasne
+20|Anthony Lippini|DF|France|wiki=Anthony Lippini
+21|Richard Socrier|FW|France|wiki=Richard Socrier
+22|Fousseni Diawara|DF|Mali|wiki=Fousseni Diawara
+23|Arnaud Maire|DF|France|wiki=Arnaud Maire
+24|Damien Tibéri|MF|France|wiki=Damien Tibéri
+25|Ilan|FW|Brazil|wiki=Ilan (footballer)
+26|Samuel Bouhours|DF|France|wiki=Samuel Bouhours
+27|Rémi Cilia|DF|France
+28|Felipe Saad|MF|Brazil|wiki=Felipe Saad
+29|Eduardo|FW|Brazil|wiki=Eduardo dos Santos (footballer, born 1980)
+30|David Oberhauser|GK|France

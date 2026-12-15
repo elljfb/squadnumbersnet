@@ -1,0 +1,157 @@
+{
+  "season": "2018-19",
+  "competition": "bundesliga",
+  "team": "schalke-04",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_FC_Schalke_04_season",
+  "verified": false,
+  "captain": "a2b57m",
+  "entries": [
+    {
+      "number": 1,
+      "player": "a2b57m",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "qyzz45",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6kbdap",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fpe9rx",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "nkm5qj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "2hztmc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qbpegz",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5m4w4s",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "84cdap",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "669dz3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "vgtva3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "sbtge7",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "gpb8t5",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5d6hra",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7jp87d",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "zjvyd4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "gjmm96",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "etd73f",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wxcvqm",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "grb88v",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "8fz4qy",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xyaq87",
+      "status": "squad",
+      "otherClub": "VfL Wolfsburg",
+      "otherTeam": "wolfsburg"
+    },
+    {
+      "number": 28,
+      "player": "dd855n",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "kat9fk",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "pxp4q5",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "pnhqjw",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "z6ctcd",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "m5ns4e",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "8bby7z",
+      "status": "squad"
+    }
+  ]
+}

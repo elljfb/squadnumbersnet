@@ -1,0 +1,203 @@
+{
+  "season": "2017-18",
+  "competition": "ligue-1",
+  "team": "caen",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Stade_Malherbe_Caen_season",
+  "verified": false,
+  "captain": "gpdvsz",
+  "entries": [
+    {
+      "number": 1,
+      "player": "5n4w89",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "2meewd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8j7v28",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "vm2ewk",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "eet8sn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "he69nk",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "k4jykt",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rpjjfb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jhf4pg",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 11,
+      "player": "dqevyq",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "nsg3mp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2y773e",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "w8nftw",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "cqya55",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "q8edfa",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kahdwt",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "zzcr3q",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "txxbjw",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "7yv55p",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "w5dv96",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "vta67z",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "3k4tef",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "gpdvsz",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "b7p7cn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xz7yzr",
+      "status": "squad",
+      "otherClub": "Angers",
+      "otherTeam": "angers"
+    },
+    {
+      "number": 28,
+      "player": "bvcw3y",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ppj46t",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "9bhc7f",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "kk57jp",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "re89pz",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "qqnzj3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "jdztny",
+      "status": "loaned-out",
+      "otherClub": "Châteauroux",
+      "otherTeam": "chateauroux"
+    },
+    {
+      "number": null,
+      "player": "955d4c",
+      "status": "loaned-out",
+      "otherClub": "Auxerre",
+      "otherTeam": "auxerre"
+    },
+    {
+      "number": null,
+      "player": "m7qhjt",
+      "status": "loaned-out",
+      "otherClub": "Boulogne",
+      "otherTeam": "boulogne"
+    },
+    {
+      "number": null,
+      "player": "m5jabt",
+      "status": "loaned-out",
+      "otherClub": "Avranches"
+    },
+    {
+      "number": null,
+      "player": "skbnbb",
+      "status": "loaned-out",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    }
+  ]
+}

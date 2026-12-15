@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Stade_Brestois_29_season
+# verified: false
+# captain: Steve Mounié
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gautier Larsonneur|GK|France|wiki=Gautier Larsonneur
+2|Jean-Kévin Duverne|DF|France|wiki=Jean-Kévin Duverne
+3|Lilian Brassier|DF|France|wiki=Lilian Brassier
+5|Brendan Chardonnet|DF|France|wiki=Brendan Chardonnet
+7|Haris Belkebla|MF|Algeria|wiki=Haris Belkebla
+8|Paul Lasne|MF|France|wiki=Paul Lasne
+9|Franck Honorat|FW|France|wiki=Franck Honorat
+10|Lucien Agoumé|MF|France|wiki=Lucien Agoumé|club=Inter
+11|Martín Satriano|FW|Uruguay|wiki=Martín Satriano|club=Inter
+11|Romain Philippoteaux|FW|France|wiki=Romain Philippoteaux
+14|Irvin Cardona|FW|France|wiki=Irvin Cardona
+15|Steve Mounié|FW|Benin|wiki=Steve Mounié
+16|Sébastien Cibois|GK|France|wiki=Sébastien Cibois
+17|Dénys Bain|DF|France|wiki=Dénys Bain
+18|Ronaël Pierre-Gabriel|DF|France|wiki=Ronaël Pierre-Gabriel|club=Mainz 05
+19|Rafiki Saïd|FW|Comoros|wiki=Rafiki Saïd
+20|Jere Uronen|DF|Finland|wiki=Jere Uronen
+21|Romain Faivre|MF|France|wiki=Romain Faivre
+22|Julien Faussurier|DF|France|wiki=Julien Faussurier
+23|Christophe Hérelle|DF|France|wiki=Christophe Hérelle
+24|Youcef Belaïli|FW|Algeria|wiki=Youcef Belaïli
+25|Romain Del Castillo|FW|France|wiki=Romain Del Castillo
+26|Jérémy Le Douaron|FW|France|wiki=Jérémy Le Douaron
+27|Hugo Magnetti|MF|France|wiki=Hugo Magnetti
+28|Hiang'a Mbock|MF|France|wiki=Hiang'a Mbock
+29|Youssouph Badji|FW|Senegal|wiki=Youssouph Badji
+30|Grégoire Coudert|GK|France|wiki=Grégoire Coudert
+33|Axel Camblan|FW|France|wiki=Axel Camblan
+33|Noé Sow|DF|France
+40|Marco Bizot|GK|Netherlands|wiki=Marco Bizot

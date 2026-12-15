@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import WearersTable from '../../components/WearersTable.astro';
+import { currentSeason, numbersInUse, wearersOf, url, type Competition } from '../../lib/data';
+
+// Current season only, grouped by league. Each league's own #n page has the full history.
+export async function getStaticPaths() {
+  const season = await currentSeason();
+  const numbers = await numbersInUse({ season: season.id });
+  return numbers.map((n) => ({ params: { number: String(n) }, props: { n } }));
+}
+
+const { n } = Astro.props as { n: number };
+const season = await currentSeason();
+const wearers = await wearersOf(n, { season: season.id });
+const byLeague = new Map<string, { c: Competition; rows: typeof wearers }>();
+for (const a of wearers) {
+  const g = byLeague.get(a.competition.id) ?? { c: a.competition, rows: [] };
+  g.rows.push(a);
+  byLeague.set(a.competition.id, g);
+}
+const used = await numbersInUse({ season: season.id });
+const i = used.indexOf(n);
+const prev = used[i - 1];
+const next = used[i + 1];
+---
+<BaseLayout
+  title={`Who wears number ${n}?`}
+  description={`Every player wearing the number ${n} shirt in ${season.label}: ${wearers.slice(0, 5).map((a) => `${a.player.name} (${a.team.shortName})`).join(', ')}${wearers.length > 5 ? ' and more' : ''}.`}
+>
+  <div class="wrap">
+    <header class="page-head">
+      <Breadcrumbs items={[{ label: 'Numbers', href: url.numbers() }, { label: `#${n}` }]} />
+      <h1>Who wears number {n}?</h1>
+      <p class="lede">{wearers.length} {wearers.length === 1 ? 'player wears' : 'players wear'} #{n} in {season.label}.</p>
+    </header>
+
+    {[...byLeague.values()].map(({ c, rows }) => (
+      <section>
+        <h2>{c.name}</h2>
+        <WearersTable rows={rows} />
+        <p style="margin-top:.5rem"><a href={url.leagueNumber(c, n)}>Every #{n} in {c.name} history →</a></p>
+      </section>
+    ))}
+
+    <p style="margin-top:2rem;display:flex;justify-content:space-between">
+      {prev ? <a href={url.number(prev)}>← #{prev}</a> : <span />}
+      <a href={url.numbers()}>All numbers</a>
+      {next ? <a href={url.number(next)}>#{next} →</a> : <span />}
+    </p>
+  </div>
+</BaseLayout>

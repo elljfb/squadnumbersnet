@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Juventus_FC_season
+# verified: false
+# captain: Antonio Conte
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Edwin van der Sar|GK|Netherlands|wiki=Edwin van der Sar
+2|Ciro Ferrara|DF|Italy|wiki=Ciro Ferrara
+3|Michele Paramatti|DF|Italy|wiki=Michele Paramatti
+4|Paolo Montero|DF|Uruguay|wiki=Paolo Montero
+5|Igor Tudor|DF|Croatia|wiki=Igor Tudor
+6|Fabián O'Neill|MF|Uruguay|wiki=Fabián O'Neill
+7|Gianluca Pessotto|DF|Italy|wiki=Gianluca Pessotto
+8|Antonio Conte|MF|Italy|wiki=Antonio Conte
+9|Filippo Inzaghi|FW|Italy|wiki=Filippo Inzaghi
+10|Alessandro Del Piero|FW|Italy|wiki=Alessandro Del Piero
+11|Daniel Fonseca|FW|Uruguay|wiki=Daniel Fonseca
+12|Michelangelo Rampulla|GK|Italy|wiki=Michelangelo Rampulla
+13|Mark Iuliano|DF|Italy|wiki=Mark Iuliano
+14|Jonathan Bachini|MF|Italy|wiki=Jonathan Bachini
+15|Alessandro Birindelli|DF|Italy|wiki=Alessandro Birindelli
+16|Marco Zanchi|DF|Italy|wiki=Marco Zanchi
+17|David Trezeguet|FW|France|wiki=David Trezeguet
+18|Darko Kovačević|FW|FR Yugoslavia|wiki=Darko Kovačević
+19|Juan Esnáider|FW|Argentina|wiki=Juan Esnáider
+20|Alessio Tacchinardi|MF|Italy|wiki=Alessio Tacchinardi
+21|Zinedine Zidane|MF|France|wiki=Zinedine Zidane
+22|Andreas Isaksson|GK|Sweden|wiki=Andreas Isaksson
+23|Gianluca Zambrotta|DF|Italy|wiki=Gianluca Zambrotta
+25|Matteo Brighi|MF|Italy|wiki=Matteo Brighi
+26|Edgar Davids|MF|Netherlands|wiki=Edgar Davids
+27|Marco Rigoni|MF|Italy|wiki=Marco Rigoni
+28|Athirson|DF|Brazil|wiki=Athirson
+28|Athirson|DF|Brazil|wiki=Athirson Mazzoli e Oliveira
+29|Domenico Maietta|DF|Italy|wiki=Domenico Maietta
+30|Francesco Scardina|DF|Italy|wiki=Francesco Scardina
+31|Andrea Gasbarroni|MF|Italy|wiki=Andrea Gasbarroni
+32|Vito Redavid|MF|Italy
+33|Vincent Péricard|FW|France|wiki=Vincent Péricard
+34|Andrea D'Amico|GK|Italy
+35|Fabián Carini|GK|Uruguay|wiki=Fabián Carini
+36|Papa|MF|Italy
+36|Salvatore Papa|MF|Italy
+37|Antonio Mirante|GK|Italy|wiki=Antonio Mirante

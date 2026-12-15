@@ -1,0 +1,220 @@
+{
+  "season": "1998-99",
+  "competition": "premier-league",
+  "team": "nottingham-forest",
+  "source": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Nottingham_Forest_F.C._season",
+  "verified": false,
+  "captain": "6dwsbe",
+  "entries": [
+    {
+      "number": 1,
+      "player": "nv3qmw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "8ga5bt",
+      "status": "squad",
+      "otherClub": "Le Havre",
+      "otherTeam": "le-havre"
+    },
+    {
+      "number": 3,
+      "player": "d67d6c",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "fm2dpm",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "6dwsbe",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ej2cyf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "8ehygw",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "dhwc2a",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "wn7chw",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ywxxwg",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "cbck8a",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2hkybd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ph9dys",
+      "status": "squad",
+      "otherClub": "San Jose Clash"
+    },
+    {
+      "number": 16,
+      "player": "qjakd8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "mkkg8w",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "y32t9e",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "zr9xpc",
+      "status": "squad",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    },
+    {
+      "number": 20,
+      "player": "ez386q",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "saca57",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "g39b3j",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "yds7wm",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rxx625",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "w86few",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "hfs3vb",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "bdahb3",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "gav5bt",
+      "status": "squad",
+      "otherClub": "D.C. United"
+    },
+    {
+      "number": 31,
+      "player": "fpqakz",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 32,
+      "player": "ycxr79",
+      "status": "squad",
+      "otherClub": "Rangers"
+    },
+    {
+      "number": 40,
+      "player": "pbd6ef",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "6rkzf8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qzszph",
+      "status": "left",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 8,
+      "player": "bc43b6",
+      "status": "left",
+      "otherClub": "Everton",
+      "otherTeam": "everton"
+    },
+    {
+      "number": 15,
+      "player": "4dsc6a",
+      "status": "left",
+      "otherClub": "Huddersfield Town",
+      "otherTeam": "huddersfield-town"
+    },
+    {
+      "number": 20,
+      "player": "xyr4nd",
+      "status": "left",
+      "otherClub": "Scarborough"
+    },
+    {
+      "number": 23,
+      "player": "9ycwm3",
+      "status": "left",
+      "otherClub": "Scunthorpe United"
+    },
+    {
+      "number": null,
+      "player": "2dk8wq",
+      "status": "left",
+      "otherClub": "Port Vale"
+    },
+    {
+      "number": null,
+      "player": "fgt439",
+      "status": "left",
+      "otherClub": "Preston North End"
+    },
+    {
+      "number": null,
+      "player": "y3txyv",
+      "status": "left",
+      "otherClub": "Oldham Athletic",
+      "otherTeam": "oldham-athletic"
+    }
+  ]
+}

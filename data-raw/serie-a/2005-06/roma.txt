@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_AS_Roma_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gianluca Curci|GK|Italy|wiki=Gianluca Curci
+2|Christian Panucci|DF|Italy|wiki=Christian Panucci
+3|Cesare Bovo|DF|Italy|wiki=Cesare Bovo
+4|Samuel Kuffour|DF|Ghana|wiki=Samuel Kuffour
+5|Philippe Mexès|DF|France|wiki=Philippe Mexès
+7|Édgar Álvarez|MF|Honduras|wiki=Édgar Álvarez
+8|Alberto Aquilani|MF|Italy|wiki=Alberto Aquilani
+9|Vincenzo Montella|FW|Italy|wiki=Vincenzo Montella
+10|Francesco Totti|FW|Italy|wiki=Francesco Totti
+11|Rodrigo Taddei|MF|Brazil|wiki=Rodrigo Taddei
+13|Cristian Chivu|DF|Romania|wiki=Cristian Chivu
+14|Houssine Kharja|MF|Morocco|wiki=Houssine Kharja
+15|Olivier Dacourt|MF|France|wiki=Olivier Dacourt
+16|Daniele De Rossi|MF|Italy|wiki=Daniele De Rossi
+17|Damiano Tommasi|MF|Italy|wiki=Damiano Tommasi
+18|Antonio Cassano|FW|Italy|wiki=Antonio Cassano
+20|Simone Perrotta|MF|Italy|wiki=Simone Perrotta
+21|Dimitrios Eleftheropoulos|GK|Greece|wiki=Dimitrios Eleftheropoulos
+24|Luigi Sartor|DF|Italy|wiki=Luigi Sartor
+25|Leandro Cufré|DF|Argentina|wiki=Leandro Cufré
+26|Alessio Cerci|FW|Italy|wiki=Alessio Cerci
+28|Aleandro Rosi|DF|Italy|wiki=Aleandro Rosi
+29|Leandro Greco|MF|Italy|wiki=Leandro Greco
+30|Mancini|MF|Brazil|wiki=Mancini (Brazilian footballer)
+32|Doni|GK|Brazil|wiki=Doni (footballer)
+35|Stefano Okaka|FW|Italy|wiki=Stefano Okaka
+40|Shabani Nonda|FW|DR Congo|wiki=Shabani Nonda
+-|A. Giacomini|MF|Italy
+-|M. Marsili|DF|Italy
+-|P. Pipolo|DF|Italy

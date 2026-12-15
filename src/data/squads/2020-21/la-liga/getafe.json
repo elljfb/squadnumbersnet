@@ -1,0 +1,212 @@
+{
+  "season": "2020-21",
+  "competition": "la-liga",
+  "team": "getafe",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Getafe_CF_season",
+  "verified": false,
+  "captain": "2xswt7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "rgxdqz",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "zanvaz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "2xswt7",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8shygf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "v88ast",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nkrr46",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 6,
+      "player": "h4wc7b",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ybpjpd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "q8a6ve",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "9nzjts",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "scsnas",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mdp8br",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 12,
+      "player": "5ht827",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6xd3mw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "4ka7pn",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "y6j2c4",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "aqwmew",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "z52bpj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2g7ynm",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 20,
+      "player": "wmwgry",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "x7emgr",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 22,
+      "player": "a7d3nj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "t35bnf",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 24,
+      "player": "snft8m",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "3njrjx",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "edyq55",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "jsna5q",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "3pazqr",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "ycavdw",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "8azweq",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "jpehe4",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "sm36me",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3nwapg",
+      "status": "loaned-out",
+      "otherClub": "Mallorca",
+      "otherTeam": "mallorca"
+    },
+    {
+      "number": null,
+      "player": "k263z7",
+      "status": "loaned-out",
+      "otherClub": "Real Madrid Castilla"
+    },
+    {
+      "number": null,
+      "player": "229kn5",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": null,
+      "player": "44a5vy",
+      "status": "loaned-out",
+      "otherClub": "Villarreal B"
+    },
+    {
+      "number": null,
+      "player": "dns94e",
+      "status": "loaned-out",
+      "otherClub": "Valladolid Promesas"
+    }
+  ]
+}

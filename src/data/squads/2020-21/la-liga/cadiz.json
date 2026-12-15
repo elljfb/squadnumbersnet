@@ -1,0 +1,251 @@
+{
+  "season": "2020-21",
+  "competition": "la-liga",
+  "team": "cadiz",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_C%C3%A1diz_CF_season",
+  "verified": false,
+  "captain": "5m6cv5",
+  "entries": [
+    {
+      "number": 1,
+      "player": "qx7a9n",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "zd5w57",
+      "status": "squad",
+      "otherClub": "Rosario Central"
+    },
+    {
+      "number": 2,
+      "player": "ky286p",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "mpw75a",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "39f7rr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "5m6cv5",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bj63me",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "q5ws6f",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "yd2brx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "gvjzhs",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "dr25hd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "rfwt4v",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "gk42kx",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 12,
+      "player": "cbbbwr",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "446wr5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "rac5dc",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "tb924z",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "e69xnk",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "vw58ac",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "t9jpn3",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "n5ge7q",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "sz234y",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "a65e34",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "4zgaj7",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "wwpdjy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "sx9mpa",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 22,
+      "player": "f8r5de",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "jycd36",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "br3ysw",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "rxbpyp",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "8kxsjk",
+      "status": "squad",
+      "otherClub": "Girona",
+      "otherTeam": "girona"
+    },
+    {
+      "number": 26,
+      "player": "a3v2eg",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "rzrzac",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "r8gmw6",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ydkav5",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "wm72sa",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "qmdg8b",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "pnwmdh",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7z9ggb",
+      "status": "loaned-out",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    },
+    {
+      "number": null,
+      "player": "tabqqr",
+      "status": "loaned-out",
+      "otherClub": "Rayo Majadahonda"
+    },
+    {
+      "number": null,
+      "player": "a2jsfd",
+      "status": "loaned-out",
+      "otherClub": "Hermannstadt"
+    },
+    {
+      "number": null,
+      "player": "dspyy6",
+      "status": "loaned-out",
+      "otherClub": "Ponferradina"
+    },
+    {
+      "number": null,
+      "player": "s6krb2",
+      "status": "loaned-out",
+      "otherClub": "Hospitalet"
+    },
+    {
+      "number": null,
+      "player": "g4gev2",
+      "status": "loaned-out",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    },
+    {
+      "number": null,
+      "player": "ez3hgb",
+      "status": "loaned-out",
+      "otherClub": "Recreativo"
+    }
+  ]
+}

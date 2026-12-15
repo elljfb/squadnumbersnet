@@ -1,0 +1,40 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Perugia_2000-2001
+# verified: false
+# captain: Marco Materazzi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Michele Tardioli|GK|Italy|wiki=Michele Tardioli
+2|Hilário|DF|Portugal|wiki=Hilário Leal
+3|Mauro Milanese|DF|Italy|wiki=Mauro Milanese
+4|Giovanni Tedesco|DF|Italy|wiki=Giovanni Tedesco
+5|Claudio Rivalta|DF|Italy|wiki=Claudio Rivalta
+6|Sean Sogliano|DF|Italy|wiki=Sean Sogliano
+7|Manuele Blasi|MF|Italy|wiki=Manuele Blasi
+8|Ahn Jung-hwan|FW|South Korea|wiki=Ahn Jung-hwan
+9|Ma Mingyu|MF|China|wiki=Ma Mingyu
+10|Héctor Tapia|FW|Chile|wiki=Héctor Tapia
+11|Pablo Guiñazú|MF|Argentina|wiki=Pablo Guiñazú
+13|Zé Maria|DF|Brazil|wiki=Zé Maria (footballer, born 1973)
+14|Fabio Gatti|MF|Italy|wiki=Fabio Gatti
+15|Zīsīs Vryzas|FW|Greece|wiki=Zisis Vryzas
+16|Salvatore Monaco|DF|Italy
+17|Davide Baiocco|MF|Italy|wiki=Davide Baiocco
+18|Anselmo Robbiati|FW|Italy|wiki=Anselmo Robbiati
+20|Fabio Liverani|MF|Italy|wiki=Fabio Liverani
+22|Marco Di Loreto|DF|Italy|wiki=Marco Di Loreto
+23|Marco Materazzi|DF|Italy|wiki=Marco Materazzi
+25|Gianluca Petrachi|MF|Italy|wiki=Gianluca Petrachi
+26|Mirko Pieri|DF|Italy|wiki=Mirko Pieri
+27|Claudio Paris|MF|Argentina|wiki=Claudio Paris
+29|Cristian Bucchi|FW|Italy|wiki=Cristian Bucchi
+30|Roberto Goretti|MF|Italy|wiki=Roberto Goretti
+33|Emiliano Tarana|FW|Italy|wiki=Emiliano Tarana
+35|Andrea Mazzantini|GK|Italy|wiki=Andrea Mazzantini
+76|Stefano Lombardi|DF|Italy|wiki=Stefano Lombardi
+99|Luca Saudati|FW|Italy|wiki=Luca Saudati
+-|Dani|FW|Spain
+[left]
+12|Giovanni Proietti|GK|Italy
+14|Emiliano Testini|MF|Italy|wiki=Emiliano Testini
+19|Tomaso Tatti|FW|Italy

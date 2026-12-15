@@ -1,0 +1,42 @@
+# source: https://it.wikipedia.org/wiki/Udinese_Calcio_1998-1999
+# verified: false
+# captain: Alessandro Calori
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Luigi Turci|GK|Italy|wiki=Luigi Turci
+2|Mauro Navas|DF|Argentina|wiki=Mauro Navas
+4|Valerio Bertotto|DF|Italy|wiki=Valerio Bertotto
+5|Alessandro Calori|DF|Italy|wiki=Alessandro Calori
+6|Johan Walem|MF|Belgium|wiki=Johan Walem
+7|Márcio Amoroso|FW|Brazil|wiki=Márcio Amoroso
+8|Mohammed Gargo|DF|Ghana|wiki=Mohammed Gargo
+9|Roberto Sosa|FW|Argentina|wiki=Roberto Sosa (Argentine footballer)
+10|Tomas Locatelli|MF|Italy|wiki=Tomas Locatelli
+11|Paolo Poggi|FW|Italy|wiki=Paolo Poggi
+12|Harald Wapenaar|GK|Netherlands|wiki=Harald Wapenaar
+13|Régis Genaux|DF|Belgium|wiki=Régis Genaux
+14|Hazem Emam|FW|Egypt|wiki=Hazem Emam
+15|Marco Zanchi|DF|Italy|wiki=Marco Zanchi
+16|Giuliano Giannichedda|MF|Italy|wiki=Giuliano Giannichedda
+18|Henry van der Vegt|MF|Netherlands|wiki=Henry van der Vegt
+19|Martin Jørgensen|MF|Denmark|wiki=Martin Jørgensen
+20|Stephen Appiah|MF|Ghana|wiki=Stephen Appiah
+21|Morten Bisgaard|MF|Denmark|wiki=Morten Bisgaard
+23|Alessandro Pierini|DF|Italy|wiki=Alessandro Pierini
+24|Maurizio Bedin|MF|Italy|wiki=Maurizio Bedin
+25|Gilberto D'Ignazio Pulpito|DF|Italy
+26|Jonathan Bachini|MF|Italy|wiki=Jonathan Bachini
+27|Eli Louhenapessy|MF|Netherlands
+29|Patrik Fredholm|FW|Sweden|wiki=Patrik Fredholm
+31|Lorenzo Bedin|FW|Italy
+32|Daniele Chiarini|DF|Italy|wiki=Daniele Chiarini
+34|Jorginho Paulista|DF|Brazil|wiki=Jorginho Paulista
+[left]
+3|Mauricio Pineda|MF|Argentina|wiki=Mauricio Pineda (footballer, born 1975)
+17|Alessandro Leopizzi|GK|Italy
+22|Denis Godeas|FW|Italy|wiki=Denis Godeas
+25|Andrea Chiopris Gori|MF|Italy
+28|Morris Molinari|DF|Italy
+30|Vito Lasalandra|MF|Italy
+36|Massamasso Tchangai|DF|Togo|wiki=Massamasso Tchangai

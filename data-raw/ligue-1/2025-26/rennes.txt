@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Stade_Rennais_FC_season
+# verified: false
+# captain: Valentin Rongier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+3|Lilian Brassier|DF|France|wiki=Lilian Brassier
+4|Glen Kamara|MF|Finland|wiki=Glen Kamara
+6|Djaoui Cissé|MF|France|wiki=Djaoui Cissé
+7|Breel Embolo|FW|Switzerland|wiki=Breel Embolo
+9|Esteban Lepaul|FW|France|wiki=Esteban Lepaul
+10|Ludovic Blas|FW|France|wiki=Ludovic Blas
+11|Musa Al-Taamari|FW|Jordan|wiki=Musa Al-Taamari
+17|Sebastian Szymański|MF|Poland|wiki=Sebastian Szymański
+18|Aboubakar Nagida|DF|Cameroon|wiki=Aboubakar Nagida
+21|Valentin Rongier|MF|France|wiki=Valentin Rongier
+24|Anthony Rouault|DF|France|wiki=Anthony Rouault
+26|Quentin Merlin|DF|France|wiki=Quentin Merlin
+30|Brice Samba|GK|France|wiki=Brice Samba
+36|Alidu Seidu|DF|Ghana|wiki=Alidu Seidu
+45|Mahdi Camara|MF|France|wiki=Mahdi Camara
+48|Abdelhamid Aït Boudlal|DF|Morocco|wiki=Abdelhamid Aït Boudlal
+50|Mathys Silistrie|GK|France|wiki=Mathys Silistrie
+65|Nordan Mukiele|FW|France|wiki=Nordan Mukiele
+70|Arnaud Nordin|FW|France|wiki=Arnaud Nordin|club=Mainz 05
+77|Yassir Zabiri|FW|Morocco|wiki=Yassir Zabiri
+95|Przemysław Frankowski|MF|Poland|wiki=Przemysław Frankowski|club=Galatasaray
+97|Jérémy Jacquet|DF|France|wiki=Jérémy Jacquet
+[loaned-out]
+-|Albert Grønbæk|MF|Denmark|wiki=Albert Grønbæk|club=Hamburger SV
+-|Ayanda Sishuba|MF|Belgium|wiki=Ayanda Sishuba|club=Montpellier
+-|Hans Hateboer|DF|Netherlands|wiki=Hans Hateboer|club=Lyon
+-|Jonathan Do Marcolino|DF|Gabon|wiki=Jonathan Do Marcolino|club=Bourg-Péronnas
+-|Jordan James|MF|Wales|wiki=Jordan James (footballer, born 2004)|club=Leicester City
+-|Mikayil Faye|DF|Senegal|wiki=Mikayil Faye|club=Cremonese
+-|Rayan Bamba|DF|France|wiki=Rayan Bamba|club=Nancy
+-|Seko Fofana|MF|Ivory Coast|wiki=Seko Fofana|club=Porto

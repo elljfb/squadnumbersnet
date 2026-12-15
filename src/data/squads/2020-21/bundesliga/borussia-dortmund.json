@@ -1,0 +1,199 @@
+{
+  "season": "2020-21",
+  "competition": "bundesliga",
+  "team": "borussia-dortmund",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Borussia_Dortmund_season",
+  "verified": false,
+  "captain": "gpskdj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "b2xaqv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "cmapv5",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ssxngh",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "73mmtf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8b4pvc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vfpgaw",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "j57fb8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "gy87ky",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "gpskdj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "mxx3zd",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "q9rsgc",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "fh6cev",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ryx45c",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bhktk7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bsv5pg",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "tr9eb9",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 22,
+      "player": "8nbmfq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4wyejt",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xbt2rp",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "wnfrgv",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "bs2mxm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "pkv3dh",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "rcbp2s",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "jvnbxa",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xmx46y",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "bm7tr9",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "m8sp4b",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "8cy7aj",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "wzjzr7",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "5vw8j5",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "j7bhnr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "5jyank",
+      "status": "loaned-out",
+      "otherClub": "Zwolle"
+    },
+    {
+      "number": null,
+      "player": "73kkv7",
+      "status": "loaned-out",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": null,
+      "player": "tkmhrf",
+      "status": "loaned-out",
+      "otherClub": "Olympique de Marseille"
+    },
+    {
+      "number": null,
+      "player": "23hjdf",
+      "status": "loaned-out",
+      "otherClub": "Köln"
+    },
+    {
+      "number": null,
+      "player": "89qd4q",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    }
+  ]
+}

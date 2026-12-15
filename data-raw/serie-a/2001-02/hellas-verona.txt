@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Hellas_Verona_Football_Club_2001-2002
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Fabrizio Ferron|GK|Italy|wiki=Fabrizio Ferron
+2|Massimo Oddo|DF|Italy|wiki=Massimo Oddo
+3|Carlo Teodorani|DF|Italy|wiki=Carlo Teodorani
+4|Alessandro Mazzola|MF|Italy|wiki=Alessandro Mazzola (footballer, born 1969)
+5|Natale Gonnella|DF|Italy|wiki=Natale Gonnella
+6|Marco Zanchi|DF|Italy|wiki=Marco Zanchi
+7|Mario Frick|FW|Liechtenstein|wiki=Mario Frick (footballer)
+8|Giuseppe Colucci|MF|Italy|wiki=Giuseppe Colucci (footballer)
+9|Alberto Gilardino|FW|Italy|wiki=Alberto Gilardino
+10|Adrian Mutu|FW|Romania|wiki=Adrian Mutu
+11|Johnnier Montaño|MF|Colombia|wiki=Johnnier Montaño
+12|Jess Vanstrattan|GK|Australia
+13|Mauro Germán Camoranesi|MF|Argentina|wiki=Mauro Camoranesi
+14|Giancarlo Filippini|DF|Italy|wiki=Giancarlo Filippini
+15|Vincenzo Italiano|MF|Italy|wiki=Vincenzo Italiano
+16|Gianluca Pegolo|GK|Italy|wiki=Gianluca Pegolo
+18|Luca Matteassi|MF|Italy
+19|Emiliano Salvetti|MF|Italy|wiki=Emiliano Salvetti
+20|Anthony Šerić|DF|Croatia|wiki=Anthony Šerić
+21|Leonardo Colucci|MF|Italy|wiki=Leonardo Colucci
+22|Domenico Doardo|GK|Italy|wiki=Domenico Doardo
+23|Adaílton Martins Bolzan|FW|Brazil|wiki=Adaílton (footballer, born 1977)
+24|Michele Cossato|FW|Italy|wiki=Michele Cossato
+26|Andrea Dossena|DF|Italy|wiki=Andrea Dossena
+27|Martino Melis|MF|Italy
+28|Paolo Cannavaro|DF|Italy|wiki=Paolo Cannavaro
+30|Marco Cassetti|MF|Italy|wiki=Marco Cassetti
+32|Andrea Pisanu|MF|Italy|wiki=Andrea Pisanu
+74|Ruslan Nigmatullin|GK|Russia|wiki=Ruslan Nigmatullin
+79|Dario Dainelli|DF|Italy|wiki=Dario Dainelli
+[left]
+25|Nicola Diliso|DF|Italy
+29|Andrea Cossu|MF|Italy|wiki=Andrea Cossu (footballer, born 1980)

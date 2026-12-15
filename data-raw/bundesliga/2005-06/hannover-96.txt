@@ -1,0 +1,38 @@
+# source: https://it.wikipedia.org/wiki/Hannoverscher_Sportverein_von_1896_2005-2006
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Robert Enke|GK|Germany|wiki=Robert Enke
+3|Dariusz Żuraw|DF|Poland|wiki=Dariusz Żuraw
+4|Jonas Troest|DF|Denmark|wiki=Jonas Troest
+5|Christoph Dabrowski|MF|Germany|wiki=Christoph Dabrowski
+6|Steve Cherundolo|DF|United States|wiki=Steve Cherundolo
+7|Michael Delura|FW|Germany|wiki=Michael Delura
+8|Altin Lala|MF|Albania|wiki=Altin Lala
+9|Thomas Christiansen|FW|Panama|wiki=Thomas Christiansen
+10|Ricardo Sousa|MF|Portugal|wiki=Ricardo Sousa
+11|Daniel Stendel|FW|Germany|wiki=Daniel Stendel
+13|Thomas Brdarić|FW|Germany|wiki=Thomas Brdarić
+14|Hanno Balitsch|MF|Germany|wiki=Hanno Balitsch
+15|Bastian Schulz|MF|Germany|wiki=Bastian Schulz
+16|Vahid Hashemian|FW|Iran|wiki=Vahid Hashemian
+18|Michael Tarnat|DF|Germany|wiki=Michael Tarnat
+23|Čavdar Jankov|MF|Bulgaria|wiki=Chavdar Yankov
+24|Jiří Štajner|FW|Czech Republic|wiki=Jiří Štajner
+25|Frank Juric|GK|Australia|wiki=Frank Juric
+26|Jan Rosenthal|MF|Germany|wiki=Jan Rosenthal
+27|Silvio Schröter|MF|Germany
+28|Hendrik Hahne|MF|Germany
+29|Per Mertesacker|DF|Germany|wiki=Per Mertesacker
+30|Morten Jensen|GK|Germany
+31|Fabian Montabell|FW|Germany
+32|Moritz Marheineke|DF|Germany
+33|Ferhat Bıkmaz|MF|Turkey
+34|Markus Schinner|DF|Germany
+35|Sören Halfar|DF|Germany
+36|Johannes Dietwald|MF|Germany
+40|Hendrik Großöhmichen|MF|Germany
+40|Vinícius|DF|Brazil|wiki=Vinícius Bergantin
+42|Markus Weck|MF|Germany
+-|Jörg Sievers|GK|Germany|wiki=Jörg Sievers

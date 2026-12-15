@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Portsmouth_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Linvoy Primus|DF|England|wiki=Linvoy Primus
+3|Dejan Stefanović|DF|Serbia and Montenegro|wiki=Dejan Stefanović
+4|Andrés D'Alessandro|MF|Argentina|wiki=Andrés D'Alessandro|club=Wolfsburg
+5|Andy O'Brien|DF|Republic of Ireland|wiki=Andy O'Brien (footballer)
+6|Brian Priske|DF|Denmark|wiki=Brian Priske
+7|Grégory Vignal|DF|France|wiki=Grégory Vignal
+8|Azar Karadas|FW|Norway|wiki=Azar Karadas|club=Benfica
+9|Svetoslav Todorov|FW|Bulgaria|wiki=Svetoslav Todorov
+10|Ivica Mornar|MF|Croatia|wiki=Ivica Mornar
+11|Noé Pamarot|DF|France|wiki=Noé Pamarot
+14|Matthew Taylor|MF|England|wiki=Matthew Taylor (footballer, born 1981)
+15|Jamie Ashdown|GK|England|wiki=Jamie Ashdown
+16|Andy Griffin|DF|England|wiki=Andy Griffin
+17|Vincent Péricard|FW|France|wiki=Vincent Péricard
+18|Aliou Cissé|MF|Senegal|wiki=Aliou Cissé
+19|Collins Mbesuma|FW|Zambia|wiki=Collins Mbesuma
+20|Ognjen Koroman|MF|Serbia and Montenegro|wiki=Ognjen Koroman|club=FC Terek Grozny
+21|Franck Songo'o|MF|France|wiki=Franck Songo'o
+22|Richard Hughes|MF|Scotland|wiki=Richard Hughes (footballer)
+23|Emmanuel Olisadebe|FW|Poland|wiki=Emmanuel Olisadebe
+24|Wayne Routledge|MF|England|wiki=Wayne Routledge|club=Tottenham Hotspur
+25|Benjani Mwaruwari|FW|Zimbabwe|wiki=Benjani Mwaruwari
+26|Gary O'Neil|MF|England|wiki=Gary O'Neil
+28|Sean Davis|MF|England|wiki=Sean Davis (footballer, born 1979)
+29|Andrea Guatelli|GK|Italy|wiki=Andrea Guatelli
+30|Pedro Mendes|MF|Portugal|wiki=Pedro Miguel da Silva Mendes
+32|Lomana LuaLua|FW|DR Congo|wiki=Lomana LuaLua
+33|Dean Kiely|GK|Republic of Ireland|wiki=Dean Kiely
+40|Salif Diao|MF|Senegal|wiki=Salif Diao|club=Liverpool
+43|Scott Harris|MF|England
+[left]
+1|Sander Westerveld|GK|Netherlands|wiki=Sander Westerveld|club=Everton
+4|Jhon Viáfara|MF|Colombia|wiki=Jhon Viáfara|club=Real Sociedad
+11|Laurent Robert|MF|France|wiki=Laurent Robert|club=Newcastle United
+20|Giannis Skopelitis|MF|Greece|wiki=Giannis Skopelitis|club=Egaleo
+24|Richard Duffy|DF|Wales|wiki=Richard Duffy|club=Coventry City
+27|Aleksandar Rodić|FW|Slovenia|wiki=Aleksandar Rodić|club=Kayserispor
+31|Darío Silva|FW|Uruguay|wiki=Darío Silva
+33|Konstantinos Chalkias|GK|Greece|wiki=Konstantinos Chalkias|club=Real Murcia
+34|James Keene|FW|England|wiki=James Keene (footballer)|club=GAIS
+35|Gary Silk|DF|England|wiki=Gary Silk|club=Boston United
+38|Zvonimir Vukić|MF|Serbia and Montenegro|wiki=Zvonimir Vukić|club=Shakhtar Donetsk
+-|Daryl Fordyce|MF|Northern Ireland|wiki=Daryl Fordyce|club=Bournemouth
+-|Marc Wilson|DF|Republic of Ireland|wiki=Marc Wilson (Irish footballer)|club=Yeovil Town

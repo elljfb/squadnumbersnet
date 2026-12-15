@@ -1,0 +1,248 @@
+{
+  "season": "2020-21",
+  "competition": "ligue-1",
+  "team": "lille",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Lille_OSC_season",
+  "verified": false,
+  "captain": "5mayx9",
+  "entries": [
+    {
+      "number": 1,
+      "player": "aq6wgm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hhr8ga",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "td6cb9",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "h9kaf6",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5mayx9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ey9pqw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c795dk",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zjh8f3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "k8b2dy",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7twsyr",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "yvbva7",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "fpy3sm",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zm8hzw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6nnegg",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "wb97z6",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "84tttb",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dy2mzv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dedzve",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "razdw9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "35eegp",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "34gcpq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "5cm84b",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "x2x2rf",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "dbwtrd",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "prrw44",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ykdf4r",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "dz4588",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "24mvnb",
+      "status": "loaned-out",
+      "otherClub": "Kortrijk"
+    },
+    {
+      "number": null,
+      "player": "b7fdfj",
+      "status": "loaned-out",
+      "otherClub": "Boavista"
+    },
+    {
+      "number": null,
+      "player": "nztzbs",
+      "status": "loaned-out",
+      "otherClub": "Mouscron"
+    },
+    {
+      "number": null,
+      "player": "wqk3bw",
+      "status": "loaned-out",
+      "otherClub": "Mouscron"
+    },
+    {
+      "number": null,
+      "player": "r5jy4d",
+      "status": "loaned-out",
+      "otherClub": "Fermana"
+    },
+    {
+      "number": null,
+      "player": "29bzrz",
+      "status": "loaned-out",
+      "otherClub": "Mouscron"
+    },
+    {
+      "number": null,
+      "player": "r86vzj",
+      "status": "loaned-out",
+      "otherClub": "Mouscron"
+    },
+    {
+      "number": null,
+      "player": "4afd4c",
+      "status": "loaned-out",
+      "otherClub": "Mouscron"
+    },
+    {
+      "number": null,
+      "player": "aacjz7",
+      "status": "loaned-out",
+      "otherClub": "Mouscron"
+    },
+    {
+      "number": null,
+      "player": "97cgkc",
+      "status": "loaned-out",
+      "otherClub": "Mouscron"
+    },
+    {
+      "number": null,
+      "player": "af9ygf",
+      "status": "loaned-out",
+      "otherClub": "Boavista"
+    },
+    {
+      "number": null,
+      "player": "nrszd8",
+      "status": "loaned-out",
+      "otherClub": "Lecco"
+    },
+    {
+      "number": null,
+      "player": "vrgg9s",
+      "status": "loaned-out",
+      "otherClub": "Troyes",
+      "otherTeam": "troyes"
+    },
+    {
+      "number": null,
+      "player": "6djsng",
+      "status": "loaned-out",
+      "otherClub": "Mouscron"
+    },
+    {
+      "number": null,
+      "player": "rkmr43",
+      "status": "loaned-out",
+      "otherClub": "Pau FC"
+    },
+    {
+      "number": null,
+      "player": "3mkhd5",
+      "status": "loaned-out",
+      "otherClub": "Boavista"
+    },
+    {
+      "number": null,
+      "player": "qp4k34",
+      "status": "loaned-out",
+      "otherClub": "Flamengo"
+    }
+  ]
+}

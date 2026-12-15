@@ -1,0 +1,34 @@
+# source: https://it.wikipedia.org/wiki/Bayer_04_Leverkusen_Fu%C3%9Fball_2011-2012
+# verified: false
+# captain: Simon Rolfes
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|René Adler|GK|Germany|wiki=René Adler
+2|Daniel Schwaab|DF|Germany|wiki=Daniel Schwaab
+3|Stefan Reinartz|DF|Germany|wiki=Stefan Reinartz
+4|Bastian Oczipka|DF|Germany|wiki=Bastian Oczipka
+5|Manuel Friedrich|DF|Germany|wiki=Manuel Friedrich
+6|Simon Rolfes|MF|Germany|wiki=Simon Rolfes
+7|Tranquillo Barnetta|MF|Switzerland|wiki=Tranquillo Barnetta
+8|Lars Bender|MF|Germany|wiki=Lars Bender
+9|André Schürrle|FW|Germany|wiki=André Schürrle
+10|Renato Augusto|MF|Brazil|wiki=Renato Augusto
+11|Stefan Kießling|FW|Germany|wiki=Stefan Kießling
+13|Michael Ballack|MF|Germany|wiki=Michael Ballack
+14|Vedran Ćorluka|DF|Croatia|wiki=Vedran Ćorluka
+17|Michael Ortega|MF|Colombia|wiki=Michael Ortega
+18|Sidney Sam|MF|Germany|wiki=Sidney Sam
+19|Eren Derdiyok|FW|Switzerland|wiki=Eren Derdiyok
+20|Danny da Costa|DF|Germany|wiki=Danny da Costa
+21|Ömer Toprak|DF|Germany|wiki=Ömer Toprak
+22|David Yelldell|GK|United States|wiki=David Yelldell
+23|Bernd Leno|GK|Germany|wiki=Bernd Leno
+24|Michal Kadlec|DF|Czech Republic|wiki=Michal Kadlec
+27|Gonzalo Castro|DF|Germany|wiki=Gonzalo Castro
+36|Fabian Giefer|GK|Germany|wiki=Fabian Giefer
+38|Karim Bellarabi|FW|Germany|wiki=Karim Bellarabi
+-|Dominik Kohr|MF|Germany|wiki=Dominik Kohr
+[left]
+14|Hanno Balitsch|MF|Germany|wiki=Hanno Balitsch
+31|Nicolai Jørgensen|FW|Denmark|wiki=Nicolai Jørgensen

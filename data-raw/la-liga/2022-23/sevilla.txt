@@ -1,0 +1,53 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Sevilla_FC_season
+# verified: false
+# captain: Jesús Navas
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marko Dmitrović|GK|Serbia|wiki=Marko Dmitrović
+2|Gonzalo Montiel|DF|Argentina|wiki=Gonzalo Montiel
+3|Alex Telles|DF|Brazil|wiki=Alex Telles|club=Manchester United
+4|Karim Rekik|DF|Netherlands|wiki=Karim Rekik
+5|Kasper Dolberg|FW|Denmark|wiki=Kasper Dolberg
+5|Lucas Ocampos|FW|Argentina|wiki=Lucas Ocampos
+6|Nemanja Gudelj|MF|Serbia|wiki=Nemanja Gudelj
+7|Suso|FW|Spain|wiki=Suso (footballer)
+8|Joan Jordán|MF|Spain|wiki=Joan Jordán
+9|Jesús Corona|FW|Mexico|wiki=Jesús Manuel Corona
+10|Ivan Rakitić|MF|Croatia|wiki=Ivan Rakitić
+11|Adnan Januzaj|FW|Belgium|wiki=Adnan Januzaj
+12|Rafa Mir|FW|Spain|wiki=Rafa Mir
+13|Yassine Bounou|GK|Morocco|wiki=Yassine Bounou
+14|Tanguy Nianzou|DF|France|wiki=Tanguy Nianzou
+15|Youssef En-Nesyri|FW|Morocco|wiki=Youssef En-Nesyri
+16|Jesús Navas|DF|Spain|wiki=Jesús Navas
+17|Erik Lamela|FW|Argentina|wiki=Erik Lamela
+18|Pape Gueye|MF|Senegal|wiki=Pape Gueye|club=Marseille
+18|Thomas Delaney|MF|Denmark|wiki=Thomas Delaney
+19|Marcos Acuña|DF|Argentina|wiki=Marcos Acuña
+20|Fernando|MF|Brazil|wiki=Fernando (footballer, born 1987)
+21|Óliver Torres|MF|Spain|wiki=Óliver Torres
+22|Isco|MF|Spain|wiki=Isco
+22|Loïc Badé|DF|France|wiki=Loïc Badé|club=Rennes
+23|Marcão|DF|Brazil|wiki=Marcão (footballer, born 1996)
+24|Alejandro Gómez|MF|Argentina|wiki=Papu Gómez
+25|Bryan Gil|FW|Spain|wiki=Bryan Gil Salvatierra|club=Tottenham Hotspur
+25|Bryan Gil|FW|Spain|wiki=Bryan Gil
+27|Carlos Álvarez|FW|Spain|wiki=Carlos Álvarez (footballer, born 2003)
+28|Nacho Quintana|MF|Spain|wiki=Nacho Quintana
+29|Kike Salas|DF|Spain|wiki=Kike Salas
+30|José Ángel Carmona|DF|Spain|wiki=José Ángel Carmona
+34|Pedro Ortiz|MF|Spain|wiki=Pedro Ortiz (footballer, born 2000)
+36|Iván Romero|FW|Spain|wiki=Iván Romero de Ávila Araque
+43|Manu Bueno|MF|Spain|wiki=Manu Bueno
+44|Diego Hormigo|DF|Spain|wiki=Diego Hormigo
+[loaned-out]
+-|Alfonso Pastor|GK|Spain|wiki=Alfonso Pastor|club=Castellón
+-|Antonio Zarzana|FW|Spain|wiki=Antonio Zarzana|club=Marítimo
+-|David Santisteban|FW|Spain|wiki=David Santisteban|club=San Roque de Lepe
+-|Iván Romero|FW|Spain|wiki=Iván Romero (footballer, born 2001)|club=Tenerife
+-|Juanlu|MF|Spain|wiki=Juanlu Sánchez|club=Mirandés
+-|Ludwig Augustinsson|DF|Sweden|wiki=Ludwig Augustinsson|club=Aston Villa
+-|Luismi Cruz|MF|Spain|wiki=Luismi Cruz|club=Barcelona B
+-|Óscar Rodríguez|MF|Spain|wiki=Óscar Rodríguez (footballer, born 1998)|club=Celta Vigo
+-|Oussama Idrissi|FW|Morocco|wiki=Oussama Idrissi|club=Feyenoord
+-|Rony Lopes|MF|Portugal|wiki=Rony Lopes|club=Troyes

@@ -1,0 +1,90 @@
+---
+import PlayerLink from '../components/PlayerLink.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_TAGLINE } from '../lib/site';
+import TeamMark from '../components/TeamMark.astro';
+import { allPlayers, currentSeason, leagueSeasonsFor, squadsFor, numbersInUse, url } from '../lib/data';
+
+const season = await currentSeason();
+const leagues = await leagueSeasonsFor(season.id);
+const squads = await squadsFor({ season: season.id });
+const players = await allPlayers();
+const numbers = await numbersInUse({ season: season.id });
+const clubCount = leagues.reduce((n, l) => n + l.teams.length, 0);
+const squadPlayers = squads.reduce((n, s) => n + s.squad.length, 0);
+const highest = squads.flatMap((s) => s.squad).filter((a) => a.number !== null).sort((a, b) => b.number! - a.number!)[0];
+const popular = [7, 9, 10, 1];
+const leagueNames = leagues.map((l) => l.competition.name).join(', ');
+const site = Astro.site!;
+// Tells search engines the site's name and how to search it (players page reads ?q=).
+const websiteLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE_NAME,
+  alternateName: `${SITE_NAME} - ${SITE_TAGLINE}`,
+  url: site.href,
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: { '@type': 'EntryPoint', urlTemplate: new URL('/players/?q={search_term_string}', site).href.replace('%7B', '{').replace('%7D', '}') },
+    'query-input': 'required name=search_term_string',
+  },
+};
+---
+<BaseLayout
+  title={`${SITE_NAME} - ${SITE_TAGLINE}`}
+  suffix={false}
+  description={`Every squad number for ${season.label}: ${leagueNames}. ${clubCount} clubs, ${squadPlayers} players, searchable by club, player and shirt number.`}
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(websiteLd)} />
+  <section class="hero">
+    <div class="wrap">
+      <h1>The football squad number database.</h1>
+      <p>
+        Every shirt number at every club, season by season. Look up a player, browse a squad,
+        or find out who wears the number 9.
+      </p>
+      <div class="cta">
+        <a class="btn" href={url.season(season)}>{season.label} squad numbers</a>
+        <a class="btn ghost" href={url.players()}>Find a player</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>{clubCount}</b><span>clubs in {season.label}</span></div>
+        <div class="stat"><b>{squadPlayers}</b><span>first-team squad numbers</span></div>
+        <div class="stat"><b>{players.length}</b><span>players with a squad number</span></div>
+        <div class="stat"><b>{numbers.length}</b><span>different numbers worn</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <h2>Leagues</h2>
+    {leagues.map((ls) => (
+      <section class="card" style="margin-bottom:1rem">
+        <h3 style="margin:0 0 .25rem;font-size:1.25rem"><a href={url.league(ls.competition)}>{ls.competition.name}</a></h3>
+        <p class="muted">
+          {ls.competition.country} · {ls.teams.length} clubs ·{' '}
+          <a href={url.leagueSeason(ls.competition, season)}>{season.label} squads</a> ·{' '}
+          <a href={url.leaguePlayers(ls.competition)}>Players</a> ·{' '}
+          <a href={url.leagueNumbers(ls.competition)}>Numbers</a>
+        </p>
+        <ul class="team-strip">
+          {ls.teams.map((t) => (
+            <li><a href={url.team(t)}><TeamMark team={t} size="sm" />{t.shortName}</a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <p><a href={url.leagues()}>All leagues →</a></p>
+
+    <h2>Popular numbers</h2>
+    <div class="number-grid" style="max-width: 360px">
+      {popular.map((n) => <a href={url.number(n)}>{n}</a>)}
+    </div>
+    {highest && (
+      <p class="muted" style="margin-top:1rem">
+        Highest number in a first-team squad this season: <a href={url.number(highest.number!)}>#{highest.number}</a>,
+        worn by <PlayerLink player={highest.player} /> at {highest.team.name}.
+      </p>
+    )}
+  </div>
+</BaseLayout>

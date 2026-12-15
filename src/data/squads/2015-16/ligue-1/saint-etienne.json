@@ -1,0 +1,217 @@
+{
+  "season": "2015-16",
+  "competition": "ligue-1",
+  "team": "saint-etienne",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_AS_Saint-%C3%89tienne_season",
+  "verified": false,
+  "captain": "xtfhpc",
+  "entries": [
+    {
+      "number": 1,
+      "player": "573d6x",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "tfqjre",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "dkcq4y",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "mf859w",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "yrxpjd",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "sa76sv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "g3txta",
+      "status": "squad",
+      "otherClub": "Paris SG"
+    },
+    {
+      "number": 7,
+      "player": "ffdc4k",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "sfxvbk",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "397mrn",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "g9r8qf",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jhbps4",
+      "status": "squad",
+      "otherClub": "Nice",
+      "otherTeam": "nice"
+    },
+    {
+      "number": 11,
+      "player": "amqx2k",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zyc7ah",
+      "status": "squad",
+      "otherClub": "Swansea City",
+      "otherTeam": "swansea-city"
+    },
+    {
+      "number": 14,
+      "player": "3zhzbj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "3s95pk",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fzfgrd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ey9pqw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ebzqc7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "thvm44",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "pceh7t",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "38fcas",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "g486dp",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4x2abx",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "xz7ae3",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xtfhpc",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "7ny8sp",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "dpewpc",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bya54m",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8j7v28",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ck7qwj",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "74zgda",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "ddajne",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "4jbcmf",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "f5rnw7",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "ebhh8w",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "whpbed",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "bby49s",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "e96zk4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "hza6he",
+      "status": "loaned-out",
+      "otherClub": "Nice",
+      "otherTeam": "nice"
+    }
+  ]
+}

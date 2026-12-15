@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Real_Sociedad_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alberto|GK|Spain|wiki=Alberto López Fernández
+2|Bjørn Tore Kvarme|DF|Norway|wiki=Bjørn Tore Kvarme
+3|Agustín Aranzábal|DF|Spain|wiki=Agustín Aranzábal
+4|Xabi Alonso|MF|Spain|wiki=Xabi Alonso
+5|Zuhaitz Gurrutxaga|DF|Spain|wiki=Zuhaitz Gurrutxaga
+6|Gabriel Schurrer|DF|Argentina|wiki=Gabriel Schurrer
+7|Igor Jauregi|DF|Spain|wiki=Igor Jauregi
+8|Tayfun Korkut|MF|Turkey|wiki=Tayfun Korkut
+9|Darko Kovačević|FW|Serbia and Montenegro|wiki=Darko Kovačević
+10|Javier de Pedro|MF|Spain|wiki=Javier de Pedro
+11|Mikel Aranburu|MF|Spain|wiki=Mikel Aranburu
+12|José Antonio Pikabea|DF|Spain|wiki=José Antonio Pikabea
+14|Aitor López Rekarte|DF|Spain|wiki=Aitor López Rekarte
+15|Nihat Kahveci|FW|Turkey|wiki=Nihat Kahveci
+16|Joseba Llorente|FW|Spain|wiki=Joseba Llorente
+17|Igor Gabilondo|FW|Spain|wiki=Igor Gabilondo
+19|Dmitri Khokhlov|MF|Russia|wiki=Dmitri Khokhlov
+20|José Barkero|MF|Spain|wiki=José Javier Barkero
+21|Óscar de Paula|FW|Spain|wiki=Óscar de Paula
+23|Sergio Boris|DF|Spain|wiki=Sergio Boris González
+24|Valery Karpin|MF|Russia|wiki=Valery Karpin
+25|Sander Westerveld|GK|Netherlands|wiki=Sander Westerveld
+28|Mikel Alonso|MF|Spain|wiki=Mikel Alonso
+29|Mikel Saizar|GK|Spain|wiki=Mikel Saizar
+37|Pablo|GK|Spain
+[left]
+26|Kristian Alberdi|MF|Spain|club=Real Unión
+27|Gari Uranga|MF|Spain|wiki=Garikoitz Uranga|club=Eibar

@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_US_Lecce_season
+# verified: false
+# captain: Ylber Ramadani
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+5|Marin Pongračić|DF|Croatia|wiki=Marin Pongračić
+6|Federico Baschirotto|DF|Italy|wiki=Federico Baschirotto
+7|Pontus Almqvist|FW|Sweden|wiki=Pontus Almqvist|club=Rostov
+8|Hamza Rafia|MF|Tunisia|wiki=Hamza Rafia
+9|Nikola Krstović|FW|Montenegro|wiki=Nikola Krstović
+10|Rémi Oudin|MF|France|wiki=Rémi Oudin
+11|Nicola Sansone|FW|Italy|wiki=Nicola Sansone
+12|Lorenzo Venuti|DF|Italy|wiki=Lorenzo Venuti
+13|Patrick Dorgu|DF|Denmark|wiki=Patrick Dorgu
+16|Joan González|MF|Spain|wiki=Joan González
+17|Valentin Gendrey|DF|France|wiki=Valentin Gendrey
+18|Medon Berisha|MF|Albania
+20|Ylber Ramadani|MF|Albania|wiki=Ylber Ramadani
+21|Federico Brancolini|GK|Italy|wiki=Federico Brancolini
+22|Lameck Banda|FW|Zambia|wiki=Lameck Banda
+24|Jeppe Corfitzen|MF|Denmark|wiki=Jeppe Corfitzen
+25|Antonino Gallo|DF|Italy|wiki=Antonino Gallo
+29|Alexis Blin|MF|France|wiki=Alexis Blin
+30|Wladimiro Falcone|GK|Italy|wiki=Wladimiro Falcone
+40|Jasper Samooja|GK|Finland
+45|Rareș Burnete|FW|Romania|wiki=Rareș Burnete
+50|Santiago Pierotti|FW|Argentina|wiki=Santiago Pierotti
+55|Kastriot Dermaku|DF|Albania|wiki=Kastriot Dermaku
+59|Ahmed Touba|DF|Algeria|wiki=Ahmed Touba|club=İstanbul Başakşehir
+77|Mohamed Kaba|MF|France|wiki=Mohamed Kaba
+83|Daniel Samek|MF|Czech Republic|wiki=Daniel Samek
+91|Roberto Piccoli|FW|Italy|wiki=Roberto Piccoli|club=Atalanta
+98|Alexandru Borbei|GK|Romania
+[loaned-out]
+-|Eetu Mömmö|FW|Finland|wiki=Eetu Mömmö|club=SJK
+-|Gabriel Strefezza|FW|Brazil|wiki=Gabriel Strefezza|club=Como
+-|Giacomo Faticanti|MF|Italy|wiki=Giacomo Faticanti|club=Ternana
+-|Henri Salomaa|MF|Finland|wiki=Henri Salomaa|club=Lecco
+-|Joel Voelkerling Persson|FW|Sweden|wiki=Joel Voelkerling Persson|club=Vitesse
+-|Marcin Listkowski|FW|Poland|wiki=Marcin Listkowski|club=Lecco
+-|Marco Bleve|GK|Italy|wiki=Marco Bleve|club=Carrarese
+-|Mats Lemmens|DF|Belgium|wiki=Mats Lemmens|club=Lecco
+-|Pablo Rodríguez|FW|Spain|wiki=Pablo Rodríguez (footballer, born 2001)|club=Ascoli
+-|Youssef Maleh|MF|Morocco|wiki=Youssef Maleh|club=Empoli
+-|Zinedin Smajlović|DF|Sweden|wiki=Zinedin Smajlović|club=Lecco
+-|Þórir Helgason|MF|Iceland|wiki=Þórir Jóhann Helgason|club=Eintracht Braunschweig

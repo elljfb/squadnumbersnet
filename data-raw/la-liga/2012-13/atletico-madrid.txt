@@ -1,0 +1,28 @@
+# source: https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid_2012-2013
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Sergio Asenjo|GK|Spain|wiki=Sergio Asenjo
+2|Diego Godín|DF|Uruguay|wiki=Diego Godín
+3|Filipe Luís|DF|Brazil|wiki=Filipe Luís
+4|Mario Suárez|MF|Spain|wiki=Mario Suárez (footballer)
+5|Tiago Mendes|MF|Portugal|wiki=Tiago Mendes
+6|Koke|MF|Spain|wiki=Koke (footballer, born 1992)
+7|Adrián López|FW|Spain|wiki=Adrián López
+8|Raúl García|MF|Spain|wiki=Raúl García (footballer, born 1986)
+9|Radamel Falcao García|FW|Colombia|wiki=Radamel Falcao
+10|Arda Turan|MF|Turkey|wiki=Arda Turan
+11|Cristian Rodríguez|FW|Uruguay|wiki=Cristian Rodríguez
+12|Jorge Pulido|DF|Spain|wiki=Jorge Pulido
+13|Thibaut Courtois|GK|Belgium|wiki=Thibaut Courtois
+14|Gabi Fernández|MF|Spain|wiki=Gabi (footballer, born 1983)
+18|Daniel Díaz|DF|Argentina|wiki=Cata Díaz
+19|Diego Costa|FW|Brazil|wiki=Diego Costa
+20|Juanfran|DF|Spain|wiki=Juanfran (footballer, born 1985)
+23|João Miranda|DF|Brazil|wiki=Miranda (footballer, born 1984)
+25|Joel Robles|GK|Spain|wiki=Joel Robles
+28|Domingo Cisma|DF|Spain|wiki=Domingo Cisma
+[left]
+17|Sílvio|DF|Portugal|wiki=Sílvio (footballer, born 1987)
+21|Emre Belözoğlu|MF|Turkey|wiki=Emre Belözoğlu

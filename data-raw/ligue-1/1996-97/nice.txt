@@ -1,0 +1,29 @@
+# source: https://it.wikipedia.org/wiki/Olympique_Gymnaste_Club_de_Nice_C%C3%B4te_d'Azur_1996-1997
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Bruno Valencony|GK|France|wiki=Bruno Valencony
+2|Bruno Calegari|DF|France
+3|Louis Gomis|DF|France|wiki=Louis Gomis (footballer, born 1971)
+4|Youssef Salimi|DF|Algeria
+5|Thierry Crétier|DF|France
+6|Olivier Fugen|DF|France
+7|Frédéric Gioria|MF|France|wiki=Frédéric Gioria
+8|Thierry De Neef|MF|France|wiki=Thierry De Neef
+9|Roberto Onorati|MF|Italy|wiki=Roberto Onorati
+10|Mohammed Chaouch|FW|Morocco|wiki=Mohammed Chaouch
+12|Arjan Vermeulen|DF|Netherlands|wiki=Arjan Vermeulen
+13|Henri Savini|MF|France
+14|Frédéric Tatarian|DF|France|wiki=Frédéric Tatarian
+15|James Debbah|FW|Liberia|wiki=James Debbah
+16|Robin Huc|GK|France
+17|Ludovic Stefano|DF|France
+18|Jean-Philippe Mattio|DF|France
+19|Zoran Milinković|MF|Yugoslavia|wiki=Zoran Milinković (footballer)
+20|David Nègre|FW|France
+21|Franck Pottier|FW|France
+22|Andrzej Kubica|FW|Poland|wiki=Andrzej Kubica
+23|Gilles Doucende|MF|France
+25|Philippe Lucca|MF|France
+28|Toufik Hachadi|FW|France

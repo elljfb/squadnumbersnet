@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_1._FC_Union_Berlin_season
+# verified: false
+# captain: Danilho Doekhi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Frederik Rønnow|GK|Denmark|wiki=Frederik Rønnow
+2|Kevin Vogt|DF|Germany|wiki=Kevin Vogt
+3|Paul Jaeckel|DF|Germany|wiki=Paul Jaeckel
+4|Diogo Leite|DF|Portugal|wiki=Diogo Leite (footballer, born 1999)
+5|Danilho Doekhi|DF|Netherlands|wiki=Danilho Doekhi
+6|Robin Gosens|DF|Germany|wiki=Robin Gosens
+7|Brenden Aaronson|MF|United States|wiki=Brenden Aaronson|club=Leeds United
+8|Rani Khedira|MF|Germany|wiki=Rani Khedira
+9|Mikkel Kaufmann|FW|Denmark|wiki=Mikkel Kaufmann
+10|Kevin Volland|FW|Germany|wiki=Kevin Volland
+11|Chris Bedia|FW|Ivory Coast|wiki=Chris Bedia
+11|David Datro Fofana|FW|Ivory Coast|wiki=David Datro Fofana
+12|Jakob Busk|GK|Denmark|wiki=Jakob Busk
+13|András Schäfer|MF|Hungary|wiki=András Schäfer
+14|Yorbe Vertessen|FW|Belgium|wiki=Yorbe Vertessen
+16|Benedict Hollerbach|FW|Germany|wiki=Benedict Hollerbach
+17|Kevin Behrens|FW|Germany|wiki=Kevin Behrens
+18|Josip Juranović|DF|Croatia|wiki=Josip Juranović
+19|Janik Haberer|MF|Germany|wiki=Janik Haberer
+20|Aïssa Laïdouni|MF|Tunisia|wiki=Aïssa Laïdouni
+21|Tim Skarke|FW|Germany|wiki=Tim Skarke
+23|Leonardo Bonucci|DF|Italy|wiki=Leonardo Bonucci
+26|Jérôme Roussillon|DF|Guadeloupe|wiki=Jérôme Roussillon
+27|Sheraldo Becker|FW|Suriname|wiki=Sheraldo Becker
+28|Christopher Trimmel|DF|Austria|wiki=Christopher Trimmel
+29|Lucas Tousart|MF|France|wiki=Lucas Tousart
+31|Robin Knoche|DF|Germany|wiki=Robin Knoche
+32|Miloš Pantović|FW|Serbia|wiki=Miloš Pantović
+33|Alex Král|MF|Czech Republic|wiki=Alex Král|club=Spartak Moscow
+36|Aljoscha Kemlein|MF|Germany|wiki=Aljoscha Kemlein
+37|Alexander Schwolow|GK|Germany|wiki=Alexander Schwolow
+38|Laurenz Dehl|GK|Germany|wiki=Laurenz Dehl
+41|Oluwaseum Ogbemudia|DF|Germany
+45|Jordan Pefok|FW|United States|wiki=Jordan Pefok
+[loaned-out]
+-|David Preu|FW|Germany|wiki=David Preu|club=VfR Aalen
+-|Jamie Leweling|FW|Germany|wiki=Jamie Leweling|club=VfB Stuttgart
+-|Keita Endo|MF|Japan|wiki=Keita Endo|club=FC Tokyo
+-|Lennart Grill|GK|Germany|wiki=Lennart Grill|club=VfL Osnabrück
+-|Morten Thorsby|MF|Norway|wiki=Morten Thorsby|club=Genoa
+-|Tymoteusz Puchacz|DF|Poland|wiki=Tymoteusz Puchacz|club=1. FC Kaiserslautern
+-|Yannic Stein|GK|Germany|wiki=Yannic Stein|club=VfB Lübeck

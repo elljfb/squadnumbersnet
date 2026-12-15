@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Alisson Becker|GK|Brazil|wiki=Alisson Becker
+2|Joe Gomez|DF|England|wiki=Joe Gomez
+3|Wataru Endo|MF|Japan|wiki=Wataru Endo
+4|Virgil van Dijk|DF|Netherlands|wiki=Virgil van Dijk
+5|Ibrahima Konaté|DF|France|wiki=Ibrahima Konaté
+6|Milos Kerkez|DF|Hungary|wiki=Milos Kerkez
+7|Florian Wirtz|MF|Germany|wiki=Florian Wirtz
+8|Dominik Szoboszlai|MF|Hungary|wiki=Dominik Szoboszlai
+9|Alexander Isak|FW|Sweden|wiki=Alexander Isak
+10|Alexis Mac Allister|MF|Argentina|wiki=Alexis Mac Allister
+11|Mohamed Salah|FW|Egypt|wiki=Mohamed Salah
+12|Conor Bradley|DF|Northern Ireland|wiki=Conor Bradley
+14|Federico Chiesa|FW|Italy|wiki=Federico Chiesa
+15|Giovanni Leoni|DF|Italy|wiki=Giovanni Leoni
+17|Curtis Jones|MF|England|wiki=Curtis Jones (footballer, born 2001)
+18|Cody Gakpo|FW|Netherlands|wiki=Cody Gakpo
+19|Harvey Elliott|MF|England|wiki=Harvey Elliott
+22|Hugo Ekitike|FW|France|wiki=Hugo Ekitike
+25|Giorgi Mamardashvili|GK|Georgia|wiki=Giorgi Mamardashvili
+26|Andy Robertson|DF|Scotland|wiki=Andy Robertson
+28|Freddie Woodman|GK|England|wiki=Freddie Woodman
+30|Jeremie Frimpong|DF|Netherlands|wiki=Jeremie Frimpong
+38|Ryan Gravenberch|MF|Netherlands|wiki=Ryan Gravenberch
+42|Trey Nyoni|MF|England|wiki=Trey Nyoni
+47|Calvin Ramsay|DF|Scotland|wiki=Calvin Ramsay
+49|Kaide Gordon|FW|England|wiki=Kaide Gordon
+51|Trent Koné-Doherty|FW|Republic of Ireland|wiki=Trent Koné-Doherty
+65|Amara Nallo|DF|England|wiki=Amara Nallo
+68|Kieran Morrison|MF|Northern Ireland|wiki=Kieran Morrison (footballer)
+73|Rio Ngumoha|FW|England|wiki=Rio Ngumoha
+76|Jayden Danns|FW|England|wiki=Jayden Danns
+92|Wellity Lucky|DF|England|wiki=Wellity Lucky

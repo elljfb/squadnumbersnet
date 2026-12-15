@@ -1,0 +1,42 @@
+# source: https://it.wikipedia.org/wiki/Unione_Sportiva_Sassuolo_Calcio_2025-2026
+# verified: false
+# captain: Filippo Romagna
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+3|Josh Doig|DF|Scotland|wiki=Josh Doig
+5|Fali Candé|DF|Guinea-Bissau|wiki=Fali Candé
+6|Sebastian Walukiewicz|DF|Poland|wiki=Sebastian Walukiewicz
+7|Cristian Volpato|FW|Australia|wiki=Cristian Volpato
+8|M'Bala Nzola|FW|Angola|wiki=M'Bala Nzola
+10|Domenico Berardi|FW|Italy|wiki=Domenico Berardi
+11|Daniel Boloca|MF|Italy|wiki=Daniel Boloca
+12|Giacomo Satalino|GK|Italy
+13|Stefano Turati|GK|Italy|wiki=Stefano Turati
+15|Edoardo Pieragnolo|DF|Italy|wiki=Edoardo Pieragnolo
+16|Gioele Zacchi|GK|Italy
+18|Nemanja Matić|MF|Serbia|wiki=Nemanja Matić
+19|Filippo Romagna|DF|Italy|wiki=Filippo Romagna
+20|Alieu Fadera|FW|Gambia|wiki=Alieu Fadera
+21|Jay Idzes|DF|Indonesia|wiki=Jay Idzes
+23|Ulisses Garcia|DF|Switzerland|wiki=Ulisses Garcia
+24|Luca Moro|FW|Italy|wiki=Luca Moro (footballer)
+25|Woyo Coulibaly|DF|Mali|wiki=Woyo Coulibaly
+35|Luca Lipani|MF|Italy|wiki=Luca Lipani
+40|Aster Vranckx|MF|Belgium|wiki=Aster Vranckx
+42|Kristian Thorstvedt|MF|Norway|wiki=Kristian Thorstvedt
+44|Edoardo Iannoni|MF|Italy|wiki=Edoardo Iannoni
+45|Armand Laurienté|FW|France|wiki=Armand Laurienté
+49|Arijanet Murić|GK|Kosovo|wiki=Arijanet Muric
+50|Darryl Bakola|MF|France|wiki=Darryl Bakola
+66|Pedro Felipe|DF|Brazil|wiki=Pedro Felipe (footballer, born 2004)
+80|Tarik Muharemović|DF|Bosnia and Herzegovina|wiki=Tarik Muharemović
+90|Ismaël Koné|FW|Canada|wiki=Ismaël Koné
+99|Andrea Pinamonti|FW|Italy|wiki=Andrea Pinamonti
+[left]
+8|Andrea Ghion|MF|Italy|wiki=Andrea Ghion
+9|Walid Cheddira|FW|Morocco|wiki=Walid Cheddira
+14|Laurs Skjellerup|FW|Denmark|wiki=Laurs Skjellerup
+17|Yeferson Paz|DF|Colombia
+26|Cas Odenthal|DF|Netherlands|wiki=Cas Odenthal
+77|Nicholas Pierini|FW|Italy|wiki=Nicholas Pierini

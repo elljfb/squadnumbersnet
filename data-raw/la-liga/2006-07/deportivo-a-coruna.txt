@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Dudu Aouate|GK|Israel|wiki=Dudu Aouate
+2|Manuel Pablo|DF|Spain|wiki=Manuel Pablo
+3|Pablo Álvarez|MF|Spain|wiki=Pablo Álvarez (footballer, born 1980)
+4|Aldo Duscher|MF|Argentina|wiki=Aldo Duscher
+5|Fabricio Coloccini|DF|Argentina|wiki=Fabricio Coloccini
+6|Julian de Guzman|MF|Canada|wiki=Julian de Guzman
+7|Rodolfo Bodipo|FW|Equatorial Guinea|wiki=Rodolfo Bodipo
+8|Sergio|MF|Spain|wiki=Sergio (footballer, born 1976)
+9|Sebastián Taborda|FW|Uruguay|wiki=Sebastián Taborda
+10|Javier Arizmendi|FW|Spain|wiki=Javier Arizmendi
+11|Riki|FW|Spain|wiki=Riki (footballer, born 1980)
+12|Adrián|FW|Spain|wiki=Adrián López
+13|Gustavo Munúa|GK|Uruguay|wiki=Gustavo Munúa
+14|Jorge Andrade|DF|Portugal|wiki=Jorge Andrade
+15|Joan Capdevila|DF|Spain|wiki=Joan Capdevila
+16|Juan Rodríguez|MF|Spain|wiki=Juan Rodríguez (footballer, born 1982)
+18|Alberto Lopo|DF|Spain|wiki=Alberto Lopo
+19|Antonio Barragán|DF|Spain|wiki=Antonio Barragán
+20|Cristian|FW|Spain|wiki=Cristian Hidalgo
+21|Juan Carlos Valerón|MF|Spain|wiki=Juan Carlos Valerón
+22|Juanma|DF|Spain|wiki=Juanma (footballer, born 1977)
+23|Fabián Estoyanoff|FW|Uruguay|wiki=Fabián Estoyanoff|club=Valencia
+24|Joan Verdú|MF|Spain|wiki=Joan Verdú (footballer)
+25|Filipe Luís|DF|Brazil|wiki=Filipe Luís
+26|Iago Iglesias|MF|Spain|wiki=Iago Iglesias
+30|Fabri|GK|Spain|wiki=Fabricio Agosto
+32|Piscu|DF|Spain|wiki=Adrián López Rodríguez
+33|Iván Pérez|MF|Spain|wiki=Iván Pérez (footballer, born 1985)
+34|Álex Bergantiños|MF|Spain|wiki=Álex Bergantiños
+35|Rubén Rivera|FW|Spain|wiki=Rubén Rivera (footballer)
+-|Álvaro Arbeloa|DF|Spain|wiki=Álvaro Arbeloa
+-|Rodri|DF|Spain|wiki=Rodri (footballer, born 1984)
+[loaned-out]
+17|Rubén Castro|FW|Spain|wiki=Rubén Castro|club=Racing Santander
+36|Xisco|FW|Spain|wiki=Xisco (footballer, born 1986)|club=Vecindario
+-|Antonio Tomás|MF|Spain|wiki=Antonio Tomás|club=Racing Santander
+-|Iván Carril|MF|Spain|wiki=Iván Carril|club=UD Vecindario
+-|Momo|MF|Spain|wiki=Momo (Spanish footballer)|club=Racing Santander
+-|Pablo Amo|DF|Spain|wiki=Pablo Amo|club=Recreativo de Huelva

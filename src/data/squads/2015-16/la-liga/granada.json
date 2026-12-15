@@ -1,0 +1,238 @@
+{
+  "season": "2015-16",
+  "competition": "la-liga",
+  "team": "granada",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Granada_CF_season",
+  "verified": false,
+  "captain": "ymd2vw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "bhw2th",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "tgwtwq",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zxv8tn",
+      "status": "squad",
+      "otherClub": "Internazionale"
+    },
+    {
+      "number": 4,
+      "player": "8avntw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ymd2vw",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6rtse8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "wbz7db",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 8,
+      "player": "cyjxtr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "vx3a54",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "56rz86",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6wy9ma",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "v2xvg5",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 14,
+      "player": "cf8yq8",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 15,
+      "player": "bk73kg",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 16,
+      "player": "je7v8x",
+      "status": "squad",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": 17,
+      "player": "ncr3ag",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "a8cmj5",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hawaee",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ey2m5q",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5egveq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2pca5t",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "daqgpb",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 35,
+      "player": "brkzex",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4dmxdq",
+      "status": "squad",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": null,
+      "player": "nf2ckg",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": null,
+      "player": "c7qn73",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    },
+    {
+      "number": null,
+      "player": "y4grzw",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    },
+    {
+      "number": null,
+      "player": "wehdw5",
+      "status": "loaned-out",
+      "otherClub": "Algeciras"
+    },
+    {
+      "number": null,
+      "player": "rnxqtr",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "7h2r9c",
+      "status": "loaned-out",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": null,
+      "player": "aj6gnh",
+      "status": "loaned-out",
+      "otherClub": "Mainz 05",
+      "otherTeam": "mainz"
+    },
+    {
+      "number": null,
+      "player": "yh4ycf",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": null,
+      "player": "rzf6rj",
+      "status": "loaned-out",
+      "otherClub": "Godoy Cruz"
+    },
+    {
+      "number": null,
+      "player": "4y4zwv",
+      "status": "loaned-out",
+      "otherClub": "Osasuna",
+      "otherTeam": "osasuna"
+    },
+    {
+      "number": null,
+      "player": "abk8wx",
+      "status": "loaned-out",
+      "otherClub": "Almería",
+      "otherTeam": "almeria"
+    },
+    {
+      "number": null,
+      "player": "cm7pvc",
+      "status": "loaned-out",
+      "otherClub": "Real Sociedad",
+      "otherTeam": "real-sociedad"
+    },
+    {
+      "number": null,
+      "player": "qrcv2h",
+      "status": "loaned-out",
+      "otherClub": "Alianza Lima"
+    },
+    {
+      "number": null,
+      "player": "vxv4ax",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    }
+  ]
+}

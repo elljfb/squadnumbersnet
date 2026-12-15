@@ -1,0 +1,61 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_SS_Lazio_season
+# verified: false
+# captain: Senad Lulić
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Thomas Strakosha|GK|Albania|wiki=Thomas Strakosha
+3|Luiz Felipe|DF|Brazil|wiki=Luiz Felipe (footballer, born March 1997)
+4|Patric|MF|Spain|wiki=Patric (Spanish footballer)
+4|Patric|DF|Spain|wiki=Patric (footballer, born 1993)
+6|Lucas Leiva|MF|Brazil|wiki=Lucas Leiva
+7|Andreas Pereira|MF|Brazil|wiki=Andreas Pereira|club=Manchester United
+8|Djavan Anderson|MF|Netherlands|wiki=Djavan Anderson
+10|Luis Alberto|FW|Spain|wiki=Luis Alberto (footballer, born 1992)
+11|Joaquín Correa|FW|Argentina|wiki=Joaquín Correa
+13|Nicolò Armini|DF|Italy|wiki=Nicolò Armini
+14|Wesley Hoedt|DF|Netherlands|wiki=Wesley Hoedt|club=Southampton
+15|Bastos|DF|Angola|wiki=Bastos (Angolan footballer)
+16|Marco Parolo|MF|Italy|wiki=Marco Parolo
+17|Ciro Immobile|FW|Italy|wiki=Ciro Immobile
+18|Gonzalo Escalante|MF|Argentina|wiki=Gonzalo Escalante
+19|Senad Lulić|MF|Bosnia and Herzegovina|wiki=Senad Lulić
+20|Felipe Caicedo|FW|Ecuador|wiki=Felipe Caicedo
+21|Sergej Milinković-Savić|MF|Serbia|wiki=Sergej Milinković-Savić
+24|Silvio Proto|GK|Belgium|wiki=Silvio Proto
+25|Pepe Reina|GK|Spain|wiki=Pepe Reina
+26|Ștefan Radu|DF|Romania|wiki=Ștefan Radu
+29|Manuel Lazzari|MF|Italy|wiki=Manuel Lazzari
+32|Danilo Cataldi|MF|Italy|wiki=Danilo Cataldi
+33|Francesco Acerbi|DF|Italy|wiki=Francesco Acerbi
+37|Mateo Musacchio|DF|Argentina|wiki=Mateo Musacchio
+50|Marco Bertini|MF|Italy|wiki=Marco Bertini
+53|Szymon Czyż|MF|Poland|wiki=Szymon Czyż
+65|Raul Moro|FW|Spain|wiki=Raul Moro
+66|Abukar Mohamed|MF|Finland|wiki=Abukar Mohamed
+71|Marco Alia|GK|Albania|wiki=Marco Alia
+77|Adam Marušić|MF|Montenegro|wiki=Adam Marušić
+80|Sofian Kiyine|MF|Morocco|wiki=Sofian Kiyine
+92|Jean-Daniel Akpa Akpro|MF|Ivory Coast|wiki=Jean-Daniel Akpa Akpro
+93|Denis Vavro|DF|Slovakia|wiki=Denis Vavro
+94|Vedat Muriqi|FW|Kosovo|wiki=Vedat Muriqi
+96|Mohamed Farès|MF|Algeria|wiki=Mohamed Farès
+[loaned-out]
+-|Alessandro Rossi|FW|Italy|wiki=Alessandro Rossi (footballer)|club=Viterbese
+-|André Anderson|MF|Italy|wiki=André Anderson (footballer)|club=Salernitana
+-|Biagio Morrone|MF|Italy|wiki=Biagio Morrone|club=Foggia
+-|Bobby Adekanye|FW|Netherlands|wiki=Bobby Adekanye|club=ADO Den Haag
+-|Cedric Gondo|FW|Ivory Coast|wiki=Cedric Gondo|club=Salernitana
+-|Cristiano Lombardi|MF|Italy|wiki=Cristiano Lombardi|club=Salernitana
+-|Emanuele Cicerelli|MF|Italy|wiki=Emanuele Cicerelli|club=Salernitana
+-|Fabio Maistro|MF|Italy|wiki=Fabio Maistro|club=Pescara
+-|Jony|MF|Spain|wiki=Jony Rodríguez|club=Osasuna
+-|Jordan Lukaku|DF|Belgium|wiki=Jordan Lukaku|club=Antwerp
+-|Jorge Silva|DF|Portugal|wiki=Jorge Silva (footballer, born 1999)|club=Boavista
+-|Luca Falbo|DF|Italy|wiki=Luca Falbo|club=Viterbese
+-|Marius Adamonis|GK|Lithuania|wiki=Marius Adamonis|club=Salernitana
+-|Nikos Baxevanos|DF|Greece|wiki=Nikos Baxevanos|club=Politehnica Iași
+-|Patryk Dziczek|MF|Poland|wiki=Patryk Dziczek|club=Salernitana
+-|Riza Durmisi|DF|Denmark|wiki=Riza Durmisi|club=Salernitana
+-|Sergio Kalaj|DF|Albania|club=Grosseto
+-|Simone Palombi|FW|Italy|wiki=Simone Palombi|club=Pisa
+-|Tiago Casasola|DF|Argentina|wiki=Tiago Casasola|club=Salernitana

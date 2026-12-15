@@ -1,0 +1,166 @@
+{
+  "season": "2024-25",
+  "competition": "serie-a",
+  "team": "genoa",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Genoa_CFC_season",
+  "verified": false,
+  "captain": "wfr77q",
+  "entries": [
+    {
+      "number": 1,
+      "player": "kxtw6x",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "24w67b",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "87agme",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vdx5q2",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "aacjz7",
+      "status": "squad",
+      "otherClub": "Beşiktaş"
+    },
+    {
+      "number": 9,
+      "player": "5a38j6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wkvr98",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "kja7vy",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "kkv3qx",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "hj9tgw",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "shf9zs",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "72by26",
+      "status": "squad",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": 20,
+      "player": "3ch68s",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "v22mj9",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "b94p7z",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "gk86tx",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 30,
+      "player": "b4saxx",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "4z52gn",
+      "status": "squad",
+      "otherClub": "Rapid Bucharest"
+    },
+    {
+      "number": 32,
+      "player": "tmjhye",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ysa96e",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "kkk3ew",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "9py2cp",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "8tyg8y",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "wfr77q",
+      "status": "squad"
+    },
+    {
+      "number": 53,
+      "player": "vgaseg",
+      "status": "squad",
+      "otherClub": "Maccabi Haifa"
+    },
+    {
+      "number": 59,
+      "player": "vh6y3b",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 69,
+      "player": "y8cs28",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "t35vhj",
+      "status": "squad",
+      "otherClub": "West Ham United",
+      "otherTeam": "west-ham-united"
+    },
+    {
+      "number": 73,
+      "player": "ym6dts",
+      "status": "squad"
+    }
+  ]
+}

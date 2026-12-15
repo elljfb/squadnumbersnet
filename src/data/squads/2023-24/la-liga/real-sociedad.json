@@ -1,0 +1,210 @@
+{
+  "season": "2023-24",
+  "competition": "la-liga",
+  "team": "real-sociedad",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Real_Sociedad_season",
+  "verified": false,
+  "captain": "wx3hq7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "w3qdfg",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "5f8jmd",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "yqxaqf",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "gs6bnc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "826hdt",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qjd8w7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "35n2x7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "vt5c6x",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "wx3hq7",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "znv73q",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "zk2c5h",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jvp62s",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6jhfvn",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "an2etn",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dwpz4j",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "nkrr46",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "nqw7p6",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "yqgqj2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "f23wna",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dsddbx",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 18,
+      "player": "7f8p7k",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6adhpn",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "4zxcty",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8e88rw",
+      "status": "squad",
+      "otherClub": "RB Leipzig",
+      "otherTeam": "rb-leipzig"
+    },
+    {
+      "number": 22,
+      "player": "a4wgqn",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "h3p346",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "vapdas",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "kcssh3",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "tknktm",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "3byhk3",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "yk7a66",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "ghyaz7",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "f92zkt",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "f6r4c9",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "hqg8he",
+      "status": "loaned-out",
+      "otherClub": "Andorra"
+    },
+    {
+      "number": null,
+      "player": "2bfc3h",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "fbgfd9",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    },
+    {
+      "number": null,
+      "player": "w5xnte",
+      "status": "loaned-out",
+      "otherClub": "Tenerife",
+      "otherTeam": "tenerife"
+    }
+  ]
+}

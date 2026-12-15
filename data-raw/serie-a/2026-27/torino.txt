@@ -1,0 +1,52 @@
+# source: https://en.wikipedia.org/wiki/Torino_FC
+# verified: false
+# captain: Duván Zapata
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+2|Nathan Patterson|DF|Scotland|wiki=Nathan Patterson (footballer)
+3|Cristiano Biraghi|DF|Italy|wiki=Cristiano Biraghi
+5|Eray Cömert|DF|Switzerland|wiki=Eray Cömert
+6|Emirhan İlkhan|MF|Turkey|wiki=Emirhan İlkhan
+7|Zakaria Aboukhlal|FW|Morocco|wiki=Zakaria Aboukhlal
+8|Rolando Mandragora|MF|Italy|wiki=Rolando Mandragora
+9|Pietro Pellegri|FW|Italy|wiki=Pietro Pellegri
+10|Nikola Vlašić|MF|Croatia|wiki=Nikola Vlašić
+11|Gaetano Oristanio|FW|Italy|wiki=Gaetano Oristanio|club=Venezia
+13|Ricardo Rodriguez|DF|Switzerland|wiki=Ricardo Rodriguez (footballer)
+15|Pietro Comuzzo|DF|Italy|wiki=Pietro Comuzzo|club=Fiorentina
+17|Sandro Kulenović|FW|Croatia|wiki=Sandro Kulenović
+18|Giovanni Simeone|FW|Argentina|wiki=Giovanni Simeone
+19|Ché Adams|FW|Scotland|wiki=Ché Adams
+20|Lucas Perri|GK|Brazil|wiki=Lucas Perri|club=Leeds United
+21|Daniel Bragança|MF|Portugal|wiki=Daniel Bragança|club=Sporting CP
+22|Cesare Casadei|MF|Italy|wiki=Cesare Casadei
+23|Saúl Coco|DF|Equatorial Guinea|wiki=Saúl Coco
+26|Diego Mascardi|GK|Italy|wiki=Diego Mascardi
+28|Kian Fitz-Jim|MF|Netherlands|wiki=Kian Fitz-Jim
+29|Niccolò Fortini|DF|Italy|wiki=Niccolò Fortini|club=Fiorentina
+44|Ardian Ismajli|DF|Albania|wiki=Ardian Ismajli
+45|Rafik Belghali|DF|Algeria|wiki=Rafik Belghali
+66|Gvidas Gineitis|MF|Lithuania|wiki=Gvidas Gineitis
+76|Lapo Siviero|GK|Italy|wiki=Lapo Siviero
+77|Alessio Cacciamani|MF|Italy|wiki=Alessio Cacciamani
+79|Andrea Luongo|MF|Italy|wiki=Andrea Luongo
+81|Franco Israel|GK|Uruguay|wiki=Franco Israel
+91|Duván Zapata|FW|Colombia|wiki=Duván Zapata
+[loaned-out]
+-|Aaron Ciammaglichella|MF|Italy|wiki=Aaron Ciammaglichella|club=Pro Vercelli
+-|Alessandro Dellavalle|DF|Italy|wiki=Alessandro Dellavalle|club=Padova
+-|Ali Dembélé|DF|France|wiki=Ali Dembélé|club=Lecce
+-|Alieu Njie|FW|Sweden|wiki=Alieu Njie (footballer, born 2005)|club=Fiorentina
+-|Côme Bianay Balcot|DF|France|wiki=Côme Bianay Balcot|club=Red Star
+-|Cristian Padula|FW|Italy|wiki=Cristian Padula|club=Audace Cerignola
+-|Ivan Ilić|MF|Serbia|wiki=Ivan Ilić (footballer, born 2001)|club=Lecce
+-|Jonathan Silva|MF|Brazil|wiki=Jonathan Silva Pertinhes|club=Mantova
+-|Marco Dalla Vecchia|MF|Italy|wiki=Marco Dalla Vecchia|club=Cesena
+-|Matteo Brezzo|GK|Italy|wiki=Matteo Brezzo|club=Chisola
+-|Mattia Pellini|DF|Italy|wiki=Mattia Pellini|club=Südtirol
+-|Senan Mullen|DF|Republic of Ireland|wiki=Senan Mullen|club=Bohemians
+-|Sergiu Perciun|MF|Moldova|wiki=Sergiu Perciun|club=Ascoli
+-|Tino Anjorin|MF|England|wiki=Tino Anjorin|club=Göztepe
+-|Tommaso Di Marco|MF|Italy|wiki=Tommaso Di Marco|club=Catania
+-|Tommaso Gabellini|FW|Italy|wiki=Tommaso Gabellini|club=Forlì
+-|Wisdom Acquah|MF|Italy|wiki=Wisdom Acquah|club=Modena

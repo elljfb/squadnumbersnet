@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Real_Madrid_CF_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Iker Casillas|GK|Spain|wiki=Iker Casillas
+2|Raphaël Varane|DF|France|wiki=Raphaël Varane
+3|Pepe|DF|Unknown|wiki=Pepe (footballer, born 1983)
+4|Sergio Ramos|DF|Spain|wiki=Sergio Ramos
+5|Fábio Coentrão|DF|Portugal|wiki=Fábio Coentrão
+6|Sami Khedira|MF|Germany|wiki=Sami Khedira
+7|Cristiano Ronaldo|FW|Portugal|wiki=Cristiano Ronaldo
+8|Toni Kroos|MF|Germany|wiki=Toni Kroos
+9|Karim Benzema|FW|France|wiki=Karim Benzema
+10|James Rodríguez|MF|Colombia|wiki=James Rodríguez
+11|Gareth Bale|FW|Wales|wiki=Gareth Bale
+12|Marcelo|DF|Brazil|wiki=Marcelo (footballer, born 1988)
+13|Keylor Navas|GK|Costa Rica|wiki=Keylor Navas
+14|Javier Hernández|FW|Mexico|wiki=Javier Hernández
+15|Dani Carvajal|DF|Spain|wiki=Dani Carvajal
+16|Lucas Silva|MF|Brazil|wiki=Lucas Silva (footballer, born 1993)
+17|Álvaro Arbeloa|DF|Spain|wiki=Álvaro Arbeloa
+18|Nacho|DF|Spain|wiki=Nacho (footballer, born 1990)
+19|Luka Modrić|MF|Croatia|wiki=Luka Modrić
+20|Jesé|FW|Spain|wiki=Jesé
+23|Isco|MF|Spain|wiki=Isco
+24|Asier Illarramendi|MF|Spain|wiki=Asier Illarramendi
+25|Fernando Pacheco|GK|Spain|wiki=Fernando Pacheco Flores
+26|Álvaro Medrán|MF|Spain|wiki=Álvaro Medrán
+27|Raúl de Tomás|FW|Spain|wiki=Raúl de Tomás
+34|Diego Llorente|DF|Spain|wiki=Diego Llorente
+37|Javier Muñoz|MF|Spain|wiki=Javier Muñoz (Spanish footballer)
+41|Martin Ødegaard|MF|Norway|wiki=Martin Ødegaard
+-|Ángel Di María|MF|Argentina|wiki=Ángel Di María
+-|Xabi Alonso|MF|Spain|wiki=Xabi Alonso

@@ -1,0 +1,206 @@
+{
+  "season": "2023-24",
+  "competition": "bundesliga",
+  "team": "koln",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_1._FC_K%C3%B6ln_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "8v25e4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "sb9kcx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "xafznq",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "sk4cep",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "54jtdd",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "3sz6rk",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "mbqgjz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "278fkx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "a4w56y",
+      "status": "squad",
+      "otherClub": "VfL Wolfsburg",
+      "otherTeam": "wolfsburg"
+    },
+    {
+      "number": 11,
+      "player": "nvaff5",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "85qcjv",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2hztmc",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "664nv4",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "cy9abc",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2ewbfv",
+      "status": "squad",
+      "otherClub": "Genk"
+    },
+    {
+      "number": 19,
+      "player": "26za2t",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mvyes4",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "pkv3dh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "qrqs7c",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qaj78e",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "etsep7",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "5gxs5d",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "t93hm9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ekrhv2",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "3kex82",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "r58rt3",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "3vwghw",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "ce72vh",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "svvh5x",
+      "status": "squad",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 42,
+      "player": "q3w7na",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "5938x3",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "ajga6z",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "e5t55g",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "z2n3hm",
+      "status": "left",
+      "otherClub": "Greuther Fürth",
+      "otherTeam": "greuther-furth"
+    },
+    {
+      "number": null,
+      "player": "ayyahj",
+      "status": "left",
+      "otherClub": "Rot-Weiss Essen"
+    },
+    {
+      "number": null,
+      "player": "mgs5ve",
+      "status": "left",
+      "otherClub": "1. FC Kaiserslautern",
+      "otherTeam": "kaiserslautern"
+    },
+    {
+      "number": null,
+      "player": "wzgs6m",
+      "status": "left",
+      "otherClub": "Greuther Fürth",
+      "otherTeam": "greuther-furth"
+    }
+  ]
+}

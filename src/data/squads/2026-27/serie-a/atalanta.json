@@ -1,0 +1,189 @@
+{
+  "season": "2026-27",
+  "competition": "serie-a",
+  "team": "atalanta",
+  "source": "https://en.wikipedia.org/wiki/Atalanta_BC",
+  "verified": false,
+  "captain": "hmayvg",
+  "entries": [
+    {
+      "number": 3,
+      "player": "tjd4sc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "z76erg",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "j2b473",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jfmd4h",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6dm4ax",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "gwkkn5",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "s8vn4h",
+      "status": "squad",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": 13,
+      "player": "hmayvg",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "996bd8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "feapfe",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5kwg46",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "x92pcy",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "s554x9",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "n8k36r",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "fcwny3",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "h7g8tq",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 40,
+      "player": "6ty38r",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "9amzce",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "w7k52k",
+      "status": "squad"
+    },
+    {
+      "number": 57,
+      "player": "98hxk5",
+      "status": "squad"
+    },
+    {
+      "number": 59,
+      "player": "8d693e",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "v6xz22",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "ckjd4x",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "288pb5",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "naj5p6",
+      "status": "squad",
+      "otherClub": "RB Leipzig",
+      "otherTeam": "rb-leipzig"
+    },
+    {
+      "number": null,
+      "player": "7g3gbj",
+      "status": "loaned-out",
+      "otherClub": "Rangers"
+    },
+    {
+      "number": null,
+      "player": "m88azg",
+      "status": "loaned-out",
+      "otherClub": "Cagliari",
+      "otherTeam": "cagliari"
+    },
+    {
+      "number": null,
+      "player": "25hs2g",
+      "status": "loaned-out",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": null,
+      "player": "x859tt",
+      "status": "loaned-out",
+      "otherClub": "Frosinone",
+      "otherTeam": "frosinone"
+    },
+    {
+      "number": null,
+      "player": "xasfxt",
+      "status": "loaned-out",
+      "otherClub": "Las Palmas",
+      "otherTeam": "las-palmas"
+    },
+    {
+      "number": null,
+      "player": "y8cs28",
+      "status": "loaned-out",
+      "otherClub": "Crystal Palace",
+      "otherTeam": "crystal-palace"
+    },
+    {
+      "number": null,
+      "player": "cnweec",
+      "status": "loaned-out",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    }
+  ]
+}

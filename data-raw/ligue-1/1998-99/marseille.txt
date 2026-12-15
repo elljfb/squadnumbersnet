@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_Olympique_de_Marseille_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Andreas Köpke|GK|Germany|wiki=Andreas Köpke
+2|Patrick Blondeau|DF|France|wiki=Patrick Blondeau
+3|Patrick Colleter|DF|France|wiki=Patrick Colleter
+4|Pierre Issa|DF|South Africa|wiki=Pierre Issa
+5|Laurent Blanc|DF|France|wiki=Laurent Blanc
+6|Eric Roy|MF|France|wiki=Eric Roy (footballer)
+7|Robert Pires|MF|France|wiki=Robert Pires
+8|Frédéric Brando|MF|France|wiki=Frédéric Brando
+9|Florian Maurice|FW|France|wiki=Florian Maurice
+10|Jocelyn Gourvennec|MF|France|wiki=Jocelyn Gourvennec
+11|Fabrizio Ravanelli|FW|Italy|wiki=Fabrizio Ravanelli
+12|Tchiressoua Guel|MF|Ivory Coast|wiki=Tchiressoua Guel
+13|Titi Camara|FW|Guinea|wiki=Titi Camara
+15|Arthur Moses|FW|Ghana|wiki=Arthur Moses
+16|Stéphane Porato|GK|France|wiki=Stéphane Porato
+17|Cyril Domoraud|DF|Ivory Coast|wiki=Cyril Domoraud
+19|Cédric Mouret|FW|France|wiki=Cédric Mouret
+21|Christophe Dugarry|FW|France|wiki=Christophe Dugarry
+22|Martial Robin|DF|France|wiki=Martial Robin
+23|William Gallas|DF|France|wiki=William Gallas
+25|Hamada Jambay|MF|Comoros|wiki=Hamada Jambay
+26|Peter Luccin|MF|France|wiki=Peter Luccin
+27|Daniel Bravo|MF|France|wiki=Daniel Bravo
+28|Edson|DF|Brazil|wiki=Edson Luis da Silva|club=Sport Recife
+29|Jacques Abardonado|DF|France|wiki=Jacques Abardonado
+30|François Lemasson|GK|France|wiki=François Lemasson
+-|Chérif Touré Mamam|MF|Togo|wiki=Chérif Touré Mamam
+-|Serge Blanc|DF|France|wiki=Serge Blanc (footballer)

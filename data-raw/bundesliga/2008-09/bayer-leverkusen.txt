@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Bayer_04_Leverkusen_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|René Adler|GK|Germany|wiki=René Adler
+2|Karim Haggui|DF|Tunisia|wiki=Karim Haggui
+3|Henrique|DF|Brazil|wiki=Henrique (footballer, born October 1986)|club=Barcelona
+5|Manuel Friedrich|DF|Germany|wiki=Manuel Friedrich
+6|Simon Rolfes|MF|Germany|wiki=Simon Rolfes
+7|Tranquillo Barnetta|MF|Switzerland|wiki=Tranquillo Barnetta
+8|Renato Augusto|MF|Brazil|wiki=Renato Augusto
+9|Patrick Helmes|FW|Germany|wiki=Patrick Helmes
+11|Stefan Kießling|FW|Germany|wiki=Stefan Kießling
+14|Sascha Dum|MF|Germany|wiki=Sascha Dum
+15|Hans Sarpei|DF|Ghana|wiki=Hans Sarpei
+16|Pirmin Schwegler|MF|Switzerland|wiki=Pirmin Schwegler
+17|Vratislav Greško|DF|Slovakia|wiki=Vratislav Greško
+18|Constant Djakpa|DF|Ivory Coast|wiki=Constant Djakpa
+19|Tomasz Zdebel|MF|Poland|wiki=Tomasz Zdebel
+20|Lukas Sinkiewicz|DF|Germany|wiki=Lukas Sinkiewicz
+21|Gábor Király|GK|Hungary|wiki=Gábor Király|club=Burnley
+22|Benedikt Fernandez|GK|Germany|wiki=Benedikt Fernandez
+23|Arturo Vidal|MF|Chile|wiki=Arturo Vidal
+24|Michal Kadlec|DF|Czech Republic|wiki=Michal Kadlec
+25|Bernd Schneider|MF|Germany|wiki=Bernd Schneider (footballer)
+27|Gonzalo Castro|DF|Germany|wiki=Gonzalo Castro
+29|Angelos Charisteas|FW|Greece|wiki=Angelos Charisteas|club=Nürnberg
+34|Erik Domaschke|GK|Germany|wiki=Erik Domaschke
+39|Toni Kroos|MF|Germany|wiki=Toni Kroos|club=Bayern Munich
+51|Richard Sukuta-Pasu|FW|Germany|wiki=Richard Sukuta-Pasu
+[left]
+10|Theofanis Gekas|FW|Greece|wiki=Theofanis Gekas|club=Portsmouth
+13|Dmitri Bulykin|FW|Russia|wiki=Dmitri Bulykin|club=Anderlecht
+19|Marcel Risse|MF|Germany|wiki=Marcel Risse|club=Nürnberg
+33|Stefan Reinartz|DF|Germany|wiki=Stefan Reinartz|club=Nürnberg
+45|Jens Hegeler|MF|Germany|wiki=Jens Hegeler|club=Augsburg

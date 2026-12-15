@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/1994%E2%80%9395_Wimbledon_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Hans Segers|GK|Netherlands|wiki=Hans Segers
+2|Warren Barton|DF|England|wiki=Warren Barton
+3|Brian McAllister|DF|Scotland|wiki=Brian McAllister
+4|Vinnie Jones|MF|Wales|wiki=Vinnie Jones
+5|Dean Blackwell|DF|England|wiki=Dean Blackwell
+6|Scott Fitzgerald|DF|Republic of Ireland|wiki=Scott Fitzgerald (footballer, born 1969)
+7|Andy Clarke|FW|England|wiki=Andy Clarke (footballer)
+8|Robbie Earle|MF|England|wiki=Robbie Earle
+9|Efan Ekoku|FW|Nigeria|wiki=Efan Ekoku
+10|Dean Holdsworth|FW|England|wiki=Dean Holdsworth
+11|Gary Blissett|FW|England|wiki=Gary Blissett
+12|Gary Elkins|DF|England|wiki=Gary Elkins (footballer)
+14|Gerald Dobbs|DF|England|wiki=Gerald Dobbs
+15|Alan Reeves|DF|England|wiki=Alan Reeves (footballer)
+16|Alan Kimble|DF|England|wiki=Alan Kimble
+17|Roger Joseph|DF|England|wiki=Roger Joseph
+18|Steve Talboys|MF|England|wiki=Steve Talboys
+19|Stewart Castledine|MF|England|wiki=Stewart Castledine
+20|Marcus Gayle|FW|England|wiki=Marcus Gayle
+21|Chris Perry|DF|England|wiki=Chris Perry (English footballer)
+22|Aidan Newhouse|MF|England|wiki=Aidan Newhouse
+23|Neil Sullivan|GK|England|wiki=Neil Sullivan
+24|Peter Fear|MF|England|wiki=Peter Fear
+25|Mick Harford|FW|England|wiki=Mick Harford
+26|Neal Ardley|MF|England|wiki=Neal Ardley
+27|Justin Skinner|DF|England|wiki=Justin Skinner (footballer, born 1972)
+28|Andy Thorn|DF|England|wiki=Andy Thorn (footballer)
+29|Grant Payne|FW|England
+30|Mark Thomas|MF|England
+31|Lenny Piper|MF|England|wiki=Lenny Piper
+32|Gavin Fell|MF|England
+33|Brendan Murphy|GK|Republic of Ireland|wiki=Brendan Murphy (Meath footballer)
+34|Jason Euell|FW|England|wiki=Jason Euell
+35|Øyvind Leonhardsen|MF|Norway|wiki=Øyvind Leonhardsen
+36|Jon Goodman|FW|England|wiki=Jon Goodman
+37|Kenny Cunningham|DF|Republic of Ireland|wiki=Kenny Cunningham
+[left]
+13|Peter Shilton|GK|England|wiki=Peter Shilton|club=Bolton Wanderers
+15|John Scales|DF|England|wiki=John Scales|club=Liverpool

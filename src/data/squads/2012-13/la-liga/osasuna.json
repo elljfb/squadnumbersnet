@@ -1,0 +1,141 @@
+{
+  "season": "2012-13",
+  "competition": "la-liga",
+  "team": "osasuna",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_CA_Osasuna_season",
+  "verified": false,
+  "captain": "a3n2g4",
+  "entries": [
+    {
+      "number": 1,
+      "player": "6gq7md",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ban8yj",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "g7jb6v",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5n7vd7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "35fy7n",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "zhsdg8",
+      "status": "squad",
+      "otherClub": "Sporting"
+    },
+    {
+      "number": 7,
+      "player": "bb7xp6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "7asvbm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "dhx2et",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "a3n2g4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "hsn3v7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "xqkj4j",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7a9bna",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8jb4ca",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "tk3y44",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "sjgkg7",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "54mh5v",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "xp8xdz",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "k2jc8y",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "eqmwyr",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "d2wynd",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "snft8m",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "hzaf2h",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "x2nbed",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rxx8yr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "2kapk7",
+      "status": "squad"
+    }
+  ]
+}

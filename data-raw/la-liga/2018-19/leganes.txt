@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_CD_Legan%C3%A9s_season
+# verified: false
+# captain: Jon Ander Serantes
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Iván Cuéllar|GK|Spain|wiki=Iván Cuéllar
+2|Juanfran|DF|Spain|wiki=Juanfran (footballer, born 1988)|club=Deportivo La Coruña
+3|Unai Bustinza|DF|Spain|wiki=Unai Bustinza
+4|Diego Reyes|DF|Mexico|wiki=Diego Reyes
+4|Diego Rolán|FW|Uruguay|wiki=Diego Rolán|club=Deportivo La Coruña
+5|Jonathan Silva|DF|Argentina|wiki=Jonathan Silva (footballer)|club=Sporting CP
+6|Gerard Gumbau|MF|Spain|wiki=Gerard Gumbau
+7|Dani Ojeda|FW|Spain|wiki=Dani Ojeda
+8|Gabriel|MF|Brazil|wiki=Gabriel Appelt Pires
+8|Recio|MF|Spain|wiki=Recio (footballer)
+9|Guido Carrillo|FW|Argentina|wiki=Guido Carrillo|club=Southampton
+10|Nabil El Zhar|MF|Morocco|wiki=Nabil El Zhar
+11|Alexander Szymanowski|MF|Argentina|wiki=Alexander Szymanowski
+12|Allan Nyom|DF|Cameroon|wiki=Allan Nyom|club=West Bromwich Albion
+13|Jon Ander Serantes|GK|Spain|wiki=Jon Ander Serantes
+14|Raúl García|DF|Spain|wiki=Raúl García (footballer, born 1989)
+14|Vasyl Kravets|DF|Ukraine|wiki=Vasyl Kravets
+15|Mauro dos Santos|DF|Argentina|wiki=Mauro dos Santos
+16|José Arnaiz|MF|Spain|wiki=José Arnaiz
+17|Javier Eraso|MF|Spain|wiki=Javier Eraso
+18|Sabin Merino|MF|Spain|wiki=Sabin Merino|club=Athletic Bilbao
+19|Ezequiel Muñoz|DF|Argentina|wiki=Ezequiel Muñoz
+20|Michael Santos|FW|Uruguay|wiki=Michael Santos (footballer)|club=Málaga
+21|Rubén Pérez|MF|Spain|wiki=Rubén Pérez (footballer, born 1989)
+22|Dimitris Siovas|DF|Greece|wiki=Dimitris Siovas
+23|Mikel Vesga|MF|Spain|wiki=Mikel Vesga|club=Athletic Bilbao
+24|Kenneth Omeruo|DF|Nigeria|wiki=Kenneth Omeruo|club=Chelsea
+25|Martin Braithwaite|FW|Denmark|wiki=Martin Braithwaite
+26|Youssef En-Nesyri|FW|Morocco|wiki=Youssef En-Nesyri
+27|Óscar|MF|Spain|wiki=Óscar Rodríguez (footballer, born 1998)|club=Real Madrid
+28|Rodrigo Tarín|DF|Spain|wiki=Rodrigo Tarín
+29|Andriy Lunin|GK|Ukraine|wiki=Andriy Lunin|club=Real Madrid
+33|Javier Avilés|MF|Spain|wiki=Javier Avilés
+[loaned-out]
+-|Facundo García|MF|Argentina|wiki=Facundo García|club=AEK Larnaca
+-|Fede Vico|MF|Spain|wiki=Fede Vico|club=Granada
+-|Gabri Salazar|FW|Spain|wiki=Gabriel Salazar Rojo|club=Burgos
+-|Josua Mejías|DF|Venezuela|wiki=Josua Mejías|club=Gimnàstic
+-|Mamadou Koné|FW|Ivory Coast|wiki=Mamadou Koné (footballer, born 1991)|club=Málaga
+-|Moussa Camara|FW|Guinea|club=Salmantino
+-|Owusu Kwabena|FW|Ghana|wiki=Owusu Kwabena|club=Salmantino
+-|William|FW|Brazil|wiki=William de Camargo|club=Karpaty Lviv

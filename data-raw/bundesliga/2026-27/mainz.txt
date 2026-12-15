@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/1._FSV_Mainz_05
+# verified: false
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Alexander Schwolow|GK|Germany|wiki=Alexander Schwolow
+2|Phillipp Mwene|DF|Austria|wiki=Phillipp Mwene
+3|Fabio Gruber|DF|Peru|wiki=Fabio Gruber
+4|Stefan Posch|DF|Austria|wiki=Stefan Posch
+5|Eric Martel|MF|Germany|wiki=Eric Martel
+6|Kaishū Sano|MF|Japan|wiki=Kaishū Sano
+7|Lee Jae-sung|MF|South Korea|wiki=Lee Jae-sung
+8|Paul Nebel|MF|Germany|wiki=Paul Nebel
+9|Phillip Tietz|FW|Germany|wiki=Phillip Tietz
+10|Nadiem Amiri|MF|Germany|wiki=Nadiem Amiri
+11|Ransford-Yeboah Königsdörffer|FW|Ghana|wiki=Ransford-Yeboah Königsdörffer
+15|Lennard Maloney|MF|United States|wiki=Lennard Maloney
+16|Stefan Bell|DF|Germany|wiki=Stefan Bell
+17|Benedict Hollerbach|FW|Germany|wiki=Benedict Hollerbach
+19|Anthony Caci|DF|France|wiki=Anthony Caci
+20|Otto Ruoppi|MF|Finland|wiki=Otto Ruoppi
+21|Danny da Costa|DF|Germany|wiki=Danny da Costa
+23|Sheraldo Becker|FW|Suriname|wiki=Sheraldo Becker
+24|Sōta Kawasaki|MF|Japan|wiki=Sōta Kawasaki
+26|Silas|FW|DR Congo|wiki=Silas Katompa Mvumpa
+27|Robin Zentner|GK|Germany|wiki=Robin Zentner
+30|Silvan Widmer|DF|Switzerland|wiki=Silvan Widmer
+31|Dominik Kohr|DF|Germany|wiki=Dominik Kohr
+39|Alynho Haïdara|FW|Ivory Coast|wiki=Alynho Haïdara
+40|Maximilian Kinzig|GK|Germany|wiki=Maximilian Kinzig
+48|Kacper Potulski|DF|Poland|wiki=Kacper Potulski
+[loaned-out]
+-|Daniel Gleiber|MF|Germany|wiki=Daniel Gleiber|club=1. FC Saarbrücken
+-|Hong Hyun-seok|MF|South Korea|wiki=Hong Hyun-seok|club=Midtjylland
+-|Kasey Bos|DF|Australia|wiki=Kasey Bos|club=Excelsior
+-|Konstantin Schopp|DF|Austria|wiki=Konstantin Schopp|club=TSV Hartberg
+-|Lasse Rieß|GK|Germany|wiki=Lasse Rieß|club=Fortuna Düsseldorf
+-|Nelson Weiper|FW|Germany|wiki=Nelson Weiper|club=Sturm Graz
+-|William Bøving|FW|Denmark|wiki=William Bøving|club=1. FC Nürnberg

@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_RCD_Espanyol_season
+# verified: false
+# captain: Sergi Gómez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Joan Garcia|GK|Spain|wiki=Joan Garcia
+2|Roberto Fernández|FW|Spain|wiki=Roberto Fernández (footballer, born 2002)|club=Braga
+3|Sergi Gómez|DF|Spain|wiki=Sergi Gómez
+4|Marash Kumbulla|DF|Albania|wiki=Marash Kumbulla|club=Roma
+5|Fernando Calero|DF|Spain|wiki=Fernando Calero
+6|Leandro Cabrera|DF|Uruguay|wiki=Leandro Cabrera
+7|Javi Puado|FW|Spain|wiki=Javi Puado
+8|Edu Expósito|MF|Spain|wiki=Edu Expósito
+9|Alejo Véliz|FW|Argentina|wiki=Alejo Véliz (footballer)|club=Tottenham Hotspur
+10|Pol Lozano|MF|Spain|wiki=Pol Lozano
+11|Pere Milla|FW|Spain|wiki=Pere Milla
+12|Álvaro Tejero|DF|Spain|wiki=Álvaro Tejero
+13|Fernando Pacheco|GK|Spain|wiki=Fernando Pacheco
+14|Brian Oliván|DF|Spain|wiki=Brian Oliván
+15|José Gragera|MF|Spain|wiki=José Gragera
+16|Walid Cheddira|FW|Morocco|wiki=Walid Cheddira|club=Napoli
+17|Jofre Carreras|FW|Spain|wiki=Jofre Carreras
+18|Álvaro Aguado|MF|Spain|wiki=Álvaro Aguado
+19|Urko González de Zárate|MF|Spain|wiki=Urko González de Zárate|club=Real Sociedad
+20|Alex Král|MF|Czech Republic|wiki=Alex Král|club=Union Berlin
+22|Carlos Romero|DF|Spain|wiki=Carlos Romero (footballer, born 2001)|club=Villarreal
+23|Omar El Hilali|DF|Morocco|wiki=Omar El Hilali
+24|Pablo Ramón|DF|Spain|wiki=Pablo Ramón
+31|Antoniu Roca|MF|Spain|wiki=Antoniu Roca
+33|Ángel Fortuño|GK|Spain|wiki=Ángel Fortuño
+[loaned-out]
+-|Gastón Valles|FW|Uruguay|wiki=Gastón Valles|club=Cartagena
+-|Ian Forns|DF|Spain|wiki=Ian Forns|club=Murcia
+-|Javi Hernández|MF|Spain|wiki=Javi Hernández (footballer, born 2004)|club=Huesca
+-|Kenneth Soler|FW|Spain|wiki=Kenneth Soler|club=Murcia
+-|Roger Martínez|MF|Spain|wiki=Roger Martínez (footballer, born 2004)|club=Lugo
+-|Rubén Sánchez|DF|Spain|wiki=Rubén Sánchez (footballer, born 2001)|club=Granada

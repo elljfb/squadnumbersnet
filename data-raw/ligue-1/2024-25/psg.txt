@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Marquinhos
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gianluigi Donnarumma|GK|Italy|wiki=Gianluigi Donnarumma
+2|Achraf Hakimi|DF|Morocco|wiki=Achraf Hakimi
+3|Presnel Kimpembe|DF|France|wiki=Presnel Kimpembe
+4|Lucas Beraldo|DF|Brazil|wiki=Lucas Beraldo
+5|Marquinhos|DF|Brazil|wiki=Marquinhos
+7|Khvicha Kvaratskhelia|FW|Georgia|wiki=Khvicha Kvaratskhelia
+8|Fabián Ruiz|MF|Spain|wiki=Fabián Ruiz
+9|Gonçalo Ramos|FW|Portugal|wiki=Gonçalo Ramos
+10|Ousmane Dembélé|FW|France|wiki=Ousmane Dembélé
+11|Marco Asensio|FW|Spain|wiki=Marco Asensio
+14|Désiré Doué|FW|France|wiki=Désiré Doué
+17|Vitinha|MF|Portugal|wiki=Vitinha (footballer, born February 2000)
+19|Lee Kang-in|MF|South Korea|wiki=Lee Kang-in
+20|Gabriel Moscardo|MF|Brazil|wiki=Gabriel Moscardo
+21|Lucas Hernandez|DF|France|wiki=Lucas Hernandez
+23|Randal Kolo Muani|FW|France|wiki=Randal Kolo Muani
+24|Senny Mayulu|MF|France|wiki=Senny Mayulu
+25|Nuno Mendes|DF|Portugal|wiki=Nuno Mendes (footballer, born 2002)
+29|Bradley Barcola|FW|France|wiki=Bradley Barcola
+33|Warren Zaïre-Emery|MF|France|wiki=Warren Zaïre-Emery
+37|Milan Škriniar|DF|Slovakia|wiki=Milan Škriniar
+39|Matvey Safonov|GK|Russia|wiki=Matvey Safonov
+42|Yoram Zague|DF|France|wiki=Yoram Zague
+43|Noham Kamara|DF|France|wiki=Noham Kamara
+48|Axel Tape|DF|France|wiki=Axel Tape
+49|Ibrahim Mbaye|FW|France|wiki=Ibrahim Mbaye
+50|Lucas Lavallée|GK|France|wiki=Lucas Lavallée
+51|Willian Pacho|DF|Ecuador|wiki=Willian Pacho
+80|Arnau Tenas|GK|Spain|wiki=Arnau Tenas
+87|João Neves|MF|Portugal|wiki=João Neves
+[loaned-out]
+-|Naoufel El Hannach|DF|Morocco|wiki=Naoufel El Hannach|club=Montpellier

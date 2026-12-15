@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Everton_F.C._season
+# verified: false
+# captain: Phil Jagielka
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jordan Pickford|GK|England|wiki=Jordan Pickford
+2|Mason Holgate|DF|England|wiki=Mason Holgate
+3|Leighton Baines|DF|England|wiki=Leighton Baines
+4|Michael Keane|DF|England|wiki=Michael Keane (footballer, born 1993)
+5|Kurt Zouma|DF|France|wiki=Kurt Zouma|club=Chelsea
+6|Phil Jagielka|DF|England|wiki=Phil Jagielka
+8|André Gomes|MF|Portugal|wiki=André Gomes|club=Barcelona
+9|Sandro|FW|Spain|wiki=Sandro Ramírez
+10|Gylfi Sigurðsson|MF|Iceland|wiki=Gylfi Sigurðsson
+11|Theo Walcott|FW|England|wiki=Theo Walcott
+12|Lucas Digne|DF|France|wiki=Lucas Digne
+13|Yerry Mina|DF|Colombia|wiki=Yerry Mina
+14|Cenk Tosun|FW|Turkey|wiki=Cenk Tosun
+16|James McCarthy|MF|Republic of Ireland|wiki=James McCarthy (footballer)
+17|Idrissa Gueye|MF|Senegal|wiki=Idrissa Gueye
+18|Morgan Schneiderlin|MF|France|wiki=Morgan Schneiderlin
+19|Oumar Niasse|FW|Senegal|wiki=Oumar Niasse
+20|Bernard|FW|Brazil|wiki=Bernard (footballer)
+22|Maarten Stekelenburg|GK|Netherlands|wiki=Maarten Stekelenburg
+23|Séamus Coleman|DF|Republic of Ireland|wiki=Séamus Coleman
+26|Tom Davies|MF|England|wiki=Tom Davies (footballer, born 1998)
+28|Kieran Dowell|MF|England|wiki=Kieran Dowell
+29|Dominic Calvert-Lewin|FW|England|wiki=Dominic Calvert-Lewin
+30|Richarlison|FW|Brazil|wiki=Richarlison
+31|Ademola Lookman|FW|England|wiki=Ademola Lookman
+34|Beni Baningime|MF|DR Congo|wiki=Beni Baningime
+41|Mateusz Hewelt|GK|Poland
+43|Jonjoe Kenny|DF|England|wiki=Jonjoe Kenny

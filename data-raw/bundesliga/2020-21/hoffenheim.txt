@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_TSG_1899_Hoffenheim_season
+# verified: false
+# captain: Benjamin Hübner
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oliver Baumann|GK|Germany|wiki=Oliver Baumann
+2|Joshua Brenet|DF|Netherlands|wiki=Joshua Brenet
+3|Pavel Kadeřábek|DF|Czech Republic|wiki=Pavel Kadeřábek
+4|Ermin Bičakčić|DF|Bosnia and Herzegovina|wiki=Ermin Bičakčić
+5|Kostas Stafylidis|DF|Greece|wiki=Kostas Stafylidis
+6|Håvard Nordtveit|DF|Norway|wiki=Håvard Nordtveit
+7|Jacob Bruun Larsen|FW|Denmark|wiki=Jacob Bruun Larsen
+8|Dennis Geiger|MF|Germany|wiki=Dennis Geiger (footballer, born 1998)
+9|Ihlas Bebou|FW|Togo|wiki=Ihlas Bebou
+10|Mu'nas Dabbur|FW|Israel|wiki=Mu'nas Dabbur
+11|Florian Grillitsch|MF|Austria|wiki=Florian Grillitsch
+12|Philipp Pentke|GK|Germany|wiki=Philipp Pentke
+14|Christoph Baumgartner|MF|Austria|wiki=Christoph Baumgartner
+15|Kasim Nuhu|DF|Ghana|wiki=Kasim Nuhu
+16|Sebastian Rudy|MF|Germany|wiki=Sebastian Rudy|club=Schalke 04
+17|Ryan Sessegnon|DF|England|wiki=Ryan Sessegnon|club=Tottenham Hotspur
+18|Diadie Samassékou|MF|Mali|wiki=Diadie Samassékou
+19|Ishak Belfodil|FW|Algeria|wiki=Ishak Belfodil
+20|Mijat Gaćinović|MF|Serbia|wiki=Mijat Gaćinović
+21|Benjamin Hübner|DF|Germany|wiki=Benjamin Hübner
+22|Kevin Vogt|DF|Germany|wiki=Kevin Vogt
+23|Sargis Adamyan|FW|Armenia|wiki=Sargis Adamyan
+25|Kevin Akpoguma|DF|Germany|wiki=Kevin Akpoguma
+27|Andrej Kramarić|FW|Croatia|wiki=Andrej Kramarić
+28|Chris Richards|DF|United States|wiki=Chris Richards (soccer)|club=Bayern Munich
+29|Robert Skov|FW|Denmark|wiki=Robert Skov
+30|Marco John|MF|Germany|wiki=Marco John
+32|Melayro Bogarde|DF|Netherlands|wiki=Melayro Bogarde
+33|Georginio Rutter|FW|France|wiki=Georginio Rutter
+33|Klauss|FW|Brazil|wiki=Klauss (footballer)
+35|Maximilian Beier|FW|Germany|wiki=Maximilian Beier
+37|Luca Philipp|GK|Germany|wiki=Luca Philipp
+38|Stefan Posch|DF|Austria|wiki=Stefan Posch
+41|Ilay Elmkies|MF|Israel|wiki=Ilay Elmkies
+42|Alfons Amade|DF|Germany|wiki=Alfons Amade
+[left]
+-|Bruno Nazário|MF|Brazil|wiki=Bruno Nazário|club=Botafogo
+-|David Otto|FW|Germany|wiki=David Otto|club=Jahn Regensburg
+-|Justin Hoogma|DF|Netherlands|wiki=Justin Hoogma|club=FC Utrecht
+-|Lucas Ribeiro|DF|Brazil|wiki=Lucas Ribeiro (footballer, born 1999)|club=Internacional

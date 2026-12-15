@@ -1,0 +1,157 @@
+{
+  "season": "2018-19",
+  "competition": "bundesliga",
+  "team": "stuttgart",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_VfB_Stuttgart_season",
+  "verified": false,
+  "captain": "cvg92a",
+  "entries": [
+    {
+      "number": 1,
+      "player": "xratt2",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "yz32e3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8rw9n2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "d9rqhd",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "wn3sh3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mmbtw4",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "2xawst",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "fqnkap",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "cj9nc5",
+      "status": "squad",
+      "otherClub": "Hoffenheim"
+    },
+    {
+      "number": 10,
+      "player": "prmg5q",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "87j52f",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2tqkny",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "yqeytw",
+      "status": "squad",
+      "otherClub": "Hertha Berlin"
+    },
+    {
+      "number": 17,
+      "player": "rqh9mj",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "chkz9b",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "87yv6a",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "cvg92a",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "m8qptv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "5excs6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nt4txg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "j5ys59",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "h4hs4h",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "3yhcph",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "kpwtge",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "g85s8q",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "aqzy29",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "p966jk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "mtq78e",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "dvr6nk",
+      "status": "squad"
+    }
+  ]
+}

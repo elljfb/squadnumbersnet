@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Villarreal_CF_season
+# verified: false
+# captain: Raúl Albiol
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Pepe Reina|GK|Spain|wiki=Pepe Reina
+2|Kiko Femenía|DF|Spain|wiki=Kiko Femenía
+3|Raúl Albiol|DF|Spain|wiki=Raúl Albiol
+4|Pau Torres|DF|Spain|wiki=Pau Torres
+5|Jorge Cuenca|DF|Spain|wiki=Jorge Cuenca
+6|Étienne Capoue|MF|France|wiki=Étienne Capoue
+7|Gerard Moreno|FW|Spain|wiki=Gerard Moreno
+8|Juan Foyth|DF|Argentina|wiki=Juan Foyth
+9|Arnaut Danjuma|FW|Netherlands|wiki=Arnaut Danjuma
+10|Dani Parejo|MF|Spain|wiki=Dani Parejo
+11|Samuel Chukwueze|FW|Nigeria|wiki=Samuel Chukwueze
+12|Johan Mojica|DF|Colombia|wiki=Johan Mojica
+13|Gerónimo Rulli|GK|Argentina|wiki=Gerónimo Rulli
+14|Manu Trigueros|MF|Spain|wiki=Manu Trigueros
+15|Nicolas Jackson|FW|Senegal|wiki=Nicolas Jackson
+16|Álex Baena|MF|Spain|wiki=Álex Baena
+17|Giovani Lo Celso|MF|Argentina|wiki=Giovani Lo Celso|club=Tottenham Hotspur
+18|Alberto Moreno|DF|Spain|wiki=Alberto Moreno
+19|Francis Coquelin|MF|France|wiki=Francis Coquelin
+20|Manu Morlanes|MF|Spain|wiki=Manu Morlanes
+21|Yeremy Pino|MF|Spain|wiki=Yeremy Pino
+22|José Luis Morales|FW|Spain|wiki=José Luis Morales (footballer, born 1987)
+23|Aïssa Mandi|DF|Algeria|wiki=Aïssa Mandi
+24|Alfonso Pedraza|DF|Spain|wiki=Alfonso Pedraza
+26|Alberto del Moral|MF|Spain|wiki=Alberto del Moral
+27|Diego Collado|FW|Spain|wiki=Diego Collado (footballer)
+33|Mamadou Fall|DF|Senegal|wiki=Mamadou Fall (footballer, born 2002)
+34|Fer Niño|FW|Spain|wiki=Fer Niño
+35|Filip Jörgensen|GK|Denmark|wiki=Filip Jörgensen
+37|Adrián de la Fuente|DF|Spain|wiki=Adrián de la Fuente
+39|Ramon Terrats|MF|Spain|wiki=Ramon Terrats
+40|Haissem Hassan|FW|France|wiki=Haissem Hassan
+43|Jorge Pascual|FW|Spain|wiki=Jorge Pascual
+[loaned-out]
+-|Boulaye Dia|FW|Senegal|wiki=Boulaye Dia|club=Salernitana
+-|Iván Martín|MF|Spain|wiki=Iván Martín (footballer, born 1999)|club=Girona
+-|Vicente Iborra|MF|Spain|wiki=Vicente Iborra|club=Levante

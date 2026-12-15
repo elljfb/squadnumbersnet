@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Sunderland_A.F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Anthony Patterson|GK|England|wiki=Anthony Patterson
+2|Niall Huggins|DF|Wales|wiki=Niall Huggins
+3|Dennis Cirkin|DF|England|wiki=Dennis Cirkin
+4|Dan Neil|MF|England|wiki=Dan Neil (footballer)
+5|Daniel Ballard|DF|Northern Ireland|wiki=Dan Ballard (footballer)
+6|Lutsharel Geertruida|DF|Netherlands|wiki=Lutsharel Geertruida
+7|Chemsdine Talbi|FW|Morocco|wiki=Chemsdine Talbi
+9|Brian Brobbey|FW|Netherlands|wiki=Brian Brobbey
+9|Marc Guiu|FW|Spain|wiki=Marc Guiu
+10|Nilson Angulo|FW|Ecuador|wiki=Nilson Angulo
+10|Patrick Roberts|FW|England|wiki=Patrick Roberts
+11|Chris Rigg|MF|England|wiki=Chris Rigg
+12|Eliezer Mayenda|FW|Spain|wiki=Eliezer Mayenda
+13|Luke O'Nien|DF|England|wiki=Luke O'Nien
+14|Romaine Mundle|FW|England|wiki=Romaine Mundle
+15|Omar Alderete|DF|Paraguay|wiki=Omar Alderete
+17|Reinildo Mandava|DF|Mozambique|wiki=Reinildo Mandava
+18|Wilson Isidor|FW|Haiti|wiki=Wilson Isidor
+19|Habib Diarra|MF|Senegal|wiki=Habib Diarra
+20|Nordi Mukiele|DF|France|wiki=Nordi Mukiele
+22|Robin Roefs|GK|Netherlands|wiki=Robin Roefs
+23|Jenson Seelt|DF|Netherlands|wiki=Jenson Seelt
+24|Simon Adingra|FW|Ivory Coast|wiki=Simon Adingra
+25|Bertrand Traoré|FW|Burkina Faso|wiki=Bertrand Traoré
+26|Arthur Masuaku|DF|DR Congo|wiki=Arthur Masuaku
+27|Noah Sadiki|MF|DR Congo|wiki=Noah Sadiki
+28|Enzo Le Fée|MF|France|wiki=Enzo Le Fée
+30|Milan Aleksić|MF|Serbia|wiki=Milan Aleksić (footballer)
+31|Melker Ellborg|GK|Sweden|wiki=Melker Ellborg
+32|Trai Hume|DF|Northern Ireland|wiki=Trai Hume
+34|Granit Xhaka|MF|Switzerland|wiki=Granit Xhaka
+37|Jocelin Ta Bi|FW|Ivory Coast|wiki=Jocelin Ta Bi
+50|Harrison Jones|MF|England|wiki=Harrison Jones (English footballer)
+51|Jenson Jones|DF|England

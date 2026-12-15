@@ -1,0 +1,181 @@
+{
+  "season": "2009-10",
+  "competition": "bundesliga",
+  "team": "stuttgart",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_VfB_Stuttgart_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "qqbkbm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "22yd2y",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rveesn",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3vag34",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bfnvmw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jk7gkj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "d9n3wy",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zeddzs",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3ygvmv",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "w4f2vj",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "669dz3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "fbfdk4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "724nz5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "j4m85d",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "3xengn",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 22,
+      "player": "v7734w",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4xc2yx",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 24,
+      "player": "v2mk7w",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "prmg5q",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "g64khh",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "df4rzf",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "dgvkec",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "y7n69h",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "x7k28y",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "aq2647",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "7pdpqg",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "nkvsfh",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "a5vmr2",
+      "status": "left",
+      "otherClub": "Mainz"
+    },
+    {
+      "number": 10,
+      "player": "96rw9d",
+      "status": "left",
+      "otherClub": "Blackburn Rovers",
+      "otherTeam": "blackburn-rovers"
+    },
+    {
+      "number": 11,
+      "player": "a2mtgz",
+      "status": "left",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 21,
+      "player": "fh76sk",
+      "status": "left",
+      "otherClub": "Zürich"
+    },
+    {
+      "number": 25,
+      "player": "kvec2h",
+      "status": "left",
+      "otherClub": "Hannover 96",
+      "otherTeam": "hannover-96"
+    }
+  ]
+}

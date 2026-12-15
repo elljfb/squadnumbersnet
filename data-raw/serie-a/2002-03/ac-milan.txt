@@ -1,0 +1,52 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_AC_Milan_season
+# verified: false
+# captain: Paolo Maldini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Valerio Fiori|GK|Italy|wiki=Valerio Fiori
+2|Thomas Helveg|DF|Denmark|wiki=Thomas Helveg
+3|Paolo Maldini|DF|Italy|wiki=Paolo Maldini
+4|Kakha Kaladze|DF|Georgia|wiki=Kakha Kaladze
+4|Kaladze|DF|Georgia|wiki=Kakhaber Kaladze
+5|Fernando Redondo|MF|Argentina|wiki=Fernando Redondo
+7|Andriy Shevchenko|FW|Ukraine|wiki=Andriy Shevchenko
+8|Gennaro Gattuso|MF|Italy|wiki=Gennaro Gattuso
+9|Filippo Inzaghi|FW|Italy|wiki=Filippo Inzaghi
+10|Rui Costa|MF|Portugal|wiki=Rui Costa
+11|Rivaldo|FW|Brazil|wiki=Rivaldo
+12|Dida|GK|Brazil|wiki=Dida (footballer, born 1973)
+12|Dida|GK|Brazil|wiki=Nelson de Jesus Silva
+13|Alessandro Nesta|DF|Italy|wiki=Alessandro Nesta
+14|Dario Šimić|DF|Croatia|wiki=Dario Šimić
+14|Simic|DF|Croatia|wiki=Dario Simic
+15|Jon Dahl Tomasson|FW|Denmark|wiki=Jon Dahl Tomasson
+16|Chamot|DF|Argentina|wiki=Jose Antonio Chamot
+16|José Chamot|DF|Argentina|wiki=José Chamot
+17|Claiton|DF|Brazil|wiki=Claiton Machado dos Santos
+18|Christian Abbiati|GK|Italy|wiki=Christian Abbiati
+19|Alessandro Costacurta|DF|Italy|wiki=Alessandro Costacurta
+20|Clarence Seedorf|MF|Netherlands|wiki=Clarence Seedorf
+21|Andrea Pirlo|MF|Italy|wiki=Andrea Pirlo
+22|Contra|DF|Romania|wiki=Cosmin Contra
+23|Massimo Ambrosini|MF|Italy|wiki=Massimo Ambrosini
+24|Martin Laursen|DF|Denmark|wiki=Martin Laursen
+25|Roque Junior|DF|Brazil|wiki=Roque Junior
+25|Roque Júnior|DF|Brazil|wiki=Roque Júnior
+27|Serginho|DF|Brazil|wiki=Serginho (footballer, born 1971)
+28|Samuele Dalla Bona|MF|Italy|wiki=Samuele Dalla Bona
+30|Borriello|FW|Italy|wiki=Marco Borriello
+31|Ibrahim Ba|MF|France|wiki=Ibrahim Ba
+32|Brocchi|MF|Italy|wiki=Christian Brocchi
+32|Cristian Brocchi|MF|Italy|wiki=Cristian Brocchi
+33|Leonardo|MF|Brazil|wiki=Leonardo Araújo
+34|Matri|FW|Italy|wiki=Alessandro Matri
+36|Pastrello|MF|Italy
+37|Bortolotto|FW|Italy
+39|Piccolo|FW|Italy
+41|Dal Bello|DF|Italy
+42|Stefani|DF|Italy
+43|Venditti|DF|Italy
+83|Aubameyang|FW|Gabon|wiki=Catilina Aubameyang
+[left]
+22|Alessandro Parravicini|GK|Italy
+35|Simone Brunelli|GK|Italy

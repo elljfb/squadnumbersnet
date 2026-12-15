@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Girona_FC_season
+# verified: false
+# captain: Cristhian Stuani
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Juan Carlos|GK|Spain|wiki=Juan Carlos (footballer, born 1988)
+2|Bernardo Espinosa|DF|Colombia|wiki=Bernardo Espinosa
+3|Miguel Gutiérrez|DF|Spain|wiki=Miguel Gutiérrez (footballer, born 2001)
+4|Arnau Martínez|DF|Spain|wiki=Arnau Martínez
+5|David López|DF|Spain|wiki=David López (footballer, born 1989)
+6|Ibrahima Kébé|MF|Mali|wiki=Ibrahima Kébé (footballer)
+7|Cristhian Stuani|FW|Uruguay|wiki=Cristhian Stuani
+8|Viktor Tsyhankov|FW|Ukraine|wiki=Viktor Tsyhankov
+9|Artem Dovbyk|FW|Ukraine|wiki=Artem Dovbyk
+10|Borja García|MF|Spain|wiki=Borja García (footballer, born November 1990)
+11|Valery Fernández|DF|Spain|wiki=Valery Fernández
+13|Paulo Gazzaniga|GK|Argentina|wiki=Paulo Gazzaniga
+14|Aleix García|MF|Spain|wiki=Aleix García
+15|Juanpe|DF|Spain|wiki=Juanpe (footballer, born 1991)
+16|Sávio|MF|Brazil|wiki=Sávio (footballer, born 2004)|club=Troyes
+17|Daley Blind|DF|Netherlands|wiki=Daley Blind
+18|Pablo Torre|MF|Spain|wiki=Pablo Torre (footballer)|club=Barcelona
+19|Toni Villa|MF|Spain|wiki=Toni Villa
+20|Yan Couto|DF|Brazil|wiki=Yan Couto|club=Manchester City
+21|Yangel Herrera|MF|Venezuela|wiki=Yangel Herrera
+22|Jhon Solís|MF|Colombia|wiki=Jhon Solís (footballer, born 2004)
+23|Iván Martín|MF|Spain|wiki=Iván Martín (footballer, born 1999)
+24|Portu|FW|Spain|wiki=Portu
+25|Eric García|DF|Spain|wiki=Eric García (footballer, born 2001)|club=Barcelona
+26|Toni Fuidias|GK|Spain|wiki=Toni Fuidias
+28|Selvi|MF|Spain|wiki=Selvi Clua
+30|Iker Almena|FW|Spain|wiki=Iker Almena Horcajo
+31|Jastin García|FW|Portugal|wiki=Jastin García
+32|Enric García|MF|Spain|wiki=Enric García Hurtado
+35|Antal Yaakobishvili|DF|Hungary|wiki=Antal Yaakobishvili
+[loaned-out]
+-|Álex Sala|MF|Spain|wiki=Álex Sala|club=Córdoba
+-|Alexander Callens|DF|Peru|wiki=Alexander Callens|club=AEK Athens
+-|Arnau Ortiz|FW|Spain|wiki=Arnau Ortiz|club=Cartagena
+-|Gabri Martínez|FW|Spain|wiki=Gabri Martínez|club=Mirandés
+-|Ilyas Chaira|FW|Morocco|wiki=Ilyas Chaira|club=Mirandés
+-|Manu Vallejo|FW|Spain|wiki=Manu Vallejo|club=Zaragoza
+-|Óscar Ureña|FW|Dominican Republic|wiki=Oscar Ureña|club=Leganés
+-|Pau Víctor|FW|Spain|wiki=Pau Víctor|club=Barcelona Atlètic

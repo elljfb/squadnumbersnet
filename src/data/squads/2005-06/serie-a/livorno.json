@@ -1,0 +1,164 @@
+{
+  "season": "2005-06",
+  "competition": "serie-a",
+  "team": "livorno",
+  "source": "https://it.wikipedia.org/wiki/Associazione_Sportiva_Livorno_Calcio_2005-2006",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "36wvg2",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "22vycx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "mttejk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "kg7zg4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "k3bwp3",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "j5z78c",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "das6rx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "kxqrjh",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6pxpsn",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "nzj9f8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "s38mq6",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "v9qeyt",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "abhbfx",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "m34p6x",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "8gawjf",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "y5tyfq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "hmrcdj",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ktzdz5",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "5bnrdd",
+      "status": "squad"
+    },
+    {
+      "number": 67,
+      "player": "y3v7ns",
+      "status": "squad"
+    },
+    {
+      "number": 69,
+      "player": "rs92te",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "mth8vd",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "var69k",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "wha3v8",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "vsvctg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cxhcb4",
+      "status": "left"
+    },
+    {
+      "number": 5,
+      "player": "5snamg",
+      "status": "left"
+    },
+    {
+      "number": 8,
+      "player": "jd56y5",
+      "status": "left"
+    },
+    {
+      "number": 17,
+      "player": "86bmcc",
+      "status": "left"
+    },
+    {
+      "number": 26,
+      "player": "pbfyex",
+      "status": "left"
+    },
+    {
+      "number": 79,
+      "player": "d6ykrf",
+      "status": "left"
+    }
+  ]
+}

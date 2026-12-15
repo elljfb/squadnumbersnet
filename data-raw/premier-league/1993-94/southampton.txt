@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/1993%E2%80%9394_Southampton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Dave Beasant|GK|England|wiki=Dave Beasant
+1|Tim Flowers|GK|England|wiki=Tim Flowers
+2|Jeff Kenna|DF|Republic of Ireland|wiki=Jeff Kenna
+3|Micky Adams|DF|England|wiki=Micky Adams
+4|Jim Magilton|MF|Northern Ireland|wiki=Jim Magilton
+4|Terry Hurlock|MF|England|wiki=Terry Hurlock
+5|Richard Hall|DF|England|wiki=Richard Hall (footballer)
+6|Ken Monkou|DF|Netherlands|wiki=Ken Monkou
+7|Matt Le Tissier|MF|England|wiki=Matt Le Tissier
+8|Craig Maskell|FW|England|wiki=Craig Maskell
+8|Glenn Cockerill|MF|England|wiki=Glenn Cockerill
+9|Iain Dowie|FW|Northern Ireland|wiki=Iain Dowie
+10|Neil Maddison|MF|England|wiki=Neil Maddison
+11|Francis Benali|DF|England|wiki=Francis Benali
+12|Neil Heaney|MF|England|wiki=Neil Heaney
+13|Ian Andrews|GK|England|wiki=Ian Andrews
+14|Simon Charlton|DF|England|wiki=Simon Charlton
+15|Jason Dodd|DF|England|wiki=Jason Dodd
+16|Nicky Banger|FW|England|wiki=Nicky Banger
+17|Kevin Moore|DF|England|wiki=Kevin Moore (footballer, born 1958)
+18|Steve Wood|DF|England|wiki=Steve Wood (footballer, born February 1963)
+19|Paul McDonald|DF|Scotland|wiki=Paul McDonald (Scottish footballer)
+20|Paul Moody|FW|England|wiki=Paul Moody (footballer)
+21|Tommy Widdrington|MF|England|wiki=Tommy Widdrington
+22|Matthew Bound|DF|England|wiki=Matthew Bound
+23|Neil Hopper|GK|England
+24|Frankie Bennett|FW|England|wiki=Frankie Bennett
+25|Neal Bartlett|MF|England|wiki=Neal Bartlett
+26|Lee Powell|FW|Wales|wiki=Lee Powell (footballer)
+27|Paul Allen|MF|England|wiki=Paul Allen (footballer)
+28|Peter Reid|MF|England|wiki=Peter Reid
+29|David Hughes|MF|England|wiki=David Hughes (footballer, born 1972)
+30|Colin Cramb|FW|Scotland|wiki=Colin Cramb
+-|Martin Thomas|MF|England|wiki=Martin Thomas (footballer, born 1973)

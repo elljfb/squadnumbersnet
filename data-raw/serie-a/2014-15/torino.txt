@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Torino_FC_season
+# verified: false
+# captain: Kamil Glik
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jean-François Gillet|GK|Belgium|wiki=Jean-François Gillet
+1|Salvador Ichazo|GK|Uruguay|wiki=Salvador Ichazo
+3|Cristian Molinaro|DF|Italy|wiki=Cristian Molinaro
+4|Migjen Basha|MF|Albania|wiki=Migjen Basha
+5|Cesare Bovo|DF|Italy|wiki=Cesare Bovo
+6|Rubén Perez|MF|Spain|wiki=Rubén Pérez del Mármol|club=Atlético Madrid
+6|Rubén Pérez|MF|Spain|wiki=Rubén Pérez (footballer, born 1989)
+7|Omar El Kaddouri|MF|Morocco|wiki=Omar El Kaddouri|club=Napoli
+8|Alexander Farnerud|MF|Sweden|wiki=Alexander Farnerud
+9|Marcelo Larrondo|FW|Argentina|wiki=Marcelo Larrondo
+10|Barreto|FW|Brazil|wiki=Paulo Vitor Barreto
+10|Barreto|FW|Brazil|wiki=Barreto (footballer, born 1985)
+11|Maxi López|FW|Argentina|wiki=Maxi López
+13|Luca Castellazzi|GK|Italy|wiki=Luca Castellazzi
+14|Alessandro Gazzi|MF|Italy|wiki=Alessandro Gazzi
+15|Álvaro González|MF|Uruguay|wiki=Álvaro González (footballer, born 1984)
+17|Josef Martínez|FW|Venezuela|wiki=Josef Martínez
+18|Pontus Jansson|DF|Sweden|wiki=Pontus Jansson
+19|Nikola Maksimović|DF|Serbia|wiki=Nikola Maksimović
+20|Giuseppe Vives|MF|Italy|wiki=Giuseppe Vives
+21|Gastón Silva|DF|Uruguay|wiki=Gastón Silva
+22|Amauri|FW|Italy|wiki=Amauri
+23|Antonio Nocerino|MF|Italy|wiki=Antonio Nocerino|club=Milan
+24|Emiliano Moretti|DF|Italy|wiki=Emiliano Moretti
+25|Kamil Glik|DF|Poland|wiki=Kamil Glik
+27|Fabio Quagliarella|FW|Italy|wiki=Fabio Quagliarella
+28|Juan Sánchez Miño|MF|Argentina|wiki=Juan Sánchez Miño
+29|Marko Vešović|DF|Montenegro|wiki=Marko Vešović
+30|Daniele Padelli|GK|Italy|wiki=Daniele Padelli
+32|Salvatore Masiello|DF|Italy|wiki=Salvatore Masiello
+33|Bruno Peres|DF|Brazil|wiki=Bruno Peres
+36|Matteo Darmian|DF|Italy|wiki=Matteo Darmian
+45|Facundo Lescano|FW|Argentina|wiki=Facundo Lescano
+74|Andrea Zaccagno|GK|Italy|wiki=Andrea Zaccagno
+90|Simone Rosso|FW|Italy|wiki=Simone Rosso
+91|Giovanni Graziano|MF|Italy|wiki=Giovanni Graziano
+94|Marco Benassi|MF|Italy|wiki=Marco Benassi

@@ -1,0 +1,212 @@
+{
+  "season": "2020-21",
+  "competition": "bundesliga",
+  "team": "hertha-bsc",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Hertha_BSC_season",
+  "verified": false,
+  "captain": "yt654d",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jrnjmf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "sbebme",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "55csan",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "b29s67",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "nv8ds2",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "t5wx87",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kmdhm4",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 9,
+      "player": "vp9wvt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4wwc63",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cmkwfs",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8cy9se",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "t3rg4j",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "nj9ebg",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2hjt2z",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "aj6gnh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bysg97",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8f5w4y",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "mmbtw4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "yt654d",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ksnbfp",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "8kyx5s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "djh4g6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "v2bn4m",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "meravn",
+      "status": "squad",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": 25,
+      "player": "r2mf4e",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "zdawq6",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "df4rzf",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "xynsxd",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "39xnfg",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "43qfgg",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "qzyn7b",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "bf6dne",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "9r53gv",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "n9hvvq",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "44fyas",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "vm3c6t",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ra38xe",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "5gxs5d",
+      "status": "left",
+      "otherClub": "Werder Bremen",
+      "otherTeam": "werder-bremen"
+    },
+    {
+      "number": null,
+      "player": "gh3qqs",
+      "status": "left",
+      "otherClub": "Waldhof Mannheim"
+    }
+  ]
+}

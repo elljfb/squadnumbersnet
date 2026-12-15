@@ -1,0 +1,156 @@
+{
+  "season": "2005-06",
+  "competition": "la-liga",
+  "team": "valencia",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Valencia_CF_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "mwaxy8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "6skx9d",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "fgt2re",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "snpze4",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3rw8gv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jfaqfe",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jamav9",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "6x87hy",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zt663e",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3gw6vx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "se8css",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "8kp939",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jyfbw8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "fx3ene",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bc5npy",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "q3gx7x",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "q36ahe",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2gx576",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "8s8xs5",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "nvd3nx",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "cgc86q",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mxheyw",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wvftfj",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "t3zm2x",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xvkdaa",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "c7k3qm",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "cv65aa",
+      "status": "left",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 18,
+      "player": "4z398s",
+      "status": "left"
+    },
+    {
+      "number": 22,
+      "player": "7vsprx",
+      "status": "left",
+      "otherClub": "AS Monaco"
+    }
+  ]
+}

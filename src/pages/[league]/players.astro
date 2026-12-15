@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LeagueHeader from '../../components/LeagueHeader.astro';
+import PlayerAZ from '../../components/PlayerAZ.astro';
+import { allCompetitions, latestLeagueSeason, playersOfLeagueSeason, url, type Competition } from '../../lib/data';
+
+export async function getStaticPaths() {
+  const comps = await allCompetitions();
+  return comps.map((competition) => ({ params: { league: competition.id }, props: { competition } }));
+}
+
+const { competition: c } = Astro.props as { competition: Competition };
+const latest = await latestLeagueSeason(c.id);
+const rows = latest ? await playersOfLeagueSeason(c.id, latest.season.id) : [];
+---
+<BaseLayout
+  title={`${c.name} players A–Z${latest ? ` ${latest.season.label}` : ''}`}
+  description={`Squad numbers for all ${rows.length} ${c.name} players${latest ? ` in ${latest.season.label}` : ''}, A–Z, including players out on loan.`}
+>
+  <div class="wrap">
+    <LeagueHeader
+      competition={c}
+      active="players"
+      title={`${c.name} players${latest ? ` ${latest.season.label}` : ''}`}
+      lede={`${rows.length} players registered to ${c.name} clubs, including those out on loan.`}
+    />
+    <PlayerAZ rows={rows} />
+    <p class="muted" style="margin-top:2rem">Looking for someone from another league? <a href={url.players()}>Search all players</a>.</p>
+  </div>
+</BaseLayout>

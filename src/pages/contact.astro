@@ -1,0 +1,63 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { CONTACT_EMAIL, SITE_NAME } from '../lib/site';
+
+const mail = (subject: string) => `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`;
+---
+<BaseLayout title="Contact" description="Contact SquadNumbers.net: report a wrong squad number, suggest a league or club, or ask about privacy, advertising or anything else.">
+  <div class="wrap prose">
+    <header class="page-head">
+      <Breadcrumbs items={[{ label: 'Contact' }]} />
+      <h1>Contact</h1>
+      <p class="lede">Corrections, suggestions and questions are all welcome.</p>
+    </header>
+
+    <p>Email: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
+    <p>
+      {SITE_NAME} is a small independent project, so replies can take a few days. Corrections with a source
+      are usually the quickest to sort out.
+    </p>
+
+    <h2>Reporting a wrong number</h2>
+    <p>To help fix it quickly, please include:</p>
+    <ul>
+      <li>the club and season (a link to the page is perfect),</li>
+      <li>the player and the correct number,</li>
+      <li>a source, such as the club's official squad page, a club announcement or a matchday programme.</li>
+    </ul>
+    <p><a href={mail('Correction')}>Email a correction</a></p>
+
+    <h2>Suggesting a league, club or feature</h2>
+    <p>
+      Tell us which league or seasons you'd like to see next, or what would make the site more useful.
+      <a href={mail('Suggestion')}>Email a suggestion</a>.
+    </p>
+
+    <h2>Privacy and your data</h2>
+    <p>
+      To ask what data we hold about you, or to have it corrected or deleted, email us with "Privacy" in the subject.
+      If you're a player, or represent one, and want something on your page corrected, we'll look at it promptly. See the
+      <a href="/privacy/">privacy policy</a> for details.
+    </p>
+
+    <h2>Advertising</h2>
+    <p>
+      Ads on the site are chosen and served by Google, not by us. If you see an ad that seems inappropriate, use the
+      "Why this ad?" or "Report this ad" option on the ad itself, and let us know too. We don't sell ad space directly or
+      accept sponsored content.
+    </p>
+
+    <h2>Clubs, leagues and rights holders</h2>
+    <p>
+      If you represent a club, league or other rights holder and want a name, badge or other material changed or removed,
+      email us and we'll deal with it quickly.
+    </p>
+
+    <h2>What we can't help with</h2>
+    <p>
+      {SITE_NAME} is independent and has no connection to any club, player or league. We can't pass on messages, arrange
+      tickets or shirts, or answer questions about buying kit.
+    </p>
+  </div>
+</BaseLayout>

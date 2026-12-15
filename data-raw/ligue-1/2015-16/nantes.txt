@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_FC_Nantes_season
+# verified: false
+# captain: Oswaldo Vizcarrondo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rémy Riou|GK|France|wiki=Rémy Riou
+3|Ermir Lenjani|DF|Albania|wiki=Ermir Lenjani|club=Rennes
+4|Oswaldo Vizcarrondo|DF|Venezuela|wiki=Oswaldo Vizcarrondo
+5|Lorik Cana|DF|Albania|wiki=Lorik Cana
+6|Rémi Gomis|MF|Senegal|wiki=Rémi Gomis
+7|Alejandro Bedoya|MF|United States|wiki=Alejandro Bedoya
+8|Adrien Thomasson|MF|France|wiki=Adrien Thomasson
+9|Kolbeinn Sigþórsson|FW|Iceland|wiki=Kolbeinn Sigþórsson
+10|Yacine Bammou|FW|Morocco|wiki=Yacine Bammou
+12|Birama Touré|MF|Mali|wiki=Birama Touré
+13|Wilfried Moimbé|DF|France|wiki=Wilfried Moimbé
+14|Youssouf Sabaly|DF|France|wiki=Youssouf Sabaly|club=PSG
+15|Léo Dubois|DF|France|wiki=Léo Dubois
+16|Alexandre Olliero|GK|France|wiki=Alexandre Olliero
+17|Anthony Walongwa|DF|France|wiki=Anthony Walongwa
+20|Jules Iloki|MF|Congo|wiki=Jules Iloki
+21|Johan Audel|FW|France|wiki=Johan Audel
+22|Emiliano Sala|FW|Argentina|wiki=Emiliano Sala
+23|Adryan|MF|Brazil|wiki=Adryan|club=Flamengo
+24|Alexis Alegue|MF|Cameroon|wiki=Alexis Alegue
+25|Enock Kwateng|DF|France|wiki=Enock Kwateng
+26|Koffi Djidji|DF|Ivory Coast|wiki=Koffi Djidji
+27|Guillaume Gillet|FW|Belgium|wiki=Guillaume Gillet
+28|Valentin Rongier|MF|France|wiki=Valentin Rongier
+30|Maxime Dupé|GK|France|wiki=Maxime Dupé
+33|Hicham M'Laab|MF|France|wiki=Hicham M'Laab
+34|Thomas Henry|FW|France|wiki=Thomas Henry (footballer)
+38|Aristote N'Dongala|DF|DR Congo|wiki=Aristote N'Dongala
+40|Quentin Braat|GK|France|wiki=Quentin Braat
+[loaned-out]
+-|Amine Oudrhiri|MF|France|wiki=Amine Oudrhiri|club=Sedan
+-|Fernando Aristeguieta|FW|Venezuela|wiki=Fernando Aristeguieta|club=Red Star

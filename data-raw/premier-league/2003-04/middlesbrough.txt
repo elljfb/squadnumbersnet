@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Middlesbrough_F.C._season
+# verified: false
+# captain: Gareth Southgate
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Schwarzer|GK|Australia|wiki=Mark Schwarzer
+2|Robbie Stockdale|DF|Scotland|wiki=Robbie Stockdale
+3|Franck Queudrue|DF|France|wiki=Franck Queudrue
+4|Ugo Ehiogu|DF|England|wiki=Ugo Ehiogu
+5|Chris Riggott|DF|England|wiki=Chris Riggott
+6|Gareth Southgate|DF|England|wiki=Gareth Southgate
+7|George Boateng|MF|Netherlands|wiki=George Boateng
+8|Szilárd Németh|FW|Slovakia|wiki=Szilárd Németh (footballer)
+9|Massimo Maccarone|FW|Italy|wiki=Massimo Maccarone
+10|Juninho|MF|Brazil|wiki=Juninho Paulista
+11|Malcolm Christie|FW|England|wiki=Malcolm Christie
+12|Jonathan Greening|MF|England|wiki=Jonathan Greening
+14|Gaizka Mendieta|MF|Spain|wiki=Gaizka Mendieta|club=Lazio
+15|Danny Mills|DF|England|wiki=Danny Mills|club=Leeds United
+16|Joseph-Désiré Job|FW|Cameroon|wiki=Joseph-Désiré Job
+17|Michael Ricketts|FW|England|wiki=Michael Ricketts
+18|Mark Wilson|MF|England|wiki=Mark Wilson (English footballer)
+19|Stewart Downing|MF|England|wiki=Stewart Downing
+20|Doriva|MF|Brazil|wiki=Doriva
+21|Stuart Parnaby|DF|England|wiki=Stuart Parnaby
+24|Andrew Davies|DF|England|wiki=Andrew Davies (footballer)
+25|Carlo Nash|GK|England|wiki=Carlo Nash
+27|Boudewijn Zenden|MF|Netherlands|wiki=Boudewijn Zenden|club=Chelsea
+28|Colin Cooper|DF|England|wiki=Colin Cooper
+31|Andrew Taylor|DF|England|wiki=Andrew Taylor (footballer born 1986)
+32|Allan Johnston|MF|Scotland|wiki=Allan Johnston
+33|David Murphy|DF|England|wiki=David Murphy (footballer, born 1984)
+34|James Morrison|MF|England|wiki=James Morrison (footballer)
+35|Brad Jones|GK|Australia|wiki=Brad Jones (footballer)
+36|Ross Turnbull|GK|England|wiki=Ross Turnbull
+37|Matthew Bates|DF|England|wiki=Matthew Bates
+39|Craig Dove|MF|England|wiki=Craig Dove
+-|Phil Gulliver|DF|England|wiki=Phil Gulliver
+-|Sam Russell|GK|England|wiki=Sam Russell (footballer born 1982)
+[left]
+22|Alan Wright|DF|England|wiki=Alan Wright|club=Sheffield United
+23|Carlos Marinelli|MF|Argentina|wiki=Carlos Marinelli
+26|Noel Whelan|FW|England|wiki=Noel Whelan (footballer)|club=Millwall
+29|Ricardinho|MF|Brazil|wiki=Ricardinho (footballer, born May 1976)
+37|Brian Close|DF|Northern Ireland|wiki=Brian Close (footballer, born 1982)|club=Darlington
+41|Jamie Cade|FW|England|wiki=Jamie Cade|club=Colchester United
+-|Chris Brunt|MF|Northern Ireland|wiki=Chris Brunt|club=Sheffield Wednesday

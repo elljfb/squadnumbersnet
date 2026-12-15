@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_VfB_Stuttgart_season
+# verified: false
+# captain: Wataru Endo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Florian Müller|GK|Germany|wiki=Florian Müller (footballer, born 1997)
+2|Waldemar Anton|DF|Germany|wiki=Waldemar Anton
+3|Wataru Endo|MF|Japan|wiki=Wataru Endo
+4|Marc-Oliver Kempf|DF|Germany|wiki=Marc-Oliver Kempf
+5|Konstantinos Mavropanos|DF|Greece|wiki=Konstantinos Mavropanos|club=Arsenal
+6|Clinton Mola|MF|England|wiki=Clinton Mola
+7|Tanguy Coulibaly|MF|France|wiki=Tanguy Coulibaly
+8|Enzo Millot|MF|France|wiki=Enzo Millot
+9|Saša Kalajdžić|FW|Austria|wiki=Saša Kalajdžić
+10|Daniel Didavi|MF|Germany|wiki=Daniel Didavi
+11|Erik Thommy|MF|Germany|wiki=Erik Thommy
+14|Silas|FW|DR Congo|wiki=Silas Katompa Mvumpa
+15|Pascal Stenzel|DF|Germany|wiki=Pascal Stenzel
+16|Atakan Karazor|DF|Germany|wiki=Atakan Karazor
+17|Omar Marmoush|FW|Egypt|wiki=Omar Marmoush|club=VfL Wolfsburg
+18|Hamadi Al Ghaddioui|FW|Germany|wiki=Hamadi Al Ghaddioui
+18|Tiago Tomás|FW|Portugal|wiki=Tiago Tomás|club=Sporting CP
+19|Darko Churlinov|MF|North Macedonia|wiki=Darko Churlinov
+19|Wahid Faghir|FW|Denmark|wiki=Wahid Faghir
+20|Philipp Förster|MF|Germany|wiki=Philipp Förster
+21|Philipp Klement|MF|Germany|wiki=Philipp Klement
+22|Chris Führich|MF|Germany|wiki=Chris Führich
+23|Orel Mangala|MF|Belgium|wiki=Orel Mangala
+24|Borna Sosa|DF|Croatia|wiki=Borna Sosa
+25|Lilian Egloff|MF|Germany|wiki=Lilian Egloff
+28|Nikolas Nartey|MF|Denmark|wiki=Nikolas Nartey
+29|Momo Cissé|MF|Guinea|wiki=Momo Cissé
+30|Roberto Massimo|MF|Germany|wiki=Roberto Massimo
+31|Mateo Klimowicz|MF|Germany|wiki=Mateo Klimowicz
+32|Naouirou Ahamada|MF|France|wiki=Naouirou Ahamada
+33|Fabian Bredlow|GK|Germany|wiki=Fabian Bredlow
+34|Ömer Faruk Beyaz|MF|Turkey|wiki=Ömer Faruk Beyaz
+37|Hiroki Itō|DF|Japan|wiki=Hiroki Itō (footballer, born 1999)|club=Júbilo Iwata
+42|Fabian Schock|GK|Germany|wiki=Fabian Schock
+42|Florian Schock|GK|Germany|wiki=Florian Schock
+44|Mohamed Sankoh|FW|Netherlands|wiki=Mohamed Sankoh
+48|Matej Maglica|DF|Croatia|wiki=Matej Maglica
+50|Alexis Tibidi|FW|France|wiki=Alexis Tibidi (footballer, born 2003)
+[loaned-out]
+-|Antonis Aidonis|DF|Germany|wiki=Antonis Aidonis|club=Dynamo Dresden
+-|Maxime Awoudja|DF|Germany|wiki=Maxime Awoudja|club=WSG Tirol
+-|Pablo Maffeo|DF|Spain|wiki=Pablo Maffeo|club=Mallorca

@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Valencia_CF_season
+# verified: false
+# captain: David Albelda
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|César Sánchez|GK|Spain|wiki=César Sánchez
+2|Bruno|DF|Spain|wiki=Bruno (footballer, born 1980)
+3|Hedwiges Maduro|DF|Netherlands|wiki=Hedwiges Maduro
+4|David Navarro|DF|Spain|wiki=David Navarro (footballer)
+5|Mehmet Topal|MF|Turkey|wiki=Mehmet Topal
+6|David Albelda|MF|Spain|wiki=David Albelda
+7|Joaquín|MF|Spain|wiki=Joaquín (footballer, born 1981)
+8|Alejandro Domínguez|MF|Argentina|wiki=Alejandro Domínguez (footballer, born 1981)
+9|Roberto Soldado|FW|Spain|wiki=Roberto Soldado
+10|Juan Mata|MF|Spain|wiki=Juan Mata
+11|Aritz Aduriz|FW|Spain|wiki=Aritz Aduriz
+12|Nacho González|MF|Uruguay|wiki=Ignacio María González
+13|Vicente Guaita|GK|Spain|wiki=Vicente Guaita
+14|Vicente|MF|Spain|wiki=Vicente Rodríguez
+15|Ángel Dealbert|DF|Spain|wiki=Ángel Dealbert
+17|Marius Stankevičius|DF|Lithuania|wiki=Marius Stankevičius
+18|Jonas|FW|Brazil|wiki=Jonas (footballer, born 1984)
+19|Pablo Hernández|MF|Spain|wiki=Pablo Hernández (footballer, born 1985)
+20|Ricardo Costa|DF|Portugal|wiki=Ricardo Costa (footballer, born 1981)
+21|Éver Banega|MF|Argentina|wiki=Éver Banega
+22|Jérémy Mathieu|DF|France|wiki=Jérémy Mathieu
+23|Miguel|DF|Portugal|wiki=Miguel Monteiro
+24|Tino Costa|MF|Argentina|wiki=Tino Costa
+25|Miguel Ángel Moyà|GK|Spain|wiki=Miguel Ángel Moyà
+26|Iván Rubio|MF|Spain
+27|Paco Alcácer|FW|Spain|wiki=Paco Alcácer
+28|Jordi Alba|MF|Spain|wiki=Jordi Alba
+29|Isco|FW|Spain|wiki=Isco
+30|Joel Johnson|DF|Spain|wiki=Joel Johnson Alajarín
+[loaned-out]
+-|Aarón|MF|Spain|wiki=Aarón Ñíguez|club=Recreativo
+-|Adil Rami|DF|France|wiki=Adil Rami|club=Lille
+-|Asier del Horno|DF|Spain|wiki=Asier del Horno|club=Levante
+-|Manuel Fernandes|MF|Portugal|wiki=Manuel Fernandes (footballer, born 1986)|club=Beşiktaş
+-|Míchel|MF|Spain|wiki=Miguel Alfonso Herrero|club=Deportivo La Coruña
+-|Renan|GK|Brazil|wiki=Renan Brito Soares|club=Internacional
+-|Sofiane Feghouli|MF|France|wiki=Sofiane Feghouli|club=Almería
+-|Sunday|MF|Nigeria|wiki=Stephen Sunday|club=Numancia

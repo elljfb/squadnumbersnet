@@ -1,0 +1,40 @@
+# source: https://it.wikipedia.org/wiki/Bologna_Football_Club_1909_2003-2004
+# verified: false
+# captain: Giuseppe Signori
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Gianluca Pagliuca|GK|Italy|wiki=Gianluca Pagliuca
+2|Cristian Zaccardo|DF|Italy|wiki=Cristian Zaccardo
+4|Emanuele Troise|DF|Italy|wiki=Emanuele Troise
+5|Emiliano Moretti|DF|Italy|wiki=Emiliano Moretti
+6|Marco Zanchi|DF|Italy|wiki=Marco Zanchi
+7|Carlo Nervo|MF|Italy|wiki=Carlo Nervo
+8|Samuele Dalla Bona|MF|Italy|wiki=Samuele Dalla Bona
+9|Fausto Rossini|FW|Italy|wiki=Fausto Rossini
+10|Giuseppe Signori|FW|Italy|wiki=Giuseppe Signori
+11|Claudio Bellucci|FW|Italy|wiki=Claudio Bellucci
+12|Alex Manninger|GK|Austria|wiki=Alex Manninger
+14|Cesare Natali|DF|Italy|wiki=Cesare Natali
+15|Gennaro Fragiello|FW|Italy
+16|Hidetoshi Nakata|MF|Japan|wiki=Hidetoshi Nakata
+17|Igli Tare|FW|Albania|wiki=Igli Tare
+18|Andrés Guglielminpietro|MF|Argentina|wiki=Andrés Guglielminpietro
+19|Claudio Terzi|DF|Italy|wiki=Claudio Terzi
+20|Tomas Locatelli|MF|Italy|wiki=Tomas Locatelli
+21|Leonardo Colucci|MF|Italy|wiki=Leonardo Colucci
+22|Deno Bonopera|GK|Italy
+23|Andrea Sussi|DF|Italy|wiki=Andrea Sussi
+24|Christian Amoroso|MF|Italy|wiki=Christian Amoroso
+25|Alessandro Gamberini|DF|Italy|wiki=Alessandro Gamberini
+26|Francesco Cataldi|FW|Italy
+28|Luca Ferrari|DF|Italy
+29|Nicola Consolini|DF|Italy
+30|Ivan Pedrelli|MF|Italy
+31|Mourad Meghni|MF|France|wiki=Mourad Meghni
+32|Luigi Monaco|MF|Italy
+33|Pasquale D'Aniello|DF|Italy
+34|Massimo Loviso|MF|Italy|wiki=Massimo Loviso
+35|Fabio Pecchia|MF|Italy|wiki=Fabio Pecchia
+[left]
+3|Juàrez|DF|Brazil|wiki=Juárez (footballer)

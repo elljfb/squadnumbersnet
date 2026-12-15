@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Loris Karius|GK|Germany|wiki=Loris Karius
+2|Nathaniel Clyne|DF|England|wiki=Nathaniel Clyne
+5|Georginio Wijnaldum|MF|Netherlands|wiki=Georginio Wijnaldum
+6|Dejan Lovren|DF|Croatia|wiki=Dejan Lovren
+7|James Milner|MF|England|wiki=James Milner
+10|Philippe Coutinho|MF|Brazil|wiki=Philippe Coutinho
+11|Roberto Firmino|FW|Brazil|wiki=Roberto Firmino
+12|Joe Gomez|DF|England|wiki=Joe Gomez
+13|Alex Manninger|GK|Austria|wiki=Alex Manninger
+14|Jordan Henderson|MF|England|wiki=Jordan Henderson
+15|Daniel Sturridge|FW|England|wiki=Daniel Sturridge
+16|Marko Grujić|MF|Serbia|wiki=Marko Grujić
+17|Ragnar Klavan|DF|Estonia|wiki=Ragnar Klavan
+18|Alberto Moreno|DF|Spain|wiki=Alberto Moreno (footballer)
+19|Sadio Mané|FW|Senegal|wiki=Sadio Mané
+20|Adam Lallana|MF|England|wiki=Adam Lallana
+21|Lucas Leiva|MF|Brazil|wiki=Lucas Leiva
+22|Simon Mignolet|GK|Belgium|wiki=Simon Mignolet
+23|Emre Can|MF|Germany|wiki=Emre Can
+27|Divock Origi|FW|Belgium|wiki=Divock Origi
+28|Danny Ings|FW|England|wiki=Danny Ings
+32|Joël Matip|DF|Cameroon|wiki=Joël Matip
+34|Ádám Bogdán|GK|Hungary|wiki=Ádám Bogdán
+35|Kevin Stewart|MF|England|wiki=Kevin Stewart (footballer)
+53|Ovie Ejaria|MF|England|wiki=Ovie Ejaria
+54|Sheyi Ojo|FW|England|wiki=Sheyi Ojo
+56|Connor Randall|DF|England|wiki=Connor Randall
+58|Ben Woodburn|FW|Wales|wiki=Ben Woodburn
+66|Trent Alexander-Arnold|DF|England|wiki=Trent Alexander-Arnold

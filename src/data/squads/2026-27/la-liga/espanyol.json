@@ -1,0 +1,171 @@
+{
+  "season": "2026-27",
+  "competition": "la-liga",
+  "team": "espanyol",
+  "source": "https://en.wikipedia.org/wiki/RCD_Espanyol",
+  "verified": false,
+  "captain": "bcz9yq",
+  "entries": [
+    {
+      "number": 1,
+      "player": "m855zb",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "6ke6jc",
+      "status": "squad",
+      "otherClub": "Athletic Bilbao",
+      "otherTeam": "athletic-bilbao"
+    },
+    {
+      "number": 3,
+      "player": "afczzn",
+      "status": "squad",
+      "otherClub": "Burnley",
+      "otherTeam": "burnley"
+    },
+    {
+      "number": 4,
+      "player": "yqgqj2",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mfpw4e",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bcz9yq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "h4d4ay",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "grtbew",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "cc3pmb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8gb8hb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jshgdv",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "mne9rp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "phz3dr",
+      "status": "squad",
+      "otherClub": "Celta"
+    },
+    {
+      "number": 15,
+      "player": "kmvtfz",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 16,
+      "player": "dr55q7",
+      "status": "squad",
+      "otherClub": "Zenit Saint Petersburg"
+    },
+    {
+      "number": 17,
+      "player": "p58pwv",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2wz8vg",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "dqrkgp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "4p3w6w",
+      "status": "squad",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 21,
+      "player": "c43ke3",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "zg276h",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "cb65ck",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "z9tr5g",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "j63t5z",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ppvxby",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "2v9773",
+      "status": "loaned-out",
+      "otherClub": "Mallorca",
+      "otherTeam": "mallorca"
+    },
+    {
+      "number": null,
+      "player": "9tkkt3",
+      "status": "loaned-out",
+      "otherClub": "Burgos"
+    },
+    {
+      "number": null,
+      "player": "w7ga4w",
+      "status": "loaned-out",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    },
+    {
+      "number": null,
+      "player": "fqjsf4",
+      "status": "loaned-out",
+      "otherClub": "Ceuta"
+    }
+  ]
+}

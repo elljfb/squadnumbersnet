@@ -1,0 +1,192 @@
+{
+  "season": "2004-05",
+  "competition": "bundesliga",
+  "team": "borussia-dortmund",
+  "source": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Borussia_Dortmund_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "exbxg5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "x97and",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "aendcz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "g63k45",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "x9h93k",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fjreat",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rp6ta3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qy2vxb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "eths7v",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "6pzym7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "cdqkjs",
+      "status": "squad",
+      "otherClub": "Feyenoord"
+    },
+    {
+      "number": 15,
+      "player": "8g4sgn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "q2n8pz",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "24c54b",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cn5s57",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "cxdrs4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "arhhyy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "nkp3eb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2ngyfj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nactj4",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "yf6jsd",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "3ekpp8",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "btrpza",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "28zwpk",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "7bgvbp",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "66qm49",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "r2khfg",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "cvz3fd",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "b3zynq",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "3gr7mz",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "qy8n6s",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "ah8qhn",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "yvqhsp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gqnnsb",
+      "status": "left",
+      "otherClub": "Atlético Mineiro"
+    },
+    {
+      "number": 25,
+      "player": "93nkrd",
+      "status": "left",
+      "otherClub": "Grasshoppers"
+    },
+    {
+      "number": 30,
+      "player": "4ds86j",
+      "status": "left"
+    }
+  ]
+}

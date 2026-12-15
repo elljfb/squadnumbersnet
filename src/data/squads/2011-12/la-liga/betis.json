@@ -1,0 +1,172 @@
+{
+  "season": "2011-12",
+  "competition": "la-liga",
+  "team": "betis",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Real_Betis_season",
+  "verified": false,
+  "captain": "a6pasp",
+  "entries": [
+    {
+      "number": 1,
+      "player": "whtnxn",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "4q8wwg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "rg8qen",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vxsw99",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "e4hazm",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "xy62vf",
+      "status": "squad",
+      "otherClub": "Red Star Belgrade"
+    },
+    {
+      "number": 7,
+      "player": "r97dpz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "445rd2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "gmcc68",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "47x5hb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fg6fhv",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7xgh77",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ytrm4f",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "xtyt2v",
+      "status": "squad",
+      "otherClub": "Athletic Bilbao",
+      "otherTeam": "athletic-bilbao"
+    },
+    {
+      "number": 16,
+      "player": "znp8m8",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 17,
+      "player": "5bfdqg",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "a6pasp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "4s6n3h",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wwcee5",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 21,
+      "player": "3zpnv7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bdtdhg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "xqc5j9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "pefgs9",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "w29989",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "538y55",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "7693qs",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "6cb93x",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "9pqbb8",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "b8xt3w",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "tt4jnc",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "v4fc7g",
+      "status": "squad"
+    }
+  ]
+}

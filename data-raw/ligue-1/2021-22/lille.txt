@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Lille_OSC_season
+# verified: false
+# captain: José Fonte
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ivo Grbić|GK|Croatia|wiki=Ivo Grbić (footballer)|club=Atlético Madrid
+2|Zeki Çelik|DF|Turkey|wiki=Zeki Çelik
+3|Tiago Djaló|DF|Portugal|wiki=Tiago Djaló
+4|Sven Botman|DF|Netherlands|wiki=Sven Botman
+5|Gabriel Gudmundsson|DF|Sweden|wiki=Gabriel Gudmundsson
+6|José Fonte|DF|Portugal|wiki=José Fonte
+7|Jonathan Bamba|FW|France|wiki=Jonathan Bamba
+8|Xeka|MF|Portugal|wiki=Xeka
+9|Jonathan David|FW|Canada|wiki=Jonathan David
+10|Jonathan Ikoné|MF|France|wiki=Jonathan Ikoné
+10|Renato Sanches|MF|Portugal|wiki=Renato Sanches
+11|Hatem Ben Arfa|MF|France|wiki=Hatem Ben Arfa
+11|Yusuf Yazıcı|MF|Turkey|wiki=Yusuf Yazıcı
+15|Eugenio Pizzuto|MF|Mexico|wiki=Eugenio Pizzuto
+16|Adam Jakubech|GK|Slovakia|wiki=Adam Jakubech
+17|Burak Yılmaz|FW|Turkey|wiki=Burak Yılmaz
+19|Isaac Lihadji|FW|France|wiki=Isaac Lihadji
+20|Angel Gomes|MF|England|wiki=Angel Gomes
+21|Benjamin André|MF|France|wiki=Benjamin André
+22|Timothy Weah|FW|United States|wiki=Timothy Weah
+23|Edon Zhegrova|MF|Kosovo|wiki=Edon Zhegrova
+24|Amadou Onana|MF|Belgium|wiki=Amadou Onana
+26|Jérémy Pied|DF|France|wiki=Jérémy Pied
+27|Cheikh Niasse|DF|Senegal|wiki=Cheikh Niasse
+28|Reinildo Mandava|DF|Mozambique|wiki=Reinildo Mandava
+29|Domagoj Bradarić|DF|Croatia|wiki=Domagoj Bradarić
+30|Léo Jardim|GK|Brazil|wiki=Léo Jardim
+33|Leny Yoro|DF|France|wiki=Leny Yoro
+-|Joffrey Bazie|MF|Burkina Faso|wiki=Joffrey Bazie
+-|Orestis Karnezis|GK|Greece|wiki=Orestis Karnezis
+[loaned-out]
+-|Barthélemy Diedhiou|MF|Senegal|club=Trofense
+-|Darly N'Landu|MF|France|wiki=Darly N'Landu|club=Avranches
+-|Lucas Chevalier|GK|France|wiki=Lucas Chevalier|club=Valenciennes

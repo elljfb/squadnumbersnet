@@ -1,0 +1,37 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2011-2012_du_Stade_brestois_29
+# verified: false
+# captain: Oscar Ewolo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Steeve Elana|GK|France|wiki=Steeve Elana
+2|John Culma|MF|Colombia|wiki=Jhon Culma
+3|Tripy Makonda|DF|France|wiki=Tripy Makonda
+4|Johan Martial|DF|France|wiki=Johan Martial
+5|Oscar Ewolo|MF|République du Congo|wiki=Oscar Ewolo
+6|Bruno Grougi|MF|France|wiki=Bruno Grougi
+7|Jonathan Ayité|FW|Togo|wiki=Jonathan Ayité
+8|Jonathan Zebina|DF|France|wiki=Jonathan Zebina
+9|Eden Ben Basat|FW|Israel|wiki=Eden Ben Basat
+10|Larsen Touré|FW|Guinea|wiki=Larsen Touré
+11|Issam Jemâa|FW|Tunisia|wiki=Issam Jemâa
+12|Paul Baysse|DF|France|wiki=Paul Baysse
+14|Alexandre Alphonse|FW|France|wiki=Alexandre Alphonse
+15|Tomáš Mičola|FW|Czech Republic|wiki=Tomáš Mičola
+16|Lionel Cappone|GK|France|wiki=Lionel Cappone
+17|Santiago Gentiletti|DF|Argentina|wiki=Santiago Gentiletti
+18|Moïse Brou Apanga|DF|Gabon|wiki=Moïse Brou Apanga
+19|Benoît Lesoimier|MF|France|wiki=Benoît Lesoimier
+20|Romain Poyet|FW|France|wiki=Romain Poyet
+21|Brahim Ferradj|DF|Algeria|wiki=Brahim Ferradj
+22|Ousmane Coulibaly|DF|Mali|wiki=Ousmane Coulibaly
+23|Yoann Bigné|MF|France|wiki=Yoann Bigné
+24|Ahmed Kantari|DF|Morocco|wiki=Ahmed Kantari
+25|Omar Daf|DF|Senegal|wiki=Omar Daf
+26|Abdoulwhaid Sissoko|MF|France|wiki=Abdoul Sissoko
+27|Mario Lička|MF|Czech Republic|wiki=Mario Lička
+28|Dialo Guidileye|MF|France|wiki=Diallo Guidileye
+29|Grégory Lorenzi|DF|France|wiki=Grégory Lorenzi
+30|Joan Hartock|GK|France|wiki=Joan Hartock
+33|Adama Ba|FW|Mauritania|wiki=Adama Ba
+34|Abel Khaled|MF|France|wiki=Abel Khaled

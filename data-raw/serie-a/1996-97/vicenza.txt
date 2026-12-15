@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Vicenza_Calcio_season
+# verified: false
+# captain: Giovanni Lopez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Luca Mondini|GK|Italy|wiki=Luca Mondini
+2|Luigi Sartor|DF|Italy|wiki=Luigi Sartor
+3|D'Ignazio|DF|Italy|wiki=:it:Gilberto D'Ignazio Pulpito
+3|Gilberto D'Ignazio|DF|Italy|wiki=Gilberto D'Ignazio Pulpito
+4|Domenico Di Carlo|MF|Italy|wiki=Domenico Di Carlo
+5|Davide Belotti|DF|Italy|wiki=Davide Belotti
+6|Giovanni Lopez|DF|Italy|wiki=Giovanni Lopez
+7|Maurizio Rossi|MF|Italy|wiki=Maurizio Rossi (footballer, born 1970)
+8|Gustavo Mendez|DF|Uruguay|wiki=Gustavo Méndez
+9|Murgita|FW|Italy|wiki=:it:Roberto Murgita
+9|Roberto Murgita|FW|Italy|wiki=Roberto Murgita
+10|Fabio Viviani|MF|Italy|wiki=Fabio Viviani (footballer)
+11|Giovanni Cornacchini|FW|Italy|wiki=Giovanni Cornacchini
+12|Roberto Verdi|GK|Italy|wiki=Roberto Verdi
+13|Giampiero Maini|MF|Italy|wiki=Giampiero Maini
+14|Mariano Sotgia|MF|Italy|wiki=Mariano Sotgia
+15|Alessandro Iannuzzi|FW|Italy|wiki=Alessandro Iannuzzi
+16|Massimo Beghetto|DF|Italy|wiki=Massimo Beghetto
+17|Pierre Wome|MF|Cameroon|wiki=Pierre Womé
+18|Daniele Amerini|MF|Italy|wiki=Daniele Amerini
+19|Marcelo Otero|FW|Uruguay|wiki=Marcelo Otero
+20|Alessandro Dal Canto|DF|Italy|wiki=Alessandro Dal Canto
+21|Ferdinando Gasparini|FW|Italy|wiki=Ferdinando Gasparini
+22|Pierluigi Brivio|GK|Italy|wiki=Pierluigi Brivio
+23|Gabriele Ambrosetti|MF|Italy|wiki=Gabriele Ambrosetti
+24|Fabio Firmani|MF|Italy|wiki=Fabio Firmani
+25|Giuliano Gentilini|MF|Italy|wiki=Giuliano Gentilini
+26|Paolo Pasqualin|DF|Italy|wiki=Paolo Pasqualin
+27|Mazzocco|MF|Italy
+27|Stefano Mazzocco|MF|Italy
+-|Andrea Mazzuoccolo|FW|Italy|wiki=Andrea Mazzuoccolo
+-|Carmine Coppola|MF|Italy|wiki=Carmine Coppola (footballer)
+-|Coppola|MF|Italy|wiki=Carmine Coppola
+-|Luca Margherita|MF|Italy|wiki=Luca Margherita
+-|Marco Cunico|FW|Italy|wiki=Marco Cunico
+-|Massimo Dalle Nogare|MF|Italy|wiki=Massimo Dalle Nogare

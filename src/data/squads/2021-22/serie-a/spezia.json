@@ -1,0 +1,247 @@
+{
+  "season": "2021-22",
+  "competition": "serie-a",
+  "team": "spezia",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Spezia_Calcio_season",
+  "verified": false,
+  "captain": "8epdmw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jwcstg",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "f9qq77",
+      "status": "squad",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": 7,
+      "player": "cw3rm4",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "xvvebg",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 9,
+      "player": "mbnfk7",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 10,
+      "player": "zptxga",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zbvstr",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "cs7tw2",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 14,
+      "player": "p25e2p",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jyeyb9",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "tn887w",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ae2h3q",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3f6r6b",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 20,
+      "player": "3sm3ah",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "fpykht",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "vt5tm5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "8epdmw",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "mws4dc",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "pqang3",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "se536x",
+      "status": "squad",
+      "otherClub": "Inter"
+    },
+    {
+      "number": 31,
+      "player": "zt2q58",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "4g8m5z",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 39,
+      "player": "q6e94x",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "5hjtva",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "83g5ge",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "c45pjf",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "pwdm3m",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "wvnnxq",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "2s6dbd",
+      "status": "squad"
+    },
+    {
+      "number": 94,
+      "player": "n7qemt",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "s4y5b4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "dzrfzy",
+      "status": "loaned-out",
+      "otherClub": "SPAL",
+      "otherTeam": "spal"
+    },
+    {
+      "number": null,
+      "player": "gqfep9",
+      "status": "loaned-out",
+      "otherClub": "SønderjyskE"
+    },
+    {
+      "number": null,
+      "player": "5ybwz9",
+      "status": "loaned-out",
+      "otherClub": "SønderjyskE"
+    },
+    {
+      "number": null,
+      "player": "5h894w",
+      "status": "loaned-out",
+      "otherClub": "Casa Pia"
+    },
+    {
+      "number": null,
+      "player": "jxchma",
+      "status": "loaned-out",
+      "otherClub": "Casa Pia"
+    },
+    {
+      "number": null,
+      "player": "x6bmdy",
+      "status": "loaned-out",
+      "otherClub": "Giana Erminio"
+    },
+    {
+      "number": null,
+      "player": "8rynq7",
+      "status": "loaned-out",
+      "otherClub": "Como",
+      "otherTeam": "como"
+    },
+    {
+      "number": null,
+      "player": "tjmyay",
+      "status": "loaned-out",
+      "otherClub": "Carrarese"
+    },
+    {
+      "number": null,
+      "player": "spfmma",
+      "status": "loaned-out",
+      "otherClub": "SPAL",
+      "otherTeam": "spal"
+    },
+    {
+      "number": null,
+      "player": "phjmqn",
+      "status": "loaned-out",
+      "otherClub": "Pistoiese"
+    },
+    {
+      "number": null,
+      "player": "g6qj5z",
+      "status": "loaned-out",
+      "otherClub": "Slovan Bratislava"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Brad Jones|GK|Australia|wiki=Brad Jones (footballer)
+2|Glen Johnson|DF|England|wiki=Glen Johnson (English footballer)
+3|José Enrique|DF|Spain|wiki=José Enrique (footballer, born 1986)
+4|Kolo Touré|DF|Ivory Coast|wiki=Kolo Touré
+6|Dejan Lovren|DF|Croatia|wiki=Dejan Lovren
+8|Steven Gerrard|MF|England|wiki=Steven Gerrard
+9|Rickie Lambert|FW|England|wiki=Rickie Lambert
+10|Philippe Coutinho|MF|Brazil|wiki=Philippe Coutinho
+14|Jordan Henderson|MF|England|wiki=Jordan Henderson
+15|Daniel Sturridge|FW|England|wiki=Daniel Sturridge
+17|Mamadou Sakho|DF|France|wiki=Mamadou Sakho
+18|Alberto Moreno|DF|Spain|wiki=Alberto Moreno (footballer)
+19|Javier Manquillo|DF|Spain|wiki=Javier Manquillo
+20|Adam Lallana|MF|England|wiki=Adam Lallana
+21|Lucas|MF|Brazil|wiki=Lucas Leiva
+22|Simon Mignolet|GK|Belgium|wiki=Simon Mignolet
+23|Emre Can|MF|Germany|wiki=Emre Can
+24|Joe Allen|MF|Wales|wiki=Joe Allen
+29|Fabio Borini|FW|Italy|wiki=Fabio Borini
+31|Raheem Sterling|FW|England|wiki=Raheem Sterling
+32|Cameron Brannagan|MF|England|wiki=Cameron Brannagan
+33|Jordon Ibe|FW|England|wiki=Jordon Ibe
+37|Martin Škrtel|DF|Slovakia|wiki=Martin Škrtel
+38|Jon Flanagan|DF|England|wiki=Jon Flanagan
+45|Mario Balotelli|FW|Italy|wiki=Mario Balotelli
+46|Jordan Rossiter|MF|England|wiki=Jordan Rossiter
+48|Jerome Sinclair|FW|England|wiki=Jerome Sinclair
+50|Lazar Marković|FW|Serbia|wiki=Lazar Marković
+52|Danny Ward|GK|Wales|wiki=Danny Ward (footballer, born 1993)

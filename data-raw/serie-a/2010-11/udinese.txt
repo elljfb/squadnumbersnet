@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Udinese_Calcio_season
+# verified: false
+# captain: Antonio Di Natale
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Samir Handanović|GK|Slovenia|wiki=Samir Handanović
+2|Cristián Zapata|DF|Colombia|wiki=Cristián Zapata
+3|Mauricio Isla|DF|Chile|wiki=Mauricio Isla
+4|Juan Cuadrado|DF|Colombia|wiki=Juan Cuadrado
+6|Emanuele Belardi|GK|Italy|wiki=Emanuele Belardi
+7|Alexis Sánchez|FW|Chile|wiki=Alexis Sánchez
+8|Dušan Basta|MF|Serbia|wiki=Dušan Basta
+9|Bernardo Corradi|FW|Italy|wiki=Bernardo Corradi
+10|Antonio Di Natale|FW|Italy|wiki=Antonio Di Natale
+11|Maurizio Domizzi|DF|Italy|wiki=Maurizio Domizzi
+12|Jan Koprivec|GK|Slovenia|wiki=Jan Koprivec
+13|Andrea Coda|DF|Italy|wiki=Andrea Coda
+15|Steve Leo Beleck|FW|Cameroon|wiki=Steve Leo Beleck
+16|Germán Denis|FW|Argentina|wiki=Germán Denis
+17|Medhi Benatia|DF|Morocco|wiki=Medhi Benatia
+17|Mehdi Benatia|DF|Morocco|wiki=Mehdi Benatia
+18|Cristian Battocchio|MF|Argentina|wiki=Cristian Battocchio
+19|Emmanuel Agyemang-Badu|MF|Ghana|wiki=Emmanuel Agyemang-Badu
+20|Kwadwo Asamoah|MF|Ghana|wiki=Kwadwo Asamoah
+21|Matěj Vydra|FW|Czech Republic|wiki=Matěj Vydra
+22|Fernando Forestieri|FW|Italy|wiki=Fernando Forestieri
+22|Joel Ekstrand|DF|Sweden|wiki=Joel Ekstrand
+23|Almen Abdi|MF|Switzerland|wiki=Almen Abdi
+25|Piermario Morosini|MF|Italy|wiki=Piermario Morosini
+26|Giovanni Pasquale|DF|Italy|wiki=Giovanni Pasquale
+27|Pablo Armero|DF|Colombia|wiki=Pablo Armero
+32|Damiano Ferronetti|DF|Italy|wiki=Damiano Ferronetti
+45|Gabriele Angella|DF|Italy|wiki=Gabriele Angella
+50|Alin Bucuroiu|GK|Romania
+51|Daniele Cotrufo|DF|Italy
+53|Daniel Manca|MF|Italy
+54|Alex Ortobelli|DF|Italy
+66|Giampiero Pinzi|MF|Italy|wiki=Giampiero Pinzi
+83|Antonio Floro Flores|FW|Italy|wiki=Antonio Floro Flores
+88|Gökhan Inler|MF|Switzerland|wiki=Gökhan Inler

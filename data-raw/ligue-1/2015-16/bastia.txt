@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_SC_Bastia_season
+# verified: false
+# captain: Yannick Cahuzac
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jesper Hansen|GK|Denmark|wiki=Jesper Hansen (footballer, born 1985)
+2|Sadio Diallo|FW|Guinea|wiki=Sadio Diallo
+5|Sébastien Squillaci|DF|France|wiki=Sébastien Squillaci
+6|Seko Fofana|MF|France|wiki=Seko Fofana|club=Manchester City
+7|Floyd Ayité|MF|Togo|wiki=Floyd Ayité
+8|Gaël Danic|MF|France|wiki=Gaël Danic
+9|Florian Raspentino|FW|France|wiki=Florian Raspentino
+11|Brandão|FW|Brazil|wiki=Brandão (footballer, born 1980)
+13|Abdoulaye Keita|MF|Mali|wiki=Abdoulaye Keita (footballer, born 1994)
+14|Mehdi Mostefa|MF|Algeria|wiki=Mehdi Mostefa
+15|Julian Palmieri|DF|France|wiki=Julian Palmieri
+16|Jean-Louis Leca|GK|France|wiki=Jean-Louis Leca
+17|Mathieu Peybernes|DF|France|wiki=Mathieu Peybernes
+18|Yannick Cahuzac|MF|France|wiki=Yannick Cahuzac
+19|Axel Ngando|MF|France|wiki=Axel Ngando
+20|François Modesto|DF|France|wiki=François Modesto
+22|Christopher Maboulou|MF|France|wiki=Christopher Maboulou
+23|Alexander Djiku|DF|France|wiki=Alexander Djiku
+24|Yassine Jebbour|DF|Morocco|wiki=Yassine Jebbour
+25|François Kamano|FW|Guinea|wiki=François Kamano
+28|Florian Marange|DF|France|wiki=Florian Marange
+29|Gilles Cioni|DF|France|wiki=Gilles Cioni
+30|Thomas Vincensini|GK|France|wiki=Thomas Vincensini
+33|Lassana Coulibaly|MF|Mali|wiki=Lassana Coulibaly
+[loaned-out]
+-|Famoussa Koné|FW|Mali|wiki=Famoussa Koné|club=Samsunspor
+-|Luka Kikabidze|MF|Georgia|club=CA Bastia
+-|Lyes Houri|MF|France|wiki=Lyes Houri|club=Belfort

@@ -1,0 +1,192 @@
+{
+  "season": "2002-03",
+  "competition": "premier-league",
+  "team": "everton",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Everton_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "4j34bg",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jhxb3z",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "n35c9w",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tm8g43",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "r4eg2m",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "639ad5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "yxxstw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ec2g3v",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2ht9m9",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6mb9gy",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "eakwhw",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "j2xnm3",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "tenfgy",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "q6grsg",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "s2czhr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bc43b6",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "3zswha",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "qfmvzm",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "r3dhvp",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "k8xqhv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "e9tn2c",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6vg2qf",
+      "status": "squad",
+      "otherClub": "Botafogo"
+    },
+    {
+      "number": 25,
+      "player": "cx5h27",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "43z3cd",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "w4t73b",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ea4s54",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "e52yw6",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xtbm55",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "57p83x",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "ap73bq",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "7z5249",
+      "status": "left",
+      "otherClub": "Rayo Vallecano",
+      "otherTeam": "rayo-vallecano"
+    },
+    {
+      "number": 19,
+      "player": "vqnafw",
+      "status": "left"
+    },
+    {
+      "number": 24,
+      "player": "gksp3x",
+      "status": "left",
+      "otherClub": "Al-Ahly"
+    },
+    {
+      "number": 32,
+      "player": "qrma3m",
+      "status": "left",
+      "otherClub": "Blackpool",
+      "otherTeam": "blackpool"
+    },
+    {
+      "number": null,
+      "player": "vsqca3",
+      "status": "left",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    }
+  ]
+}

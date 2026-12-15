@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_1._FC_Union_Berlin_season
+# verified: false
+# captain: Christopher Trimmel
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Frederik Rønnow|GK|Denmark|wiki=Frederik Rønnow
+2|Morten Thorsby|MF|Norway|wiki=Morten Thorsby
+3|Paul Jaeckel|DF|Germany|wiki=Paul Jaeckel
+4|Diogo Leite|DF|Portugal|wiki=Diogo Leite (footballer, born 1999)|club=Porto
+5|Danilho Doekhi|DF|Netherlands|wiki=Danilho Doekhi
+6|Julian Ryerson|DF|Norway|wiki=Julian Ryerson
+7|Levin Öztunalı|MF|Germany|wiki=Levin Öztunalı
+8|Rani Khedira|MF|Germany|wiki=Rani Khedira
+9|Andreas Voglsammer|FW|Germany|wiki=Andreas Voglsammer
+11|Sven Michel|FW|Germany|wiki=Sven Michel (footballer)
+12|Jakob Busk|GK|Denmark|wiki=Jakob Busk
+13|András Schäfer|MF|Hungary|wiki=András Schäfer
+14|Paul Seguin|MF|Germany|wiki=Paul Seguin
+16|Tim Maciejewski|FW|Germany|wiki=Tim Maciejewski
+17|Kevin Behrens|FW|Germany|wiki=Kevin Behrens
+18|Josip Juranović|DF|Croatia|wiki=Josip Juranović
+19|Janik Haberer|MF|Germany|wiki=Janik Haberer
+20|Aïssa Laïdouni|MF|Tunisia|wiki=Aïssa Laïdouni
+21|Tim Skarke|FW|Germany|wiki=Tim Skarke
+23|Niko Gießelmann|DF|Germany|wiki=Niko Gießelmann
+24|Genki Haraguchi|MF|Japan|wiki=Genki Haraguchi
+25|Timo Baumgartl|DF|Germany|wiki=Timo Baumgartl|club=PSV Eindhoven
+26|Jérôme Roussillon|DF|Guadeloupe|wiki=Jérôme Roussillon
+26|Tymoteusz Puchacz|DF|Poland|wiki=Tymoteusz Puchacz
+27|Sheraldo Becker|FW|Suriname|wiki=Sheraldo Becker
+28|Christopher Trimmel|DF|Austria|wiki=Christopher Trimmel
+30|Kevin Möhwald|MF|Germany|wiki=Kevin Möhwald
+31|Robin Knoche|DF|Germany|wiki=Robin Knoche
+32|Miloš Pantović|MF|Serbia|wiki=Miloš Pantović
+33|Dominique Heintz|DF|Germany|wiki=Dominique Heintz
+35|Fabio Schneider|MF|Germany|wiki=Fabio Schneider
+36|Aljoscha Kemlein|MF|Germany|wiki=Aljoscha Kemlein
+37|Lennart Grill|GK|Germany|wiki=Lennart Grill|club=Bayer Leverkusen
+39|Yannic Stein|GK|Germany
+40|Jamie Leweling|FW|Germany|wiki=Jamie Leweling
+45|Jordan Pefok|FW|United States|wiki=Jordan Pefok
+[loaned-out]
+-|Keita Endo|MF|Japan|wiki=Keita Endo|club=Eintracht Braunschweig
+-|Laurenz Dehl|MF|Germany|wiki=Laurenz Dehl|club=Viktoria Berlin
+-|Rick van Drongelen|DF|Netherlands|wiki=Rick van Drongelen|club=Hansa Rostock

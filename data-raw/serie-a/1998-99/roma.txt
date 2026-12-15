@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_AS_Roma_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Michael Konsel|GK|Austria|wiki=Michael Konsel
+2|Cafu|DF|Brazil|wiki=Cafu
+3|Antonio Carlos|DF|Brazil|wiki=Antônio Carlos Zago
+4|Luigi Di Biagio|MF|Italy|wiki=Luigi Di Biagio
+5|Vincent Candela|DF|France|wiki=Vincent Candela
+6|Aldair|DF|Brazil|wiki=Aldair
+7|Paulo Sérgio|FW|Brazil|wiki=Paulo Sérgio (footballer, born June 1969)
+8|Dmitri Alenichev|MF|Russia|wiki=Dmitri Alenichev
+9|Gustavo Bartelt|FW|Argentina|wiki=Gustavo Bartelt
+10|Francesco Totti|FW|Italy|wiki=Francesco Totti
+11|Eusebio Di Francesco|MF|Italy|wiki=Eusebio Di Francesco
+12|Antonio Chimenti|GK|Italy|wiki=Antonio Chimenti
+13|Fabio Petruzzi|MF|Italy|wiki=Fabio Petruzzi
+14|Carmine Gautieri|FW|Italy|wiki=Carmine Gautieri
+15|Pierre Womé|DF|Cameroon|wiki=Pierre Womé
+16|Ivan Tomić|MF|FR Yugoslavia|wiki=Ivan Tomić
+17|Damiano Tommasi|MF|Italy|wiki=Damiano Tommasi
+18|Alessandro Frau|FW|Italy|wiki=Alessandro Frau
+19|Marco Quadrini|DF|Italy|wiki=Marco Quadrini
+21|Omari Tetradze|DF|Russia|wiki=Omari Tetradze
+22|Andrea Campagnolo|GK|Italy|wiki=Andrea Campagnolo
+23|Daniele Conti|MF|Italy|wiki=Daniele Conti
+24|Marco Delvecchio|FW|Italy|wiki=Marco Delvecchio
+25|De Vezze|MF|Italy
+26|Ferri|DF|Italy|wiki=Luca Ferri
+27|Fábio Júnior|FW|Brazil|wiki=Fábio Júnior (footballer, born 1977)
+28|Lanzaro|DF|Italy|wiki=Maurizio Lanzaro
+-|Filippo Dal Moro|FW|Italy|wiki=Filippo Dal Moro

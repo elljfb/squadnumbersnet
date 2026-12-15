@@ -1,0 +1,155 @@
+{
+  "season": "2005-06",
+  "competition": "bundesliga",
+  "team": "werder-bremen",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_SV_Werder_Bremen_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "j3f6zc",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ww827a",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "9jwsy9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vcgj2m",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2majsc",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "4nvhcq",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "tg33pv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "pnmgce",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "9fqdmq",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "49a6qz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "rzs3zw",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "nyynrg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "cxa8s3",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cwhef5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8242jy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "9dnxkh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wse7kp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3s9zd8",
+      "status": "squad",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 24,
+      "player": "er7f3j",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3bqbdd",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "572vtw",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bd26t7",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "bqvfkp",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6e2stp",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "w3wdfr",
+      "status": "squad",
+      "otherClub": "VfL Bochum",
+      "otherTeam": "bochum"
+    },
+    {
+      "number": 35,
+      "player": "k9vbkg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "fh4pgj",
+      "status": "left"
+    },
+    {
+      "number": 21,
+      "player": "6wfwj3",
+      "status": "left",
+      "otherClub": "Mainz 05",
+      "otherTeam": "mainz"
+    }
+  ]
+}

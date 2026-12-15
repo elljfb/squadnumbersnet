@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Crystal_Palace_F.C._season
+# verified: false
+# captain: Jason Puncheon
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Julián Speroni|GK|Argentina|wiki=Julián Speroni
+2|Joel Ward|DF|England|wiki=Joel Ward (footballer)
+3|Patrick van Aanholt|DF|Netherlands|wiki=Patrick van Aanholt
+4|Luka Milivojević|MF|Serbia|wiki=Luka Milivojević
+5|James Tomkins|DF|England|wiki=James Tomkins (footballer)
+6|Scott Dann|DF|England|wiki=Scott Dann
+7|Yohan Cabaye|MF|France|wiki=Yohan Cabaye
+8|Ruben Loftus-Cheek|MF|England|wiki=Ruben Loftus-Cheek|club=Chelsea
+9|Alexander Sørloth|FW|Norway|wiki=Alexander Sørloth
+10|Andros Townsend|MF|England|wiki=Andros Townsend
+11|Wilfried Zaha|MF|Ivory Coast|wiki=Wilfried Zaha
+12|Mamadou Sakho|DF|France|wiki=Mamadou Sakho
+13|Wayne Hennessey|GK|Wales|wiki=Wayne Hennessey
+14|Lee Chung-yong|MF|South Korea|wiki=Lee Chung-yong
+15|Jeffrey Schlupp|MF|Ghana|wiki=Jeffrey Schlupp
+16|Diego Cavalieri|GK|Brazil|wiki=Diego Cavalieri
+17|Christian Benteke|FW|Belgium|wiki=Christian Benteke
+18|James McArthur|MF|Scotland|wiki=James McArthur
+19|Freddie Ladapo|FW|England|wiki=Freddie Ladapo
+21|Connor Wickham|FW|England|wiki=Connor Wickham
+23|Pape Souaré|DF|Senegal|wiki=Pape Souaré
+24|Timothy Fosu-Mensah|DF|Netherlands|wiki=Timothy Fosu-Mensah|club=Manchester United
+25|Sullay Kaikai|MF|England|wiki=Sullay Kaikai
+26|Bakary Sako|MF|Mali|wiki=Bakary Sako
+27|Damien Delaney|DF|Republic of Ireland|wiki=Damien Delaney
+28|Jason Lokilo|MF|Belgium|wiki=Jason Lokilo
+29|Aaron Wan-Bissaka|MF|England|wiki=Aaron Wan-Bissaka
+30|Dion-Curtis Henry|GK|England|wiki=Dion-Curtis Henry
+31|Erdal Rakip|MF|Sweden|wiki=Erdal Rakip|club=Benfica
+32|Levi Lumeka|FW|England|wiki=Levi Lumeka
+33|Jarosław Jach|DF|Poland|wiki=Jarosław Jach
+34|Martin Kelly|DF|England|wiki=Martin Kelly (footballer)
+37|James Daly|FW|England
+42|Jason Puncheon|MF|England|wiki=Jason Puncheon
+44|Jaïro Riedewald|DF|Netherlands|wiki=Jaïro Riedewald

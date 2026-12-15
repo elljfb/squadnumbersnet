@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/1997%E2%80%9398_Leicester_City_F.C._season
+# verified: false
+# captain: Steve Walsh
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kasey Keller|GK|United States|wiki=Kasey Keller
+4|Julian Watts|DF|England|wiki=Julian Watts
+5|Steve Walsh|DF|England|wiki=Steve Walsh (footballer)
+6|Muzzy Izzet|MF|Turkey|wiki=Muzzy Izzet
+7|Neil Lennon|MF|Northern Ireland|wiki=Neil Lennon
+8|Scott Taylor|MF|England|wiki=Scott Taylor (footballer, born 1970)
+9|Steve Claridge|FW|England|wiki=Steve Claridge
+10|Garry Parker|MF|England|wiki=Garry Parker
+11|Emile Heskey|FW|England|wiki=Emile Heskey
+14|Robbie Savage|MF|Wales|wiki=Robbie Savage
+15|Pontus Kåmark|DF|Sweden|wiki=Pontus Kåmark
+16|Stuart Campbell|MF|Scotland|wiki=Stuart Campbell (footballer)
+17|Spencer Prior|DF|England|wiki=Spencer Prior
+18|Matt Elliott|DF|Scotland|wiki=Matt Elliott (footballer)
+19|Robert Ullathorne|DF|England|wiki=Robert Ullathorne
+20|Ian Marshall|FW|England|wiki=Ian Marshall (English footballer)
+21|Graham Fenton|MF|England|wiki=Graham Fenton
+22|Pegguy Arphexad|GK|France|wiki=Pegguy Arphexad
+23|Sam McMahon|MF|England|wiki=Sam McMahon (footballer)
+24|Steve Guppy|MF|England|wiki=Steve Guppy
+25|Stuart Wilson|MF|England|wiki=Stuart Wilson (footballer)
+26|Lars-Gunnar Carlstrand|FW|Sweden
+27|Tony Cottee|FW|England|wiki=Tony Cottee
+29|Stefan Oakes|MF|England|wiki=Stefan Oakes
+30|Ian Andrews|GK|England|wiki=Ian Andrews
+33|Martin Fox|DF|England
+37|Theodoros Zagorakis|MF|Greece|wiki=Theodoros Zagorakis
+[left]
+3|Mike Whitlow|DF|England|wiki=Mike Whitlow|club=Bolton Wanderers
+12|Mark Robins|FW|England|wiki=Mark Robins|club=CD Ourense

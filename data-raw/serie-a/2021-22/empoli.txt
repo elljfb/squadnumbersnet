@@ -1,0 +1,56 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Empoli_FC_season
+# verified: false
+# captain: Leo Štulac
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Samir Ujkani|GK|Kosovo|wiki=Samir Ujkani
+3|Riccardo Marchizza|DF|Italy|wiki=Riccardo Marchizza|club=Sassuolo
+5|Leo Stulac|MF|Slovenia|wiki=Leo Stulac
+5|Leo Štulac|MF|Slovenia|wiki=Leo Štulac
+6|Simone Romagnoli|DF|Italy|wiki=Simone Romagnoli
+7|Leonardo Mancuso|FW|Italy|wiki=Leonardo Mancuso
+7|Valerio Verre|MF|Italy|wiki=Valerio Verre|club=Sampdoria
+8|Liam Henderson|MF|Scotland|wiki=Liam Henderson
+9|Patrick Cutrone|FW|Italy|wiki=Patrick Cutrone|club=Wolverhampton Wanderers
+10|Nedim Bajrami|MF|Albania|wiki=Nedim Bajrami
+11|Federico Di Francesco|MF|Italy|wiki=Federico Di Francesco|club=SPAL
+13|Guglielmo Vicario|GK|Italy|wiki=Guglielmo Vicario|club=Cagliari
+14|Giovanni Crociata|MF|Italy|wiki=Giovanni Crociata
+15|Marco Benassi|MF|Italy|wiki=Marco Benassi|club=Fiorentina
+16|Jacopo Fazzini|MF|Italy|wiki=Jacopo Fazzini
+17|Emmanuel Ekong|FW|Sweden
+19|Andrea La Mantia|FW|Italy|wiki=Andrea La Mantia
+20|Riccardo Fiamozzi|DF|Italy|wiki=Riccardo Fiamozzi
+21|Liberato Cacace|DF|New Zealand|wiki=Liberato Cacace|club=Sint-Truiden
+22|Jacopo Furlan|GK|Italy|wiki=Jacopo Furlan
+23|Kristjan Asllani|MF|Albania|wiki=Kristjan Asllani
+25|Filippo Bandinelli|MF|Italy|wiki=Filippo Bandinelli
+26|Lorenzo Tonelli|DF|Italy|wiki=Lorenzo Tonelli
+27|Szymon Żurkowski|MF|Poland|wiki=Szymon Żurkowski|club=Fiorentina
+28|Samuele Ricci|MF|Italy|wiki=Samuele Ricci
+30|Petar Stojanović|DF|Slovenia|wiki=Petar Stojanović (footballer)|club=Dinamo Zagreb
+32|Nicolas Haas|MF|Switzerland|wiki=Nicolas Haas
+33|Sebastiano Luperto|DF|Italy|wiki=Sebastiano Luperto|club=Napoli
+34|Ardian Ismajli|DF|Albania|wiki=Ardian Ismajli
+42|Mattia Viti|DF|Italy|wiki=Mattia Viti
+65|Fabiano Parisi|DF|Italy|wiki=Fabiano Parisi
+99|Andrea Pinamonti|FW|Italy|wiki=Andrea Pinamonti|club=Inter Milan
+-|Iwo Kaczmarski|MF|Poland|wiki=Iwo Kaczmarski|club=Raków Częstochowa
+[loaned-out]
+-|Alex Sposito|GK|Italy|club=Pontedera
+-|Andrea Adamoli|DF|Italy|club=Pro Sesto
+-|Davide Merola|FW|Italy|wiki=Davide Merola|club=Foggia
+-|Davide Zappella|DF|Italy|wiki=Davide Zappella|club=Pescara
+-|Emmanuele Matteucci|DF|Italy|club=Pontedera
+-|Francesco Donati|DF|Italy|wiki=Francesco Donati|club=Juve Stabia
+-|Gabriel Meli|GK|Italy|wiki=Gabriel Meli|club=Sudtirol
+-|Giuseppe Montaperto|MF|Italy|wiki=Giuseppe Montaperto|club=Teramo
+-|Kevin Piscopo|FW|Italy|wiki=Kevin Piscopo|club=Renate
+-|Leandro Pratelli|GK|Italy|club=Piacenza
+-|Matteo Martini|DF|Italy|club=Pontedera
+-|Niccolò Chiorra|GK|Italy|club=Taranto
+-|Niccolò Vivoli|GK|Italy|club=Pianese
+-|Samuele Damiani|MF|Italy|wiki=Samuele Damiani|club=Palermo
+-|Simone Canestrelli|DF|Italy|wiki=Simone Canestrelli|club=Crotone
+-|Stefano Moreo|FW|Italy|wiki=Stefano Moreo|club=Brescia
+-|Tommaso Fantacci|MF|Italy|wiki=Tommaso Fantacci|club=Gubbio

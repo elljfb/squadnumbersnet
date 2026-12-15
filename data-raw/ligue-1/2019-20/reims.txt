@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Stade_de_Reims_season
+# verified: false
+# captain: Alaixys Romao
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Predrag Rajković|GK|Serbia|wiki=Predrag Rajković
+3|Ghislain Konan|DF|Ivory Coast|wiki=Ghislain Konan
+4|Alaixys Romao|MF|Togo|wiki=Alaixys Romao
+5|Yunis Abdelhamid|DF|Morocco|wiki=Yunis Abdelhamid
+6|Axel Disasi|DF|France|wiki=Axel Disasi
+7|Xavier Chavalerin|MF|France|wiki=Xavier Chavalerin
+8|Dereck Kutesa|MF|Switzerland|wiki=Dereck Kutesa
+9|Anastasios Donis|FW|Greece|wiki=Anastasios Donis|club=VfB Stuttgart
+10|Kaj Sierhuis|FW|Netherlands|wiki=Kaj Sierhuis
+10|Suk Hyun-jun|FW|South Korea|wiki=Suk Hyun-jun
+11|Boulaye Dia|FW|France|wiki=Boulaye Dia
+13|Hassane Kamara|DF|France|wiki=Hassane Kamara
+14|Sambou Sissoko|MF|France|wiki=Sambou Sissoko
+15|Marshall Munetsi|MF|Zimbabwe|wiki=Marshall Munetsi
+16|Nicolas Lemaître|GK|France|wiki=Nicolas Lemaître
+17|Arbër Zeneli|MF|Kosovo|wiki=Arbër Zeneli
+18|Rémi Oudin|FW|France|wiki=Rémi Oudin
+19|Timothé Nkada|FW|France|wiki=Timothé Nkada
+20|Tristan Dingomé|MF|Cameroon|wiki=Tristan Dingomé
+23|Moreto Cassamá|MF|Guinea-Bissau|wiki=Moreto Cassamá
+24|Mathieu Cafaro|MF|France|wiki=Mathieu Cafaro
+25|Moussa Doumbia|MF|Mali|wiki=Moussa Doumbia (footballer, born 1994)
+26|Nolan Mbemba|MF|France|wiki=Nolan Mbemba
+27|Virgile Pinson|MF|France|wiki=Virgile Pinson
+29|Dario Maresic|DF|Austria|wiki=Dario Maresic
+30|Yehvann Diouf|GK|France|wiki=Yehvann Diouf
+32|Thomas Foket|DF|Belgium|wiki=Thomas Foket
+33|Nathanaël Mbuku|FW|France|wiki=Nathanaël Mbuku
+34|El Bilal Touré|FW|Mali|wiki=El Bilal Touré
+[loaned-out]
+-|Maxime Penneteau|FW|France|club=Bastia-Borgo
+-|Scott Kyei|FW|France|club=Gazélec Ajaccio
+-|Wout Faes|DF|Belgium|wiki=Wout Faes|club=Oostende
+-|Youness Aouladzian|FW|France|club=Boulogne

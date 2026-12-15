@@ -1,0 +1,188 @@
+{
+  "season": "2005-06",
+  "competition": "bundesliga",
+  "team": "kaiserslautern",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_1._FC_Kaiserslautern_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "qdzsvb",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "4gwz4q",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8ex89w",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "m6geev",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "yx62yq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6bfq7j",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2p85cj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "rpgfbd",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "be3wvs",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2fmfhk",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "aj553y",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "w9kb4f",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "najys6",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bjhmsy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ccqrzt",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "tgcg8w",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "jm7sx7",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3vtwrt",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "eqcxsn",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rxdzzh",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "qcwd55",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "2rjqxg",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8fygsa",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "3bk7ej",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "xb2q58",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "25q44r",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "tv57fh",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "5fe9by",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "eq82px",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "7vzf6p",
+      "status": "squad",
+      "otherClub": "Malmö FF"
+    },
+    {
+      "number": 6,
+      "player": "jjb65h",
+      "status": "left"
+    },
+    {
+      "number": 8,
+      "player": "cmd99e",
+      "status": "left"
+    },
+    {
+      "number": 17,
+      "player": "7nh2tj",
+      "status": "left",
+      "otherClub": "Hoffenheim"
+    },
+    {
+      "number": 30,
+      "player": "gv85gp",
+      "status": "left",
+      "otherClub": "Wisła Kraków"
+    },
+    {
+      "number": 32,
+      "player": "7acajy",
+      "status": "left",
+      "otherClub": "Kayseri Erciyesspor"
+    }
+  ]
+}

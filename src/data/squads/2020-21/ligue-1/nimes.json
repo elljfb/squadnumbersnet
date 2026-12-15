@@ -1,0 +1,168 @@
+{
+  "season": "2020-21",
+  "competition": "ligue-1",
+  "team": "nimes",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_N%C3%AEmes_Olympique_season",
+  "verified": false,
+  "captain": "7xkh4d",
+  "entries": [
+    {
+      "number": 2,
+      "player": "5gs7df",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "c7ztp9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "eptv4t",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mz6pqb",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jck8pw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "q46bmx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dyxe82",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "9ggg58",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5mh8hx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6fg67z",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "kfjs79",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zxkt8j",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ek869f",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wgqdxn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "8vmq5d",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "a7z5ne",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "596pbf",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "abhg3n",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xb3cpq",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ekh4gw",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "q79w4c",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7xkh4d",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "kpwv6p",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "397mrn",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "wxdrs3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bebnpq",
+      "status": "squad",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": 28,
+      "player": "ykfgeq",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "atzgbh",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "zsbvmq",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "r7gd46",
+      "status": "loaned-out",
+      "otherClub": "Red Star"
+    },
+    {
+      "number": null,
+      "player": "gr64se",
+      "status": "loaned-out",
+      "otherClub": "Chambly"
+    }
+  ]
+}

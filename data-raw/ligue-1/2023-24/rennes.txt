@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Stade_Rennais_FC_season
+# verified: false
+# captain: Benjamin Bourigeaud
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gauthier Gallon|GK|France|wiki=Gauthier Gallon
+3|Adrien Truffert|DF|France|wiki=Adrien Truffert
+5|Arthur Theate|DF|Belgium|wiki=Arthur Theate
+6|Azor Matusiwa|MF|Netherlands|wiki=Azor Matusiwa
+7|Martin Terrier|FW|France|wiki=Martin Terrier
+8|Baptiste Santamaria|MF|France|wiki=Baptiste Santamaria
+9|Arnaud Kalimuendo|FW|France|wiki=Arnaud Kalimuendo
+10|Amine Gouiri|FW|Algeria|wiki=Amine Gouiri
+11|Ludovic Blas|MF|France|wiki=Ludovic Blas
+14|Benjamin Bourigeaud|MF|France|wiki=Benjamin Bourigeaud
+15|Christopher Wooh|DF|Cameroon|wiki=Christopher Wooh
+16|Jeanuël Belocian|DF|France|wiki=Jeanuël Belocian
+17|Guéla Doué|DF|Ivory Coast|wiki=Guéla Doué
+23|Warmed Omari|DF|France|wiki=Warmed Omari
+28|Enzo Le Fée|MF|France|wiki=Enzo Le Fée
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda
+32|Fabian Rieder|MF|Switzerland|wiki=Fabian Rieder
+33|Désiré Doué|MF|France|wiki=Désiré Doué
+34|Ibrahim Salah|FW|Morocco|wiki=Ibrahim Salah (footballer, born 2001)
+36|Alidu Seidu|DF|Ghana|wiki=Alidu Seidu
+39|Mathis Lambourde|FW|France|wiki=Mathis Lambourde
+40|Geoffrey Lembet|GK|Central African Republic|wiki=Geoffrey Lembet
+43|Aboubakar Nagida|DF|Cameroon|wiki=Aboubakar Nagida
+99|Bertuğ Yıldırım|FW|Turkey|wiki=Bertuğ Yıldırım
+[loaned-out]
+-|Alan Do Marcolino|FW|Gabon|wiki=Alan Do Marcolino|club=Quevilly-Rouen
+-|Alfred Gomis|GK|Senegal|wiki=Alfred Gomis|club=Lorient
+-|Doğan Alemdar|GK|Turkey|wiki=Doğan Alemdar|club=Troyes
+-|Jérémy Jacquet|DF|France|club=Clermont
+-|Lorenz Assignon|DF|France|wiki=Lorenz Assignon|club=Burnley
+-|Matthis Abline|MF|France|wiki=Matthis Abline|club=Nantes

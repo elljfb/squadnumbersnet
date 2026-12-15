@@ -1,0 +1,40 @@
+# source: https://it.wikipedia.org/wiki/Piacenza_Football_Club_2001-2002
+# verified: false
+# captain: Sergio Volpi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Paolo Orlandoni|GK|Italy|wiki=Paolo Orlandoni
+3|Giuseppe Cardone|DF|Italy|wiki=Giuseppe Cardone
+4|Filippo Cristante|DF|Italy|wiki=Filippo Cristante
+5|Vittorio Tosto|DF|Italy|wiki=Vittorio Tosto
+6|Alessandro Lucarelli|DF|Italy|wiki=Alessandro Lucarelli
+7|Vincenzo Sommese|MF|Italy|wiki=Vincenzo Sommese
+8|Eusebio Di Francesco|MF|Italy|wiki=Eusebio Di Francesco
+9|Amauri|FW|Brazil|wiki=Amauri
+10|Nicola Caccia|FW|Italy|wiki=Nicola Caccia
+11|Bogdan Pătrașcu|MF|Romania|wiki=Bogdan Pătrașcu
+13|Nicola Boselli|DF|Italy|wiki=Nicola Boselli
+14|Sergio Volpi|MF|Italy|wiki=Sergio Volpi
+15|Stefano Sacchetti|DF|Italy|wiki=Stefano Sacchetti
+16|Davide Bagnacani|GK|Italy
+17|Salvatore Miceli|MF|Italy|wiki=Salvatore Miceli (footballer)
+18|Nicola Mora|DF|Italy|wiki=Nicola Mora
+19|Carmine Gautieri|MF|Italy|wiki=Carmine Gautieri
+20|Paolo Poggi|FW|Italy|wiki=Paolo Poggi
+21|Matuzalém|MF|Brazil|wiki=Matuzalém
+24|Lorenzo Liverani|DF|Italy
+25|Matteo Abbate|DF|Italy|wiki=Matteo Abbate
+27|Dario Hübner|FW|Italy|wiki=Dario Hübner
+28|Daniele Cacia|FW|Italy|wiki=Daniele Cacia
+30|Francesco Statuto|MF|Italy|wiki=Francesco Statuto
+33|Michele Nicoletti|MF|Italy
+55|Roberto Maltagliati|DF|Italy|wiki=Roberto Maltagliati
+77|Gianluca Lamacchi|DF|Italy|wiki=Gianluca Lamacchi
+99|Matteo Guardalben|GK|Italy|wiki=Matteo Guardalben
+-|Paolo Tramezzani|DF|Italy|wiki=Paolo Tramezzani
+[left]
+7|Massimo Rastelli|FW|Italy|wiki=Massimo Rastelli
+11|Gabriele Ambrosetti|MF|Italy|wiki=Gabriele Ambrosetti
+22|Francesco Palmieri|FW|Italy|wiki=Francesco Palmieri (footballer)
+23|Francesco Zerbini|FW|Italy

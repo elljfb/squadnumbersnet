@@ -1,0 +1,241 @@
+{
+  "season": "2021-22",
+  "competition": "bundesliga",
+  "team": "eintracht-frankfurt",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Eintracht_Frankfurt_season",
+  "verified": false,
+  "captain": "yc4tzq",
+  "entries": [
+    {
+      "number": 1,
+      "player": "hg3qrn",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "8dp5wj",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hrbt8j",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "h8vtad",
+      "status": "squad",
+      "otherClub": "Dinamo Zagreb"
+    },
+    {
+      "number": 7,
+      "player": "8btqfz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "h4vh7z",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "h72fdx",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 10,
+      "player": "37nkhm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "cj9nc5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "j5crgm",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "z9bmbe",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "yc4tzq",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "8pfdat",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "phpcbt",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7mm7r9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "p3reff",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9ck8ky",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "nq4bq3",
+      "status": "squad",
+      "otherClub": "AC Milan",
+      "otherTeam": "ac-milan"
+    },
+    {
+      "number": 24,
+      "player": "5b2q9t",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "zhp6z4",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "agasft",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "gghpfy",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "hgaxm5",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "2tqkny",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "av8zsx",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "nx7j8c",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "8cy7aj",
+      "status": "squad",
+      "otherClub": "Borussia Dortmund",
+      "otherTeam": "borussia-dortmund"
+    },
+    {
+      "number": 37,
+      "player": "a2sjqq",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "fvkzzb",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "3aaybr",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "7ehjdk",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "s3cfp4",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "wvvtwz",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "kzr4ab",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "aqn3t3",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "gngrg9",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "wsktah",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "jn5gkh",
+      "status": "left",
+      "otherClub": "NEC Nijmegen"
+    },
+    {
+      "number": null,
+      "player": "52ra5x",
+      "status": "left",
+      "otherClub": "Mainz 05",
+      "otherTeam": "mainz"
+    },
+    {
+      "number": null,
+      "player": "jt49ja",
+      "status": "left",
+      "otherClub": "Viktoria Köln"
+    },
+    {
+      "number": null,
+      "player": "ztq6k3",
+      "status": "left",
+      "otherClub": "Hallescher FC"
+    },
+    {
+      "number": null,
+      "player": "6cvnwr",
+      "status": "left",
+      "otherClub": "FC St. Pauli",
+      "otherTeam": "st-pauli"
+    },
+    {
+      "number": null,
+      "player": "g2qfkd",
+      "status": "left",
+      "otherClub": "Schalke 04",
+      "otherTeam": "schalke-04"
+    }
+  ]
+}

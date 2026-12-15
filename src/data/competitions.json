@@ -1,0 +1,7 @@
+[
+  {"id":"premier-league","name":"Premier League","shortName":"PL","country":"England","tier":1},
+  {"id":"serie-a","name":"Serie A","shortName":"Serie A","country":"Italy","tier":1},
+  {"id":"la-liga","name":"La Liga","shortName":"LaLiga","country":"Spain","tier":1},
+  {"id":"bundesliga","name":"Bundesliga","shortName":"BL","country":"Germany","tier":1},
+  {"id":"ligue-1","name":"Ligue 1","shortName":"L1","country":"France","tier":1}
+]

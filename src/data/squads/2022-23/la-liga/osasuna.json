@@ -1,0 +1,144 @@
+{
+  "season": "2022-23",
+  "competition": "la-liga",
+  "team": "osasuna",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_CA_Osasuna_season",
+  "verified": false,
+  "captain": "2prby7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9n93gw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ahcdem",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hspftt",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tq49yh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2prby7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "64j5yz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "y5tygy",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5tt5cx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2ysk6v",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "d2wynd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4dyyh7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "fqkvye",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 14,
+      "player": "gfd877",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "pw5xt2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "wpsr5b",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "mq7nkg",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dqrkgp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "qbszxh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "pt44pb",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 22,
+      "player": "ssfhkz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "y4grzw",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "p9xfh7",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "mjjzj6",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ncwtbb",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "a857ga",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "vgne25",
+      "status": "squad"
+    }
+  ]
+}

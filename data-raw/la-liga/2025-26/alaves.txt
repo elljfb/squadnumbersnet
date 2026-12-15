@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Deportivo_Alav%C3%A9s_season
+# verified: false
+# captain: Antonio Sivera
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Antonio Sivera|GK|Spain|wiki=Antonio Sivera
+2|Facundo Garcés|DF|Argentina|wiki=Facundo Garcés
+3|Youssef Enríquez|DF|Morocco|wiki=Yusi (footballer)
+4|Denis Suárez|MF|Spain|wiki=Denis Suárez
+5|Jon Pacheco|DF|Spain|wiki=Jon Pacheco|club=Real Sociedad
+6|Ander Guevara|MF|Spain|wiki=Ander Guevara
+7|Ángel Pérez|MF|Spain|wiki=Ángel Pérez (footballer, born 2002)
+8|Antonio Blanco|MF|Spain|wiki=Antonio Blanco (footballer)
+9|Mariano Díaz|FW|Dominican Republic|wiki=Mariano Díaz
+10|Carles Aleñá|MF|Spain|wiki=Carles Aleñá
+11|Toni Martínez|FW|Spain|wiki=Toni Martínez
+13|Raúl Fernández|GK|Spain|wiki=Raúl Fernández (footballer, born 1988)
+14|Nahuel Tenaglia|DF|Argentina|wiki=Nahuel Tenaglia
+15|Lucas Boyé|FW|Argentina|wiki=Lucas Boyé
+16|Ville Koski|DF|Finland|wiki=Ville Koski|club=Istra 1961
+17|Jonny Otto|DF|Spain|wiki=Jonny Otto
+18|Jon Guridi|MF|Spain|wiki=Jon Guridi
+19|Pablo Ibáñez|MF|Spain|wiki=Pablo Ibáñez (footballer, born 1998)
+20|Calebe|MF|Brazil|wiki=Calebe|club=Fortaleza
+21|Abde Rebbach|MF|Algeria|wiki=Abde Rebbach
+22|Ibrahim Diabate|FW|Ivory Coast|wiki=Ibrahim Diabate|club=GAIS
+23|Carlos Protesoni|MF|Uruguay|wiki=Carlos Protesoni
+24|Víctor Parada|DF|Spain|wiki=Víctor Parada
+28|Lander Pinillos|MF|Spain|wiki=Lander Pinillos
+[loaned-out]
+-|Adrián Pica|DF|Spain|wiki=Adrián Pica|club=Mirandés
+-|Adrián Rodríguez|GK|Argentina|wiki=Adrián Rodríguez (footballer, born 2000)|club=Zaragoza
+-|Asier Villalibre|FW|Spain|wiki=Asier Villalibre|club=Racing Santander
+-|Gustavo Albarracín|MF|Argentina|wiki=Gustavo Albarracín|club=Istra 1961
+-|Hugo Novoa|DF|Spain|wiki=Hugo Novoa|club=Mirandés
+-|Jesús Owono|GK|Equatorial Guinea|wiki=Jesús Owono|club=Andorra
+-|José de León|FW|Panama|wiki=José de León (footballer)|club=Barakaldo
+-|Julen Lartitegi|MF|Spain|wiki=Julen Lartitegi Ugarte|club=Arenas Getxo
+-|Moussa Diarra|DF|Mali|wiki=Moussa Diarra (footballer, born 2000)|club=Anderlecht
+-|Nikola Maraš|DF|Serbia|wiki=Nikola Maraš|club=Mirandés
+-|Selu Diallo|MF|Guinea|wiki=Selu Diallo|club=Cultural Leonesa
+-|Tomás Mendes|MF|Spain|wiki=Tomás Mendes|club=Alverca
+-|Unai Ropero|FW|Spain|wiki=Unai Ropero|club=Hércules

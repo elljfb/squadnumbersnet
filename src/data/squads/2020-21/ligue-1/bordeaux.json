@@ -1,0 +1,176 @@
+{
+  "season": "2020-21",
+  "competition": "ligue-1",
+  "team": "bordeaux",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_FC_Girondins_de_Bordeaux_season",
+  "verified": false,
+  "captain": "5r798z",
+  "entries": [
+    {
+      "number": 1,
+      "player": "tqgmef",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "awgkhh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "5mgme3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5r798z",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "x5zhyn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "48trmt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "nk28fk",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3xtfqn",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "dm6x83",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "e3h4qv",
+      "status": "squad",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    },
+    {
+      "number": 16,
+      "player": "yer6t6",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xk6aeq",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "fpwwjv",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5xzx3r",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3rvdjn",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "gshq9p",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "hza6he",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "7546mx",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "zzn9es",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "rrv3ak",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "vrbyzn",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "q5828n",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "vkmm3d",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "7af5cx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "87nt6s",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zxj9ty",
+      "status": "loaned-out",
+      "otherClub": "Tondela"
+    },
+    {
+      "number": null,
+      "player": "tpwekj",
+      "status": "loaned-out",
+      "otherClub": "Villefranche"
+    },
+    {
+      "number": null,
+      "player": "hwsy4f",
+      "status": "loaned-out",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    },
+    {
+      "number": null,
+      "player": "hfva65",
+      "status": "loaned-out",
+      "otherClub": "Stade Laval"
+    },
+    {
+      "number": null,
+      "player": "996bd8",
+      "status": "loaned-out",
+      "otherClub": "Pescara",
+      "otherTeam": "pescara"
+    },
+    {
+      "number": null,
+      "player": "watn33",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    }
+  ]
+}

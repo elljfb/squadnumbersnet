@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Manchester_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tim Howard|GK|United States|wiki=Tim Howard
+2|Gary Neville|DF|England|wiki=Gary Neville
+3|Phil Neville|DF|England|wiki=Phil Neville
+4|Gabriel Heinze|DF|Argentina|wiki=Gabriel Heinze
+5|Rio Ferdinand|DF|England|wiki=Rio Ferdinand
+6|Wes Brown|DF|England|wiki=Wes Brown
+7|Cristiano Ronaldo|FW|Portugal|wiki=Cristiano Ronaldo
+8|Wayne Rooney|FW|England|wiki=Wayne Rooney
+9|Louis Saha|FW|France|wiki=Louis Saha
+10|Ruud van Nistelrooy|FW|Netherlands|wiki=Ruud van Nistelrooy
+11|Ryan Giggs|MF|Wales|wiki=Ryan Giggs
+12|David Bellion|FW|France|wiki=David Bellion
+13|Roy Carroll|GK|Northern Ireland|wiki=Roy Carroll
+14|Alan Smith|FW|England|wiki=Alan Smith (footballer, born 1980)
+15|Kléberson|MF|Brazil|wiki=José Kléberson
+16|Roy Keane|MF|Republic of Ireland|wiki=Roy Keane
+17|Liam Miller|MF|Republic of Ireland|wiki=Liam Miller
+18|Paul Scholes|MF|England|wiki=Paul Scholes
+19|Eric Djemba-Djemba|MF|Cameroon|wiki=Eric Djemba-Djemba
+20|Ole Gunnar Solskjær|FW|Norway|wiki=Ole Gunnar Solskjær
+21|Diego Forlán|FW|Uruguay|wiki=Diego Forlán
+22|John O'Shea|DF|Republic of Ireland|wiki=John O'Shea
+23|Kieran Richardson|MF|England|wiki=Kieran Richardson
+24|Darren Fletcher|MF|Scotland|wiki=Darren Fletcher
+25|Quinton Fortune|MF|South Africa|wiki=Quinton Fortune
+27|Mikaël Silvestre|DF|France|wiki=Mikaël Silvestre
+28|Gerard Piqué|DF|Spain|wiki=Gerard Piqué
+29|Jonathan Spector|DF|United States|wiki=Jonathan Spector
+31|David Jones|MF|England|wiki=David Jones (footballer born 1984)
+33|Chris Eagles|MF|England|wiki=Chris Eagles
+35|Ricardo|GK|Spain|wiki=Ricardo (footballer, born 1971)
+40|Sylvan Ebanks-Blake|FW|England|wiki=Sylvan Ebanks-Blake
+42|Giuseppe Rossi|FW|Italy|wiki=Giuseppe Rossi

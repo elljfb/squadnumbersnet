@@ -1,0 +1,46 @@
+# source: https://it.wikipedia.org/wiki/Como_Calcio_2002-2003
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Fabrizio Ferron|GK|Italy|wiki=Fabrizio Ferron
+2|Daniele Gregori|DF|Italy|wiki=Daniele Gregori
+3|Juarez de Souza Teixeira|DF|Brazil|wiki=Juárez (footballer)
+4|Pasquale Padalino|DF|Italy|wiki=Pasquale Padalino
+6|Cristian Stellini|DF|Italy|wiki=Cristian Stellini
+8|Niccolò Guzzo|DF|Italy
+10|Benito Carbone|FW|Italy|wiki=Benito Carbone
+11|Nicola Amoruso|FW|Italy|wiki=Nicola Amoruso
+12|Milan Zahálka|GK|Czech Republic
+15|Riccardo Allegretti|MF|Italy|wiki=Riccardo Allegretti
+17|Stjepan Tomas|DF|Croatia|wiki=Stjepan Tomas
+18|Mirko Benin|MF|Italy
+19|Vedin Musić|MF|Bosnia and Herzegovina|wiki=Vedin Musić
+20|Massimo Tarantino|DF|Italy|wiki=Massimo Tarantino
+21|Daniel Fonseca Caris|FW|Uruguay|wiki=Daniel Fonseca
+23|Jonatan Binotto|MF|Italy|wiki=Jonatan Binotto
+29|Nicola Corrent|MF|Italy|wiki=Nicola Corrent
+30|Fabio Pecchia|MF|Italy|wiki=Fabio Pecchia
+33|Marco Rossi|MF|Italy|wiki=Marco Rossi (footballer, born 1978)
+34|Alex Brunner|GK|Italy|wiki=Alex Brunner
+51|Benoît Cauet|MF|France|wiki=Benoît Cauet
+81|Luigi Anaclerio|FW|Italy|wiki=Luigi Anaclerio
+82|Stefano Olubunmi Layeni|GK|Nigeria
+83|Luca Belingheri|MF|Italy|wiki=Luca Belingheri
+84|Francesco Cigardi|MF|Italy
+85|Robert Anderson Cavalheiro|DF|Brazil
+90|Giuseppe Greco|FW|Italy|wiki=Giuseppe Greco (footballer, born 1983)
+99|Nicola Caccia|FW|Italy|wiki=Nicola Caccia
+-|Davide Angelotti|FW|Italy
+[left]
+5|Oscar Arnaldo Brevi|DF|Italy|wiki=Oscar Brevi
+7|Nikola Lazetić|MF|Serbia and Montenegro|wiki=Nikola Lazetić
+9|Saša Bjelanović|FW|Croatia|wiki=Saša Bjelanović
+11|Denis Godeas|FW|Italy|wiki=Denis Godeas
+14|Jean-Paul van Gastel|MF|Netherlands|wiki=Jean-Paul van Gastel
+21|Luís Carlos Bertolo Oliveira|FW|Brazil|wiki=Luís Oliveira
+27|Jorge Horacio Serna Castañeda|FW|Colombia|wiki=Jorge Horacio Serna
+32|Ciro De Cesare|FW|Italy|wiki=Ciro De Cesare
+-|Salvatore Fresta|FW|Italy
+-|Vincenzo Chianese|FW|Italy|wiki=Vincenzo Chianese
+-|Vincenzo Pandullo|DF|Italy

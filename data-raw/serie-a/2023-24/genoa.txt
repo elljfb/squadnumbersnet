@@ -1,0 +1,55 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Genoa_CFC_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Josep Martínez|GK|Spain|wiki=Josep Martínez
+2|Morten Thorsby|MF|Norway|wiki=Morten Thorsby|club=Union Berlin
+3|Aarón Martín|DF|Spain|wiki=Aarón Martín (footballer, born 1997)
+4|Koni De Winter|DF|Belgium|wiki=Koni De Winter|club=Juventus
+5|Emil Bohinen|MF|Norway|wiki=Emil Bohinen|club=Salernitana
+8|Kevin Strootman|MF|Netherlands|wiki=Kevin Strootman
+9|Vitinha|FW|Portugal|wiki=Vitinha (footballer, born March 2000)|club=Marseille
+10|Junior Messias|FW|Brazil|wiki=Junior Messias
+11|Albert Guðmundsson|FW|Iceland|wiki=Albert Guðmundsson (footballer, born 1997)
+13|Mattia Bani|DF|Italy|wiki=Mattia Bani
+14|Alessandro Vogliacco|DF|Italy|wiki=Alessandro Vogliacco
+16|Nicola Leali|GK|Italy|wiki=Nicola Leali
+17|Ruslan Malinovskyi|MF|Ukraine|wiki=Ruslan Malinovskyi
+18|Caleb Ekuban|FW|Ghana|wiki=Caleb Ekuban
+19|Mateo Retegui|FW|Italy|wiki=Mateo Retegui
+20|Stefano Sabelli|DF|Italy|wiki=Stefano Sabelli
+22|Johan Vásquez|DF|Mexico|wiki=Johan Vásquez (footballer, born 1998)
+23|Giorgio Cittadini|DF|Italy|wiki=Giorgio Cittadini|club=Atalanta
+30|David Ankeye|FW|Nigeria|wiki=David Ankeye
+32|Morten Frendrup|MF|Denmark|wiki=Morten Frendrup
+33|Alan Matturro|DF|Uruguay|wiki=Alan Matturro
+39|Daniele Sommariva|GK|Italy|wiki=Daniele Sommariva
+47|Milan Badelj|MF|Croatia|wiki=Milan Badelj
+55|Ridgeciano Haps|DF|Suriname|wiki=Ridgeciano Haps|club=Venezia
+90|Djed Spence|DF|England|wiki=Djed Spence|club=Tottenham Hotspur
+99|Franz Stolz|GK|Austria|wiki=Franz Stolz
+[loaned-out]
+-|Aleksander Buksa|FW|Poland|wiki=Aleksander Buksa|club=WSG Tirol
+-|Alessandro Marcandalli|DF|Italy|wiki=Alessandro Marcandalli|club=Reggiana
+-|Andrea Favilli|FW|Italy|wiki=Andrea Favilli (footballer)|club=Ternana
+-|Brayan Boci|DF|Albania|wiki=Brayan Boci|club=Legnago
+-|Daniel Fossati|FW|Italy|club=Sestri Levante
+-|Elia Petrelli|FW|Italy|wiki=Elia Petrelli|club=Fermana
+-|Federico Accornero|MF|Italy|wiki=Federico Accornero|club=Pescara
+-|Federico Valietti|DF|Italy|wiki=Federico Valietti|club=Taranto
+-|Filip Jagiełło|MF|Poland|wiki=Filip Jagiełło|club=Spezia
+-|Filippo Melegoni|MF|Italy|wiki=Filippo Melegoni|club=Reggiana
+-|Francesco Cassata|MF|Italy|wiki=Francesco Cassata|club=Spezia
+-|George Pușcaș|FW|Romania|wiki=George Pușcaș|club=Bari
+-|Güven Yalçın|FW|Turkey|wiki=Güven Yalçın|club=Fatih Karagümrük
+-|Kelvin Yeboah|FW|Italy|wiki=Kelvin Yeboah|club=Standard Liège
+-|Lennart Czyborra|DF|Germany|wiki=Lennart Czyborra|club=PEC Zwolle
+-|Luca Chierico|MF|Italy|wiki=Luca Chierico|club=Gubbio
+-|Manolo Portanova|MF|Italy|wiki=Manolo Portanova|club=Reggiana
+-|Marko Pajač|DF|Croatia|wiki=Marko Pajač|club=Reggiana
+-|Massimo Coda|FW|Italy|wiki=Massimo Coda|club=Cremonese
+-|Mattia Aramu|MF|Italy|wiki=Mattia Aramu|club=Bari
+-|Paolo Gozzi|DF|Italy|wiki=Paolo Gozzi|club=Red Star
+-|Patrizio Masini|MF|Italy|wiki=Patrizio Masini|club=Ascoli
+-|Seydou Fini|FW|Italy|wiki=Seydou Fini|club=Standard Liège
+-|Silvan Hefti|DF|Switzerland|wiki=Silvan Hefti|club=Montpellier

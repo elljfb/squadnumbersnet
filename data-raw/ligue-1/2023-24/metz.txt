@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_FC_Metz_season
+# verified: false
+# captain: Matthieu Udol
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Guillaume Dietsch|GK|France|wiki=Guillaume Dietsch
+2|Maxime Colin|DF|France|wiki=Maxime Colin
+3|Matthieu Udol|DF|France|wiki=Matthieu Udol
+5|Fali Candé|DF|Guinea-Bissau|wiki=Fali Candé
+6|Kévin N'Doram|MF|France|wiki=Kévin N'Doram
+7|Pape Amadou Diallo|FW|Senegal|wiki=Pape Amadou Diallo
+8|Ismaël Traoré|DF|Ivory Coast|wiki=Ismaël Traoré
+10|Georges Mikautadze|FW|Georgia|wiki=Georges Mikautadze|club=Ajax
+11|Didier Lamkel Zé|FW|Cameroon|wiki=Didier Lamkel Zé|club=Hatayspor
+12|Warren Tchimbembé|MF|Congo|wiki=Warren Tchimbembé
+14|Cheikh Sabaly|MF|Senegal|wiki=Cheikh Sabaly
+15|Ababacar Lô|DF|Senegal|wiki=Ababacar Lô
+16|Alexandre Oukidja|GK|Algeria|wiki=Alexandre Oukidja
+17|Benjamin Tetteh|FW|Ghana|wiki=Benjamin Tetteh
+18|Lamine Camara|MF|Senegal|wiki=Lamine Camara
+22|Kevin Van Den Kerkhof|DF|Algeria|wiki=Kevin Van Den Kerkhof
+25|Arthur Atta|MF|France|wiki=Arthur Atta
+26|Malick Mbaye|FW|Senegal|wiki=Malick Mbaye (footballer, born 2004)
+27|Danley Jean Jacques|MF|Haiti|wiki=Danley Jean Jacques
+29|Christophe Hérelle|DF|Martinique|wiki=Christophe Hérelle
+30|Marc-Aurèle Caillard|GK|France|wiki=Marc-Aurèle Caillard
+34|Joseph N'Duquidi|MF|France|wiki=Joseph N'Duquidi
+36|Ablie Jallow|MF|Gambia|wiki=Ablie Jallow
+37|Ibou Sané|FW|Senegal|wiki=Ibou Sané
+38|Sadibou Sané|DF|Senegal|wiki=Sadibou Sané
+39|Koffi Kouao|DF|Ivory Coast|wiki=Koffi Kouao
+99|Joel Asoro|FW|Sweden|wiki=Joel Asoro
+[loaned-out]
+-|Édouard Soumah-Abbad|FW|France|wiki=Édouard Soumah-Abbad|club=Seraing
+-|Lilian Raillot|MF|France|wiki=Lilian Raillot|club=Seraing
+-|Morgan Bokele|FW|Cameroon|wiki=Morgan Bokele|club=SAS Épinal
+-|Othmane Chraibi|MF|Morocco|wiki=Othmane Chraibi|club=Châteauroux
+-|Ousmane Ba|GK|Senegal|wiki=Ousmane Ba|club=Cholet
+-|Oussmane Kébé|MF|France|wiki=Oussmane Kébé|club=Seraing
+-|Pape Ndiaga Yade|FW|Mauritania|wiki=Pape Ndiaga Yade|club=Quevilly-Rouen
+-|Sami Lahssaini|MF|Belgium|wiki=Sami Lahssaini|club=RAAL La Louvière
+-|Simon Elisor|FW|France|wiki=Simon Elisor|club=Troyes
+-|Sofiane Alakouch|DF|Morocco|wiki=Sofiane Alakouch|club=Paris FC
+-|Xhuliano Skuka|FW|Albania|wiki=Xhuliano Skuka|club=Partizani

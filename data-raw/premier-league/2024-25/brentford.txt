@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Brentford_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Flekken|GK|Netherlands|wiki=Mark Flekken
+2|Aaron Hickey|DF|Scotland|wiki=Aaron Hickey
+3|Rico Henry|DF|Jamaica|wiki=Rico Henry
+4|Sepp van den Berg|DF|Netherlands|wiki=Sepp van den Berg
+5|Ethan Pinnock|DF|Jamaica|wiki=Ethan Pinnock
+6|Christian Nørgaard|MF|Denmark|wiki=Christian Nørgaard
+7|Kevin Schade|FW|Germany|wiki=Kevin Schade
+8|Mathias Jensen|MF|Denmark|wiki=Mathias Jensen
+9|Igor Thiago|FW|Brazil|wiki=Igor Thiago
+10|Josh Dasilva|MF|England|wiki=Josh Dasilva
+11|Yoane Wissa|FW|DR Congo|wiki=Yoane Wissa
+12|Hákon Valdimarsson|GK|Iceland|wiki=Hákon Valdimarsson
+13|Matthew Cox|GK|England|wiki=Matthew Cox (footballer)
+14|Fábio Carvalho|MF|Portugal|wiki=Fábio Carvalho (footballer, born 2002)
+15|Frank Onyeka|MF|Nigeria|wiki=Frank Onyeka
+16|Ben Mee|DF|England|wiki=Ben Mee
+17|Ivan Toney|FW|England|wiki=Ivan Toney
+18|Yehor Yarmolyuk|MF|Ukraine|wiki=Yehor Yarmolyuk
+19|Bryan Mbeumo|FW|Cameroon|wiki=Bryan Mbeumo
+20|Kristoffer Ajer|DF|Norway|wiki=Kristoffer Ajer
+21|Jayden Meghoma|DF|England|wiki=Jayden Meghoma
+22|Nathan Collins|DF|Republic of Ireland|wiki=Nathan Collins
+23|Keane Lewis-Potter|DF|England|wiki=Keane Lewis-Potter
+24|Mikkel Damsgaard|MF|Denmark|wiki=Mikkel Damsgaard
+25|Myles Peart-Harris|MF|England|wiki=Myles Peart-Harris
+26|Yunus Emre Konak|MF|Turkey|wiki=Yunus Emre Konak
+27|Vitaly Janelt|MF|Germany|wiki=Vitaly Janelt
+28|Ryan Trevitt|MF|England|wiki=Ryan Trevitt
+30|Mads Roerslev|DF|Denmark|wiki=Mads Roerslev
+32|Paris Maghoma|MF|England|wiki=Paris Maghoma
+33|Michael Kayode|DF|Italy|wiki=Michael Kayode
+36|Kim Ji-soo|DF|South Korea|wiki=Kim Ji-soo (footballer)
+39|Gustavo Nunes|FW|Brazil|wiki=Gustavo Nunes
+40|Iwan Morgan|FW|Wales|wiki=Iwan Morgan
+41|Julian Eyestone|GK|United States|wiki=Julian Eyestone
+42|Tony Yogane|FW|England|wiki=Tony Yogane
+43|Benjamin Arthur|DF|England|wiki=Benjamin Arthur (footballer)
+44|Benjamin Fredrick|DF|Nigeria|wiki=Benjamin Fredrick
+-|Ben Winterbottom|GK|England|wiki=Ben Winterbottom
+-|Ellery Balcombe|GK|England|wiki=Ellery Balcombe

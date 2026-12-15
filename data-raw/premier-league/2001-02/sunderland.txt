@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Sunderland_A.F.C._season
+# verified: false
+# captain: Michael Gray
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Thomas Sorensen|GK|Denmark|wiki=Thomas Sorensen
+1|Thomas Sørensen|GK|Denmark|wiki=Thomas Sørensen
+2|Bernt Haas|DF|Switzerland|wiki=Bernt Haas
+3|Michael Gray|DF|England|wiki=Michael Gray (footballer)
+4|Claudio Reyna|MF|United States|wiki=Claudio Reyna
+4|Don Hutchison|MF|Scotland|wiki=Don Hutchison
+5|Stanislav Varga|DF|Slovakia|wiki=Stanislav Varga
+6|Emerson Thome|DF|Brazil|wiki=Emerson Thome
+7|Lilian Laslandes|FW|France|wiki=Lilian Laslandes
+7|Patrick M'Boma|FW|Cameroon|wiki=Patrick M'Boma|club=Parma
+8|Gavin McCann|MF|England|wiki=Gavin McCann
+9|Niall Quinn|FW|Republic of Ireland|wiki=Niall Quinn
+10|Kevin Phillips|FW|England|wiki=Kevin Phillips (footballer)
+11|Kevin Kilbane|MF|Republic of Ireland|wiki=Kevin Kilbane
+12|Joachim Björklund|DF|Sweden|wiki=Joachim Björklund
+13|Michael Ingham|GK|Northern Ireland|wiki=Michael Ingham (footballer)
+15|David Bellion|FW|France|wiki=David Bellion
+16|Alex Rae|MF|Scotland|wiki=Alex Rae (footballer, born 1969)
+16|Jason McAteer|MF|Republic of Ireland|wiki=Jason McAteer
+17|Jody Craddock|DF|England|wiki=Jody Craddock
+18|Darren Williams|DF|England|wiki=Darren Williams
+19|Kevin Kyle|FW|Scotland|wiki=Kevin Kyle
+20|Stefan Schwarz|MF|Sweden|wiki=Stefan Schwarz
+21|Paul Thirlwell|MF|England|wiki=Paul Thirlwell
+24|George McCartney|DF|Northern Ireland|wiki=George McCartney (footballer)
+26|Thomas Butler|MF|Republic of Ireland|wiki=Thomas Butler (footballer)
+30|Jurgen Macho|GK|Austria|wiki=Jurgen Macho
+30|Jürgen Macho|GK|Austria|wiki=Jürgen Macho
+33|Julio Arca|DF|Argentina|wiki=Julio Arca
+[left]
+12|Danny Dichio|FW|England|wiki=Danny Dichio|club=West Bromwich Albion
+23|Chris Lumsdon|MF|England|wiki=Chris Lumsdon|club=Barnsley
+37|Neil Wainwright|MF|England|wiki=Neil Wainwright|club=Darlington

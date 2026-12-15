@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_AS_Monaco_FC_season
+# verified: false
+# captain: Flavio Roma
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Yohann Thuram-Ulien|GK|France|wiki=Yohann Thuram-Ulien
+2|Cédric Mongongu|DF|DR Congo|wiki=Cédric Mongongu
+3|Nicolas Nkoulou|DF|Cameroon|wiki=Nicolas Nkoulou
+4|François Modesto|DF|France|wiki=François Modesto
+5|Diego Pérez|MF|Uruguay|wiki=Diego Pérez (footballer)
+6|Nikola Pokrivač|MF|Croatia|wiki=Nikola Pokrivač
+8|Patrick Müller|DF|Switzerland|wiki=Patrick Müller (footballer)
+9|Yannick Sagbo|FW|France|wiki=Yannick Sagbo
+10|Jérémy Ménez|FW|France|wiki=Jérémy Ménez
+10|Park Chu-young|FW|South Korea|wiki=Park Chu-young
+11|Freddy Adu|FW|United States|wiki=Freddy Adu|club=on loan
+11|Nenê|FW|Brazil|wiki=Nenê (footballer, born 1981)
+12|Adriano|DF|Brazil|wiki=Adriano Pereira da Silva
+13|Vincent Muratori|DF|France|wiki=Vincent Muratori
+14|Dario Šimić|DF|Croatia|wiki=Dario Šimić
+15|Thomas Mangani|DF|France|wiki=Thomas Mangani
+16|Stéphane Ruffier|GK|France|wiki=Stéphane Ruffier
+17|Serge Gakpé|FW|France|wiki=Serge Gakpé
+18|Alejandro Alonso|MF|Argentina|wiki=Alejandro Alonso (footballer)
+19|Jean-Jacques Gosso|MF|Ivory Coast|wiki=Jean-Jacques Gosso
+20|Juan Pablo Pino|FW|Colombia|wiki=Juan Pablo Pino
+21|Camel Meriem|MF|France|wiki=Camel Meriem
+22|Alexandre Licata|FW|France|wiki=Alexandre Licata
+23|Jerko Leko|MF|Croatia|wiki=Jerko Leko
+24|Loïc Dufau|MF|France|wiki=Loïc Dufau
+25|Leandro Cufré|DF|Argentina|wiki=Leandro Cufré
+25|Lukman Haruna|MF|Nigeria|wiki=Lukman Haruna
+26|Yohan Mollo|MF|France|wiki=Yohan Mollo
+27|Frédéric Nimani|FW|France|wiki=Frédéric Nimani
+28|Djamel Bakar|FW|France|wiki=Djamel Bakar
+29|Distel Zola|MF|France|wiki=Distel Zola
+30|Flavio Roma|GK|Italy|wiki=Flavio Roma
+31|Kevin Diaz|MF|France|wiki=Kévin Diaz (footballer, born 1988)
+32|Igor Lolo|DF|Ivory Coast|wiki=Igor Lolo
+35|Sani Kaita|MF|Nigeria|wiki=Sani Kaita
+40|Ludovic Guimera|GK|France
+-|Manuel Vallaurio|GK|Monaco
+[loaned-out]
+14|Malaury Martin|MF|France|wiki=Malaury Martin|club=Nimes
+22|Bolívar|DF|Brazil|wiki=Bolívar (footballer, born 1980)|club=Internacional
+26|Massamba Sambou|DF|Senegal|wiki=Massamba Sambou|club=Le Havre
+27|Arnaud Lescure|DF|France|wiki=Arnaud Lescure|club=Rodez
+34|Torben Joneleit|DF|Germany|wiki=Torben Joneleit|club=Charleroi
+-|Gonzalo Vargas|FW|Uruguay|wiki=Gonzalo Vargas|club=Atlas
+-|Vincent Ramaël|FW|France|wiki=Vincent Ramaël|club=Tubize

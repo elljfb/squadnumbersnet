@@ -1,0 +1,177 @@
+{
+  "season": "2024-25",
+  "competition": "bundesliga",
+  "team": "bayer-leverkusen",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Bayer_04_Leverkusen_season",
+  "verified": false,
+  "captain": "dxa23w",
+  "entries": [
+    {
+      "number": 1,
+      "player": "dxa23w",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pvg4hj",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tq5p3e",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "wea8ck",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 7,
+      "player": "r7kbc3",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "e5kgnb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5rqcf7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ybky73",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3ajqvp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "5na95v",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ptbzvp",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "fdtgyn",
+      "status": "squad",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 17,
+      "player": "587ebd",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "wmzypd",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "g395gp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "sdat3x",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "fyr4nr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fxd4pq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ejgj33",
+      "status": "squad",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 24,
+      "player": "h9r95g",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "kxhcen",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "hpdmqq",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "h576gn",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "k6b69c",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "hbwjma",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "mgxqp8",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "6rn46q",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "4mhrmr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "5jepq4",
+      "status": "left",
+      "otherClub": "Hull City",
+      "otherTeam": "hull-city"
+    },
+    {
+      "number": null,
+      "player": "nd22bg",
+      "status": "left",
+      "otherClub": "Fortuna Düsseldorf",
+      "otherTeam": "fortuna-dusseldorf"
+    },
+    {
+      "number": null,
+      "player": "tjd4sc",
+      "status": "left",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    }
+  ]
+}

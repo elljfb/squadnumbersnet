@@ -1,0 +1,52 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Granada_CF_season
+# verified: false
+# captain: David Lombán
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oier|GK|Spain|wiki=Oier Olazábal
+1|Rui Silva|GK|Portugal|wiki=Rui Tiago Dantas Silva
+2|Tito|DF|Spain|wiki=Roberto Román Triguero
+3|Gastón Silva|DF|Uruguay|wiki=Gastón Silva|club=Torino
+4|Sergi Samper|MF|Spain|wiki=Sergi Samper|club=Barcelona
+5|Uche|DF|Nigeria|wiki=Uche Henry Agbo|club=Watford
+6|David Lombán|DF|Spain|wiki=David Lombán
+7|Adrián Ramos|FW|Colombia|wiki=Adrián Ramos|club=Borussia Dortmund
+7|David Barral|FW|Spain|wiki=David Barral
+8|Javi Márquez|MF|Spain|wiki=Javi Márquez
+8|Mubarak Wakaso|MF|Ghana|wiki=Mubarak Wakaso|club=Panathinaikos
+9|Ezequiel Ponce|FW|Argentina|wiki=Ezequiel Ponce|club=Roma
+10|Jérémie Boga|MF|France|wiki=Jérémie Boga|club=Chelsea
+11|Jon Toral|MF|Spain|wiki=Jon Toral
+11|Panagiotis Kone|MF|Greece|wiki=Panagiotis Kone|club=Udinese
+12|Gabriel Silva|DF|Brazil|wiki=Gabriel Silva (footballer, born 1991)
+13|Guillermo Ochoa|GK|Mexico|wiki=Guillermo Ochoa|club=Málaga
+14|Franck Tabanou|DF|France|wiki=Franck Tabanou|club=Swansea City
+15|Omer Atzili|MF|Israel|wiki=Omer Atzili
+16|Mehdi Carcela|MF|Morocco|wiki=Mehdi Carcela
+17|Rúben Vezo|DF|Portugal|wiki=Rúben Vezo|club=Valencia
+18|Andreas Pereira|MF|Brazil|wiki=Andreas Pereira|club=Manchester United
+19|Isaac Cuenca|MF|Spain|wiki=Isaac Cuenca
+20|Matthieu Saunier|DF|France|wiki=Matthieu Saunier
+21|Rene Krhin|MF|Slovenia|wiki=Rene Krhin
+22|Dimitri Foulquier|DF|France|wiki=Dimitri Foulquier
+23|Alberto Bueno|FW|Spain|wiki=Alberto Bueno
+23|Héctor|DF|Spain|wiki=Héctor Hernández Ortega|club=Real Sociedad
+24|Artem Kravets|FW|Ukraine|wiki=Artem Kravets|club=Dynamo Kyiv
+25|Sverrir Ingi Ingason|DF|Iceland|wiki=Sverrir Ingi Ingason
+26|Victorien Angban|MF|Ivory Coast|wiki=Victorien Angban|club=Chelsea
+29|Martin Hongla|MF|Cameroon|wiki=Martin Hongla
+30|Juanan Entrena|MF|Spain|wiki=Juanan Entrena
+34|Aly Mallé|MF|Mali|wiki=Aly Mallé|club=Watford
+35|Pervis Estupiñán|DF|Ecuador|wiki=Pervis Estupiñán|club=Watford
+[loaned-out]
+-|Brian Oliván|DF|Spain|wiki=Brian Oliván|club=Cádiz
+-|Darwin Machís|FW|Venezuela|wiki=Darwin Machís|club=Leganés
+-|Emanuel Insúa|DF|Argentina|wiki=Emanuel Insúa|club=Racing Club
+-|Fran Rico|MF|Spain|wiki=Fran Rico|club=Eibar
+-|Kevin Mercado|FW|Ecuador|wiki=Kevin Mercado|club=CSKA Sofia
+-|Luís Martins|DF|Portugal|wiki=Luís Martins (footballer, born 1992)|club=Marítimo
+-|Luizinho|FW|Brazil|wiki=Luiz Henrique Alves Angelo|club=Atibaia
+-|Molla Wagué|DF|Mali|wiki=Molla Wagué|club=Udinese
+-|Rubén Pérez|MF|Spain|wiki=Rubén Pérez del Mármol|club=Leganés
+-|Sergi Guardiola|FW|Spain|wiki=Sergi Guardiola|club=Murcia
+-|Valber Huerta|DF|Chile|wiki=Valber Huerta|club=Huachipato

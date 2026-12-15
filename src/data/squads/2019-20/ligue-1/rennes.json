@@ -1,0 +1,202 @@
+{
+  "season": "2019-20",
+  "competition": "ligue-1",
+  "team": "rennes",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Stade_Rennais_FC_season",
+  "verified": false,
+  "captain": "bvcw3y",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ccyjjj",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "bvcw3y",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "jnyz7c",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "q4thg4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2tv254",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5cqakb",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gzz2qg",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "b74ff8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "rqpexs",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "27ke2e",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "7kpdan",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zgrfdz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "qtajgf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "brnxxf",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "yp2y7g",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ptdyx4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "whkjm4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wd8f48",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "5h27hw",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 22,
+      "player": "j2rby6",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zjwx8d",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "7wbdpn",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 26,
+      "player": "afj9j2",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "7f8p7k",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "myp7ft",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "f6a9vd",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "vnmvm8",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "tgt6df",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "27wrjg",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "5ks5rc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "6nm999",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ym5z84",
+      "status": "loaned-out",
+      "otherClub": "Lorient",
+      "otherTeam": "lorient"
+    },
+    {
+      "number": null,
+      "player": "3bmz4a",
+      "status": "loaned-out",
+      "otherClub": "Vitória SC"
+    },
+    {
+      "number": null,
+      "player": "sjev97",
+      "status": "loaned-out",
+      "otherClub": "Caen",
+      "otherTeam": "caen"
+    },
+    {
+      "number": null,
+      "player": "tswh28",
+      "status": "loaned-out",
+      "otherClub": "Valenciennes",
+      "otherTeam": "valenciennes"
+    },
+    {
+      "number": null,
+      "player": "2bjf54",
+      "status": "loaned-out",
+      "otherClub": "Avranches"
+    }
+  ]
+}

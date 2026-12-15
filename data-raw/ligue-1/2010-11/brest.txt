@@ -1,0 +1,32 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2010-2011_du_Stade_brestois_29
+# verified: false
+# captain: Oscar Ewolo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Steeve Elana|GK|France|wiki=Steeve Elana
+2|Yvan Bourgis|DF|France|wiki=Yvan Bourgis
+3|Thomas Cotty|DF|France
+4|Johan Martial|DF|France|wiki=Johan Martial
+5|Oscar Ewolo|MF|Congo|wiki=Oscar Ewolo
+6|Bruno Grougi|MF|France|wiki=Bruno Grougi
+7|Jonathan Ayité|FW|Togo|wiki=Jonathan Ayité
+8|Granddi Ngoyi|MF|France|wiki=Granddi Ngoyi
+9|Théophile N'Tamé|DF|Cameroon|wiki=Théophile N'Tamé
+10|Larsen Touré|FW|Guinea|wiki=Larsen Touré
+11|Richard Soumah|MF|Guinea|wiki=Richard Soumah
+12|Paul Baysse|DF|France|wiki=Paul Baysse
+15|Tomáš Mičola|FW|Czech Republic|wiki=Tomáš Mičola
+16|Gaëtan Deneuve|GK|France|wiki=Gaëtan Deneuve
+17|Fodié Traoré|MF|France
+18|Moïse Brou Apanga|DF|Gabon|wiki=Moïse Brou Apanga
+19|Benoît Lesoimier|MF|France|wiki=Benoît Lesoimier
+20|Romain Poyet|FW|France|wiki=Romain Poyet
+21|Brahim Ferradj|MF|Algeria|wiki=Brahim Ferradj
+22|Ousmane Coulibaly|DF|France|wiki=Ousmane Coulibaly
+23|Yoann Bigné|MF|France|wiki=Yoann Bigné
+24|Ahmed Kantari|DF|Morocco|wiki=Ahmed Kantari
+25|Omar Daf|DF|Senegal|wiki=Omar Daf
+26|Nolan Roux|FW|France|wiki=Nolan Roux
+27|Mario Lička|MF|Czech Republic|wiki=Mario Lička
+30|Simon Pontdemé|GK|France|wiki=Simon Pontdemé

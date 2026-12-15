@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Claudio Bravo|GK|Chile|wiki=Claudio Bravo
+3|Bacary Sagna|DF|France|wiki=Bacary Sagna
+4|Vincent Kompany|DF|Belgium|wiki=Vincent Kompany
+5|Pablo Zabaleta|DF|Argentina|wiki=Pablo Zabaleta
+6|Fernando|MF|Brazil|wiki=Fernando (footballer, born 1987)
+7|Raheem Sterling|FW|England|wiki=Raheem Sterling
+8|İlkay Gündoğan|MF|Germany|wiki=İlkay Gündoğan
+9|Nolito|FW|Spain|wiki=Nolito
+10|Sergio Agüero|FW|Argentina|wiki=Sergio Agüero
+11|Aleksandar Kolarov|DF|Serbia|wiki=Aleksandar Kolarov
+13|Willy Caballero|GK|Argentina|wiki=Willy Caballero
+15|Jesús Navas|MF|Spain|wiki=Jesús Navas
+17|Kevin De Bruyne|MF|Belgium|wiki=Kevin De Bruyne
+18|Fabian Delph|MF|England|wiki=Fabian Delph
+19|Leroy Sané|MF|Germany|wiki=Leroy Sané
+21|David Silva|MF|Spain|wiki=David Silva
+22|Gaël Clichy|DF|France|wiki=Gaël Clichy
+24|John Stones|DF|England|wiki=John Stones
+25|Fernandinho|MF|Brazil|wiki=Fernandinho (footballer, born May 1985)
+30|Nicolás Otamendi|DF|Argentina|wiki=Nicolás Otamendi
+33|Gabriel Jesus|FW|Brazil|wiki=Gabriel Jesus
+42|Yaya Touré|MF|Ivory Coast|wiki=Yaya Touré
+50|Pablo Maffeo|DF|Spain|wiki=Pablo Maffeo
+53|Tosin Adarabioyo|DF|England|wiki=Tosin Adarabioyo
+54|Angus Gunn|GK|England|wiki=Angus Gunn
+69|Angeliño|DF|Spain|wiki=Angeliño
+72|Kelechi Iheanacho|FW|Nigeria|wiki=Kelechi Iheanacho
+75|Aleix García|MF|Spain|wiki=Aleix García

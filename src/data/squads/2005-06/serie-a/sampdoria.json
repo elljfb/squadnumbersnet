@@ -1,0 +1,214 @@
+{
+  "season": "2005-06",
+  "competition": "serie-a",
+  "team": "sampdoria",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_UC_Sampdoria_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "wyw9v2",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "remdnn",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "y9dhdj",
+      "status": "squad",
+      "otherClub": "Reggina",
+      "otherTeam": "reggina"
+    },
+    {
+      "number": 4,
+      "player": "8zreat",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "beejwy",
+      "status": "squad",
+      "otherClub": "Chiasso"
+    },
+    {
+      "number": 7,
+      "player": "e5wxc4",
+      "status": "squad",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": 8,
+      "player": "w5vwj5",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 9,
+      "player": "bvbzmf",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "dj989f",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "h2mseg",
+      "status": "squad",
+      "otherClub": "Cremonese",
+      "otherTeam": "cremonese"
+    },
+    {
+      "number": 12,
+      "player": "ceacgp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6s7yq5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "nw5c7f",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "q27cq7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "h6vxjh",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "r6fmw2",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "4jh3qg",
+      "status": "squad",
+      "otherClub": "Reggina",
+      "otherTeam": "reggina"
+    },
+    {
+      "number": 19,
+      "player": "x54fsp",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "m6wsba",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fccm7s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "gtr43k",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "55kgpq",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "nvkr7v",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "q9fzk8",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "7fzcd4",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "pnyyas",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "v7bg5b",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "rgn64k",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "tnxs89",
+      "status": "squad"
+    },
+    {
+      "number": 86,
+      "player": "vdwsqs",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "bn8hp4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mwjqnz",
+      "status": "left",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": 7,
+      "player": "ghnqvf",
+      "status": "left",
+      "otherClub": "Cremonese",
+      "otherTeam": "cremonese"
+    },
+    {
+      "number": 11,
+      "player": "9kp3cr",
+      "status": "left",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 20,
+      "player": "jf88nh",
+      "status": "left",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": 40,
+      "player": "p6t79c",
+      "status": "left",
+      "otherClub": "Lecce",
+      "otherTeam": "lecce"
+    },
+    {
+      "number": 45,
+      "player": "jfjx88",
+      "status": "left",
+      "otherClub": "Milan"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Empoli_Football_Club_2002-2003
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Gianluca Berti|GK|Italy|wiki=Gianluca Berti
+2|Andrea Cupi|DF|Italy|wiki=Andrea Cupi
+3|Emílson Sánchez Cribari|DF|Brazil|wiki=Emílson Cribari
+4|Gianluca Atzori|DF|Italy|wiki=Gianluca Atzori
+5|Marco Barollo|MF|Italy|wiki=Marco Barollo
+7|Manuel Belleri|DF|Italy|wiki=Manuel Belleri
+8|Francesco Pratali|DF|Italy|wiki=Francesco Pratali
+9|Antonio Di Natale|FW|Italy|wiki=Antonio Di Natale
+10|Francesco Tavano|FW|Italy|wiki=Francesco Tavano
+11|Luca Saudati|FW|Italy|wiki=Luca Saudati
+12|David Bret|GK|France
+13|Vincenzo Grella|MF|Australia|wiki=Vince Grella
+16|Mario Cassano|GK|Italy|wiki=Mario Cassano
+18|Francesco Lodi|MF|Italy|wiki=Francesco Lodi
+19|Vincenzo Pellecchia|MF|Italy
+20|Flavio Giampieretti|MF|Italy
+21|Marco Borriello|FW|Italy|wiki=Marco Borriello
+22|Tommaso Rocchi|FW|Italy|wiki=Tommaso Rocchi
+23|Ighli Vannucchi|MF|Italy|wiki=Ighli Vannucchi
+24|Antonio Buscè|MF|Italy|wiki=Antonio Buscè
+25|Stefano Lucchini|DF|Italy|wiki=Stefano Lucchini
+26|Gaetano Grieco|FW|Italy|wiki=Gaetano Grieco
+27|Fabrizio Ficini|MF|Italy|wiki=Fabrizio Ficini
+28|Nicola Padoin|MF|Italy|wiki=Nicola Padoin
+77|Marco Carparelli|FW|Italy|wiki=Marco Carparelli
+81|Massimiliano Cappellini|FW|Italy|wiki=Massimiliano Cappellini
+[left]
+6|Giacomo Mazzi|GK|Italy
+15|Alessandro Agostini|DF|Italy|wiki=Alessandro Agostini
+21|Roberto Mirri|DF|Italy|wiki=Roberto Mirri

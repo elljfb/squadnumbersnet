@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Valencia_CF_season
+# verified: false
+# captain: David Albelda
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Santiago Cañizares|GK|Spain|wiki=Santiago Cañizares
+2|Miguel|DF|Portugal|wiki=Miguel Monteiro
+3|Asier del Horno|DF|Spain|wiki=Asier del Horno
+4|Roberto Ayala|DF|Argentina|wiki=Roberto Ayala
+5|Carlos Marchena|DF|Spain|wiki=Carlos Marchena
+6|David Albelda|MF|Spain|wiki=David Albelda
+7|David Villa|FW|Spain|wiki=David Villa
+8|Rubén Baraja|MF|Spain|wiki=Rubén Baraja
+9|Fernando Morientes|FW|Spain|wiki=Fernando Morientes
+10|Miguel Ángel Angulo|FW|Spain|wiki=Miguel Ángel Angulo
+11|Mario Regueiro|MF|Uruguay|wiki=Mario Regueiro
+13|Juan Luis Mora|GK|Spain|wiki=Juan Luis Mora (footballer, born 1973)
+14|Vicente|MF|Spain|wiki=Vicente Rodríguez
+15|Joaquín|MF|Spain|wiki=Joaquín (footballer, born 1981)
+16|Hugo Viana|MF|Portugal|wiki=Hugo Viana
+17|David Navarro|DF|Spain|wiki=David Navarro (footballer)
+18|Jorge López|MF|Spain|wiki=Jorge López Montaña
+19|Jaime Gavilán|MF|Spain|wiki=Jaime Gavilán
+20|Raúl Albiol|DF|Spain|wiki=Raúl Albiol
+21|David Silva|MF|Spain|wiki=David Silva
+22|Edu|MF|Brazil|wiki=Edu (footballer, born 1978)
+23|Curro Torres|DF|Spain|wiki=Curro Torres
+24|Emiliano Moretti|DF|Italy|wiki=Emiliano Moretti
+25|Ludovic Butelle|GK|France|wiki=Ludovic Butelle
+26|Cerra|DF|Spain|wiki=David Cerrajería
+27|Pablo Hernández|MF|Spain|wiki=Pablo Hernández (footballer, born 1985)
+28|Natxo Insa|MF|Spain|wiki=Natxo Insa
+29|David Córcoles|DF|Spain|wiki=David Córcoles
+30|Aarón|MF|Spain|wiki=Aarón Ñíguez
+31|Miguel Pallardó|MF|Spain|wiki=Miguel Pallardó
+32|Cristian Castells|DF|Spain|wiki=Cristian Castells
+33|Berna|DF|Spain|wiki=Bernabé Ballester
+34|Javi Guerra|FW|Spain|wiki=Javi Guerra (footballer, born 1982)
+35|Vicente Guaita|GK|Spain|wiki=Vicente Guaita
+36|Ángel Montoro|MF|Spain|wiki=Ángel Montoro (footballer)
+37|Álex Vaquero|DF|Spain
+38|Vicente Romero|MF|Spain|wiki=Vicente Romero (footballer)
+39|Carles|MF|Spain
+[left]
+12|Francesco Tavano|FW|Italy|wiki=Francesco Tavano|club=Roma
+12|Stefano Fiore|MF|Italy|wiki=Stefano Fiore|club=Torino

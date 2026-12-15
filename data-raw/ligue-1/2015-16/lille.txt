@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Lille_OSC_season
+# verified: false
+# captain: Rio Mavuba
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Vincent Enyeama|GK|Nigeria|wiki=Vincent Enyeama
+2|Sébastien Corchia|DF|France|wiki=Sébastien Corchia
+3|Youssouf Koné|DF|Mali|wiki=Youssouf Koné (footballer, born 1995)
+4|Florent Balmont|MF|France|wiki=Florent Balmont
+5|Renato Civelli|DF|Argentina|wiki=Renato Civelli
+6|Ibrahim Amadou|MF|France|wiki=Ibrahim Amadou
+7|Sofiane Boufal|MF|Morocco|wiki=Sofiane Boufal
+8|Mounir Obbadi|MF|Morocco|wiki=Mounir Obbadi
+9|Yassine Benzia|FW|France|wiki=Yassine Benzia
+10|Marvin Martin|MF|France|wiki=Marvin Martin
+11|Éric Bauthéac|MF|France|wiki=Éric Bauthéac
+13|Stoppila Sunzu|DF|Zambia|wiki=Stoppila Sunzu|club=Shanghai Shenhua
+14|Yaw Yeboah|FW|Ghana|wiki=Yaw Yeboah|club=Manchester City
+15|Lenny Nangis|MF|France|wiki=Lenny Nangis
+16|Steeve Elana|GK|Martinique|wiki=Steeve Elana
+18|Franck Béria|DF|France|wiki=Franck Béria
+19|Djibril Sidibé|DF|France|wiki=Djibril Sidibé (footballer, born 1992)
+22|Junior Tallo|FW|Ivory Coast|wiki=Junior Tallo
+23|Adama Soumaoro|DF|France|wiki=Adama Soumaoro
+24|Rio Mavuba|MF|France|wiki=Rio Mavuba
+25|Marko Baša|DF|Montenegro|wiki=Marko Baša
+27|Baptiste Guillaume|FW|Belgium|wiki=Baptiste Guillaume
+28|Benjamin Pavard|DF|France|wiki=Benjamin Pavard
+30|Jean Butez|GK|France
+31|Morgan Amalfitano|MF|France|wiki=Morgan Amalfitano
+32|Rony Lopes|MF|Portugal|wiki=Rony Lopes|club=Monaco
+39|Eder|FW|Portugal|wiki=Eder (Portuguese footballer)|club=Swansea City
+40|Mike Maignan|GK|France|wiki=Mike Maignan
+[loaned-out]
+-|Alexis Araujo|MF|Portugal|wiki=Alexis Araujo|club=Boulogne
+-|Julian Jeanvier|DF|France|wiki=Julian Jeanvier|club=Red Star
+-|Kévin Koubemba|FW|Congo|wiki=Kévin Koubemba|club=Brest
+-|Michael Frey|FW|Switzerland|wiki=Michael Frey (footballer)|club=Luzern
+-|Ronny Rodelin|FW|France|wiki=Ronny Rodelin|club=Caen
+-|Ryan Mendes|FW|Cape Verde|wiki=Ryan Mendes|club=Nottingham Forest
+-|Serhou Guirassy|FW|France|wiki=Serhou Guirassy|club=Auxerre
+-|Souahilo Meïté|MF|France|wiki=Souahilo Meïté|club=Zulte Waregem

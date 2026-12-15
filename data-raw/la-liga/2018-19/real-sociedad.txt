@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Real_Sociedad_season
+# verified: false
+# captain: Asier Illarramendi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gerónimo Rulli|GK|Argentina|wiki=Gerónimo Rulli
+2|Joseba Zaldúa|DF|Spain|wiki=Joseba Zaldúa
+3|Diego Llorente|DF|Spain|wiki=Diego Llorente
+4|Asier Illarramendi|MF|Spain|wiki=Asier Illarramendi
+5|Igor Zubeldia|MF|Spain|wiki=Igor Zubeldia
+6|Héctor Moreno|DF|Mexico|wiki=Héctor Moreno
+7|Juanmi|FW|Spain|wiki=Juanmi (footballer, born 1993)
+8|Mikel Merino|MF|Spain|wiki=Mikel Merino
+10|Mikel Oyarzabal|MF|Spain|wiki=Mikel Oyarzabal
+11|Adnan Januzaj|MF|Belgium|wiki=Adnan Januzaj
+12|Willian José|FW|Brazil|wiki=Willian José
+13|Miguel Ángel Moyà|GK|Spain|wiki=Miguel Ángel Moyà
+14|Rubén Pardo|MF|Spain|wiki=Rubén Pardo (footballer)
+15|Aritz Elustondo|DF|Spain|wiki=Aritz Elustondo
+16|Martín Merquelanz|MF|Spain|wiki=Martín Merquelanz
+17|David Zurutuza|MF|Spain|wiki=David Zurutuza
+18|Andoni Gorosabel|DF|Spain|wiki=Andoni Gorosabel
+19|Théo Hernandez|DF|France|wiki=Théo Hernandez|club=Real Madrid
+20|Kévin Rodrigues|DF|Portugal|wiki=Kévin Rodrigues
+21|Jon Bautista|FW|Spain|wiki=Jon Bautista
+22|Raúl Navas|DF|Spain|wiki=Raúl Rodríguez Navas
+23|Luca Sangalli|MF|Spain|wiki=Luca Sangalli
+24|Sandro|FW|Spain|wiki=Sandro Ramírez|club=Everton
+26|Ander Guevara|MF|Spain|wiki=Ander Guevara
+27|Robin Le Normand|DF|France|wiki=Robin Le Normand
+28|Roberto López|FW|Spain|wiki=Roberto López Alcaide
+29|Aihen Muñoz|DF|Spain|wiki=Aihen Muñoz
+33|Jon Guridi|MF|Spain|wiki=Jon Guridi
+34|Ander Barrenetxea|FW|Spain|wiki=Ander Barrenetxea Muguruza
+35|Álex Sola|DF|Spain|wiki=Álex Sola
+36|Martín Zubimendi|MF|Spain|wiki=Martín Zubimendi
+[loaned-out]
+-|Eneko Capilla|MF|Spain|wiki=Eneko Capilla|club=Cultural Leonesa

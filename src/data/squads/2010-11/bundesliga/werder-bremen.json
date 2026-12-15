@@ -1,0 +1,203 @@
+{
+  "season": "2010-11",
+  "competition": "bundesliga",
+  "team": "werder-bremen",
+  "source": "https://en.wikipedia.org/wiki/2010%E2%80%9311_SV_Werder_Bremen_season",
+  "verified": false,
+  "captain": "wse7kp",
+  "entries": [
+    {
+      "number": 1,
+      "player": "cwhef5",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "egtt52",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "9jwsy9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vcgj2m",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2k7cxs",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "er7f3j",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "wkzdpk",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kcjag5",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "qayj6m",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8ytkxe",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "49a6qz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9bdq9g",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bwheff",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "h3w66d",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9ekg6q",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "4yk85a",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "9dnxkh",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "6jryq7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wse7kp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "c7zmfp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xakdvm",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "hn9s28",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "m5rfks",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "d9wtvx",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "7fbyh7",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "7bdr7m",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "87tmdw",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "w3wdfr",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "h3hwqg",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "vhzpb5",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "gmnmxk",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "sjyfa9",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "d38cvh",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "emyd27",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "z9x39w",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "9zywzw",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ym533v",
+      "status": "left",
+      "otherClub": "Racing Santander",
+      "otherTeam": "racing-santander"
+    },
+    {
+      "number": 45,
+      "player": "ezvadj",
+      "status": "left",
+      "otherClub": "Sturm Graz"
+    }
+  ]
+}

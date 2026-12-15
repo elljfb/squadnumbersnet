@@ -1,0 +1,194 @@
+{
+  "season": "2015-16",
+  "competition": "la-liga",
+  "team": "espanyol",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_RCD_Espanyol_season",
+  "verified": false,
+  "captain": "m2tvbf",
+  "entries": [
+    {
+      "number": 1,
+      "player": "e7qhqx",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 2,
+      "player": "tftp5a",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yxmaph",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "v7kknv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "m2tvbf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "63f9vw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "c6feph",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ytrm4f",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5x54bx",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 10,
+      "player": "nr9e2e",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "x888nc",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8r6n2p",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ddpmka",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3zpnv7",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4pxzkt",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ftyys2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "tfn5kh",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "3s993z",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "954hc7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5rtj9w",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "kdtzg5",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "4wsxpg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "j9ct7p",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jps56c",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 28,
+      "player": "m3fdjg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "yd2brx",
+      "status": "loaned-out",
+      "otherClub": "Reading",
+      "otherTeam": "reading"
+    },
+    {
+      "number": null,
+      "player": "x5sfrs",
+      "status": "loaned-out",
+      "otherClub": "Ponferradina"
+    },
+    {
+      "number": null,
+      "player": "35a8qc",
+      "status": "loaned-out",
+      "otherClub": "Girona",
+      "otherTeam": "girona"
+    },
+    {
+      "number": null,
+      "player": "q37vac",
+      "status": "loaned-out",
+      "otherClub": "Girona",
+      "otherTeam": "girona"
+    },
+    {
+      "number": null,
+      "player": "7jcn22",
+      "status": "loaned-out",
+      "otherClub": "Girona",
+      "otherTeam": "girona"
+    },
+    {
+      "number": null,
+      "player": "6h5kdj",
+      "status": "loaned-out",
+      "otherClub": "Cornellà"
+    },
+    {
+      "number": null,
+      "player": "rakd3w",
+      "status": "loaned-out",
+      "otherClub": "Lugo"
+    },
+    {
+      "number": null,
+      "player": "je7v8x",
+      "status": "loaned-out",
+      "otherClub": "Reims",
+      "otherTeam": "reims"
+    }
+  ]
+}

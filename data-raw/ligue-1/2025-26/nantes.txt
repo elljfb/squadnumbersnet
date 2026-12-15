@@ -1,0 +1,46 @@
+# source: https://it.wikipedia.org/wiki/Football_Club_de_Nantes_2025-2026
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Anthony Lopes|GK|Portugal|wiki=Anthony Lopes
+2|Ali Youssif|DF|Libya|wiki=Ali Youssef (footballer, born 2001)
+3|Nicolas Cozza|DF|France|wiki=Nicolas Cozza
+4|Abakar Sylla|DF|Ivory Coast|wiki=Abakar Sylla
+6|Chidozie Awaziem|DF|Nigeria|wiki=Chidozie Awaziem
+8|Johann Lepenant|MF|France|wiki=Johann Lepenant
+10|Matthis Abline|FW|France|wiki=Matthis Abline
+11|Bahereba Guirassy|FW|France|wiki=Herba Guirassy
+13|Francis Coquelin|MF|France|wiki=Francis Coquelin
+14|Amady Camara|FW|Mali|wiki=Amady Camara
+17|Dehmaine Tabibou|MF|France|wiki=Dehmaine Tabibou
+18|Fabien Centonze|DF|France|wiki=Fabien Centonze
+19|Youssef El-Arabi|FW|Morocco|wiki=Youssef El-Arabi
+20|Rémy Cabella|FW|France|wiki=Rémy Cabella
+21|Mohamed Kaba|MF|France|wiki=Mohamed Kaba
+22|Mathieu Acapandié|DF|Madagascar|wiki=Mathieu Acapandié
+24|Frédéric Guilbert|DF|France|wiki=Frédéric Guilbert
+26|Uroš Radaković|DF|Serbia|wiki=Uroš Radaković
+27|Deiver Machado|DF|Colombia|wiki=Deiver Machado
+28|Ibrahima Sissoko|MF|Mali|wiki=Ibrahima Sissoko
+30|Patrik Carlgren|GK|Sweden|wiki=Patrik Carlgren
+31|Mostafa Mohamed|FW|Egypt|wiki=Mostafa Mohamed (footballer)
+37|Ignatius Ganago|FW|Cameroon|wiki=Ignatius Ganago
+40|Lucas Bonelli|GK|France
+42|Moutanabi Bodiang|DF|France
+49|Junior Koné|FW|France
+50|Alexis Mirbach|GK|France
+52|Bahmed Deuff|MF|Mauritania|wiki=Bahmed Deuff
+66|Louis Leroux|MF|France|wiki=Louis Leroux
+69|Sacha Ziani|MF|France
+72|Sékou Doucouré|DF|Mali
+78|Tylel Tati|DF|France|wiki=Tylel Tati
+98|Kelvin Amian|DF|France|wiki=Kelvin Amian
+[left]
+5|Kwon Hyeok-kyu|MF|South Korea|wiki=Kwon Hyeok-kyu
+7|Hong Hyun-seok|MF|South Korea|wiki=Hong Hyun-seok
+15|Mayckel Lahdo|FW|Sweden|wiki=Mayckel Lahdo
+23|Adel Mahamoud|FW|Comoros|wiki=Adel Mahamoud
+80|Junior Mwanga|MF|France|wiki=Junior Mwanga
+90|Yassine Benhattab|MF|France|wiki=Yassine Benhattab
+93|Jean-Kévin Duverne|DF|Haiti|wiki=Jean-Kévin Duverne

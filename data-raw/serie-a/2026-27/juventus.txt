@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/Juventus_FC
+# verified: false
+# captain: Manuel Locatelli
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Kamil Grabara|GK|Poland|wiki=Kamil Grabara|club=VfL Wolfsburg
+2|Zeki Çelik|DF|Turkey|wiki=Zeki Çelik
+3|Bremer|DF|Brazil|wiki=Gleison Bremer
+4|Federico Gatti|DF|Italy|wiki=Federico Gatti
+5|Manuel Locatelli|MF|Italy|wiki=Manuel Locatelli
+6|Lloyd Kelly|DF|England|wiki=Lloyd Kelly
+7|Francisco Conceição|FW|Portugal|wiki=Francisco Conceição
+8|Teun Koopmeiners|MF|Netherlands|wiki=Teun Koopmeiners
+9|Randal Kolo Muani|FW|France|wiki=Randal Kolo Muani
+10|Kenan Yıldız|FW|Turkey|wiki=Kenan Yıldız
+11|Edon Zhegrova|FW|Kosovo|wiki=Edon Zhegrova
+12|Douglas Luiz|MF|Brazil|wiki=Douglas Luiz
+13|Jérémie Boga|FW|Ivory Coast|wiki=Jérémie Boga
+14|Arkadiusz Milik|FW|Poland|wiki=Arkadiusz Milik
+15|Pierre Kalulu|DF|France|wiki=Pierre Kalulu
+17|Kerim Alajbegović|MF|Bosnia and Herzegovina|wiki=Kerim Alajbegović
+18|Jeff Ekhator|FW|Italy|wiki=Jeff Ekhator
+19|Khéphren Thuram|MF|France|wiki=Khéphren Thuram
+20|Andrea Cambiaso|DF|Italy|wiki=Andrea Cambiaso
+22|Weston McKennie|MF|United States|wiki=Weston McKennie
+23|Carlo Pinsoglio|GK|Italy|wiki=Carlo Pinsoglio
+24|Daniele Rugani|DF|Italy|wiki=Daniele Rugani
+25|Guglielmo Vicario|GK|Italy|wiki=Guglielmo Vicario|club=Tottenham Hotspur
+26|Jhon Lucumí|DF|Colombia|wiki=Jhon Lucumí
+27|Nick Woltemade|FW|Germany|wiki=Nick Woltemade|club=Newcastle United
+29|Pape Matar Sarr|MF|Senegal|wiki=Pape Matar Sarr|club=Tottenham Hotspur
+31|Nico González|FW|Argentina|wiki=Nico González (footballer, born 1998)
+32|Juan Cabal|DF|Colombia|wiki=Juan Cabal
+33|Neto|GK|Brazil|wiki=Neto (footballer, born 1989)
+[loaned-out]
+-|Adin Ličina|MF|Germany|wiki=Adin Ličina|club=Cremonese
+-|Fabio Miretti|MF|Italy|wiki=Fabio Miretti|club=Beşiktaş
+-|Giacomo Faticanti|MF|Italy|wiki=Giacomo Faticanti|club=Avellino
+-|João Mário|DF|Portugal|wiki=João Mário (footballer, born 2000)|club=Fiorentina
+-|Jonas Rouhi|DF|Sweden|wiki=Jonas Rouhi|club=Carrarese
+-|Jonathan David|FW|Canada|wiki=Jonathan David|club=Atlético Madrid
+-|Loïs Openda|FW|Belgium|wiki=Loïs Openda|club=Lyon
+-|Michele Di Gregorio|GK|Italy|wiki=Michele Di Gregorio|club=Bournemouth
+-|Vasilije Adžić|MF|Montenegro|wiki=Vasilije Adžić|club=Sassuolo

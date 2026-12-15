@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_OGC_Nice_season
+# verified: false
+# captain: Didier Digard
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mouez Hassen|GK|France|wiki=Mouez Hassen
+3|Carlos Eduardo|MF|Brazil|wiki=Carlos Eduardo (footballer, born 1989)
+5|Kévin Gomis|DF|France|wiki=Kévin Gomis
+6|Didier Digard|MF|France|wiki=Didier Digard
+7|Julien Vercauteren|MF|Belgium|wiki=Julien Vercauteren
+8|Mahamane Traoré|MF|Mali|wiki=Mahamane Traoré
+9|Xavier Pentecôte|FW|France|wiki=Xavier Pentecôte
+10|Valentin Eysseric|MF|France|wiki=Valentin Eysseric
+11|Éric Bauthéac|MF|France|wiki=Éric Bauthéac
+13|Niklas Hult|MF|Sweden|wiki=Niklas Hult
+14|Alassane Pléa|MF|France|wiki=Alassane Pléa
+15|Grégoire Puel|DF|France|wiki=Grégoire Puel
+16|Simon Pouplin|GK|France|wiki=Simon Pouplin
+18|Neal Maupay|FW|France|wiki=Neal Maupay
+19|Jordan Amavi|DF|France|wiki=Jordan Amavi
+20|Souleymane Diawara|DF|Senegal|wiki=Souleymane Diawara
+21|Lloyd Palun|DF|Gabon|wiki=Lloyd Palun
+22|Nampalys Mendy|MF|France|wiki=Nampalys Mendy
+23|Alexy Bosetti|FW|France|wiki=Alexy Bosetti
+24|Mathieu Bodmer|MF|France|wiki=Mathieu Bodmer
+25|Romain Genevois|DF|Haiti|wiki=Romain Genevois
+27|Bryan Constant|FW|France|wiki=Bryan Constant
+28|Fabien Dao Castellana|MF|France|wiki=Fabien Dao Castellana
+30|Joris Delle|GK|France|wiki=Joris Delle
+31|Moussa M'Bow|DF|Senegal
+33|Albert Rafetraniaina|MF|France|wiki=Albert Rafetraniaina
+34|Sada Thioub|FW|France|wiki=Sada Thioub
+40|Yoan Cardinale|GK|France
+[loaned-out]
+-|Alexandre Mendy|FW|France|wiki=Alexandre Mendy (footballer, born 1994)|club=Nîmes Olympique
+-|Jérémy Pied|MF|France|wiki=Jérémy Pied|club=EA Guingamp
+-|Jordan Astier|FW|France|club=Fréjus Saint-Raphaël
+-|Lucas Rougeaux|DF|France|wiki=Lucas Rougeaux|club=Fréjus Saint-Raphaël

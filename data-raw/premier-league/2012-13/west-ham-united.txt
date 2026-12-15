@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_West_Ham_United_F.C._season
+# verified: false
+# captain: Kevin Nolan
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Winston Reid|DF|New Zealand|wiki=Winston Reid (footballer)
+2|Winston Reid|DF|New Zealand|wiki=Winston Reid
+3|George McCartney|DF|Northern Ireland|wiki=George McCartney (footballer)
+4|Kevin Nolan|MF|England|wiki=Kevin Nolan
+5|James Tomkins|DF|England|wiki=James Tomkins (footballer)
+7|Matt Jarvis|MF|England|wiki=Matt Jarvis
+8|Andy Carroll|FW|England|wiki=Andy Carroll|club=Liverpool
+8|Nicky Maynard|FW|England|wiki=Nicky Maynard
+9|Carlton Cole|FW|England|wiki=Carlton Cole
+10|Jack Collison|MF|Wales|wiki=Jack Collison
+11|Modibo Maiga|FW|Mali|wiki=Modibo Maiga
+11|Modibo Maïga|FW|Mali|wiki=Modibo Maïga
+12|Ricardo Vaz Te|FW|Portugal|wiki=Ricardo Vaz Te
+13|Stephen Henderson|GK|Republic of Ireland|wiki=Stephen Henderson (footballer, born 1988)
+14|Matthew Taylor|MF|England|wiki=Matthew Taylor (footballer, born 1981)
+15|Yossi Benayoun|MF|Israel|wiki=Yossi Benayoun
+16|Mark Noble|MF|England|wiki=Mark Noble
+17|Joey O'Brien|DF|Republic of Ireland|wiki=Joey O'Brien
+18|Emmanuel Pogatetz|DF|Austria|wiki=Emmanuel Pogatetz
+19|James Collins|DF|Wales|wiki=James Collins (footballer, born 1983)
+20|Guy Demel|DF|Ivory Coast|wiki=Guy Demel
+21|Mohamed Diamé|MF|Senegal|wiki=Mohamed Diamé
+22|Jussi Jääskeläinen|GK|Finland|wiki=Jussi Jääskeläinen
+23|Alou Diarra|MF|France|wiki=Alou Diarra
+26|Joe Cole|MF|England|wiki=Joe Cole
+27|Jordan Spence|DF|England|wiki=Jordan Spence
+29|Marouane Chamakh|FW|Morocco|wiki=Marouane Chamakh
+30|Raphael Spiegel|GK|Switzerland|wiki=Raphael Spiegel
+31|Wellington Paulista|FW|Brazil|wiki=Wellington Paulista
+32|Gary O'Neil|MF|England|wiki=Gary O'Neil
+33|Danny Potts|DF|England|wiki=Dan Potts (footballer)
+39|Dylan Tombides|FW|Australia|wiki=Dylan Tombides
+40|Matthias Fanimo|MF|England|wiki=Matthias Fanimo
+42|George Moncur|MF|England|wiki=George Moncur
+46|Robert Hall|FW|England|wiki=Robert Hall (footballer)
+47|Elliott Lee|FW|England|wiki=Elliott Lee
+[loaned-out]
+36|Ravel Morrison|MF|England|wiki=Ravel Morrison|club=Birmingham City

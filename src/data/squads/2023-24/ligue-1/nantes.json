@@ -1,0 +1,155 @@
+{
+  "season": "2023-24",
+  "competition": "ligue-1",
+  "team": "nantes",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_FC_Nantes_season",
+  "verified": false,
+  "captain": "dq6dz7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "cfnhj4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "3pm734",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kgme73",
+      "status": "squad",
+      "otherClub": "VfL Wolfsburg",
+      "otherTeam": "wolfsburg"
+    },
+    {
+      "number": 4,
+      "player": "v4zzdg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "dq6dz7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "gd5dxh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "8w8y3y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "xd9cgk",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ne3ge2",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "t2y85n",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jm3wzg",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 16,
+      "player": "rar352",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "v4csf2",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ykw2hz",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8jkffn",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "h7kgwp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "wvf2g5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "3vhd2t",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 25,
+      "player": "p8vqyj",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bdpz5m",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "zdpp2v",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "wa8xse",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "6v7anc",
+      "status": "squad",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    },
+    {
+      "number": 44,
+      "player": "tqwwd4",
+      "status": "squad"
+    },
+    {
+      "number": 71,
+      "player": "v9ydkg",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "x3jzhr",
+      "status": "squad",
+      "otherClub": "Sheffield United",
+      "otherTeam": "sheffield-united"
+    },
+    {
+      "number": 98,
+      "player": "mws4dc",
+      "status": "squad"
+    }
+  ]
+}

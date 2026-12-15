@@ -1,0 +1,180 @@
+{
+  "season": "2001-02",
+  "competition": "premier-league",
+  "team": "aston-villa",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Aston_Villa_F.C._season",
+  "verified": false,
+  "captain": "8e9vkd",
+  "entries": [
+    {
+      "number": 1,
+      "player": "x7qezb",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nwmz2g",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "m9bwjx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "va2b3w",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "6k4s3e",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2wqs8m",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "kqdffk",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "59s3fv",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "cs4xqq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8e9vkd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8nyns4",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "awhng5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "y4q7ra",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "kt6njd",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bwpzd3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2g9t7t",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "qzszph",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "x6tqwq",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7v9c99",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "a2mtgz",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4bq669",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "n6eprf",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "a3wsd7",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3c4azw",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "666c9b",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "hq4v7h",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "v4jg5b",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "p7mhk7",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cymxvb",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wfdrqk",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "qpjx9e",
+      "status": "left",
+      "otherClub": "Blackpool",
+      "otherTeam": "blackpool"
+    },
+    {
+      "number": 27,
+      "player": "gprcpr",
+      "status": "left",
+      "otherClub": "Bradford City",
+      "otherTeam": "bradford-city"
+    },
+    {
+      "number": 44,
+      "player": "dcy4md",
+      "status": "left",
+      "otherClub": "Ross County"
+    }
+  ]
+}

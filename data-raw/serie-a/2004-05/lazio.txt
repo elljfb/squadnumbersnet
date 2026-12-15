@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_SS_Lazio_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Angelo Peruzzi|GK|Italy|wiki=Angelo Peruzzi
+3|Leonardo Talamonti|DF|Argentina|wiki=Leonardo Talamonti
+4|Óscar López|DF|Spain|wiki=Óscar López Hernández
+5|Sebastiano Siviglia|DF|Italy|wiki=Sebastiano Siviglia
+6|Ousmane Dabo|MF|France|wiki=Ousmane Dabo
+7|Antonio Filippini|MF|Italy|wiki=Antonio Filippini
+8|Luciano Zauri|DF|Italy|wiki=Luciano Zauri
+9|Paolo Di Canio|FW|Italy|wiki=Paolo Di Canio
+10|César|MF|Brazil|wiki=César Aparecido Rodrigues
+11|Roberto Muzzi|FW|Italy|wiki=Roberto Muzzi
+13|Dino Baggio|MF|Italy|wiki=Dino Baggio
+14|Emanuele Filippini|MF|Italy|wiki=Emanuele Filippini
+15|Fabrizio Casazza|GK|Italy|wiki=Fabrizio Casazza
+16|Giuliano Giannichedda|MF|Italy|wiki=Giuliano Giannichedda
+17|Christian Manfredini|MF|Ivory Coast|wiki=Christian Manfredini
+18|Tommaso Rocchi|FW|Italy|wiki=Tommaso Rocchi
+19|Goran Pandev|FW|North Macedonia|wiki=Goran Pandev
+20|Fabio Liverani|MF|Italy|wiki=Fabio Liverani
+22|Massimo Oddo|DF|Italy|wiki=Massimo Oddo
+23|Paolo Negro|DF|Italy|wiki=Paolo Negro
+24|Fernando Couto|DF|Portugal|wiki=Fernando Couto
+25|Anthony Šerić|DF|Croatia|wiki=Anthony Šerić
+26|Esteban González|MF|Argentina|wiki=Esteban Nicolás González
+28|Matías Lequi|DF|Argentina|wiki=Matías Lequi
+29|Fabio Bazzani|FW|Italy|wiki=Fabio Bazzani
+31|Fabrizio Melara|MF|Italy|wiki=Fabrizio Melara
+33|Matteo Sereni|GK|Italy|wiki=Matteo Sereni
+34|Emiliano Corsi|MF|Italy
+41|Roberto Delgado|FW|Spain|wiki=Roberto Delgado (footballer)
+43|Simone Sannibale|DF|Italy|wiki=Simone Sannibale
+44|Claudio De Sousa|FW|Italy|wiki=Claudio De Sousa
+-|Alfonso Delgado|DF|Argentina
+-|Braian Robert|DF|Argentina|wiki=Braian Robert
+-|César Aparecido|DF|Brazil|wiki=César (footballer, born 1974)
+-|E.Corsi|MF|Italy
+-|Esteban Nicolás González|DF|Argentina|wiki=Esteban González (footballer, born 1978)
+-|Gimelli|DF|Italy
+-|Miguel Mea Vitali|MF|Venezuela|wiki=Miguel Mea Vitali
+-|Oscar López Hernández|DF|Argentina|wiki=Óscar López (footballer, born 1980)
+-|Sannibale|MF|Italy
+-|Simone Inzaghi|FW|Italy|wiki=Simone Inzaghi
+[left]
+-|Demetrio Albertini|MF|Italy|wiki=Demetrio Albertini|club=FC Barcelona

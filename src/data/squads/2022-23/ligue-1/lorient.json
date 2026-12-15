@@ -1,0 +1,141 @@
+{
+  "season": "2022-23",
+  "competition": "ligue-1",
+  "team": "lorient",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_FC_Lorient_season",
+  "verified": false,
+  "captain": "2qmgw5",
+  "entries": [
+    {
+      "number": 1,
+      "player": "7pmrzz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "xhj84w",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "rwxawp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rykbd7",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "tcrnj4",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "57qrwa",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ejmd7x",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "a6wyb7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "czhhzp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ykc6ph",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 15,
+      "player": "wd84xe",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2k6a7z",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "zkd572",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2qmgw5",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ejwn9d",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bvmvsq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "kcch4a",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 24,
+      "player": "xcpnk7",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tfpehq",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "zccqcg",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "9rpks6",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "dh4rqk",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "knnnr2",
+      "status": "squad",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 77,
+      "player": "7svxqx",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "d4vtxt",
+      "status": "squad"
+    }
+  ]
+}

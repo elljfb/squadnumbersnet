@@ -1,0 +1,84 @@
+{
+  "season": "1998-99",
+  "competition": "ligue-1",
+  "team": "lorient",
+  "source": "https://fr.wikipedia.org/wiki/Saison_1998-1999_du_FC_Lorient",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "py5bh5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "resy7p",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "hdxmft",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ske8jf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2zm263",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "h5gs7g",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "s282a8",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "3knzr8",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "j74z5m",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wb8ev9",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "79dmpa",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "8sdhw5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "pkakmd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "etge94",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "gxnxbd",
+      "status": "squad"
+    }
+  ]
+}

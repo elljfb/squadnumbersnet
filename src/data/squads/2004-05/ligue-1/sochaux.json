@@ -1,0 +1,239 @@
+{
+  "season": "2004-05",
+  "competition": "ligue-1",
+  "team": "sochaux",
+  "source": "https://en.wikipedia.org/wiki/2004%E2%80%9305_FC_Sochaux-Montb%C3%A9liard_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "q73qhm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "j85sgg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "2egvp9",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "jtmrqn",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5vthwj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jwwtb8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "hccr7z",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "g75e3j",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "33mpv6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "e2pxkn",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "h49j9a",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "tssjsp",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "2aket7",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ywd2gj",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "v2km69",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "zr2bf4",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "j92kr5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4bejr4",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5sa5zv",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jtvfsw",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "2w65d4",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "rdd5r5",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "5rt6dn",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "gevarc",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "p2tkw3",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xvahxh",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "h9tw3b",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "z6razp",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "qcenf2",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "xr4kmj",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "bkv5jm",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "mhywvx",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "jgr9tt",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "k83y4e",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "33389t",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "gtzycb",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "edgc9x",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "zk878n",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "x3x66b",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "eenvnt",
+      "status": "squad"
+    },
+    {
+      "number": 51,
+      "player": "d4psyg",
+      "status": "squad"
+    },
+    {
+      "number": 52,
+      "player": "6nb43e",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qmp4jp",
+      "status": "left",
+      "otherClub": "Guingamp",
+      "otherTeam": "guingamp"
+    },
+    {
+      "number": 7,
+      "player": "rrnkn7",
+      "status": "left",
+      "otherClub": "Istres",
+      "otherTeam": "istres"
+    },
+    {
+      "number": 19,
+      "player": "x7acwn",
+      "status": "left",
+      "otherClub": "Stade Brest"
+    }
+  ]
+}

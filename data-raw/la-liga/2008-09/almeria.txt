@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_UD_Almer%C3%ADa_season
+# verified: false
+# captain: José Ortiz
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Diego Alves|GK|Brazil|wiki=Diego Alves
+2|Bruno|DF|Spain|wiki=Bruno (footballer, born 1980)
+3|Guilherme Santos|DF|Brazil|wiki=Guilherme Santos (footballer, born 1988)
+5|Kalu Uche|FW|Nigeria|wiki=Kalu Uche
+6|Iriney|MF|Brazil|wiki=Iriney
+7|Miguel Ángel Nieto|MF|Spain|wiki=Miguel Ángel Nieto
+8|Albert Crusat|MF|Spain|wiki=Albert Crusat
+9|Álvaro Negredo|FW|Spain|wiki=Álvaro Negredo
+9|Esteban Solari|FW|Argentina|wiki=Esteban Solari
+10|José Ortiz|MF|Spain|wiki=José Ortiz Bernal
+11|Pablo Piatti|FW|Argentina|wiki=Pablo Piatti
+12|Chico|DF|Spain|wiki=Chico (footballer, born March 1987)
+13|Esteban|GK|Spain|wiki=Esteban (footballer)
+14|Julio Álvarez|MF|Spain|wiki=Julio Álvarez
+15|Corona|MF|Spain|wiki=Corona (footballer)
+16|Michel Macedo|DF|Brazil|wiki=Michel Macedo (footballer)
+17|Juanma Ortiz|MF|Spain|wiki=Juanma Ortiz (footballer, born 1982)
+18|Santiago Acasiete|DF|Peru|wiki=Santiago Acasiete
+21|Carlos García|DF|Spain|wiki=Carlos García (footballer, born 1984)
+22|Mané|DF|Spain|wiki=Mané (footballer, born 1981)
+23|Fernando Soriano|MF|Spain|wiki=Fernando Soriano
+24|Juanito|DF|Spain|wiki=Juanito (footballer, born 1980)
+25|Hernán Pellerano|DF|Argentina|wiki=Hernán Pellerano
+26|Álvaro|GK|Spain
+29|Ángel Trujillo|DF|Spain|wiki=Ángel Trujillo
+-|Antonio Cobos|MF|Spain
+-|Borja Prieto|MF|Spain
+-|Fran González|DF|Spain|wiki=Fran González (footballer, born 1989)
+-|Gabi Ramos|DF|Spain
+-|Javi Amaya|FW|Spain|wiki=Javi Amaya
+-|Javi Fernández|MF|Spain|wiki=Javi Fernández (footballer, born 1988)
+-|Javi López|FW|Spain|wiki=Javier López Muñoz
+-|José Galán|MF|Spain|wiki=José Galán
+-|Kike|FW|Spain|wiki=Kike (footballer, born July 1989)
+-|Natalio|FW|Spain|wiki=Natalio Lorenzo
+-|Pepe Vergara|MF|Spain|wiki=Pepe Vergara
+-|Trini|DF|Spain
+[loaned-out]
+-|David Rodríguez|FW|Spain|wiki=David Rodríguez (footballer, born 1986)|club=Celta Vigo
+-|Domingo Cisma|DF|Spain|wiki=Domingo Cisma|club=Numancia

@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Wolverhampton_Wanderers_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|Ki-Jana Hoever|DF|Netherlands|wiki=Ki-Jana Hoever
+3|Rayan Aït-Nouri ‡|DF|France
+5|Marçal|DF|Brazil|wiki=Fernando Marçal
+7|Pedro Neto|FW|Portugal|wiki=Pedro Neto
+8|Rúben Neves|MF|Portugal|wiki=Rúben Neves
+9|Raúl Jiménez|FW|Mexico|wiki=Raúl Jiménez
+10|Daniel Podence|FW|Portugal|wiki=Daniel Podence
+11|Rui Patrício|GK|Portugal|wiki=Rui Patrício
+12|Willian José ‡|FW|Brazil
+15|Willy Boly|DF|Ivory Coast|wiki=Willy Boly
+16|Conor Coady|DF|England|wiki=Conor Coady
+17|Fábio Silva|FW|Portugal|wiki=Fábio Silva (footballer, born 2002)
+18|Diogo Jota †|FW|Portugal
+18|Morgan Gibbs-White ¤|MF|England
+19|Jonny|DF|Spain|wiki=Jonny (footballer)
+20|Vitinha ‡|MF|Portugal
+21|John Ruddy|GK|England|wiki=John Ruddy
+22|Nélson Semedo|DF|Portugal|wiki=Nélson Semedo
+23|Patrick Cutrone ¤|FW|Italy
+26|Taylor Perry|MF|England|wiki=Taylor Perry
+27|Romain Saïss|MF|Morocco|wiki=Romain Saïss
+28|João Moutinho|MF|Portugal|wiki=João Moutinho
+29|Rúben Vinagre ¤|DF|Portugal
+32|Leander Dendoncker|MF|Belgium|wiki=Leander Dendoncker
+37|Adama Traoré|FW|Spain|wiki=Adama Traoré (footballer, born 1996)
+38|Meritan Shabani ¤|MF|Kosovo
+39|Luke Cundle|MF|England|wiki=Luke Cundle
+42|Lewis Richards|DF|Republic of Ireland
+49|Max Kilman|DF|England|wiki=Max Kilman
+54|Owen Otasowie|MF|United States|wiki=Owen Otasowie
+57|Nigel Lonwijk|DF|Netherlands|wiki=Nigel Lonwijk
+59|Oskar Buur ¤|DF|Denmark
+60|Theo Corbeanu|FW|Canada|wiki=Theo Corbeanu
+62|Andreas Søndergaard|GK|Denmark|wiki=Andreas Søndergaard
+64|Hugo Bueno|DF|Spain|wiki=Hugo Bueno (footballer, born 2002)
+75|Christian Marques|DF|Switzerland

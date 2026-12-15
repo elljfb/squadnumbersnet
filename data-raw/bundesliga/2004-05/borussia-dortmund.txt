@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Borussia_Dortmund_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Roman Weidenfeller|GK|Germany|wiki=Roman Weidenfeller
+3|Juan Fernández|DF|Argentina|wiki=Juan Fernández (footballer, born 1980)
+4|Christian Wörns|DF|Germany|wiki=Christian Wörns
+5|Sebastian Kehl|MF|Germany|wiki=Sebastian Kehl
+6|Florian Kringe|MF|Germany|wiki=Florian Kringe
+7|Guy Demel|DF|Ivory Coast|wiki=Guy Demel
+9|Jan Koller|FW|Czech Republic|wiki=Jan Koller
+10|Tomáš Rosický|MF|Czech Republic|wiki=Tomáš Rosický
+11|Otto Addo|MF|Ghana|wiki=Otto Addo
+12|Ewerthon|FW|Brazil|wiki=Ewerthon
+14|Ebi Smolarek|FW|Poland|wiki=Ebi Smolarek|club=Feyenoord
+15|Niclas Jensen|DF|Denmark|wiki=Niclas Jensen
+16|Sunday Oliseh|MF|Nigeria|wiki=Sunday Oliseh
+17|Dedê|DF|Brazil|wiki=Dedê
+18|Lars Ricken|MF|Germany|wiki=Lars Ricken
+19|Mehmet Akgün|MF|Turkey|wiki=Mehmet Akgün
+20|Malte Metzelder|DF|Germany|wiki=Malte Metzelder
+21|Christoph Metzelder|DF|Germany|wiki=Christoph Metzelder
+22|Marc-André Kruska|MF|Germany|wiki=Marc-André Kruska
+23|Ahmed Reda Madouni|DF|Algeria|wiki=Ahmed Reda Madouni
+24|David Odonkor|MF|Germany|wiki=David Odonkor
+26|Guillaume Warmuz|GK|France|wiki=Guillaume Warmuz
+28|André Bergdølmo|DF|Norway|wiki=André Bergdølmo
+29|Sascha Rammel|DF|Germany
+31|Patrick Kohlmann|DF|Republic of Ireland|wiki=Patrick Kohlmann
+33|Salvatore Gambino|MF|Germany|wiki=Salvatore Gambino
+34|Uwe Hünemeier|DF|Germany|wiki=Uwe Hünemeier
+35|Markus Brzenska|DF|Germany|wiki=Markus Brzenska
+36|Matthias Kleinsteiber|GK|Germany
+37|Mahir Sağlık|FW|Turkey|wiki=Mahir Sağlık
+39|Marcus Steegmann|FW|Germany|wiki=Marcus Steegmann
+40|Sören Pirson|GK|Germany|wiki=Sören Pirson
+41|Marc Heitmeier|MF|Germany|wiki=Marc Heitmeier
+[left]
+2|Evanílson|DF|Brazil|wiki=Evanílson (footballer, born 1975)|club=Atlético Mineiro
+25|Sahr Senesie|FW|Germany|wiki=Sahr Senesie|club=Grasshoppers
+30|Thiago|FW|Brazil|wiki=Anderson Thiago de Souza

@@ -1,0 +1,159 @@
+{
+  "season": "2001-02",
+  "competition": "serie-a",
+  "team": "atalanta",
+  "source": "https://it.wikipedia.org/wiki/Atalanta_Bergamasca_Calcio_2001-2002",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "2wv9c9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "3rq9zx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "5rhvdj",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "x6gk9g",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ekbjbr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "eqbchj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rdbczm",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "85c6pm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xe8hh3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jjtx8c",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "87kjw9",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "h9fs8r",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "j8xgh4",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "w99y8q",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "4r5r6p",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "rxd4rb",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "yfm8dy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3pvhfx",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "nvkr7v",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rxkfzs",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "4nnfag",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "q27cq7",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "mxhxbp",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "9q52x5",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "pgbw2v",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "sss8z6",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "xmd7h6",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "rz6es3",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6awyp7",
+      "status": "left"
+    },
+    {
+      "number": 25,
+      "player": "9z7qmc",
+      "status": "left"
+    }
+  ]
+}

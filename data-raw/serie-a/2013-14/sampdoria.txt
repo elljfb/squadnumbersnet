@@ -1,0 +1,46 @@
+# source: https://it.wikipedia.org/wiki/Unione_Calcio_Sampdoria_2013-2014
+# verified: false
+# captain: Daniele Gastaldello
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Angelo Da Costa|GK|Brazil|wiki=Angelo da Costa
+3|Andrea Costa|DF|Italy|wiki=Andrea Costa (footballer)
+4|Bartosz Salamon|DF|Poland|wiki=Bartosz Salamon
+5|Renan|MF|Brazil|wiki=Renan Garcia
+6|Matías Rodríguez|MF|Argentina|wiki=Matías Rodríguez (footballer, born 1986)
+7|Maxi López|FW|Argentina|wiki=Maxi López
+8|Shkodran Mustafi|DF|Germany|wiki=Shkodran Mustafi
+9|Stefano Okaka|FW|Italy|wiki=Stefano Okaka
+10|Nenad Krstičić|MF|Serbia|wiki=Nenad Krstičić
+11|Manolo Gabbiadini|FW|Italy|wiki=Manolo Gabbiadini
+12|Gianluca Sansone|FW|Italy|wiki=Gianluca Sansone
+13|Gaetano Berardi|DF|Switzerland|wiki=Gaetano Berardi
+14|Pedro Obiang|MF|Spain|wiki=Pedro Obiang
+15|Paweł Wszołek|MF|Poland|wiki=Paweł Wszołek
+17|Angelo Palombo|DF|Italy|wiki=Angelo Palombo
+19|Vasco Regini|DF|Italy|wiki=Vasco Regini
+21|Roberto Soriano|MF|Italy|wiki=Roberto Soriano
+22|Birkir Bjarnason|MF|Iceland|wiki=Birkir Bjarnason
+23|Éder|FW|Brazil|wiki=Éder (footballer, born 1986)
+28|Daniele Gastaldello|DF|Italy|wiki=Daniele Gastaldello
+29|Lorenzo De Silvestri|MF|Italy|wiki=Lorenzo De Silvestri
+30|Vincenzo Fiorillo|GK|Italy|wiki=Vincenzo Fiorillo
+31|Mattia Lombardo|MF|Italy
+32|Simone Dejori|DF|Italy
+33|Edoardo Oneto|FW|Italy
+34|Giovanni Fenati|MF|Italy
+35|Andrea Corsini|FW|Italy
+44|Michele Fornasier|DF|Italy|wiki=Michele Fornasier
+77|Alessio Sestu|MF|Italy|wiki=Alessio Sestu
+95|Wladimiro Falcone|GK|Italy|wiki=Wladimiro Falcone
+[left]
+7|Paolo Castellini|DF|Italy|wiki=Paolo Castellini
+9|Nicola Pozzi|FW|Italy|wiki=Nicola Pozzi
+20|Antonino Barillà|MF|Italy|wiki=Antonino Barillà
+25|Enzo Maresca|MF|Italy|wiki=Enzo Maresca
+27|Mirko Eramo|MF|Italy|wiki=Mirko Eramo
+33|Savvas Gentsoglou|MF|Greece|wiki=Savvas Gentsoglou
+35|Simon Poulsen|DF|Denmark|wiki=Simon Poulsen
+37|Andrea Petagna|FW|Italy|wiki=Andrea Petagna
+79|Davide Gavazzi|MF|Italy|wiki=Davide Gavazzi

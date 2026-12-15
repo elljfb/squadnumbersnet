@@ -1,0 +1,155 @@
+{
+  "season": "2000-01",
+  "competition": "ligue-1",
+  "team": "lens",
+  "source": "https://fr.wikipedia.org/wiki/Saison_2000-2001_du_Racing_Club_de_Lens",
+  "verified": false,
+  "captain": "x5n83n",
+  "entries": [
+    {
+      "number": 1,
+      "player": "3ekpp8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "x5n83n",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4qc25q",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "r5nh32",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6k6azq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nkner5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ns2m32",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mawjth",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "45rjyw",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fyq9vj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "d8j5xw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "e4zer2",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "qn4x86",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "wf5rqg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pnjmjv",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "yw3bwb",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "yf8jkc",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "tk8kwv",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "e9xn9f",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "r54wtb",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9e47j8",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "awyf5h",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "pyqcsy",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "d3thd4",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "sp6qsd",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "6fpsqr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "hc9by2",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "725yt8",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "yxh3fd",
+      "status": "squad"
+    }
+  ]
+}

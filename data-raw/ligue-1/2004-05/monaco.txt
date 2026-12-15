@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_AS_Monaco_FC_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Fabien Audard|GK|France|wiki=Fabien Audard|club=Lorient
+3|Patrice Evra|DF|France|wiki=Patrice Evra
+4|François Modesto|DF|France|wiki=François Modesto
+5|Diego Pérez|MF|Uruguay|wiki=Diego Pérez (footballer)
+6|Jaroslav Plašil|MF|Czech Republic|wiki=Jaroslav Plašil
+7|Lucas Bernardi|MF|Argentina|wiki=Lucas Bernardi
+8|Mohamed Kallon|FW|Sierra Leone|wiki=Mohamed Kallon
+9|Javier Saviola|FW|Argentina|wiki=Javier Saviola|club=Barcelona
+10|Javier Chevantón|FW|Uruguay|wiki=Javier Chevantón
+12|Joseph Dayo Oshadogan|DF|Italy|wiki=Joseph Dayo Oshadogan
+13|Maicon|DF|Brazil|wiki=Maicon Sisenando
+15|Akis Zikos|MF|Greece|wiki=Akis Zikos
+16|André Biancarelli|GK|France|wiki=André Biancarelli
+17|Jimmy Juan|MF|France|wiki=Jimmy Juan
+18|Shabani Nonda|FW|DR Congo|wiki=Shabani Nonda
+19|Sébastien Squillaci|DF|France|wiki=Sébastien Squillaci
+20|Arnaud Lescure|DF|France|wiki=Arnaud Lescure
+21|Pontus Farnerud|MF|Sweden|wiki=Pontus Farnerud
+22|David Gigliotti|FW|France|wiki=David Gigliotti
+24|Emmanuel Adebayor|FW|Togo|wiki=Emmanuel Adebayor
+25|Souleymane Camara|FW|Senegal|wiki=Souleymane Camara
+27|Julien Rodriguez|DF|France|wiki=Julien Rodriguez
+30|Flavio Roma|GK|Italy|wiki=Flavio Roma
+31|Olivier Veigneau|DF|France|wiki=Olivier Veigneau
+32|Gaël Givet|DF|France|wiki=Gaël Givet
+34|Marko Muslin|MF|France|wiki=Marko Muslin
+35|Hassan El Fakiri|MF|Norway|wiki=Hassan El Fakiri
+41|Nicolas Maurice-Belay|FW|France|wiki=Nicolas Maurice-Belay
+[loaned-out]
+-|Djibril Sidibé|MF|Mali|wiki=Djibril Sidibé (footballer, born 1982)|club=Bastia
+-|Laurent Lanteri|FW|France|wiki=Laurent Lanteri|club=Châteauroux
+-|Marco Ramos|DF|Portugal|wiki=Marco Ramos (footballer)|club=US Créteil
+-|Nicolas Hislen|MF|France|wiki=Nicolas Hislen|club=Lorient
+-|Sébastien Grax|FW|France|wiki=Sébastien Grax|club=Troyes

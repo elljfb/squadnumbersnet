@@ -1,0 +1,53 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Wolverhampton_Wanderers_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Wayne Hennessey|GK|Wales|wiki=Wayne Hennessey
+3|George Elokobi ¤|DF|Cameroon
+4|David Edwards|MF|Wales|wiki=David Edwards (footballer, born 1986)
+5|Richard Stearman|DF|England|wiki=Richard Stearman
+6|Jody Craddock|DF|England|wiki=Jody Craddock
+7|Michael Kightly ¤|MF|England
+8|Karl Henry|MF|England|wiki=Karl Henry
+9|Sylvan Ebanks-Blake|FW|England|wiki=Sylvan Ebanks-Blake
+10|Steven Fletcher|FW|Scotland|wiki=Steven Fletcher (footballer)
+11|Stephen Ward|DF|Republic of Ireland|wiki=Stephen Ward (footballer)
+12|Stephen Hunt|MF|Republic of Ireland|wiki=Stephen Hunt (footballer born 1981)
+13|Carl Ikeme ¤|GK|Nigeria
+14|c|DF|England|wiki=Captain (association football)
+15|Emmanuel Frimpong ‡|MF|Ghana
+16|Christophe Berra|DF|Scotland|wiki=Christophe Berra
+17|Matt Jarvis|MF|England|wiki=Matt Jarvis
+18|Sam Vokes ¤|FW|Wales
+19|Adam Hammill ¤|MF|England
+20|Nenad Milijaš|MF|Serbia|wiki=Nenad Milijaš
+21|Andy Keogh ¤ †|FW|Republic of Ireland
+21|Sébastien Bassong ‡|DF|Cameroon
+22|Eggert Jónsson|MF|Iceland|wiki=Eggert Jónsson
+22|Steven Mouyokolo ¤|DF|France
+23|Ronald Zubar|DF|Guadeloupe|wiki=Ronald Zubar
+24|Jamie O'Hara|MF|England|wiki=Jamie O'Hara (footballer)
+25|Danny Batth ¤|DF|England
+26|David Davis ¤|MF|England
+27|Sam Winnall ¤|FW|England
+28|Leigh Griffiths ¤|FW|Scotland
+29|Kevin Doyle|FW|Republic of Ireland|wiki=Kevin Doyle (footballer)
+30|Matt Doherty ¤|DF|Republic of Ireland
+31|Dorus de Vries|GK|Netherlands|wiki=Dorus de Vries
+32|Kevin Foley|DF|Republic of Ireland|wiki=Kevin Foley (footballer, born 1984)
+33|Stefan Maierhofer †|FW|Austria
+34|Adlène Guedioura ¤|MF|Algeria
+35|Jake Cassidy ¤|FW|Wales
+36|Scott Malone ¤ †|DF|England
+37|Anthony Forde|MF|Republic of Ireland|wiki=Anthony Forde (footballer)
+38|Louis Harris ¤|MF|England
+39|Michael Ihiekwe|DF|England|wiki=Michael Ihiekwe
+40|Ashley Hemmings ¤|FW|England
+41|Jack Price|MF|England|wiki=Jack Price (footballer born 1992)
+42|James Spray|FW|England|wiki=James Spray
+43|Jamie Reckord ¤|DF|England
+44|Nathaniel Mendez-Laing ¤|MF|England
+45|Aaron McCarey|GK|Republic of Ireland|wiki=Aaron McCarey
+46|Johnny Gorman|MF|Northern Ireland|wiki=Johnny Gorman
+47|Ethan Ebanks-Landell|DF|England|wiki=Ethan Ebanks-Landell
+48|Brian McGroary †|MF|Republic of Ireland

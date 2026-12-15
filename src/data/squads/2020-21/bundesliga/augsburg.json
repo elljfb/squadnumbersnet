@@ -1,0 +1,188 @@
+{
+  "season": "2020-21",
+  "competition": "bundesliga",
+  "team": "augsburg",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_FC_Augsburg_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "93wzgg",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "54xpgx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6ssss2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vp3t3t",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "sd35f3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6f94ht",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nt5bxf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "f4vsnf",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qq7529",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3782ht",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "d7nn3c",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jjr8de",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "v6trtw",
+      "status": "squad",
+      "otherClub": "Borussia Mönchengladbach",
+      "otherTeam": "borussia-monchengladbach"
+    },
+    {
+      "number": 19,
+      "player": "vzksdv",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5d6hra",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "xxqkx9",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "g5rstf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "yay4e5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "8yjn2b",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "fk7e6j",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "xnxbxz",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "v2bn4m",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "kcqbbg",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "fpt7yn",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "wwxe43",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "ee73jr",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "5ks5rc",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "dk3jzq",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "89knzp",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wr6dwn",
+      "status": "left",
+      "otherClub": "Lyngby"
+    },
+    {
+      "number": null,
+      "player": "f7mpkx",
+      "status": "left",
+      "otherClub": "FSV Zwickau"
+    },
+    {
+      "number": null,
+      "player": "g6a7hz",
+      "status": "left",
+      "otherClub": "Fortuna Düsseldorf",
+      "otherTeam": "fortuna-dusseldorf"
+    },
+    {
+      "number": null,
+      "player": "3w9qpn",
+      "status": "left",
+      "otherClub": "Wehen Wiesbaden"
+    },
+    {
+      "number": null,
+      "player": "keq7vk",
+      "status": "left",
+      "otherClub": "Arminia Bielefeld",
+      "otherTeam": "arminia-bielefeld"
+    }
+  ]
+}

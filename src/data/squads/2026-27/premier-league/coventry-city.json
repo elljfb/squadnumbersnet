@@ -1,0 +1,218 @@
+{
+  "season": "2026-27",
+  "competition": "premier-league",
+  "team": "coventry-city",
+  "asOf": "2026-09-16",
+  "source": "https://en.wikipedia.org/wiki/Coventry_City_F.C.",
+  "verified": false,
+  "captain": "jxexdj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "33tbk7",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "49rs29",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cm2r66",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "xxygkn",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "caqbnj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jxexdj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "76cwh7",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4zneyf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hrkksp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "h8dcjy",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ca6fvh",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "785knc",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 13,
+      "player": "5hhdm6",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8ej58b",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "axgbxh",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "txtwzj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "er2gbr",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "q3x2kn",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "md29td",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "j6h62k",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qb3f3y",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "asrnqd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tc2pd3",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "fnx5v3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "prf36b",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "vg94dt",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "myjcg9",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "x2qqrz",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "3gbhn4",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "9j99m2",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jyafas",
+      "status": "loaned-out",
+      "otherClub": "Sheffield United",
+      "otherTeam": "sheffield-united"
+    },
+    {
+      "number": 17,
+      "player": "4dcxbv",
+      "status": "loaned-out",
+      "otherClub": "Burton Albion"
+    },
+    {
+      "number": 33,
+      "player": "ehnvg4",
+      "status": "loaned-out",
+      "otherClub": "Académico de Viseu"
+    },
+    {
+      "number": 36,
+      "player": "brjnt6",
+      "status": "loaned-out",
+      "otherClub": "Walsall"
+    },
+    {
+      "number": 37,
+      "player": "bt86yc",
+      "status": "loaned-out",
+      "otherClub": "Westerlo"
+    },
+    {
+      "number": 41,
+      "player": "5w33jj",
+      "status": "loaned-out",
+      "otherClub": "Cambridge United"
+    },
+    {
+      "number": 49,
+      "player": "spg62a",
+      "status": "loaned-out",
+      "otherClub": "AFC Fylde"
+    },
+    {
+      "number": 52,
+      "player": "3b25gk",
+      "status": "loaned-out",
+      "otherClub": "Maidenhead United"
+    },
+    {
+      "number": 54,
+      "player": "k2bb8c",
+      "status": "loaned-out",
+      "otherClub": "Oxford United"
+    }
+  ]
+}

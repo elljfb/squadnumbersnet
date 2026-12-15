@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Real_Sociedad_season
+# verified: false
+# captain: Asier Illarramendi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Álex Remiro|GK|Spain|wiki=Álex Remiro
+2|Joseba Zaldúa|DF|Spain|wiki=Joseba Zaldúa
+3|Diego Llorente|DF|Spain|wiki=Diego Llorente
+4|Asier Illarramendi|MF|Spain|wiki=Asier Illarramendi
+5|Igor Zubeldia|MF|Spain|wiki=Igor Zubeldia
+6|Aritz Elustondo|DF|Spain|wiki=Aritz Elustondo
+7|Portu|MF|Spain|wiki=Portu
+8|Mikel Merino|MF|Spain|wiki=Mikel Merino
+9|Carlos Fernández|FW|Spain|wiki=Carlos Fernández (footballer, born 1996)
+9|Willian José|FW|Brazil|wiki=Willian José
+10|Mikel Oyarzabal|FW|Spain|wiki=Mikel Oyarzabal
+11|Adnan Januzaj|MF|Belgium|wiki=Adnan Januzaj
+12|Aihen Muñoz|DF|Spain|wiki=Aihen Muñoz
+13|Miguel Ángel Moyá|GK|Spain|wiki=Miguel Ángel Moyá
+14|Jon Guridi|MF|Spain|wiki=Jon Guridi
+15|Modibo Sagnan|DF|France|wiki=Modibo Sagnan
+16|Ander Guevara|MF|Spain|wiki=Ander Guevara
+17|Martín Merquelanz|MF|Spain|wiki=Martín Merquelanz
+18|Andoni Gorosabel|DF|Spain|wiki=Andoni Gorosabel
+19|Alexander Isak|FW|Sweden|wiki=Alexander Isak
+20|Nacho Monreal|DF|Spain|wiki=Nacho Monreal
+21|David Silva|MF|Spain|wiki=David Silva
+22|Ander Barrenetxea|FW|Spain|wiki=Ander Barrenetxea (footballer)
+23|Luca Sangalli|MF|Spain|wiki=Luca Sangalli
+24|Robin Le Normand|DF|France|wiki=Robin Le Normand
+25|Jon Bautista|FW|Spain|wiki=Jon Bautista
+26|Jon Pacheco|DF|Spain|wiki=Jon Pacheco
+28|Roberto López|MF|Spain|wiki=Roberto López Alcaide
+29|Robert Navarro|MF|Spain|wiki=Robert Navarro (footballer)
+30|Andoni Zubiaurre|GK|Spain
+33|Aritz Arambarri|DF|Spain|wiki=Aritz Arambarri
+36|Martín Zubimendi|MF|Spain|wiki=Martín Zubimendi
+37|Urko González|MF|Spain|wiki=Urko González
+[loaned-out]
+-|Andoni Zubiaurre|GK|Spain|wiki=Andoni Zubiaurre Dorronsoro|club=Cultural Leonesa
+-|Kévin Rodrigues|DF|Portugal|wiki=Kévin Rodrigues|club=Eibar
+-|Naïs Djouahra|MF|France|wiki=Naïs Djouahra|club=Mirandés

@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Toulouse_FC_season
+# verified: false
+# captain: Brecht Dejaegere
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Thomas Himeur|GK|France
+2|Rasmus Nicolaisen|DF|Denmark|wiki=Rasmus Nicolaisen
+3|Mikkel Desler|DF|Denmark|wiki=Mikkel Desler
+4|Anthony Rouault|DF|France|wiki=Anthony Rouault
+5|Denis Genreau|MF|Australia|wiki=Denis Genreau
+6|Zakaria Aboukhlal|MF|Morocco|wiki=Zakaria Aboukhlal
+7|Ado Onaiwu|FW|Japan|wiki=Ado Onaiwu
+8|Branco van den Boomen|MF|Netherlands|wiki=Branco van den Boomen
+9|Rhys Healey|FW|England|wiki=Rhys Healey
+10|Brecht Dejaegere|MF|Belgium|wiki=Brecht Dejaegere
+11|Yanis Begraoui|FW|France|wiki=Yanis Begraoui
+12|Issiaga Sylla|DF|Guinea|wiki=Issiaga Sylla
+13|Kléri Serber|MF|France|wiki=Kléri Serber
+13|Vincent Sierro|MF|Switzerland|wiki=Vincent Sierro
+14|Logan Costa|DF|Cape Verde|wiki=Logan Costa
+15|Gabriel Suazo|DF|Chile|wiki=Gabriel Suazo
+15|Tom Rapnouil|MF|France|wiki=Tom Rapnouil
+16|Kjetil Haug|GK|Norway|wiki=Kjetil Haug
+17|Stijn Spierings|MF|Netherlands|wiki=Stijn Spierings
+18|Oliver Zandén|DF|Sweden|wiki=Oliver Zandén
+19|Bafodé Diakité|DF|France|wiki=Bafodé Diakité
+19|Veljko Birmančević|MF|Serbia|wiki=Veljko Birmančević
+20|Junior Flemmings|FW|Jamaica|wiki=Junior Flemmings
+21|Rafael Ratão|FW|Brazil|wiki=Rafael Ratão
+22|Naatan Skyttä|MF|Finland|wiki=Naatan Skyttä
+23|Moussa Diarra|DF|Mali|wiki=Moussa Diarra (footballer, born 2000)
+24|Theocharis Tsingaras|MF|Greece|wiki=Theocharis Tsingaras
+26|Warren Kamanzi|DF|Norway|wiki=Warren Kamanzi
+27|Thijs Dallinga|FW|Netherlands|wiki=Thijs Dallinga
+28|Farès Chaïbi|MF|Algeria|wiki=Farès Chaïbi
+29|Nathan Ngoumou|MF|France|wiki=Nathan Ngoumou
+29|Said Hamulić|FW|Bosnia and Herzegovina|wiki=Said Hamulić
+30|Maxime Dupé|GK|France|wiki=Maxime Dupé
+31|Kévin Keben|DF|Cameroon|wiki=Kévin Keben
+32|Christian Mawissa|DF|France|wiki=Christian Mawissa
+50|Guillaume Restes|GK|France
+-|César Gelabert|MF|Spain|wiki=César Gelabert
+[loaned-out]
+-|Mamady Bangré|MF|Burkina Faso|wiki=Mamady Bangré|club=Quevilly-Rouen
+-|Sam Sanna|MF|France|wiki=Sam Sanna|club=Laval

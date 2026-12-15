@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Levante_UD_season
+# verified: false
+# captain: Adrián de la Fuente
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Pablo Campos|GK|Spain|wiki=Pablo Campos (Spanish footballer)
+2|Matías Moreno|DF|Argentina|wiki=Matías Moreno (footballer)|club=Fiorentina
+3|Alan Matturro|DF|Uruguay|wiki=Alan Matturro|club=Genoa
+4|Adrián de la Fuente|DF|Spain|wiki=Adrián de la Fuente
+5|Unai Elgezabal|DF|Spain|wiki=Unai Elgezabal
+6|Diego Pampín|DF|Spain|wiki=Diego Pampín
+7|Roger Brugué|FW|Spain|wiki=Roger Brugué
+8|Jon Ander Olasagasti|MF|Spain|wiki=Jon Ander Olasagasti
+9|Iván Romero|FW|Spain|wiki=Iván Romero (footballer, born 2001)
+10|Pablo Martínez|MF|Spain|wiki=Pablo Martínez (Spanish footballer)
+11|José Luis Morales|FW|Spain|wiki=José Luis Morales (footballer, born 1987)
+12|Unai Vencedor|MF|Spain|wiki=Unai Vencedor|club=Athletic Bilbao
+13|Mathew Ryan|GK|Australia|wiki=Mathew Ryan
+14|Ugo Raghouber|MF|France|wiki=Ugo Raghouber|club=Lille
+16|Kervin Arriaga|MF|Honduras|wiki=Kervin Arriaga
+17|Víctor García|DF|Spain|wiki=Víctor García (footballer, born 1997)
+18|Iker Losada|FW|Spain|wiki=Iker Losada|club=Real Betis
+19|Carlos Espí|FW|Spain|wiki=Carlos Espí
+20|Oriol Rey|MF|Spain|wiki=Oriol Rey
+21|Karl Etta Eyong|FW|Cameroon|wiki=Karl Etta Eyong
+22|Jeremy Toljan|DF|Germany|wiki=Jeremy Toljan
+23|Manu Sánchez|DF|Spain|wiki=Manu Sánchez (footballer, born 2000)|club=Celta Vigo
+24|Carlos Álvarez|MF|Spain|wiki=Carlos Álvarez (footballer, born 2003)
+27|Paco Cortés|MF|Spain|wiki=Paco Cortés
+32|Alejandro Primo|GK|Spain|wiki=Alejandro Primo
+55|Tay Abed|MF|Israel|wiki=Tay Abed
+[loaned-out]
+-|Dani Martín|GK|Spain|wiki=Dani Martín (footballer, born 2005)|club=Huesca
+-|Edgar Alcañiz|MF|Spain|wiki=Edgar Alcañiz|club=Cartagena
+-|Hugo Redón|MF|Spain|wiki=Hugo Redón|club=Teruel
+-|Jorge Cabello|DF|Spain|wiki=Jorge Cabello|club=Mirandés
+-|Víctor Fernández|FW|Spain|wiki=Víctor Fernández (footballer, born 2007)|club=Valencia Mestalla
+-|Xavi Grande|DF|Spain|wiki=Xavi Grande|club=Marítimo

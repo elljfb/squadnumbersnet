@@ -1,0 +1,212 @@
+{
+  "season": "2026-27",
+  "competition": "premier-league",
+  "team": "tottenham-hotspur",
+  "asOf": "2026-12-10",
+  "source": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+  "verified": false,
+  "captain": "7ekj44",
+  "entries": [
+    {
+      "number": 3,
+      "player": "ptmrgs",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "q32bd2",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qversp",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "awjpra",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "3ypcn7",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "e2bch2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "exnn3p",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "hdckhc",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2t4g9j",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "vkvaqy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qcz826",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "hfderm",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "qr65jv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "vvgvna",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "q37hp3",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6e3v6x",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "vga6gt",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hk7bgv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "p3kfar",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 23,
+      "player": "nwnzep",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "d5eb57",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 28,
+      "player": "2aernt",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ssj6jc",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "sjaezf",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "vj7wyd",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "7ekj44",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "zebk73",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "4yfeg7",
+      "status": "squad"
+    },
+    {
+      "number": 67,
+      "player": "hf28gh",
+      "status": "squad"
+    },
+    {
+      "number": 68,
+      "player": "s9a4z8",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "vrn39g",
+      "status": "loaned-out",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 25,
+      "player": "wfnpm4",
+      "status": "loaned-out",
+      "otherClub": "Sint-Truidense"
+    },
+    {
+      "number": 29,
+      "player": "8smf3v",
+      "status": "loaned-out",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 38,
+      "player": "h7yrjt",
+      "status": "loaned-out",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 47,
+      "player": "zzjhgk",
+      "status": "loaned-out",
+      "otherClub": "1. FC Köln",
+      "otherTeam": "koln"
+    },
+    {
+      "number": null,
+      "player": "g6a7hz",
+      "status": "loaned-out",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": null,
+      "player": "tez3mh",
+      "status": "loaned-out",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Coventry_City_F.C._season
+# verified: false
+# captain: Mustapha Hadji
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Magnus Hedman|GK|Sweden|wiki=Magnus Hedman
+2|Marc Edworthy|DF|England|wiki=Marc Edworthy
+3|Steve Froggatt|MF|England|wiki=Steve Froggatt
+4|Paul Williams|DF|England|wiki=Paul Williams (footballer, born 1971)
+5|Colin Hendry|DF|Scotland|wiki=Colin Hendry
+5|John Hartson|FW|Wales|wiki=John Hartson
+6|Richard Shaw|DF|England|wiki=Richard Shaw (footballer)
+7|David Thompson|MF|England|wiki=David Thompson (footballer, born 1977)
+8|Youssef Chippo|MF|Morocco|wiki=Youssef Chippo
+9|Cédric Roussel|FW|Belgium|wiki=Cédric Roussel
+10|Mustapha Hadji|MF|Morocco|wiki=Mustapha Hadji
+11|Ysrael Zúñiga|FW|Peru|wiki=Ysrael Zúñiga
+12|Paul Telfer|DF|Scotland|wiki=Paul Telfer (footballer)
+13|Chris Kirkland|GK|England|wiki=Chris Kirkland
+14|Carlton Palmer|MF|England|wiki=Carlton Palmer
+15|John Eustace|MF|England|wiki=John Eustace
+16|John Aloisi|FW|Australia|wiki=John Aloisi
+17|Gary Breen|DF|Republic of Ireland|wiki=Gary Breen
+18|Craig Bellamy|FW|Wales|wiki=Craig Bellamy
+19|Iván Guerrero|MF|Honduras|wiki=Iván Guerrero
+21|Gavin Strachan|MF|Scotland|wiki=Gavin Strachan
+22|Barry Quinn|DF|Republic of Ireland|wiki=Barry Quinn
+24|Marcus Hall|DF|England|wiki=Marcus Hall
+25|Barry Ferguson|MF|Republic of Ireland|wiki=Barry Ferguson (Irish footballer)
+26|Muhamed Konjić|DF|Bosnia and Herzegovina|wiki=Muhamed Konjić
+27|Stephen McPhee|FW|Scotland|wiki=Stephen McPhee
+28|Jay Bothroyd|FW|England|wiki=Jay Bothroyd
+32|Lee Carsley|MF|Republic of Ireland|wiki=Lee Carsley
+34|Alan Miller|GK|England|wiki=Alan Miller (footballer)|club=Blackburn Rovers
+37|Craig Strachan|MF|Scotland|wiki=Craig Strachan (footballer)
+41|Calum Davenport|DF|England|wiki=Calum Davenport
+42|Robert Betts|MF|England|wiki=Robert Betts
+[left]
+32|Daire Doyle|MF|Republic of Ireland|wiki=Daire Doyle|club=Kidderminster Harriers

@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Everton_F.C._season
+# verified: false
+# captain: Séamus Coleman
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jordan Pickford|GK|England|wiki=Jordan Pickford
+2|Mason Holgate|DF|England|wiki=Mason Holgate
+3|Leighton Baines|DF|England|wiki=Leighton Baines
+5|Michael Keane|DF|England|wiki=Michael Keane (footballer, born 1993)
+7|Richarlison|FW|Brazil|wiki=Richarlison
+8|Fabian Delph|MF|England|wiki=Fabian Delph
+9|Dominic Calvert-Lewin|FW|England|wiki=Dominic Calvert-Lewin
+10|Gylfi Sigurðsson|MF|Iceland|wiki=Gylfi Sigurðsson
+11|Theo Walcott|FW|England|wiki=Theo Walcott
+12|Lucas Digne|DF|France|wiki=Lucas Digne
+13|Yerry Mina|DF|Colombia|wiki=Yerry Mina
+14|Cenk Tosun|FW|Turkey|wiki=Cenk Tosun
+17|Alex Iwobi|FW|Nigeria|wiki=Alex Iwobi
+18|Morgan Schneiderlin|MF|France|wiki=Morgan Schneiderlin
+19|Djibril Sidibé|DF|France|wiki=Djibril Sidibé (footballer, born 1992)|club=Monaco
+20|Bernard|MF|Brazil|wiki=Bernard (footballer)
+20|Jonjoe Kenny|DF|England|wiki=Jonjoe Kenny
+21|André Gomes|MF|Portugal|wiki=André Gomes
+22|Maarten Stekelenburg|GK|Netherlands|wiki=Maarten Stekelenburg
+23|Séamus Coleman|DF|Republic of Ireland|wiki=Séamus Coleman
+25|Jean-Philippe Gbamin|MF|Ivory Coast|wiki=Jean-Philippe Gbamin
+26|Tom Davies|MF|England|wiki=Tom Davies (footballer, born 1998)
+27|Moise Kean|FW|Italy|wiki=Moise Kean
+27|Muhamed Bešić|MF|Bosnia and Herzegovina|wiki=Muhamed Bešić
+29|Oumar Niasse|FW|Senegal|wiki=Oumar Niasse
+29|Yannick Bolasie|FW|DR Congo|wiki=Yannick Bolasie
+30|Cuco Martina|DF|Curaçao|wiki=Cuco Martina
+31|João Virgínia|GK|Portugal|wiki=João Virgínia
+32|Jarrad Branthwaite|DF|England|wiki=Jarrad Branthwaite
+34|Beni Baningime|MF|DR Congo|wiki=Beni Baningime
+35|Dennis Adeniran|MF|England|wiki=Dennis Adeniran
+42|Anthony Gordon|FW|England|wiki=Anthony Gordon (footballer)
+49|Jonas Lössl|GK|Denmark|wiki=Jonas Lössl
+[loaned-out]
+20|Sandro Ramírez|FW|Spain|wiki=Sandro Ramírez|club=Valladolid
+25|Matthew Pennington|DF|England|wiki=Matthew Pennington|club=Hull City
+30|Kieran Dowell|MF|England|wiki=Kieran Dowell|club=Wigan Athletic

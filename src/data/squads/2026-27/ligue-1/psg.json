@@ -1,0 +1,162 @@
+{
+  "season": "2026-27",
+  "competition": "ligue-1",
+  "team": "psg",
+  "source": "https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC",
+  "verified": false,
+  "captain": "x35nwy",
+  "entries": [
+    {
+      "number": 2,
+      "player": "q9m5yc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "fsbh3w",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "x35nwy",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "4syran",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "kvykjr",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "m53b2y",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "frejr9",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "9aqbwa",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zxwdns",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "r3vjvw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "rbk6gb",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mqtcth",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "tr7kg2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "eex38b",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wjv742",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "b7db2b",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "6ndh2z",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "b4ywg9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ykdf4r",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ac5has",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "acs8wk",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "jdbpbw",
+      "status": "squad"
+    },
+    {
+      "number": 51,
+      "player": "jczxjz",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "dewgfa",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4p3w6w",
+      "status": "loaned-out",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": null,
+      "player": "3pftvt",
+      "status": "loaned-out",
+      "otherClub": "Dunkerque"
+    },
+    {
+      "number": null,
+      "player": "3458pn",
+      "status": "loaned-out",
+      "otherClub": "Montpellier",
+      "otherTeam": "montpellier"
+    },
+    {
+      "number": null,
+      "player": "b33ntj",
+      "status": "loaned-out",
+      "otherClub": "CD Nacional"
+    },
+    {
+      "number": null,
+      "player": "4pt2kg",
+      "status": "loaned-out",
+      "otherClub": "Pafos"
+    }
+  ]
+}

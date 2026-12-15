@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Real_Madrid_CF_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Keylor Navas|GK|Costa Rica|wiki=Keylor Navas
+2|Dani Carvajal|DF|Spain|wiki=Dani Carvajal
+3|Pepe|DF|Unknown|wiki=Pepe (footballer, born 1983)
+4|Sergio Ramos|DF|Spain|wiki=Sergio Ramos
+5|Raphaël Varane|DF|France|wiki=Raphaël Varane
+6|Nacho|DF|Spain|wiki=Nacho (footballer, born 1990)
+7|Cristiano Ronaldo|FW|Portugal|wiki=Cristiano Ronaldo
+8|Toni Kroos|MF|Germany|wiki=Toni Kroos
+9|Karim Benzema|FW|France|wiki=Karim Benzema
+10|James Rodríguez|MF|Colombia|wiki=James Rodríguez
+11|Gareth Bale|FW|Wales|wiki=Gareth Bale
+12|Marcelo|DF|Brazil|wiki=Marcelo (footballer, born 1988)
+13|Kiko Casilla|GK|Spain|wiki=Kiko Casilla
+14|Casemiro|MF|Brazil|wiki=Casemiro
+15|Fábio Coentrão|DF|Portugal|wiki=Fábio Coentrão
+16|Mateo Kovačić|MF|Croatia|wiki=Mateo Kovačić
+17|Lucas Vázquez|FW|Spain|wiki=Lucas Vázquez
+18|Mariano|FW|Dominican Republic|wiki=Mariano Díaz
+19|Luka Modrić|MF|Croatia|wiki=Luka Modrić
+20|Marco Asensio|FW|Spain|wiki=Marco Asensio
+21|Álvaro Morata|FW|Spain|wiki=Álvaro Morata
+22|Isco|MF|Spain|wiki=Isco
+23|Danilo|DF|Brazil|wiki=Danilo (footballer, born July 1991)
+25|Rubén Yáñez|GK|Spain|wiki=Rubén Yáñez
+26|Martin Ødegaard|MF|Norway|wiki=Martin Ødegaard
+27|Álvaro Tejero|DF|Spain|wiki=Álvaro Tejero
+29|Enzo Fernández|MF|France|wiki=Enzo Zidane

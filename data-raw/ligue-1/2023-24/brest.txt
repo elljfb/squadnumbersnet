@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Stade_Brestois_29_season
+# verified: false
+# captain: Brendan Chardonnet
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Bradley Locko|DF|France|wiki=Bradley Locko
+3|Lilian Brassier|DF|France|wiki=Lilian Brassier
+4|Achraf Dari|DF|Morocco|wiki=Achraf Dari
+5|Brendan Chardonnet|DF|France|wiki=Brendan Chardonnet
+7|Martín Satriano|FW|Uruguay|wiki=Martín Satriano|club=Inter Milan
+8|Hugo Magnetti|MF|France|wiki=Hugo Magnetti
+9|Steve Mounié|FW|Benin|wiki=Steve Mounié
+10|Romain Del Castillo|FW|France|wiki=Romain Del Castillo
+11|Axel Camblan|FW|France|wiki=Axel Camblan
+12|Luck Zogbé|DF|Ivory Coast
+14|Adrien Lebeau|FW|France|wiki=Adrien Lebeau
+16|Yan Marillat|GK|France|wiki=Yan Marillat
+18|Antonin Cartillier|DF|France|club=Monaco
+18|Hianga'a Mbock|MF|France|wiki=Hianga'a Mbock
+19|Jordan Amavi|DF|France|wiki=Jordan Amavi|club=Marseille
+20|Pierre Lees-Melou|MF|France|wiki=Pierre Lees-Melou
+21|Billal Brahimi|FW|Algeria|wiki=Billal Brahimi|club=Nice
+22|Jérémy Le Douaron|FW|France|wiki=Jérémy Le Douaron
+23|Kamory Doumbia|MF|Mali|wiki=Kamory Doumbia|club=Reims
+25|Julien Le Cardinal|DF|France|wiki=Julien Le Cardinal|club=Lens
+26|Mathias Pereira Lage|MF|Portugal|wiki=Mathias Pereira Lage
+27|Kenny Lala|DF|France|wiki=Kenny Lala
+28|Jonas Martin|MF|France|wiki=Jonas Martin
+30|Grégoire Coudert|GK|France|wiki=Grégoire Coudert
+33|Tommy Le Verge|DF|France|wiki=Tommy Le Verge
+40|Marco Bizot|GK|Netherlands|wiki=Marco Bizot
+45|Mahdi Camara|MF|France|wiki=Mahdi Camara
+70|Karamoko Dembélé|FW|England|wiki=Karamoko Dembélé
+[loaned-out]
+18|Hiang'a Mbock|MF|France|wiki=Hiang'a Mbock|club=Caen
+44|Josué Escartin|DF|France|club=Ajaccio
+97|Taïryk Arconte|FW|France|wiki=Taïryk Arconte|club=Rodez

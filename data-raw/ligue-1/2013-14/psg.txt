@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Thiago Silva
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Nicolas Douchez|GK|France|wiki=Nicolas Douchez
+2|Thiago Silva|DF|Brazil|wiki=Thiago Silva
+4|Yohan Cabaye|MF|France|wiki=Yohan Cabaye
+5|Marquinhos|DF|Brazil|wiki=Marquinhos
+6|Zoumana Camara|DF|France|wiki=Zoumana Camara
+7|Jérémy Ménez|MF|France|wiki=Jérémy Ménez
+8|Thiago Motta|MF|Italy|wiki=Thiago Motta
+9|Edinson Cavani|FW|Uruguay|wiki=Edinson Cavani
+10|Zlatan Ibrahimović|FW|Sweden|wiki=Zlatan Ibrahimović
+13|Alex|DF|Brazil|wiki=Alex (footballer, born June 1982)
+14|Blaise Matuidi|MF|France|wiki=Blaise Matuidi
+16|Mike Maignan|GK|France|wiki=Mike Maignan
+17|Maxwell|DF|Brazil|wiki=Maxwell (footballer, born 1981)
+21|Lucas Digne|DF|France|wiki=Lucas Digne
+22|Ezequiel Lavezzi|FW|Argentina|wiki=Ezequiel Lavezzi
+23|Gregory van der Wiel|DF|Netherlands|wiki=Gregory van der Wiel
+24|Marco Verratti|MF|Italy|wiki=Marco Verratti
+25|Adrien Rabiot|MF|France|wiki=Adrien Rabiot
+26|Christophe Jallet|DF|France|wiki=Christophe Jallet
+27|Javier Pastore|MF|Argentina|wiki=Javier Pastore
+29|Lucas Moura|MF|Brazil|wiki=Lucas Moura
+30|Salvatore Sirigu|GK|Italy|wiki=Salvatore Sirigu
+35|Hervin Ongenda|FW|France|wiki=Hervin Ongenda
+37|Kalifa Traoré|DF|Mali|wiki=Kalifa Traoré
+38|Kingsley Coman|MF|France|wiki=Kingsley Coman
+40|Mory Diaw|GK|France|wiki=Mory Diaw
+-|David Beckham|MF|England|wiki=David Beckham
+-|Diego Lugano|DF|Uruguay|wiki=Diego Lugano
+-|Kevin Gameiro|FW|France|wiki=Kevin Gameiro
+-|Loïck Landre|MF|France|wiki=Loïck Landre
+-|Mamadou Sakho|DF|France|wiki=Mamadou Sakho
+-|Ronan Le Crom|GK|France|wiki=Ronan Le Crom
+-|Siaka Tiéné|DF|Ivory Coast|wiki=Siaka Tiéné
+-|Sylvain Armand|DF|France|wiki=Sylvain Armand
+[loaned-out]
+-|Alphonse Areola|GK|France|wiki=Alphonse Areola|club=Lens
+-|Antoine Conte|DF|France|wiki=Antoine Conte|club=Reims
+-|Clément Chantôme|MF|France|wiki=Clément Chantôme|club=Toulouse
+-|Jean-Christophe Bahebeck|FW|France|wiki=Jean-Christophe Bahebeck|club=Valenciennes
+-|Jordan Ikoko|DF|France|wiki=Jordan Ikoko|club=Créteil
+-|Youssouf Sabaly|DF|France|wiki=Youssouf Sabaly|club=Evian

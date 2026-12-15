@@ -1,0 +1,170 @@
+{
+  "season": "2002-03",
+  "competition": "ligue-1",
+  "team": "lens",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_RC_Lens_season",
+  "verified": false,
+  "captain": "3ekpp8",
+  "entries": [
+    {
+      "number": 1,
+      "player": "3ekpp8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "x5n83n",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "qx6ef9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6fpsqr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "r5nh32",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "a3qha6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "e9xn9f",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4ex8jq",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xjxxgz",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "45rjyw",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "h5gs7g",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "e4zer2",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "e7ks4n",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9axzsp",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "sfkrm8",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "h7rfwz",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bdg6bd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5zd6z9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "5xakkz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "fsv7fj",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "6k6azq",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "gj5kn7",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "9e47j8",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "cw5qwk",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "g5a2kb",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3c5dks",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "xs844b",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "hc9by2",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "y2hcd3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "67kk9y",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "km5y8d",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "yxh3fd",
+      "status": "squad"
+    }
+  ]
+}

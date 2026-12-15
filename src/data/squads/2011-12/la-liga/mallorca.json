@@ -1,0 +1,105 @@
+{
+  "season": "2011-12",
+  "competition": "la-liga",
+  "team": "mallorca",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_RCD_Mallorca_season",
+  "verified": false,
+  "captain": "xdqy6s",
+  "entries": [
+    {
+      "number": 1,
+      "player": "nm6ncz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6r4r43",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "me2tp7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "39vk7k",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "46hgs2",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "sdjkbz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "c3wv2h",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "28tcdn",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "dpmztw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "d839tc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wfapek",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "7y6dyp",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "xdqy6s",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "csm9ky",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ca5rft",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "j9n7em",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ys6c3q",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rp73ap",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "f4e93k",
+      "status": "squad"
+    }
+  ]
+}

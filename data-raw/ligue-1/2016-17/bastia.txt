@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_SC_Bastia_season
+# verified: false
+# captain: Yannick Cahuzac
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Thomas Vincensini|GK|France|wiki=Thomas Vincensini
+2|Sadio Diallo|MF|Guinea|wiki=Sadio Diallo
+3|Nicolas Saint-Ruf|DF|France|wiki=Nicolas Saint-Ruf
+4|Abdelhamid El Kaoutari|DF|Morocco|wiki=Abdelhamid El Kaoutari|club=Palermo
+5|Sébastien Squillaci|DF|France|wiki=Sébastien Squillaci
+8|Gaël Danic|MF|France|wiki=Gaël Danic
+9|Florian Raspentino|FW|France|wiki=Florian Raspentino
+10|Allan Saint-Maximin|FW|France|wiki=Allan Saint-Maximin|club=Monaco
+11|Lenny Nangis|MF|France|wiki=Lenny Nangis|club=Lille
+12|Abdoulaye Keita|MF|Mali|wiki=Abdoulaye Keita (footballer, born 1994)
+14|Mehdi Mostefa|MF|Algeria|wiki=Mehdi Mostefa
+15|Prince Oniangué|MF|Congo|wiki=Prince Oniangué|club=Wolverhampton Wanderers
+16|Jean-Louis Leca|GK|France|wiki=Jean-Louis Leca
+17|Lindsay Rose|DF|France|wiki=Lindsay Rose|club=Lorient
+18|Yannick Cahuzac|MF|France|wiki=Yannick Cahuzac
+19|Axel Ngando|MF|France|wiki=Axel Ngando
+20|Pierre Bengtsson|DF|Sweden|wiki=Pierre Bengtsson|club=Mainz 05
+21|Geoffrey Acheampong|MF|Ghana|wiki=Geoffrey Acheampong
+22|Farid Boulaya|MF|France|wiki=Farid Boulaya
+23|Alexander Djiku|DF|France|wiki=Alexander Djiku
+25|Lassana Coulibaly|MF|Mali|wiki=Lassana Coulibaly
+27|Enzo Crivelli|FW|France|wiki=Enzo Crivelli|club=Bordeaux
+28|Florian Marange|DF|France|wiki=Florian Marange
+29|Gilles Cioni|DF|France|wiki=Gilles Cioni
+30|Alexis Thébaux|GK|France|wiki=Alexis Thébaux
+[loaned-out]
+-|Adrien Pianelli|DF|France|club=Tarbes
+-|Jerson Cabral|MF|Cape Verde|wiki=Jerson Cabral|club=Sparta Rotterdam
+-|Julien Benhaïm|MF|France|club=Engordany
+-|Julien Romain|FW|France|wiki=Julien Romain|club=Pau
+-|Lyes Houri|MF|France|wiki=Lyes Houri|club=Roda JC Kerkrade
+-|Paul Charruau|GK|France|wiki=Paul Charruau|club=Paris FC
+-|Pierre-Antoine Seghi|MF|France|club=Croix

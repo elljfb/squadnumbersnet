@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Levante_UD_season
+# verified: false
+# captain: Juanfran
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jesús|GK|Spain|wiki=Jesús Fernández Collado
+2|Iván López|DF|Spain|wiki=Iván López (footballer, born 1993)
+3|Toño|DF|Spain|wiki=Toño García (footballer, born 1989)
+4|David Navarro|DF|Spain|wiki=David Navarro (footballer)
+5|Simão Mate|MF|Mozambique|wiki=Simão Mate Junior
+6|Víctor Camarasa|MF|Spain|wiki=Víctor Camarasa
+7|Verza|MF|Spain|wiki=Verza (footballer)
+8|Jefferson Lerma|MF|Colombia|wiki=Jefferson Lerma|club=Atlético Huila
+10|Rubén García|MF|Spain|wiki=Rubén García Santos
+11|José Luis Morales|MF|Spain|wiki=José Luis Morales Nogales
+12|Juanfran|DF|Spain|wiki=Juanfran (footballer, born 1976)
+13|Rubén|GK|Spain|wiki=Rubén Iván Martínez
+14|Roger Martí|FW|Spain|wiki=Roger Martí
+15|Nikolaos Karabelas|DF|Greece|wiki=Nikolaos Karabelas
+16|Ángel Trujillo|DF|Spain|wiki=Ángel Trujillo
+17|Jordi Xumetra|MF|Spain|wiki=Jordi Xumetra
+18|Víctor|FW|Spain|wiki=Víctor Casadesús
+19|Pedro López|DF|Spain|wiki=Pedro López Muñoz
+20|Deyverson|FW|Brazil|wiki=Deyverson
+21|Giuseppe Rossi|FW|Italy|wiki=Giuseppe Rossi|club=Fiorentina
+22|José Mari|MF|Spain|wiki=José Mari (footballer, born 1987)
+23|Nabil Ghilas|FW|Algeria|wiki=Nabil Ghilas|club=Porto
+24|Zouhair Feddal|DF|Morocco|wiki=Zouhair Feddal
+25|Diego Mariño|GK|Spain|wiki=Diego Mariño
+[loaned-out]
+-|Jason|MF|Spain|wiki=Jason Remeseiro|club=Albacete
+-|Rafael Martins|FW|Brazil|wiki=Rafael Martins (footballer, born 1989)|club=Moreirense

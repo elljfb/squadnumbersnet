@@ -1,0 +1,48 @@
+# source: https://it.wikipedia.org/wiki/Cagliari_Calcio_2007-2008
+# verified: false
+# captain: Diego Luis López
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+2|Davide Marchini|MF|Italy|wiki=Davide Marchini
+3|Cristiano Del Grosso|DF|Italy|wiki=Cristiano Del Grosso
+4|Luca Capecchi|GK|Italy|wiki=Luca Capecchi
+5|Daniele Conti|MF|Italy|wiki=Daniele Conti
+6|Diego Luis López|DF|Uruguay|wiki=Diego López (footballer, born August 1974)
+7|Andrea Cossu|MF|Italy|wiki=Andrea Cossu (footballer, born 1980)
+8|Davide Biondini|MF|Italy|wiki=Davide Biondini
+9|Robert Acquafresca|FW|Italy|wiki=Robert Acquafresca
+10|Pasquale Foggia|MF|Italy|wiki=Pasquale Foggia
+12|Jan Koprivec|GK|Slovenia|wiki=Jan Koprivec
+13|Marco Storari|GK|Italy|wiki=Marco Storari
+14|Francesco Pisano|DF|Italy|wiki=Francesco Pisano
+15|Sebastián Rosano|MF|Uruguay|wiki=Sebastián Rosano
+18|Andrea Parola|MF|Italy|wiki=Andrea Parola
+19|Joaquín Larrivey|FW|Argentina|wiki=Joaquín Larrivey
+20|Paolo Bianco|DF|Italy|wiki=Paolo Bianco
+21|Michele Canini|DF|Italy|wiki=Michele Canini
+22|Vitor Gomes Silva|MF|Portugal|wiki=Vítor Gomes
+23|Michele Fini|MF|Italy|wiki=Michele Fini
+24|Rijat Shala|MF|Switzerland|wiki=Rijat Shala
+25|Rafael Acosta|MF|Venezuela|wiki=Rafael Acosta (Venezuelan footballer)
+26|Marco Mancosu|MF|Italy|wiki=Marco Mancosu
+27|Jeda|FW|Brazil|wiki=Jeda (footballer)
+28|Daniele Magliocchetti|DF|Italy|wiki=Daniele Magliocchetti
+29|Michele Ferri|DF|Italy|wiki=Michele Ferri
+30|Daniele Ragatzu|FW|Italy|wiki=Daniele Ragatzu
+31|Alessandro Agostini|DF|Italy|wiki=Alessandro Agostini
+32|Alessandro Matri|FW|Italy|wiki=Alessandro Matri
+33|Enrico Cotza|MF|Italy
+34|Davide Meloni|MF|Italy
+35|Davide Puddu|DF|Italy
+36|Alessandro Dettori|MF|Italy
+37|Claudio Herrera|DF|Uruguay
+38|Giacomo Garau|DF|Italy
+39|Mauro Vigorito|GK|Italy|wiki=Mauro Vigorito
+-|Ivica Guberac|MF|Slovenia|wiki=Ivica Guberac
+[left]
+1|Vincenzo Marruocco|GK|Italy|wiki=Vincenzo Marruocco
+4|Alessandro Budel|MF|Italy|wiki=Alessandro Budel
+7|Antonino D'Agostino|MF|Italy|wiki=Antonino D'Agostino
+16|Marco Fortin|GK|Italy|wiki=Marco Fortin
+22|Joe Bizera|DF|Uruguay|wiki=Joe Bizera

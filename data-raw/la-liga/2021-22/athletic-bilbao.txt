@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Athletic_Bilbao_season
+# verified: false
+# captain: Iker Muniain
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Unai Simón|GK|Spain|wiki=Unai Simón
+2|Álex Petxarroman|DF|Spain|wiki=Álex Petxarroman
+3|Unai Núñez|DF|Spain|wiki=Unai Núñez
+4|Iñigo Martínez|DF|Spain|wiki=Iñigo Martínez
+5|Yeray Álvarez|DF|Spain|wiki=Yeray Álvarez
+6|Mikel Vesga|MF|Spain|wiki=Mikel Vesga
+7|Álex Berenguer|FW|Spain|wiki=Álex Berenguer
+8|Oihan Sancet|MF|Spain|wiki=Oihan Sancet
+9|Iñaki Williams|FW|Spain|wiki=Iñaki Williams
+10|Iker Muniain|FW|Spain|wiki=Iker Muniain
+11|Jon Morcillo|FW|Spain|wiki=Jon Morcillo
+12|Daniel Vivian|DF|Spain|wiki=Daniel Vivian (footballer)
+13|Jokin Ezkieta|GK|Spain|wiki=Jokin Ezkieta
+14|Dani García|MF|Spain|wiki=Dani García (footballer, born 1990)
+15|Iñigo Lekue|DF|Spain|wiki=Iñigo Lekue
+16|Unai Vencedor|MF|Spain|wiki=Unai Vencedor
+17|Yuri Berchiche|DF|Spain|wiki=Yuri Berchiche
+18|Óscar de Marcos|MF|Spain|wiki=Óscar de Marcos
+19|Oier Zarraga|MF|Spain|wiki=Oier Zarraga
+20|Asier Villalibre|FW|Spain|wiki=Asier Villalibre
+21|Ander Capa|DF|Spain|wiki=Ander Capa
+22|Raúl García|FW|Spain|wiki=Raúl García (footballer, born 1986)
+23|Peru Nolaskoain|DF|Spain|wiki=Peru Nolaskoain
+24|Mikel Balenziaga|DF|Spain|wiki=Mikel Balenziaga
+26|Julen Agirrezabala|GK|Spain|wiki=Julen Agirrezabala
+30|Nico Williams|FW|Spain|wiki=Nico Williams
+31|Aitor Paredes|DF|Spain|wiki=Aitor Paredes
+32|Beñat Prados|MF|Spain|wiki=Beñat Prados
+33|Nico Serrano|FW|Spain|wiki=Nico Serrano
+34|Juan Artola|FW|Spain|wiki=Juan Artola (footballer, born 2000)
+[loaned-out]
+-|Imanol García de Albéniz|DF|Spain|wiki=Imanol García de Albéniz|club=Mirandés
+-|Iñigo Córdoba|FW|Spain|wiki=Iñigo Córdoba|club=Go Ahead Eagles
+-|Iñigo Vicente|FW|Spain|wiki=Iñigo Vicente|club=Mirandés

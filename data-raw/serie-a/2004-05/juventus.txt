@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Juventus_FC_season
+# verified: false
+# captain: Alessandro Del Piero
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gianluigi Buffon|GK|Italy|wiki=Gianluigi Buffon
+2|Ciro Ferrara|DF|Italy|wiki=Ciro Ferrara
+3|Alessio Tacchinardi|MF|Italy|wiki=Alessio Tacchinardi
+4|Paolo Montero|DF|Uruguay|wiki=Paolo Montero
+5|Igor Tudor|MF|Croatia|wiki=Igor Tudor
+6|Nicola Legrottaglie|DF|Italy|wiki=Nicola Legrottaglie
+7|Gianluca Pessotto|DF|Italy|wiki=Gianluca Pessotto
+8|Emerson|MF|Brazil|wiki=Emerson (footballer, born 1976)
+9|Miccoli|FW|Italy|wiki=Fabrizio Miccoli
+9|Zlatan Ibrahimović|FW|Sweden|wiki=Zlatan Ibrahimović
+10|Alessandro Del Piero|FW|Italy|wiki=Alessandro Del Piero
+11|Pavel Nedvěd|MF|Czech Republic|wiki=Pavel Nedvěd
+13|Mark Iuliano|DF|Italy|wiki=Mark Iuliano
+15|Alessandro Birindelli|DF|Italy|wiki=Alessandro Birindelli
+16|Mauro Camoranesi|MF|Italy|wiki=Mauro Camoranesi
+17|David Trezeguet|FW|France|wiki=David Trezeguet
+18|Stephen Appiah|MF|Ghana|wiki=Stephen Appiah
+19|Gianluca Zambrotta|DF|Italy|wiki=Gianluca Zambrotta
+20|Manuele Blasi|MF|Italy|wiki=Manuele Blasi
+21|Lilian Thuram|DF|France|wiki=Lilian Thuram
+22|Landry Bonnefoi|GK|France|wiki=Landry Bonnefoi
+23|Olivier Kapo|FW|France|wiki=Olivier Kapo
+24|Rubén Olivera|MF|Uruguay|wiki=Rubén Olivera
+25|Marcelo Zalayeta|FW|Uruguay|wiki=Marcelo Zalayeta
+27|Jonathan Zebina|DF|France|wiki=Jonathan Zebina
+28|Fabio Cannavaro|DF|Italy|wiki=Fabio Cannavaro
+30|Adrian Mutu|FW|Romania|wiki=Adrian Mutu
+33|Antonio Chimenti|GK|Italy|wiki=Antonio Chimenti
+34|Andrea Masiello|DF|Italy|wiki=Andrea Masiello
+36|Paolo De Ceglie|MF|Italy|wiki=Paolo De Ceglie
+37|Rej Volpato|FW|Italy|wiki=Rej Volpato

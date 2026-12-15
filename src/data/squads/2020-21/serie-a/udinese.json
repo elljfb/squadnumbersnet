@@ -1,0 +1,271 @@
+{
+  "season": "2020-21",
+  "competition": "serie-a",
+  "team": "udinese",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Udinese_Calcio_season",
+  "verified": false,
+  "captain": "n7b4hs",
+  "entries": [
+    {
+      "number": 1,
+      "player": "q6fv9z",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ekhcfb",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9bdq9g",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "anwjn9",
+      "status": "squad",
+      "otherClub": "AZ"
+    },
+    {
+      "number": 6,
+      "player": "2k6a7z",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "zsngns",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "wbrbh7",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "m57xsb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "n7b4hs",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "j94hyx",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qgjs6s",
+      "status": "squad",
+      "otherClub": "SPAL",
+      "otherTeam": "spal"
+    },
+    {
+      "number": 15,
+      "player": "8n7y3w",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "namhcf",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "c546r5",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "vtv6wy",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "z6fjzv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fjbxjy",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qrm35n",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 29,
+      "player": "f8tsz3",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "hj35km",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "v6e8cy",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "rssfeq",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "8gsgq3",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "84zqfg",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "m3setj",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "p3vypg",
+      "status": "squad"
+    },
+    {
+      "number": 64,
+      "player": "eak63a",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "nzppx9",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "2pv8hp",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "64fcrf",
+      "status": "squad"
+    },
+    {
+      "number": 96,
+      "player": "yg3j2b",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "99bt3w",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ma54xn",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "dqg3jz",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": null,
+      "player": "y3h28e",
+      "status": "loaned-out",
+      "otherClub": "Hellas Verona",
+      "otherTeam": "hellas-verona"
+    },
+    {
+      "number": null,
+      "player": "afbwwc",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "9656p6",
+      "status": "loaned-out",
+      "otherClub": "Carrarese"
+    },
+    {
+      "number": null,
+      "player": "8ww9pt",
+      "status": "loaned-out",
+      "otherClub": "Ceará"
+    },
+    {
+      "number": null,
+      "player": "866rfa",
+      "status": "loaned-out",
+      "otherClub": "Cjarlins Muzane"
+    },
+    {
+      "number": null,
+      "player": "t8qhyt",
+      "status": "loaned-out",
+      "otherClub": "FC Slavoj Vyšehrad"
+    },
+    {
+      "number": null,
+      "player": "qwtbzj",
+      "status": "loaned-out",
+      "otherClub": "Charleroi"
+    },
+    {
+      "number": null,
+      "player": "s54shs",
+      "status": "loaned-out",
+      "otherClub": "Piacenza",
+      "otherTeam": "piacenza"
+    },
+    {
+      "number": null,
+      "player": "fqy754",
+      "status": "loaned-out",
+      "otherClub": "Juventus U23"
+    },
+    {
+      "number": null,
+      "player": "dzjw3q",
+      "status": "loaned-out",
+      "otherClub": "Amiens",
+      "otherTeam": "amiens"
+    },
+    {
+      "number": null,
+      "player": "acr573",
+      "status": "loaned-out",
+      "otherClub": "Ascoli",
+      "otherTeam": "ascoli"
+    },
+    {
+      "number": null,
+      "player": "ksddre",
+      "status": "loaned-out",
+      "otherClub": "Empoli",
+      "otherTeam": "empoli"
+    },
+    {
+      "number": null,
+      "player": "4c4p42",
+      "status": "loaned-out",
+      "otherClub": "SC Paderborn",
+      "otherTeam": "paderborn"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+# source: https://it.wikipedia.org/wiki/Football_Club_de_Metz_2000-2001
+# verified: false
+# captain: Sylvain Kastendeuch
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Faryd Mondragón|GK|Colombia|wiki=Faryd Mondragón
+2|Pascal Pierre|DF|France|wiki=Pascal Pierre
+3|Philippe Gaillot|DF|France|wiki=Philippe Gaillot (footballer)
+4|Sébastien Schemmel|DF|France|wiki=Sébastien Schemmel
+5|Sylvain Kastendeuch|DF|France|wiki=Sylvain Kastendeuch
+6|Mario Espartero|MF|France
+7|Ludovic Asuar|MF|France|wiki=Ludovic Asuar
+8|Christophe Bastien|MF|France
+9|Serhij Skačenko|FW|Ukraine|wiki=Serhiy Skachenko
+10|Frédéric Meyrieu|MF|France|wiki=Frédéric Meyrieu
+11|Patricio D'Amico|FW|Argentina|wiki=Patricio D'Amico
+12|Grégory Proment|MF|France|wiki=Grégory Proment
+13|Gunter van Handenhoven|MF|Belgium|wiki=Gunter Van Handenhoven
+14|Geoffray Toyes|DF|France|wiki=Geoffray Toyes
+15|Tressor Moreno|FW|Colombia|wiki=Tressor Moreno
+16|David Klein|GK|France
+17|Djima Oyawolé|FW|Togo|wiki=Djima Oyawolé
+18|Sylvain Marchal|DF|France|wiki=Sylvain Marchal
+19|Stéphane Morisot|DF|France
+20|Jonathan Jäger|FW|France|wiki=Jonathan Jäger
+21|Oumar Sané|MF|Senegal
+22|Grégory Leca|MF|France|wiki=Grégory Leca
+23|Stéphane Borbiconi|DF|France|wiki=Stéphane Borbiconi
+24|Schumann Bah|DF|Guinea|wiki=Almamy Schuman Bah
+25|Danny Boffin|MF|Belgium|wiki=Danny Boffin
+25|Didier Lang|DF|France
+26|David Régis|DF|United States
+27|Gérald Baticle|MF|France|wiki=Gérald Baticle
+28|Loïc Mouny|DF|France
+29|Éric Hassli|FW|France|wiki=Eric Hassli
+30|Johan Liebus|GK|France
+31|Vinh Long Willemin|DF|France
+32|Mbemba Sylla|DF|Guinea
+33|Daniel Gomez|FW|France|wiki=Daniel Gomez (footballer, born 1979)
+34|Kasım Yıldız|DF|Turkey
+35|Alexandre Frutos|MF|France
+36|Olivier Robin|GK|France
+37|Sébastien Chabbert|GK|France|wiki=Sébastien Chabbert
+38|Ensar Arifović|FW|Bosnia and Herzegovina|wiki=Ensar Arifović
+-|Yannick Suzanne|GK|France

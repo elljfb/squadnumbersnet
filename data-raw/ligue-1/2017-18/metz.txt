@@ -1,0 +1,61 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2017-2018_du_FC_Metz
+# verified: false
+# captain: Milan Biševac
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Justine Lerond|GK|France
+1|Thomas Didillon|GK|France|wiki=Thomas Didillon-Hödl
+2|Pauline Dechilly|DF|France|wiki=Pauline Dechilly
+3|Fallou Diagne|DF|Senegal|wiki=Fallou Diagne
+4|Georges Mandjeck|MF|Cameroon|wiki=Georges Mandjeck
+5|Gerónimo Poblete|MF|Argentina|wiki=Gerónimo Poblete
+6|Marème Yally|MF|Senegal
+6|Milan Biševac|DF|Serbia|wiki=Milan Biševac
+7|Adeline Janela|MF|France
+7|Ibrahima Niane|FW|Senegal|wiki=Ibrahima Niane
+8|Melissa Godart|MF|France
+8|Yann Jouffre|MF|France|wiki=Yann Jouffre
+9|Nolan Roux|FW|France|wiki=Nolan Roux
+9|Valérie Sanderson|FW|Canada
+10|Christy Gavory|MF|France
+10|Danijel Milicevic|MF|Bosnia and Herzegovina|wiki=Danijel Milićević
+11|Maureen Bigot|MF|France
+11|Opa Nguette|FW|Senegal|wiki=Opa Nguette
+12|Dounia Benabdelhak|MF|France
+12|Matthieu Udol|DF|France|wiki=Matthieu Udol
+13|Ablie Jallow|MF|Gambia|wiki=Ablie Jallow
+14|Léa Khelifi|MF|France
+14|Lemouya Goudiaby|MF|Senegal
+15|Vahid Selimovic|DF|Luxembourg
+16|Amandine Audia|GK|France
+16|Eiji Kawashima|GK|Japan|wiki=Eiji Kawashima
+17|Elodie Martins|MF|France
+17|Matthieu Dossevi|MF|Togo|wiki=Matthieu Dossevi
+18|Célia Rigaud|DF|France
+18|Vincent Thill|MF|Luxembourg|wiki=Vincent Thill
+19|Florent Mollet|MF|France|wiki=Florent Mollet
+19|Selen Altunkulak|MF|Turkey
+20|Julian Palmieri|DF|France|wiki=Julian Palmieri
+20|Justine Rougemont|FW|France
+21|Mathilde Dijon|DF|France
+21|Moussa Niakhaté|DF|France|wiki=Moussa Niakhaté
+22|Eléa Schoch|MF|France
+22|Farid Boulaya|FW|Algeria|wiki=Farid Boulaya
+23|Chris Philipps|DF|Luxembourg|wiki=Chris Philipps
+24|Océane Gutenkauf|DF|France
+24|Renaud Cohade|MF|France|wiki=Renaud Cohade
+25|Iván Balliu|DF|Albania|wiki=Iván Balliu
+26|Cafú|MF|Portugal|wiki=Cafú (footballer, born 1993)
+26|Meryll Wenger|FW|France
+27|Simone Gomes Jatobá|DF|Brazil|wiki=Simone Jatobá
+27|Théodore Effouba-Ayissi|DF|Cameroon
+28|İpek Kaya|DF|Turkey|wiki=İpek Kaya
+28|Jonathan Rivierez|DF|France|wiki=Jonathan Rivierez
+29|Emmanuel Rivière|FW|France|wiki=Emmanuel Rivière
+29|Manon Evrard|MF|France
+30|Getter Laar|GK|Estonia
+30|Quentin Beunardeau|GK|France|wiki=Quentin Beunardeau
+32|Benoît Assou-Ekotto|DF|Cameroon|wiki=Benoît Assou-Ekotto
+33|Lilian Fournier|MF|France
+33|Nicolas Basin|DF|France

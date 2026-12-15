@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_West_Bromwich_Albion_F.C._season
+# verified: false
+# captain: Jonathan Greening
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Dean Kiely|GK|Republic of Ireland|wiki=Dean Kiely
+2|Carl Hoefkens|DF|Belgium|wiki=Carl Hoefkens
+3|Paul Robinson|DF|England|wiki=Paul Robinson (footballer, born December 1978)
+4|Marek Čech|DF|Slovakia|wiki=Marek Čech (Slovak footballer)
+5|Leon Barnett|DF|England|wiki=Leon Barnett
+7|Robert Koren|MF|Slovenia|wiki=Robert Koren
+8|Jonathan Greening|MF|England|wiki=Jonathan Greening
+9|Roman Bednar|FW|Czech Republic|wiki=Roman Bednar
+10|Ishmael Miller|FW|England|wiki=Ishmael Miller
+11|Chris Brunt|FW|Northern Ireland|wiki=Chris Brunt
+12|Craig Beattie|FW|Scotland|wiki=Craig Beattie
+14|Kim Do-heon|MF|South Korea|wiki=Kim Do-heon
+16|Luke Moore|FW|England|wiki=Luke Moore
+17|Graham Dorrans|MF|Scotland|wiki=Graham Dorrans
+18|Pelé|DF|Cape Verde|wiki=Pelé (footballer, born 1978)
+18|Sherjill MacDonald|FW|Netherlands|wiki=Sherjill MacDonald
+19|Scott Carson|GK|England|wiki=Scott Carson
+20|Filipe Teixeira|MF|Portugal|wiki=Filipe Teixeira
+21|Juan Carlos Menseguez|MF|Argentina|wiki=Juan Carlos Menseguez|club=San Lorenzo
+22|Gianni Zuiverloon|DF|Netherlands|wiki=Gianni Zuiverloon
+23|Abdoulaye Méïté|DF|Ivory Coast|wiki=Abdoulaye Méïté
+24|Shelton Martis|DF|Netherlands Antilles|wiki=Shelton Martis
+26|Jonas Olsson|DF|Sweden|wiki=Jonas Olsson (footballer, born 1983)
+27|James Morrison|MF|Scotland|wiki=James Morrison (footballer)
+28|Borja Valero|MF|Spain|wiki=Borja Valero
+29|Jay Simpson|FW|England|wiki=Jay Simpson|club=Arsenal
+30|Ryan Donk|DF|Netherlands|wiki=Ryan Donk|club=AZ
+31|Youssouf Mulumbu|MF|DR Congo|wiki=Youssouf Mulumbu
+32|Marc-Antoine Fortuné|FW|French Guiana|wiki=Marc-Antoine Fortuné
+39|Chris Wood|FW|New Zealand|wiki=Chris Wood (footballer, born 1991)
+[left]
+-|Bartosz Ślusarski|FW|Poland|wiki=Bartosz Ślusarski|club=Sheffield Wednesday
+-|Lee Baker|DF|England|wiki=Lee Baker (footballer)|club=Kidderminster Harriers
+-|Michal Daněk|GK|Czech Republic|wiki=Michal Daněk|club=Viktoria Plzeň

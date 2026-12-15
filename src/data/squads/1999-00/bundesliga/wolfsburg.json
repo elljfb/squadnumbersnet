@@ -1,0 +1,174 @@
+{
+  "season": "1999-00",
+  "competition": "bundesliga",
+  "team": "wolfsburg",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_VfL_Wolfsburg_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "cmk62z",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "8g73y4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "q5y6e9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tn3twq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ezke7n",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "s8dt2d",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "t2pe6n",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8sbxtc",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mcemdn",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xm3jrs",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hfv9gm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ed2g72",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2rftc3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "k7q9nb",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9zgtxk",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "fmsx53",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bsvnkh",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "4agwes",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gj2pra",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9b9erz",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ew94kn",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "9gbcfg",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "cx559z",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "2z8pyn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "msrbf3",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7fxvbs",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "qmmfby",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "f8nn4h",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "4f7q42",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "5n6dk2",
+      "status": "left",
+      "otherClub": "Hansa Rostock",
+      "otherTeam": "hansa-rostock"
+    },
+    {
+      "number": 17,
+      "player": "csx425",
+      "status": "left",
+      "otherClub": "Unterhaching"
+    },
+    {
+      "number": 28,
+      "player": "pw8s5d",
+      "status": "left",
+      "otherClub": "Hansa Rostock",
+      "otherTeam": "hansa-rostock"
+    }
+  ]
+}

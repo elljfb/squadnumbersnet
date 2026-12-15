@@ -1,0 +1,158 @@
+{
+  "season": "2025-26",
+  "competition": "serie-a",
+  "team": "cagliari",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Cagliari_Calcio_season",
+  "verified": false,
+  "captain": "mk5ydv",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mk5ydv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "g98znn",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 3,
+      "player": "aasnd4",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "j77bcj",
+      "status": "squad",
+      "otherClub": "Como",
+      "otherTeam": "como"
+    },
+    {
+      "number": 8,
+      "player": "gjntxt",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zkdxxh",
+      "status": "squad",
+      "otherClub": "Beşiktaş"
+    },
+    {
+      "number": 10,
+      "player": "v6xz22",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "fdcq2h",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "kp9dmx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "zytdba",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "4cp8zw",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cmbmvx",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "dqxw7t",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "p39dq7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "qfdnyh",
+      "status": "squad",
+      "otherClub": "Como",
+      "otherTeam": "como"
+    },
+    {
+      "number": 24,
+      "player": "bj52cc",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "cnweec",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 26,
+      "player": "nebr7f",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "frs96z",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "z6s9bd",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "vcnv3f",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "24jssk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "wadcak",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "frfcka",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "c7jxcp",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "nrh96z",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 94,
+      "player": "2resng",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    }
+  ]
+}

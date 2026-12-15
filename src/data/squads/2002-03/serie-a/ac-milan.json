@@ -1,0 +1,210 @@
+{
+  "season": "2002-03",
+  "competition": "serie-a",
+  "team": "ac-milan",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_AC_Milan_season",
+  "verified": false,
+  "captain": "nyq3sx",
+  "entries": [
+    {
+      "number": 1,
+      "player": "2gkrv7",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "tbq5dv",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "nyq3sx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cpyjgf",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mznmjn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "kttnex",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "7wy3np",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "56pky2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "sx558c",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "dcseyj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ka4kht",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "q9empz",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "dgzve5",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wkjh7m",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mejdaw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "hxdwtg",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "zfsxsj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3xcye8",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "e7gtrk",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2ffmj9",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "vftt3k",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "srpcmj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "crden8",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "38eere",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "krf63c",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "w5vwj5",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "9kp3cr",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "ng2f7w",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "q9sfmz",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "mmzfdw",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "5v9y6j",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "ckvt4z",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "xvpnd6",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "p3j3xq",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "cadd72",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "w843hy",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "dvqfn2",
+      "status": "squad"
+    },
+    {
+      "number": 83,
+      "player": "7tens9",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "tqhf76",
+      "status": "left"
+    },
+    {
+      "number": 35,
+      "player": "5yrmtr",
+      "status": "left"
+    }
+  ]
+}

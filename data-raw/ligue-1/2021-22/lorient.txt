@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_FC_Lorient_season
+# verified: false
+# captain: Fabien Lemoine
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Matthieu Dreyer|GK|France|wiki=Matthieu Dreyer
+2|Igor Silva|DF|Brazil|wiki=Igor Silva (footballer)
+3|Moritz Jenz|DF|Germany|wiki=Moritz Jenz
+4|Loris Mouyokolo|DF|France|wiki=Loris Mouyokolo
+5|Thomas Fontaine|DF|Madagascar|wiki=Thomas Fontaine
+6|Laurent Abergel|MF|France|wiki=Laurent Abergel
+7|Stéphane Diarra|FW|Ivory Coast|wiki=Stéphane Diarra
+8|Bonke Innocent|MF|Nigeria|wiki=Bonke Innocent
+9|Ibrahima Koné|FW|Mali|wiki=Ibrahima Koné (footballer, born 1999)
+10|Enzo Le Fée|MF|France|wiki=Enzo Le Fée
+11|Quentin Boisgard|MF|France|wiki=Quentin Boisgard
+13|Terem Moffi|FW|Nigeria|wiki=Terem Moffi
+14|Jérôme Hergault|DF|France|wiki=Jérôme Hergault
+15|Julien Laporte|DF|France|wiki=Julien Laporte
+16|Teddy Bartouche|GK|France|wiki=Teddy Bartouche
+17|Houboulang Mendes|DF|Guinea-Bissau|wiki=Houboulang Mendes
+18|Fabien Lemoine|MF|France|wiki=Fabien Lemoine
+19|Léo Pétrot|DF|France|wiki=Léo Pétrot
+20|Samuel Loric|DF|France|wiki=Samuel Loric
+21|Jérémy Morel|DF|Madagascar|wiki=Jérémy Morel
+23|Thomas Monconduit|MF|France|wiki=Thomas Monconduit
+25|Vincent Le Goff|DF|France|wiki=Vincent Le Goff
+27|Adrian Grbić|FW|Austria|wiki=Adrian Grbić
+28|Armand Laurienté|FW|France|wiki=Armand Laurienté
+29|Pierre-Yves Hamel|FW|France|wiki=Pierre-Yves Hamel
+30|Paul Nardi|GK|France|wiki=Paul Nardi
+31|Redwan Bourlès|FW|France|wiki=Redwan Bourlès
+32|Sambou Soumano|FW|Senegal|wiki=Sambou Soumano
+37|Théo Le Bris|DF|France|wiki=Théo Le Bris
+38|Dango Ouattara|FW|Burkina Faso|wiki=Dango Ouattara
+39|Bamo Meïté|MF|Ivory Coast
+40|Thomas Callens|GK|France|wiki=Thomas Callens
+-|Julien Ponceau|DF|France|wiki=Julien Ponceau
+-|Tom Renaud|DF|France
+-|Umut Bozok|FW|Turkey|wiki=Umut Bozok
+[loaned-out]
+-|Taofeek Ismaheel|FW|Nigeria|wiki=Taofeek Ismaheel|club=Vålerenga

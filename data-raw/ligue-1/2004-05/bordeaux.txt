@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_FC_Girondins_de_Bordeaux_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Frédéric Roux|GK|France|wiki=Frédéric Roux
+2|David Jemmali|DF|France|wiki=David Jemmali
+4|Michalis Kapsis|DF|Greece|wiki=Michalis Kapsis
+6|Franck Jurietti|DF|France|wiki=Franck Jurietti
+7|Lilian Laslandes|FW|France|wiki=Lilian Laslandes
+8|Cyril Rool|MF|France|wiki=Cyril Rool
+9|Jean-Claude Darcheville|FW|France|wiki=Jean-Claude Darcheville
+10|Camel Meriem|MF|France|wiki=Camel Meriem
+11|Albert Riera|MF|Spain|wiki=Albert Riera
+12|Kalu Uche|FW|Nigeria|wiki=Kalu Uche|club=Wisła Kraków
+16|Ulrich Ramé|GK|France|wiki=Ulrich Ramé
+18|Julien Faubert|MF|France|wiki=Julien Faubert
+20|Juan Pablo Francia|MF|Argentina|wiki=Juan Pablo Francia
+21|Kodjo Afanou|DF|France|wiki=Kodjo Afanou
+25|Gérald Cid|DF|France|wiki=Gérald Cid
+26|Renaud Cohade|MF|France|wiki=Renaud Cohade
+26|Rio Mavuba|MF|France|wiki=Rio Mavuba
+27|Marc Planus|DF|France|wiki=Marc Planus
+28|Aleksei Kosonogov|FW|Russia|wiki=Aleksei Kosonogov
+29|Marouane Chamakh|FW|Morocco|wiki=Marouane Chamakh
+30|Mathieu Valverde|GK|France|wiki=Mathieu Valverde
+33|Thiago Ribeiro|FW|Brazil|wiki=Thiago Ribeiro|club=Rio Branco
+34|Ted Lavie|MF|France|wiki=Ted Lavie
+35|Florian Marange|DF|France|wiki=Florian Marange
+[left]
+14|Pascal Feindouno|FW|Guinea|wiki=Pascal Feindouno|club=Saint-Étienne
+17|Hervé Bugnet|FW|France|wiki=Hervé Bugnet|club=Montpellier
+19|Bruno Basto|DF|Portugal|wiki=Bruno Basto|club=Feyenoord
+31|Sylvain Franco|FW|France|wiki=Sylvain Franco|club=Pau

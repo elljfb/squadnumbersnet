@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Borussia_Dortmund_season
+# verified: false
+# captain: Marco Reus
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Roman Bürki|GK|Switzerland|wiki=Roman Bürki
+2|Mateu Morey|DF|Spain|wiki=Mateu Morey
+5|Dan-Axel Zagadou|DF|France|wiki=Dan-Axel Zagadou
+6|Thomas Delaney|MF|Denmark|wiki=Thomas Delaney
+7|Jadon Sancho|MF|England|wiki=Jadon Sancho
+8|Mahmoud Dahoud|MF|Germany|wiki=Mahmoud Dahoud
+9|Erling Haaland|FW|Norway|wiki=Erling Haaland
+10|Thorgan Hazard|FW|Belgium|wiki=Thorgan Hazard
+11|Marco Reus|FW|Germany|wiki=Marco Reus
+13|Raphaël Guerreiro|DF|Portugal|wiki=Raphaël Guerreiro
+14|Nico Schulz|DF|Germany|wiki=Nico Schulz
+15|Mats Hummels|DF|Germany|wiki=Mats Hummels
+16|Manuel Akanji|DF|Switzerland|wiki=Manuel Akanji
+18|Youssoufa Moukoko|FW|Germany|wiki=Youssoufa Moukoko
+19|Julian Brandt|MF|Germany|wiki=Julian Brandt
+20|Reinier|MF|Brazil|wiki=Reinier Jesus Carvalho|club=Real Madrid
+22|Jude Bellingham|MF|England|wiki=Jude Bellingham
+23|Emre Can|MF|Germany|wiki=Emre Can
+24|Thomas Meunier|DF|Belgium|wiki=Thomas Meunier
+25|Luca Unbehaun|GK|Germany
+26|Łukasz Piszczek|DF|Poland|wiki=Łukasz Piszczek
+27|Steffen Tigges|FW|Germany|wiki=Steffen Tigges
+28|Axel Witsel|MF|Belgium|wiki=Axel Witsel
+29|Marcel Schmelzer|DF|Germany|wiki=Marcel Schmelzer
+30|Felix Passlack|DF|Germany|wiki=Felix Passlack
+32|Giovanni Reyna|MF|United States|wiki=Giovanni Reyna
+35|Marwin Hitz|GK|Switzerland|wiki=Marwin Hitz
+36|Ansgar Knauff|MF|Germany|wiki=Ansgar Knauff
+37|Tobias Raschl|MF|Germany|wiki=Tobias Raschl
+39|Dominik Wanner|MF|Germany|wiki=Dominik Wanner
+40|Stefan Drljača|GK|Germany|wiki=Stefan Drljača
+[loaned-out]
+-|Immanuel Pherai|MF|Netherlands|wiki=Immanuel Pherai|club=Zwolle
+-|Jeremy Toljan|DF|Germany|wiki=Jeremy Toljan|club=Sassuolo
+-|Leonardo Balerdi|DF|Argentina|wiki=Leonardo Balerdi|club=Olympique de Marseille
+-|Marius Wolf|MF|Germany|wiki=Marius Wolf|club=Köln
+-|Sergio Gómez|MF|Spain|wiki=Sergio Gómez Martín|club=Huesca

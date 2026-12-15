@@ -1,0 +1,51 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_TSG_1899_Hoffenheim_season
+# verified: false
+# captain: Benjamin Hübner
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oliver Baumann|GK|Germany|wiki=Oliver Baumann
+2|Joshua Brenet|DF|Netherlands|wiki=Joshua Brenet
+3|Pavel Kadeřábek|DF|Czech Republic|wiki=Pavel Kadeřábek
+4|Ermin Bičakčić|DF|Bosnia and Herzegovina|wiki=Ermin Bičakčić
+5|Kostas Stafylidis|DF|Greece|wiki=Kostas Stafylidis
+6|Håvard Nordtveit|MF|Norway|wiki=Håvard Nordtveit
+7|Jacob Bruun Larsen|FW|Denmark|wiki=Jacob Bruun Larsen
+7|Lukas Rupp|MF|Germany|wiki=Lukas Rupp
+8|Dennis Geiger|MF|Germany|wiki=Dennis Geiger (footballer, born 1998)
+9|Ihlas Bebou|FW|Togo|wiki=Ihlas Bebou
+10|Mu'nas Dabbur|FW|Israel|wiki=Mu'nas Dabbur
+11|Florian Grillitsch|MF|Austria|wiki=Florian Grillitsch
+12|Philipp Pentke|GK|Germany|wiki=Philipp Pentke
+14|Christoph Baumgartner|MF|Austria|wiki=Christoph Baumgartner
+16|Sebastian Rudy|MF|Germany|wiki=Sebastian Rudy|club=Schalke 04
+17|Steven Zuber|MF|Switzerland|wiki=Steven Zuber
+18|Diadie Samassékou|MF|Mali|wiki=Diadie Samassékou
+19|Ishak Belfodil|FW|Algeria|wiki=Ishak Belfodil
+20|Robert Žulj|MF|Austria|wiki=Robert Žulj
+21|Benjamin Hübner|DF|Germany|wiki=Benjamin Hübner
+22|Kevin Vogt|MF|Germany|wiki=Kevin Vogt
+23|Sargis Adamyan|FW|Armenia|wiki=Sargis Adamyan
+25|Kevin Akpoguma|DF|Germany|wiki=Kevin Akpoguma
+27|Andrej Kramarić|FW|Croatia|wiki=Andrej Kramarić
+28|Ádám Szalai|FW|Hungary|wiki=Ádám Szalai
+28|Michael Esser|GK|Germany|wiki=Michael Esser
+29|Robert Skov|FW|Denmark|wiki=Robert Skov
+30|Philipp Ochs|FW|Germany|wiki=Philipp Ochs
+31|Lucas Ribeiro|DF|Brazil|wiki=Lucas Ribeiro (footballer, born 1999)
+32|Melayro Bogarde|DF|Netherlands|wiki=Melayro Bogarde
+32|Vincenzo Grifo|MF|Italy|wiki=Vincenzo Grifo
+33|Alexander Stolz|GK|Germany|wiki=Alexander Stolz
+35|Maximilian Beier|FW|Germany
+37|Jürgen Locadia|FW|Netherlands|wiki=Jürgen Locadia
+38|Stefan Posch|DF|Austria|wiki=Stefan Posch
+41|Ilay Elmkies|MF|Israel|wiki=Ilay Elmkies
+-|Felipe Pires|MF|Brazil|wiki=Felipe Pires
+[left]
+-|Alfons Amade|DF|Germany|wiki=Alfons Amade|club=Eintracht Braunschweig
+-|Bruno Nazário|MF|Brazil|wiki=Bruno Nazário|club=Botafogo
+-|David Otto|FW|Germany|wiki=David Otto|club=Heidenheim
+-|Domen Gril|GK|Slovenia|wiki=Domen Gril|club=NK Bravo
+-|Gregor Kobel|GK|Switzerland|wiki=Gregor Kobel|club=VfB Stuttgart
+-|Justin Hoogma|DF|Netherlands|wiki=Justin Hoogma|club=FC Utrecht
+-|Kasim Nuhu|DF|Ghana|wiki=Kasim Nuhu|club=Fortuna Düsseldorf
+-|Leonardo Bittencourt|MF|Germany|wiki=Leonardo Bittencourt|club=Werder Bremen

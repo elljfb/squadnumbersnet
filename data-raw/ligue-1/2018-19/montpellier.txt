@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Montpellier_HSC_season
+# verified: false
+# captain: Vitorino Hilton
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Ruben Aguilar|DF|France|wiki=Ruben Aguilar
+3|Daniel Congré|DF|France|wiki=Daniel Congré
+4|Vitorino Hilton|DF|Brazil|wiki=Vitorino Hilton
+5|Pedro Mendes|DF|Portugal|wiki=Pedro Mendes (footballer, born October 1990)
+6|Junior Sambia|MF|France|wiki=Junior Sambia
+7|Paul Lasne|MF|France|wiki=Paul Lasne
+8|Ambroise Oyongo|DF|Cameroon|wiki=Ambroise Oyongo
+10|Gaëtan Laborde|FW|France|wiki=Gaëtan Laborde
+11|Andy Delort|FW|France|wiki=Andy Delort|club=Toulouse
+12|Bilal Boutobba|FW|France|wiki=Bilal Boutobba
+13|Ellyes Skhiri|MF|Tunisia|wiki=Ellyes Skhiri
+14|Damien Le Tallec|DF|France|wiki=Damien Le Tallec
+15|Bryan Passi|DF|France|wiki=Bryan Passi
+16|Dimitry Bertaud|GK|France|wiki=Dimitry Bertaud
+17|Jérémie Porsan-Clemente|FW|France|wiki=Jérémie Porsan-Clemente
+18|Yanis Ammour|FW|France|wiki=Yanis Ammour
+19|Souleymane Camara|FW|Senegal|wiki=Souleymane Camara
+20|Keagan Dolly|FW|South Africa|wiki=Keagan Dolly
+21|Kylian Kaiboue|MF|France
+22|Killian Sanson|MF|France|wiki=Killian Sanson
+23|Facundo Píriz|MF|Uruguay|wiki=Facundo Píriz
+24|Mathías Suárez|DF|Uruguay|wiki=Mathías Suárez
+25|Florent Mollet|MF|France|wiki=Florent Mollet
+26|Mihailo Ristić|DF|Serbia|wiki=Mihailo Ristić (footballer)
+27|Clément Vidal|DF|France
+29|Amir Adouyev|MF|France|wiki=Amir Adouyev
+30|Jonathan Ligali|GK|France|wiki=Jonathan Ligali
+31|Nicolas Cozza|DF|France|wiki=Nicolas Cozza
+32|Petar Škuletić|FW|Serbia|wiki=Petar Škuletić
+40|Benjamin Lecomte|GK|France|wiki=Benjamin Lecomte
+-|Giovanni Sio|FW|Ivory Coast|wiki=Giovanni Sio
+[loaned-out]
+-|Isaac Mbenza|FW|Belgium|wiki=Isaac Mbenza|club=Huddersfield Town
+-|Morgan Poaty|DF|France|wiki=Morgan Poaty|club=Troyes

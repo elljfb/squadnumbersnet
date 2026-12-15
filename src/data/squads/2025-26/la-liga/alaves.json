@@ -1,0 +1,216 @@
+{
+  "season": "2025-26",
+  "competition": "la-liga",
+  "team": "alaves",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Deportivo_Alav%C3%A9s_season",
+  "verified": false,
+  "captain": "3m3bbw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "3m3bbw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "tr537n",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ze3agd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "w235sa",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4zxcty",
+      "status": "squad",
+      "otherClub": "Real Sociedad",
+      "otherTeam": "real-sociedad"
+    },
+    {
+      "number": 6,
+      "player": "82py8s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "63qt7z",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ekjrf8",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6enfpk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mdp8br",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "a4kyca",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "r34nty",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "effcv8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "hx943f",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mzfq6r",
+      "status": "squad",
+      "otherClub": "Istra 1961"
+    },
+    {
+      "number": 17,
+      "player": "q45rjk",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "y9vyse",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "qbszxh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "29bm4x",
+      "status": "squad",
+      "otherClub": "Fortaleza"
+    },
+    {
+      "number": 21,
+      "player": "tdvk2x",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2pxeh8",
+      "status": "squad",
+      "otherClub": "GAIS"
+    },
+    {
+      "number": 23,
+      "player": "jrvkkv",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "22v8sq",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8bxm3p",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "h3tq68",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "4j23sj",
+      "status": "loaned-out",
+      "otherClub": "Zaragoza",
+      "otherTeam": "zaragoza"
+    },
+    {
+      "number": null,
+      "player": "6qjryy",
+      "status": "loaned-out",
+      "otherClub": "Racing Santander",
+      "otherTeam": "racing-santander"
+    },
+    {
+      "number": null,
+      "player": "z2gvdy",
+      "status": "loaned-out",
+      "otherClub": "Istra 1961"
+    },
+    {
+      "number": null,
+      "player": "8hypeb",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "ygq5hb",
+      "status": "loaned-out",
+      "otherClub": "Andorra"
+    },
+    {
+      "number": null,
+      "player": "dg4q9z",
+      "status": "loaned-out",
+      "otherClub": "Barakaldo"
+    },
+    {
+      "number": null,
+      "player": "y4kxnz",
+      "status": "loaned-out",
+      "otherClub": "Arenas Getxo"
+    },
+    {
+      "number": null,
+      "player": "cbtmtb",
+      "status": "loaned-out",
+      "otherClub": "Anderlecht"
+    },
+    {
+      "number": null,
+      "player": "enssbk",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "k36z5h",
+      "status": "loaned-out",
+      "otherClub": "Cultural Leonesa"
+    },
+    {
+      "number": null,
+      "player": "jbf6z8",
+      "status": "loaned-out",
+      "otherClub": "Alverca"
+    },
+    {
+      "number": null,
+      "player": "6p59x4",
+      "status": "loaned-out",
+      "otherClub": "Hércules",
+      "otherTeam": "hercules"
+    }
+  ]
+}

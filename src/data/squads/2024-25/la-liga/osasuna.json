@@ -1,0 +1,150 @@
+{
+  "season": "2024-25",
+  "competition": "la-liga",
+  "team": "osasuna",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_CA_Osasuna_season",
+  "verified": false,
+  "captain": "tq49yh",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9n93gw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ahcdem",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hspftt",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tq49yh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mjjzj6",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "64j5yz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "y5tygy",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qbszxh",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "mksmty",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ssfhkz",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4dyyh7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "69pnnb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "p9xfh7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gfd877",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "pw5xt2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "wpsr5b",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "mq7nkg",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "a857ga",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kmvtfz",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 20,
+      "player": "ggdkkm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "7599kq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "5wtdsp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "yp9vts",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xqgrdn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ncwtbb",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7gbg59",
+      "status": "loaned-out",
+      "otherClub": "Córdoba",
+      "otherTeam": "cordoba"
+    },
+    {
+      "number": null,
+      "player": "33ycts",
+      "status": "loaned-out",
+      "otherClub": "Cartagena"
+    }
+  ]
+}

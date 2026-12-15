@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Real_Madrid_CF_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Iker Casillas|GK|Spain|wiki=Iker Casillas
+2|Míchel Salgado|DF|Spain|wiki=Míchel Salgado
+3|Roberto Carlos|DF|Brazil|wiki=Roberto Carlos
+4|Sergio Ramos|DF|Spain|wiki=Sergio Ramos
+5|Zinedine Zidane|MF|France|wiki=Zinedine Zidane
+6|Iván Helguera|DF|Spain|wiki=Iván Helguera
+7|Raúl|FW|Spain|wiki=Raúl (footballer)
+8|Júlio Baptista|FW|Brazil|wiki=Júlio Baptista
+9|Ronaldo|FW|Brazil|wiki=Ronaldo (Brazilian footballer)
+10|Robinho|FW|Brazil|wiki=Robinho
+11|Cicinho|DF|Brazil|wiki=Cicinho
+12|Pablo García|MF|Uruguay|wiki=Pablo Gabriel García
+13|Diego López|GK|Spain|wiki=Diego López (footballer, born 3 November 1981)
+14|Guti|MF|Spain|wiki=Guti (Spanish footballer)
+15|Raúl Bravo|DF|Spain|wiki=Raúl Bravo
+16|Thomas Gravesen|MF|Denmark|wiki=Thomas Gravesen
+17|Roberto Soldado|FW|Spain|wiki=Roberto Soldado
+18|Jonathan Woodgate|DF|England|wiki=Jonathan Woodgate
+19|Antonio Cassano|FW|Italy|wiki=Antonio Cassano
+20|Óscar Miñambres|DF|Spain|wiki=Óscar Miñambres
+21|Carlos Diogo|DF|Uruguay|wiki=Carlos Diogo
+22|Francisco Pavón|DF|Spain|wiki=Francisco Pavón
+23|David Beckham|MF|England|wiki=David Beckham
+24|Álvaro Mejía|DF|Spain|wiki=Álvaro Mejía Pérez
+24|Balboa|FW|Equatorial Guinea|wiki=Javier Ángel Balboa Osa
+28|De la Red|MF|Spain|wiki=Ruben de la Red
+29|Jurado|MF|Spain
+40|Adrian|FW|Spain
+[loaned-out]
+19|Javier Portillo|FW|Spain|wiki=Javier Portillo (Spanish footballer)|club=Club Brugge
+25|Carlos Sánchez|GK|Spain|wiki=Carlos Sánchez (footballer, born 1978)|club=Almería

@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_Aston_Villa_F.C._season
+# verified: false
+# captain: Gareth Southgate
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David James|GK|England|wiki=David James (footballer, born 1970)
+2|Steve Watson|DF|England|wiki=Steve Watson
+3|Alan Wright|DF|England|wiki=Alan Wright
+4|Gareth Southgate|DF|England|wiki=Gareth Southgate
+5|Ugo Ehiogu|DF|England|wiki=Ugo Ehiogu
+6|George Boateng|MF|Netherlands|wiki=George Boateng
+7|Ian Taylor|MF|England|wiki=Ian Taylor (footballer, born 1968)
+8|Mark Draper|MF|England|wiki=Mark Draper
+9|Dion Dublin|FW|England|wiki=Dion Dublin
+10|Paul Merson|FW|England|wiki=Paul Merson
+11|Alan Thompson|MF|England|wiki=Alan Thompson (footballer, born 1973)
+12|Julian Joachim|FW|England|wiki=Julian Joachim
+13|Neil Cutler|GK|England|wiki=Neil Cutler
+15|Gareth Barry|DF|England|wiki=Gareth Barry
+17|Lee Hendrie|MF|England|wiki=Lee Hendrie
+18|Benito Carbone|FW|Italy|wiki=Benito Carbone
+19|Richard Walker|FW|England|wiki=Richard Walker (footballer, born 1977)
+20|Najwan Ghrayib|DF|Israel|wiki=Najwan Ghrayib
+22|Darius Vassell|FW|England|wiki=Darius Vassell
+24|Mark Delaney|DF|Wales|wiki=Mark Delaney (footballer)
+26|Steve Stone|MF|England|wiki=Steve Stone (footballer)
+30|Jon Bewers|DF|England|wiki=Jon Bewers
+31|Jlloyd Samuel|DF|England|wiki=Jlloyd Samuel
+39|Peter Enckelman|GK|Finland|wiki=Peter Enckelman
+-|Brian Mulholland|FW|Scotland|wiki=Brian Mulholland
+-|Darren Middleton|MF|England
+-|Marco Russo|MF|Italy|wiki=Marco Russo
+-|Wesley Meacham|DF|England|wiki=Wesley Meacham
+-|Yannis Anastasiou|FW|Greece|wiki=Yannis Anastasiou
+[left]
+13|Michael Oakes|GK|England|wiki=Michael Oakes|club=Wolves
+23|David Hughes|DF|Wales|wiki=David Hughes (footballer, born 1978)|club=Shrewsbury Town
+28|Tommy Jaszczun|DF|England|wiki=Tommy Jaszczun|club=Blackpool
+29|Stan Collymore|FW|England|wiki=Stan Collymore|club=Leicester City
+34|Colin Calderwood|DF|Scotland|wiki=Colin Calderwood|club=Nottingham Forest

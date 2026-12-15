@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_1._FC_K%C3%B6ln_season
+# verified: false
+# captain: Jonas Hector
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Timo Horn|GK|Germany|wiki=Timo Horn
+2|Benno Schmitz|DF|Germany|wiki=Benno Schmitz
+3|Noah Katterbach|DF|Germany|wiki=Noah Katterbach
+4|Timo Hübers|DF|Germany|wiki=Timo Hübers
+5|Bright Arrey-Mbi|DF|Germany|wiki=Bright Arrey-Mbi|club=Bayern Munich
+5|Rafael Czichos|DF|Germany|wiki=Rafael Czichos
+6|Salih Özcan|MF|Germany|wiki=Salih Özcan
+7|Dejan Ljubicic|MF|Austria|wiki=Dejan Ljubicic
+9|Sebastian Andersson|FW|Sweden|wiki=Sebastian Andersson
+11|Florian Kainz|MF|Austria|wiki=Florian Kainz
+13|Mark Uth|FW|Germany|wiki=Mark Uth
+14|Jonas Hector|DF|Germany|wiki=Jonas Hector
+15|Luca Kilian|DF|Germany|wiki=Luca Kilian|club=Mainz 05
+17|Kingsley Schindler|MF|Ghana|wiki=Kingsley Schindler
+18|Ondrej Duda|MF|Slovakia|wiki=Ondrej Duda
+19|Kingsley Ehizibue|DF|Nigeria|wiki=Kingsley Ehizibue
+20|Marvin Schwäbe|GK|Germany|wiki=Marvin Schwäbe
+21|Louis Schaub|MF|Austria|wiki=Louis Schaub
+22|Jorge Meré|DF|Spain|wiki=Jorge Meré
+23|Jannes Horn|DF|Germany|wiki=Jannes Horn
+24|Jeff Chabot|DF|Germany|wiki=Jeff Chabot|club=Sampdoria
+25|Tim Lemperle|MF|Germany|wiki=Tim Lemperle
+26|Sava-Arangel Cestic|DF|Serbia|wiki=Sava-Arangel Cestic
+27|Anthony Modeste|FW|France|wiki=Anthony Modeste (French footballer)
+28|Ellyes Skhiri|MF|Tunisia|wiki=Ellyes Skhiri
+29|Jan Thielmann|MF|Germany|wiki=Jan Thielmann
+30|Marvin Obuz|FW|Germany|wiki=Marvin Obuz
+31|Tomáš Ostrák|MF|Czech Republic|wiki=Tomáš Ostrák
+36|Niklas Hauptmann|MF|Germany|wiki=Niklas Hauptmann
+40|Jonas Urbig|GK|Germany|wiki=Jonas Urbig
+44|Matthias Köbbing|GK|Germany|wiki=Matthias Köbbing
+47|Mathias Olesen|MF|Luxembourg|wiki=Mathias Olesen
+[left]
+-|Dimitrios Limnios|MF|Greece|wiki=Dimitrios Limnios|club=Twente
+-|Jens Castrop|MF|Germany|wiki=Jens Castrop|club=1. FC Nürnberg
+-|Yann Aurel Bisseck|DF|Germany|wiki=Yann Aurel Bisseck|club=Aarhus GF

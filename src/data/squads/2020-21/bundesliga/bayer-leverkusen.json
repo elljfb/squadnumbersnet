@@ -1,0 +1,183 @@
+{
+  "season": "2020-21",
+  "competition": "bundesliga",
+  "team": "bayer-leverkusen",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Bayer_04_Leverkusen_season",
+  "verified": false,
+  "captain": "7q5kj2",
+  "entries": [
+    {
+      "number": 1,
+      "player": "dxa23w",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "mgsjzd",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 3,
+      "player": "62jzyc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tq5p3e",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "a9bfje",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6nfbgc",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "wrz747",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "zbpjah",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wbc6ns",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ysdcws",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6h243k",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3ajqvp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "eenwpd",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ptbzvp",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "f95dwb",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "5fjppj",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xxmjds",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "fsqfag",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ffym65",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7q5kj2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "aj4qqa",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "s99nvr",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5k3ndr",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "npx4fw",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "kxhcen",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "5rqcf7",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "93frc9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "h576gn",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ya8sxh",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "mgxqp8",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "br3f24",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "p4jn6j",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "gka2fz",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "g3r727",
+      "status": "left",
+      "otherClub": "RKC Waalwijk"
+    }
+  ]
+}

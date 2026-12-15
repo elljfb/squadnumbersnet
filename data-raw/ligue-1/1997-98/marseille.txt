@@ -1,0 +1,34 @@
+# source: https://it.wikipedia.org/wiki/Olympique_de_Marseille_1997-1998
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Andreas Köpke|GK|Germany|wiki=Andreas Köpke
+2|Christophe Dugarry|FW|France|wiki=Christophe Dugarry
+3|Patrick Colleter|DF|France|wiki=Patrick Colleter
+4|Serge Blanc|DF|France|wiki=Serge Blanc (footballer)
+5|Laurent Blanc|DF|France|wiki=Laurent Blanc
+6|Teddy Bertin|DF|France|wiki=Teddy Bertin
+7|Claude Makélélé|MF|France|wiki=Claude Makélélé
+8|Frédéric Brando|MF|France|wiki=Frédéric Brando
+9|Miladin Bečanović|FW|Yugoslavia|wiki=Miladin Bečanović
+10|Xavier Gravelaine|FW|France|wiki=Xavier Gravelaine
+11|Fabrizio Ravanelli|FW|Italy|wiki=Fabrizio Ravanelli
+12|Éric Roy|MF|France|wiki=Éric Roy (footballer)
+13|Titi Camara|FW|Guinea|wiki=Titi Camara
+14|Ludovic Asuar|MF|France|wiki=Ludovic Asuar
+15|Arthur Moses|FW|Ghana|wiki=Arthur Moses
+16|François Lemasson|GK|France
+17|Cyril Domoraud|DF|Ivory Coast|wiki=Cyril Domoraud
+18|Olivier Echouafni|MF|France|wiki=Olivier Echouafni
+19|Cédric Mouret|MF|France|wiki=Cédric Mouret
+19|Jean-François Hernandez|DF|France|wiki=Jean-François Hernandez
+20|Jean-Christophe Marquet|DF|France|wiki=Jean-Christophe Marquet
+21|Pierre Issa|DF|South Africa|wiki=Pierre Issa
+23|William Gallas|DF|France|wiki=William Gallas
+24|Djamel Belmadi|MF|Algeria|wiki=Djamel Belmadi
+25|Hamada Jambay|DF|Madagascar|wiki=Hamada Jambay
+26|Servais Konan-Kan|FW|Ivory Coast
+27|Alberto Malusci|DF|Italy|wiki=Alberto Malusci
+29|Yannick Fischer|DF|France|wiki=Yannick Fischer
+30|Laurent Spinosi|GK|France

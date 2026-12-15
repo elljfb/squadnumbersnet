@@ -1,0 +1,192 @@
+{
+  "season": "2026-27",
+  "competition": "ligue-1",
+  "team": "monaco",
+  "source": "https://en.wikipedia.org/wiki/AS_Monaco_FC",
+  "verified": false,
+  "captain": "ac87g8",
+  "entries": [
+    {
+      "number": 1,
+      "player": "dxa23w",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "y4zzq6",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "2z4vqm",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ac87g8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ry7d5p",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 8,
+      "player": "qnnvsf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "4paav2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wq56dq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6v7anc",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "4qywwx",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "a3vkff",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4eaq24",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "cnjnpp",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "khdjdr",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "gfrmm5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "9gq3dm",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5frdh7",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ksd8tb",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "2r9aex",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "qt36pa",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "7dv55w",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "w53zq9",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "5n7yjr",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "w8vzdx",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "nrfaxe",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "v4ww8c",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "jxa643",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "6xrg8c",
+      "status": "squad"
+    },
+    {
+      "number": 49,
+      "player": "4n7pzb",
+      "status": "squad"
+    },
+    {
+      "number": 72,
+      "player": "62ft5h",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "496rwm",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "sjysn6",
+      "status": "loaned-out",
+      "otherClub": "Pafos"
+    },
+    {
+      "number": null,
+      "player": "t2z9ez",
+      "status": "loaned-out",
+      "otherClub": "Ajax"
+    },
+    {
+      "number": null,
+      "player": "75qvhv",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    },
+    {
+      "number": null,
+      "player": "cht44n",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    }
+  ]
+}

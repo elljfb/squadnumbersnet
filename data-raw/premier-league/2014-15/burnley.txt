@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Burnley_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tom Heaton|GK|England|wiki=Tom Heaton
+2|Kieran Trippier|DF|England|wiki=Kieran Trippier
+3|Daniel Lafferty|DF|Northern Ireland|wiki=Daniel Lafferty
+4|Michael Duff|DF|Northern Ireland|wiki=Michael Duff (footballer)
+5|Jason Shackell|DF|England|wiki=Jason Shackell
+6|Ben Mee|MF|England|wiki=Ben Mee
+7|Ross Wallace|MF|Scotland|wiki=Ross Wallace
+10|Danny Ings|FW|England|wiki=Danny Ings
+11|Michael Kightly|MF|England|wiki=Michael Kightly
+12|Alex Cisak|GK|Australia|wiki=Alex Cisak
+14|David Jones|MF|England|wiki=David Jones (footballer, born 1984)
+15|Matthew Taylor|MF|England|wiki=Matthew Taylor (footballer, born 1981)
+16|Luke O'Neill|DF|England|wiki=Luke O'Neill (footballer)
+17|Marvin Sordell|FW|England|wiki=Marvin Sordell
+18|Steven Reid|DF|Republic of Ireland|wiki=Steven Reid
+19|Lukas Jutkiewicz|FW|England|wiki=Lukas Jutkiewicz
+20|Fredrik Ulvestad|MF|Norway|wiki=Fredrik Ulvestad
+20|Nathaniel Chalobah|MF|England|wiki=Nathaniel Chalobah
+21|George Boyd|MF|Scotland|wiki=George Boyd (footballer)
+22|Matt Gilks|GK|Scotland|wiki=Matt Gilks
+23|Stephen Ward|DF|Republic of Ireland|wiki=Stephen Ward (footballer)
+25|Michael Keane|DF|England|wiki=Michael Keane (footballer, born 1993)
+28|Kevin Long|DF|Republic of Ireland|wiki=Kevin Long (footballer)
+30|Ashley Barnes|FW|England|wiki=Ashley Barnes
+31|Callum Richardson|DF|Australia
+32|Cameron Howieson|MF|New Zealand|wiki=Cameron Howieson
+33|Steven Hewitt|MF|England|wiki=Steven Hewitt
+34|Tom Anderson|DF|England|wiki=Tom Anderson (footballer, born 1993)
+35|Alex Whitmore|DF|England|wiki=Alex Whitmore
+36|Conor Mitchell|GK|Northern Ireland
+37|Scott Arfield|MF|Canada|wiki=Scott Arfield
+38|Cameron Dummigan|DF|Northern Ireland|wiki=Cameron Dummigan
+39|Jamie Frost|FW|Scotland
+40|Danijel Nizic|GK|Australia|wiki=Danijel Nizic
+41|Jadan Hall|MF|England
+42|Luke Daly|MF|England
+43|Evan Galvin|MF|Republic of Ireland
+44|Jason Gilchrist|FW|England|wiki=Jason Gilchrist
+45|Nathan Lowe|MF|England
+46|Kevin Ly|MF|Australia
+48|Luke Conlan|DF|Northern Ireland|wiki=Luke Conlan

@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Real_Valladolid_season
+# verified: false
+# captain: Jordi Masip
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jordi Masip|GK|Spain|wiki=Jordi Masip
+2|Pedro Porro|DF|Spain|wiki=Pedro Porro|club=Manchester City
+3|Federico Barba|DF|Italy|wiki=Federico Barba
+3|Hatem Ben Arfa|MF|France|wiki=Hatem Ben Arfa
+4|Kiko|DF|Spain|wiki=Kiko (Spanish footballer, born 1988)
+4|Kiko|DF|Spain|wiki=Kiko (footballer, born 1988)
+5|Javi Sánchez|DF|Spain|wiki=Javi Sánchez (footballer)
+6|Luismi|MF|Spain|wiki=Luismi (footballer, born 1992)
+6|Raúl García|DF|Spain|wiki=Raúl García (footballer, born 1989)|club=Getafe
+7|Sergi Guardiola|FW|Spain|wiki=Sergi Guardiola
+8|Anuar|MF|Morocco|wiki=Anuar Tuhami
+8|Matheus Fernandes|MF|Brazil|wiki=Matheus Fernandes|club=Palmeiras
+9|Enes Ünal|FW|Turkey|wiki=Enes Ünal|club=Villarreal
+10|Óscar Plano|FW|Spain|wiki=Óscar Plano
+11|Pablo Hervías|MF|Spain|wiki=Pablo Hervías
+12|Jorge de Frutos|MF|Spain|wiki=Jorge de Frutos
+13|Andriy Lunin|GK|Ukraine|wiki=Andriy Lunin
+13|Churripi|GK|Spain|wiki=José Antonio Caro (footballer, born 1994)
+14|Rubén Alcaraz|MF|Spain|wiki=Rubén Alcaraz
+15|Álvaro Aguado|MF|Spain|wiki=Álvaro Aguado
+16|Fede San Emeterio|MF|Spain|wiki=Fede San Emeterio
+17|Javi Moyano|DF|Spain|wiki=Javi Moyano
+18|Antoñito|DF|Spain|wiki=Antoñito (footballer, born 1987)
+19|Toni|MF|Spain|wiki=Laureano Antonio Villa Suárez
+19|Toni Villa|MF|Spain|wiki=Toni Villa
+20|Sandro|FW|Spain|wiki=Sandro Ramírez|club=Everton
+21|Míchel|MF|Spain|wiki=Míchel (footballer, born 1988)
+22|Nacho|DF|Spain|wiki=Nacho (footballer, born 1989)
+23|Waldo Rubio|FW|Spain|wiki=Waldo Rubio
+24|Joaquín|DF|Spain|wiki=Joaquín Fernández Moreno
+26|Samuel Pérez|GK|Spain|wiki=Samuel Pérez Fariña
+27|Mohammed Salisu|DF|Ghana|wiki=Mohammed Salisu
+28|Kike Pérez|MF|Spain|wiki=Kike Pérez
+29|Miguel|FW|Spain|wiki=Miguel de la Fuente Escudero
+30|Diego Alende|DF|Spain|wiki=Diego Alende
+31|Stiven Plaza|FW|Ecuador|wiki=Stiven Plaza
+33|El Hacen|MF|Mauritania|wiki=Moctar Sidi El Hacen
+34|Roberto Corral|DF|Spain|wiki=Roberto Corral
+35|Víctor García|MF|Spain|wiki=Víctor García (footballer, born 1997)
+[loaned-out]
+-|Chris Ramos|FW|Spain|wiki=Christopher Ramos de la Flor|club=Badajoz
+-|Marcos André|FW|Brazil|wiki=Marcos André|club=Mirandés
+-|Moisés Delgado|DF|Spain|wiki=Moisés Delgado|club=Racing Santander
+-|Sekou Gassama|FW|Senegal|wiki=Sekou Gassama|club=Fuenlabrada

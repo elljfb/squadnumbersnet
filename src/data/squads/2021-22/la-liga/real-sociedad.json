@@ -1,0 +1,219 @@
+{
+  "season": "2021-22",
+  "competition": "la-liga",
+  "team": "real-sociedad",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Real_Sociedad_season",
+  "verified": false,
+  "captain": "bzm68x",
+  "entries": [
+    {
+      "number": 1,
+      "player": "w3qdfg",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "2eed5c",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "826hdt",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "bzm68x",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qjd8w7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "35n2x7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "2dnpf5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "wx3hq7",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "znv73q",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "zk2c5h",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "c3mk2g",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "gs6bnc",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "tertf8",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "y9vyse",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "nqw7p6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "82py8s",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "axzaxj",
+      "status": "squad",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 18,
+      "player": "6ke6jc",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fqbd5d",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5gzhnk",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "6ankxb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "vt5c6x",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "stwpny",
+      "status": "squad",
+      "otherClub": "RB Leipzig",
+      "otherTeam": "rb-leipzig"
+    },
+    {
+      "number": 24,
+      "player": "vapdas",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "atqpx3",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "4zxcty",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "a4wgqn",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "fbgfd9",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "5f8jmd",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "dwpz4j",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "hqg8he",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "9wvvjy",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "wvwp25",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "atm8fb",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "4tvsyd",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "f23wna",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "e88zr3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qxzr79",
+      "status": "loaned-out",
+      "otherClub": "Rayo Vallecano",
+      "otherTeam": "rayo-vallecano"
+    },
+    {
+      "number": null,
+      "player": "htgwfb",
+      "status": "loaned-out",
+      "otherClub": "Rayo Vallecano",
+      "otherTeam": "rayo-vallecano"
+    },
+    {
+      "number": null,
+      "player": "7hp2s3",
+      "status": "loaned-out",
+      "otherClub": "Örgryte IS"
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "season": "2011-12",
+  "competition": "bundesliga",
+  "team": "wolfsburg",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_VfL_Wolfsburg_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "68wwtg",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "c6gjjs",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "smspjw",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "ctna8p",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "x4qpvz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "e7y7a2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "6pfewv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "a2mtgz",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8h67ac",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8s4h6b",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7mm7r9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "x7k28y",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8nwatm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "y9my3v",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fts4nd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "np8zzt",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "qyh54j",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "yntq7v",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "jqyhvf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "72gmdm",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "9xsfts",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "b39gj3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ve4hzf",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8pyxn4",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "wnwkcc",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "923kz6",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "jssy4v",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "c7xt4v",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "6kzxrj",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "pcqacx",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "5pzxgw",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "m8sp4b",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "2g9v5t",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "ah9nz8",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "bztncz",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "h5x5fs",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "kfptdm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "a9fspf",
+      "status": "left"
+    },
+    {
+      "number": 5,
+      "player": "g3atrv",
+      "status": "left",
+      "otherClub": "FC Augsburg",
+      "otherTeam": "augsburg"
+    },
+    {
+      "number": 6,
+      "player": "4xc2yx",
+      "status": "left",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 6,
+      "player": "yp4x7p",
+      "status": "left",
+      "otherClub": "Bolton Wanderers",
+      "otherTeam": "bolton-wanderers"
+    },
+    {
+      "number": 8,
+      "player": "73akbg",
+      "status": "left",
+      "otherClub": "Evian",
+      "otherTeam": "evian"
+    },
+    {
+      "number": 9,
+      "player": "8y29rx",
+      "status": "left",
+      "otherClub": "1899 Hoffenheim"
+    },
+    {
+      "number": 14,
+      "player": "f2x7q7",
+      "status": "left",
+      "otherClub": "Borussia Monchengladbach"
+    },
+    {
+      "number": 16,
+      "player": "dzrzzh",
+      "status": "left",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": 19,
+      "player": "sbebme",
+      "status": "left",
+      "otherClub": "Kayserispor"
+    },
+    {
+      "number": 34,
+      "player": "sq96kb",
+      "status": "left",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    }
+  ]
+}

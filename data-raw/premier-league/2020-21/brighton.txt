@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Brighton_%26_Hove_Albion_F.C._season
+# verified: false
+# captain: Lewis Dunk
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mathew Ryan|GK|Australia|wiki=Mathew Ryan
+2|Tariq Lamptey|DF|England|wiki=Tariq Lamptey
+3|Ben White|DF|England|wiki=Ben White (footballer)
+4|Adam Webster|DF|England|wiki=Adam Webster (footballer, born 1995)
+5|Lewis Dunk|DF|England|wiki=Lewis Dunk
+6|Dale Stephens|DF|England|wiki=Dale Stephens (footballer)
+6|Michał Karbownik|DF|Poland|wiki=Michał Karbownik
+7|Aaron Connolly|FW|Republic of Ireland|wiki=Aaron Connolly (Irish footballer)
+8|Yves Bissouma|MF|Mali|wiki=Yves Bissouma
+9|Neal Maupay|FW|France|wiki=Neal Maupay
+10|Alexis Mac Allister|MF|Argentina|wiki=Alexis Mac Allister
+11|Leandro Trossard|MF|Belgium|wiki=Leandro Trossard
+13|Pascal Groß|MF|Germany|wiki=Pascal Groß
+14|Adam Lallana|MF|England|wiki=Adam Lallana
+15|Jakub Moder|MF|Poland|wiki=Jakub Moder
+16|Alireza Jahanbakhsh|MF|Iran|wiki=Alireza Jahanbakhsh
+17|Steven Alzate|MF|Colombia|wiki=Steven Alzate
+18|Danny Welbeck|FW|England|wiki=Danny Welbeck
+19|José Izquierdo|MF|Colombia|wiki=José Izquierdo (footballer, born 1992)
+20|Solly March|DF|England|wiki=Solly March
+21|Florin Andone|FW|Romania|wiki=Florin Andone
+22|Percy Tau|FW|South Africa|wiki=Percy Tau
+23|Jason Steele|GK|England|wiki=Jason Steele (footballer)
+24|Davy Pröpper|MF|Netherlands|wiki=Davy Pröpper
+25|Moisés Caicedo|MF|Ecuador|wiki=Moisés Caicedo
+26|Robert Sánchez|GK|Spain|wiki=Robert Sánchez
+29|Andi Zeqiri|FW|Switzerland|wiki=Andi Zeqiri
+30|Bernardo|DF|Brazil|wiki=Bernardo (footballer, born 1995)
+31|Christian Walton|GK|England|wiki=Christian Walton
+33|Dan Burn|DF|England|wiki=Dan Burn
+34|Joël Veltman|DF|Netherlands|wiki=Joël Veltman
+41|Max Sanders|MF|England|wiki=Max Sanders
+42|Viktor Gyökeres|FW|Sweden|wiki=Viktor Gyökeres
+43|Alex Cochrane|DF|England|wiki=Alex Cochrane (footballer)
+44|Peter Gwargis|MF|Sweden|wiki=Peter Gwargis
+46|Haydon Roberts|DF|England|wiki=Haydon Roberts
+47|Teddy Jenks|MF|England|wiki=Teddy Jenks
+49|Jayson Molumby|MF|Republic of Ireland|wiki=Jayson Molumby
+67|Reda Khadra|MF|Germany|wiki=Reda Khadra

@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/1993%E2%80%9394_Sheffield_Wednesday_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Chris Woods|GK|England|wiki=Chris Woods
+2|Roland Nilsson|DF|Sweden|wiki=Roland Nilsson
+3|Nigel Worthington|DF|Northern Ireland|wiki=Nigel Worthington
+4|Carlton Palmer|MF|England|wiki=Carlton Palmer
+5|Nigel Pearson|DF|England|wiki=Nigel Pearson
+6|Brian Linighan|DF|England|wiki=Brian Linighan
+7|Adem Poric|MF|Australia|wiki=Adem Poric
+8|Chris Waddle|MF|England|wiki=Chris Waddle
+9|David Hirst|FW|England|wiki=David Hirst (footballer)
+10|Mark Bright|FW|England|wiki=Mark Bright
+11|John Sheridan|MF|Republic of Ireland|wiki=John Sheridan (footballer)
+12|Andy Pearce|DF|England|wiki=Andy Pearce
+13|Kevin Pressman|GK|England|wiki=Kevin Pressman
+14|Chris Bart-Williams|MF|England|wiki=Chris Bart-Williams
+15|Andy Sinton|MF|England|wiki=Andy Sinton
+16|Graham Hyde|MF|England|wiki=Graham Hyde
+17|Des Walker|DF|England|wiki=Des Walker
+18|Phil King|DF|England|wiki=Phil King (footballer)
+19|Nigel Jemson|FW|England|wiki=Nigel Jemson
+20|Gordon Watson|FW|England|wiki=Gordon Watson (footballer, born 1971)
+21|Ryan Jones|MF|Wales|wiki=Ryan Jones (footballer, born 1973)
+22|Simon Stewart|DF|England|wiki=Simon Stewart (footballer)
+23|Lance Key|GK|England|wiki=Lance Key
+24|Julian Watts|DF|England|wiki=Julian Watts
+25|Mike Williams|MF|England|wiki=Mike Williams (footballer, born 1969)
+26|Trevor Francis|FW|England|wiki=Trevor Francis
+27|Steven Brown|MF|England
+28|Simon Coleman|DF|England|wiki=Simon Coleman
+29|Lee Briscoe|DF|England|wiki=Lee Briscoe
+[left]
+7|Paul Warhurst|DF|England|wiki=Paul Warhurst|club=Blackburn Rovers

@@ -1,0 +1,207 @@
+{
+  "season": "2026-27",
+  "competition": "serie-a",
+  "team": "ac-milan",
+  "source": "https://en.wikipedia.org/wiki/AC_Milan",
+  "verified": false,
+  "captain": "zm8hzw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "nze4mv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "fpfxcd",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "vdx5q2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "phw8gx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "gmwgzj",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ggs7pz",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hnfcvt",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "5dby2v",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "82qnqs",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zm8hzw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "t9n8s7",
+      "status": "squad",
+      "otherClub": "Nottingham Forest",
+      "otherTeam": "nottingham-forest"
+    },
+    {
+      "number": 21,
+      "player": "qqv3t2",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rxrz6s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mxvkyd",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "qwwe3f",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "rchyvb",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "t4dhtc",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "fxw5qq",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "egxhy8",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "pf5ys9",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "s67383",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "fzyevp",
+      "status": "squad"
+    },
+    {
+      "number": 56,
+      "player": "qp9scv",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "zstxev",
+      "status": "squad"
+    },
+    {
+      "number": 73,
+      "player": "jn6y8m",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "fnc3sw",
+      "status": "squad"
+    },
+    {
+      "number": 96,
+      "player": "rjy4ra",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rzf8rn",
+      "status": "loaned-out",
+      "otherClub": "Sparta Rotterdam"
+    },
+    {
+      "number": null,
+      "player": "bnbxz6",
+      "status": "loaned-out",
+      "otherClub": "RB Leipzig",
+      "otherTeam": "rb-leipzig"
+    },
+    {
+      "number": null,
+      "player": "b4ace9",
+      "status": "loaned-out",
+      "otherClub": "Toulouse",
+      "otherTeam": "toulouse"
+    },
+    {
+      "number": null,
+      "player": "8h2nvj",
+      "status": "loaned-out",
+      "otherClub": "Pescara",
+      "otherTeam": "pescara"
+    },
+    {
+      "number": null,
+      "player": "ke8vqk",
+      "status": "loaned-out",
+      "otherClub": "Südtirol"
+    },
+    {
+      "number": null,
+      "player": "52jhce",
+      "status": "loaned-out",
+      "otherClub": "Como",
+      "otherTeam": "como"
+    },
+    {
+      "number": null,
+      "player": "zc92wz",
+      "status": "loaned-out",
+      "otherClub": "Porto"
+    },
+    {
+      "number": null,
+      "player": "ntw3q5",
+      "status": "loaned-out",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": null,
+      "player": "mwwdpb",
+      "status": "loaned-out",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    }
+  ]
+}

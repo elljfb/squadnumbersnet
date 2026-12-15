@@ -1,0 +1,175 @@
+{
+  "season": "2021-22",
+  "competition": "la-liga",
+  "team": "elche",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Elche_CF_season",
+  "verified": false,
+  "captain": "jyrvj3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "p7zj54",
+      "status": "squad",
+      "otherClub": "Leeds United",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": 2,
+      "player": "tytsb5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "63f9vw",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "gkfq4k",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "jyrvj3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "ma5b2r",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "kxm4gq",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ahx6t4",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hx943f",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jshgdv",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "xnxkm7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "49xz73",
+      "status": "squad",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": 13,
+      "player": "tgzyag",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2gfjkx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9zv9rd",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "268qqk",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "geper7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "sg699g",
+      "status": "squad",
+      "otherClub": "Spartak Moscow"
+    },
+    {
+      "number": 19,
+      "player": "q68djf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "kyqewh",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "nkm5qj",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wsfv2s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "e7bya7",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "f5krmw",
+      "status": "squad",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": null,
+      "player": "frzb3t",
+      "status": "loaned-out",
+      "otherClub": "Arsenal de Sarandí"
+    },
+    {
+      "number": null,
+      "player": "m6ste2",
+      "status": "loaned-out",
+      "otherClub": "Cultural Leonesa"
+    },
+    {
+      "number": null,
+      "player": "w7ga4w",
+      "status": "loaned-out",
+      "otherClub": "Unionistas de Salamanca"
+    },
+    {
+      "number": null,
+      "player": "b5qb8n",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": null,
+      "player": "2j8y62",
+      "status": "loaned-out",
+      "otherClub": "Racing Santander",
+      "otherTeam": "racing-santander"
+    },
+    {
+      "number": null,
+      "player": "efby5t",
+      "status": "loaned-out",
+      "otherClub": "Alcoyano"
+    }
+  ]
+}

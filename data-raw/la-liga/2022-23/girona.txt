@@ -1,0 +1,30 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Girona_FC_season
+# verified: false
+# captain: Cristhian Stuani
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Juan Carlos|GK|Spain|wiki=Juan Carlos (footballer, born 1988)
+2|Bernardo Espinosa|DF|Colombia|wiki=Bernardo Espinosa
+3|Miguel Gutiérrez|DF|Spain|wiki=Miguel Gutiérrez (footballer, born 2001)
+4|Arnau Martínez|DF|Spain|wiki=Arnau Martínez
+5|David López|DF|Spain|wiki=David López (footballer, born 1989)
+6|Ibrahima Kebe|MF|Mali|wiki=Ibrahima Kebe (footballer)
+7|Cristhian Stuani|FW|Uruguay|wiki=Cristhian Stuani
+8|Viktor Tsyhankov|MF|Ukraine|wiki=Viktor Tsyhankov
+9|Taty Castellanos|FW|Argentina|wiki=Taty Castellanos|club=New York City FC
+11|Valery Fernández|FW|Spain|wiki=Valery Fernández
+12|Toni Villa|MF|Spain|wiki=Toni Villa
+13|Paulo Gazzaniga|GK|Argentina|wiki=Paulo Gazzaniga|club=Fulham
+14|Aleix García|MF|Spain|wiki=Aleix García
+15|Juanpe|DF|Spain|wiki=Juanpe (footballer, born 1991)
+16|Javi Hernández|DF|Spain|wiki=Javi Hernández (footballer, born 1998)|club=Leganés
+17|Rodrigo Riquelme|FW|Spain|wiki=Rodrigo Riquelme (footballer, born 2000)|club=Atlético Madrid
+18|Oriol Romeu|MF|Spain|wiki=Oriol Romeu
+19|Reinier|MF|Brazil|wiki=Reinier Jesus|club=Real Madrid
+20|Yan Couto|DF|Brazil|wiki=Yan Couto|club=Manchester City
+21|Yangel Herrera|MF|Venezuela|wiki=Yangel Herrera|club=Manchester City
+22|Santiago Bueno|DF|Uruguay|wiki=Santiago Bueno
+23|Iván Martín|MF|Spain|wiki=Iván Martín (footballer, born 1999)|club=Villarreal
+24|Borja García|MF|Spain|wiki=Borja García (footballer, born November 1990)
+25|Alexander Callens|DF|Peru|wiki=Alexander Callens
+26|Toni Fuidias|GK|Spain|wiki=Toni Fuidias

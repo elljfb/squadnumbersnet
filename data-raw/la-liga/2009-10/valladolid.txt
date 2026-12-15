@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Real_Valladolid_season
+# verified: false
+# captain: Alberto Marcos
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Justo Villar|GK|Paraguay|wiki=Justo Villar
+2|Antonio Barragán|DF|Spain|wiki=Antonio Barragán
+3|Alberto Marcos|DF|Spain|wiki=Alberto Marcos Rey
+4|Nivaldo|DF|Brazil|wiki=Nivaldo Batista Santana
+5|Haris Medunjanin|MF|Bosnia and Herzegovina|wiki=Haris Medunjanin
+6|Pelé|MF|Portugal|wiki=Pelé (footballer, born 1987)|club=Porto
+7|Nauzet Alemán|FW|Spain|wiki=Nauzet Alemán Viera
+8|Javier Baraja|DF|Spain|wiki=Javier Baraja
+9|Manucho|FW|Angola|wiki=Manucho
+10|Borja|MF|Spain|wiki=Borja Fernández (footballer, born 1981)
+11|Alberto Bueno|FW|Spain|wiki=Alberto Bueno
+12|Henrique Sereno|DF|Portugal|wiki=Henrique Sereno
+13|Fabricio|GK|Spain|wiki=Fabricio Agosto Ramírez
+14|Héctor Font|FW|Spain|wiki=Héctor Font
+15|Asier del Horno|DF|Spain|wiki=Asier del Horno|club=Valencia
+16|Pedro López|DF|Spain|wiki=Pedro López Muñoz
+17|Luis Prieto|DF|Spain|wiki=Luis Prieto Zalbidegoitia
+18|Álvaro Rubio|MF|Spain|wiki=Álvaro Rubio
+19|Jonathan Sesma|FW|Spain|wiki=Jonathan Sesma González
+20|Fabián Canobbio|FW|Uruguay|wiki=Fabián Canobbio
+21|Sisi|MF|Spain|wiki=Sisinio González Martínez
+22|Diego Costa|MF|Brazil|wiki=Diego Costa|club=Atlético Madrid
+23|Marquitos|MF|Spain|wiki=Marcos García Barreno
+24|César Arzo|DF|Spain|wiki=César Arzo Amposta
+25|Jacobo Sanz|GK|Spain|wiki=Jacobo Sanz Ovejero
+26|Yuri Berchiche|DF|Spain|wiki=Yuri Berchiche
+27|Carlos Lázaro|MF|Spain|wiki=Carlos Lázaro Vallejo
+29|Sergio García|MF|Spain|wiki=Sergio García (footballer, born 1989)
+31|Javi Jiménez|GK|Spain|wiki=Javier Jiménez Camarero
+32|Raúl Navas|DF|Spain|wiki=Raúl Rodríguez Navas
+33|Keko|MF|Spain|wiki=Keko (footballer, born 1991)|club=Atlético Madrid
+-|Quique|MF|Spain

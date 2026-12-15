@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/1997%E2%80%9398_Juventus_FC_season
+# verified: false
+# captain: Antonio Conte
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Angelo Peruzzi|GK|Italy|wiki=Angelo Peruzzi
+2|Ciro Ferrara|DF|Italy|wiki=Ciro Ferrara
+3|Moreno Torricelli|DF|Italy|wiki=Moreno Torricelli
+4|Paolo Montero|DF|Uruguay|wiki=Paolo Montero
+5|Fabio Pecchia|MF|Italy|wiki=Fabio Pecchia
+6|Dimas|DF|Portugal|wiki=Dimas Teixeira
+7|Angelo Di Livio|MF|Italy|wiki=Angelo Di Livio
+8|Antonio Conte|MF|Italy|wiki=Antonio Conte
+9|Filippo Inzaghi|FW|Italy|wiki=Filippo Inzaghi
+10|Alessandro Del Piero|FW|Italy|wiki=Alessandro Del Piero
+11|Michele Padovano|FW|Italy|wiki=Michele Padovano
+12|Michelangelo Rampulla|GK|Italy|wiki=Michelangelo Rampulla
+13|Mark Iuliano|DF|Italy|wiki=Mark Iuliano
+14|Didier Deschamps|MF|France|wiki=Didier Deschamps
+15|Alessandro Birindelli|DF|Italy|wiki=Alessandro Birindelli
+16|Nicola Amoruso|FW|Italy|wiki=Nicola Amoruso
+17|Morgan De Sanctis|GK|Italy|wiki=Morgan De Sanctis
+18|Daniel Fonseca|FW|Uruguay|wiki=Daniel Fonseca
+20|Alessio Tacchinardi|MF|Italy|wiki=Alessio Tacchinardi
+21|Zinedine Zidane|MF|France|wiki=Zinedine Zidane
+22|Gianluca Pessotto|DF|Italy|wiki=Gianluca Pessotto
+23|Marco Zamboni|DF|Italy|wiki=Marco Zamboni
+24|Raffaele Ametrano|MF|Italy|wiki=Raffaele Ametrano
+25|César Pellegrín|DF|Uruguay|wiki=César Pellegrín
+26|Edgar Davids|MF|Netherlands|wiki=Edgar Davids
+27|Marcelo Zalayeta|FW|Uruguay|wiki=Marcelo Zalayeta
+30|Nicoletto|DF|Italy
+30|Rudy Nicoletto|DF|Italy
+31|Salvatore Aronica|DF|Italy|wiki=Salvatore Aronica
+32|Giandomenico|FW|Italy
+32|Luigi Giandomenico|FW|Italy
+33|Massimiliano Zazzetta|DF|Italy|wiki=Massimiliano Zazzetta
+35|Marco Rigoni|MF|Italy|wiki=Marco Rigoni

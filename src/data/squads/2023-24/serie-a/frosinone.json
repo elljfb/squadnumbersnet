@@ -1,0 +1,258 @@
+{
+  "season": "2023-24",
+  "competition": "serie-a",
+  "team": "frosinone",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Frosinone_Calcio_season",
+  "verified": false,
+  "captain": "383ryw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "b6r8xf",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "4eqwdk",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kp26rk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "n28cgh",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 6,
+      "player": "3rw9s7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "q7nef2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "j4stsf",
+      "status": "squad",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": 9,
+      "player": "j7v5fh",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 10,
+      "player": "5598y9",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "h5jd32",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "tr9eb9",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 14,
+      "player": "68j98d",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "yp5mzb",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "7rcbsg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wtbxc9",
+      "status": "squad",
+      "otherClub": "Kolkheti Poti"
+    },
+    {
+      "number": 18,
+      "player": "cayt34",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 19,
+      "player": "aq998h",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 20,
+      "player": "85b4xx",
+      "status": "squad",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": 21,
+      "player": "q95kpe",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "mfaf77",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "vh7age",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "vqb47g",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "2nywmn",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 29,
+      "player": "9zts8m",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "383ryw",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "zb74qh",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "bgsrm4",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "qgjs6s",
+      "status": "squad",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": 36,
+      "player": "j77bcj",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "2fz8me",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 47,
+      "player": "9ep9tx",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "myvwxt",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 80,
+      "player": "x5437d",
+      "status": "squad",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": null,
+      "player": "9cr27z",
+      "status": "loaned-out",
+      "otherClub": "Renate"
+    },
+    {
+      "number": null,
+      "player": "vcnv3f",
+      "status": "loaned-out",
+      "otherClub": "Brescia",
+      "otherTeam": "brescia"
+    },
+    {
+      "number": null,
+      "player": "2kyd2z",
+      "status": "loaned-out",
+      "otherClub": "Pro Vercelli"
+    },
+    {
+      "number": null,
+      "player": "eq7def",
+      "status": "loaned-out",
+      "otherClub": "Torres"
+    },
+    {
+      "number": null,
+      "player": "bfe2qk",
+      "status": "loaned-out",
+      "otherClub": "Cosenza"
+    },
+    {
+      "number": null,
+      "player": "gkc74e",
+      "status": "loaned-out",
+      "otherClub": "Brescia",
+      "otherTeam": "brescia"
+    },
+    {
+      "number": null,
+      "player": "p2em9b",
+      "status": "loaned-out",
+      "otherClub": "Messina",
+      "otherTeam": "messina"
+    },
+    {
+      "number": null,
+      "player": "skjb8s",
+      "status": "loaned-out",
+      "otherClub": "Reggiana",
+      "otherTeam": "reggiana"
+    },
+    {
+      "number": null,
+      "player": "yg8qaq",
+      "status": "loaned-out",
+      "otherClub": "Lucchese"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Sunderland_A.F.C._season
+# verified: false
+# captain: Gary Breen
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kelvin Davis|GK|England|wiki=Kelvin Davis (footballer)
+2|Stephen Wright|DF|England|wiki=Stephen Wright (English footballer)
+3|George McCartney|DF|Northern Ireland|wiki=George McCartney (footballer)
+4|Carl Robinson|MF|Wales|wiki=Carl Robinson
+4|Rory Delap|MF|Republic of Ireland|wiki=Rory Delap
+5|Gary Breen|DF|Republic of Ireland|wiki=Gary Breen
+6|Steven Caldwell|DF|Scotland|wiki=Steven Caldwell
+7|Liam Lawrence|MF|Republic of Ireland|wiki=Liam Lawrence
+8|Dean Whitehead|MF|England|wiki=Dean Whitehead
+9|Jon Stead|FW|England|wiki=Jon Stead
+10|Stephen Elliott|FW|Republic of Ireland|wiki=Stephen Elliott (footballer)
+11|Andy Welsh|MF|Scotland|wiki=Andy Welsh
+12|Nyron Nosworthy|DF|England|wiki=Nyron Nosworthy
+13|Ben Alnwick|GK|England|wiki=Ben Alnwick
+14|Tommy Miller|MF|England|wiki=Tommy Miller
+15|Danny Collins|DF|Wales|wiki=Danny Collins (footballer)
+16|Kevin Kyle|FW|Scotland|wiki=Kevin Kyle
+17|Anthony Le Tallec|FW|France|wiki=Anthony Le Tallec|club=Liverpool
+18|Andy Gray|FW|Scotland|wiki=Andy Gray (footballer, born 1977)
+19|Martin Woods|MF|Scotland|wiki=Martin Woods
+20|Chris Brown|FW|England|wiki=Chris Brown (footballer, born 1984)
+21|Matt Piper|MF|England|wiki=Matt Piper
+22|Alan Stubbs|DF|England|wiki=Alan Stubbs
+23|Grant Leadbitter|MF|England|wiki=Grant Leadbitter
+25|Neill Collins|DF|Scotland|wiki=Neill Collins
+26|Daryl Murphy|FW|Republic of Ireland|wiki=Daryl Murphy
+28|Dan Smith|DF|England|wiki=Dan Smith (footballer, born 1986)
+30|Joe Murphy|GK|Republic of Ireland|wiki=Joe Murphy (footballer, born 1981)
+31|Christian Bassila|MF|France|wiki=Christian Bassila
+32|Justin Hoyte|DF|England|wiki=Justin Hoyte|club=Arsenal
+33|Julio Arca|MF|Argentina|wiki=Julio Arca
+[left]
+24|Mart Poom|GK|Estonia|wiki=Mart Poom|club=Arsenal
+-|Colin Healy|MF|Republic of Ireland|wiki=Colin Healy|club=Livingston

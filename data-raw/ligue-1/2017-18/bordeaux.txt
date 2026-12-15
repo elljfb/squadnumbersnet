@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_FC_Girondins_de_Bordeaux_season
+# verified: false
+# captain: Jaroslav Plašil
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Benoit Costil|GK|France|wiki=Benoit Costil
+2|Milan Gajić|DF|Serbia|wiki=Milan Gajić (footballer, born 1996)
+3|Diego Contento|DF|Germany|wiki=Diego Contento
+5|Otávio|MF|Brazil|wiki=Otávio Henrique Santos
+6|Igor Lewczuk|DF|Poland|wiki=Igor Lewczuk
+7|Malcom|FW|Brazil|wiki=Malcom (footballer)
+8|Paul Baysse|DF|France|wiki=Paul Baysse
+9|Martin Braithwaite|FW|Denmark|wiki=Martin Braithwaite|club=Middlesbrough
+10|Soualiho Meïté|MF|France|wiki=Soualiho Meïté|club=Monaco
+11|François Kamano|FW|Guinea|wiki=François Kamano
+12|Nicolas de Préville|FW|France|wiki=Nicolas de Préville
+13|Younousse Sankharé|MF|Senegal|wiki=Younousse Sankharé
+15|Alexandre Mendy|FW|France|wiki=Alexandre Mendy (footballer, born 1994)
+16|Gaëtan Poussin|GK|France
+17|Matheus Pereira|MF|Brazil|wiki=Matheus Pereira da Silva|club=Juventus
+18|Jaroslav Plašil|MF|Czech Republic|wiki=Jaroslav Plašil
+19|Lukas Lerager|MF|Denmark|wiki=Lukas Lerager
+20|Youssouf Sabaly|DF|Senegal|wiki=Youssouf Sabaly
+21|Théo Pellenard|DF|France|wiki=Théo Pellenard
+22|Jonathan Cafu|MF|Brazil|wiki=Jonathan Renato Barbosa
+23|Valentín Vada|MF|Argentina|wiki=Valentin Vada
+24|Gaëtan Laborde|FW|France|wiki=Gaëtan Laborde
+25|Pablo|DF|Brazil|wiki=Pablo Nascimento Castro
+26|Olivier Verdon|DF|Benin|wiki=Olivier Verdon
+29|Maxime Poundjé|MF|France|wiki=Maxime Poundjé
+30|Jérôme Prior|GK|France|wiki=Jérôme Prior
+31|Jules Koundé|DF|France|wiki=Jules Koundé
+32|Zaydou Youssouf|MF|France|wiki=Zaydou Youssouf
+33|Ervin Taha|FW|France|wiki=Ervin Taha
+34|Aurélien Tchouaméni|MF|France|wiki=Aurélien Tchouaméni
+35|Thomas Carrique|DF|France|wiki=Thomas Carrique (footballer)
+40|Over Mandanda|GK|France
+[loaned-out]
+4|Vukašin Jovanović|DF|Serbia|wiki=Vukašin Jovanović (footballer, born 1996)|club=Eibar
+-|Aaron Boupendza|FW|Gabon|wiki=Aaron Boupendza|club=Pau
+-|Daniel Mancini|MF|Argentina|wiki=Daniel Mancini (footballer)|club=Tours
+-|Diego Rolán|FW|Uruguay|wiki=Diego Rolán|club=Málaga
+-|Paul Bernardoni|GK|France|wiki=Paul Bernardoni|club=Clermont

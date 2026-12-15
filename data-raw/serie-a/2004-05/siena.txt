@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Siena_2004-2005
+# verified: false
+# captain: Enrico Chiesa
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Alexander Manninger|GK|Austria|wiki=Alex Manninger
+2|Davide Nicola|DF|Italy|wiki=Davide Nicola
+3|Gianluca Falsini|DF|Italy|wiki=Gianluca Falsini
+4|Michele Mignani|DF|Italy|wiki=Michele Mignani
+5|Bruno Cirillo|DF|Italy|wiki=Bruno Cirillo
+6|Simone Vergassola|MF|Italy|wiki=Simone Vergassola
+7|Igor Tudor|DF|Croatia|wiki=Igor Tudor
+7|Mattia Graffiedi|FW|Italy|wiki=Mattia Graffiedi
+8|Stefano Argilli|DF|Italy|wiki=Stefano Argilli
+9|Tore André Flo|FW|Norway|wiki=Tore André Flo
+10|Enrico Chiesa|FW|Italy|wiki=Enrico Chiesa
+11|Alberto|MF|Brazil|wiki=Alberto Valentim
+11|Fernando Menegazzo|MF|Brazil|wiki=Fernando Menegazzo
+13|Adriano Zancopè|GK|Italy|wiki=Adriano Zancopè
+14|Marco Fortin|GK|Italy|wiki=Marco Fortin
+15|Simone Bonomi|MF|Italy|wiki=Simone Bonomi
+16|Alin Stoica|MF|Romania|wiki=Alin Stoica
+18|Paolo Foglio|DF|Italy|wiki=Paolo Foglio
+19|Daniele Di Donato|MF|Italy|wiki=Daniele Di Donato
+20|Davide Chiumiento|MF|Switzerland|wiki=Davide Chiumiento
+21|Rodrigo Taddei|MF|Brazil|wiki=Rodrigo Taddei
+22|Andrea Ardito|MF|Italy|wiki=Andrea Ardito
+23|Roberto D'Aversa|MF|Italy|wiki=Roberto D'Aversa
+26|Matteo Serafini|MF|Italy|wiki=Matteo Serafini
+30|Giovanni Pasquale|DF|Italy|wiki=Giovanni Pasquale
+32|Massimo Maccarone|FW|Italy|wiki=Massimo Maccarone
+33|Francesco Colonnese|DF|Italy|wiki=Francesco Colonnese
+35|Francesco Cozza|MF|Italy|wiki=Francesco Cozza (footballer)
+39|Fabio Pecchia|MF|Italy|wiki=Fabio Pecchia
+65|Gennaro Esposito|MF|Italy
+76|Marco Carparelli|FW|Italy|wiki=Marco Carparelli
+79|Alfonso Camorani|MF|Italy|wiki=Alfonso Camorani
+90|Daniele Portanova|DF|Italy|wiki=Daniele Portanova

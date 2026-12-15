@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Chelsea_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Petr Čech|GK|Czech Republic|wiki=Petr Čech
+2|Branislav Ivanović|DF|Serbia|wiki=Branislav Ivanović
+3|Filipe Luís|DF|Brazil|wiki=Filipe Luís
+4|Cesc Fàbregas|MF|Spain|wiki=Cesc Fàbregas
+5|Kurt Zouma|DF|France|wiki=Kurt Zouma
+6|Nathan Aké|DF|Netherlands|wiki=Nathan Aké
+7|Ramires|MF|Brazil|wiki=Ramires
+8|Oscar|MF|Brazil|wiki=Oscar (footballer, born 1991)
+10|Eden Hazard|MF|Belgium|wiki=Eden Hazard
+11|Didier Drogba|FW|Ivory Coast|wiki=Didier Drogba
+12|John Obi Mikel|MF|Nigeria|wiki=John Obi Mikel
+13|Thibaut Courtois|GK|Belgium|wiki=Thibaut Courtois
+14|André Schürrle|MF|Germany|wiki=André Schürrle
+17|Mohamed Salah|MF|Egypt|wiki=Mohamed Salah
+18|Loïc Rémy|FW|France|wiki=Loïc Rémy
+19|Diego Costa|FW|Spain|wiki=Diego Costa
+21|Nemanja Matić|MF|Serbia|wiki=Nemanja Matić
+22|Willian|MF|Brazil|wiki=Willian (footballer, born 1988)
+23|Juan Cuadrado|MF|Colombia|wiki=Juan Cuadrado
+24|Gary Cahill|DF|England|wiki=Gary Cahill
+26|John Terry|DF|England|wiki=John Terry
+28|César Azpilicueta|DF|Spain|wiki=César Azpilicueta
+31|Andreas Christensen|DF|Denmark|wiki=Andreas Christensen
+33|Mitchell Beeney|GK|England|wiki=Mitchell Beeney
+35|Dominic Solanke|FW|England|wiki=Dominic Solanke
+36|Ruben Loftus-Cheek|MF|England|wiki=Ruben Loftus-Cheek
+37|Isaiah Brown|FW|England|wiki=Isaiah Brown
+46|Jamal Blackman|GK|England|wiki=Jamal Blackman

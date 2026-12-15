@@ -1,0 +1,205 @@
+{
+  "season": "2005-06",
+  "competition": "premier-league",
+  "team": "west-bromwich-albion",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_West_Bromwich_Albion_F.C._season",
+  "verified": false,
+  "captain": "2ht9m9",
+  "entries": [
+    {
+      "number": 1,
+      "player": "kfmye8",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "red57z",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "w5fjy6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "g46pkh",
+      "status": "squad",
+      "otherClub": "Defensor Sporting"
+    },
+    {
+      "number": 6,
+      "player": "cqtrhm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fm2dpm",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "tcj6sp",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "jgzztn",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "dhwc2a",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "pfaeye",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "rd54fs",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "tg8c44",
+      "status": "squad",
+      "otherClub": "Artmedia Bratislava"
+    },
+    {
+      "number": 14,
+      "player": "t7tfvp",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2fe42f",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "jhxb3z",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "yr99he",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2wsm79",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "8wprrw",
+      "status": "squad",
+      "otherClub": "Liverpool",
+      "otherTeam": "liverpool"
+    },
+    {
+      "number": 21,
+      "player": "2ht9m9",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "azzq42",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "nxcb7f",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "dpqzhx",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "f9b3q4",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "6xbxvp",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "k54gke",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "ha9jg5",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ektnaa",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "7qwqnq",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "qxkqbq",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "7dhwjv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gtp4qe",
+      "status": "left",
+      "otherClub": "Cardiff City",
+      "otherTeam": "cardiff-city"
+    },
+    {
+      "number": 5,
+      "player": "evzrey",
+      "status": "left",
+      "otherClub": "Derby County",
+      "otherTeam": "derby-county"
+    },
+    {
+      "number": 18,
+      "player": "a83p9h",
+      "status": "left",
+      "otherClub": "Millwall"
+    },
+    {
+      "number": 23,
+      "player": "k76nwp",
+      "status": "left",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    },
+    {
+      "number": null,
+      "player": "dqxhz3",
+      "status": "left",
+      "otherClub": "Cardiff City",
+      "otherTeam": "cardiff-city"
+    },
+    {
+      "number": null,
+      "player": "d6wcwp",
+      "status": "left",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    }
+  ]
+}

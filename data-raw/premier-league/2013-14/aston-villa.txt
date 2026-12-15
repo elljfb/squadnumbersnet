@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Aston_Villa_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Brad Guzan|GK|United States|wiki=Brad Guzan
+2|Nathan Baker|DF|England|wiki=Nathan Baker (footballer)
+3|Joe Bennett|DF|England|wiki=Joe Bennett (footballer)
+4|Ron Vlaar|DF|Netherlands|wiki=Ron Vlaar
+5|Jores Okore|DF|Denmark|wiki=Jores Okore
+6|Ciaran Clark|DF|Republic of Ireland|wiki=Ciaran Clark
+7|Leandro Bacuna|MF|Curaçao|wiki=Leandro Bacuna
+8|Karim El Ahmadi|MF|Morocco|wiki=Karim El Ahmadi
+9|Nicklas Helenius|FW|Denmark|wiki=Nicklas Helenius
+10|Andreas Weimann|FW|Austria|wiki=Andreas Weimann
+11|Gabriel Agbonlahor|FW|England|wiki=Gabriel Agbonlahor
+12|Marc Albrighton|FW|England|wiki=Marc Albrighton
+13|Jed Steer|GK|England|wiki=Jed Steer
+14|Antonio Luna|DF|Spain|wiki=Antonio Luna (footballer)
+15|Ashley Westwood|MF|England|wiki=Ashley Westwood (footballer, born 1990)
+16|Fabian Delph|MF|England|wiki=Fabian Delph
+17|Chris Herd|MF|Australia|wiki=Chris Herd
+18|Yacouba Sylla|MF|Mali|wiki=Yacouba Sylla
+20|Christian Benteke|FW|Belgium|wiki=Christian Benteke
+21|Jordan Bowery|FW|England|wiki=Jordan Bowery
+22|Gary Gardner|MF|England|wiki=Gary Gardner
+23|Ryan Bertrand|DF|England|wiki=Ryan Bertrand
+24|Aleksandar Tonev|FW|Bulgaria|wiki=Aleksandar Tonev
+25|Samir Carruthers|FW|Republic of Ireland|wiki=Samir Carruthers
+27|Libor Kozák|FW|Czech Republic|wiki=Libor Kozák
+29|Grant Holt|FW|England|wiki=Grant Holt
+31|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+32|Janoi Donacien|DF|Saint Lucia|wiki=Janoi Donacien
+34|Matthew Lowton|DF|England|wiki=Matthew Lowton
+36|Daniel Johnson|MF|Jamaica|wiki=Daniel Johnson (footballer)
+37|Callum Robinson|FW|England|wiki=Callum Robinson
+38|Nathan Delfouneso|FW|England|wiki=Nathan Delfouneso
+39|Darren Bent|FW|England|wiki=Darren Bent
+40|Jack Grealish|FW|England|wiki=Jack Grealish
+-|Alan Hutton|DF|Scotland|wiki=Alan Hutton
+-|Charles N'Zogbia|FW|France|wiki=Charles N'Zogbia
+-|Enda Stevens|DF|Republic of Ireland|wiki=Enda Stevens
+-|Graham Burke|FW|Republic of Ireland|wiki=Graham Burke

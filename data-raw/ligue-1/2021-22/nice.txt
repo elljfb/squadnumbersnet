@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_OGC_Nice_season
+# verified: false
+# captain: Dante
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marcin Bułka|GK|Poland|wiki=Marcin Bułka|club=Paris Saint-Germain
+3|Robson Bambu|DF|Brazil|wiki=Robson Bambu
+4|Dante|DF|Brazil|wiki=Dante (footballer)
+5|Flavius Daniliuc|DF|Austria|wiki=Flavius Daniliuc
+6|Morgan Schneiderlin|MF|France|wiki=Morgan Schneiderlin
+7|Andy Delort|FW|Algeria|wiki=Andy Delort
+7|Myziane Maolida|FW|France|wiki=Myziane Maolida
+8|Pablo Rosario|MF|Netherlands|wiki=Pablo Rosario
+9|Kasper Dolberg|FW|Denmark|wiki=Kasper Dolberg
+10|Alexis Claude-Maurice|FW|France|wiki=Alexis Claude-Maurice
+11|Amine Gouiri|FW|France|wiki=Amine Gouiri
+12|Jordan Amavi|DF|France|wiki=Jordan Amavi|club=Marseille
+13|Hassane Kamara|DF|Ivory Coast|wiki=Hassane Kamara
+14|Billal Brahimi|MF|Algeria|wiki=Billal Brahimi
+14|Dan Ndoye|FW|Switzerland|wiki=Dan Ndoye
+15|Danilo Barbosa|MF|Brazil|wiki=Danilo Barbosa
+16|Teddy Boulhendi|GK|Algeria
+18|Mario Lemina|MF|Gabon|wiki=Mario Lemina
+19|Khéphren Thuram|MF|France|wiki=Khéphren Thuram
+20|Youcef Atal|DF|Algeria|wiki=Youcef Atal
+21|Justin Kluivert|FW|Netherlands|wiki=Justin Kluivert|club=Roma
+22|Calvin Stengs|FW|Netherlands|wiki=Calvin Stengs
+23|Jordan Lotomba|DF|Switzerland|wiki=Jordan Lotomba
+24|Evann Guessand|FW|France|wiki=Evann Guessand
+25|Jean-Clair Todibo|DF|France|wiki=Jean-Clair Todibo
+26|Melvin Bard|DF|France|wiki=Melvin Bard
+28|Hicham Boudaoui|MF|Algeria|wiki=Hicham Boudaoui
+29|Lucas Da Cunha|FW|France|wiki=Lucas Da Cunha
+33|Justin Smith|MF|Canada
+34|Ayodeji Sotona|FW|Republic of Ireland|wiki=Ayodeji Sotona
+40|Walter Benítez|GK|Argentina|wiki=Walter Benítez (footballer)
+[loaned-out]
+34|Deji Sotona|FW|Republic of Ireland|wiki=Deji Sotona|club=Brentford B
+-|Alexis Trouillet|MF|France|wiki=Alexis Trouillet|club=AJ Auxerre
+-|Andy Pelmard|DF|France|wiki=Andy Pelmard|club=FC Basel
+-|Ibrahim Cissé|DF|Ivory Coast|wiki=Ibrahim Cissé (footballer, born 1999)|club=Le Mans FC
+-|Jean N'Guessan|MF|Ivory Coast|wiki=Jean N'Guessan (footballer)|club=Lausanne-Sport

@@ -1,0 +1,201 @@
+{
+  "season": "2009-10",
+  "competition": "premier-league",
+  "team": "west-ham-united",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_West_Ham_United_F.C._season",
+  "verified": false,
+  "captain": "aaxkev",
+  "entries": [
+    {
+      "number": 1,
+      "player": "wh9f72",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "k3afcx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "r94adp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "t6ky97",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "rp2z4x",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "g75e3j",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "w5dydm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "wye6er",
+      "status": "squad",
+      "otherClub": "Middlesbrough",
+      "otherTeam": "middlesbrough"
+    },
+    {
+      "number": 12,
+      "player": "3b53t6",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "hvbpmb",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ghstqy",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "aaxkev",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mxs8rx",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "sbvc69",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6qne7t",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "pdm6z7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bnckm7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "r9hx3j",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "j6jxv4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "jehzrr",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "q9c843",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "xfqy4z",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "vk6cdc",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "wmcpeh",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "r3ydez",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "2gf832",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "tvx36k",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "8gze2b",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "47m2as",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "2cxeay",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "5brkhn",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "gwn7k7",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "fnxxzm",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "2cjn3m",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "hqrnea",
+      "status": "squad",
+      "otherClub": "Inter"
+    },
+    {
+      "number": null,
+      "player": "2pjzs8",
+      "status": "loaned-out",
+      "otherClub": "Roeselare"
+    },
+    {
+      "number": null,
+      "player": "7v6by5",
+      "status": "loaned-out",
+      "otherClub": "Charlton Athletic",
+      "otherTeam": "charlton-athletic"
+    }
+  ]
+}

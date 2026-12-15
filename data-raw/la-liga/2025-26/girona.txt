@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Girona_FC_season
+# verified: false
+# captain: Arnau Martínez
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rubén Blanco|GK|Spain|wiki=Rubén Blanco
+2|Hugo Rincón|DF|Spain|wiki=Hugo Rincón|club=Athletic Bilbao
+3|Joel Roca|FW|Spain|wiki=Joel Roca
+4|Arnau Martínez|DF|Spain|wiki=Arnau Martínez
+5|David López|DF|Spain|wiki=David López (footballer, born 1989)
+6|Donny van de Beek|MF|Netherlands|wiki=Donny van de Beek
+7|Cristhian Stuani|FW|Uruguay|wiki=Cristhian Stuani
+8|Fran Beltrán|MF|Spain|wiki=Fran Beltrán
+9|Abel Ruiz|FW|Spain|wiki=Abel Ruiz
+10|Portu|FW|Spain|wiki=Portu
+11|Thomas Lemar|MF|France|wiki=Thomas Lemar|club=Atlético Madrid
+12|Vitor Reis|DF|Brazil|wiki=Vitor Reis|club=Manchester City
+13|Paulo Gazzaniga|GK|Argentina|wiki=Paulo Gazzaniga
+14|Claudio Echeverri|MF|Argentina|wiki=Claudio Echeverri|club=Manchester City
+15|Viktor Tsyhankov|MF|Ukraine|wiki=Viktor Tsyhankov
+16|Alejandro Francés|DF|Spain|wiki=Alejandro Francés
+17|Daley Blind|DF|Netherlands|wiki=Daley Blind
+18|Azzedine Ounahi|MF|Morocco|wiki=Azzedine Ounahi
+19|Vladyslav Vanat|FW|Ukraine|wiki=Vladyslav Vanat
+20|Axel Witsel|MF|Belgium|wiki=Axel Witsel
+21|Bryan Gil|FW|Spain|wiki=Bryan Gil
+22|Marc-André ter Stegen|GK|Germany|wiki=Marc-André ter Stegen|club=Barcelona
+23|Iván Martín|MF|Spain|wiki=Iván Martín (footballer, born 1999)
+24|Àlex Moreno|DF|Spain|wiki=Àlex Moreno
+25|Vladyslav Krapyvtsov|GK|Ukraine|wiki=Vladyslav Krapyvtsov
+-|Juan Carlos|GK|Spain|wiki=Juan Carlos (footballer, born 1988)
+[loaned-out]
+-|Antal Yaakobishvili|DF|Hungary|wiki=Antal Yaakobishvili|club=Tenerife
+-|Dawda Camara|FW|Mauritania|wiki=Dawda Camara|club=Cádiz
+-|Gabriel Misehouy|MF|Netherlands|wiki=Gabriel Misehouy|club=Aris
+-|Jastin García|FW|Portugal|wiki=Jastin García|club=Andorra
+-|Jhon Solís|MF|Colombia|wiki=Jhon Solís (footballer, born 2004)|club=Birmingham City
+-|Kim Min-su|FW|South Korea|wiki=Kim Min-su (footballer, born 2006)|club=Andorra
+-|Ladislav Krejčí|DF|Czech Republic|wiki=Ladislav Krejčí (footballer, born 1999)|club=Wolverhampton Wanderers
+-|Toni Fuidias|GK|Spain|wiki=Toni Fuidias|club=Gimnàstic
+-|Yáser Asprilla|FW|Colombia|wiki=Yáser Asprilla|club=Galatasaray

@@ -1,0 +1,287 @@
+{
+  "season": "2009-10",
+  "competition": "serie-a",
+  "team": "ac-milan",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_AC_Milan_season",
+  "verified": false,
+  "captain": "srpcmj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ka4kht",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "nyq3sx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cpyjgf",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "gwdqc3",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "jekvas",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nnfasr",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "7wy3np",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "56pky2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "e7gtrk",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "t88ezx",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "zfsxsj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "q9empz",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "q3nx2e",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "q3frkg",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ntvsw5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "6jd2kd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "fy73xr",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2b2wpd",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mgjt8s",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "jfjx88",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "dmnx9v",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2ffmj9",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "k768za",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9kp3cr",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "srpcmj",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3fd43s",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "pthw8x",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "h4tz83",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 31,
+      "player": "7pvmbh",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "vbfwwj",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "m98er2",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "vrfcr7",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "66vgwr",
+      "status": "squad"
+    },
+    {
+      "number": 51,
+      "player": "kdzj6j",
+      "status": "squad"
+    },
+    {
+      "number": 56,
+      "player": "xjx69n",
+      "status": "squad"
+    },
+    {
+      "number": 58,
+      "player": "rm89hc",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "cp9m7x",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "gkfwbm",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "n6nf2g",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tnhjed",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "82a8ym",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ywzp76",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "jc2eph",
+      "status": "loaned-out",
+      "otherClub": "Padova",
+      "otherTeam": "padova"
+    },
+    {
+      "number": null,
+      "player": "m4tj95",
+      "status": "loaned-out",
+      "otherClub": "Monza",
+      "otherTeam": "monza"
+    },
+    {
+      "number": null,
+      "player": "vz27mj",
+      "status": "loaned-out",
+      "otherClub": "Pavia"
+    },
+    {
+      "number": null,
+      "player": "d68th4",
+      "status": "loaned-out",
+      "otherClub": "Lecce",
+      "otherTeam": "lecce"
+    },
+    {
+      "number": null,
+      "player": "z7c7bz",
+      "status": "loaned-out",
+      "otherClub": "Varese"
+    },
+    {
+      "number": null,
+      "player": "v5rgge",
+      "status": "loaned-out",
+      "otherClub": "Livorno",
+      "otherTeam": "livorno"
+    },
+    {
+      "number": null,
+      "player": "27qr34",
+      "status": "loaned-out",
+      "otherClub": "Gubbio"
+    },
+    {
+      "number": null,
+      "player": "9jh9bp",
+      "status": "loaned-out",
+      "otherClub": "Lille",
+      "otherTeam": "lille"
+    },
+    {
+      "number": null,
+      "player": "ca3tjd",
+      "status": "loaned-out",
+      "otherClub": "Varese"
+    },
+    {
+      "number": null,
+      "player": "axpd24",
+      "status": "loaned-out",
+      "otherClub": "KAS Eupen"
+    }
+  ]
+}

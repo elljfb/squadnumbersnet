@@ -1,0 +1,26 @@
+---
+import PlayerLink from './PlayerLink.astro';
+import ShirtNumber from './ShirtNumber.astro';
+import TeamMark from './TeamMark.astro';
+import { url, type Assignment } from '../lib/data';
+
+interface Props {
+  rows: Assignment[];
+}
+const { rows } = Astro.props;
+---
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>No.</th><th>Player</th><th>Club</th><th class="hide-sm">Pos</th></tr></thead>
+    <tbody>
+      {rows.map((a) => (
+        <tr>
+          <td class="num"><ShirtNumber number={a.number} team={a.team} /></td>
+          <td><PlayerLink player={a.player} /> {a.isCaptain && <span class="tag captain">Captain</span>}</td>
+          <td><span style="display:inline-flex;align-items:center;gap:.5rem"><TeamMark team={a.team} size="sm" /><a href={url.teamSeason(a.team, a.season)}>{a.team.name}</a></span></td>
+          <td class="muted hide-sm">{a.player.position}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

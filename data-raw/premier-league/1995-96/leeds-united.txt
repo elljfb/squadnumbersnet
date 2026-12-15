@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Leeds_United_A.F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|John Lukic|GK|England|wiki=John Lukic
+2|Gary Kelly|DF|Republic of Ireland|wiki=Gary Kelly (footballer, born 1974)
+3|Tony Dorigo|DF|England|wiki=Tony Dorigo
+4|Carlton Palmer|DF|England|wiki=Carlton Palmer
+5|Lucas Radebe|DF|South Africa|wiki=Lucas Radebe
+6|David Wetherall|DF|England|wiki=David Wetherall
+7|Phil Masinga|FW|South Africa|wiki=Phil Masinga
+8|Rod Wallace|FW|England|wiki=Rod Wallace
+9|Brian Deane|FW|England|wiki=Brian Deane
+10|Gary McAllister|MF|Scotland|wiki=Gary McAllister
+11|Gary Speed|MF|Wales|wiki=Gary Speed
+12|John Pemberton|DF|England|wiki=John Pemberton (footballer)
+13|Mark Beeney|GK|England|wiki=Mark Beeney
+14|David White|FW|England|wiki=David White (English footballer)
+15|Nigel Worthington|DF|Northern Ireland|wiki=Nigel Worthington
+16|Richard Jobson|DF|England|wiki=Richard Jobson (footballer)
+17|Mark Tinkler|MF|England|wiki=Mark Tinkler
+18|Tomas Brolin|FW|Sweden|wiki=Tomas Brolin
+19|Noel Whelan|FW|England|wiki=Noel Whelan
+20|Kevin Sharp|DF|England|wiki=Kevin Sharp (footballer)
+21|Tony Yeboah|FW|Ghana|wiki=Tony Yeboah
+22|Mark Ford|MF|England|wiki=Mark Ford (footballer)
+23|Andy Couzens|MF|England|wiki=Andy Couzens
+24|Lee Chapman|FW|England|wiki=Lee Chapman
+25|Rob Bowman|FW|England|wiki=Rob Bowman (footballer)
+26|Paul Beesley|DF|England|wiki=Paul Beesley
+27|Andy Gray|FW|England|wiki=Andy Gray (footballer, born 1977)
+29|Ian Harte|DF|Republic of Ireland|wiki=Ian Harte
+31|Mark Jackson|DF|England|wiki=Mark Jackson (footballer, born 1977)
+32|Alan Maybury|DF|Republic of Ireland|wiki=Alan Maybury
+33|Harry Kewell|FW|Australia|wiki=Harry Kewell
+34|Jason Blunt|MF|England|wiki=Jason Blunt

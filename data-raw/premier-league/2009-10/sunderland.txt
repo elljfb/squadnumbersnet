@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Sunderland_A.F.C._season
+# verified: false
+# captain: Lorik Cana
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Craig Gordon|GK|Scotland|wiki=Craig Gordon
+2|Phil Bardsley|DF|Scotland|wiki=Phil Bardsley
+3|George McCartney|DF|Northern Ireland|wiki=George McCartney (footballer)
+4|Michael Turner|DF|England|wiki=Michael Turner (footballer, born 1983)
+4|Teemu Tainio|MF|Finland|wiki=Teemu Tainio
+5|Anton Ferdinand|DF|England|wiki=Anton Ferdinand
+6|Alan Hutton|DF|Scotland|wiki=Alan Hutton|club=Tottenham Hotspur
+6|Nyron Nosworthy|DF|Jamaica|wiki=Nyron Nosworthy
+7|Bolo Zenden|MF|Netherlands|wiki=Bolo Zenden
+7|Boudewijn Zenden|MF|Netherlands|wiki=Boudewijn Zenden
+7|Carlos Edwards|MF|Trinidad and Tobago|wiki=Carlos Edwards
+8|Steed Malbranque|MF|France|wiki=Steed Malbranque
+9|Fraizer Campbell|FW|England|wiki=Fraizer Campbell
+10|Kieran Richardson|DF|England|wiki=Kieran Richardson
+11|Darren Bent|FW|England|wiki=Darren Bent
+12|John Mensah|DF|Ghana|wiki=John Mensah|club=Lyon
+14|Daryl Murphy|FW|Republic of Ireland|wiki=Daryl Murphy
+15|Danny Collins|DF|Wales|wiki=Danny Collins (footballer)
+15|Liam Noble|MF|England|wiki=Liam Noble (footballer)
+16|Jordan Henderson|MF|England|wiki=Jordan Henderson
+17|Kenwyne Jones|FW|Trinidad and Tobago|wiki=Kenwyne Jones
+18|David Meyler|MF|Republic of Ireland|wiki=David Meyler
+18|Grant Leadbitter|MF|England|wiki=Grant Leadbitter
+19|Lorik Cana|MF|Albania|wiki=Lorik Cana
+20|Andy Reid|MF|Republic of Ireland|wiki=Andy Reid (Irish footballer)
+22|Paulo da Silva|DF|Paraguay|wiki=Paulo da Silva
+23|David Healy|FW|Northern Ireland|wiki=David Healy (footballer)
+24|Trevor Carson|GK|Northern Ireland|wiki=Trevor Carson
+25|Roy O'Donovan|FW|Republic of Ireland|wiki=Roy O'Donovan
+26|Adam Reed|MF|England|wiki=Adam Reed (footballer born 1991)
+27|Matt Kilgallon|DF|England|wiki=Matt Kilgallon
+27|Matthew Kilgallon|DF|England|wiki=Matthew Kilgallon
+28|Benjani Mwaruwari|FW|Zimbabwe|wiki=Benjani Mwaruwari|club=Manchester City
+29|Jack Colback|MF|England|wiki=Jack Colback
+30|Ryan Noble|FW|England|wiki=Ryan Noble
+32|Márton Fülöp|GK|Hungary|wiki=Márton Fülöp
+33|Michael Liddle|DF|England|wiki=Michael Liddle
+39|Lee Cattermole|MF|England|wiki=Lee Cattermole
+[left]
+27|Russell Anderson|DF|Scotland|wiki=Russell Anderson
+30|Paul McShane|DF|Republic of Ireland|wiki=Paul McShane (footballer)

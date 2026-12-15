@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Hamburger_SV_season
+# verified: false
+# captain: Rafael van der Vaart
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jaroslav Drobný|GK|Czech Republic|wiki=Jaroslav Drobný (footballer)
+2|Dennis Diekmeier|DF|Germany|wiki=Dennis Diekmeier
+3|Cléber|DF|Brazil|wiki=Cléber Janderson Pereira Reis
+4|Heiko Westermann|DF|Germany|wiki=Heiko Westermann
+5|Johan Djourou|DF|Switzerland|wiki=Johan Djourou
+7|Marcell Jansen|DF|Germany|wiki=Marcell Jansen
+8|Ivica Olić|FW|Croatia|wiki=Ivica Olić
+9|Maximilian Beister|MF|Germany|wiki=Maximilian Beister
+10|Pierre-Michel Lasogga|FW|Germany|wiki=Pierre-Michel Lasogga
+11|Ivo Iličević|MF|Croatia|wiki=Ivo Iličević
+15|René Adler|GK|Germany|wiki=René Adler
+16|Artjoms Rudņevs|FW|Latvia|wiki=Artjoms Rudņevs
+17|Zoltán Stieber|MF|Hungary|wiki=Zoltán Stieber
+18|Lewis Holtby|MF|Germany|wiki=Lewis Holtby|club=Tottenham Hotspur
+19|Petr Jiráček|MF|Czech Republic|wiki=Petr Jiráček
+20|Marcelo Díaz|MF|Chile|wiki=Marcelo Díaz
+21|Valon Behrami|MF|Switzerland|wiki=Valon Behrami
+22|Matthias Ostrzolek|DF|Germany|wiki=Matthias Ostrzolek
+23|Rafael van der Vaart|MF|Netherlands|wiki=Rafael van der Vaart
+24|Matti Steinmann|MF|Germany|wiki=Matti Steinmann
+25|Mohamed Gouaida|MF|France|wiki=Mohamed Gouaida
+26|Philipp Müller|FW|Germany|wiki=Philipp Müller (footballer)
+27|Nicolai Müller|MF|Germany|wiki=Nicolai Müller
+28|Sven Mende|MF|Germany|wiki=Sven Mende
+30|Alexander Brunst-Zöllner|GK|Germany|wiki=Alexander Brunst-Zöllner
+31|Ronny Marcos|DF|Mozambique|wiki=Ronny Marcos
+32|Slobodan Rajković|DF|Serbia|wiki=Slobodan Rajković
+33|Gideon Jung|DF|Germany|wiki=Gideon Jung
+35|Tolcay Ciğerci|MF|Turkey|wiki=Tolcay Ciğerci
+37|Julian Green|MF|United States|wiki=Julian Green|club=Bayern Munich
+39|Ashton Götz|DF|Germany|wiki=Ashton Götz
+40|Gojko Kačar|MF|Serbia|wiki=Gojko Kačar
+41|Abdullah Bidav|FW|Germany|wiki=Abdullah Bidav
+[loaned-out]
+-|Jacques Zoua|FW|Cameroon|wiki=Jacques Zoua|club=Kayseri Erciyesspor
+-|Jonathan Tah|DF|Germany|wiki=Jonathan Tah|club=Fortuna Düsseldorf
+-|Kerem Demirbay|MF|Turkey|wiki=Kerem Demirbay|club=1. FC Kaiserslautern
+-|Lasse Sobiech|DF|Germany|wiki=Lasse Sobiech|club=FC St. Pauli

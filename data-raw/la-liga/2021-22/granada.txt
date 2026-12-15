@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Granada_CF_season
+# verified: false
+# captain: Víctor Díaz
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Luís Maximiano|GK|Portugal|wiki=Luís Maximiano
+2|Santiago Arias|DF|Colombia|wiki=Santiago Arias|club=Atlético Madrid
+3|Sergio Escudero|DF|Spain|wiki=Sergio Escudero (footballer, born 1989)
+4|Maxime Gonalons|MF|France|wiki=Maxime Gonalons
+5|Luis Milla|MF|Spain|wiki=Luis Milla (footballer, born 1994)
+6|Germán|DF|Spain|wiki=Germán Sánchez (footballer)
+7|Alberto Soro|MF|Spain|wiki=Alberto Soro
+8|Yan Eteki|MF|Cameroon|wiki=Yan Eteki
+9|Luis Suárez|FW|Colombia|wiki=Luis Suárez (Colombian footballer)
+10|Antonio Puertas|FW|Spain|wiki=Antonio Puertas
+11|Darwin Machís|FW|Venezuela|wiki=Darwin Machís
+12|Dani Raba|FW|Spain|wiki=Dani Raba
+13|Aarón|GK|Spain|wiki=Aarón Escandell
+14|Matías Arezo|FW|Uruguay|wiki=Matías Arezo
+15|Carlos Neva|DF|Spain|wiki=Carlos Neva
+16|Víctor Díaz|DF|Spain|wiki=Víctor Díaz (footballer, born 1988)
+17|Quini|DF|Spain|wiki=Quini (footballer, born 1989)
+18|Njegoš Petrović|MF|Serbia|wiki=Njegoš Petrović
+19|Ángel Montoro|MF|Spain|wiki=Ángel Montoro (footballer)
+20|Carlos Bacca|FW|Colombia|wiki=Carlos Bacca
+21|Rubén Rochina|MF|Spain|wiki=Rubén Rochina
+22|Domingos Duarte|DF|Portugal|wiki=Domingos Duarte
+23|Jorge Molina|FW|Spain|wiki=Jorge Molina (footballer, born 1982)
+24|Myrto Uzuni|MF|Albania|wiki=Myrto Uzuni
+25|João Costa|GK|Portugal|wiki=João Costa (footballer, born 1996)
+26|Isma Ruiz|MF|Spain|wiki=Isma Ruiz
+27|Neyder Lozano|DF|Colombia|wiki=Neyder Lozano
+35|Álex Collado|MF|Spain|wiki=Álex Collado|club=Barcelona
+[loaned-out]
+-|Adrián Butzke|FW|Spain|wiki=Adrián Butzke|club=Paços Ferreira
+-|Adrián Marín|DF|Spain|wiki=Adrián Marín Gómez|club=Famalicão
+-|Alpha Diounkou|DF|Senegal|wiki=Alpha Diounkou|club=Barcelona B
+-|Antoñín|FW|Spain|wiki=Antoñín|club=Málaga
+-|Luis Abram|DF|Peru|wiki=Luis Abram|club=Cruz Azul
+-|Monchu|MF|Spain|wiki=Monchu|club=Valladolid
+-|Ricard Sánchez|DF|Spain|wiki=Ricard Sánchez|club=Lugo

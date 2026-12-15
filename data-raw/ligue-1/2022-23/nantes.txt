@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_FC_Nantes_season
+# verified: false
+# captain: Alban Lafont
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alban Lafont|GK|France|wiki=Alban Lafont
+3|Andrei Girotto|DF|Brazil|wiki=Andrei Girotto
+4|Nicolas Pallois|DF|France|wiki=Nicolas Pallois
+5|Pedro Chirivella|MF|Spain|wiki=Pedro Chirivella
+7|Evann Guessand|FW|France|wiki=Evann Guessand|club=Nice
+8|Samuel Moutoussamy|MF|DR Congo|wiki=Samuel Moutoussamy
+10|Ludovic Blas|MF|France|wiki=Ludovic Blas
+11|Marcus Coco|FW|France|wiki=Marcus Coco
+14|Ignatius Ganago|FW|Cameroon|wiki=Ignatius Ganago
+16|Rémy Descamps|GK|France|wiki=Rémy Descamps
+17|Moussa Sissoko|MF|France|wiki=Moussa Sissoko
+21|Jean-Charles Castelletto|DF|Cameroon|wiki=Jean-Charles Castelletto
+24|Sébastien Corchia|DF|France|wiki=Sébastien Corchia
+25|Florent Mollet|MF|France|wiki=Florent Mollet
+26|Jaouen Hadjam|DF|France|wiki=Jaouen Hadjam
+27|Moses Simon|MF|Nigeria|wiki=Moses Simon
+28|Fabien Centonze|DF|France|wiki=Fabien Centonze
+29|Quentin Merlin|MF|France|wiki=Quentin Merlin
+30|Denis Petrić|GK|Serbia|wiki=Denis Petrić
+31|Mostafa Mohamed|FW|Egypt|wiki=Mostafa Mohamed (footballer)|club=Galatasaray
+38|João Victor|DF|Brazil|wiki=João Victor (footballer, born 1998)|club=Benfica
+93|Charles Traoré|DF|Mali|wiki=Charles Traoré
+99|Andy Delort|FW|Algeria|wiki=Andy Delort|club=Nice
+[loaned-out]
+53|Bridge Ndilu|FW|France|wiki=Bridge Ndilu|club=SO Cholet
+-|Abou Ba|MF|France|wiki=Abou Ba|club=Seraing
+-|Ryan Sabry|DF|France|club=Stade Briochin
+-|Yannis M'Bemba|DF|France|wiki=Yannis M'Bemba|club=Le Puy

@@ -1,0 +1,240 @@
+{
+  "season": "2026-27",
+  "competition": "serie-a",
+  "team": "frosinone",
+  "source": "https://en.wikipedia.org/wiki/Frosinone_Calcio",
+  "verified": false,
+  "captain": "383ryw",
+  "entries": [
+    {
+      "number": 2,
+      "player": "x859tt",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 3,
+      "player": "bfspxy",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 4,
+      "player": "vc5mwk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "cny6d2",
+      "status": "squad",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": 7,
+      "player": "9zts8m",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ch3rxe",
+      "status": "squad",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": 10,
+      "player": "jyxpy5",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "rhzm4j",
+      "status": "squad",
+      "otherClub": "FCSB"
+    },
+    {
+      "number": 12,
+      "player": "qhn6ym",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "h6r57q",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9qwnf3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wtbxc9",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mfaf77",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "x4tq23",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "g553ge",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rqpy69",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "feftb9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "383ryw",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "zfrkar",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "qrhd3h",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 70,
+      "player": "68rdcw",
+      "status": "squad"
+    },
+    {
+      "number": 71,
+      "player": "eermg6",
+      "status": "squad"
+    },
+    {
+      "number": 73,
+      "player": "ym6dts",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 74,
+      "player": "9hf9jt",
+      "status": "squad"
+    },
+    {
+      "number": 79,
+      "player": "9cr27z",
+      "status": "squad"
+    },
+    {
+      "number": 89,
+      "player": "bh9h77",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "4mywee",
+      "status": "squad"
+    },
+    {
+      "number": 91,
+      "player": "3msqrp",
+      "status": "squad",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": 96,
+      "player": "68j98d",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "pkrbe2",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "am8ggc",
+      "status": "loaned-out",
+      "otherClub": "Paradiso"
+    },
+    {
+      "number": null,
+      "player": "e3nqkq",
+      "status": "loaned-out",
+      "otherClub": "Toronto FC II"
+    },
+    {
+      "number": null,
+      "player": "gyg2f8",
+      "status": "loaned-out",
+      "otherClub": "Crotone",
+      "otherTeam": "crotone"
+    },
+    {
+      "number": null,
+      "player": "s54mc5",
+      "status": "loaned-out",
+      "otherClub": "Cesena",
+      "otherTeam": "cesena"
+    },
+    {
+      "number": null,
+      "player": "partfe",
+      "status": "loaned-out",
+      "otherClub": "Spezia",
+      "otherTeam": "spezia"
+    },
+    {
+      "number": null,
+      "player": "3ye465",
+      "status": "loaned-out",
+      "otherClub": "Crotone",
+      "otherTeam": "crotone"
+    },
+    {
+      "number": null,
+      "player": "smdq4h",
+      "status": "loaned-out",
+      "otherClub": "Torino U19"
+    },
+    {
+      "number": null,
+      "player": "35k9g4",
+      "status": "loaned-out",
+      "otherClub": "Grosseto"
+    },
+    {
+      "number": null,
+      "player": "6ns8f8",
+      "status": "loaned-out",
+      "otherClub": "Casertana"
+    },
+    {
+      "number": null,
+      "player": "bz6n9k",
+      "status": "loaned-out",
+      "otherClub": "Empoli",
+      "otherTeam": "empoli"
+    }
+  ]
+}

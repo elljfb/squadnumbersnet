@@ -1,0 +1,211 @@
+{
+  "season": "2006-07",
+  "competition": "serie-a",
+  "team": "torino",
+  "source": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Torino_FC_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "2wv9c9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "4955ew",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3yafkh",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "axxh9n",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "dxh5qx",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2gx8a6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "d52bqb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "fvhbpc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "pc5q9f",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4g9cvg",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "9x8hhh",
+      "status": "squad",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": 14,
+      "player": "4gdgec",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "s38mq6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bajpwn",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "86bmcc",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "sth3s7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3mn745",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "empkkd",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "6snf6g",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rxkck5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "rdv9c9",
+      "status": "squad",
+      "otherClub": "Lecce",
+      "otherTeam": "lecce"
+    },
+    {
+      "number": 25,
+      "player": "rj6xdc",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "mx5zhq",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "s3faes",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "zfsxsj",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 44,
+      "player": "wgv2hz",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "y5tyfq",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 84,
+      "player": "gtqbg9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "abecrt",
+      "status": "left",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 20,
+      "player": "7yem8g",
+      "status": "left",
+      "otherClub": "Hellas Verona",
+      "otherTeam": "hellas-verona"
+    },
+    {
+      "number": 21,
+      "player": "6ezrv3",
+      "status": "left",
+      "otherClub": "Treviso",
+      "otherTeam": "treviso"
+    },
+    {
+      "number": 27,
+      "player": "8xh8c2",
+      "status": "left",
+      "otherClub": "Cesena",
+      "otherTeam": "cesena"
+    },
+    {
+      "number": 28,
+      "player": "675pvt",
+      "status": "left",
+      "otherClub": "Vicenza",
+      "otherTeam": "vicenza"
+    },
+    {
+      "number": 40,
+      "player": "bvs97d",
+      "status": "left",
+      "otherClub": "Grosseto"
+    },
+    {
+      "number": 55,
+      "player": "z2xfpz",
+      "status": "left",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": 79,
+      "player": "d6ykrf",
+      "status": "left",
+      "otherClub": "Ascoli",
+      "otherTeam": "ascoli"
+    }
+  ]
+}

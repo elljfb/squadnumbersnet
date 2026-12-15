@@ -1,0 +1,229 @@
+{
+  "season": "2002-03",
+  "competition": "premier-league",
+  "team": "bolton-wanderers",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Bolton_Wanderers_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 2,
+      "player": "ef3n5n",
+      "status": "squad",
+      "otherClub": "PSG"
+    },
+    {
+      "number": 3,
+      "player": "c68xwb",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "75qt3v",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "t8zswn",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "8dr4ds",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qxv74e",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "cbwp5c",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wcaydf",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "b3fn36",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "2ry9j3",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "jabfp9",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "vq8rsz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "j2bp66",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "tegyzk",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 17,
+      "player": "gbzpcv",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 18,
+      "player": "tpckc8",
+      "status": "squad",
+      "otherClub": "Nantes",
+      "otherTeam": "nantes"
+    },
+    {
+      "number": 19,
+      "player": "z7gj98",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "zr383t",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 21,
+      "player": "45jmer",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ppvp5r",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "q9tgq3",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ctjj9w",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "6r8kbw",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "yd7dgp",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "apjy4z",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "4pvnp9",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "sqvqvm",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "4jfez6",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "yzw4g4",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "swf6a9",
+      "status": "left",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 7,
+      "player": "mjs4gr",
+      "status": "left"
+    },
+    {
+      "number": 17,
+      "player": "r5jtep",
+      "status": "left",
+      "otherClub": "Middlesbrough",
+      "otherTeam": "middlesbrough"
+    },
+    {
+      "number": 18,
+      "player": "jsn59y",
+      "status": "left",
+      "otherClub": "Coventry City",
+      "otherTeam": "coventry-city"
+    },
+    {
+      "number": 20,
+      "player": "jfxdky",
+      "status": "left",
+      "otherClub": "Gillingham"
+    },
+    {
+      "number": 21,
+      "player": "ty8q5x",
+      "status": "left",
+      "otherClub": "Midtjylland"
+    },
+    {
+      "number": 26,
+      "player": "hh9kjb",
+      "status": "left",
+      "otherClub": "Plymouth Argyle"
+    },
+    {
+      "number": 36,
+      "player": "fhe5h2",
+      "status": "left",
+      "otherClub": "Scarborough"
+    },
+    {
+      "number": 38,
+      "player": "2st6rp",
+      "status": "left"
+    },
+    {
+      "number": 39,
+      "player": "tz66d4",
+      "status": "left"
+    },
+    {
+      "number": 41,
+      "player": "hkm48q",
+      "status": "left",
+      "otherClub": "Chesterfield"
+    }
+  ]
+}

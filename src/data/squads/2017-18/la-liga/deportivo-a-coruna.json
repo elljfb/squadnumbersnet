@@ -1,0 +1,196 @@
+{
+  "season": "2017-18",
+  "competition": "la-liga",
+  "team": "deportivo-a-coruna",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Deportivo_de_La_Coru%C3%B1a_season",
+  "verified": false,
+  "captain": "6gharn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "8x573n",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "zhwrkq",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "69gymp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "n5pysv",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vz5ynb",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "6gharn",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "b5fgbv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5nb2y5",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 8,
+      "player": "pw7c7e",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "s2v4ya",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3zc34r",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "wj5xeg",
+      "status": "squad",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 12,
+      "player": "haex4t",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "e9nq65",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8jb4ca",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "mz9tjj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "bgktms",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6smjvb",
+      "status": "squad",
+      "otherClub": "Porto"
+    },
+    {
+      "number": 16,
+      "player": "3ezdme",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "xcqjka",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 18,
+      "player": "gk42ff",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 19,
+      "player": "288y5g",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "4r96am",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "s9t4eb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9qsq3n",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "s3srbr",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "3jwet3",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3sj584",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 26,
+      "player": "ec4myv",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "grtbew",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "yq7sxs",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "h2mkjd",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "8eenpg",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "cr3mjh",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "mkaz8w",
+      "status": "squad"
+    }
+  ]
+}

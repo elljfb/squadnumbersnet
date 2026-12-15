@@ -1,0 +1,14 @@
+---
+// Club badge if we have one (public/badges/<country>/<team>.svg),
+// otherwise the generic placeholder badge.
+import type { Team } from '../lib/data';
+
+interface Props {
+  team: Team;
+  size?: 'sm' | 'md' | 'lg';
+}
+const { team, size = 'md' } = Astro.props;
+const px = { sm: 28, md: 42, lg: 72 }[size];
+const src = team.badge ?? '/badges/placeholder.svg';
+---
+<img class={`team-mark ${size}`} src={src} alt="" width={px} height={px} loading="lazy" decoding="async" />

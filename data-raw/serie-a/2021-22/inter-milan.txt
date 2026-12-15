@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Inter_Milan_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Samir Handanović|GK|Slovenia|wiki=Samir Handanović
+2|Denzel Dumfries|DF|Netherlands|wiki=Denzel Dumfries
+5|Roberto Gagliardini|MF|Italy|wiki=Roberto Gagliardini
+6|Stefan de Vrij|DF|Netherlands|wiki=Stefan de Vrij
+7|Alexis Sánchez|FW|Chile|wiki=Alexis Sánchez
+8|Matías Vecino|MF|Uruguay|wiki=Matías Vecino
+9|Edin Džeko|FW|Bosnia and Herzegovina|wiki=Edin Džeko
+10|Lautaro Martínez|FW|Argentina|wiki=Lautaro Martínez
+11|Aleksandar Kolarov|DF|Serbia|wiki=Aleksandar Kolarov
+12|Stefano Sensi|MF|Italy|wiki=Stefano Sensi
+13|Andrea Ranocchia|DF|Italy|wiki=Andrea Ranocchia
+14|Ivan Perišić|MF|Croatia|wiki=Ivan Perišić
+18|Robin Gosens|DF|Germany|wiki=Robin Gosens
+19|Joaquín Correa|FW|Argentina|wiki=Joaquín Correa
+20|Hakan Çalhanoğlu|MF|Turkey|wiki=Hakan Çalhanoğlu
+21|Alex Cordaz|GK|Italy|wiki=Alex Cordaz
+22|Arturo Vidal|MF|Chile|wiki=Arturo Vidal
+23|Nicolò Barella|MF|Italy|wiki=Nicolò Barella
+32|Federico Dimarco|DF|Italy|wiki=Federico Dimarco
+33|Danilo D'Ambrosio|DF|Italy|wiki=Danilo D'Ambrosio
+36|Matteo Darmian|DF|Italy|wiki=Matteo Darmian
+37|Milan Škriniar|DF|Slovakia|wiki=Milan Škriniar
+46|Mattia Zanotti|DF|Italy|wiki=Mattia Zanotti
+48|Martín Satriano|FW|Uruguay|wiki=Martín Satriano
+77|Marcelo Brozović|MF|Croatia|wiki=Marcelo Brozović
+88|Felipe Caicedo|FW|Ecuador|wiki=Felipe Caicedo
+95|Alessandro Bastoni|DF|Italy|wiki=Alessandro Bastoni
+97|Ionuț Radu|GK|Romania|wiki=Ionuț Radu

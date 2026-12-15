@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/TSG_1899_Hoffenheim
+# verified: false
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Oliver Baumann|GK|Germany|wiki=Oliver Baumann
+2|Robin Hranáč|DF|Czech Republic|wiki=Robin Hranáč
+4|Sean Dulic|DF|Germany|wiki=Sean Dulic
+5|Ozan Kabak|DF|Turkey|wiki=Ozan Kabak
+7|Leon Avdullahu|MF|Kosovo|wiki=Leon Avdullahu
+8|Patrick Wimmer|MF|Austria|wiki=Patrick Wimmer
+9|Max Moerstedt|FW|Germany|wiki=Max Moerstedt
+10|Adam Hložek|FW|Czech Republic|wiki=Adam Hložek
+11|Fisnik Asllani|FW|Kosovo|wiki=Fisnik Asllani
+13|Bernardo|DF|Brazil|wiki=Bernardo (footballer, born 1995)
+14|Adam Daghim|FW|Denmark|wiki=Adam Daghim
+15|Valentin Gendrey|DF|France|wiki=Valentin Gendrey
+16|Luis Engelns|MF|Germany|wiki=Luis Engelns
+17|Nathan De Cat|MF|Belgium|wiki=Nathan De Cat
+18|Wouter Burger|MF|Netherlands|wiki=Wouter Burger
+19|Tim Lemperle|FW|Germany|wiki=Tim Lemperle
+20|Bambasé Conté|MF|Germany|wiki=Bambasé Conté
+21|Albian Hajdari|DF|Kosovo|wiki=Albian Hajdari
+22|Alexander Prass|MF|Austria|wiki=Alexander Prass
+27|Andrej Kramarić|FW|Croatia|wiki=Andrej Kramarić
+28|Kōki Machida|DF|Japan|wiki=Kōki Machida
+29|Natnael Abraha|DF|Germany|wiki=Natnael Abraha
+32|Cajetan Lenz|MF|Germany|wiki=Cajetan Lenz
+34|Vladimír Coufal|DF|Czech Republic|wiki=Vladimír Coufal
+36|Lúkas Petersson|GK|Iceland|wiki=Lúkas Petersson
+37|Luca Philipp|GK|Germany|wiki=Luca Philipp
+39|Mats Rots|DF|Netherlands|wiki=Mats Rots
+[left]
+-|Alessandro Vogt|FW|Switzerland|wiki=Alessandro Vogt|club=1. FC Heidenheim
+-|Arthur Chaves|DF|Brazil|wiki=Arthur Chaves|club=Botafogo
+-|Deniz Zeitler|FW|Germany|wiki=Deniz Zeitler|club=SC Paderborn
+-|Emmanuel Chukwu|DF|Nigeria|wiki=Emmanuel Chukwu|club=Austria Lustenau
+-|Erencan Yardımcı|FW|Turkey|wiki=Erencan Yardımcı|club=1. FC Kaiserslautern
+-|Gift Orban|FW|Nigeria|wiki=Gift Orban|club=Amedspor
+-|Kelven Frees|DF|Germany|wiki=Kelven Frees|club=1. FC Kaiserslautern
+-|Nahuel Noll|GK|Germany|wiki=Nahuel Noll|club=SC Paderborn
+-|Precious Benjamin|FW|Nigeria|wiki=Precious Benjamin|club=Austria Lustenau
+-|Umut Tohumcu|MF|Germany|wiki=Umut Tohumcu|club=Red Bull Salzburg
+-|Yannick Eduardo|FW|Czech Republic|wiki=Yannick Eduardo|club=ADO Den Haag

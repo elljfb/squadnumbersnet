@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/1994%E2%80%9395_Norwich_City_F.C._season
+# verified: false
+# captain: Jon Newsome
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Bryan Gunn|GK|Scotland|wiki=Bryan Gunn
+2|Mark Bowen|DF|Wales|wiki=Mark Bowen (footballer)
+3|Rob Newman|DF|England|wiki=Rob Newman (footballer)
+4|Ian Crook|MF|England|wiki=Ian Crook
+5|Jon Newsome|DF|England|wiki=Jon Newsome
+6|Neil Adams|MF|England|wiki=Neil Adams (footballer)
+7|Ashley Ward|FW|England|wiki=Ashley Ward
+8|Mike Milligan|MF|Republic of Ireland|wiki=Mike Milligan (footballer)
+9|Gary Megson|MF|England|wiki=Gary Megson
+10|John Polston|DF|England|wiki=John Polston
+11|Jeremy Goss|MF|Wales|wiki=Jeremy Goss
+12|Andy Brownrigg|DF|England|wiki=Andy Brownrigg
+13|Darren Crowfoot|GK|England
+14|Spencer Prior|DF|England|wiki=Spencer Prior
+15|Daryl Sutch|DF|England|wiki=Daryl Sutch
+16|Carl Bradshaw|DF|England|wiki=Carl Bradshaw (footballer)
+18|Robert Ullathorne|DF|England|wiki=Robert Ullathorne
+19|Andy Johnson|MF|England|wiki=Andy Johnson (Welsh footballer)
+20|Darren Eadie|MF|England|wiki=Darren Eadie
+21|Keith O'Neill|MF|Republic of Ireland|wiki=Keith O'Neill (footballer)
+22|Mike Sheron|FW|England|wiki=Mike Sheron
+23|Shaun Carey|MF|Republic of Ireland|wiki=Shaun Carey
+24|Andy Marshall|GK|England|wiki=Andy Marshall
+25|Jamie Cureton|FW|England|wiki=Jamie Cureton
+26|Ade Akinbiyi|FW|England|wiki=Ade Akinbiyi
+27|Ali Gibb|MF|England|wiki=Ali Gibb
+28|Justin Harrington|FW|England
+29|Stacey Kreft|DF|England
+30|Jimmy Simpson|MF|England
+31|Marcus Oldburyn|MF|England
+32|Johnny Wright|DF|Northern Ireland|wiki=Johnny Wright (footballer)
+33|Danny Mills|DF|England|wiki=Danny Mills
+[left]
+7|Efan Ekoku|FW|Nigeria|wiki=Efan Ekoku|club=Wimbledon
+12|Ian Culverhouse|DF|England|wiki=Ian Culverhouse|club=Swindon Town
+12|Mark Robins|FW|England|wiki=Mark Robins|club=Leicester City
+13|Scott Howie|GK|Scotland|wiki=Scott Howie|club=Motherwell
+34|Andy Rhodes|GK|England|wiki=Andy Rhodes|club=Bolton Wanderers
+34|Jon Hallworth|GK|England|wiki=Jon Hallworth|club=Oldham Athletic
+34|Simon Tracey|GK|England|wiki=Simon Tracey|club=Sheffield United

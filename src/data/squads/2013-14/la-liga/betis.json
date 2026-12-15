@@ -1,0 +1,178 @@
+{
+  "season": "2013-14",
+  "competition": "la-liga",
+  "team": "betis",
+  "source": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Real_Betis_season",
+  "verified": false,
+  "captain": "xqc5j9",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ft66r9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "5bfdqg",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "gzmtsk",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vxsw99",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "445rd2",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "e6fxms",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 7,
+      "player": "7693qs",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "6xxew2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5vxzsj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "z2wh5v",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zhwrkq",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8zme7c",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 13,
+      "player": "78bxjs",
+      "status": "squad",
+      "otherClub": "Atlético Rafaela"
+    },
+    {
+      "number": 14,
+      "player": "ytrm4f",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "tfhwgb",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "gzsrz5",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "k3fbhd",
+      "status": "squad",
+      "otherClub": "Braga"
+    },
+    {
+      "number": 18,
+      "player": "pdrgwq",
+      "status": "squad",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": 19,
+      "player": "4s6n3h",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "vgd4qw",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "tmh6b3",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dqs646",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "xqc5j9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "pefgs9",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "52gacc",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "fk8542",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tt4jnc",
+      "status": "loaned-out",
+      "otherClub": "Murcia",
+      "otherTeam": "murcia"
+    },
+    {
+      "number": null,
+      "player": "6cb93x",
+      "status": "loaned-out",
+      "otherClub": "Recreativo"
+    },
+    {
+      "number": null,
+      "player": "ywa7wx",
+      "status": "loaned-out",
+      "otherClub": "Braga"
+    },
+    {
+      "number": null,
+      "player": "5qqk73",
+      "status": "loaned-out",
+      "otherClub": "Go Ahead Eagles"
+    },
+    {
+      "number": null,
+      "player": "2fpab9",
+      "status": "loaned-out",
+      "otherClub": "Lugo"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_OGC_Nice_season
+# verified: false
+# captain: Dante
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Marcin Bułka|GK|Poland|wiki=Marcin Bułka
+2|Valentin Rosier|DF|France|wiki=Valentin Rosier|club=Beşiktaş
+4|Dante|DF|Brazil|wiki=Dante (footballer)
+6|Jean-Clair Todibo|DF|France|wiki=Jean-Clair Todibo
+7|Jérémie Boga|MF|Ivory Coast|wiki=Jérémie Boga
+8|Pablo Rosario|MF|Netherlands|wiki=Pablo Rosario
+9|Terem Moffi|FW|Nigeria|wiki=Terem Moffi
+10|Sofiane Diop|MF|Morocco|wiki=Sofiane Diop
+11|Morgan Sanson|MF|France|wiki=Morgan Sanson|club=Aston Villa
+15|Romain Perraud|DF|France|wiki=Romain Perraud|club=Southampton
+16|Salvatore Sirigu|GK|Italy|wiki=Salvatore Sirigu
+18|Alexis Claude-Maurice|FW|France|wiki=Alexis Claude-Maurice
+19|Khéphren Thuram|MF|France|wiki=Khéphren Thuram
+20|Youcef Atal|DF|Algeria|wiki=Youcef Atal
+21|Alexis Beka Beka|MF|France|wiki=Alexis Beka Beka
+22|Badredine Bouanani|MF|Algeria|wiki=Badredine Bouanani
+23|Jordan Lotomba|DF|Switzerland|wiki=Jordan Lotomba
+24|Gaëtan Laborde|FW|France|wiki=Gaëtan Laborde
+25|Mohamed-Ali Cho|FW|France|wiki=Mohamed-Ali Cho
+26|Melvin Bard|DF|France|wiki=Melvin Bard
+27|Aliou Baldé|FW|Senegal|wiki=Aliou Baldé
+28|Hicham Boudaoui|MF|Algeria|wiki=Hicham Boudaoui
+29|Evann Guessand|FW|Ivory Coast|wiki=Evann Guessand
+31|Maxime Dupé|GK|France|wiki=Maxime Dupé
+32|Tom Alexis Louchet|MF|France
+32|Tom Louchet|MF|France|wiki=Tom Louchet
+33|Antoine Mendy|DF|France|wiki=Antoine Mendy (footballer)
+34|Yannis Nahounou|DF|France
+37|Reda Belahyane|MF|France|wiki=Reda Belahyane
+38|Ayoub Amraoui|DF|Morocco|wiki=Ayoub Amraoui
+40|Teddy Boulhendi|GK|Algeria
+44|Amidou Doumbouya|DF|France|wiki=Amidou Doumbouya
+55|Youssouf Ndayishimiye|DF|Burundi|wiki=Youssouf Ndayishimiye
+[loaned-out]
+-|Billal Brahimi|MF|Algeria|wiki=Billal Brahimi|club=Brest
+-|Justin Smith|DF|Canada|wiki=Justin Smith (soccer)|club=Avranches
+-|Mattia Viti|DF|Italy|wiki=Mattia Viti|club=Sassuolo
+-|Rareș Ilie|MF|Romania|wiki=Rareș Ilie|club=Lausanne-Sport
+-|Robson Bambu|DF|Brazil|wiki=Robson Bambu|club=Arouca

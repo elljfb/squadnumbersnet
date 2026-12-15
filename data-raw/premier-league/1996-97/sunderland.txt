@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Sunderland_A.F.C._season
+# verified: false
+# captain: Kevin Ball
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tony Coton|GK|England|wiki=Tony Coton
+2|Dariusz Kubicki|DF|Poland|wiki=Dariusz Kubicki
+3|Martin Scott|DF|England|wiki=Martin Scott (English footballer)
+4|Paul Bracewell|MF|England|wiki=Paul Bracewell
+5|Kevin Ball|MF|England|wiki=Kevin Ball
+6|Andy Melville|DF|Wales|wiki=Andy Melville
+7|Michael Gray|DF|England|wiki=Michael Gray (footballer)
+8|Richard Ord|DF|England|wiki=Richard Ord
+9|Craig Russell|FW|England|wiki=Craig Russell (footballer)
+10|Paul Stewart|MF|England|wiki=Paul Stewart (footballer, born 1964)
+11|Steve Agnew|MF|England|wiki=Steve Agnew
+12|Gareth Hall|DF|Wales|wiki=Gareth Hall
+13|David Preece|GK|England|wiki=David Preece (footballer, born 1976)
+14|Lee Howey|DF|England|wiki=Lee Howey
+15|Alex Rae|MF|Scotland|wiki=Alex Rae (footballer, born 1969)
+16|David Kelly|FW|Republic of Ireland|wiki=David Kelly (association footballer)
+17|Niall Quinn|FW|Republic of Ireland|wiki=Niall Quinn
+18|Martin Smith|FW|England|wiki=Martin Smith (footballer, born 1974)
+19|Michael Bridges|FW|England|wiki=Michael Bridges
+20|Darren Holloway|DF|England|wiki=Darren Holloway
+21|Sam Aiston|MF|England|wiki=Sam Aiston
+22|John Mullin|MF|England|wiki=John Mullin (footballer)
+23|Darren Williams|DF|England|wiki=Darren Williams
+24|Paul Heckingbottom|DF|England|wiki=Paul Heckingbottom
+25|Chris Waddle|MF|England|wiki=Chris Waddle
+26|Allan Johnston|MF|Scotland|wiki=Allan Johnston
+28|Philip Naisbett|GK|England
+29|Steven Pickering|MF|England
+30|Lionel Perez|GK|France|wiki=Lionel Perez (footballer)
+32|Chris Woods|GK|England|wiki=Chris Woods
+33|Jan Eriksson|DF|Sweden|wiki=Jan Eriksson (footballer, born 1967)
+34|Kim Heiselberg|MF|Denmark|wiki=Kim Heiselberg

@@ -1,0 +1,172 @@
+{
+  "season": "2005-06",
+  "competition": "la-liga",
+  "team": "alaves",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Deportivo_Alav%C3%A9s_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "rj2k2q",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "cmbkvf",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "x99gx8",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "p7qysd",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "bwtfx3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vtdwt7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "t7e6y9",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6wrjvb",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jr8xcr",
+      "status": "squad",
+      "otherClub": "Albacete Balompié"
+    },
+    {
+      "number": 9,
+      "player": "6abv63",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "d29cwe",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "njryct",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8zsnyj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "84wak8",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "22cvcc",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "py8xht",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9cmmd7",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "at5x7p",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "522mfj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "crks8t",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kj4bre",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "k5cqtp",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "cwtdx8",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "h7rgya",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ase58c",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "a4ve7t",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "qg9nny",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "dq59gm",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "m2ebwr",
+      "status": "squad",
+      "otherClub": "PFC Slavia Sofia"
+    },
+    {
+      "number": null,
+      "player": "ah6y7e",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "88949p",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "jp5ydk",
+      "status": "loaned-out",
+      "otherClub": "Ciudad de Murcia"
+    }
+  ]
+}

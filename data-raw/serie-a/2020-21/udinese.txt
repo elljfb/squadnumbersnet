@@ -1,0 +1,54 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Udinese_Calcio_season
+# verified: false
+# captain: Rodrigo De Paul
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Juan Musso|GK|Argentina|wiki=Juan Musso
+3|Samir|DF|Brazil|wiki=Samir Santos
+4|Sebastian Prödl|DF|Austria|wiki=Sebastian Prödl
+5|Thomas Ouwejan|DF|Netherlands|wiki=Thomas Ouwejan|club=AZ
+6|Jean-Victor Makengo|MF|France|wiki=Jean-Victor Makengo
+7|Stefano Okaka|FW|Italy|wiki=Stefano Okaka
+8|Mato Jajalo|MF|Bosnia and Herzegovina|wiki=Mato Jajalo
+9|Gerard Deulofeu|FW|Spain|wiki=Gerard Deulofeu
+10|Rodrigo De Paul|MF|Argentina|wiki=Rodrigo De Paul
+11|Walace|MF|Brazil|wiki=Walace (footballer, born 1995)
+14|Kevin Bonifazi|DF|Italy|wiki=Kevin Bonifazi|club=SPAL
+15|Kevin Lasagna|FW|Italy|wiki=Kevin Lasagna
+16|Nahuel Molina|DF|Argentina|wiki=Nahuel Molina
+17|Bram Nuytinck|DF|Netherlands|wiki=Bram Nuytinck
+18|Hidde ter Avest|DF|Netherlands|wiki=Hidde ter Avest
+19|Jens Stryger Larsen|DF|Denmark|wiki=Jens Stryger Larsen
+22|Tolgay Arslan|MF|Germany|wiki=Tolgay Arslan
+23|Ignacio Pussetto|FW|Argentina|wiki=Ignacio Pussetto|club=Watford
+29|Petar Mićin|MF|Serbia|wiki=Petar Mićin
+30|Ilija Nestorovski|FW|North Macedonia|wiki=Ilija Nestorovski
+31|Manuel Gasparini|GK|Italy
+32|Fernando Llorente|FW|Spain|wiki=Fernando Llorente
+37|Roberto Pereyra|MF|Argentina|wiki=Roberto Pereyra
+38|Rolando Mandragora|MF|Italy|wiki=Rolando Mandragora
+45|Fernando Forestieri|FW|Italy|wiki=Fernando Forestieri
+50|Rodrigo Becão|DF|Brazil|wiki=Rodrigo Becão
+64|Martin Palumbo|MF|Norway|wiki=Martin Palumbo
+87|Sebastian De Maio|DF|France|wiki=Sebastian De Maio
+87|Sebastien De Maio|DF|France|wiki=Sebastien De Maio
+88|Nícolas|GK|Brazil|wiki=Nícolas Andrade
+90|Marvin Zeegelaar|DF|Netherlands|wiki=Marvin Zeegelaar
+96|Simone Scuffet|GK|Italy|wiki=Simone Scuffet
+99|Mamadou Coulibaly|MF|Senegal|wiki=Mamadou Coulibaly (footballer, born 1999)
+-|Ewandro|FW|Brazil|wiki=Ewandro
+-|Jayden Braaf|FW|Netherlands|wiki=Jayden Braaf|club=Manchester City
+[loaned-out]
+-|Antonín Barák|MF|Czech Republic|wiki=Antonín Barák|club=Hellas Verona
+-|Cristo González|FW|Spain|wiki=Cristo González|club=Mirandés
+-|Federico Ermacora|DF|Italy|wiki=Federico Ermacora|club=Carrarese
+-|Felipe Vizeu|FW|Brazil|wiki=Felipe Vizeu|club=Ceará
+-|Giannis Sourdis|GK|Greece|wiki=Giannis Sourdis|club=Cjarlins Muzane
+-|Jan Kubala|MF|Czech Republic|wiki=Jan Kubala|club=FC Slavoj Vyšehrad
+-|Łukasz Teodorczyk|FW|Poland|wiki=Łukasz Teodorczyk|club=Charleroi
+-|Marco Ballarini|MF|Italy|wiki=Marco Ballarini|club=Piacenza
+-|Mattia Compagnon|MF|Italy|wiki=Mattia Compagnon|club=Juventus U23
+-|Nicholas Opoku|DF|Ghana|wiki=Nicholas Opoku|club=Amiens
+-|Riad Bajić|FW|Bosnia and Herzegovina|wiki=Riad Bajić|club=Ascoli
+-|Ryder Matos|FW|Brazil|wiki=Ryder Matos|club=Empoli
+-|Svante Ingelsson|MF|Sweden|wiki=Svante Ingelsson|club=SC Paderborn

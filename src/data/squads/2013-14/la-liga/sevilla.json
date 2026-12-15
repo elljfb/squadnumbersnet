@@ -1,0 +1,179 @@
+{
+  "season": "2013-14",
+  "competition": "la-liga",
+  "team": "sevilla",
+  "source": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Sevilla_FC_season",
+  "verified": false,
+  "captain": "amkmb2",
+  "entries": [
+    {
+      "number": 1,
+      "player": "83epa5",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "fehahn",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "69gymp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "e69xnk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zzx5a3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "4md6rj",
+      "status": "squad",
+      "otherClub": "Reading",
+      "otherTeam": "reading"
+    },
+    {
+      "number": 7,
+      "player": "8ytkxe",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 8,
+      "player": "zwzczt",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "66cjaj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ptesxp",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "amkmb2",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "kehq99",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "j79mwh",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "v7fahz",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ags7yn",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "c6yk6g",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "gqzkm8",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 17,
+      "player": "q8pex8",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tgf5tw",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "y8bjvh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rbp26a",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dvttk9",
+      "status": "squad",
+      "otherClub": "Spartak Moscow"
+    },
+    {
+      "number": 22,
+      "player": "t2tgva",
+      "status": "squad",
+      "otherClub": "Queens Park Rangers",
+      "otherTeam": "queens-park-rangers"
+    },
+    {
+      "number": 23,
+      "player": "h5wwys",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "a3s69e",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "q72tj3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "c6gv3b",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xvtbg6",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "5s5wcg",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "hmdqck",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "znv73q",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "bsazj4",
+      "status": "squad"
+    }
+  ]
+}

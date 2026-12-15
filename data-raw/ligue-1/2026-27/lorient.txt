@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/FC_Lorient
+# verified: false
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Benjamin Leroy|GK|France|wiki=Benjamin Leroy
+2|Alec Georgen|DF|France|wiki=Alec Georgen
+3|Montassar Talbi|DF|Tunisia|wiki=Montassar Talbi
+5|Formose Mendy|DF|Senegal|wiki=Formose Mendy (footballer, born 2001)
+7|Bandiougou Fadiga|MF|France|wiki=Bandiougou Fadiga
+8|Noah Cadiou|MF|Guadeloupe|wiki=Noah Cadiou
+9|Mohamed Bamba|FW|Ivory Coast|wiki=Mohamed Bamba (footballer, born 2001)
+10|Isak Jensen|FW|Denmark|wiki=Isak Jensen|club=AZ
+11|Théo Le Bris|MF|France|wiki=Théo Le Bris
+15|Aiyegun Tosin|FW|Benin|wiki=Aiyegun Tosin
+17|Jean-Victor Makengo|MF|France|wiki=Jean-Victor Makengo
+18|Ibrahima Baldé|FW|France|wiki=Ibrahima Baldé (footballer, born 2003)|club=Rodez
+19|Souleymane Faye|FW|Senegal|wiki=Souleymane Faye (footballer)|club=Sporting
+20|Dembo Sylla|DF|Guinea|wiki=Dembo Sylla
+21|Bingourou Kamara|GK|Senegal|wiki=Bingourou Kamara
+23|Daniel Semedo|MF|Portugal
+30|Srđan Kuzmić|DF|Slovenia|wiki=Srđan Kuzmić
+32|Nathaniel Adjei|DF|Ghana|wiki=Nathaniel Adjei
+33|Gabin Bernardeau|MF|France|wiki=Gabin Bernardeau
+38|Yvon Mvogo|GK|Switzerland|wiki=Yvon Mvogo
+42|Mamadou Koné|FW|Ivory Coast|wiki=Mamadou Koné (footballer, born 2006)
+43|Arsène Kouassi|DF|Burkina Faso|wiki=Arsène Kouassi
+55|Nosa Edward Obaretin|DF|Italy|wiki=Nosa Edward Obaretin|club=Napoli
+62|Arthur Avom|MF|Cameroon|wiki=Arthur Avom
+72|Noah Mbamba|MF|DR Congo|wiki=Noah Mbamba|club=Bayer Leverkusen
+77|Panos Katseris|MF|Greece|wiki=Panos Katseris
+95|Isaak Touré|DF|France|wiki=Isaak Touré
+[loaned-out]
+-|Enzo Genton|DF|France|wiki=Enzo Genton|club=Amiens
+-|Isaac Monnier|DF|France|club=Bastia
+-|Jérémy Hatchi|MF|France|club=Montpellier

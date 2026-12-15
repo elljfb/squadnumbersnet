@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_Sheffield_Wednesday_F.C._season
+# verified: false
+# captain: Peter Atherton
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kevin Pressman|GK|England|wiki=Kevin Pressman
+2|Peter Atherton|DF|England|wiki=Peter Atherton (footballer)
+3|Ian Nolan|DF|Northern Ireland|wiki=Ian Nolan
+4|Wim Jonk|MF|Netherlands|wiki=Wim Jonk
+5|Jon Newsome|DF|England|wiki=Jon Newsome
+6|Des Walker|DF|England|wiki=Des Walker
+7|Guy Whittingham|FW|England|wiki=Guy Whittingham
+8|Benito Carbone|FW|Italy|wiki=Benito Carbone
+10|Andy Booth|FW|England|wiki=Andy Booth
+11|Paolo Di Canio|FW|Italy|wiki=Paolo Di Canio
+12|Graham Hyde|MF|England|wiki=Graham Hyde
+12|Philip Scott|MF|Scotland|wiki=Philip Scott
+13|Matt Clarke|GK|England|wiki=Matt Clarke (footballer, born 1973)
+14|Francesco Sanetti|FW|Italy|wiki=Francesco Sanetti
+15|Juan Cobián|DF|Argentina|wiki=Juan Cobián
+16|Richie Humphreys|MF|England|wiki=Richie Humphreys
+16|Ritchie Humphreys|MF|England|wiki=Ritchie Humphreys
+17|Lee Briscoe|MF|England|wiki=Lee Briscoe
+18|Dejan Stefanović|DF|FR Yugoslavia|wiki=Dejan Stefanović
+19|Scott Oakes|MF|England|wiki=Scott Oakes
+20|Andy Hinchcliffe|DF|England|wiki=Andy Hinchcliffe
+21|Richard Cresswell|FW|England|wiki=Richard Cresswell
+22|Emerson Thome|DF|Brazil|wiki=Emerson Thome
+23|Junior Agogo|FW|Ghana|wiki=Junior Agogo
+25|Jim Magilton|MF|Northern Ireland|wiki=Jim Magilton
+25|Petter Rudi|MF|Norway|wiki=Petter Rudi
+26|Niclas Alexandersson|MF|Sweden|wiki=Niclas Alexandersson
+27|Earl Barrett|DF|England|wiki=Earl Barrett
+28|Alan Quinn|MF|Republic of Ireland|wiki=Alan Quinn
+29|Krystof Kotylo|MF|England
+30|Andrew Douglas|FW|England
+31|Mark McKeever|MF|Republic of Ireland|wiki=Mark McKeever
+32|Danny Sonner|MF|Northern Ireland|wiki=Danny Sonner
+33|Pavel Srníček|GK|Czech Republic|wiki=Pavel Srníček
+34|Owen Morrison|MF|Northern Ireland|wiki=Owen Morrison
+35|Steve Haslam|DF|England|wiki=Steve Haslam
+36|Alex Higgins|MF|England|wiki=Alex Higgins
+[left]
+21|Goce Sedloski|DF|North Macedonia|wiki=Goce Sedloski|club=Dinamo Zagreb
+-|Mark Platts|MF|England|wiki=Mark Platts (footballer)|club=Torquay United

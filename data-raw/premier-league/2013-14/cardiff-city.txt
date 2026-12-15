@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Cardiff_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David Marshall|GK|Scotland|wiki=David Marshall (Scottish footballer)
+2|Matthew Connolly|DF|England|wiki=Matthew Connolly
+3|Andrew Taylor|DF|England|wiki=Andrew Taylor (footballer, born 1986)
+4|Steven Caulker|DF|England|wiki=Steven Caulker
+5|Mark Hudson|DF|England|wiki=Mark Hudson (footballer, born 1982)
+6|Ben Turner|DF|England|wiki=Ben Turner (footballer)
+7|Peter Whittingham|MF|England|wiki=Peter Whittingham
+8|Gary Medel|MF|Chile|wiki=Gary Medel
+9|Andreas Cornelius|FW|Denmark|wiki=Andreas Cornelius
+9|Kenwyne Jones|FW|Trinidad and Tobago|wiki=Kenwyne Jones
+10|Fraizer Campbell|FW|England|wiki=Fraizer Campbell
+11|Peter Odemwingie|FW|Nigeria|wiki=Peter Odemwingie
+12|John Brayford|DF|England|wiki=John Brayford
+13|Kim Bo-kyung|MF|South Korea|wiki=Kim Bo-kyung
+14|Tommy Smith|FW|England|wiki=Tommy Smith (footballer, born 1980)
+15|Magnus Wolff Eikrem|MF|Norway|wiki=Magnus Wolff Eikrem
+15|Rudy Gestede|FW|Benin|wiki=Rudy Gestede
+16|Craig Noone|MF|England|wiki=Craig Noone
+17|Aron Gunnarsson|MF|Iceland|wiki=Aron Gunnarsson
+18|Jordon Mutch|MF|England|wiki=Jordon Mutch
+19|Don Cowie|MF|Scotland|wiki=Don Cowie (footballer)
+20|Joe Mason|FW|Republic of Ireland|wiki=Joe Mason (footballer, born 1991)
+22|Craig Conway|MF|Scotland|wiki=Craig Conway (footballer)
+23|Nicky Maynard|FW|England|wiki=Nicky Maynard
+25|Kevin McNaughton|DF|Scotland|wiki=Kevin McNaughton
+27|Cala|DF|Spain|wiki=Cala (footballer, born 1989)
+28|Kévin Théophile-Catherine|DF|France|wiki=Kévin Théophile-Catherine
+29|Mats Møller Dæhli|MF|Norway|wiki=Mats Møller Dæhli
+32|Joe Lewis|GK|England|wiki=Joe Lewis (footballer, born 1987)
+34|Jo Inge Berget|FW|Norway|wiki=Jo Inge Berget
+35|Fábio|DF|Brazil|wiki=Fábio Pereira da Silva
+36|Wilfried Zaha|MF|England|wiki=Wilfried Zaha
+37|Tom James|DF|Wales|wiki=Tom James (Welsh footballer)
+39|Craig Bellamy|FW|Wales|wiki=Craig Bellamy
+42|Declan John|DF|Wales|wiki=Declan John
+46|Rhys Healey|FW|England|wiki=Rhys Healey

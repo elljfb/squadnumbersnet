@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Torino_FC_season
+# verified: false
+# captain: Andrea Belotti
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+3|Bremer|DF|Brazil|wiki=Gleison Bremer
+4|Lyanco|DF|Brazil|wiki=Lyanco
+5|Armando Izzo|DF|Italy|wiki=Armando Izzo
+6|Jacopo Segre|MF|Italy|wiki=Jacopo Segre
+7|Saša Lukić|MF|Serbia|wiki=Saša Lukić
+8|Daniele Baselli|MF|Italy|wiki=Daniele Baselli
+9|Andrea Belotti|FW|Italy|wiki=Andrea Belotti
+10|Amer Gojak|MF|Bosnia and Herzegovina|wiki=Amer Gojak|club=Dinamo Zagreb
+11|Simone Zaza|FW|Italy|wiki=Simone Zaza
+13|Ricardo Rodríguez|DF|Switzerland|wiki=Ricardo Rodríguez (footballer)
+15|Cristian Ansaldi|DF|Argentina|wiki=Cristian Ansaldi
+17|Wilfried Singo|DF|Ivory Coast|wiki=Wilfried Singo
+18|Samir Ujkani|GK|Kosovo|wiki=Samir Ujkani
+19|Antonio Sanabria|FW|Paraguay|wiki=Antonio Sanabria
+20|Simone Edera|FW|Italy|wiki=Simone Edera
+22|Vincenzo Millico|FW|Italy|wiki=Vincenzo Millico
+23|Soualiho Meïté|MF|France|wiki=Soualiho Meïté
+24|Simone Verdi|FW|Italy|wiki=Simone Verdi
+25|Antonio Rosati|GK|Italy|wiki=Antonio Rosati
+26|Federico Bonazzoli|FW|Italy|wiki=Federico Bonazzoli|club=Sampdoria
+27|Mërgim Vojvoda|DF|Kosovo|wiki=Mërgim Vojvoda
+29|Nicola Murru|DF|Italy|wiki=Nicola Murru|club=Sampdoria
+32|Vanja Milinković-Savić|GK|Serbia|wiki=Vanja Milinković-Savić
+33|Nicolas Nkoulou|DF|Cameroon|wiki=Nicolas Nkoulou
+38|Rolando Mandragora|MF|Italy|wiki=Rolando Mandragora|club=Juventus
+39|Salvatore Sirigu|GK|Italy|wiki=Salvatore Sirigu
+45|Erick Ferigra|DF|Ecuador|wiki=Erick Ferigra
+77|Karol Linetty|MF|Poland|wiki=Karol Linetty
+80|Ndary Adopo|MF|France|wiki=Ndary Adopo
+88|Tomás Rincón|MF|Venezuela|wiki=Tomás Rincón
+95|Christian Celesia|DF|Italy|wiki=Christian Celesia
+99|Alessandro Buongiorno|DF|Italy|wiki=Alessandro Buongiorno
+[loaned-out]
+-|Ben Lhassine Kone|MF|Ivory Coast|wiki=Ben Lhassine Kone|club=Cosenza
+-|Iago Falque|FW|Spain|wiki=Iago Falque|club=Benevento
+-|Koffi Djidji|DF|Ivory Coast|wiki=Koffi Djidji|club=Crotone
+-|Luca Gemello|GK|Italy|wiki=Luca Gemello|club=Renate
+-|Lucas Boyé|FW|Argentina|wiki=Lucas Boyé|club=Elche
+-|Mihael Onișa|MF|Romania|club=Imolese
+-|Moris Sportelli|DF|Italy|club=Arezzo
+-|Nicola Rauti|FW|Italy|wiki=Nicola Rauti|club=Palermo
+-|Ola Aina|DF|Nigeria|wiki=Ola Aina|club=Fulham
+-|Stefano Cuoco|DF|Italy
+-|Vitalie Damașcan|FW|Moldova|wiki=Vitalie Damașcan|club=RKC Waalwijk

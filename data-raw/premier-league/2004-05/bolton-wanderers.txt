@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Bolton_Wanderers_F.C._season
+# verified: false
+# captain: Jay-Jay Okocha
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kevin Poole|GK|England|wiki=Kevin Poole
+2|Anthony Barness|DF|England|wiki=Anthony Barness
+3|Júlio César|DF|Brazil|wiki=Júlio César Santos Correa
+4|Kevin Nolan|MF|England|wiki=Kevin Nolan
+5|Bruno Ngotty|DF|France|wiki=Bruno Ngotty
+6|Gary Speed|MF|Wales|wiki=Gary Speed
+7|Stelios Giannakopoulos|MF|Greece|wiki=Stelios Giannakopoulos
+9|Henrik Pedersen|FW|Denmark|wiki=Henrik Pedersen (footballer)
+10|Jay-Jay Okocha|MF|Nigeria|wiki=Jay-Jay Okocha
+11|Ricardo Gardner|MF|Jamaica|wiki=Ricardo Gardner
+14|Kevin Davies|FW|England|wiki=Kevin Davies
+15|Radhi Jaïdi|DF|Tunisia|wiki=Radhi Jaïdi
+16|Iván Campo|DF|Spain|wiki=Iván Campo
+17|Florent Laville|DF|France|wiki=Florent Laville
+18|Nicky Hunt|DF|England|wiki=Nicky Hunt
+20|Fernando Hierro|DF|Spain|wiki=Fernando Hierro
+21|El Hadji Diouf|FW|Senegal|wiki=El Hadji Diouf|club=Liverpool
+22|Jussi Jääskeläinen|GK|Finland|wiki=Jussi Jääskeläinen
+23|Vincent Candela|DF|France|wiki=Vincent Candela
+24|Blessing Kaku|MF|Nigeria|wiki=Blessing Kaku
+26|Tal Ben Haim|DF|Israel|wiki=Tal Ben Haim
+28|Ricardo Vaz Tê|FW|Portugal|wiki=Ricardo Vaz Tê
+30|Ricky Shakes|FW|England|wiki=Ricky Shakes
+33|Joey O'Brien|MF|Republic of Ireland|wiki=Joey O'Brien
+39|Khalilou Fadiga|MF|Senegal|wiki=Khalilou Fadiga
+[left]
+8|Michael Bridges|FW|England|wiki=Michael Bridges|club=Sunderland
+13|Andy Oakes|GK|England|wiki=Andy Oakes (footballer)|club=Derby County
+23|Les Ferdinand|FW|England|wiki=Les Ferdinand|club=Reading
+-|Danny Livesey|DF|England|wiki=Danny Livesey|club=Carlisle United

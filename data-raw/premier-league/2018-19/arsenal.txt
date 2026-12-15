@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Arsenal_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Petr Čech|GK|Czech Republic|wiki=Petr Čech
+2|Héctor Bellerín|DF|Spain|wiki=Héctor Bellerín
+4|Mohamed Elneny|MF|Egypt|wiki=Mohamed Elneny
+5|Sokratis Papastathopoulos|DF|Greece|wiki=Sokratis Papastathopoulos
+6|Laurent Koscielny|DF|France|wiki=Laurent Koscielny
+7|Henrikh Mkhitaryan|MF|Armenia|wiki=Henrikh Mkhitaryan
+8|Aaron Ramsey|MF|Wales|wiki=Aaron Ramsey
+9|Alexandre Lacazette|FW|France|wiki=Alexandre Lacazette
+10|Mesut Özil|MF|Germany|wiki=Mesut Özil
+11|Lucas Torreira|MF|Uruguay|wiki=Lucas Torreira
+12|Stephan Lichtsteiner|DF|Switzerland|wiki=Stephan Lichtsteiner
+13|David Ospina|GK|Colombia|wiki=David Ospina
+14|Pierre-Emerick Aubameyang|FW|Gabon|wiki=Pierre-Emerick Aubameyang
+15|Ainsley Maitland-Niles|MF|England|wiki=Ainsley Maitland-Niles
+16|Rob Holding|DF|England|wiki=Rob Holding
+17|Alex Iwobi|FW|Nigeria|wiki=Alex Iwobi
+18|Nacho Monreal|DF|Spain|wiki=Nacho Monreal
+19|Bernd Leno|GK|Germany|wiki=Bernd Leno
+20|Shkodran Mustafi|DF|Germany|wiki=Shkodran Mustafi
+21|Calum Chambers|DF|England|wiki=Calum Chambers
+22|Denis Suárez|MF|Spain|wiki=Denis Suárez
+23|Danny Welbeck|FW|England|wiki=Danny Welbeck
+25|Carl Jenkinson|DF|England|wiki=Carl Jenkinson
+26|Emiliano Martínez|GK|Argentina|wiki=Emiliano Martínez
+27|Konstantinos Mavropanos|DF|Greece|wiki=Konstantinos Mavropanos
+29|Matteo Guendouzi|MF|France|wiki=Matteo Guendouzi
+31|Sead Kolašinac|DF|Bosnia and Herzegovina|wiki=Sead Kolašinac
+34|Granit Xhaka|MF|Switzerland|wiki=Granit Xhaka
+-|Takuma Asano|FW|Japan|wiki=Takuma Asano

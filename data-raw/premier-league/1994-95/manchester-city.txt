@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/1994%E2%80%9395_Manchester_City_F.C._season
+# verified: false
+# captain: Keith Curle
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tony Coton|GK|England|wiki=Tony Coton
+2|Andy Hill|DF|England|wiki=Andy Hill (footballer)
+3|Terry Phelan|DF|Republic of Ireland|wiki=Terry Phelan
+4|Maurizio Gaudino|MF|Germany|wiki=Maurizio Gaudino|club=Eintracht Frankfurt
+5|Keith Curle|DF|England|wiki=Keith Curle
+6|Michel Vonk|DF|Netherlands|wiki=Michel Vonk
+8|Paul Walsh|FW|England|wiki=Paul Walsh
+9|Niall Quinn|FW|Republic of Ireland|wiki=Niall Quinn
+10|Garry Flitcroft|MF|England|wiki=Garry Flitcroft
+11|Peter Beagrie|MF|England|wiki=Peter Beagrie
+12|Ian Brightwell|DF|England|wiki=Ian Brightwell
+13|Martyn Margetson|GK|Wales|wiki=Martyn Margetson
+14|Carl Griffiths|FW|Wales|wiki=Carl Griffiths
+15|Alan Kernaghan|DF|Republic of Ireland|wiki=Alan Kernaghan
+16|Nicky Summerbee|MF|England|wiki=Nicky Summerbee
+17|Mike Quigley|MF|England|wiki=Mike Quigley (footballer)
+18|David Brightwell|DF|England|wiki=David Brightwell
+19|Fitzroy Simpson|MF|Jamaica|wiki=Fitzroy Simpson
+21|Steve Lomas|MF|Northern Ireland|wiki=Steve Lomas
+22|Richard Edghill|DF|England|wiki=Richard Edghill
+23|David Kerr|MF|Scotland|wiki=David Kerr (footballer)
+24|Adie Mike|FW|England|wiki=Adie Mike
+25|Andy Dibble|GK|Wales|wiki=Andy Dibble
+27|Rae Ingram|DF|England|wiki=Rae Ingram
+28|Uwe Rösler|FW|Germany|wiki=Uwe Rösler
+29|John Foster|DF|England|wiki=John Foster (footballer)
+30|Steve Finney|FW|England|wiki=Steve Finney
+31|Paul Lake|MF|England|wiki=Paul Lake
+32|Simon Tracey|GK|England|wiki=Simon Tracey|club=Sheffield United
+33|John Burridge|GK|England|wiki=John Burridge
+34|Scott Thomas|MF|England|wiki=Scott Thomas (footballer)
+[left]
+4|Steve McMahon|MF|England|wiki=Steve McMahon (footballer)|club=Swindon Town
+26|Mike Sheron|FW|England|wiki=Mike Sheron|club=Norwich City

@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Elche_CF_season
+# verified: false
+# captain: Gonzalo Verdú
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kiko Casilla|GK|Spain|wiki=Kiko Casilla|club=Leeds United
+2|Gerard Gumbau|MF|Spain|wiki=Gerard Gumbau
+3|Enzo Roco|DF|Chile|wiki=Enzo Roco
+4|Diego González|DF|Spain|wiki=Diego González (footballer, born January 1995)
+5|Gonzalo Verdú|DF|Spain|wiki=Gonzalo Verdú
+6|Pedro Bigas|DF|Spain|wiki=Pedro Bigas
+7|Guido Carrillo|FW|Argentina|wiki=Guido Carrillo
+8|Raúl Guti|MF|Spain|wiki=Raúl Guti
+9|Lucas Boyé|FW|Argentina|wiki=Lucas Boyé
+10|Pere Milla|FW|Spain|wiki=Pere Milla
+11|Tete Morente|MF|Spain|wiki=Tete Morente
+12|Lucas Olaza|DF|Uruguay|wiki=Lucas Olaza|club=Valladolid
+13|Édgar Badía|GK|Spain|wiki=Édgar Badía
+14|Helibelton Palacios|DF|Colombia|wiki=Helibelton Palacios
+15|Javier Pastore|MF|Argentina|wiki=Javier Pastore
+16|Fidel|MF|Spain|wiki=Fidel Chaves
+17|Josan|MF|Spain|wiki=Josan (footballer)
+18|Ezequiel Ponce|FW|Argentina|wiki=Ezequiel Ponce|club=Spartak Moscow
+19|Antonio Barragán|DF|Spain|wiki=Antonio Barragán
+20|Pablo Piatti|MF|Argentina|wiki=Pablo Piatti
+21|Omar Mascarell|MF|Spain|wiki=Omar Mascarell
+22|Johan Mojica|DF|Colombia|wiki=Johan Mojica
+23|Iván Marcone|MF|Argentina|wiki=Iván Marcone
+24|Kike Pérez|MF|Spain|wiki=Kike Pérez|club=Valladolid
+[loaned-out]
+-|Axel Werner|GK|Argentina|wiki=Axel Werner|club=Arsenal de Sarandí
+-|Jony Álamo|MF|Spain|wiki=Jony Álamo|club=Cultural Leonesa
+-|José Salinas|DF|Spain|wiki=José Salinas (footballer)|club=Unionistas de Salamanca
+-|Josema|DF|Spain|wiki=Josema (footballer, born 1996)|club=Valladolid
+-|Manu Justo|FW|Spain|wiki=Manuel Justo Román|club=Racing Santander
+-|Mourad El Ghezouani|FW|Morocco|wiki=Mourad Daoudi El Ghezouani|club=Alcoyano

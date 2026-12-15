@@ -1,0 +1,32 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2005-2006_de_l'AS_Saint-%C3%89tienne
+# verified: false
+# captain: Julien Sablé
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Jody Viviani|GK|France|wiki=Jody Viviani
+3|Bruno Basto|DF|Portugal|wiki=Bruno Basto
+4|Vincent Hognon|DF|France|wiki=Vincent Hognon
+5|Didier Zokora|MF|Ivory Coast|wiki=Didier Zokora
+6|Zoumana Camara|DF|France|wiki=Zoumana Camara
+8|David Hellebuyck|MF|France|wiki=David Hellebuyck
+9|Frédéric Piquionne|FW|France|wiki=Frédéric Piquionne
+10|Sébastien Mazure|FW|France|wiki=Sébastien Mazure
+11|Frédéric Mendy|FW|Senegal|wiki=Frédéric Mendy (footballer, born 1981)
+12|Samy Houri|MF|France|wiki=Samy Houri
+14|Pascal Feindouno|FW|Guinea|wiki=Pascal Feindouno
+15|Lamine Sakho|FW|Senegal|wiki=Lamine Sakho
+16|Jérémie Janot|GK|France|wiki=Jérémie Janot
+17|Abdelaziz Kamara|DF|France|wiki=Abdelaziz Kamara
+18|Bafétimbi Gomis|FW|France|wiki=Bafétimbi Gomis
+19|Damien Perquis|DF|France|wiki=Damien Perquis
+20|Helder Postiga|FW|Portugal|wiki=Hélder Postiga
+21|Mouhamadou Dabo|DF|France|wiki=Mouhamadou Dabo
+22|Fousseni Diawara|DF|Mali|wiki=Fousseni Diawara
+23|Hérita Ilunga|DF|République Démocratique du Congo|wiki=Hérita Ilunga
+24|Loïc Perrin|MF|France|wiki=Loïc Perrin
+25|Ignacio Piatti|MF|Argentina|wiki=Ignacio Piatti
+27|Julien Sablé|MF|France|wiki=Julien Sablé
+29|Alaeddine Yahia|DF|Tunisia|wiki=Alaeddine Yahia
+29|Siaka Tiéné|DF|Ivory Coast|wiki=Siaka Tiéné
+30|Jessy Moulin|GK|France|wiki=Jessy Moulin

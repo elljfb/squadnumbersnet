@@ -1,0 +1,172 @@
+{
+  "season": "2015-16",
+  "competition": "la-liga",
+  "team": "deportivo-a-coruna",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Deportivo_de_La_Coru%C3%B1a_season",
+  "verified": false,
+  "captain": "hd229t",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mbv23s",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hd229t",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "69gymp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vkxy9f",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "6gharn",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bxqw56",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5nb2y5",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vwfds3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hb624t",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "j5hkym",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zhwrkq",
+      "status": "squad",
+      "otherClub": "Watford",
+      "otherTeam": "watford"
+    },
+    {
+      "number": 12,
+      "player": "haex4t",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 13,
+      "player": "w29989",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8jb4ca",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "avhky5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "3ezdme",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "s2v4ya",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 18,
+      "player": "vz5ynb",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "cxxes6",
+      "status": "squad",
+      "otherClub": "Elche",
+      "otherTeam": "elche"
+    },
+    {
+      "number": 20,
+      "player": "4tg2q6",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 21,
+      "player": "sqajhs",
+      "status": "squad",
+      "otherClub": "Liverpool",
+      "otherTeam": "liverpool"
+    },
+    {
+      "number": 22,
+      "player": "9qsq3n",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "v7d99w",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "sxybz3",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xc5q5s",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cf8rtj",
+      "status": "loaned-out",
+      "otherClub": "Pontevedra"
+    },
+    {
+      "number": null,
+      "player": "mkaz8w",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": null,
+      "player": "dkp8yn",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    },
+    {
+      "number": null,
+      "player": "jhcp2n",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    }
+  ]
+}

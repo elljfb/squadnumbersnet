@@ -1,0 +1,206 @@
+{
+  "season": "2016-17",
+  "competition": "ligue-1",
+  "team": "lorient",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_FC_Lorient_season",
+  "verified": false,
+  "captain": "3ws4eg",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r3sr2v",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "36ee2f",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "kmdhm4",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "88n5p4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "rgydfx",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "463dxc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "533vre",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "c2f9a2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qr87sx",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "73t72v",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "4pxzkt",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qbgt3r",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "kf68es",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "sj8w4d",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "yg4ksy",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "vgnbm4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "rzvzg2",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "hz57rw",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "kyr6v2",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dz6469",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "j2w45q",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "nn9xa8",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tfpehq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "362fpv",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "rcxtqd",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "4wcffz",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "pxry2f",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "fdzh87",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "kvmstn",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "3ws4eg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "j56x5a",
+      "status": "loaned-out",
+      "otherClub": "Tours"
+    },
+    {
+      "number": null,
+      "player": "w6bntj",
+      "status": "loaned-out",
+      "otherClub": "Tours"
+    },
+    {
+      "number": null,
+      "player": "qvknpz",
+      "status": "loaned-out",
+      "otherClub": "Bastia",
+      "otherTeam": "bastia"
+    },
+    {
+      "number": null,
+      "player": "w4ztmd",
+      "status": "loaned-out",
+      "otherClub": "Ajaccio",
+      "otherTeam": "ajaccio"
+    },
+    {
+      "number": null,
+      "player": "vbhdha",
+      "status": "loaned-out",
+      "otherClub": "Avranches"
+    },
+    {
+      "number": null,
+      "player": "t7eke2",
+      "status": "loaned-out",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    },
+    {
+      "number": null,
+      "player": "qwy8ec",
+      "status": "loaned-out",
+      "otherClub": "Sedan",
+      "otherTeam": "sedan"
+    }
+  ]
+}

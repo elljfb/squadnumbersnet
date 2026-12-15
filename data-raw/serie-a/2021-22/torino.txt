@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Torino_FC_season
+# verified: false
+# captain: Bremer
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Etrit Berisha|GK|Albania|wiki=Etrit Berisha
+3|Bremer|DF|Brazil|wiki=Gleison Bremer
+4|Tommaso Pobega|MF|Italy|wiki=Tommaso Pobega|club=Milan
+5|Armando Izzo|DF|Italy|wiki=Armando Izzo
+6|David Zima|DF|Czech Republic|wiki=David Zima
+7|Simone Zaza|FW|Italy|wiki=Simone Zaza
+8|Daniele Baselli|MF|Italy|wiki=Daniele Baselli
+9|Andrea Belotti|FW|Italy|wiki=Andrea Belotti
+10|Saša Lukić|MF|Serbia|wiki=Saša Lukić
+11|Marko Pjaca|FW|Croatia|wiki=Marko Pjaca|club=Juventus
+13|Ricardo Rodriguez|DF|Switzerland|wiki=Ricardo Rodriguez (footballer)
+14|Josip Brekalo|MF|Croatia|wiki=Josip Brekalo|club=VfL Wolfsburg
+15|Cristian Ansaldi|DF|Argentina|wiki=Cristian Ansaldi
+17|Wilfried Singo|DF|Ivory Coast|wiki=Wilfried Singo
+19|Antonio Sanabria|FW|Paraguay|wiki=Antonio Sanabria
+20|Simone Edera|FW|Italy|wiki=Simone Edera
+22|Dennis Praet|MF|Belgium|wiki=Dennis Praet|club=Leicester City
+23|Demba Seck|MF|Senegal|wiki=Demba Seck
+23|Nicola Rauti|MF|Italy|wiki=Nicola Rauti
+24|Simone Verdi|MF|Italy|wiki=Simone Verdi
+25|Ben Lhassine Kone|MF|Ivory Coast|wiki=Ben Lhassine Kone
+26|Koffi Djidji|DF|Ivory Coast|wiki=Koffi Djidji
+27|Mërgim Vojvoda|DF|Kosovo|wiki=Mërgim Vojvoda
+28|Samuele Ricci|MF|Italy|wiki=Samuele Ricci|club=Empoli
+32|Vanja Milinković-Savić|GK|Serbia|wiki=Vanja Milinković-Savić
+34|Ola Aina|DF|Nigeria|wiki=Ola Aina
+38|Rolando Mandragora|MF|Italy|wiki=Rolando Mandragora|club=3rd captain
+64|Pietro Pellegri|FW|Italy|wiki=Pietro Pellegri|club=Monaco
+70|Magnus Warming|MF|Denmark|wiki=Magnus Warming
+77|Karol Linetty|MF|Poland|wiki=Karol Linetty
+88|Tomás Rincón|MF|Venezuela|wiki=Tomás Rincón
+89|Luca Gemello|GK|Italy|wiki=Luca Gemello
+93|Mohamed Farès|MF|Algeria|wiki=Mohamed Farès|club=Lazio
+99|Alessandro Buongiorno|DF|Italy|wiki=Alessandro Buongiorno
+[loaned-out]
+-|Altin Kryeziu|MF|Kosovo|wiki=Altin Kryeziu|club=Tabor Sežana
+-|Christian Celesia|DF|Italy|wiki=Christian Celesia|club=Paganese
+-|Ibrahim Karamoko|MF|France|wiki=Ibrahim Karamoko|club=R.E. Virton
+-|Jacopo Segre|MF|Italy|wiki=Jacopo Segre|club=Perugia
+-|Krisztofer Horváth|MF|Hungary|wiki=Krisztofer Horváth|club=Szeged-Csanád
+-|Ndary Adopo|MF|France|wiki=Ndary Adopo|club=Viterbese
+-|Vincenzo Millico|FW|Italy|wiki=Vincenzo Millico|club=Cosenza

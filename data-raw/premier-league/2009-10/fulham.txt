@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Fulham_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Schwarzer|GK|Australia|wiki=Mark Schwarzer
+2|Stephen Kelly|DF|Republic of Ireland|wiki=Stephen Kelly (Irish footballer)
+3|Paul Konchesky|DF|England|wiki=Paul Konchesky
+4|John Paintsil|DF|Ghana|wiki=John Paintsil
+5|Brede Hangeland|DF|Norway|wiki=Brede Hangeland
+6|Chris Baird|DF|Northern Ireland|wiki=Chris Baird
+7|Nicky Shorey|DF|England|wiki=Nicky Shorey
+7|Seol Ki-hyeon|FW|South Korea|wiki=Seol Ki-hyeon
+8|Andrew Johnson|FW|England|wiki=Andrew Johnson (English footballer)
+9|Stefano Okaka|FW|Italy|wiki=Stefano Okaka
+10|Erik Nevland|FW|Norway|wiki=Erik Nevland
+11|Zoltán Gera|MF|Hungary|wiki=Zoltán Gera
+12|David Stockdale|GK|England|wiki=David Stockdale
+13|Danny Murphy|MF|England|wiki=Danny Murphy (footballer, born 1977)
+14|Andranik Teymourian|MF|Iran|wiki=Andranik Teymourian
+15|Diomansy Kamara|FW|Senegal|wiki=Diomansy Kamara
+16|Damien Duff|MF|Republic of Ireland|wiki=Damien Duff
+17|Bjørn Helge Riise|MF|Norway|wiki=Bjørn Helge Riise
+18|Aaron Hughes|DF|Northern Ireland|wiki=Aaron Hughes
+19|Pascal Zuberbühler|GK|Switzerland|wiki=Pascal Zuberbühler
+20|Dickson Etuhu|MF|Nigeria|wiki=Dickson Etuhu
+21|Eddie Johnson|FW|United States|wiki=Eddie Johnson (American soccer)
+22|Fredrik Stoor|DF|Sweden|wiki=Fredrik Stoor
+23|Clint Dempsey|MF|United States|wiki=Clint Dempsey
+25|Bobby Zamora|FW|England|wiki=Bobby Zamora
+26|Chris Smalling|DF|England|wiki=Chris Smalling
+27|Jonathan Greening|MF|England|wiki=Jonathan Greening
+29|Simon Davies|MF|Wales|wiki=Simon Davies (footballer, born 1979)
+33|Toni Kallio|DF|Finland|wiki=Toni Kallio
+34|Kagisho Dikgacoi|MF|South Africa|wiki=Kagisho Dikgacoi
+35|David Elm|FW|Sweden|wiki=David Elm (footballer)
+36|Joe Anderson|DF|England|wiki=Joe Anderson (footballer, born 1989)

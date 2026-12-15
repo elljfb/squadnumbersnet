@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_West_Ham_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Łukasz Fabiański|GK|Poland|wiki=Łukasz Fabiański
+2|Winston Reid|DF|New Zealand|wiki=Winston Reid
+3|Aaron Cresswell|DF|England|wiki=Aaron Cresswell
+4|Fabián Balbuena|DF|Paraguay|wiki=Fabián Balbuena
+5|Pablo Zabaleta|DF|Argentina|wiki=Pablo Zabaleta
+7|Marko Arnautović|FW|Austria|wiki=Marko Arnautović
+8|Felipe Anderson|FW|Brazil|wiki=Felipe Anderson
+9|Andy Carroll|FW|England|wiki=Andy Carroll
+10|Manuel Lanzini|FW|Argentina|wiki=Manuel Lanzini
+11|Robert Snodgrass|MF|Scotland|wiki=Robert Snodgrass
+13|Adrián|GK|Spain|wiki=Adrián (footballer)
+14|Pedro Obiang|MF|Equatorial Guinea|wiki=Pedro Obiang
+15|Carlos Sánchez|MF|Colombia|wiki=Carlos Sánchez Moreno
+16|Mark Noble|MF|England|wiki=Mark Noble
+17|Javier Hernández|FW|Mexico|wiki=Javier Hernández
+18|Samir Nasri|MF|France|wiki=Samir Nasri
+19|Jack Wilshere|MF|England|wiki=Jack Wilshere
+20|Andriy Yarmolenko|FW|Ukraine|wiki=Andriy Yarmolenko
+21|Angelo Ogbonna|DF|Italy|wiki=Angelo Ogbonna
+23|Issa Diop|DF|France|wiki=Issa Diop (footballer)
+24|Ryan Fredericks|DF|England|wiki=Ryan Fredericks
+26|Arthur Masuaku|DF|DR Congo|wiki=Arthur Masuaku
+27|Lucas Pérez|FW|Spain|wiki=Lucas Pérez
+30|Michail Antonio|MF|England|wiki=Michail Antonio
+32|Xande Silva|FW|Portugal|wiki=Xande Silva
+41|Declan Rice|MF|England|wiki=Declan Rice
+45|Grady Diangana|MF|England|wiki=Grady Diangana
+50|Joe Powell|MF|England|wiki=Joe Powell (footballer, born 1998)
+53|Ben Johnson|DF|England|wiki=Ben Johnson (footballer, born 2000)
+54|Conor Coventry|MF|Republic of Ireland|wiki=Conor Coventry

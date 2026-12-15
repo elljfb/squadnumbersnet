@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Aston_Villa_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Peter Enckelman|GK|Finland|wiki=Peter Enckelman
+2|Mark Delaney|DF|Wales|wiki=Mark Delaney (footballer)
+3|Alan Wright|DF|England|wiki=Alan Wright
+4|Olof Mellberg|DF|Sweden|wiki=Olof Mellberg
+5|Alpay Özalan|DF|Turkey|wiki=Alpay Özalan
+6|Gareth Barry|DF|England|wiki=Gareth Barry
+6|George Boateng|MF|Netherlands|wiki=George Boateng
+7|Ian Taylor|MF|England|wiki=Ian Taylor (footballer, born 1968)
+8|Juan Pablo Ángel|FW|Colombia|wiki=Juan Pablo Ángel
+9|Dion Dublin|FW|England|wiki=Dion Dublin
+10|Darius Vassell|FW|England|wiki=Darius Vassell
+10|Paul Merson|FW|England|wiki=Paul Merson
+11|Steve Staunton|DF|Republic of Ireland|wiki=Steve Staunton
+12|Thomas Hitzlsperger|MF|Germany|wiki=Thomas Hitzlsperger
+13|Stefan Postma|GK|Netherlands|wiki=Stefan Postma
+14|Marcus Allbäck|FW|Sweden|wiki=Marcus Allbäck
+15|Ulises de la Cruz|DF|Ecuador|wiki=Ulises de la Cruz
+16|Peter Crouch|FW|England|wiki=Peter Crouch
+17|Lee Hendrie|MF|England|wiki=Lee Hendrie
+18|Steve Stone|MF|England|wiki=Steve Stone (footballer)
+19|Boško Balaban|FW|Croatia|wiki=Boško Balaban
+20|Mustapha Hadji|MF|Morocco|wiki=Mustapha Hadji
+21|Jlloyd Samuel|DF|England|wiki=Jlloyd Samuel
+22|Hassan Kachloul|MF|Morocco|wiki=Hassan Kachloul
+23|Michael Boulding|MF|England|wiki=Michael Boulding
+24|Liam Ridgewell|DF|England|wiki=Liam Ridgewell
+25|Stefan Moore|FW|England|wiki=Stefan Moore
+26|Mark Kinsella|MF|Republic of Ireland|wiki=Mark Kinsella
+27|Ronny Johnsen|DF|Norway|wiki=Ronny Johnsen
+28|Øyvind Leonhardsen|MF|Norway|wiki=Øyvind Leonhardsen
+29|Peter Whittingham|MF|England|wiki=Peter Whittingham
+30|Rob Edwards|DF|Wales|wiki=Rob Edwards (footballer born 1982)
+30|Rob Edwards|DF|Wales|wiki=Rob Edwards (footballer, born 1982)
+31|Stephen Cooke|DF|England|wiki=Stephen Cooke
+33|Joey Guðjónsson|DF|Iceland|wiki=Joey Guðjónsson|club=Real Betis

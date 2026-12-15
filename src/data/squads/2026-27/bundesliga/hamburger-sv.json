@@ -1,0 +1,186 @@
+{
+  "season": "2026-27",
+  "competition": "bundesliga",
+  "team": "hamburger-sv",
+  "source": "https://en.wikipedia.org/wiki/Hamburger_SV",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "838jvq",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ffkmhk",
+      "status": "squad",
+      "otherClub": "Wolverhampton Wanderers",
+      "otherTeam": "wolverhampton-wanderers"
+    },
+    {
+      "number": 4,
+      "player": "k9qbe7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "bz4p7h",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jdqsfr",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jjf77x",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "39q43w",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5jyank",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mcgtnp",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "mtsnme",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "eez86d",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "3q2pyg",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "pvs8cx",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fcr9rr",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "p45qeh",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "em2rqa",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fkaazq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "r2mf4e",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "y5ayjg",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "mheycv",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "keexze",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "4skapn",
+      "status": "squad",
+      "otherClub": "Leeds United",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": 37,
+      "player": "7sa6xw",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "dhcc9b",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "z8ertc",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "n65mz3",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "kpm8wd",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "4sdv7r",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "m4fc93",
+      "status": "loaned-out",
+      "otherClub": "Mallorca",
+      "otherTeam": "mallorca"
+    },
+    {
+      "number": null,
+      "player": "4a6xk7",
+      "status": "loaned-out",
+      "otherClub": "LASK"
+    },
+    {
+      "number": null,
+      "player": "hfyysd",
+      "status": "loaned-out",
+      "otherClub": "Jahn Regensburg"
+    },
+    {
+      "number": null,
+      "player": "ekrhv2",
+      "status": "loaned-out",
+      "otherClub": "Eintracht Braunschweig",
+      "otherTeam": "eintracht-braunschweig"
+    },
+    {
+      "number": null,
+      "player": "5r7jve",
+      "status": "loaned-out",
+      "otherClub": "SC Paderborn",
+      "otherTeam": "paderborn"
+    }
+  ]
+}

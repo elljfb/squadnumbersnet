@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_1._FSV_Mainz_05_season
+# verified: false
+# captain: Danny Latza
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+3|Aarón Martín|DF|Spain|wiki=Aarón Martín (footballer, born 1997)
+4|Jerry St. Juste|DF|Netherlands|wiki=Jerry St. Juste
+5|Jean-Paul Boëtius|MF|Netherlands|wiki=Jean-Paul Boëtius
+6|Danny Latza|MF|Germany|wiki=Danny Latza
+7|Robin Quaison|FW|Sweden|wiki=Robin Quaison
+8|Levin Öztunalı|MF|Germany|wiki=Levin Öztunalı
+9|Jean-Philippe Mateta|FW|France|wiki=Jean-Philippe Mateta
+9|Robert Glatzel|FW|Germany|wiki=Robert Glatzel|club=Cardiff City
+11|Ji Dong-won|FW|South Korea|wiki=Ji Dong-won
+13|Dimitri Lavalée|DF|Belgium|wiki=Dimitri Lavalée
+14|Pierre Kunde|MF|Cameroon|wiki=Pierre Kunde
+15|Luca Kilian|DF|Germany|wiki=Luca Kilian
+16|Stefan Bell|DF|Germany|wiki=Stefan Bell
+17|Kevin Stöger|MF|Austria|wiki=Kevin Stöger
+18|Daniel Brosinski|DF|Germany|wiki=Daniel Brosinski
+19|Moussa Niakhaté|DF|France|wiki=Moussa Niakhaté
+20|Edimilson Fernandes|MF|Switzerland|wiki=Edimilson Fernandes
+21|Karim Onisiwo|FW|Austria|wiki=Karim Onisiwo
+22|Abass Issah|DF|Ghana|wiki=Abass Issah
+22|Danny da Costa|DF|Germany|wiki=Danny da Costa|club=Eintracht Frankfurt
+23|Phillipp Mwene|DF|Austria|wiki=Phillipp Mwene
+24|Merveille Papela|MF|Germany|wiki=Merveille Papela
+25|Niklas Tauer|MF|Germany|wiki=Niklas Tauer
+26|Paul Nebel|MF|Germany|wiki=Paul Nebel
+27|Robin Zentner|GK|Germany|wiki=Robin Zentner
+28|Ádám Szalai|FW|Hungary|wiki=Ádám Szalai
+29|Jonathan Burkardt|FW|Germany|wiki=Jonathan Burkardt
+31|Dominik Kohr|MF|Germany|wiki=Dominik Kohr|club=Eintracht Frankfurt
+33|Omer Hanin|GK|Israel|wiki=Omer Hanin
+34|Ridle Baku|DF|Germany|wiki=Ridle Baku
+35|Leandro Barreiro|MF|Luxembourg|wiki=Leandro Barreiro
+36|Marlon Mustapha|FW|Austria|wiki=Marlon Mustapha
+37|Finn Dahmen|GK|Germany|wiki=Finn Dahmen
+41|Marius Liesegang|GK|Germany
+42|Alexander Hack|DF|Germany|wiki=Alexander Hack
+[loaned-out]
+-|Ahmet Gürleyen|DF|Germany|wiki=Ahmet Gürleyen|club=SV Wehen Wiesbaden
+-|Florian Müller|GK|Germany|wiki=Florian Müller (footballer, born 1997)|club=SC Freiburg
+-|Jonathan Meier|DF|Germany|wiki=Jonathan Meier|club=Dynamo Dresden
+-|Ronaël Pierre-Gabriel|DF|France|wiki=Ronaël Pierre-Gabriel|club=Stade Brestois 29

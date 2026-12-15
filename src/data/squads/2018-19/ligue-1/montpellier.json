@@ -1,0 +1,181 @@
+{
+  "season": "2018-19",
+  "competition": "ligue-1",
+  "team": "montpellier",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Montpellier_HSC_season",
+  "verified": false,
+  "captain": "zrkrmf",
+  "entries": [
+    {
+      "number": 2,
+      "player": "mw25z5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zamsvd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zrkrmf",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "m3283y",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "pahd3s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "2spnke",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "795g7h",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fszy45",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "v6vdpq",
+      "status": "squad",
+      "otherClub": "Toulouse",
+      "otherTeam": "toulouse"
+    },
+    {
+      "number": 12,
+      "player": "nfmac2",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "j9ctjy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wfnyy6",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ettjsj",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9xsezt",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dsgrza",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "sjsvnj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wnnnwe",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "bgsbvx",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "r7q94e",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "mke3vy",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "yk9zpd",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "9asxaz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "p8vqyj",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "wpjzn3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "59sa5j",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "j9mphx",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "dpm2wx",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "kgme73",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "rtydmq",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "3ws4eg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "kfptdm",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9kftv3",
+      "status": "loaned-out",
+      "otherClub": "Huddersfield Town",
+      "otherTeam": "huddersfield-town"
+    },
+    {
+      "number": null,
+      "player": "gydhbs",
+      "status": "loaned-out",
+      "otherClub": "Troyes",
+      "otherTeam": "troyes"
+    }
+  ]
+}

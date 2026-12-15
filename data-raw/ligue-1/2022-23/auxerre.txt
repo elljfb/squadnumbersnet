@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_AJ_Auxerre_season
+# verified: false
+# captain: Birama Touré
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ionuț Radu|GK|Romania|wiki=Ionuț Radu|club=Inter Milan
+4|Jubal|DF|Brazil|wiki=Jubal (footballer)
+5|Théo Pellenard|DF|France|wiki=Théo Pellenard
+6|Youssouf M'Changama|MF|Comoros|wiki=Youssouf M'Changama
+7|Gauthier Hein|FW|France|wiki=Gauthier Hein
+8|Ousoumane Camara|MF|France|wiki=Ousoumane Camara
+9|Nuno da Costa|FW|Cape Verde|wiki=Nuno da Costa
+10|Gaëtan Perrin|FW|France|wiki=Gaëtan Perrin
+11|M'Baye Niang|FW|Senegal|wiki=M'Baye Niang
+12|Birama Touré|MF|Mali|wiki=Birama Touré
+13|Akim Zedadka|DF|Algeria|wiki=Akim Zedadka|club=Lille
+14|Gideon Mensah|DF|Ghana|wiki=Gideon Mensah (footballer, born 1998)
+16|Donovan Léon|GK|French Guiana|wiki=Donovan Léon
+17|Lassine Sinayoko|FW|Mali|wiki=Lassine Sinayoko
+18|Kays Ruiz-Atil|MF|Morocco|wiki=Kays Ruiz-Atil
+19|Matthis Abline|FW|France|wiki=Matthis Abline|club=Rennes
+21|Rémy Dugimont|FW|France|wiki=Rémy Dugimont
+22|Hamza Sakhi|MF|Morocco|wiki=Hamza Sakhi
+24|Kenji-Van Boto|DF|Madagascar|wiki=Kenji-Van Boto
+27|Julian Jeanvier|DF|Guinea|wiki=Julian Jeanvier
+28|Ousmane Camara|FW|Guinea|wiki=Ousmane Camara (footballer, born 2001)
+29|Mathias Autret|MF|France|wiki=Mathias Autret
+31|Kylian Silvestre|MF|France
+32|Dénys Bain|DF|France|wiki=Dénys Bain
+34|Natanaël Bouekou|MF|France
+35|Kévin Danois|MF|France|wiki=Kévin Danois
+36|Idjessi Metsoko|FW|Togo
+37|Vincenzo Cozzella|GK|Italy
+40|Théo De Percin|GK|Martinique|wiki=Théo De Percin
+42|Elisha Owusu|MF|Ghana|wiki=Elisha Owusu
+77|Siriki Dembélé|FW|Scotland|wiki=Siriki Dembélé|club=Bournemouth
+80|Han-Noah Massengo|MF|France|wiki=Han-Noah Massengo|club=Bristol City
+95|Isaak Touré|DF|France|wiki=Isaak Touré|club=Marseille
+97|Rayan Raveloson|MF|Madagascar|wiki=Rayan Raveloson
+[loaned-out]
+-|Alec Georgen|DF|France|wiki=Alec Georgen|club=Concarneau
+-|Brayann Pereira|DF|France|wiki=Brayann Pereira|club=FBBP01
+-|Clément Akpa|DF|France|wiki=Clément Akpa|club=Orléans
+-|Mohamed Ben Fredj|FW|Tunisia|wiki=Mohamed Ben Fredj|club=Le Puy
+-|Nicolas Mercier|FW|France|wiki=Nicolas Mercier|club=Avranches
+-|Paul Joly|DF|France|wiki=Paul Joly|club=Dijon
+-|Sonny Laiton|GK|France|wiki=Sonny Laiton|club=Stade Briochin

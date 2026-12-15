@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Wimbledon_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Neil Sullivan|GK|Scotland|wiki=Neil Sullivan
+2|Kenny Cunningham|DF|Republic of Ireland|wiki=Kenny Cunningham
+3|Alan Kimble|DF|England|wiki=Alan Kimble
+4|Vinnie Jones|MF|Wales|wiki=Vinnie Jones
+5|Dean Blackwell|DF|England|wiki=Dean Blackwell
+6|Ben Thatcher|DF|England|wiki=Ben Thatcher
+7|Øyvind Leonhardsen|MF|Norway|wiki=Øyvind Leonhardsen
+8|Robbie Earle|MF|Jamaica|wiki=Robbie Earle
+9|Efan Ekoku|FW|Nigeria|wiki=Efan Ekoku
+10|Dean Holdsworth|FW|England|wiki=Dean Holdsworth
+11|Marcus Gayle|FW|England|wiki=Marcus Gayle
+12|Chris Perry|DF|England|wiki=Chris Perry (English footballer)
+13|Paul Heald|GK|England|wiki=Paul Heald
+14|Jon Goodman|FW|Republic of Ireland|wiki=Jon Goodman
+15|Alan Reeves|DF|England|wiki=Alan Reeves (footballer)
+17|Brian McAllister|DF|Scotland|wiki=Brian McAllister
+18|Neal Ardley|MF|England|wiki=Neal Ardley
+19|Stewart Castledine|MF|England|wiki=Stewart Castledine
+20|Mick Harford|FW|England|wiki=Mick Harford
+21|Duncan Jupp|DF|Scotland|wiki=Duncan Jupp
+22|Andy Clarke|FW|England|wiki=Andy Clarke (footballer)
+23|Jason Euell|FW|England|wiki=Jason Euell
+24|Peter Fear|MF|England|wiki=Peter Fear
+25|Andy Pearce|DF|England|wiki=Andy Pearce
+26|Carl Cort|FW|England|wiki=Carl Cort
+33|Brendan Murphy|GK|Republic of Ireland|wiki=Brendan Murphy (Meath footballer)
+[left]
+16|Andy Thorn|DF|England|wiki=Andy Thorn (footballer)|club=Hearts

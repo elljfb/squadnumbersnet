@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { allCompetitions, seasonsOfLeague, getDb, url } from '../lib/data';
+import { SITE_NAME } from '../lib/site';
+
+// Coverage, worked out from the data so this page never goes stale.
+const db = await getDb();
+const coverage = await Promise.all((await allCompetitions()).map(async (c) => {
+  const seasons = await seasonsOfLeague(c.id);
+  const squads = db.squads.filter((s) => s.competition.id === c.id).length;
+  return { c, first: seasons.at(-1)?.season, last: seasons[0]?.season, count: seasons.length, squads };
+}));
+const fmt = (n: number) => n.toLocaleString('en-GB');
+const players = db.numbered.size;
+const squadTotal = db.squads.length;
+---
+<BaseLayout title="About" description="What SquadNumbers.net covers, where its squad numbers come from, how they're checked and how to report a correction.">
+  <div class="wrap prose">
+    <header class="page-head">
+      <Breadcrumbs items={[{ label: 'About' }]} />
+      <h1>About {SITE_NAME}</h1>
+      <p class="lede">
+        A fast, simple reference for football squad numbers: who wears what, at every club, in every season since
+        fixed squad numbers began.
+      </p>
+    </header>
+
+    <h2>What's here</h2>
+    <p>
+      {fmt(squadTotal)} squad lists and {fmt(players)} players who have worn a number, across Europe's five biggest leagues.
+    </p>
+    <ul>
+      <li><a href={url.leagues()}>Leagues</a>: each league's clubs, seasons, players and shirt numbers.</li>
+      <li><a href={url.seasons()}>Seasons</a>: every club's squad list for a season on one page.</li>
+      <li><a href={url.teams()}>Teams</a>: a club's latest squad, players out on loan and every past season.</li>
+      <li><a href={url.players()}>Players</a>: every number a player has worn, at every club. Search by name.</li>
+      <li><a href={url.numbers()}>Numbers</a>: everyone wearing a given shirt number, and who wore it before.</li>
+    </ul>
+
+    <h2>Coverage</h2>
+    <p>
+      Each league goes back to the first season its clubs gave players a number for the whole season, instead of
+      numbering the starting eleven 1 to 11 each match.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">League</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Seasons</th><th scope="col">Squad lists</th></tr></thead>
+        <tbody>
+          {coverage.map(({ c, first, last, count, squads }) => (
+            <tr>
+              <td><a href={url.league(c.id)}>{c.name}</a> <span class="muted">({c.country})</span></td>
+              <td>{first?.label ?? '–'}</td>
+              <td>{last?.label ?? '–'}</td>
+              <td>{count}</td>
+              <td>{fmt(squads)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p>
+      The Premier League brought in squad numbers in 1993–94; Serie A, La Liga and the Bundesliga in 1995–96; and
+      Ligue 1 (then Division 1) in 1996–97. A few older club-seasons are still missing where no reliable list has been
+      found. They're being added as they're checked.
+    </p>
+
+    <h2>Where the data comes from</h2>
+    <p>
+      Squad lists are compiled from <a href="https://www.wikipedia.org/" rel="noopener">Wikipedia</a>: mainly English
+      Wikipedia's club-season articles, and Italian and French Wikipedia for older seasons that English Wikipedia
+      doesn't cover. Current-season squads come from each club's main article, which is usually updated within days of
+      a transfer. Every squad page links to the article it came from.
+    </p>
+    <p>
+      Wikipedia text is shared under the
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">Creative Commons Attribution-ShareAlike 4.0</a>
+      licence, and we're grateful to the editors who keep it up to date. See the <a href="/terms/#data">terms</a> for how
+      you can reuse the data.
+    </p>
+
+    <h2>How accurate is it?</h2>
+    <p>
+      Squad numbers change during a season through transfers, loans and re-registrations, and historic lists sometimes
+      differ between sources. Where a club changed a player's number mid-season, or reused a number after a player
+      left, you may see two players listed with the same number in one season. Each squad page says whether its list has
+      been checked number by number against an official club source.
+    </p>
+
+    <h2>Corrections</h2>
+    <p>
+      If you spot a wrong number, a missing player or a transfer we've missed, please <a href="/contact/">get in touch</a>,
+      ideally with a link to a club announcement or official squad list.
+    </p>
+
+    <h2>How the site is funded</h2>
+    <p>
+      {SITE_NAME} is free to use. It's paid for by advertising served by Google AdSense, and uses Ahrefs Web Analytics,
+      which doesn't use cookies, to count visits. The <a href="/privacy/">privacy policy</a> explains what each of them
+      does and the choices you have.
+    </p>
+
+    <h2>Independence</h2>
+    <p>
+      {SITE_NAME} is an independent fan project. It isn't affiliated with, endorsed by or connected to any league, club,
+      player or governing body, or to Wikipedia or the Wikimedia Foundation. Club and competition names and badges are
+      used only to identify them, and belong to their owners.
+    </p>
+  </div>
+</BaseLayout>

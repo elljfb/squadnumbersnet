@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Montpellier_HSC_season
+# verified: false
+# captain: Téji Savanier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Belmin Dizdarević|GK|Bosnia and Herzegovina|wiki=Belmin Dizdarević
+3|Issiaga Sylla|DF|Guinea|wiki=Issiaga Sylla
+4|Boubakar Kouyaté|DF|Mali|wiki=Boubakar Kouyaté
+5|Modibo Sagnan|DF|Mali|wiki=Modibo Sagnan
+6|Christopher Jullien|DF|France|wiki=Christopher Jullien
+7|Arnaud Nordin|FW|France|wiki=Arnaud Nordin
+8|Akor Adams|FW|Nigeria|wiki=Akor Adams
+9|Mousa Al-Tamari|FW|Jordan|wiki=Musa Al-Taamari
+10|Wahbi Khazri|FW|Tunisia|wiki=Wahbi Khazri
+11|Téji Savanier|MF|France|wiki=Téji Savanier
+12|Jordan Ferri|MF|France|wiki=Jordan Ferri
+13|Joris Chotard|MF|France|wiki=Joris Chotard
+16|Dimitry Bertaud|GK|DR Congo|wiki=Dimitry Bertaud
+17|Théo Sainte-Luce|DF|France|wiki=Théo Sainte-Luce
+18|Léo Leroy|MF|France|wiki=Léo Leroy
+19|Sacha Delaye|MF|France|wiki=Sacha Delaye
+22|Khalil Fayad|MF|France|wiki=Khalil Fayad
+23|Yann Karamoh|FW|France|wiki=Yann Karamoh|club=Torino
+27|Bećir Omeragić|DF|Switzerland|wiki=Bećir Omeragić
+29|Enzo Tchato|DF|Cameroon|wiki=Enzo Tchato
+35|Lucas Mincarelli Davin|DF|France|wiki=Lucas Mincarelli Davin
+36|Silvan Hefti|DF|Switzerland|wiki=Silvan Hefti|club=Genoa
+39|Yanis Issoufou|FW|France|wiki=Yanis Issoufou
+40|Benjamin Lecomte|GK|France|wiki=Benjamin Lecomte
+70|Tanguy Coulibaly|FW|France|wiki=Tanguy Coulibaly
+77|Falaye Sacko|DF|Mali|wiki=Falaye Sacko
+[loaned-out]
+-|Gabriel Barès|MF|Switzerland|wiki=Gabriel Barès|club=Concarneau
+-|Maxime Estève|DF|France|wiki=Maxime Estève|club=Burnley

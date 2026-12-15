@@ -1,0 +1,40 @@
+# source: https://it.wikipedia.org/wiki/Piacenza_Football_Club_2002-2003
+# verified: false
+# captain: Eusebio Di Francesco
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Paolo Orlandoni|GK|Italy|wiki=Paolo Orlandoni
+2|Sjarhej Hurėnka|DF|Belarus|wiki=Sergei Gurenko
+3|Davide Baiocco|MF|Italy|wiki=Davide Baiocco
+4|Filippo Cristante|DF|Italy|wiki=Filippo Cristante
+5|Vittorio Tosto|DF|Italy|wiki=Vittorio Tosto
+7|Enzo Maresca|MF|Italy|wiki=Enzo Maresca
+8|Eusebio Di Francesco|MF|Italy|wiki=Eusebio Di Francesco
+9|Hugo Campagnaro|DF|Argentina|wiki=Hugo Campagnaro
+11|Bogdan Pătrașcu|MF|Romania|wiki=Bogdan Pătrașcu
+12|Maurizio Franzone|GK|Italy|wiki=Maurizio Franzone
+13|Nicola Boselli|DF|Italy|wiki=Nicola Boselli
+14|Sandro Cois|MF|Italy|wiki=Sandro Cois
+16|Ciro De Cesare|FW|Italy|wiki=Ciro De Cesare
+18|Claudio Ferrarese|MF|Italy|wiki=Claudio Ferrarese
+23|Francesco Zerbini|FW|Italy
+24|Amedeo Mangone|DF|Italy|wiki=Amedeo Mangone
+25|Matteo Abbate|DF|Italy|wiki=Matteo Abbate
+26|Elia Chianese|FW|Italy
+27|Dario Hübner|FW|Italy|wiki=Dario Hübner
+28|Mauro Óbolo|FW|Argentina|wiki=Iván Obolo
+29|Luigi Riccio|MF|Italy|wiki=Luigi Riccio (footballer)
+30|Ibrahim Babatunde|FW|Nigeria|wiki=Ibrahim Babatunde
+32|Marco Marchionni|MF|Italy|wiki=Marco Marchionni
+74|Alessandro Rinaldi|DF|Italy|wiki=Alessandro Rinaldi (footballer)
+77|Gianluca Lamacchi|DF|Italy|wiki=Gianluca Lamacchi
+99|Matteo Guardalben|GK|Italy|wiki=Matteo Guardalben
+[left]
+3|Giuseppe Cardone|DF|Italy|wiki=Giuseppe Cardone
+6|Dario Marcolin|MF|Italy|wiki=Dario Marcolin
+10|Nicola Caccia|FW|Italy|wiki=Nicola Caccia
+17|Salvatore Miceli|MF|Italy|wiki=Salvatore Miceli (footballer)
+18|Paolo Tramezzani|DF|Italy|wiki=Paolo Tramezzani
+19|Marco Stella|MF|Italy
+20|Johnnier Montaño|FW|Colombia|wiki=Johnnier Montaño

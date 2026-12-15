@@ -1,0 +1,210 @@
+{
+  "season": "2011-12",
+  "competition": "premier-league",
+  "team": "swansea-city",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Swansea_City_A.F.C._season",
+  "verified": false,
+  "captain": "c862sw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "rb89k4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "pnpr4c",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ssmyqf",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "cysf4n",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "59r98s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jxa74a",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "2nqvaq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wnhhbb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "j85vtt",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "ywvfem",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ngfwy3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "rmvetr",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "qwrva2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "c862sw",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "v5y5cz",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "k67d9j",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "nbf3mw",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "qfpvqm",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9wfgzz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "jjyrsn",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "3zeyb3",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "5rwcky",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "mcgs96",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "aqz4wn",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "4d9r5y",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "et28n5",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "c3c5zc",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "n2jf9a",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "vj7wyd",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "wk9vy4",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "jvv93q",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "npt8fj",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "5qq2x3",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "42p6tv",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "94m23v",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "9p7mj2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rnfr68",
+      "status": "loaned-out",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 17,
+      "player": "mhe284",
+      "status": "loaned-out",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 42,
+      "player": "s9nxfx",
+      "status": "loaned-out",
+      "otherClub": "1899 Hoffenheim"
+    }
+  ]
+}

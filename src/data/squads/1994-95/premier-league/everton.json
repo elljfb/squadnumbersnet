@@ -1,0 +1,196 @@
+{
+  "season": "1994-95",
+  "competition": "premier-league",
+  "team": "everton",
+  "source": "https://en.wikipedia.org/wiki/1994%E2%80%9395_Everton_F.C._season",
+  "verified": false,
+  "captain": "64mkr4",
+  "entries": [
+    {
+      "number": 1,
+      "player": "dbnt33",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jf9px3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "x5m8yd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "xvm5zt",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "64mkr4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "prvwgd",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fzygww",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "q7kayb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6mb9gy",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "792drg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zqf7y9",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "9vp753",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "v7fqg4",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gpny4a",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "s5jyq5",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bzpd9k",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5vsdgq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8t6mbz",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "smymem",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7wwns3",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ts7mfa",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "639ad5",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "zbrq66",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8jxzcs",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "e3zx77",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "gmpn9t",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "f4heqt",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "n6z2ra",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rq6s2m",
+      "status": "left",
+      "otherClub": "Oldham Athletic",
+      "otherTeam": "oldham-athletic"
+    },
+    {
+      "number": 9,
+      "player": "fezgy8",
+      "status": "left",
+      "otherClub": "West Ham United",
+      "otherTeam": "west-ham-united"
+    },
+    {
+      "number": 16,
+      "player": "9nz8hr",
+      "status": "left",
+      "otherClub": "Coventry City",
+      "otherTeam": "coventry-city"
+    },
+    {
+      "number": 20,
+      "player": "cs7kzb",
+      "status": "left",
+      "otherClub": "Rangers"
+    },
+    {
+      "number": 22,
+      "player": "aypryn",
+      "status": "left",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": 23,
+      "player": "e9gft3",
+      "status": "left",
+      "otherClub": "Mansfield Town"
+    },
+    {
+      "number": 24,
+      "player": "gzerp7",
+      "status": "left",
+      "otherClub": "Chester City"
+    }
+  ]
+}

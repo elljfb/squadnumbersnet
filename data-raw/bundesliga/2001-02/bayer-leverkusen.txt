@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Bayer_04_Leverkusen_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Hans-Jörg Butt|GK|Germany|wiki=Hans-Jörg Butt
+3|Marko Babić|MF|Croatia|wiki=Marko Babić (footballer)
+4|Michael Zepek|DF|Germany|wiki=Michael Zepek
+5|Jens Nowotny|DF|Germany|wiki=Jens Nowotny
+6|Boris Živković|DF|Croatia|wiki=Boris Živković
+8|Zé Roberto|MF|Brazil|wiki=Zé Roberto
+9|Ulf Kirsten|FW|Germany|wiki=Ulf Kirsten
+10|Yıldıray Baştürk|MF|Turkey|wiki=Yıldıray Baştürk
+12|Dimitar Berbatov|FW|Bulgaria|wiki=Dimitar Berbatov
+13|Michael Ballack|MF|Germany|wiki=Michael Ballack
+15|Jurica Vranješ|MF|Croatia|wiki=Jurica Vranješ
+17|Pascal Ojigwe|MF|Nigeria|wiki=Pascal Ojigwe
+18|Frankie Hejduk|DF|United States|wiki=Frankie Hejduk
+19|Lúcio|DF|Brazil|wiki=Lúcio
+20|Frank Jurić|GK|Australia|wiki=Frank Jurić
+23|Thomas Brdarić|FW|Germany|wiki=Thomas Brdarić
+24|Emanuel Pogatetz|DF|Austria|wiki=Emanuel Pogatetz
+25|Bernd Schneider|MF|Germany|wiki=Bernd Schneider (footballer)
+26|Zoltán Sebescen|MF|Germany|wiki=Zoltán Sebescen
+27|Oliver Neuville|FW|Germany|wiki=Oliver Neuville
+28|Carsten Ramelow|MF|Germany|wiki=Carsten Ramelow
+29|Thorsten Wittek|MF|Germany|wiki=Thorsten Wittek
+31|Tom Starke|GK|Germany|wiki=Tom Starke
+33|Anel Džaka|FW|Germany|wiki=Anel Džaka
+34|Hüzeyfe Doğan|MF|Germany|wiki=Hüzeyfe Doğan
+35|Diego Placente|DF|Argentina|wiki=Diego Placente
+40|Thorsten Burkhardt|FW|Germany|wiki=Thorsten Burkhardt
+46|Mile Božić|DF|Germany|wiki=Mile Božić
+47|Thomas Kleine|DF|Germany|wiki=Thomas Kleine
+[left]
+11|Paulo Rink|FW|Germany|wiki=Paulo Rink|club=1. FC Nürnberg
+21|Marquinhos|MF|Brazil|wiki=Marquinhos (footballer, born 1981)|club=Flamengo
+30|Markus Daun|FW|Germany|wiki=Markus Daun|club=Alemannia Aachen

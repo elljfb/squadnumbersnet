@@ -1,0 +1,42 @@
+# source: https://it.wikipedia.org/wiki/Reggina_Calcio_2002-2003
+# verified: false
+# captain: Francesco Cozza
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Emanuele Belardi|GK|Italy|wiki=Emanuele Belardi
+2|Martin Jiránek|DF|Czech Republic|wiki=Martin Jiránek
+3|Gianluca Falsini|DF|Italy|wiki=Gianluca Falsini
+5|Carlos Humberto Paredes|MF|Paraguay|wiki=Carlos Paredes (footballer)
+6|Giovanni Morabito|DF|Italy|wiki=Giovanni Morabito
+8|Emiliano Bonazzoli|FW|Italy|wiki=Emiliano Bonazzoli
+9|Gianluca Savoldi|FW|Italy|wiki=Gianluca Savoldi
+10|Shunsuke Nakamura|MF|Japan|wiki=Shunsuke Nakamura
+11|Julio César de León|MF|Honduras|wiki=Julio César de León
+12|Graziano Tilaro|GK|Italy
+13|Jorge Vargas|DF|Chile|wiki=Jorge Vargas (footballer, born 1976)
+14|Ivan Franceschini|DF|Italy|wiki=Ivan Franceschini
+15|Stefano Torrisi|DF|Italy|wiki=Stefano Torrisi
+16|Martin Lejsal|GK|Czech Republic|wiki=Martin Lejsal
+17|David Di Michele|FW|Italy|wiki=David Di Michele
+18|José Mamede|MF|Portugal|wiki=José Mamede
+20|Giandomenico Mesto|MF|Italy|wiki=Giandomenico Mesto
+21|Massimo Rastelli|FW|Italy|wiki=Massimo Rastelli
+22|Mozart|MF|Brazil|wiki=Mozart (footballer)
+23|Aimo Diana|DF|Italy|wiki=Aimo Diana
+24|Riccardo Alderuccio|DF|Italy
+25|Paolo Greco|DF|Italy
+26|Tommaso Salvestroni|MF|Italy
+27|Erjon Bogdani|FW|Albania|wiki=Erjon Bogdani
+28|Marcelo Checcaglini|DF|Brazil
+29|Santino Cogliandro|DF|Italy
+30|Josè Cianni|MF|Italy
+31|Angelo Di Siena|MF|Italy
+32|Roberto Maffucci|FW|Italy
+33|Nicola Zannino|FW|Italy
+35|Francesco Cozza|MF|Italy|wiki=Francesco Cozza (footballer)
+72|Ricardo Verón|MF|Argentina|wiki=Ricardo Verón
+[left]
+4|Bruno Cirillo|DF|Italy|wiki=Bruno Cirillo
+19|Luca Castellazzi|GK|Italy|wiki=Luca Castellazzi
+23|Alessandro Pierini|DF|Italy|wiki=Alessandro Pierini

@@ -1,0 +1,32 @@
+# source: https://it.wikipedia.org/wiki/Fu%C3%9Fball-Club_Bayern_M%C3%BCnchen_2010-2011
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Hans-Jörg Butt|GK|Germany|wiki=Hans-Jörg Butt
+2|Breno|DF|Brazil|wiki=Breno (footballer, born 1989)
+5|Daniel Van Buyten|DF|Belgium|wiki=Daniel Van Buyten
+7|Franck Ribéry|MF|France|wiki=Franck Ribéry
+8|Hamit Altıntop|MF|Turkey|wiki=Hamit Altıntop
+10|Arjen Robben|FW|Netherlands|wiki=Arjen Robben
+11|Ivica Olić|FW|Croatia|wiki=Ivica Olić
+18|Miroslav Klose|FW|Germany|wiki=Miroslav Klose
+21|Philipp Lahm|DF|Germany|wiki=Philipp Lahm
+22|Rouven Sattelmaier|GK|Germany
+23|Danijel Pranjić|MF|Croatia|wiki=Danijel Pranjić
+25|Thomas Müller|FW|Germany|wiki=Thomas Müller
+26|Diego Contento|DF|Germany|wiki=Diego Contento
+28|Holger Badstuber|DF|Germany|wiki=Holger Badstuber
+30|Luiz Gustavo Dias|DF|Brazil|wiki=Luiz Gustavo
+31|Bastian Schweinsteiger|MF|Germany|wiki=Bastian Schweinsteiger
+32|Maximilian Haas|DF|Germany
+33|Mario Gómez|FW|Germany|wiki=Mario Gómez
+35|Thomas Kraft|GK|Germany|wiki=Thomas Kraft
+39|Toni Kroos|MF|Germany|wiki=Toni Kroos
+44|Anatolij Tymoščuk|MF|Ukraine|wiki=Anatoliy Tymoshchuk
+[left]
+4|Edson Braafheid|DF|Netherlands|wiki=Edson Braafheid
+6|Martín Demichelis|DF|Argentina|wiki=Martín Demichelis
+17|Mark van Bommel|MF|Netherlands|wiki=Mark van Bommel
+20|José Sosa|MF|Argentina|wiki=José Sosa
+27|David Alaba|MF|Austria|wiki=David Alaba

@@ -1,0 +1,125 @@
+{
+  "season": "2013-14",
+  "competition": "ligue-1",
+  "team": "lille",
+  "source": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Lille_OSC_season",
+  "verified": false,
+  "captain": "6v3c54",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r2qbsb",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6bsdhr",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "53n6ne",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "eet8sn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "kfn8hd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "r6peak",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mz3fpd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ncsx5x",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "jsqxzf",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "34gcpq",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "sq96kb",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "de9vnn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "4dm6h2",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "4k3rgh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "nsg3mp",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "kqt5rh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "shrv8e",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "r9dw5j",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "6v3c54",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "aktzm5",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "397mrn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "b2w7qs",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "44fvtx",
+      "status": "squad"
+    }
+  ]
+}

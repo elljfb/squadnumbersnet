@@ -1,0 +1,43 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_ChievoVerona_2008-2009
+# verified: false
+# captain: Sergio Pellissier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Gabriele Aldegani|GK|Italy|wiki=Gabriele Aldegani
+2|Santiago Morero|DF|Argentina|wiki=Santiago Morero
+3|Francesco Scardina|DF|Italy|wiki=Francesco Scardina
+4|Andrea Mantovani|DF|Italy|wiki=Andrea Mantovani
+5|Davide Mandelli|DF|Italy|wiki=Davide Mandelli
+6|Marco Malagò|DF|Italy|wiki=Marco Malagò
+7|Michele Marcolini|MF|Italy|wiki=Michele Marcolini
+8|Andrea Burato|MF|Italy
+9|Simone Bentivoglio|MF|Italy|wiki=Simone Bentivoglio
+10|Luciano|MF|Brazil|wiki=Luciano (footballer, born 1975)
+15|Giuseppe Colucci|MF|Italy|wiki=Giuseppe Colucci (footballer)
+16|Luca Rigoni|MF|Italy|wiki=Luca Rigoni
+17|Diego Farias|FW|Brazil|wiki=Diego Farias
+18|Lorenzo Squizzi|GK|Italy|wiki=Lorenzo Squizzi
+20|Kerlon|FW|Brazil|wiki=Kerlon
+21|Nicolas Frey|DF|France|wiki=Nicolas Frey
+23|Erjon Bogdani|FW|Albania|wiki=Erjon Bogdani
+26|Stephen Ayodele Makinwa|FW|Nigeria|wiki=Stephen Makinwa
+27|Fabio Moro|DF|Italy|wiki=Fabio Moro
+28|Stefano Sorrentino|GK|Italy|wiki=Stefano Sorrentino
+31|Sergio Pellissier|FW|Italy|wiki=Sergio Pellissier
+33|Mario Yepes|DF|Colombia|wiki=Mario Yepes
+64|Valerio Anastasi|FW|Italy
+66|Giampiero Pinzi|MF|Italy|wiki=Giampiero Pinzi
+77|Vincenzo Italiano|MF|Italy|wiki=Vincenzo Italiano
+79|Mauro Esposito|FW|Italy|wiki=Mauro Esposito
+83|Gennaro Sardo|DF|Italy|wiki=Gennaro Sardo
+97|Antonio Langella|FW|Italy|wiki=Antonio Langella
+[left]
+8|Mirco Gasparetto|FW|Italy|wiki=Mirco Gasparetto
+11|Antimo Iunco|FW|Italy|wiki=Antimo Iunco
+13|Emanuele D'Anna|MF|Italy|wiki=Emanuele D'Anna
+22|Cesare Rickler|DF|Italy|wiki=Cesare Rickler
+25|Bogdan Pătrașcu|MF|Romania|wiki=Bogdan Pătrașcu
+34|César|DF|Brazil|wiki=César (footballer, born May 1979)
+86|Carlo Emanuele Ferrario|FW|Italy
+88|Simone Grippo|MF|Switzerland|wiki=Simone Grippo

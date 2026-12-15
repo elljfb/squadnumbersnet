@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Southampton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kelvin Davis|GK|England|wiki=Kelvin Davis (footballer)
+2|Nathaniel Clyne|DF|England|wiki=Nathaniel Clyne
+3|Maya Yoshida|DF|Japan|wiki=Maya Yoshida
+4|Morgan Schneiderlin|MF|France|wiki=Morgan Schneiderlin
+5|Jos Hooiveld|DF|Netherlands|wiki=Jos Hooiveld
+6|José Fonte|DF|Portugal|wiki=José Fonte
+7|Rickie Lambert|FW|England|wiki=Rickie Lambert
+8|Steven Davis|MF|Northern Ireland|wiki=Steven Davis
+9|Jay Rodriguez|FW|England|wiki=Jay Rodriguez
+10|Gastón Ramírez|MF|Uruguay|wiki=Gastón Ramírez
+11|Billy Sharp|FW|England|wiki=Billy Sharp
+12|Paulo Gazzaniga|GK|Argentina|wiki=Paulo Gazzaniga
+13|Danny Fox|DF|Scotland|wiki=Danny Fox
+14|Dean Hammond|MF|England|wiki=Dean Hammond
+15|Vegard Forren|DF|Norway|wiki=Vegard Forren
+16|James Ward-Prowse|MF|England|wiki=James Ward-Prowse
+18|Jack Cork|MF|England|wiki=Jack Cork
+19|Tadanari Lee|FW|Japan|wiki=Tadanari Lee
+20|Adam Lallana|MF|England|wiki=Adam Lallana
+21|Guilherme do Prado|MF|Brazil|wiki=Guilherme do Prado
+22|Frazer Richardson|DF|England|wiki=Frazer Richardson
+23|Luke Shaw|DF|England|wiki=Luke Shaw
+24|Emmanuel Mayuka|FW|Zambia|wiki=Emmanuel Mayuka
+25|Danny Seaborne|DF|England|wiki=Danny Seaborne
+26|Jack Stephens|DF|England|wiki=Jack Stephens (footballer)
+27|Richard Chaplow|MF|England|wiki=Richard Chaplow
+28|Calum Chambers|MF|England|wiki=Calum Chambers
+29|Ben Reeves|MF|Northern Ireland|wiki=Ben Reeves
+30|Cody Cropper|GK|United States|wiki=Cody Cropper
+31|Artur Boruc|GK|Poland|wiki=Artur Boruc
+32|Danny Butterfield|DF|England|wiki=Danny Butterfield
+33|Steve De Ridder|MF|Belgium|wiki=Steve De Ridder
+34|Corby Moore|MF|England
+35|Sam Hoskins|FW|England|wiki=Sam Hoskins
+36|Jake Sinclair|FW|England
+37|Dominic Gape|MF|England
+38|Andy Robinson|MF|England|wiki=Andy Robinson (footballer, born 1992)
+39|Lloyd Isgrove|MF|Wales|wiki=Lloyd Isgrove
+42|Jason Puncheon|MF|England|wiki=Jason Puncheon

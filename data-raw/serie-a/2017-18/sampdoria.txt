@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_UC_Sampdoria_season
+# verified: false
+# captain: Vasco Regini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Christian Puggioni|GK|Italy|wiki=Christian Puggioni
+1|Emiliano Viviano|GK|Italy|wiki=Emiliano Viviano
+3|Joachim Andersen|DF|Denmark|wiki=Joachim Andersen (footballer)
+6|Dodô|DF|Brazil|wiki=Dodô (footballer, born 1992)
+7|Jacopo Sala|MF|Italy|wiki=Jacopo Sala
+8|Édgar Barreto|MF|Paraguay|wiki=Édgar Barreto
+9|Gianluca Caprari|FW|Italy|wiki=Gianluca Caprari
+10|Filip Đuričić|MF|Serbia|wiki=Filip Đuričić
+11|Ricky Álvarez|MF|Argentina|wiki=Ricky Álvarez
+12|Titas Krapikas|GK|Lithuania|wiki=Titas Krapikas
+13|Gian Marco Ferrari|DF|Italy|wiki=Gian Marco Ferrari|club=Sassuolo
+14|Ognjen Stijepović|MF|Montenegro|wiki=Ognjen Stijepović
+16|Karol Linetty|MF|Poland|wiki=Karol Linetty
+17|Ivan Strinić|DF|Croatia|wiki=Ivan Strinić
+18|Dennis Praet|MF|Belgium|wiki=Dennis Praet
+19|Vasco Regini|DF|Italy|wiki=Vasco Regini
+20|Daniel Pavlović|DF|Bosnia and Herzegovina|wiki=Daniel Pavlović
+21|Valerio Verre|MF|Italy|wiki=Valerio Verre
+24|Bartosz Bereszyński|DF|Poland|wiki=Bartosz Bereszyński
+26|Matías Silvestre|DF|Argentina|wiki=Matías Silvestre
+27|Fabio Quagliarella|FW|Italy|wiki=Fabio Quagliarella
+28|Leonardo Capezzi|MF|Italy|wiki=Leonardo Capezzi
+29|Nicola Murru|DF|Italy|wiki=Nicola Murru
+34|Lucas Torreira|MF|Uruguay|wiki=Lucas Torreira
+72|Vid Belec|GK|Slovenia|wiki=Vid Belec|club=Benevento
+90|Gastón Ramírez|MF|Uruguay|wiki=Gastón Ramírez
+91|Duván Zapata|FW|Colombia|wiki=Duván Zapata|club=Napoli
+92|Andrea Tozzo|GK|Italy|wiki=Andrea Tozzo
+97|Federico Bonazzoli|FW|Italy|wiki=Federico Bonazzoli
+99|Dawid Kownacki|FW|Poland|wiki=Dawid Kownacki

@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/1993%E2%80%9394_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Gary Mabbutt
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Erik Thorstvedt|GK|Norway|wiki=Erik Thorstvedt
+2|Dean Austin|DF|England|wiki=Dean Austin
+3|Justin Edinburgh|DF|England|wiki=Justin Edinburgh
+4|Vinny Samways|MF|England|wiki=Vinny Samways
+5|Colin Calderwood|DF|Scotland|wiki=Colin Calderwood
+6|Gary Mabbutt|DF|England|wiki=Gary Mabbutt
+7|Nick Barmby|MF|England|wiki=Nick Barmby
+8|Gordon Durie|MF|Scotland|wiki=Gordon Durie
+8|Kevin Scott|DF|England|wiki=Kevin Scott (footballer)
+9|Darren Anderton|MF|England|wiki=Darren Anderton
+10|Teddy Sheringham|FW|England|wiki=Teddy Sheringham
+11|Paul Allen|MF|England|wiki=Paul Allen
+11|Ronny Rosenthal|FW|Israel|wiki=Ronny Rosenthal
+12|Jason Dozzell|MF|England|wiki=Jason Dozzell
+13|Ian Walker|GK|England|wiki=Ian Walker (footballer)
+14|Steve Sedgley|MF|England|wiki=Steve Sedgley
+15|David Howells|MF|England|wiki=David Howells
+16|Micky Hazard|MF|England|wiki=Micky Hazard
+17|Andy Turner|MF|Republic of Ireland|wiki=Andy Turner (footballer)
+17|Andy Turner|MF|Republic of Ireland|wiki=Andy_Turner_(footballer)
+18|Jason Cundy|DF|England|wiki=Jason Cundy
+19|Kevin Watson|MF|England|wiki=Kevin Watson
+20|Darren Caskey|MF|England|wiki=Darren Caskey
+21|Danny Hill|MF|England|wiki=Danny Hill (footballer)
+21|Danny Hill|MF|England|wiki=Danny_Hill_(footballer)
+22|David Kerslake|DF|England|wiki=David Kerslake
+23|Sol Campbell|DF|England|wiki=Sol Campbell
+24|Paul Moran|FW|England|wiki=Paul Moran (English footballer)
+25|John Hendry|FW|Scotland|wiki=John Hendry (footballer)
+26|Stuart Nethercott|DF|England|wiki=Stuart Nethercott
+27|Stephen Carr|DF|Republic of Ireland|wiki=Stephen Carr
+28|Lee Hodges|MF|England|wiki=Lee Hodges (footballer, born 1973)
+29|Steve Robinson|MF|Northern Ireland|wiki=Stephen Robinson (footballer)
+29|Steve Robinson|MF|Northern Ireland|wiki=Steve Robinson (Northern Ireland footballer)
+30|Chris Day|GK|England|wiki=Chris Day
+31|Robert Simpson|FW|England
+32|Paul Mahorn|FW|England|wiki=Paul Mahorn
+33|Andy Gray|MF|England|wiki=Andy Gray (footballer born 1964)

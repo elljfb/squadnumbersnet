@@ -1,0 +1,27 @@
+# source: https://en.wikipedia.org/wiki/Everton_F.C.
+# verified: false
+# captain: James Tarkowski
+[squad]
+1|Jordan Pickford|GK|England
+2|Ainsley Maitland-Niles|DF|England
+4|Jarrad Branthwaite|DF|England
+5|Michael Keane|DF|England
+6|James Tarkowski|DF|England
+8|Kiernan Dewsbury-Hall|MF|England
+10|Jack Grealish|MF|England|loan=Manchester City
+11|Thierno Barry|FW|France
+12|Mark Travers|GK|Republic of Ireland
+15|Jake O'Brien|DF|Republic of Ireland
+16|Vitalii Mykolenko|DF|Ukraine
+19|Tyrique George|FW|England
+20|Tyler Dibling|FW|England
+22|Brennan Johnson|FW|Wales
+23|Christian Nørgaard|MF|Denmark
+24|Charly Alcaraz|MF|Argentina
+30|Hayden Hackney|MF|England
+31|Tom King|GK|Wales
+34|Merlin Röhl|MF|Germany
+37|James Garner|MF|England
+45|Harrison Armstrong|MF|England
+[loaned-out]
+39|Adam Aznou|DF|Morocco

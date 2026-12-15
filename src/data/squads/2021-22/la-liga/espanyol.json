@@ -1,0 +1,227 @@
+{
+  "season": "2021-22",
+  "competition": "la-liga",
+  "team": "espanyol",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_RCD_Espanyol_season",
+  "verified": false,
+  "captain": "k3hymn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "cm7pvc",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "y4tfsb",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8fe747",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "bcz9yq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nq72qz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "svjpj2",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 7,
+      "player": "sb86wa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "g47d56",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "h4d4ay",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jkdj3g",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ac4npq",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "79fcc9",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zhz6bg",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "349na2",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "k3hymn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "pc4crg",
+      "status": "squad",
+      "otherClub": "Betis"
+    },
+    {
+      "number": 17,
+      "player": "8zme7c",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "fkyp3h",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7693qs",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "t5wj32",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "fpjfd6",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "25eze9",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "kvvv54",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "yvvctd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "cjwqfs",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 26,
+      "player": "xedbyw",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "p58pwv",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "2w9wy4",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "7jvar9",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "cms225",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "c7qn73",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "mmytmh",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "n8939g",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "nv88bx",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "fkmxe3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7xgszt",
+      "status": "squad",
+      "otherClub": "Krasnodar"
+    },
+    {
+      "number": null,
+      "player": "83akbr",
+      "status": "loaned-out",
+      "otherClub": "UCAM Murcia"
+    },
+    {
+      "number": null,
+      "player": "ed6hwe",
+      "status": "loaned-out",
+      "otherClub": "Ponferradina"
+    },
+    {
+      "number": null,
+      "player": "yes83n",
+      "status": "loaned-out",
+      "otherClub": "Adana Demirspor"
+    },
+    {
+      "number": null,
+      "player": "8gb8hb",
+      "status": "loaned-out",
+      "otherClub": "Girona",
+      "otherTeam": "girona"
+    },
+    {
+      "number": null,
+      "player": "ehhnhc",
+      "status": "loaned-out",
+      "otherClub": "Telstar"
+    }
+  ]
+}

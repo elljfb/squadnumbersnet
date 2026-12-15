@@ -1,0 +1,198 @@
+{
+  "season": "2020-21",
+  "competition": "premier-league",
+  "team": "fulham",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Fulham_F.C._season",
+  "verified": false,
+  "captain": "c5nef6",
+  "entries": [
+    {
+      "number": 1,
+      "player": "4rvkzh",
+      "status": "squad",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 2,
+      "player": "vtd8g2",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "49y4wp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "fp8hnj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "appj9x",
+      "status": "squad",
+      "otherClub": "Olympique Lyonnais"
+    },
+    {
+      "number": 6,
+      "player": "d4p2tm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "k7kt5q",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "3v58yb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6whx7t",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "c5nef6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "asae9k",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "bf9fa5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "swvs5c",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "pfy576",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "phw8gx",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 16,
+      "player": "q32bd2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2e93jt",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "nxab9e",
+      "status": "squad",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 19,
+      "player": "dps49f",
+      "status": "squad",
+      "otherClub": "RB Leipzig",
+      "otherTeam": "rb-leipzig"
+    },
+    {
+      "number": 20,
+      "player": "2bafjb",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ehkcpw",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "e76d2a",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "th76z7",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "e3h4qv",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tx84af",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "hwsy4f",
+      "status": "squad",
+      "otherClub": "Bordeaux",
+      "otherTeam": "bordeaux"
+    },
+    {
+      "number": 29,
+      "player": "r2rfaf",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "qmfawh",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "w29989",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "jvcg93",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "txzxx2",
+      "status": "squad",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": 35,
+      "player": "7xqc3z",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "qbhhz6",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "58hgqw",
+      "status": "squad"
+    },
+    {
+      "number": 58,
+      "player": "wz8kz2",
+      "status": "squad"
+    }
+  ]
+}

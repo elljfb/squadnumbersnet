@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Hull_City_A.F.C._season
+# verified: false
+# captain: Curtis Davies
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Allan McGregor|GK|Scotland|wiki=Allan McGregor
+2|Liam Rosenior|DF|England|wiki=Liam Rosenior
+3|Maynor Figueroa|DF|Honduras|wiki=Maynor Figueroa
+4|Alex Bruce|DF|Northern Ireland|wiki=Alex Bruce (footballer, born 1984)
+5|James Chester|DF|Wales|wiki=James Chester
+6|Curtis Davies|DF|England|wiki=Curtis Davies
+7|David Meyler|MF|Republic of Ireland|wiki=David Meyler
+8|Tom Huddlestone|MF|England|wiki=Tom Huddlestone
+9|Abel Hernández|FW|Uruguay|wiki=Abel Hernández
+9|Shane Long|FW|Republic of Ireland|wiki=Shane Long
+10|Robert Snodgrass|MF|Scotland|wiki=Robert Snodgrass
+11|Robbie Brady|MF|Republic of Ireland|wiki=Robbie Brady
+12|Harry Maguire|DF|England|wiki=Harry Maguire
+14|Jake Livermore|MF|England|wiki=Jake Livermore
+15|Paul McShane|DF|Republic of Ireland|wiki=Paul McShane (footballer)
+16|Eldin Jakupović|GK|Switzerland|wiki=Eldin Jakupović
+17|George Boyd|MF|Scotland|wiki=George Boyd (footballer)
+17|Mohamed Diamé|MF|Senegal|wiki=Mohamed Diamé
+18|Nikica Jelavić|FW|Croatia|wiki=Nikica Jelavić
+19|Joe Dudgeon|DF|Northern Ireland|wiki=Joe Dudgeon
+20|Yannick Sagbo|FW|Ivory Coast|wiki=Yannick Sagbo
+21|Michael Dawson|DF|England|wiki=Michael Dawson (footballer)
+22|Steve Harper|GK|England|wiki=Steve Harper
+23|Tom Ince|MF|England|wiki=Tom Ince
+24|Sone Aluko|FW|Nigeria|wiki=Sone Aluko
+25|Gastón Ramírez|MF|Uruguay|wiki=Gastón Ramírez|club=Southampton
+26|Andrew Robertson|DF|Scotland|wiki=Andrew Robertson (footballer)
+27|Ahmed Elmohamady|MF|Egypt|wiki=Ahmed Elmohamady
+28|Conor Townsend|DF|England|wiki=Conor Townsend
+28|Dame N'Doye|FW|Senegal|wiki=Dame N'Doye
+29|Stephen Quinn|MF|Republic of Ireland|wiki=Stephen Quinn
+31|Brian Lenihan|DF|Republic of Ireland|wiki=Brian Lenihan (footballer)
+34|Hatem Ben Arfa|FW|France|wiki=Hatem Ben Arfa
+-|Calaum Jahraldo-Martin|FW|Antigua and Barbuda|wiki=Calaum Jahraldo-Martin
+-|Mark Oxley|GK|England|wiki=Mark Oxley
+-|Will Aimson|DF|England|wiki=Will Aimson

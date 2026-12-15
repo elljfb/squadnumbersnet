@@ -1,0 +1,33 @@
+# source: https://it.wikipedia.org/wiki/Stade_Rennais_Football_Club_2010-2011
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Nicolas Douchez|GK|France|wiki=Nicolas Douchez
+4|Onyekachi Apam|DF|Nigeria|wiki=Onyekachi Apam
+5|Kader Mangane|DF|Senegal|wiki=Kader Mangane
+6|Alexander Tettey|MF|Norway|wiki=Alexander Tettey
+7|Jérôme Leroy|MF|France
+8|Sylvain Marveaux|MF|France|wiki=Sylvain Marveaux
+10|Stéphane Dalmat|MF|France|wiki=Stéphane Dalmat
+11|Jirès Kembo Ekoko|FW|France|wiki=Jirès Kembo Ekoko
+12|Razak Boukari|FW|Togo
+13|Samuel Souprayen|DF|France|wiki=Samuel Souprayen
+14|Georges Mandjeck|MF|Cameroon|wiki=Georges Mandjeck
+15|Jean-Armel Kana-Biyik|DF|France|wiki=Jean-Armel Kana-Biyik
+16|Johann Carrasso|GK|France|wiki=Johann Carrasso
+17|Yann M'Vila|MF|France|wiki=Yann M'Vila
+18|Fabien Lemoine|MF|France|wiki=Fabien Lemoine
+19|John Verhoek|FW|Netherlands|wiki=John Verhoek
+20|Yacine Brahimi|MF|France|wiki=Yacine Brahimi
+21|Víctor Montaño|FW|Colombia|wiki=Víctor Montaño
+22|Yassine Jebbour|MF|France|wiki=Yassine Jebbour
+23|Kamal Issah|MF|Ghana|wiki=Kamal Issah
+25|John Boye|DF|Ghana|wiki=John Boye
+26|Kévin Théophile-Catherine|DF|France|wiki=Kévin Théophile-Catherine
+27|Abdoul Camara|FW|France|wiki=Abdoul Camara
+28|Tongo Doumbia|MF|France|wiki=Tongo Doumbia
+29|Romain Danzé|MF|France|wiki=Romain Danzé
+30|Abdoulaye Diallo|GK|France
+-|Bira Dembélé|DF|France|wiki=Bira Dembélé
+-|Gaëtan Caro|MF|France

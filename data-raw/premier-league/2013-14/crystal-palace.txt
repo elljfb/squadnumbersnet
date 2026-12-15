@@ -1,0 +1,54 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Crystal_Palace_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Julián Speroni|GK|Argentina|wiki=Julián Speroni
+2|Joel Ward|DF|England|wiki=Joel Ward (footballer)
+3|Adrian Mariappa|DF|Jamaica|wiki=Adrian Mariappa
+4|Jonathan Parr|DF|Norway|wiki=Jonathan Parr
+5|Paddy McCarthy|DF|Republic of Ireland|wiki=Paddy McCarthy
+6|Scott Dann|DF|England|wiki=Scott Dann
+7|Yannick Bolasie|MF|DR Congo|wiki=Yannick Bolasie
+8|Kagisho Dikgacoi|MF|South Africa|wiki=Kagisho Dikgacoi
+9|Kevin Phillips|FW|England|wiki=Kevin Phillips (footballer)
+10|Owen Garvan|MF|Republic of Ireland|wiki=Owen Garvan
+11|Tom Ince|MF|England|wiki=Tom Ince
+12|Stuart O'Keefe|MF|England|wiki=Stuart O'Keefe
+13|Jason Puncheon|MF|England|wiki=Jason Puncheon
+14|Jerome Thomas|MF|England|wiki=Jerome Thomas
+15|Mile Jedinak|MF|Australia|wiki=Mile Jedinak
+16|Dwight Gayle|FW|England|wiki=Dwight Gayle
+17|Glenn Murray|FW|England|wiki=Glenn Murray
+18|Aaron Wilbraham|FW|England|wiki=Aaron Wilbraham
+19|Danny Gabbidon|DF|Wales|wiki=Danny Gabbidon
+20|Jonny Williams|MF|Wales|wiki=Jonny Williams
+21|Dean Moxey|DF|England|wiki=Dean Moxey
+22|Jack Hunt|DF|England|wiki=Jack Hunt (footballer)
+23|Florian Marange|DF|France|wiki=Florian Marange
+24|Elliot Grandin|MF|France|wiki=Elliot Grandin
+25|Neil Alexander|GK|Scotland|wiki=Neil Alexander
+26|Matthew Parsons|DF|England|wiki=Matthew Parsons
+26|Wayne Hennessey|GK|Wales|wiki=Wayne Hennessey
+27|Damien Delaney|DF|Republic of Ireland|wiki=Damien Delaney
+28|Joe Ledley|MF|Wales|wiki=Joe Ledley
+29|Marouane Chamakh|FW|Morocco|wiki=Marouane Chamakh
+30|Cameron Jerome|FW|England|wiki=Cameron Jerome
+31|Adlène Guedioura|MF|Algeria|wiki=Adlène Guedioura
+32|Kwesi Appiah|FW|England|wiki=Kwesi Appiah
+33|Ibra Sekajja|FW|England|wiki=Ibra Sekajja
+34|Lewis Price|GK|Wales|wiki=Lewis Price
+35|Kyle De Silva|MF|England|wiki=Kyle De Silva
+36|Alex Wynter|DF|England|wiki=Alex Wynter
+37|Jason Banton|MF|England|wiki=Jason Banton
+38|Hiram Boateng|MF|England|wiki=Hiram Boateng
+39|Reise Allassani|FW|England|wiki=Reise Allassani
+40|Ross Fitzsimons|GK|England|wiki=Ross Fitzsimons
+45|Ryan Inniss|DF|England|wiki=Ryan Inniss
+46|Barry Bannan|MF|Scotland|wiki=Barry Bannan
+48|Sullay Kaikai|MF|England|wiki=Sullay Kaikai
+49|Jerome Williams|DF|England|wiki=Jerome Williams (footballer)
+-|Darcy Blake|DF|Wales|wiki=Darcy Blake
+-|Jimmy Kébé|MF|Mali|wiki=Jimmy Kébé
+-|José Campaña|MF|Spain|wiki=José Campaña
+-|Peter Ramage|DF|England|wiki=Peter Ramage
+-|Stephen Dobbie|FW|Scotland|wiki=Stephen Dobbie

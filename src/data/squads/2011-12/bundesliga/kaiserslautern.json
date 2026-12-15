@@ -1,0 +1,234 @@
+{
+  "season": "2011-12",
+  "competition": "bundesliga",
+  "team": "kaiserslautern",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_1._FC_Kaiserslautern_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "e6yexz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "2hmw64",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "qw4p92",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "j75npj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "fhkhwh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "s45rrd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8ygwaj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "9banpc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5asjp7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4yk85a",
+      "status": "squad",
+      "otherClub": "Werder Bremen",
+      "otherTeam": "werder-bremen"
+    },
+    {
+      "number": 13,
+      "player": "vmjq23",
+      "status": "squad",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": 16,
+      "player": "jyewrw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pwwtsk",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2rbsvn",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "58wdxj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "yjvymd",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "h3kff7",
+      "status": "squad",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": 23,
+      "player": "r7sq4s",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wk3692",
+      "status": "squad",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": 25,
+      "player": "44swhg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "csrrdq",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "4tnjwk",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "p8hvvr",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "hg3qrn",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "dzvpwc",
+      "status": "squad",
+      "otherClub": "Club Brugge"
+    },
+    {
+      "number": 31,
+      "player": "n2qh66",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "n4zcsm",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "xafznq",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "87mxxt",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "vyxwq3",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "es2fh5",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "j69j3v",
+      "status": "left",
+      "otherClub": "RB Leipzig",
+      "otherTeam": "rb-leipzig"
+    },
+    {
+      "number": 5,
+      "player": "asqd4r",
+      "status": "left",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 11,
+      "player": "ghs39g",
+      "status": "left",
+      "otherClub": "FSV Frankfurt"
+    },
+    {
+      "number": 14,
+      "player": "gnja24",
+      "status": "left",
+      "otherClub": "De Graafschap"
+    },
+    {
+      "number": 15,
+      "player": "aq2647",
+      "status": "left",
+      "otherClub": "Dynamo Dresden"
+    },
+    {
+      "number": 18,
+      "player": "6jfz3x",
+      "status": "left",
+      "otherClub": "FSV Frankfurt"
+    },
+    {
+      "number": 19,
+      "player": "9z32qk",
+      "status": "left",
+      "otherClub": "Zagłębie Lubin"
+    },
+    {
+      "number": 22,
+      "player": "rrg5w8",
+      "status": "left",
+      "otherClub": "Hamburg"
+    },
+    {
+      "number": 25,
+      "player": "6wgkht",
+      "status": "left"
+    },
+    {
+      "number": 32,
+      "player": "mkjfyr",
+      "status": "left",
+      "otherClub": "FC Ingolstadt 04"
+    }
+  ]
+}

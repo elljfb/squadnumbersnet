@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/Parma_Calcio_1913
+# verified: false
+# captain: Enrico Delprato
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+3|Abdoulaye Ndiaye|DF|Senegal|wiki=Abdoulaye Ndiaye (footballer)
+4|Vincent Sierro|MF|Switzerland|wiki=Vincent Sierro
+5|Lautaro Valenti|DF|Argentina|wiki=Lautaro Valenti
+7|Ousmane Diallo|FW|Spain|wiki=Ousmane Diallo (footballer)
+8|Benjamin Cremaschi|MF|United States|wiki=Benjamin Cremaschi
+9|David Romero|FW|Argentina|wiki=David Romero (footballer)
+10|Adrián Bernabé|MF|Spain|wiki=Adrián Bernabé
+11|Pontus Almqvist|FW|Sweden|wiki=Pontus Almqvist
+14|Emanuele Valeri|DF|Italy|wiki=Emanuele Valeri
+15|Enrico Delprato|DF|Italy|wiki=Enrico Delprato
+16|Mandela Keita|MF|Belgium|wiki=Mandela Keita
+19|El Bilal Touré|FW|Mali|wiki=El Bilal Touré|club=Atalanta
+20|Matija Frigan|FW|Croatia|wiki=Matija Frigan
+22|Simone Ghidotti|GK|Italy|wiki=Simone Ghidotti
+23|Nesta Elphege|FW|France|wiki=Nesta Elphege
+25|Thomás de Martis|FW|Argentina|wiki=Thomás de Martis|club=Lanús
+27|Sascha Britschgi|DF|Switzerland|wiki=Sascha Britschgi
+29|Franco Carboni|DF|Argentina|wiki=Franco Carboni
+30|Giovanni Daffara|GK|Italy|wiki=Giovanni Daffara
+32|Christian Ordóñez|MF|Argentina|wiki=Christian Ordóñez
+34|Diego Carlos|DF|Brazil|wiki=Diego Carlos (footballer, born 1993)|club=Fenerbache
+37|Mariano Troilo|DF|Argentina|wiki=Mariano Troilo
+40|Edoardo Corvi|GK|Italy|wiki=Edoardo Corvi
+41|Hans Nicolussi Caviglia|MF|Italy|wiki=Hans Nicolussi Caviglia
+47|Abdou-Salam Konate|MF|Senegal|wiki=Abdou-Salam Konate
+72|Dominik Drobnič|DF|Slovenia|wiki=Dominik Drobnič
+76|Simone Lontani|MF|Italy|wiki=Simone Lontani
+80|Giovanni Fabbian|MF|Italy|wiki=Giovanni Fabbian|club=Fiorentina
+[loaned-out]
+-|Alessandro Cardinali|MF|Italy|wiki=Alessandro Cardinali|club=Spezia
+-|Aymen Zouin|FW|Morocco|wiki=Aymen Zouin|club=Casa Pia
+-|Daniel Mikołajewski|FW|Poland|wiki=Daniel Mikołajewski (footballer, born 2006)|club=Luzern
+-|Dario Šits|FW|Latvia|wiki=Dario Šits|club=Dordrecht
+-|Edoardo Tigani|MF|Italy|wiki=Edoardo Tigani|club=Ospitaletto
+-|Elia Plicco|MF|Italy|wiki=Elia Plicco|club=Sambenedettese
+-|Filippo Rinaldi|GK|Italy|wiki=Filippo Rinaldi (footballer)|club=Catania
+-|Jacob Ondrejka|FW|Sweden|wiki=Jacob Ondrejka|club=Groningen
+-|Marlon Mena|DF|Dominican Republic|wiki=Marlon Mena|club=Arezzo
+-|Mateusz Kowalski|FW|Poland|wiki=Mateusz Kowalski (footballer, born 2005)|club=Dolomiti Bellunesi
+-|Nicolas Trabucchi|DF|Italy|wiki=Nicolas Trabucchi|club=Dolomiti Bellunesi
+-|Oliver Sørensen|MF|Denmark|wiki=Oliver Sørensen|club=Celtic
+-|Rachid Kouda|MF|Burkina Faso|wiki=Rachid Kouda|club=Mantova

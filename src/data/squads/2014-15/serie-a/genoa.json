@@ -1,0 +1,188 @@
+{
+  "season": "2014-15",
+  "competition": "serie-a",
+  "team": "genoa",
+  "source": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Genoa_CFC_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "me37zw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "cb63k5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cp9m7x",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "nzppx9",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "5ab2jk",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "25gvm3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "tp5yh4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ptesxp",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "27ke2e",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zvzych",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "j6zy65",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 15,
+      "player": "fba7wb",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "cqeew8",
+      "status": "squad",
+      "otherClub": "Al-Arabi"
+    },
+    {
+      "number": 18,
+      "player": "xeh9ez",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "jg2t3t",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "n8g4zy",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "24jssk",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "cj9kkg",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "n7hecz",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9kp3cr",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "9bvyyq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "q7skwb",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "hymm8h",
+      "status": "squad",
+      "otherClub": "Pescara",
+      "otherTeam": "pescara"
+    },
+    {
+      "number": 32,
+      "player": "5v9y6j",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 33,
+      "player": "kwt5zb",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "wdd99j",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "84zqfg",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "kwesr4",
+      "status": "squad"
+    },
+    {
+      "number": 69,
+      "player": "eddj88",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 87,
+      "player": "7rseb9",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "36qxna",
+      "status": "squad"
+    },
+    {
+      "number": 91,
+      "player": "dhgenb",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "vgsxr4",
+      "status": "squad",
+      "otherClub": "Copenhagen"
+    },
+    {
+      "number": 93,
+      "player": "3w6ynr",
+      "status": "squad"
+    }
+  ]
+}

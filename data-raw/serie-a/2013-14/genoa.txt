@@ -1,0 +1,41 @@
+# source: https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_2013-2014
+# verified: false
+# captain: Daniele Portanova
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Mattia Perin|GK|Italy|wiki=Mattia Perin
+2|Alassane També|DF|Mali|wiki=Alassane També
+2|Mario Sampirisi|DF|Italy|wiki=Mario Sampirisi
+3|Luca Antonini|DF|Italy|wiki=Luca Antonini
+4|Sebastian De Maio|DF|France|wiki=Sebastien De Maio
+5|Alessandro Gamberini|DF|Italy|wiki=Alessandro Gamberini
+8|Nicolás Burdisso|DF|Argentina|wiki=Nicolás Burdisso
+10|Giuseppe Sculli|FW|Italy|wiki=Giuseppe Sculli
+11|Alberto Gilardino|FW|Italy|wiki=Alberto Gilardino
+13|Luca Antonelli|DF|Italy|wiki=Luca Antonelli
+14|Isaac Cofie|MF|Ghana|wiki=Isaac Cofie
+15|Giovanni Marchese|DF|Italy|wiki=Giovanni Marchese (footballer)
+16|Emanuele Calaiò|FW|Italy|wiki=Emanuele Calaiò
+18|Giannīs Fetfatzidīs|MF|Greece|wiki=Giannis Fetfatzidis
+19|Jami Rafati|MF|Italy
+20|Šime Vrsaljko|DF|Croatia|wiki=Šime Vrsaljko
+21|Marco Motta|DF|Italy|wiki=Marco Motta
+23|Tiberio Velocci|FW|Italy
+26|Ricardo Centurión|MF|Argentina|wiki=Ricardo Centurión
+27|Matuzalém|MF|Brazil|wiki=Matuzalém
+29|Paolo De Ceglie|DF|Italy|wiki=Paolo De Ceglie
+32|Antonio Donnarumma|GK|Italy|wiki=Antonio Donnarumma
+33|Juraj Kucka|MF|Slovakia|wiki=Juraj Kucka
+53|Albano Bizzarri|GK|Argentina|wiki=Albano Bizzarri
+69|Stefano Sturaro|MF|Italy|wiki=Stefano Sturaro
+77|Pape Moussa Konaté|FW|Senegal|wiki=Moussa Konaté (footballer)
+79|Cabral|MF|Switzerland|wiki=Cabral (footballer)
+90|Daniele Portanova|DF|Italy|wiki=Daniele Portanova
+91|Andrea Bertolacci|MF|Italy|wiki=Andrea Bertolacci
+94|Allan Junior Blaze|DF|France
+[left]
+8|Davide Biondini|MF|Italy|wiki=Davide Biondini
+9|Adrian Stoian|FW|Romania|wiki=Adrian Stoian
+10|Francesco Lodi|MF|Italy|wiki=Francesco Lodi
+21|Thomas Manfredini|DF|Italy|wiki=Thomas Manfredini

@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Real_Sociedad_season
+# verified: false
+# captain: Asier Illarramendi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Álex Remiro|GK|Spain|wiki=Álex Remiro
+2|Joseba Zaldúa|DF|Spain|wiki=Joseba Zaldúa
+3|Martín Zubimendi|MF|Spain|wiki=Martín Zubimendi
+4|Asier Illarramendi|MF|Spain|wiki=Asier Illarramendi
+5|Igor Zubeldia|MF|Spain|wiki=Igor Zubeldia
+6|Aritz Elustondo|DF|Spain|wiki=Aritz Elustondo
+7|Portu|MF|Spain|wiki=Portu
+8|Mikel Merino|MF|Spain|wiki=Mikel Merino
+9|Carlos Fernández|FW|Spain|wiki=Carlos Fernández (footballer, born 1996)
+10|Mikel Oyarzabal|FW|Spain|wiki=Mikel Oyarzabal
+11|Adnan Januzaj|MF|Belgium|wiki=Adnan Januzaj
+12|Aihen Muñoz|DF|Spain|wiki=Aihen Muñoz
+13|Mathew Ryan|GK|Australia|wiki=Mathew Ryan
+14|Jon Guridi|MF|Spain|wiki=Jon Guridi
+15|Diego Rico|DF|Spain|wiki=Diego Rico
+16|Ander Guevara|MF|Spain|wiki=Ander Guevara
+17|Rafinha|MF|Brazil|wiki=Rafinha (footballer, born February 1993)|club=Paris Saint-Germain
+18|Andoni Gorosabel|DF|Spain|wiki=Andoni Gorosabel
+19|Alexander Isak|FW|Sweden|wiki=Alexander Isak
+20|Nacho Monreal|DF|Spain|wiki=Nacho Monreal
+21|David Silva|MF|Spain|wiki=David Silva
+22|Ander Barrenetxea|FW|Spain|wiki=Ander Barrenetxea (footballer)
+23|Alexander Sørloth|FW|Norway|wiki=Alexander Sørloth|club=RB Leipzig
+24|Robin Le Normand|DF|France|wiki=Robin Le Normand
+25|Jon Bautista|FW|Spain|wiki=Jon Bautista
+26|Jon Pacheco|DF|Spain|wiki=Jon Pacheco
+27|Beñat Turrientes|MF|Spain|wiki=Beñat Turrientes
+29|Robert Navarro|MF|Spain|wiki=Robert Navarro (footballer)
+31|Álex Sola|DF|Spain|wiki=Álex Sola
+32|Unai Marrero|GK|Spain|wiki=Unai Marrero
+33|Jon Karrikaburu|FW|Spain|wiki=Jon Karrikaburu
+35|Julen Lobete|FW|Spain|wiki=Julen Lobete
+37|Naïs Djouahra|FW|France|wiki=Naïs Djouahra
+41|Germán Valera|FW|Spain|wiki=Germán Valera
+42|Cristo|DF|Spain|wiki=Cristo Romero
+46|Jon Ander Olasagasti|MF|Spain|wiki=Jon Ander Olasagasti
+47|Ander Martín|FW|Spain|wiki=Ander Martín
+[loaned-out]
+-|Kévin Rodrigues|DF|Portugal|wiki=Kévin Rodrigues|club=Rayo Vallecano
+-|Martín Merquelanz|MF|Spain|wiki=Martín Merquelanz|club=Rayo Vallecano
+-|Peru Ruiz|FW|Spain|wiki=Peru Ruiz|club=Örgryte IS

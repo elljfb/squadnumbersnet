@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_SS_Lazio_season
+# verified: false
+# captain: Tommaso Rocchi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Juan Pablo Carrizo|GK|Argentina|wiki=Juan Pablo Carrizo
+2|Stephan Lichtsteiner|DF|Switzerland|wiki=Stephan Lichtsteiner
+3|Aleksandar Kolarov|DF|Serbia|wiki=Aleksandar Kolarov
+4|Fabio Firmani|MF|Italy|wiki=Fabio Firmani
+5|Cristian Brocchi|MF|Italy|wiki=Cristian Brocchi
+6|Ousmane Dabo|MF|France|wiki=Ousmane Dabo
+7|Manuel Belleri|DF|Italy|wiki=Manuel Belleri
+8|Matuzalém|MF|Brazil|wiki=Matuzalém|club=Real Zaragoza
+10|Mauro Zárate|FW|Argentina|wiki=Mauro Zárate|club=Al-Sadd
+11|Stefano Mauri|MF|Italy|wiki=Stefano Mauri
+13|Sebastiano Siviglia|DF|Italy|wiki=Sebastiano Siviglia
+14|Tommaso Berni|GK|Italy|wiki=Tommaso Berni
+16|Alessandro Tuia|DF|Italy|wiki=Alessandro Tuia
+17|Pasquale Foggia|MF|Italy|wiki=Pasquale Foggia
+18|Tommaso Rocchi|FW|Italy|wiki=Tommaso Rocchi
+19|Goran Pandev|FW|Republic of Macedonia|wiki=Goran Pandev
+20|Libor Kozák|FW|Czech Republic|wiki=Libor Kozák
+21|Simone Inzaghi|FW|Italy|wiki=Simone Inzaghi
+22|David Rozehnal|DF|Czech Republic|wiki=David Rozehnal
+23|Mourad Meghni|MF|Algeria|wiki=Mourad Meghni
+24|Cristian Ledesma|MF|Argentina|wiki=Cristian Daniel Ledesma
+25|Emílson Sánchez Cribari|DF|Brazil|wiki=Emílson Sánchez Cribari
+26|Stephen Ayodele Makinwa|FW|Nigeria|wiki=Stephen Ayodele Makinwa
+29|Lorenzo De Silvestri|DF|Italy|wiki=Lorenzo De Silvestri
+32|Ştefan Radu|DF|Romania|wiki=Ştefan Radu
+49|Antonio Cinelli|MF|Italy|wiki=Antonio Cinelli
+68|Christian Manfredini|MF|Ivory Coast|wiki=Christian Manfredini
+80|Massimo Mutarelli|MF|Italy|wiki=Massimo Mutarelli
+81|Simone Del Nero|FW|Italy|wiki=Simone Del Nero
+86|Fernando Muslera|GK|Uruguay|wiki=Fernando Muslera
+87|Modibo Diakité|DF|France|wiki=Modibo Diakité
+89|Vincent Degré|GK|France
+90|Ettore Mendicino|FW|Italy|wiki=Ettore Mendicino
+91|Marco Davide Faraoni|DF|Italy

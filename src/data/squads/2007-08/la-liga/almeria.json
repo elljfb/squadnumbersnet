@@ -1,0 +1,192 @@
+{
+  "season": "2007-08",
+  "competition": "la-liga",
+  "team": "almeria",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_UD_Almer%C3%ADa_season",
+  "verified": false,
+  "captain": "xpcnpm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "g8ncjy",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jtkzv4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "4yvvy9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "j9kqwc",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "d6fmde",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "p5z2wf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "zwnkx2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "s9v5et",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "n5ge7q",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xpcnpm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "tgp4ry",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "a6pasp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "wpcs5h",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 14,
+      "player": "x5capd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ff44h4",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "d88g7y",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tkpp9c",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "r7sg5f",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "jnmywq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ppsmqh",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "p7qysd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "mzs6ch",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "cjmtvx",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "g2s7ah",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "5qvncm",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4dnxnb",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tw2mdn",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3jrfxx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "mqnyrj",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ep6jfy",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "h9x4rw",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": null,
+      "player": "g7pqj6",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": null,
+      "player": "zh4hpa",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ermsff",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ajxh9c",
+      "status": "loaned-out",
+      "otherClub": "Polideportivo Ejido"
+    }
+  ]
+}

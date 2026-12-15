@@ -1,0 +1,195 @@
+{
+  "season": "2021-22",
+  "competition": "ligue-1",
+  "team": "nice",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_OGC_Nice_season",
+  "verified": false,
+  "captain": "g2gyc3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "43p2qr",
+      "status": "squad",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 3,
+      "player": "yhpbdp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "g2gyc3",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3csqyr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "p9ns97",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "v6vdpq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "pywgxa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "btbgzh",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "eef948",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "vgnbm4",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ezav4k",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "bka264",
+      "status": "squad",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": 13,
+      "player": "e27t4e",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "7hbzdk",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "4z34v6",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8pq5eq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "pj5xpx",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "nxab9e",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wc2q6w",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gfkaw8",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "aw393x",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 22,
+      "player": "ce56rh",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "g4tq5b",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "qbyc7v",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "6q9s7s",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "csqmqc",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7sdqjv",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "tgt6df",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "mxah5v",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "6nz4cp",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "ybcfx4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rp4fzs",
+      "status": "loaned-out",
+      "otherClub": "AJ Auxerre"
+    },
+    {
+      "number": null,
+      "player": "ewa728",
+      "status": "loaned-out",
+      "otherClub": "FC Basel"
+    },
+    {
+      "number": null,
+      "player": "qz9jjs",
+      "status": "loaned-out",
+      "otherClub": "Le Mans FC"
+    },
+    {
+      "number": null,
+      "player": "z2k8cy",
+      "status": "loaned-out",
+      "otherClub": "Lausanne-Sport"
+    }
+  ]
+}

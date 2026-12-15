@@ -1,0 +1,207 @@
+{
+  "season": "2001-02",
+  "competition": "premier-league",
+  "team": "everton",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Everton_F.C._season",
+  "verified": false,
+  "captain": "2ht9m9",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ap73bq",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jhxb3z",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "n35c9w",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tm8g43",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "r4eg2m",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "639ad5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "yxxstw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ec2g3v",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2ht9m9",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6mb9gy",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "eakwhw",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "593cj7",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "tenfgy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "7z5249",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "q6grsg",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "s2czhr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bc43b6",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "3zswha",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "vqnafw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "m24m8s",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "e9tn2c",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "y4q7ra",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "h8wgbn",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "43z3cd",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "w4t73b",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ea4s54",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "e52yw6",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xtbm55",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "zskb9y",
+      "status": "left",
+      "otherClub": "Rangers"
+    },
+    {
+      "number": 18,
+      "player": "53pgzh",
+      "status": "left",
+      "otherClub": "Burnley",
+      "otherTeam": "burnley"
+    },
+    {
+      "number": 21,
+      "player": "sfjaeb",
+      "status": "left",
+      "otherClub": "Bradford City",
+      "otherTeam": "bradford-city"
+    },
+    {
+      "number": 24,
+      "player": "6bgqhd",
+      "status": "left",
+      "otherClub": "Liverpool",
+      "otherTeam": "liverpool"
+    },
+    {
+      "number": 25,
+      "player": "fx5x24",
+      "status": "left",
+      "otherClub": "Brøndby"
+    },
+    {
+      "number": 26,
+      "player": "42cpap",
+      "status": "left",
+      "otherClub": "Beşiktaş J.K."
+    },
+    {
+      "number": null,
+      "player": "vsqca3",
+      "status": "left",
+      "otherClub": "AS Monaco"
+    },
+    {
+      "number": null,
+      "player": "4j98sa",
+      "status": "left"
+    },
+    {
+      "number": null,
+      "player": "wj66dm",
+      "status": "left",
+      "otherClub": "Bradford City",
+      "otherTeam": "bradford-city"
+    }
+  ]
+}

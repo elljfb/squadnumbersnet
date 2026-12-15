@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Charlton_Athletic_F.C._season
+# verified: false
+# captain: Matt Holland
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Dean Kiely|GK|Republic of Ireland|wiki=Dean Kiely
+2|Radostin Kishishev|DF|Bulgaria|wiki=Radostin Kishishev
+3|Chris Powell|DF|England|wiki=Chris Powell
+4|Graham Stuart|MF|England|wiki=Graham Stuart (footballer)
+5|Richard Rufus|DF|England|wiki=Richard Rufus
+6|Mark Fish|DF|South Africa|wiki=Mark Fish
+7|Scott Parker|MF|England|wiki=Scott Parker
+8|Matt Holland|MF|Republic of Ireland|wiki=Matt Holland
+9|Jason Euell|FW|England|wiki=Jason Euell
+10|Claus Jensen|MF|Denmark|wiki=Claus Jensen
+11|Paolo Di Canio|FW|Italy|wiki=Paolo Di Canio
+12|Hermann Hreidarsson|DF|Iceland|wiki=Hermann Hreidarsson
+13|Paul Rachubka|GK|England|wiki=Paul Rachubka
+14|Jerome Thomas|MF|England|wiki=Jerome Thomas
+15|Gary Rowett|DF|England|wiki=Gary Rowett
+16|Kevin Lisbie|FW|Jamaica|wiki=Kevin Lisbie
+17|Shaun Bartlett|FW|South Africa|wiki=Shaun Bartlett
+18|Paul Konchesky|DF|England|wiki=Paul Konchesky
+19|Luke Young|DF|England|wiki=Luke Young (footballer, born 1979)
+20|Mathias Svensson|FW|Sweden|wiki=Mathias Svensson
+21|Jonatan Johansson|FW|Finland|wiki=Jonatan Johansson (footballer)
+22|Jamal Campbell-Ryce|MF|Jamaica|wiki=Jamal Campbell-Ryce
+23|Michael Turner|DF|England|wiki=Michael Turner (footballer, born 1983)
+24|Jonathan Fortune|DF|England|wiki=Jonathan Fortune
+25|Simon Royce|GK|England|wiki=Simon Royce
+26|Adrian Deane|MF|Republic of Ireland
+28|Osei Sankofa|DF|England|wiki=Osei Sankofa
+29|Neil McCafferty|MF|Republic of Ireland|wiki=Neil McCafferty
+30|Stacy Long|MF|England|wiki=Stacy Long
+31|Lloyd Sam|MF|England|wiki=Lloyd Sam
+32|Stephen Tucker|FW|Republic of Ireland
+33|Stephen Hughes|MF|England|wiki=Stephen Hughes (footballer, born 1976)
+34|Sérgio Leite|GK|Portugal|wiki=Sérgio Leite
+35|Carlton Cole|FW|England|wiki=Carlton Cole|club=Chelsea
+36|Chris Perry|DF|England|wiki=Chris Perry (English footballer)
+37|Alex Varney|FW|England
+[left]
+14|Chris Bart-Williams|DF|England|wiki=Chris Bart-Williams|club=Ipswich Town
+27|Mark DeBolla|FW|England|wiki=Mark DeBolla|club=Chesterfield

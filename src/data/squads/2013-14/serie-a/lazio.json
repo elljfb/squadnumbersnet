@@ -1,0 +1,283 @@
+{
+  "season": "2013-14",
+  "competition": "serie-a",
+  "team": "lazio",
+  "source": "https://en.wikipedia.org/wiki/2013%E2%80%9314_SS_Lazio_season",
+  "verified": false,
+  "captain": "x3pgdm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "maqerf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "4pxzkt",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "n5hwsc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "n3ahzw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "kd4ydj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "x3pgdm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jx8y3c",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ja5pty",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "9fqdmq",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6y5vcj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "886ay2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "ct6ahm",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "zgr4h2",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "fqbr44",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "hq4gmt",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 22,
+      "player": "7zdbw3",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rq9p9x",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wcj5tk",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "n67a2f",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ypn5np",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "392gjv",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "dgw59b",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "rs3egc",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "jfc9tq",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "dbwxtk",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "wk845h",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 55,
+      "player": "mn97gp",
+      "status": "squad"
+    },
+    {
+      "number": 58,
+      "player": "nzarjh",
+      "status": "squad"
+    },
+    {
+      "number": 85,
+      "player": "6qpvj5",
+      "status": "squad"
+    },
+    {
+      "number": 87,
+      "player": "ar8npd",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "2fa7zq",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cy59mc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "s7r4v8",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "hvdhhj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "qa7m9a",
+      "status": "loaned-out",
+      "otherClub": "Real Madrid Castilla"
+    },
+    {
+      "number": 16,
+      "player": "75ysen",
+      "status": "loaned-out",
+      "otherClub": "Crotone",
+      "otherTeam": "crotone"
+    },
+    {
+      "number": 28,
+      "player": "xtra2k",
+      "status": "loaned-out",
+      "otherClub": "Padova",
+      "otherTeam": "padova"
+    },
+    {
+      "number": null,
+      "player": "3mapq9",
+      "status": "loaned-out",
+      "otherClub": "Ischia"
+    },
+    {
+      "number": null,
+      "player": "gaxem6",
+      "status": "loaned-out",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": null,
+      "player": "fqmvpn",
+      "status": "loaned-out",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": null,
+      "player": "jdx9wq",
+      "status": "loaned-out",
+      "otherClub": "Carrarese"
+    },
+    {
+      "number": null,
+      "player": "b2dmpq",
+      "status": "loaned-out",
+      "otherClub": "Nocerina"
+    },
+    {
+      "number": null,
+      "player": "9b3c53",
+      "status": "loaned-out",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": null,
+      "player": "9vbzah",
+      "status": "loaned-out",
+      "otherClub": "Cuneo"
+    },
+    {
+      "number": null,
+      "player": "rqr3s4",
+      "status": "loaned-out",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": null,
+      "player": "jzez5z",
+      "status": "loaned-out",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": null,
+      "player": "gbdyyw",
+      "status": "loaned-out",
+      "otherClub": "Pisa",
+      "otherTeam": "pisa"
+    },
+    {
+      "number": null,
+      "player": "8ssnj9",
+      "status": "loaned-out",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": null,
+      "player": "2f9j65",
+      "status": "loaned-out",
+      "otherClub": "Biel-Bienne"
+    }
+  ]
+}

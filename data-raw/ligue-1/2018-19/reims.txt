@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Stade_de_Reims_season
+# verified: false
+# captain: Alaixys Romao
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Johann Carrasso|GK|France|wiki=Johann Carrasso
+2|Björn Engels|DF|Belgium|wiki=Björn Engels|club=Olympiacos
+3|Ghislain Konan|DF|Ivory Coast|wiki=Ghislain Konan
+4|Alaixys Romao|MF|Togo|wiki=Alaixys Romao
+5|Yunis Abdelhamid|DF|Morocco|wiki=Yunis Abdelhamid
+6|Axel Disasi|DF|France|wiki=Axel Disasi
+7|Xavier Chavalerin|MF|France|wiki=Xavier Chavalerin
+8|Marvin Martin|MF|France|wiki=Marvin Martin
+10|Suk Hyun-jun|FW|South Korea|wiki=Suk Hyun-jun
+11|Sheyi Ojo|MF|England|wiki=Sheyi Ojo|club=Liverpool
+12|Pablo Chavarría|FW|Argentina|wiki=Pablo Chavarría
+13|Hassane Kamara|DF|Gambia|wiki=Hassane Kamara
+14|Sambou Sissoko|DF|France|wiki=Sambou Sissoko
+16|Edouard Mendy|GK|Senegal|wiki=Edouard Mendy
+17|Arbër Zeneli|FW|Kosovo|wiki=Arbër Zeneli
+18|Rémi Oudin|FW|France|wiki=Rémi Oudin
+19|Thomas Fontaine|DF|Madagascar|wiki=Thomas Fontaine
+20|Tristan Dingomé|MF|France|wiki=Tristan Dingomé
+21|Abdul Rahman Baba|DF|Ghana|wiki=Abdul Rahman Baba|club=Chelsea
+23|Moreto Cassamá|MF|Portugal|wiki=Moreto Cassamá
+24|Mathieu Cafaro|MF|France|wiki=Mathieu Cafaro
+25|Moussa Doumbia|MF|Mali|wiki=Moussa Doumbia (footballer, born 1994)
+26|Nolan Mbemba|MF|France|wiki=Nolan Mbemba
+27|Virgile Pinson|DF|France|wiki=Virgile Pinson
+28|Virgile Piechocki|MF|France|wiki=Virgile Piechocki
+30|Nicolas Lemaître|GK|France|wiki=Nicolas Lemaître
+32|Thomas Foket|DF|Belgium|wiki=Thomas Foket
+33|Boulaye Dia|FW|France|wiki=Boulaye Dia
+[loaned-out]
+14|Grégory Berthier|MF|France|wiki=Grégory Berthier|club=Red Star
+33|Steve Shamal|FW|France|wiki=Steve Shamal|club=Quevilly-Rouen
+-|Aly Ndom|MF|France|wiki=Aly Ndom|club=Caen
+-|Andrew Jung|FW|France|club=Concarneau
+-|Grejohn Kyei|FW|France|wiki=Grejohn Kyei|club=Lens
+-|Lenny Vallier|DF|France|wiki=Lenny Vallier|club=Pau
+-|Patrick Bahanack|DF|Cameroon|club=Ergotelis
+-|Yohan Roche|DF|France|club=Rodez

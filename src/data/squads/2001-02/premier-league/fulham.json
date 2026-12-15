@@ -1,0 +1,143 @@
+{
+  "season": "2001-02",
+  "competition": "premier-league",
+  "team": "fulham",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Fulham_F.C._season",
+  "verified": false,
+  "captain": "sg5h7z",
+  "entries": [
+    {
+      "number": 1,
+      "player": "kchmw6",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hrhdpz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hfvesv",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "sg5h7z",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "t4zcek",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "53vnjg",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ztn75a",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2xndfw",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wsv8gc",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8m2x7n",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jk7874",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "32rbwn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "5aahxv",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "s832t9",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fwymg7",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "9admwy",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "hvbpmb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3hrfe9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "rx7vnq",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "pdmbjp",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "4z4v6e",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "yad5n4",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "hhvmwn",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "c55tc2",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "2rch8d",
+      "status": "left",
+      "otherClub": "Coventry City",
+      "otherTeam": "coventry-city"
+    },
+    {
+      "number": null,
+      "player": "rpbp78",
+      "status": "left",
+      "otherClub": "Grimsby Town"
+    }
+  ]
+}

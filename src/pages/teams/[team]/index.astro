@@ -1,0 +1,50 @@
+---
+import PlayerLink from '../../../components/PlayerLink.astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import TeamMark from '../../../components/TeamMark.astro';
+import SquadView from '../../../components/SquadView.astro';
+import { allTeams, squadsFor, url, type Team } from '../../../lib/data';
+
+export async function getStaticPaths() {
+  const teams = await allTeams();
+  return teams.map((team) => ({ params: { team: team.id }, props: { team } }));
+}
+
+const { team } = Astro.props as { team: Team };
+const squads = await squadsFor({ team: team.id }); // newest first
+const latest = squads[0];
+---
+<BaseLayout
+  title={`${team.name} squad numbers`}
+  description={latest
+    ? `${team.name} squad numbers for ${latest.season.label}: all ${latest.squad.length} first-team players and their shirt numbers, plus players out on loan.`
+    : `${team.name} squad numbers.`}
+>
+  <div class="wrap">
+    <header class="page-head">
+      <Breadcrumbs items={latest
+        ? [{ label: latest.competition.name, href: url.league(latest.competition) }, { label: 'Teams', href: url.leagueTeams(latest.competition) }, { label: team.name }]
+        : [{ label: 'Teams', href: url.teams() }, { label: team.name }]} />
+      <div style="display:flex;align-items:center;gap:1rem;margin-bottom:.75rem">
+        <TeamMark team={team} size="lg" />
+        <h1 style="margin:0">{team.name} squad numbers</h1>
+      </div>
+      <ul class="meta">
+        {team.stadium && <li>Stadium: <strong>{team.stadium}</strong></li>}
+        {team.city && <li>City: <strong>{team.city}</strong></li>}
+        {team.founded && <li>Founded: <strong>{team.founded}</strong></li>}
+        {latest?.captain && <li>Captain: <strong><PlayerLink player={latest.captain} /></strong></li>}
+      </ul>
+    </header>
+
+    {latest ? <SquadView squad={latest} /> : <p>No squad data yet.</p>}
+
+    <h2>Seasons</h2>
+    <ul>
+      {squads.map((s) => (
+        <li><a href={url.teamSeason(team, s.season)}>{s.season.label}</a> · {s.competition.name} · {s.squad.length} players</li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>

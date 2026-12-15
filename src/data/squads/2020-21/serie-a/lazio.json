@@ -1,0 +1,314 @@
+{
+  "season": "2020-21",
+  "competition": "serie-a",
+  "team": "lazio",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_SS_Lazio_season",
+  "verified": false,
+  "captain": "zgr4h2",
+  "entries": [
+    {
+      "number": 1,
+      "player": "2fa7zq",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "g6p5rr",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vc8rzv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bw3qe8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "tgfp68",
+      "status": "squad",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    },
+    {
+      "number": 8,
+      "player": "92v3hb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "sqajhs",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "drbmcq",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "das55z",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6cf4wp",
+      "status": "squad",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 15,
+      "player": "2nqbbg",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "hg725p",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "mv3zsq",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "pwnt65",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "zgr4h2",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5rtj9w",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "c34fw6",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "7495x6",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "b6mfj9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ypn5np",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "2b2aw7",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "75ysen",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "mbmcw5",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "mas22v",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "92kb97",
+      "status": "squad"
+    },
+    {
+      "number": 53,
+      "player": "zygvhm",
+      "status": "squad"
+    },
+    {
+      "number": 65,
+      "player": "9d9gyw",
+      "status": "squad"
+    },
+    {
+      "number": 66,
+      "player": "nfh856",
+      "status": "squad"
+    },
+    {
+      "number": 71,
+      "player": "pmfpc9",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "d4b765",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "amgsx5",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "5q4vg5",
+      "status": "squad"
+    },
+    {
+      "number": 93,
+      "player": "jstndp",
+      "status": "squad"
+    },
+    {
+      "number": 94,
+      "player": "7m58k8",
+      "status": "squad"
+    },
+    {
+      "number": 96,
+      "player": "vp7k8g",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "xy2ttk",
+      "status": "loaned-out",
+      "otherClub": "Viterbese"
+    },
+    {
+      "number": null,
+      "player": "davnfh",
+      "status": "loaned-out",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": null,
+      "player": "9agv42",
+      "status": "loaned-out",
+      "otherClub": "Foggia"
+    },
+    {
+      "number": null,
+      "player": "4nfasd",
+      "status": "loaned-out",
+      "otherClub": "ADO Den Haag"
+    },
+    {
+      "number": null,
+      "player": "ggp9c4",
+      "status": "loaned-out",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": null,
+      "player": "e56ryv",
+      "status": "loaned-out",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": null,
+      "player": "vzhp8a",
+      "status": "loaned-out",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": null,
+      "player": "6bj9am",
+      "status": "loaned-out",
+      "otherClub": "Pescara",
+      "otherTeam": "pescara"
+    },
+    {
+      "number": null,
+      "player": "d6cxtn",
+      "status": "loaned-out",
+      "otherClub": "Osasuna",
+      "otherTeam": "osasuna"
+    },
+    {
+      "number": null,
+      "player": "jm6nqr",
+      "status": "loaned-out",
+      "otherClub": "Antwerp"
+    },
+    {
+      "number": null,
+      "player": "wkjgsj",
+      "status": "loaned-out",
+      "otherClub": "Boavista"
+    },
+    {
+      "number": null,
+      "player": "k6h22t",
+      "status": "loaned-out",
+      "otherClub": "Viterbese"
+    },
+    {
+      "number": null,
+      "player": "aqz6pz",
+      "status": "loaned-out",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": null,
+      "player": "6es983",
+      "status": "loaned-out",
+      "otherClub": "Politehnica Iași"
+    },
+    {
+      "number": null,
+      "player": "9xxf5y",
+      "status": "loaned-out",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": null,
+      "player": "ddvess",
+      "status": "loaned-out",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    },
+    {
+      "number": null,
+      "player": "vh7age",
+      "status": "loaned-out",
+      "otherClub": "Grosseto"
+    },
+    {
+      "number": null,
+      "player": "4mhqpg",
+      "status": "loaned-out",
+      "otherClub": "Pisa",
+      "otherTeam": "pisa"
+    },
+    {
+      "number": null,
+      "player": "4v6bmt",
+      "status": "loaned-out",
+      "otherClub": "Salernitana",
+      "otherTeam": "salernitana"
+    }
+  ]
+}

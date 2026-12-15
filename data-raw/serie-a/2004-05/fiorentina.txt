@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/ACF_Fiorentina_2004-2005
+# verified: false
+# captain: Angelo Di Livio
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Sebastián Cejas|GK|Argentina|wiki=Sebastián Cejas
+3|Dario Dainelli|DF|Italy|wiki=Dario Dainelli
+4|Giorgio Chiellini|DF|Italy|wiki=Giorgio Chiellini
+5|Christian Obodo|MF|Nigeria|wiki=Christian Obodo
+6|Luis Helguera|MF|Spain|wiki=Luis Helguera
+7|Angelo Di Livio|MF|Italy|wiki=Angelo Di Livio
+8|Luca Ariatti|MF|Italy|wiki=Luca Ariatti
+9|Christian Riganò|FW|Italy|wiki=Christian Riganò
+10|Hidetoshi Nakata|MF|Japan|wiki=Hidetoshi Nakata
+11|Fabrizio Miccoli|FW|Italy|wiki=Fabrizio Miccoli
+12|Marco Roccati|GK|Italy|wiki=Marco Roccati
+14|Enzo Maresca|MF|Italy|wiki=Enzo Maresca
+15|Martin Jørgensen|MF|Denmark|wiki=Martin Jørgensen
+16|Marco Donadel|MF|Italy|wiki=Marco Donadel
+19|Mirko Savini|DF|Italy|wiki=Mirko Savini
+20|Giampaolo Pazzini|FW|Italy|wiki=Giampaolo Pazzini
+21|Tomáš Ujfaluši|DF|Czech Republic|wiki=Tomáš Ujfaluši
+22|Cristiano Lupatelli|GK|Italy|wiki=Cristiano Lupatelli
+23|Andrea De Falco|MF|Italy|wiki=Andrea De Falco
+24|Sascha Pichler|FW|Austria|wiki=Sascha Pichler
+25|Christian Maggio|DF|Italy|wiki=Christian Maggio
+29|Gianni Guigou|MF|Uruguay|wiki=Gianni Guigou
+33|Daniele Delli Carri|DF|Italy|wiki=Daniele Delli Carri
+44|Luigi Piangerelli|MF|Italy|wiki=Luigi Piangerelli
+55|William Viali|DF|Italy|wiki=William Viali
+76|Enrico Fantini|FW|Italy|wiki=Enrico Fantini
+87|Antonio Aquilanti|DF|Italy|wiki=Antonio Aquilanti
+90|Francesco Palmieri|GK|Italy
+99|Valeri Božinov|FW|Bulgaria|wiki=Valeri Bojinov
+[left]
+18|Javier Portillo|FW|Spain|wiki=Javier Portillo (Spanish footballer)
+20|Jaime Valdés|FW|Chile|wiki=Jaime Valdés
+77|Gaetano Fontana|MF|Italy|wiki=Gaetano Fontana

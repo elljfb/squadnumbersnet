@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Les Ferdinand
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Neil Sullivan|GK|Scotland|wiki=Neil Sullivan
+2|Stephen Carr|DF|Republic of Ireland|wiki=Stephen Carr
+3|Mauricio Taricco|DF|Argentina|wiki=Mauricio Taricco
+4|Steffen Freund|MF|Germany|wiki=Steffen Freund
+5|Goran Bunjevcevic|DF|FR Yugoslavia|wiki=Goran Bunjevcevic
+5|Goran Bunjevčević|DF|FR Yugoslavia|wiki=Goran Bunjevčević
+6|Chris Perry|DF|England|wiki=Chris Perry (English footballer)
+7|Darren Anderton|MF|England|wiki=Darren Anderton
+8|Tim Sherwood|MF|England|wiki=Tim Sherwood
+9|Les Ferdinand|FW|England|wiki=Les Ferdinand
+10|Teddy Sheringham|FW|England|wiki=Teddy Sheringham
+11|Serhii Rebrov|FW|Ukraine|wiki=Serhii Rebrov
+12|Gary Doherty|DF|Republic of Ireland|wiki=Gary Doherty
+13|Kasey Keller|GK|United States|wiki=Kasey Keller
+14|Gus Poyet|MF|Uruguay|wiki=Gus Poyet
+14|Gustavo Poyet|MF|Uruguay|wiki=Gustavo Poyet
+16|Steffen Iversen|FW|Norway|wiki=Steffen Iversen
+17|Øyvind Leonhardsen|MF|Norway|wiki=Øyvind Leonhardsen
+18|Ben Thatcher|DF|England|wiki=Ben Thatcher
+19|Chris Armstrong|FW|England|wiki=Chris Armstrong (footballer, born 1971)
+20|Johnnie Jackson|MF|England|wiki=Johnnie Jackson
+23|Christian Ziege|MF|Germany|wiki=Christian Ziege
+24|Lars Hirschfeld|GK|Canada|wiki=Lars Hirschfeld
+25|Stephen Clemence|MF|England|wiki=Stephen Clemence
+26|Ledley King|DF|England|wiki=Ledley King
+27|Steven Ferguson|FW|Scotland|wiki=Steven Ferguson (footballer, born 1982)
+28|Matthew Etherington|MF|England|wiki=Matthew Etherington
+29|Simon Davies|MF|Wales|wiki=Simon Davies (footballer, born 1979)
+30|Anthony Gardner|DF|England|wiki=Anthony Gardner (footballer)
+31|Alton Thelwell|DF|England|wiki=Alton Thelwell
+32|Gavin Kelly|GK|England
+33|Ciaran Toner|MF|Northern Ireland|wiki=Ciaran Toner
+34|John Piercy|FW|England|wiki=John Piercy
+36|Dean Richards|DF|England|wiki=Dean Richards (footballer)
+37|Yannick Kamanan|FW|France|wiki=Yannick Kamanan

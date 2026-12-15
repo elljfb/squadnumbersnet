@@ -1,0 +1,180 @@
+{
+  "season": "1996-97",
+  "competition": "premier-league",
+  "team": "chelsea",
+  "source": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Chelsea_F.C._season",
+  "verified": false,
+  "captain": "7kx36j",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jme5er",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "7m6zze",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "bf6taz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zxttq7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "gv2nv7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "k96pjb",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ng5sf6",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "v26km9",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "q88nc7",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "nxg2bs",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7kx36j",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "vk7b58",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "8t7fcc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "edtvcf",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "j7xh64",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "sevjrv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "3hw72g",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "zxpqjv",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "tg29zk",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7v68gc",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ba4aks",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "jkrx4q",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "fdxwrm",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5rtxyx",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xmvmd8",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "cqtrhm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "q5t3wj",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "9rjh2b",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "f4b74r",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "drq7ct",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "84zvct",
+      "status": "left",
+      "otherClub": "Queen's Park Rangers"
+    },
+    {
+      "number": 31,
+      "player": "8pg5zk",
+      "status": "left",
+      "otherClub": "Ipswich Town",
+      "otherTeam": "ipswich-town"
+    },
+    {
+      "number": null,
+      "player": "trnwch",
+      "status": "left",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    }
+  ]
+}

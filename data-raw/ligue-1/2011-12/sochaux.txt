@@ -1,0 +1,34 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2011-2012_du_FC_Sochaux-Montb%C3%A9liard
+# verified: false
+# captain: Teddy Richert
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Pierrick Cros|GK|France|wiki=Pierrick Cros (footballer, born 1991)
+2|Sébastien Corchia|DF|France|wiki=Sébastien Corchia
+3|Yaya Banana|DF|Cameroon|wiki=Banana Yaya
+4|Thierry Doubaï|MF|Ivory Coast|wiki=Thierry Doubai
+5|Carlão|MF|Brazil|wiki=Carlão (footballer, born January 1986)
+7|Rafaël Dias|MF|Portugal
+8|Abdoul Razzagui Camara|FW|France|wiki=Abdoul Camara
+9|Sloan Privat|FW|France|wiki=Sloan Privat
+10|Ryad Boudebouz|MF|Algeria|wiki=Ryad Boudebouz
+11|Yassin Mikari|MF|Tunisia|wiki=Yassin Mikari
+12|Charlie Davies|FW|United States|wiki=Charlie Davies
+13|Jérémie Bréchet|DF|France|wiki=Jérémie Bréchet
+14|Marvin Martin|MF|France|wiki=Marvin Martin
+15|Modibo Maïga|FW|Mali|wiki=Modibo Maïga
+16|Teddy Richert|GK|France|wiki=Teddy Richert
+18|Sébastien Roudet|MF|France|wiki=Sébastien Roudet
+19|Steven Mouyokolo|DF|France|wiki=Steven Mouyokolo
+20|Édouard Butin|FW|France|wiki=Édouard Butin
+21|Vincent Nogueira|MF|France|wiki=Vincent Nogueira
+22|Cédric Bakambu|FW|France|wiki=Cédric Bakambu
+23|David Sauget|DF|France|wiki=David Sauget
+24|Damien Perquis|DF|Poland|wiki=Damien Perquis
+25|Lionel Zouma|DF|France
+26|Romain Gonzalvez|GK|France
+27|Loïc Poujol|MF|France|wiki=Loïc Poujol
+28|King Osanga|FW|Nigeria|wiki=King Osanga
+29|Mathieu Peybernes|DF|France|wiki=Mathieu Peybernes
+30|Papa Demba Camara|GK|Senegal

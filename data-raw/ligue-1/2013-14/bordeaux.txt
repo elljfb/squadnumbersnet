@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_FC_Girondins_de_Bordeaux_season
+# verified: false
+# captain: Ludovic Sané
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ažbe Jug|GK|Slovenia|wiki=Ažbe Jug
+3|Henrique|DF|Brazil|wiki=Carlos Henrique dos Santos Souza
+5|Jérémie Bréchet|DF|France|wiki=Jérémie Bréchet
+6|Ludovic Sané|DF|Senegal|wiki=Ludovic Sané
+7|Landry N'Guémo|MF|Cameroon|wiki=Landry N'Guémo
+9|Diego Rolán|FW|Uruguay|wiki=Diego Rolán
+10|Henri Saivet|FW|Senegal|wiki=Henri Saivet
+11|David Bellion|FW|France|wiki=David Bellion
+13|Guillaume Hoarau|FW|France|wiki=Guillaume Hoarau
+14|Cheick Diabaté|FW|Mali|wiki=Cheick Diabaté (footballer, born 1988)
+15|Younés Kaabouni|MF|France|wiki=Younés Kaabouni
+16|Cédric Carrasso|GK|France|wiki=Cédric Carrasso
+17|André Biyogo Poko|MF|Gabon|wiki=André Biyogo Poko
+19|Nicolas Maurice-Belay|MF|France|wiki=Nicolas Maurice-Belay
+20|Jussiê|FW|Brazil|wiki=Jussiê
+21|Matthieu Chalmé|DF|France|wiki=Matthieu Chalmé
+22|Julien Faubert|DF|Martinique|wiki=Julien Faubert
+23|Lucas Orbán|DF|Argentina|wiki=Lucas Orbán
+24|Abdou Traoré|MF|Mali|wiki=Abdou Traoré (footballer, born 1988)
+25|Mariano|DF|Brazil|wiki=Mariano Ferreira Filho
+26|Grégory Sertic|MF|Croatia|wiki=Grégory Sertic
+27|Marc Planus|DF|France|wiki=Marc Planus
+29|Maxime Poundjé|DF|France|wiki=Maxime Poundjé
+30|Kevin Olimpa|GK|Martinique|wiki=Kevin Olimpa
+31|David Djigla|FW|Benin|wiki=David Djigla
+-|Théo Pellenard|DF|France|wiki=Théo Pellenard
+[loaned-out]
+-|Emiliano Sala|FW|Argentina|wiki=Emiliano Sala|club=Chamois Niortais
+-|Hadi Sacko|FW|France|wiki=Hadi Sacko|club=Le Havre
+-|Jaroslav Plašil|MF|Czech Republic|wiki=Jaroslav Plašil|club=Catania
+-|Rodrigo Castro|MF|Argentina|wiki=Rodrigo Castro|club=Red Star
+-|Vujadin Savić|DF|Serbia|wiki=Vujadin Savić|club=Arminia Bielefeld

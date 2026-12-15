@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_SSC_Napoli_season
+# verified: false
+# captain: Marek Hamšík
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rafael|GK|Brazil|wiki=Rafael Cabral
+2|Elseid Hysaj|DF|Albania|wiki=Elseid Hysaj
+3|Ivan Strinić|DF|Croatia|wiki=Ivan Strinić
+4|Emanuele Giaccherini|MF|Italy|wiki=Emanuele Giaccherini
+5|Allan|MF|Brazil|wiki=Allan (footballer, born 1991)
+6|Mirko Valdifiori|MF|Italy|wiki=Mirko Valdifiori
+7|José Callejón|FW|Spain|wiki=José Callejón
+8|Jorginho|MF|Italy|wiki=Jorginho (footballer, born December 1991)
+11|Christian Maggio|DF|Italy|wiki=Christian Maggio
+14|Dries Mertens|FW|Belgium|wiki=Dries Mertens
+17|Marek Hamšík|MF|Slovakia|wiki=Marek Hamšík
+18|Leandrinho|FW|Brazil|wiki=Leandrinho (footballer, born 1998)
+19|Nikola Maksimović|DF|Serbia|wiki=Nikola Maksimović
+20|Piotr Zieliński|MF|Poland|wiki=Piotr Zieliński
+21|Vlad Chiricheș|DF|Romania|wiki=Vlad Chiricheș
+22|Luigi Sepe|GK|Italy|wiki=Luigi Sepe
+23|Alessio Zerbin|FW|Italy|wiki=Alessio Zerbin
+23|Manolo Gabbiadini|FW|Italy|wiki=Manolo Gabbiadini
+24|Lorenzo Insigne|FW|Italy|wiki=Lorenzo Insigne
+25|Pepe Reina|GK|Spain|wiki=Pepe Reina
+26|Kalidou Koulibaly|DF|Senegal|wiki=Kalidou Koulibaly
+30|Marko Rog|MF|Croatia|wiki=Marko Rog
+31|Faouzi Ghoulam|DF|Algeria|wiki=Faouzi Ghoulam
+32|Leonardo Pavoletti|FW|Italy|wiki=Leonardo Pavoletti
+33|Raúl Albiol|DF|Spain|wiki=Raúl Albiol
+42|Amadou Diawara|MF|Guinea|wiki=Amadou Diawara
+62|Lorenzo Tonelli|DF|Italy|wiki=Lorenzo Tonelli
+77|Omar El Kaddouri|MF|Morocco|wiki=Omar El Kaddouri
+99|Arkadiusz Milik|FW|Poland|wiki=Arkadiusz Milik

@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Udinese_Calcio_2001-2002
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Luigi Turci|GK|Italy|wiki=Luigi Turci
+2|Régis Genaux|DF|Belgium|wiki=Régis Genaux
+3|Thomas Manfredini|DF|Italy|wiki=Thomas Manfredini
+4|Valerio Bertotto|DF|Italy|wiki=Valerio Bertotto
+5|Andrea Sottil|DF|Italy|wiki=Andrea Sottil
+6|Mohammed Gargo|DF|Ghana|wiki=Mohammed Gargo
+7|Cristian Díaz|MF|Argentina|wiki=Christian Díaz
+7|Warley|FW|Brazil|wiki=Warley (footballer, born 1978)
+8|Luis Helguera|MF|Spain|wiki=Luis Helguera
+9|Roberto Sosa|FW|Argentina|wiki=Roberto Sosa (Argentine footballer)
+10|Martin Jørgensen|MF|Denmark|wiki=Martin Jørgensen
+11|Roberto Muzzi|FW|Italy|wiki=Roberto Muzzi
+13|Giampiero Pinzi|MF|Italy|wiki=Giampiero Pinzi
+14|David Pizarro|MF|Chile|wiki=David Pizarro
+15|Per Krøldrup|DF|Denmark|wiki=Per Krøldrup
+16|Maurizio Bedin|MF|Italy|wiki=Maurizio Bedin
+17|Mauricio Pineda|MF|Argentina|wiki=Mauricio Pineda (footballer, born 1975)
+18|Carlos Pavón|FW|Honduras|wiki=Carlos Pavón
+19|Gennaro Scarlato|DF|Italy|wiki=Gennaro Scarlato
+20|Marco Zamboni|DF|Italy|wiki=Marco Zamboni
+21|Alberto|MF|Brazil|wiki=Alberto Valentim
+22|Morgan De Sanctis|GK|Italy|wiki=Morgan De Sanctis
+24|Esteban Javier López D'Asero|DF|Spain
+26|Mirko Pieri|DF|Italy|wiki=Mirko Pieri
+27|Samuel Caballero|DF|Honduras|wiki=Samuel Caballero
+28|Siyabonga Nomvethe|FW|South Africa|wiki=Siyabonga Nomvethe
+30|Gonzalo Martínez|DF|Colombia|wiki=Gonzalo Martínez
+31|Vincenzo Iaquinta|FW|Italy|wiki=Vincenzo Iaquinta
+34|Sergio Almiron|MF|Argentina|wiki=Sergio Almirón (footballer, born 1980)
+36|Thomas Thorninger|FW|Denmark|wiki=Thomas Thorninger
+55|Marcos Paulo Alves|MF|Brazil|wiki=Marcos Paulo (footballer, born 1977)
+90|David Di Michele|FW|Italy|wiki=David Di Michele
+-|José Devaca|DF|Paraguay|wiki=José Devaca
+-|Massamasso Tchangai|DF|Togo|wiki=Massamasso Tchangai

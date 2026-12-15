@@ -1,0 +1,175 @@
+{
+  "season": "2011-12",
+  "competition": "premier-league",
+  "team": "norwich-city",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Norwich_City_F.C._season",
+  "verified": false,
+  "captain": "bjcwfn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "zpwf7c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "bjcwfn",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ryv2n7",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8dag6a",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "yte3v9",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "qbdba5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "26md5q",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kkw3je",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "yf2zpf",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wd2kcj",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8h3gtm",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "d7jxvf",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "bmtgdj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jgw5xg",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "n8yp9j",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "nx9676",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "g4gtnb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gp89kh",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "jv85ph",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "n3e94c",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "wwq3hz",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "37rv89",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "fgwwwx",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 26,
+      "player": "h6xqp5",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ydb3tt",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "fm6mej",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ey5qze",
+      "status": "loaned-out",
+      "otherClub": "Crystal Palace",
+      "otherTeam": "crystal-palace"
+    },
+    {
+      "number": 18,
+      "player": "5ahgap",
+      "status": "loaned-out",
+      "otherClub": "Barnsley",
+      "otherTeam": "barnsley"
+    },
+    {
+      "number": 27,
+      "player": "q8meq8",
+      "status": "loaned-out",
+      "otherClub": "Oldham Athletic",
+      "otherTeam": "oldham-athletic"
+    },
+    {
+      "number": 28,
+      "player": "betfx7",
+      "status": "loaned-out",
+      "otherClub": "Hibernian"
+    },
+    {
+      "number": 29,
+      "player": "fwh995",
+      "status": "loaned-out",
+      "otherClub": "Kettering Town"
+    }
+  ]
+}

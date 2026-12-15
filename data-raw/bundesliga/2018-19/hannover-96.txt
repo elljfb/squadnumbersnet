@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Hannover_96_season
+# verified: false
+# captain: Marvin Bakalorz
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Philipp Tschauner|GK|Germany|wiki=Philipp Tschauner
+2|Josip Elez|DF|Croatia|wiki=Josip Elez
+3|Miiko Albornoz|DF|Chile|wiki=Miiko Albornoz
+4|Julian Korb|DF|Germany|wiki=Julian Korb
+5|Felipe|DF|Brazil|wiki=Felipe Trevizan Martins
+6|Marvin Bakalorz|MF|Germany|wiki=Marvin Bakalorz
+7|Edgar Prib|MF|Germany|wiki=Edgar Prib
+8|Walace|MF|Brazil|wiki=Walace (footballer, born 1995)
+9|Jonathas|FW|Brazil|wiki=Jonathas de Jesus
+10|Genki Haraguchi|MF|Japan|wiki=Genki Haraguchi
+11|Takuma Asano|FW|Japan|wiki=Takuma Asano|club=Arsenal
+13|Ihlas Bebou|FW|Togo|wiki=Ihlas Bebou
+14|Kevin Akpoguma|DF|Germany|wiki=Kevin Akpoguma|club=1899 Hoffenheim
+15|Timo Hübers|DF|Germany|wiki=Timo Hübers
+16|Sebastian Soto|FW|United States|wiki=Sebastian Soto (soccer, born 2000)
+17|Bobby Wood|FW|United States|wiki=Bobby Wood (soccer)|club=Hamburger SV
+18|Iver Fossum|MF|Norway|wiki=Iver Fossum
+19|Samuel Şahin-Radlinger|GK|Austria|wiki=Samuel Şahin-Radlinger
+21|Nicolai Müller|FW|Germany|wiki=Nicolai Müller|club=Eintracht Frankfurt
+22|Matthias Ostrzolek|DF|Germany|wiki=Matthias Ostrzolek
+23|Michael Esser|GK|Germany|wiki=Michael Esser
+24|Niclas Füllkrug|FW|Germany|wiki=Niclas Füllkrug
+25|Oliver Sorg|DF|Germany|wiki=Oliver Sorg
+26|Hendrik Weydandt|FW|Germany|wiki=Hendrik Weydandt
+27|Pirmin Schwegler|MF|Switzerland|wiki=Pirmin Schwegler
+28|Kevin Wimmer|DF|Austria|wiki=Kevin Wimmer|club=Stoke City
+29|Benjamin Hadžić|FW|Bosnia and Herzegovina|wiki=Benjamin Hadžić
+30|Leo Weinkauf|GK|Germany|wiki=Leo Weinkauf
+31|Waldemar Anton|DF|Germany|wiki=Waldemar Anton
+32|Mete Kaan Demir|MF|Turkey|wiki=Mete Kaan Demir
+33|Uffe Bech|FW|Denmark|wiki=Uffe Bech
+34|Tim Dierßen|MF|Germany|wiki=Tim Dierßen
+35|Florent Muslija|MF|Germany|wiki=Florent Muslija
+37|Noah Sarenren Bazee|FW|Nigeria|wiki=Noah Sarenren Bazee
+38|Tom Baller|FW|Germany
+39|Yousef Emghames|FW|Germany
+40|Linton Maina|MF|Germany|wiki=Linton Maina
+[loaned-out]
+8|Manuel Schmiedebach|MF|Germany|wiki=Manuel Schmiedebach|club=Union Berlin
+33|Mike-Steven Bähre|MF|Germany|wiki=Mike-Steven Bähre|club=Barnsley

@@ -1,0 +1,191 @@
+{
+  "season": "2000-01",
+  "competition": "premier-league",
+  "team": "everton",
+  "source": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Everton_F.C._season",
+  "verified": false,
+  "captain": "ph9dys",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ap73bq",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jhxb3z",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "n35c9w",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "ph9dys",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "r4eg2m",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "639ad5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "yxxstw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vsqca3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2ht9m9",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ryegch",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "eakwhw",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "zskb9y",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "tenfgy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jqppns",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "q6grsg",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "s2czhr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bc43b6",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "53pgzh",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "vqnafw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "m24m8s",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "sfjaeb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "64mkr4",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "6mb9gy",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "fx5x24",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "qzzjsp",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "6bgqhd",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "e52yw6",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "w4t73b",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "57p83x",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "ea4s54",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "7z5249",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "42cpap",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "p3cmjy",
+      "status": "left",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 23,
+      "player": "nxg2bs",
+      "status": "left",
+      "otherClub": "Blackburn Rovers",
+      "otherTeam": "blackburn-rovers"
+    },
+    {
+      "number": 27,
+      "player": "9jyywn",
+      "status": "left",
+      "otherClub": "Blackpool",
+      "otherTeam": "blackpool"
+    }
+  ]
+}

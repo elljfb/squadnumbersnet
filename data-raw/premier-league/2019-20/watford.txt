@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Watford_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Heurelho Gomes|GK|Brazil|wiki=Heurelho Gomes
+2|Daryl Janmaat|DF|Netherlands|wiki=Daryl Janmaat
+4|Craig Dawson|DF|England|wiki=Craig Dawson
+5|Sebastian Prödl|DF|Austria|wiki=Sebastian Prödl
+6|Adrian Mariappa|DF|Jamaica|wiki=Adrian Mariappa
+7|Gerard Deulofeu|FW|Spain|wiki=Gerard Deulofeu
+8|Tom Cleverley|MF|England|wiki=Tom Cleverley
+9|Troy Deeney|FW|England|wiki=Troy Deeney
+10|Danny Welbeck|FW|England|wiki=Danny Welbeck
+11|Adam Masina|DF|Italy|wiki=Adam Masina
+14|Nathaniel Chalobah|MF|England|wiki=Nathaniel Chalobah
+15|Craig Cathcart|DF|Northern Ireland|wiki=Craig Cathcart
+16|Abdoulaye Doucouré|MF|France|wiki=Abdoulaye Doucouré
+17|Adalberto Peñaranda|FW|Venezuela|wiki=Adalberto Peñaranda
+17|João Pedro|FW|Brazil|wiki=João Pedro (footballer, born 2001)
+18|Andre Gray|FW|England|wiki=Andre Gray
+19|Will Hughes|MF|England|wiki=Will Hughes
+20|Domingos Quina|MF|Portugal|wiki=Domingos Quina
+21|Kiko Femenía|DF|Spain|wiki=Kiko Femenía
+22|Isaac Success|FW|Nigeria|wiki=Isaac Success
+23|Ismaïla Sarr|FW|Senegal|wiki=Ismaïla Sarr
+24|Tom Dele-Bashiru|MF|Nigeria|wiki=Tom Dele-Bashiru
+25|José Holebas|DF|Greece|wiki=José Holebas
+26|Ben Foster|GK|England|wiki=Ben Foster (footballer)
+27|Christian Kabasele|DF|Belgium|wiki=Christian Kabasele
+29|Étienne Capoue|MF|France|wiki=Étienne Capoue
+33|Ignacio Pussetto|FW|Argentina|wiki=Ignacio Pussetto
+35|Daniel Bachmann|GK|Austria|wiki=Daniel Bachmann
+36|Dimitri Foulquier|DF|France|wiki=Dimitri Foulquier
+37|Roberto Pereyra|MF|Argentina|wiki=Roberto Pereyra
+40|Sam Dalby|FW|England|wiki=Sam Dalby
+41|Mason Barrett|DF|England|wiki=Mason Barrett
+42|Callum Whelan|MF|England|wiki=Callum Whelan
+44|Joseph Hungbo|MF|England|wiki=Joseph Hungbo
+46|Henry Wise|MF|England|wiki=Henry Wise (footballer)
+51|Bayli Spencer-Adams|DF|England|wiki=Bayli Spencer-Adams
+53|Kaylen Hinds|FW|England|wiki=Kaylen Hinds
+58|Jayden Bennetts|MF|England|wiki=Jayden Bennetts

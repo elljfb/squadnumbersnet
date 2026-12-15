@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_Wimbledon_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Neil Sullivan|GK|Scotland|wiki=Neil Sullivan
+2|Kenny Cunningham|DF|Republic of Ireland|wiki=Kenny Cunningham
+3|Alan Kimble|DF|England|wiki=Alan Kimble
+4|Chris Perry|DF|England|wiki=Chris Perry (English footballer)
+5|Dean Blackwell|DF|England|wiki=Dean Blackwell
+6|Ben Thatcher|DF|England|wiki=Ben Thatcher
+7|Ceri Hughes|MF|Wales|wiki=Ceri Hughes
+8|Robbie Earle|MF|Jamaica|wiki=Robbie Earle
+9|Efan Ekoku|FW|Nigeria|wiki=Efan Ekoku
+10|Andy Roberts|MF|England|wiki=Andy Roberts (footballer)
+11|Marcus Gayle|FW|Jamaica|wiki=Marcus Gayle
+12|Neal Ardley|MF|England|wiki=Neal Ardley
+13|Paul Heald|GK|England|wiki=Paul Heald
+14|Jon Goodman|FW|Republic of Ireland|wiki=Jon Goodman
+15|Carl Leaburn|FW|England|wiki=Carl Leaburn
+16|Michael Hughes|MF|Northern Ireland|wiki=Michael Hughes (footballer)
+17|Brian McAllister|DF|Scotland|wiki=Brian McAllister
+18|Mark Kennedy|MF|Republic of Ireland|wiki=Mark Kennedy (footballer, born 1976)
+19|Stewart Castledine|MF|England|wiki=Stewart Castledine
+20|Jason Euell|FW|England|wiki=Jason Euell
+21|Duncan Jupp|DF|Scotland|wiki=Duncan Jupp
+22|Andy Clarke|FW|England|wiki=Andy Clarke (footballer)
+23|Carl Cort|FW|England|wiki=Carl Cort
+24|Peter Fear|MF|England|wiki=Peter Fear
+25|Andy Pearce|DF|England|wiki=Andy Pearce
+26|Gareth Ainsworth|MF|England|wiki=Gareth Ainsworth
+27|Damien Francis|MF|England|wiki=Damien Francis
+28|Richard O'Connor|FW|England
+29|John Hartson|FW|Wales|wiki=John Hartson
+30|Peter Hawkins|DF|England|wiki=Peter Hawkins (footballer)
+31|Danny Hodges|DF|England|wiki=Danny Hodges (footballer)
+33|Brendan Murphy|GK|Republic of Ireland|wiki=Brendan Murphy (Meath footballer)
+35|Patrick Agyemang|FW|England|wiki=Patrick Agyemang (footballer, born 1980)
+[left]
+32|Morten Bakke|GK|Norway|wiki=Morten Bakke|club=Molde
+34|Brian Parkin|GK|England|wiki=Brian Parkin|club=Brighton & Hove Albion

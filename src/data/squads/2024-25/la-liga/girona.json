@@ -1,0 +1,175 @@
+{
+  "season": "2024-25",
+  "competition": "la-liga",
+  "team": "girona",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Girona_FC_season",
+  "verified": false,
+  "captain": "ykbg9c",
+  "entries": [
+    {
+      "number": 1,
+      "player": "nw2pdq",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6n458z",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "ykbg9c",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "k3hymn",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "hbqjmj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gxte2w",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "zmcezn",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xxz2wt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "tp9pw9",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7mkqfp",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 12,
+      "player": "3wsars",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 13,
+      "player": "hp33jx",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "vmmy5e",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 15,
+      "player": "yh4ycf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "4k2493",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kk7ynn",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "3g2h39",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fwrygr",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "r979sa",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 21,
+      "player": "cjwqfs",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "awat89",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "j2vg7k",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2dnpf5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ddpmka",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "svjsbq",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "dh8gj9",
+      "status": "loaned-out",
+      "otherClub": "Lommel"
+    },
+    {
+      "number": null,
+      "player": "trmbqt",
+      "status": "loaned-out",
+      "otherClub": "Oviedo",
+      "otherTeam": "oviedo"
+    },
+    {
+      "number": null,
+      "player": "79rbmp",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "dmakbr",
+      "status": "loaned-out",
+      "otherClub": "Cartagena"
+    },
+    {
+      "number": null,
+      "player": "saxvt2",
+      "status": "loaned-out",
+      "otherClub": "Mallorca",
+      "otherTeam": "mallorca"
+    }
+  ]
+}

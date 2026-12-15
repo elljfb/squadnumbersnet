@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_TSG_1899_Hoffenheim_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oliver Baumann|GK|Germany|wiki=Oliver Baumann
+3|Pavel Kadeřábek|DF|Czech Republic|wiki=Pavel Kadeřábek
+4|Ermin Bičakčić|DF|Bosnia and Herzegovina|wiki=Ermin Bičakčić
+5|Fabian Schär|DF|Switzerland|wiki=Fabian Schär
+6|Sebastian Rudy|MF|Germany|wiki=Sebastian Rudy
+8|Eugen Polanski|MF|Poland|wiki=Eugen Polanski
+9|Eduardo Vargas|FW|Chile|wiki=Eduardo Vargas
+10|Jonathan Schmid|MF|France|wiki=Jonathan Schmid
+11|Jiloan Hamad|MF|Sweden|wiki=Jiloan Hamad
+12|Tobias Strobl|DF|Germany|wiki=Tobias Strobl
+13|Jens Grahl|GK|Germany|wiki=Jens Grahl
+14|Tarik Elyounoussi|MF|Norway|wiki=Tarik Elyounoussi
+15|Jeremy Toljan|DF|Germany|wiki=Jeremy Toljan
+16|Pirmin Schwegler|MF|Switzerland|wiki=Pirmin Schwegler
+17|Steven Zuber|MF|Switzerland|wiki=Steven Zuber
+18|Nadiem Amiri|MF|Germany|wiki=Nadiem Amiri
+19|Mark Uth|FW|Germany|wiki=Mark Uth
+20|Kim Jin-su|DF|South Korea|wiki=Kim Jin-su
+21|Nicolai Rapp|DF|Germany|wiki=Nicolai Rapp
+22|Kevin Kurányi|FW|Germany|wiki=Kevin Kurányi
+25|Niklas Süle|DF|Germany|wiki=Niklas Süle
+28|Ádám Szalai|FW|Hungary|wiki=Ádám Szalai
+30|Philipp Ochs|FW|Germany|wiki=Philipp Ochs
+31|Kevin Volland|FW|Germany|wiki=Kevin Volland
+32|Benedikt Gimber|DF|Germany|wiki=Benedikt Gimber
+33|Alexander Stolz|GK|Germany|wiki=Alexander Stolz
+38|Kai Herdling|MF|Germany|wiki=Kai Herdling
+40|Joelinton|FW|Brazil|wiki=Joelinton
+-|Filip Malbašić|MF|Serbia|wiki=Filip Malbašić
+[left]
+-|Antonio Čolak|FW|Croatia|wiki=Antonio Čolak|club=1. FC Kaiserslautern
+-|Bruno Nazário|MF|Brazil|wiki=Bruno Nazário|club=Lechia Gdańsk
+-|Christoph Martschinko|DF|Austria|wiki=Christoph Martschinko|club=Austria Wien
+-|Felipe Pires|MF|Brazil|wiki=Felipe Pires|club=FSV Frankfurt
+-|Gabriel Silva|DF|Brazil|wiki=Gabriel Teixeira da Silva|club=Grêmio
+-|Guilherme Biteco|MF|Brazil|wiki=Guilherme Biteco|club=Santa Cruz
+-|In-Hyeok Park|FW|South Korea|wiki=In-Hyeok Park|club=FSV Frankfurt
+-|Janik Haberer|FW|Germany|wiki=Janik Haberer|club=VfL Bochum
+-|Joshua Mees|FW|Germany|wiki=Joshua Mees|club=SC Freiburg
+-|Junior Ponce|MF|Peru|wiki=Junior Ponce|club=Universidad San Martín
+-|Kevin Akpoguma|DF|Germany|wiki=Kevin Akpoguma|club=Fortuna Düsseldorf
+-|Marko Marić|GK|Croatia|wiki=Marko Marić (footballer, born 1996)|club=Lechia Gdańsk
+-|Marvin Schwäbe|GK|Germany|club=VfL Osnabrück

@@ -1,0 +1,247 @@
+{
+  "season": "2023-24",
+  "competition": "ligue-1",
+  "team": "psg",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Paris_Saint-Germain_FC_season",
+  "verified": false,
+  "captain": "yb4qpk",
+  "entries": [
+    {
+      "number": 1,
+      "player": "ghajhh",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "q9m5yc",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yb4qpk",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4fzzf8",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "x35nwy",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "4hyrdc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "m53b2y",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "gmwgzj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "9aqbwa",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "jps56c",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "bdtrw4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "yy34mt",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "tr7kg2",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fsyh52",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "eex38b",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dn34dp",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "6ndh2z",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ejgj33",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bjgdmk",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "vjj5he",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "24y4hh",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ac5has",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "fsbh3w",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "aqew46",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "fkxkpx",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "b7db2b",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "4pt2kg",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "7hs2ns",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "9vdhq9",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "wa5zm6",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "twnxft",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "pqy8em",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "hf4t8j",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "knnnr2",
+      "status": "loaned-out",
+      "otherClub": "Lorient",
+      "otherTeam": "lorient"
+    },
+    {
+      "number": null,
+      "player": "xjh9dy",
+      "status": "loaned-out",
+      "otherClub": "Auxerre",
+      "otherTeam": "auxerre"
+    },
+    {
+      "number": null,
+      "player": "4p3w6w",
+      "status": "loaned-out",
+      "otherClub": "Corinthians"
+    },
+    {
+      "number": null,
+      "player": "38fgts",
+      "status": "loaned-out",
+      "otherClub": "Al Sadd"
+    },
+    {
+      "number": null,
+      "player": "7j67nb",
+      "status": "loaned-out",
+      "otherClub": "Stade Lausanne Ouchy"
+    },
+    {
+      "number": null,
+      "player": "4jrkqw",
+      "status": "loaned-out",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": null,
+      "player": "99kcj3",
+      "status": "loaned-out",
+      "otherClub": "Dunkerque"
+    },
+    {
+      "number": null,
+      "player": "xrsrzs",
+      "status": "loaned-out",
+      "otherClub": "Wolverhampton Wanderers",
+      "otherTeam": "wolverhampton-wanderers"
+    },
+    {
+      "number": null,
+      "player": "wb97z6",
+      "status": "loaned-out",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": null,
+      "player": "atrw5w",
+      "status": "loaned-out",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": null,
+      "player": "3ypcn7",
+      "status": "loaned-out",
+      "otherClub": "RB Leipzig",
+      "otherTeam": "rb-leipzig"
+    }
+  ]
+}

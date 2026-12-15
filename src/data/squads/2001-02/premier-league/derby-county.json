@@ -1,0 +1,191 @@
+{
+  "season": "2001-02",
+  "competition": "premier-league",
+  "team": "derby-county",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Derby_County_F.C._season",
+  "verified": false,
+  "captain": "htwq2b",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9tfrp4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "463vc3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ezke7n",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "htwq2b",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "p4a4rd",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "z2dxjm",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jcjse8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "yapd79",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "edtvcf",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "p8n8fj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "7yktqs",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "c3kfp6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "22srr8",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "mgh949",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "pr97ck",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "v6sqwy",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "cyszkw",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "mph5hy",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "g6ttxt",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wyh6bs",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "bzm38z",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vfz9eh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "khgavs",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ch8xq3",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "j5ww9m",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "34x4jr",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "v9gy2j",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "t8n5y3",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "s27fv6",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "2nyyd2",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "bcf4xv",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "rxryzf",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "2w67tj",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "vwcf8f",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "hj7b66",
+      "status": "left"
+    },
+    {
+      "number": 27,
+      "player": "y6vetq",
+      "status": "left",
+      "otherClub": "Colchester United"
+    }
+  ]
+}

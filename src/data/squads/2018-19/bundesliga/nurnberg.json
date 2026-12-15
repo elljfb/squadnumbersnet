@@ -1,0 +1,161 @@
+{
+  "season": "2018-19",
+  "competition": "bundesliga",
+  "team": "nurnberg",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_1._FC_N%C3%BCrnberg_season",
+  "verified": false,
+  "captain": "x5gkmk",
+  "entries": [
+    {
+      "number": 1,
+      "player": "rwht3c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "j7qen8",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "mz8z33",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "22vybx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "g8qvf8",
+      "status": "squad",
+      "otherClub": "Werder Bremen",
+      "otherTeam": "werder-bremen"
+    },
+    {
+      "number": 9,
+      "player": "hz3m9h",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "q6c525",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "5hzrke",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2ycre2",
+      "status": "squad",
+      "otherClub": "Gent"
+    },
+    {
+      "number": 16,
+      "player": "rrg5w8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "v2bn4m",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "x5gkmk",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6js75q",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "b2vbmm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "x2334n",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "jz2r9j",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "28fy6g",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "7mcn2h",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "frwrzt",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bzcgct",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 28,
+      "player": "ar5p6c",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "gshh44",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "5vxzzb",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "vdbat4",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "j843ge",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "snb78q",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "qdgeyv",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "g53nvc",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 38,
+      "player": "4yymqv",
+      "status": "squad"
+    }
+  ]
+}

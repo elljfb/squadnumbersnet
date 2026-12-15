@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_1._FC_K%C3%B6ln_season
+# verified: false
+# captain: Milivoje Novaković
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Faryd Mondragón|GK|Colombia|wiki=Faryd Mondragón
+2|Mišo Brečko|DF|Slovenia|wiki=Mišo Brečko
+3|Youssef Mohamad|DF|Lebanon|wiki=Youssef Mohamad (footballer, born 1980)
+4|Marvin Matip|DF|Cameroon|wiki=Marvin Matip
+5|Ümit Özat|DF|Turkey|wiki=Ümit Özat
+6|Pierre Womé|DF|Cameroon|wiki=Pierre Womé
+7|Nemanja Vučićević|MF|Serbia|wiki=Nemanja Vučićević
+8|Matthias Scherz|FW|Germany|wiki=Matthias Scherz
+9|Manasseh Ishiaku|FW|Nigeria|wiki=Manasseh Ishiaku
+10|Thomas Broich|MF|Germany|wiki=Thomas Broich
+11|Milivoje Novaković|FW|Slovenia|wiki=Milivoje Novaković
+12|Petit|MF|Portugal|wiki=Petit (Portuguese footballer)
+13|Daniel Brosinski|DF|Germany|wiki=Daniel Brosinski
+14|Wilfried Sanou|MF|BUR|wiki=Wilfried Sanou
+17|Kevin Pezzoni|DF|Germany|wiki=Kevin Pezzoni
+18|Thomas Kessler|GK|Germany|wiki=Thomas Kessler (footballer)
+19|Adil Chihi|MF|Morocco|wiki=Adil Chihi
+21|Pedro Geromel|DF|Brazil|wiki=Pedro Geromel
+22|Fabrice Ehret|DF|France|wiki=Fabrice Ehret
+23|Kevin McKenna|DF|Canada|wiki=Kevin McKenna (soccer)
+24|Sergiu Radu|FW|Romania|wiki=Sergiu Radu
+26|Derek Boateng|MF|Ghana|wiki=Derek Boateng
+28|Carsten Cullmann|DF|Germany|wiki=Carsten Cullmann
+29|Taner Yalçın|MF|Germany|wiki=Taner Yalçın
+30|Michael Gardawski|MF|Germany|wiki=Michael Gardawski
+33|Michael Niedrig|MF|Germany|wiki=Michael Niedrig
+34|Miro Varvodić|GK|Croatia|wiki=Miro Varvodić
+40|Moritz Hartmann|FW|Germany|wiki=Moritz Hartmann
+45|Adam Matuszczyk|MF|Poland|wiki=Adam Matuszczyk
+-|Kevin Schöneberg|MF|Germany|wiki=Kevin Schöneberg
+-|Roda Antar|MF|Lebanon|wiki=Roda Antar
+-|Tobias Nickenig|DF|Germany|wiki=Tobias Nickenig

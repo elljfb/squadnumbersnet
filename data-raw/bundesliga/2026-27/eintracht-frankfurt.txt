@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/Eintracht_Frankfurt
+# verified: false
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Noah Atubolu|GK|Germany|wiki=Noah Atubolu|club=SC Freiburg
+2|Elias Baum|DF|Germany|wiki=Elias Baum
+3|Lilian Brassier|DF|Togo|wiki=Lilian Brassier
+4|Robin Koch|DF|Germany|wiki=Robin Koch
+5|Otávio|DF|Brazil|wiki=Otávio (footballer, born November 2005)
+6|Oscar Højlund|MF|Denmark|wiki=Oscar Højlund
+7|Ansgar Knauff|FW|Germany|wiki=Ansgar Knauff
+8|Farès Chaïbi|MF|Algeria|wiki=Farès Chaïbi
+9|Jonathan Burkardt|FW|Germany|wiki=Jonathan Burkardt
+11|Younes Ebnoutalib|FW|Germany|wiki=Younes Ebnoutalib
+15|Noël Aséko|MF|Germany|wiki=Noël Aséko
+20|Ritsu Dōan|FW|Japan|wiki=Ritsu Dōan
+22|Timothy Chandler|DF|United States|wiki=Timothy Chandler
+23|Niko Iličević|MF|Germany|wiki=Niko Iličević
+25|Raphael Onyedika|MF|Nigeria|wiki=Raphael Onyedika
+26|Keita Kosugi|DF|Japan|wiki=Keita Kosugi
+27|Mario Götze|MF|Germany|wiki=Mario Götze
+29|Ayoube Amaimouni|FW|Morocco|wiki=Ayoube Amaimouni
+31|Love Arrhov|MF|Sweden|wiki=Love Arrhov
+33|Jens Grahl|GK|Germany|wiki=Jens Grahl
+34|Nnamdi Collins|DF|Germany|wiki=Nnamdi Collins
+35|Malik Pimpong|FW|Denmark|wiki=Malik Pimpong
+37|Jeremiaha Maluze|DF|Germany|wiki=Jeremiaha Maluze
+39|Amil Šiljević|GK|Bosnia and Herzegovina|wiki=Amil Šiljević
+40|Kauã Santos|GK|Brazil|wiki=Kauã Santos
+42|Can Uzun|FW|Turkey|wiki=Can Uzun
+44|Jessic Ngankam|FW|Germany|wiki=Jessic Ngankam
+[left]
+-|Alexander Staff|FW|Germany|wiki=Alexander Staff|club=1. FC Saarbrücken
+-|Arthur Theate|DF|Belgium|wiki=Arthur Theate|club=Bologna
+-|Elye Wahi|FW|Ivory Coast|wiki=Elye Wahi|club=Nice
+-|Fousseny Doumbia|DF|Mali|wiki=Fousseny Doumbia|club=Energie Cottbus
+-|Hugo Larsson|MF|Sweden|wiki=Hugo Larsson (footballer)|club=Fulham
+-|Jean-Mattéo Bahoya|FW|France|wiki=Jean-Mattéo Bahoya|club=Leeds United
+-|Krisztián Lisztes|MF|Hungary|wiki=Krisztián Lisztes (footballer, born 2005)|club=Ferencváros
+-|Niels Nkounkou|DF|France|wiki=Niels Nkounkou|club=Nice
+-|Noel Futkeu|FW|Germany|wiki=Noel Futkeu|club=SV Elversberg
+-|Ouassim Karada|DF|Germany|wiki=Ouassim Karada|club=Hansa Rostock

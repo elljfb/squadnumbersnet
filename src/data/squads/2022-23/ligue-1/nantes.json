@@ -1,0 +1,155 @@
+{
+  "season": "2022-23",
+  "competition": "ligue-1",
+  "team": "nantes",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_FC_Nantes_season",
+  "verified": false,
+  "captain": "cfnhj4",
+  "entries": [
+    {
+      "number": 1,
+      "player": "cfnhj4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "sk4jag",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "v4zzdg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "dq6dz7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qbyc7v",
+      "status": "squad",
+      "otherClub": "Nice",
+      "otherTeam": "nice"
+    },
+    {
+      "number": 8,
+      "player": "xd9cgk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "z5jesb",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ne3ge2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8w8y3y",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "rar352",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "v4csf2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8jkffn",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ndz37t",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "p8vqyj",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "8ymhyd",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "bdpz5m",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "gdmgre",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "39sa28",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "zdpp2v",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "wa8xse",
+      "status": "squad",
+      "otherClub": "Galatasaray"
+    },
+    {
+      "number": 38,
+      "player": "cqg7j8",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 93,
+      "player": "nwtj7a",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "v6vdpq",
+      "status": "squad",
+      "otherClub": "Nice",
+      "otherTeam": "nice"
+    },
+    {
+      "number": 53,
+      "player": "xnwzy2",
+      "status": "loaned-out",
+      "otherClub": "SO Cholet"
+    },
+    {
+      "number": null,
+      "player": "ys6hqj",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "g6xhvb",
+      "status": "loaned-out",
+      "otherClub": "Stade Briochin"
+    },
+    {
+      "number": null,
+      "player": "h7kgwp",
+      "status": "loaned-out",
+      "otherClub": "Le Puy"
+    }
+  ]
+}

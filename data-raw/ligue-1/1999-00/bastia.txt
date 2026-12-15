@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_SC_Bastia_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Eric Durand|GK|France|wiki=Eric Durand
+2|Patrick Valery|DF|France|wiki=Patrick Valery
+3|Morlaye Soumah|DF|Guinea|wiki=Morlaye Soumah
+4|Patrick Moreau|DF|France|wiki=Patrick Moreau
+5|Christophe Deguerville|DF|France|wiki=Christophe Deguerville
+6|Lilian Nalis|MF|France|wiki=Lilian Nalis
+7|Piotr Świerczewski|MF|Poland|wiki=Piotr Świerczewski
+8|Dan Petersen|FW|Denmark|wiki=Dan Petersen
+9|Frédéric Née|FW|France|wiki=Frédéric Née
+10|Yann Lachuer|MF|France|wiki=Yann Lachuer
+11|Pierre-Yves André|FW|France|wiki=Pierre-Yves André
+12|José Clayton|DF|Tunisia|wiki=José Clayton
+14|Frédéric Mendy|DF|France|wiki=Frédéric Mendy (footballer, born 1973)
+15|Franck Jurietti|DF|France|wiki=Franck Jurietti
+16|Ali Boumnijel|GK|Tunisia|wiki=Ali Boumnijel
+17|Franck Matingou|DF|France|wiki=Franck Matingou
+18|Prince Daye|FW|Liberia|wiki=Prince Daye
+19|Pierre Laurent|FW|France|wiki=Pierre Laurent (footballer)
+20|Laurent Casanova|MF|France|wiki=Laurent Casanova (footballer)
+21|Cyril Eboki-Poh|FW|France|wiki=Cyril Eboki-Poh
+22|Hervé Anziani|MF|France|wiki=Hervé Anziani
+24|Paul Essola|MF|Cameroon|wiki=Paul Essola
+25|Stéphane Odet|MF|France|wiki=Stéphane Odet
+26|Zoumana Camara|DF|France|wiki=Zoumana Camara
+27|Ousmane Soumah|FW|France|wiki=Ousmane Soumah
+29|Pascal Berenguer|MF|France|wiki=Pascal Berenguer
+30|Nicolas Penneteau|GK|France|wiki=Nicolas Penneteau
+-|Benjamin Ajiboye|MF|Nigeria|wiki=Benjamin Ajiboye

@@ -1,0 +1,196 @@
+{
+  "season": "2021-22",
+  "competition": "ligue-1",
+  "team": "clermont",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Clermont_Foot_season",
+  "verified": false,
+  "captain": "b5453s",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9c9mcv",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zbj28e",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "mkzbh4",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "cj86a7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "4cckrx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jhbghj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "pzq83a",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "tgt6df",
+      "status": "squad",
+      "otherClub": "OGC Nice"
+    },
+    {
+      "number": 11,
+      "player": "bk6zgf",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "cccer8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9tpgd3",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "k9pevg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jn76g7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ehxsye",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "a7tj9y",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "c967k3",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "b5453s",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "57526x",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "q27rqy",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "pw9xgr",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "fycgxp",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "87pra4",
+      "status": "squad",
+      "otherClub": "FC Lorient"
+    },
+    {
+      "number": 27,
+      "player": "zn7q6d",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "nqf8tt",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "p2gsvb",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "yhywpf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "bnr92y",
+      "status": "loaned-out",
+      "otherClub": "Orléans"
+    },
+    {
+      "number": null,
+      "player": "m7m6gm",
+      "status": "loaned-out",
+      "otherClub": "Swift Hesperange"
+    },
+    {
+      "number": null,
+      "player": "5nxpa4",
+      "status": "loaned-out",
+      "otherClub": "Austria Lustenau"
+    },
+    {
+      "number": null,
+      "player": "ckayj3",
+      "status": "loaned-out",
+      "otherClub": "Austria Lustenau"
+    },
+    {
+      "number": null,
+      "player": "gka2fz",
+      "status": "loaned-out",
+      "otherClub": "Austria Lustenau"
+    },
+    {
+      "number": null,
+      "player": "nbsxak",
+      "status": "loaned-out",
+      "otherClub": "SC Bastia"
+    },
+    {
+      "number": null,
+      "player": "ytc4wf",
+      "status": "loaned-out",
+      "otherClub": "Austria Lustenau"
+    },
+    {
+      "number": null,
+      "player": "hgkraz",
+      "status": "loaned-out",
+      "otherClub": "Stade Lausanne Ouchy"
+    },
+    {
+      "number": null,
+      "player": "fx6ms2",
+      "status": "loaned-out",
+      "otherClub": "Quevilly-Rouen"
+    }
+  ]
+}

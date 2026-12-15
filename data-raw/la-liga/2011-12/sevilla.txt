@@ -1,0 +1,28 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Sevilla_FC_season
+# verified: false
+# captain: Andrés Palop
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Andrés Palop|GK|Spain|wiki=Andrés Palop
+2|Federico Fazio|DF|Argentina|wiki=Federico Fazio
+3|Fernando Navarro|DF|Spain|wiki=Fernando Navarro (Spanish footballer)
+6|Emir Spahić|DF|Bosnia and Herzegovina|wiki=Emir Spahić
+7|Jesús Navas|MF|Spain|wiki=Jesús Navas
+8|Gary Medel|MF|Chile|wiki=Gary Medel
+9|Álvaro Negredo|FW|Spain|wiki=Álvaro Negredo
+10|Diego Perotti|MF|Argentina|wiki=Diego Perotti
+11|Ivan Rakitić|MF|Croatia|wiki=Ivan Rakitić
+12|Frédéric Kanouté|FW|Mali|wiki=Frédéric Kanouté
+13|Javi Varas|GK|Spain|wiki=Javi Varas
+14|Julien Escudé|DF|France|wiki=Julien Escudé
+15|Piotr Trochowski|MF|Germany|wiki=Piotr Trochowski
+16|José Campaña|MF|Spain|wiki=José Campaña
+17|Tiberio Guarente|MF|Italy|wiki=Tiberio Guarente
+19|Antonio Luna|DF|Spain|wiki=Antonio Luna (footballer)
+20|Manu|FW|Spain|wiki=Manu del Moral
+21|José Antonio Reyes|MF|Spain|wiki=José Antonio Reyes
+23|Coke|DF|Spain|wiki=Coke (footballer)
+24|Tom De Mul|MF|Belgium|wiki=Tom De Mul
+25|Baba Diawara|FW|Senegal|wiki=Baba Diawara
+26|Luis Alberto|FW|Spain|wiki=Luis Alberto (footballer, born 1992)
+31|Cala|DF|Spain|wiki=Cala (footballer, born 1989)

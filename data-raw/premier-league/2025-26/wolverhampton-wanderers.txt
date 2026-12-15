@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Wolverhampton_Wanderers_F.C._season
+# verified: false
+# captain: José Sá
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|José Sá|GK|Portugal|wiki=José Sá
+2|Matt Doherty|DF|Republic of Ireland|wiki=Matt Doherty (footballer, born 1992)
+3|Hugo Bueno|DF|Spain|wiki=Hugo Bueno (footballer, born 2002)
+4|Santiago Bueno|DF|Uruguay|wiki=Santiago Bueno
+5|Marshall Munetsi|MF|Zimbabwe|wiki=Marshall Munetsi
+6|David Møller Wolfe|DF|Norway|wiki=David Møller Wolfe
+7|André|MF|Brazil|wiki=André (footballer, born 2001)
+8|João Gomes|MF|Brazil|wiki=João Gomes (footballer, born 2001)
+9|Adam Armstrong|FW|England|wiki=Adam Armstrong (footballer)
+9|Jørgen Strand Larsen|FW|Norway|wiki=Jørgen Strand Larsen
+10|Jhon Arias|FW|Colombia|wiki=Jhon Arias (footballer)
+11|Hwang Hee-chan|FW|South Korea|wiki=Hwang Hee-chan
+12|Emmanuel Agbadou|DF|Ivory Coast|wiki=Emmanuel Agbadou
+14|Tolu Arokodare|FW|Nigeria|wiki=Tolu Arokodare
+15|Yerson Mosquera|DF|Colombia|wiki=Yerson Mosquera
+17|Pedro Lima|DF|Brazil|wiki=Pedro Lima (footballer, born 2006)
+18|Saša Kalajdžić|MF|Austria|wiki=Saša Kalajdžić
+21|Rodrigo Gomes|FW|Portugal|wiki=Rodrigo Gomes
+23|Tawanda Chirewa|MF|Zimbabwe|wiki=Tawanda Chirewa
+24|Toti Gomes|DF|Portugal|wiki=Toti Gomes
+25|Dan Bentley|GK|England|wiki=Dan Bentley (footballer)
+26|Ki-Jana Hoever|DF|Netherlands|wiki=Ki-Jana Hoever
+27|Jean‐Ricner Bellegarde|MF|Haiti|wiki=Jean‐Ricner Bellegarde
+28|Fer López|MF|Spain|wiki=Fer López
+30|Enso González|FW|Paraguay|wiki=Enso González
+31|Sam Johnstone|GK|England|wiki=Sam Johnstone
+36|Mateus Mané|FW|Portugal|wiki=Mateus Mané
+37|Ladislav Krejčí|DF|Czech Republic|wiki=Ladislav Krejčí (footballer, born 1999)|club=Girona
+38|Jackson Tchatchoua|DF|Cameroon|wiki=Jackson Tchatchoua
+47|Angel Gomes|MF|England|wiki=Angel Gomes|club=Marseille
+50|Jerome Abbey|MF|England|wiki=Jerome Abbey
+74|Tom Edozie|FW|England|wiki=Tom Edozie
+[loaned-out]
+6|Boubacar Traoré|MF|Mali|wiki=Boubacar Traoré (footballer, born 2001)|club=Metz
+20|Tommy Doyle|MF|England|wiki=Tommy Doyle (footballer, born 2001)|club=Birmingham City
+33|Nigel Lonwijk|DF|Netherlands|wiki=Nigel Lonwijk|club=Luton Town
+34|Nasser Djiga|DF|Burkina Faso|wiki=Nasser Djiga|club=Rangers

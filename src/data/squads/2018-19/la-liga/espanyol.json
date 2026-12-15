@@ -1,0 +1,144 @@
+{
+  "season": "2018-19",
+  "competition": "la-liga",
+  "team": "espanyol",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_RCD_Espanyol_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "26bzsw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "73wwc8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ne6zvt",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "v7kknv",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "j83v4z",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "j9ct7p",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jp6vn9",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "y6h93s",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wr92fb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jkdj3g",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "vtfkns",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "e6fxms",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8zme7c",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zhz6bg",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "349na2",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "k3hymn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ftyys2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "tfn5kh",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ghfw32",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "kyqewh",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "h4d4ay",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ahc7fq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wea8ck",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "wj8b2n",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "sb86wa",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "x65tqg",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8fe747",
+      "status": "squad"
+    }
+  ]
+}

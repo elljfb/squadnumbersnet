@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_West_Ham_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Łukasz Fabiański|GK|Poland|wiki=Łukasz Fabiański
+3|Aaron Cresswell|DF|England|wiki=Aaron Cresswell
+4|Fabián Balbuena|DF|Paraguay|wiki=Fabián Balbuena
+5|Pablo Zabaleta|DF|Argentina|wiki=Pablo Zabaleta
+7|Andriy Yarmolenko|FW|Ukraine|wiki=Andriy Yarmolenko
+8|Felipe Anderson|FW|Brazil|wiki=Felipe Anderson
+9|Javier Hernández|FW|Mexico|wiki=Javier Hernández
+10|Manuel Lanzini|FW|Argentina|wiki=Manuel Lanzini
+11|Robert Snodgrass|MF|Scotland|wiki=Robert Snodgrass
+13|Roberto|GK|Spain|wiki=Roberto Jiménez Gago
+15|Carlos Sánchez|MF|Colombia|wiki=Carlos Sánchez (Colombian footballer)
+16|Mark Noble|MF|England|wiki=Mark Noble
+17|Jarrod Bowen|FW|England|wiki=Jarrod Bowen
+18|Pablo Fornals|MF|Spain|wiki=Pablo Fornals
+19|Jack Wilshere|MF|England|wiki=Jack Wilshere
+21|Angelo Ogbonna|DF|Italy|wiki=Angelo Ogbonna
+22|Sébastien Haller|FW|France|wiki=Sébastien Haller
+23|Issa Diop|DF|France|wiki=Issa Diop (footballer)
+24|Ryan Fredericks|DF|England|wiki=Ryan Fredericks
+25|David Martin|GK|England|wiki=David Martin (footballer, born 1986)
+26|Arthur Masuaku|DF|DR Congo|wiki=Arthur Masuaku
+27|Albian Ajeti|FW|Switzerland|wiki=Albian Ajeti
+28|Tomáš Souček|MF|Czech Republic|wiki=Tomáš Souček
+30|Michail Antonio|FW|England|wiki=Michail Antonio
+35|Darren Randolph|GK|Republic of Ireland|wiki=Darren Randolph
+37|Nathan Holland|MF|England|wiki=Nathan Holland
+41|Declan Rice|MF|England|wiki=Declan Rice
+52|Jeremy Ngakia|DF|England|wiki=Jeremy Ngakia
+53|Ben Johnson|DF|England|wiki=Ben Johnson (footballer, born 2000)
+54|Conor Coventry|MF|Republic of Ireland|wiki=Conor Coventry

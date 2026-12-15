@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Marquinhos
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Keylor Navas|GK|Costa Rica|wiki=Keylor Navas
+2|Achraf Hakimi|DF|Morocco|wiki=Achraf Hakimi
+3|Presnel Kimpembe|DF|France|wiki=Presnel Kimpembe
+4|Sergio Ramos|DF|Spain|wiki=Sergio Ramos
+5|Marquinhos|DF|Brazil|wiki=Marquinhos
+6|Marco Verratti|MF|Italy|wiki=Marco Verratti
+7|Kylian Mbappé|FW|France|wiki=Kylian Mbappé
+8|Leandro Paredes|MF|Argentina|wiki=Leandro Paredes
+9|Mauro Icardi|FW|Argentina|wiki=Mauro Icardi
+10|Neymar|FW|Brazil|wiki=Neymar
+11|Ángel Di María|MF|Argentina|wiki=Ángel Di María
+12|Rafinha|MF|Brazil|wiki=Rafinha (footballer, born February 1993)
+14|Juan Bernat|DF|Spain|wiki=Juan Bernat
+15|Danilo Pereira|MF|Portugal|wiki=Danilo Pereira
+16|Sergio Rico|GK|Spain|wiki=Sergio Rico
+17|Colin Dagba|DF|France|wiki=Colin Dagba
+18|Georginio Wijnaldum|MF|Netherlands|wiki=Georginio Wijnaldum
+19|Pablo Sarabia|MF|Spain|wiki=Pablo Sarabia
+20|Layvin Kurzawa|DF|France|wiki=Layvin Kurzawa
+21|Ander Herrera|MF|Spain|wiki=Ander Herrera
+22|Abdou Diallo|DF|Senegal|wiki=Abdou Diallo
+23|Julian Draxler|MF|Germany|wiki=Julian Draxler
+24|Thilo Kehrer|DF|Germany|wiki=Thilo Kehrer
+25|Nuno Mendes|DF|Portugal|wiki=Nuno Mendes (footballer, born 2002)|club=Sporting CP
+27|Idrissa Gueye|MF|Senegal|wiki=Idrissa Gueye
+28|Éric Junior Dina Ebimbe|MF|France|wiki=Éric Junior Dina Ebimbe
+29|Arnaud Kalimuendo|FW|France|wiki=Arnaud Kalimuendo
+30|Lionel Messi|FW|Argentina|wiki=Lionel Messi
+31|El Chadaille Bitshiabu|DF|France|wiki=El Chadaille Bitshiabu
+32|Teddy Alloh|DF|France|wiki=Teddy Alloh
+33|Djeidi Gassama|MF|France|wiki=Djeidi Gassama
+33|Sekou Yansané|FW|France|wiki=Sekou Yansané
+34|Xavi Simons|MF|Netherlands|wiki=Xavi Simons
+35|Ismaël Gharbi|MF|France|wiki=Ismaël Gharbi
+38|Edouard Michut|MF|France|wiki=Edouard Michut
+39|Nathan Bitumazala|MF|France|wiki=Nathan Bitumazala
+40|Denis Franchi|GK|Italy|wiki=Denis Franchi
+50|Gianluigi Donnarumma|GK|Italy|wiki=Gianluigi Donnarumma
+60|Alexandre Letellier|GK|France|wiki=Alexandre Letellier
+[loaned-out]
+-|Alphonse Areola|GK|France|wiki=Alphonse Areola|club=West Ham United
+-|Kenny Nagera|FW|France|wiki=Kenny Nagera|club=Avranches
+-|Marcin Bułka|GK|Poland|wiki=Marcin Bułka|club=Nice
+-|Thierno Baldé|DF|France|wiki=Thierno Baldé|club=Le Havre
+-|Timothée Pembélé|DF|France|wiki=Timothée Pembélé|club=Bordeaux

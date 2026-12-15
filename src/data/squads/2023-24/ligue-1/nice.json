@@ -1,0 +1,212 @@
+{
+  "season": "2023-24",
+  "competition": "ligue-1",
+  "team": "nice",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_OGC_Nice_season",
+  "verified": false,
+  "captain": "g2gyc3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "43p2qr",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "43mtfe",
+      "status": "squad",
+      "otherClub": "Beşiktaş"
+    },
+    {
+      "number": 4,
+      "player": "g2gyc3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "6q9s7s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6zajaa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "btbgzh",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "39q43w",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "bzdw53",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mbp5fd",
+      "status": "squad",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": 15,
+      "player": "6hhqxd",
+      "status": "squad",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 16,
+      "player": "jh5h97",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "vgnbm4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wc2q6w",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gfkaw8",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "89ttkh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "p2zv4j",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "g4tq5b",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "fszy45",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jvp62s",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "csqmqc",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "dyqejj",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7sdqjv",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "qbyc7v",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "6twfhk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "yh8kvs",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "t2m7de",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "hg2zhp",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "rrdtny",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "hvt3dn",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "zzjdmn",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "pj5xpx",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "y7dja6",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "s4dne4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7hbzdk",
+      "status": "loaned-out",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    },
+    {
+      "number": null,
+      "player": "mxah5v",
+      "status": "loaned-out",
+      "otherClub": "Avranches"
+    },
+    {
+      "number": null,
+      "player": "krx4j3",
+      "status": "loaned-out",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": null,
+      "player": "sbgnba",
+      "status": "loaned-out",
+      "otherClub": "Lausanne-Sport"
+    },
+    {
+      "number": null,
+      "player": "yhpbdp",
+      "status": "loaned-out",
+      "otherClub": "Arouca"
+    }
+  ]
+}

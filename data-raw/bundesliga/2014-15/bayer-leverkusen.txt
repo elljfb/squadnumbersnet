@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Bayer_04_Leverkusen_season
+# verified: false
+# captain: Simon Rolfes
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+3|Stefan Reinartz|MF|Germany|wiki=Stefan Reinartz
+4|Philipp Wollscheid|DF|Germany|wiki=Philipp Wollscheid
+5|Emir Spahić|DF|Bosnia and Herzegovina|wiki=Emir Spahić
+6|Simon Rolfes|MF|Germany|wiki=Simon Rolfes
+7|Son Heung-min|FW|South Korea|wiki=Son Heung-min
+8|Lars Bender|MF|Germany|wiki=Lars Bender
+9|Josip Drmić|FW|Switzerland|wiki=Josip Drmić
+10|Hakan Çalhanoğlu|MF|Turkey|wiki=Hakan Çalhanoğlu
+11|Stefan Kießling|FW|Germany|wiki=Stefan Kießling
+13|Roberto Hilbert|DF|Germany|wiki=Roberto Hilbert
+14|Kyriakos Papadopoulos|DF|Greece|wiki=Kyriakos Papadopoulos
+15|Levin Öztunalı|MF|Germany|wiki=Levin Öztunalı
+16|Tin Jedvaj|DF|Croatia|wiki=Tin Jedvaj|club=Roma
+17|Sebastian Boenisch|DF|Poland|wiki=Sebastian Boenisch
+18|Wendell|DF|Brazil|wiki=Wendell (footballer, born 1993)
+19|Julian Brandt|MF|Germany|wiki=Julian Brandt
+21|Ömer Toprak|DF|Turkey|wiki=Ömer Toprak
+22|David Yelldell|GK|United States|wiki=David Yelldell
+23|Robbie Kruse|MF|Australia|wiki=Robbie Kruse
+25|Dario Krešić|GK|Croatia|wiki=Dario Krešić
+26|Giulio Donati|DF|Italy|wiki=Giulio Donati
+27|Gonzalo Castro|MF|Germany|wiki=Gonzalo Castro
+35|Vladlen Yurchenko|MF|Ukraine|wiki=Vladlen Yurchenko
+36|Niklas Lomb|GK|Germany|wiki=Niklas Lomb
+37|Maximilian Wagener|MF|Germany|wiki=Maximilian Wagener
+38|Karim Bellarabi|MF|Germany|wiki=Karim Bellarabi
+[left]
+-|Arkadiusz Milik|FW|Poland|wiki=Arkadiusz Milik|club=Ajax
+-|Dominik Kohr|MF|Germany|wiki=Dominik Kohr|club=FC Augsburg
+-|Joel Pohjanpalo|MF|Finland|wiki=Joel Pohjanpalo|club=Fortuna Düsseldorf
+-|Kostas Stafylidis|DF|Greece|wiki=Kostas Stafylidis|club=Fulham
+-|Malcolm Cacutalua|DF|Germany|club=Greuther Fürth
+-|Ryu Seung-woo|MF|South Korea|wiki=Ryu Seung-woo|club=Eintracht Braunschweig

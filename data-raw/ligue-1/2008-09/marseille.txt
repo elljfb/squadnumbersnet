@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Olympique_de_Marseille_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rudy Riou|GK|France|wiki=Rudy Riou
+2|Renato Civelli|DF|Argentina|wiki=Renato Civelli
+3|Taye Taiwo|DF|Nigeria|wiki=Taye Taiwo
+4|Julien Rodriguez|DF|France|wiki=Julien Rodriguez
+5|Hilton|DF|Brazil|wiki=Vitorino Hilton
+6|Karim Ziani|MF|Algeria|wiki=Karim Ziani
+7|Benoît Cheyrou|MF|France|wiki=Benoît Cheyrou
+8|Tyrone Mears|DF|England|wiki=Tyrone Mears|club=Derby County
+9|Brandão|FW|Brazil|wiki=Brandão (footballer, born 1980)
+10|Boudewijn Zenden|MF|Netherlands|wiki=Boudewijn Zenden
+11|Mamadou Niang|FW|Senegal|wiki=Mamadou Niang
+12|Charles Kaboré|MF|Burkina Faso|wiki=Charles Kaboré
+14|Bakari Koné|MF|Ivory Coast|wiki=Bakari Koné
+15|Ronald Zubar|DF|Guadeloupe|wiki=Ronald Zubar
+16|Hilaire Muñoz|GK|France|wiki=Hilaire Muñoz
+17|Mamadou Samassa|FW|Mali|wiki=Mamadou Samassa (footballer, born 1986)
+19|Lorik Cana|MF|Albania|wiki=Lorik Cana
+20|Hatem Ben Arfa|MF|France|wiki=Hatem Ben Arfa
+22|Sylvain Wiltord|MF|France|wiki=Sylvain Wiltord
+23|Modeste M'bami|MF|Cameroon|wiki=Modeste M'bami
+24|Laurent Bonnart|DF|France|wiki=Laurent Bonnart
+26|Mohamed Amine Dennoun|MF|France
+28|Mathieu Valbuena|MF|France|wiki=Mathieu Valbuena
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda
+31|Guy Gnabouyou|FW|France|wiki=Guy Gnabouyou
+40|Dmytro Nepohodov|GK|Ukraine|wiki=Dmytro Nepohodov
+[left]
+8|André Ayew|FW|Ghana|wiki=André Ayew|club=Lorient
+9|Djibril Cissé|FW|France|wiki=Djibril Cissé|club=Sunderland
+13|Leyti N'Diaye|DF|Senegal|wiki=Leyti N'Diaye|club=AC Ajaccio
+17|Salim Arrache|MF|Algeria|wiki=Salim Arrache|club=Stade de Reims
+18|Elliot Grandin|MF|France|wiki=Elliot Grandin|club=GF38
+21|Miloš Krstić|MF|Serbia|wiki=Miloš Krstić (footballer, born 1987)|club=AC Ajaccio
+22|Amin Erbati|DF|Morocco|wiki=Amin Erbati|club=Al Wahda
+25|Boštjan Cesar|DF|Slovenia|wiki=Boštjan Cesar|club=AC Ajaccio
+27|Pape M'Bow|DF|Senegal|wiki=Pape M'Bow|club=Cannes
+29|Fabrice Begeorgi|DF|France|wiki=Fabrice Begeorgi|club=SV Werder Bremen II
+32|Gaël Givet|DF|France|wiki=Gaël Givet|club=Blackburn Rovers

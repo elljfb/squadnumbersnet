@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Borussia_Dortmund_season
+# verified: false
+# captain: Sebastian Kehl
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Roman Weidenfeller|GK|Germany|wiki=Roman Weidenfeller
+4|Neven Subotić|DF|Serbia|wiki=Neven Subotić
+5|Sebastian Kehl|MF|Germany|wiki=Sebastian Kehl
+7|Tinga|MF|Brazil|wiki=Tinga (footballer, born 1978)
+8|Nuri Şahin|MF|Turkey|wiki=Nuri Şahin
+9|Nelson Valdez|FW|Paraguay|wiki=Nelson Valdez
+10|Mohamed Zidan|FW|Egypt|wiki=Mohamed Zidan
+11|Dimitar Rangelov|FW|Bulgaria|wiki=Dimitar Rangelov
+13|Damien Le Tallec|MF|France|wiki=Damien Le Tallec
+14|Markus Feulner|MF|Germany|wiki=Markus Feulner
+15|Mats Hummels|DF|Germany|wiki=Mats Hummels
+16|Jakub Błaszczykowski|MF|Poland|wiki=Jakub Błaszczykowski
+17|Dedê|DF|Brazil|wiki=Dedé (footballer, born 1978)
+18|Lucas Barrios|FW|Paraguay|wiki=Lucas Barrios
+19|Kevin Großkreutz|DF|Germany|wiki=Kevin Großkreutz
+20|Marc Ziegler|GK|Germany|wiki=Marc Ziegler
+21|Uwe Hünemeier|DF|Germany|wiki=Uwe Hünemeier
+22|Sven Bender|MF|Germany|wiki=Sven Bender
+23|Christopher Kullmann|FW|Germany|wiki=Christopher Kullmann
+25|Patrick Owomoyela|DF|Germany|wiki=Patrick Owomoyela
+26|Daniel Ginczek|FW|Germany|wiki=Daniel Ginczek
+27|Felipe Santana|DF|Brazil|wiki=Felipe Santana
+28|Sebastian Tyrała|MF|Poland|wiki=Sebastian Tyrała
+29|Marcel Schmelzer|DF|Germany|wiki=Marcel Schmelzer
+30|Tamás Hajnal|MF|Hungary|wiki=Tamás Hajnal
+31|Mario Götze|MF|Germany|wiki=Mario Götze
+33|David Vržogić|DF|Germany|wiki=David Vržogić
+34|Bajram Sadrijaj|FW|Germany|wiki=Bajram Sadrijaj
+36|Yasin Öztekin|MF|Germany|wiki=Yasin Öztekin
+39|Marco Stiepermann|MF|Germany|wiki=Marco Stiepermann
+40|Marcel Höttecke|GK|Germany|wiki=Marcel Höttecke
+41|Johannes Focher|GK|Germany|wiki=Johannes Focher
+44|Marc Hornschuh|DF|Germany|wiki=Marc Hornschuh
+45|Julian Koch|MF|Germany|wiki=Julian Koch
+[left]
+6|Florian Kringe|MF|Germany|wiki=Florian Kringe|club=Hertha Berlin

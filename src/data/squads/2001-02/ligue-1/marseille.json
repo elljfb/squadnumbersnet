@@ -1,0 +1,211 @@
+{
+  "season": "2001-02",
+  "competition": "ligue-1",
+  "team": "marseille",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Olympique_de_Marseille_season",
+  "verified": false,
+  "captain": "gv2nv7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "5bqcjf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "r3dhvp",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "p78vpd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8egt3z",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "299hwj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "evjnwz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "stb78e",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ng2f7w",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 9,
+      "player": "gq2fzc",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "das6rx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2e5drh",
+      "status": "squad",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": 12,
+      "player": "thd39x",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "n9bbwy",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 14,
+      "player": "bd2t8g",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "c46wdx",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 16,
+      "player": "gx826k",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "dmfsyp",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "gv2nv7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "83aqvc",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3zspzy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "tk8kwv",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4bbxdj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "83msvq",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "7wvmcp",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 25,
+      "player": "tsvgwb",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "gjn9bs",
+      "status": "squad",
+      "otherClub": "Nantes",
+      "otherTeam": "nantes"
+    },
+    {
+      "number": 28,
+      "player": "3rtyys",
+      "status": "squad",
+      "otherClub": "Corinthians"
+    },
+    {
+      "number": 29,
+      "player": "fqwsbv",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 30,
+      "player": "gt9knb",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "vckcmf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "pe3wvp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "nprjx4",
+      "status": "left",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 21,
+      "player": "5zd6z9",
+      "status": "left",
+      "otherClub": "Lens",
+      "otherTeam": "lens"
+    },
+    {
+      "number": 22,
+      "player": "kjmwcw",
+      "status": "left",
+      "otherClub": "São Paulo"
+    },
+    {
+      "number": 23,
+      "player": "k2njqk",
+      "status": "left",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 24,
+      "player": "b9hvbb",
+      "status": "left",
+      "otherClub": "Standard Liège"
+    }
+  ]
+}

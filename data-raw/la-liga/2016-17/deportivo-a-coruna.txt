@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Germán Lux|GK|Argentina|wiki=Germán Lux
+2|Juanfran|DF|Spain|wiki=Juanfran (footballer, born 1988)|club=Watford
+3|Fernando Navarro|DF|Spain|wiki=Fernando Navarro (Spanish footballer)
+4|Álex Bergantiños|MF|Spain|wiki=Álex Bergantiños
+5|Pedro Mosquera|MF|Spain|wiki=Pedro Mosquera
+6|Raúl Albentosa|DF|Spain|wiki=Raúl Albentosa
+7|Joselu|FW|Spain|wiki=Joselu|club=Stoke City
+8|Emre Çolak|MF|Turkey|wiki=Emre Çolak
+9|Marlos Moreno|FW|Colombia|wiki=Marlos Moreno|club=Manchester City
+10|Florin Andone|FW|Romania|wiki=Florin Andone
+11|Carles Gil|MF|Spain|wiki=Carles Gil|club=Aston Villa
+12|Sidnei|DF|Brazil|wiki=Sidnei (footballer, born 1989)
+13|Przemysław Tytoń|GK|Poland|wiki=Przemysław Tytoń
+14|Alejandro Arribas|DF|Spain|wiki=Alejandro Arribas
+15|Laure|DF|Spain|wiki=Laureano Sanabria Ruiz
+16|Luisinho|DF|Portugal|wiki=Luís Carlos Correia Pinto
+17|Borja Valle|MF|Spain|wiki=Borja Valle
+19|Fayçal Fajr|MF|Morocco|wiki=Fayçal Fajr
+20|Guilherme|MF|Brazil|wiki=Guilherme dos Santos Torres|club=Udinese
+21|Bruno Gama|MF|Portugal|wiki=Bruno Gama
+22|Celso Borges|MF|Costa Rica|wiki=Celso Borges
+25|Rubén|GK|Spain|wiki=Rubén Iván Martínez
+[loaned-out]
+-|Bicho|MF|Spain|wiki=Bicho (footballer, born 1996)|club=Racing Ferrol
+-|Juan Domínguez|MF|Spain|wiki=Juan Domínguez Lamas|club=Mallorca
+-|Oriol Riera|FW|Spain|wiki=Oriol Riera|club=Osasuna
+-|Pablo Insua|DF|Spain|wiki=Pablo Insua|club=Leganés
+-|Róber|DF|Spain|wiki=Roberto Suárez Pier|club=Levante
+-|Saúl|DF|Spain|wiki=Saúl García Cabrero|club=Girona

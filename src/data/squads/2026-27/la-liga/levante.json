@@ -1,0 +1,167 @@
+{
+  "season": "2026-27",
+  "competition": "la-liga",
+  "team": "levante",
+  "source": "https://en.wikipedia.org/wiki/Levante_UD",
+  "verified": false,
+  "captain": "yvvm98",
+  "entries": [
+    {
+      "number": 1,
+      "player": "wxck7j",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "yvvm98",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8cwked",
+      "status": "squad",
+      "otherClub": "Liverpool",
+      "otherTeam": "liverpool"
+    },
+    {
+      "number": 4,
+      "player": "xw3xf2",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "jshmm9",
+      "status": "squad",
+      "otherClub": "Celta"
+    },
+    {
+      "number": 6,
+      "player": "4r8zy2",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 7,
+      "player": "cqbgy8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "f23wna",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6d2swf",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6d98zc",
+      "status": "squad",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 11,
+      "player": "f9k6et",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "tertf8",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ngth2b",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "3fcpt7",
+      "status": "squad",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": 17,
+      "player": "6hx2ks",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "nd7mp2",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "j346pd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "fjb5hc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "73kkv7",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pt44pb",
+      "status": "squad",
+      "otherClub": "Celta"
+    },
+    {
+      "number": 24,
+      "player": "r2j4sc",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 27,
+      "player": "xpmd33",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "hngnrf",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "3c6z87",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "f6ze9f",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9yhkw8",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": null,
+      "player": "7trcp8",
+      "status": "loaned-out",
+      "otherClub": "Juventud Torremolinos"
+    },
+    {
+      "number": null,
+      "player": "zqczya",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    }
+  ]
+}

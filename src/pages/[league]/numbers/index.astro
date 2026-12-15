@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import LeagueHeader from '../../../components/LeagueHeader.astro';
+import NumberGrid from '../../../components/NumberGrid.astro';
+import { allCompetitions, latestLeagueSeason, numbersInUse, wearersOf, url, type Competition } from '../../../lib/data';
+
+export async function getStaticPaths() {
+  const comps = await allCompetitions();
+  return comps.map((competition) => ({ params: { league: competition.id }, props: { competition } }));
+}
+
+const { competition: c } = Astro.props as { competition: Competition };
+const latest = await latestLeagueSeason(c.id);
+const used = await numbersInUse({ competition: c.id });
+const counts = new Map(await Promise.all(used.map(async (n) => [
+  n,
+  latest ? (await wearersOf(n, { competition: c.id, season: latest.season.id })).length : 0,
+] as const)));
+---
+<BaseLayout title={`${c.name} squad numbers 1–99`} description={`Browse ${c.name} shirt numbers: see who wears #7, #9, #10 or any number at every club.`}>
+  <div class="wrap">
+    <LeagueHeader
+      competition={c}
+      active="numbers"
+      title={`${c.name} numbers`}
+      lede={`Pick a number to see every ${c.name} player who has worn it. Small figures show how many clubs use it${latest ? ` in ${latest.season.label}` : ''}.`}
+    />
+    <NumberGrid counts={counts} href={(n) => url.leagueNumber(c, n)} />
+  </div>
+</BaseLayout>

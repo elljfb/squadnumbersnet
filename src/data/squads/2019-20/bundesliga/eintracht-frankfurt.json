@@ -1,0 +1,214 @@
+{
+  "season": "2019-20",
+  "competition": "bundesliga",
+  "team": "eintracht-frankfurt",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Eintracht_Frankfurt_season",
+  "verified": false,
+  "captain": "vbxpsv",
+  "entries": [
+    {
+      "number": 1,
+      "player": "hg3qrn",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "8dp5wj",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "a8j4vy",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hrbt8j",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "wf4twn",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "vbxpsv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "acg63p",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "tkjcm2",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "h4vh7z",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2t5vqr",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "37nkhm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "ymm2gp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "j5crgm",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "z9bmbe",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "sd4h97",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "64j5yz",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "yc4tzq",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "8pfdat",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "rq428f",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7mm7r9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "7jke2z",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9ck8ky",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "jqyhvf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5b2q9t",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "a2sjqq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "pbatez",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "3q23p8",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "52ra5x",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "d38cvh",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "6h8pzk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "26b6tr",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "8e88rw",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 33,
+      "player": "bzzfmp",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "nx7j8c",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "pgpeet",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "sgs5w8",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "7ehjdk",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "4edgjb",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "agasft",
+      "status": "left",
+      "otherClub": "Fortuna Düsseldorf",
+      "otherTeam": "fortuna-dusseldorf"
+    },
+    {
+      "number": null,
+      "player": "g2qfkd",
+      "status": "left",
+      "otherClub": "Korona Kielce"
+    }
+  ]
+}

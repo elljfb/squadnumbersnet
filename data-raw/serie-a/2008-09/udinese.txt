@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Udinese_Calcio_2008-2009
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+2|Cristián Zapata|DF|Colombia|wiki=Cristián Zapata
+3|Nikola Vujadinović|DF|Montenegro|wiki=Nikola Vujadinović
+5|Christian Obodo|MF|Nigeria|wiki=Christian Obodo
+6|Maurizio Domizzi|DF|Italy|wiki=Maurizio Domizzi
+7|Simone Pepe|FW|Italy|wiki=Simone Pepe
+8|Fernando Tissone|MF|Argentina|wiki=Fernando Tissone
+9|Odion Ighalo|FW|Nigeria|wiki=Odion Ighalo
+10|Antonio Di Natale|FW|Italy|wiki=Antonio Di Natale
+11|Alexis Sánchez|FW|Chile|wiki=Alexis Sánchez
+12|Jan Koprivec|GK|Slovenia|wiki=Jan Koprivec
+13|Andrea Coda|DF|Italy|wiki=Andrea Coda
+15|Mauricio Isla|MF|Chile|wiki=Mauricio Isla
+18|Niki Zimling|MF|Denmark|wiki=Niki Zimling
+19|Felipe|DF|Brazil|wiki=Felipe (footballer, born July 1984)
+20|Kwadwo Asamoah|MF|Ghana|wiki=Kwadwo Asamoah
+21|Gaetano D'Agostino|MF|Italy|wiki=Gaetano D'Agostino
+22|Samir Handanovič|GK|Slovenia|wiki=Samir Handanović
+24|Aleksandar Luković|DF|Serbia|wiki=Aleksandar Luković
+26|Giovanni Pasquale|DF|Italy|wiki=Giovanni Pasquale
+27|Fabio Quagliarella|FW|Italy|wiki=Fabio Quagliarella
+32|Damiano Ferronetti|DF|Italy|wiki=Damiano Ferronetti
+51|Moreno|DF|Brazil|wiki=Moreno (footballer, born 1983)
+80|Emanuele Belardi|GK|Italy|wiki=Emanuele Belardi
+83|Antonio Floro Flores|FW|Italy|wiki=Antonio Floro Flores
+88|Gökhan Inler|MF|Switzerland|wiki=Gökhan Inler
+99|Luigi Sala|DF|Italy|wiki=Luigi Sala
+-|Sakari Mattila|MF|Finland|wiki=Sakari Mattila
+[left]
+23|Marco Motta|DF|Italy|wiki=Marco Motta
+25|Alain Nef|DF|Switzerland|wiki=Alain Nef

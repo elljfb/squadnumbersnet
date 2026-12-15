@@ -1,0 +1,45 @@
+# source: https://it.wikipedia.org/wiki/Brescia_Calcio_2010-2011
+# verified: false
+# captain: Davide Possanzini
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Michele Arcari|GK|Italy|wiki=Michele Arcari
+2|Davide Zoboli|DF|Italy|wiki=Davide Zoboli
+3|Fabio Daprelà|DF|Switzerland|wiki=Fabio Daprelà
+4|Antonio Filippini|MF|Italy|wiki=Antonio Filippini
+5|Jonathan Zebina|DF|France|wiki=Jonathan Zebina
+6|Francesco Bega|DF|Italy|wiki=Francesco Bega
+7|Éder|FW|Brazil|wiki=Éder (footballer, born 1986)
+8|Ádám Vass|MF|Hungary|wiki=Ádám Vass
+9|Andrea Caracciolo|FW|Italy|wiki=Andrea Caracciolo
+11|Nicolás Córdova|MF|Chile|wiki=Nicolás Córdova
+12|Nicola Leali|GK|Italy|wiki=Nicola Leali
+14|Cristiano Zanetti|MF|Italy|wiki=Cristiano Zanetti
+15|Marco Zambelli|DF|Italy|wiki=Marco Zambelli
+16|Víctor Hugo Mareco|DF|Paraguay|wiki=Víctor Mareco
+17|Davide Baiocco|MF|Italy|wiki=Davide Baiocco
+18|Davide Possanzini|FW|Italy|wiki=Davide Possanzini
+19|Richard Lašík|MF|Slovakia|wiki=Richard Lásik
+20|Pietro Accardi|DF|Italy|wiki=Pietro Accardi
+23|Simone Dallamano|DF|Italy|wiki=Simone Dallamano
+24|Lorenzo Tassi|MF|Italy
+26|Harouna Bara|MF|Italy
+27|Frank Deen Salihu Kamalu|DF|Nigeria
+28|Gaetano Berardi|DF|Switzerland|wiki=Gaetano Berardi
+30|Jonathas|FW|Brazil|wiki=Jonathas de Jesus
+32|Alessandro Diamanti|MF|Italy|wiki=Alessandro Diamanti
+33|Panagiōtīs Kone|MF|Greece|wiki=Panagiotis Kone
+34|Alessio Cragno|GK|Italy|wiki=Alessio Cragno
+36|Davide Lanzafame|FW|Italy|wiki=Davide Lanzafame
+37|Michal Hrívnák|GK|Slovakia
+38|Nana Welbeck|MF|Ghana|wiki=Nana Welbeck
+56|Përparim Hetemaj|MF|Finland|wiki=Përparim Hetemaj
+-|Kristijan Miljević|DF|Greece|wiki=Kristijan Miljević
+[left]
+14|Róbert Feczesin|FW|Hungary|wiki=Róbert Feczesin
+19|Alessandro Budel|MF|Italy|wiki=Alessandro Budel
+21|Sebastian De Maio|DF|France|wiki=Sebastien De Maio
+22|Matteo Sereni|GK|Italy|wiki=Matteo Sereni
+29|Juan Ignacio Antonio|FW|Argentina|wiki=Juan Antonio
+31|Riccardo Taddei|MF|Italy|wiki=Riccardo Taddei

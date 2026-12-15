@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_En_Avant_de_Guingamp_season
+# verified: false
+# captain: Christophe Kerbrat
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Karl-Johan Johnsson|GK|Sweden|wiki=Karl-Johan Johnsson
+2|Jordan Ikoko|DF|DR Congo|wiki=Jordan Ikoko
+4|Djegui Koita|DF|Mali|wiki=Djegui Koita
+5|Pedro Rebocho|DF|Portugal|wiki=Pedro Rebocho
+6|Lebogang Phiri|MF|South Africa|wiki=Lebogang Phiri
+7|Ludovic Blas|MF|France|wiki=Ludovic Blas
+8|Lucas Deaux|MF|France|wiki=Lucas Deaux
+10|Nicolas Benezet|MF|France|wiki=Nicolas Benezet
+11|Marcus Thuram|FW|France|wiki=Marcus Thuram
+12|Yeni Ngbakoto|FW|DR Congo|wiki=Yeni Ngbakoto
+14|Nathaël Julan|FW|France|wiki=Nathaël Julan
+15|Jérémy Sorbon|DF|France|wiki=Jérémy Sorbon
+16|Marc-Aurèle Caillard|GK|France|wiki=Marc-Aurèle Caillard
+18|Guessouma Fofana|MF|France|wiki=Guessouma Fofana
+20|Félix Eboa Eboa|DF|Cameroon|wiki=Félix Eboa Eboa
+22|Étienne Didot|MF|France|wiki=Étienne Didot
+23|Ronny Rodelin|FW|France|wiki=Ronny Rodelin
+24|Marcus Coco|MF|France|wiki=Marcus Coco
+25|Cheick Traoré|DF|France|wiki=Cheick Traoré
+26|Nolan Roux|FW|France|wiki=Nolan Roux
+27|Franck Tabanou|MF|France|wiki=Franck Tabanou
+29|Christophe Kerbrat|DF|France|wiki=Christophe Kerbrat
+30|Denis Petrić|GK|Slovenia|wiki=Denis Petrić
+34|Matthias Phaeton|FW|France|wiki=Matthias Phaeton
+[loaned-out]
+-|Jérémy Livolant|FW|France|wiki=Jérémy Livolant|club=Châteauroux
+-|Sikou Niakaté|DF|France|wiki=Sikou Niakaté|club=Valenciennes
+-|Théo Guivarch|GK|France|wiki=Théo Guivarch|club=Cholet
+-|Yannis Salibur|FW|France|wiki=Yannis Salibur|club=St-Étienne

@@ -1,0 +1,288 @@
+{
+  "season": "2021-22",
+  "competition": "serie-a",
+  "team": "bologna",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Bologna_FC_1909_season",
+  "verified": false,
+  "captain": "h8nm4f",
+  "entries": [
+    {
+      "number": 2,
+      "player": "napmyp",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "mp656e",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qgjs6s",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "34gcpq",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "g7dzth",
+      "status": "squad",
+      "otherClub": "Oostende"
+    },
+    {
+      "number": 7,
+      "player": "5m2gtf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "czdfrb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wkzdpk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "hcsnak",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "xvprs3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "vqrk7y",
+      "status": "squad",
+      "otherClub": "Crotone",
+      "otherTeam": "crotone"
+    },
+    {
+      "number": 12,
+      "player": "yaved5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "yz7bf2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "7enwa8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "kfwxkc",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "dyntnm",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wfpeaa",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2p6xa5",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5wmg8s",
+      "status": "squad",
+      "otherClub": "Young Boys"
+    },
+    {
+      "number": 20,
+      "player": "c5zk3n",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "h8nm4f",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "g3dzzw",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "6ksv9j",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "m7apbb",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "dcnhvf",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "9b2ww7",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "szzznk",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "pxp6ch",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "xnrawg",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "4m58zv",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "xktm8n",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "z3vc9y",
+      "status": "squad"
+    },
+    {
+      "number": 66,
+      "player": "cny6d2",
+      "status": "squad"
+    },
+    {
+      "number": 71,
+      "player": "3vpbq9",
+      "status": "squad"
+    },
+    {
+      "number": 76,
+      "player": "ch3rxe",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "fkcf42",
+      "status": "squad"
+    },
+    {
+      "number": 82,
+      "player": "xqz2h6",
+      "status": "squad"
+    },
+    {
+      "number": 91,
+      "player": "h4sqtd",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "8nkpa8",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4t2xeq",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "75fda6",
+      "status": "loaned-out",
+      "otherClub": "Copenhagen"
+    },
+    {
+      "number": null,
+      "player": "5gpzge",
+      "status": "loaned-out",
+      "otherClub": "Ternana"
+    },
+    {
+      "number": null,
+      "player": "yjbvcr",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "5dqxss",
+      "status": "loaned-out",
+      "otherClub": "Frosinone",
+      "otherTeam": "frosinone"
+    },
+    {
+      "number": null,
+      "player": "4ay47x",
+      "status": "loaned-out",
+      "otherClub": "Picerno"
+    },
+    {
+      "number": null,
+      "player": "8bz3z3",
+      "status": "loaned-out",
+      "otherClub": "CF Montréal"
+    },
+    {
+      "number": null,
+      "player": "nmgtb6",
+      "status": "loaned-out",
+      "otherClub": "Crotone",
+      "otherTeam": "crotone"
+    },
+    {
+      "number": null,
+      "player": "aednb5",
+      "status": "loaned-out",
+      "otherClub": "Carrarese"
+    },
+    {
+      "number": null,
+      "player": "cjbv4c",
+      "status": "loaned-out",
+      "otherClub": "Cittadella"
+    },
+    {
+      "number": null,
+      "player": "ngptcz",
+      "status": "loaned-out",
+      "otherClub": "CF Montréal"
+    },
+    {
+      "number": null,
+      "player": "45xwg2",
+      "status": "loaned-out",
+      "otherClub": "Piacenza",
+      "otherTeam": "piacenza"
+    },
+    {
+      "number": null,
+      "player": "ac8pd5",
+      "status": "loaned-out",
+      "otherClub": "Trabzonspor"
+    }
+  ]
+}

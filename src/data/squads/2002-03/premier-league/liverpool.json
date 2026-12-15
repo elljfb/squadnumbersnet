@@ -1,0 +1,205 @@
+{
+  "season": "2002-03",
+  "competition": "premier-league",
+  "team": "liverpool",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Liverpool_F.C._season",
+  "verified": false,
+  "captain": "zqmyz7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "6gjd2n",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "pfp2yh",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6bgqhd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zqmyz7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2es2vv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "amfxbg",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "r94zma",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "83n68n",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "fyq9vj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "qqz2kx",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "wq32s3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "kswm36",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "zqwqgg",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "xchkc8",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "5xfcfb",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "mbp35d",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3ycyyw",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "3qs4at",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "8wprrw",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "fmh646",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ed776r",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "yftstd",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "z8rzz8",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "23zpqa",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "tpcgaa",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "c6t88s",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "t4gyhm",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "m97ezn",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "hzmqq2",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "2fykyr",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "24xpn6",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "shs3m5",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "p5dpjp",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "ycg42g",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "y9m768",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "qvy3se",
+      "status": "left",
+      "otherClub": "Leeds United",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": 29,
+      "player": "sxgmjj",
+      "status": "left",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": 37,
+      "player": "jbk4bz",
+      "status": "left",
+      "otherClub": "Ajax"
+    }
+  ]
+}

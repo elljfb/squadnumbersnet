@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_FC_Nantes_season
+# verified: false
+# captain: Pedro Chirivella
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alban Lafont|GK|France|wiki=Alban Lafont
+2|Jean-Kévin Duverne|DF|Haiti|wiki=Jean-Kévin Duverne
+3|Nicolas Cozza|DF|France|wiki=Nicolas Cozza|club=VfL Wolfsburg
+4|Nicolas Pallois|DF|France|wiki=Nicolas Pallois
+5|Pedro Chirivella|MF|Spain|wiki=Pedro Chirivella
+6|Douglas Augusto|MF|Brazil|wiki=Douglas Augusto
+7|Ignatius Ganago|FW|Cameroon|wiki=Ignatius Ganago
+8|Johann Lepenant|MF|France|wiki=Johann Lepenant|club=Lyon
+10|Tino Kadewere|FW|Zimbabwe|wiki=Tino Kadewere
+11|Marcus Coco|DF|Guadeloupe|wiki=Marcus Coco
+17|Jean-Philippe Gbamin|MF|Ivory Coast|wiki=Jean-Philippe Gbamin
+21|Jean-Charles Castelletto|DF|Cameroon|wiki=Jean-Charles Castelletto
+22|Sorba Thomas|MF|Wales|wiki=Sorba Thomas|club=Huddersfield Town
+25|Florent Mollet|MF|France|wiki=Florent Mollet
+27|Moses Simon|FW|Nigeria|wiki=Moses Simon
+28|Fabien Centonze|DF|France|wiki=Fabien Centonze
+30|Patrik Carlgren|GK|Sweden|wiki=Patrik Carlgren
+31|Mostafa Mohamed|FW|Egypt|wiki=Mostafa Mohamed (footballer)
+39|Matthis Abline|FW|France|wiki=Matthis Abline
+41|Mathieu Acapandié|DF|France|wiki=Mathieu Acapandié
+44|Nathan Zézé|DF|France|wiki=Nathan Zézé
+50|Hugo Barbet|GK|France|wiki=Hugo Barbet
+54|Adel Mahamoud|FW|Comoros|wiki=Adel Mahamoud
+62|Herba Guirassy|FW|Guinea|wiki=Herba Guirassy
+66|Louis Leroux|MF|France|wiki=Louis Leroux
+71|Hugo Boutsingkham|DF|France|wiki=Hugo Boutsingkham
+72|Sékou Doucouré|DF|France
+98|Kelvin Amian|DF|France|wiki=Kelvin Amian
+[loaned-out]
+-|Lamine Diack|MF|Senegal|wiki=Lamine Diack (footballer)|club=Hatayspor
+-|Yassine Benhattab|MF|France|wiki=Yassine Benhattab|club=Aubagne

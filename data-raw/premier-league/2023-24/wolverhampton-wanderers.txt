@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_Wolverhampton_Wanderers_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|José Sá|GK|Portugal|wiki=José Sá
+2|Matt Doherty|DF|Republic of Ireland|wiki=Matt Doherty (footballer, born 1992)
+3|Rayan Aït-Nouri|DF|Algeria|wiki=Rayan Aït-Nouri
+4|Santiago Bueno|DF|Uruguay|wiki=Santiago Bueno
+5|Mario Lemina|MF|Gabon|wiki=Mario Lemina
+6|Boubacar Traoré|MF|Mali|wiki=Boubacar Traoré (footballer, born 2001)
+7|Pedro Neto|FW|Portugal|wiki=Pedro Neto
+8|João Gomes|MF|Brazil|wiki=João Gomes (footballer, born 2001)
+9|Fábio Silva|FW|Portugal|wiki=Fábio Silva (footballer, born 2002)
+10|Daniel Podence|FW|Portugal|wiki=Daniel Podence
+11|Hwang Hee-chan|FW|South Korea|wiki=Hwang Hee-chan
+12|Matheus Cunha|FW|Brazil|wiki=Matheus Cunha
+13|Louie Moulden|GK|England
+14|Noha Lemina|MF|France|wiki=Noha Lemina
+14|Yerson Mosquera|DF|Colombia|wiki=Yerson Mosquera
+15|Craig Dawson|DF|England|wiki=Craig Dawson
+17|Hugo Bueno|DF|Spain|wiki=Hugo Bueno (footballer, born 2002)
+18|Saša Kalajdžić|FW|Austria|wiki=Saša Kalajdžić
+20|Chiquinho|FW|Portugal|wiki=Chiquinho (footballer, born 2000)
+20|Tommy Doyle|MF|England|wiki=Tommy Doyle (footballer, born 2001)
+21|Pablo Sarabia|FW|Spain|wiki=Pablo Sarabia
+22|Nélson Semedo|DF|Portugal|wiki=Nélson Semedo
+23|Max Kilman|DF|England|wiki=Max Kilman
+24|Toti|DF|Portugal|wiki=Toti (footballer, born 1999)
+25|Dan Bentley|GK|England|wiki=Dan Bentley (footballer)
+27|Jean-Ricner Bellegarde|MF|France|wiki=Jean-Ricner Bellegarde
+30|Enso González|FW|Paraguay|wiki=Enso González
+32|Joe Hodge|MF|Republic of Ireland|wiki=Joe Hodge
+39|Luke Cundle|MF|England|wiki=Luke Cundle
+40|Tom King|GK|Wales|wiki=Tom King (footballer, born 1995)
+42|Harvey Griffiths|MF|England|wiki=Harvey Griffiths
+45|Ty Barnett|FW|England|wiki=Ty Barnett (footballer)
+53|Aaron Keto-Diyawa|DF|England
+62|Tawanda Chirewa|MF|Zimbabwe|wiki=Tawanda Chirewa
+63|Nathan Fraser|FW|Republic of Ireland|wiki=Nathan Fraser
+-|Gonçalo Guedes|FW|Portugal|wiki=Gonçalo Guedes
+-|Ki-Jana Hoever|DF|Netherlands|wiki=Ki-Jana Hoever

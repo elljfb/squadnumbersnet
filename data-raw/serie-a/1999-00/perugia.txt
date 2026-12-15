@@ -1,0 +1,47 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Perugia_1999-2000
+# verified: false
+# captain: Renato Olive
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Andrea Mazzantini|GK|Italy|wiki=Andrea Mazzantini
+2|Daniele Daino|DF|Italy|wiki=Daniele Daino
+3|Mauro Milanese|DF|Italy|wiki=Mauro Milanese
+4|Renato Olive|DF|Italy|wiki=Renato Olive
+5|Alessandro Melli|FW|Italy|wiki=Alessandro Melli
+6|Alessandro Calori|DF|Italy|wiki=Alessandro Calori
+7|Hidetoshi Nakata|MF|Japan|wiki=Hidetoshi Nakata
+8|Massimiliano Esposito|MF|Italy|wiki=Massimiliano Esposito
+9|Nicola Amoruso|FW|Italy|wiki=Nicola Amoruso
+10|Giovanni Tedesco|MF|Italy|wiki=Giovanni Tedesco
+11|Milan Rapaić|FW|Croatia|wiki=Milan Rapaić
+12|Angelo Pagotto|GK|Italy|wiki=Angelo Pagotto
+13|Roberto Ripa|DF|Italy
+14|Hilário|DF|Portugal|wiki=Hilário Leal
+15|Claudio Rivalta|DF|Italy|wiki=Claudio Rivalta
+16|Dani García|FW|Spain
+18|Pierpaolo Bisoli|MF|Italy|wiki=Pierpaolo Bisoli
+19|Sean Sogliano|DF|Italy|wiki=Sean Sogliano
+20|Héctor Tapia|FW|Chile|wiki=Héctor Tapia
+21|Sergio Quinto Campolo|DF|Italy|wiki=Sergio Campolo
+22|Marco Capparella|MF|Italy|wiki=Marco Capparella
+23|Marco Materazzi|DF|Italy|wiki=Marco Materazzi
+25|Ibrahim Ba|MF|France|wiki=Ibrahim Ba
+26|Massimiliano Cappioli|MF|Italy|wiki=Massimiliano Cappioli
+27|Salvatore Monaco|DF|Italy
+28|Dmitrij Aleničev|MF|Russia|wiki=Dmitri Alenichev
+29|Giovanni Proietti|GK|Italy
+30|Giorgio Sterchele|GK|Italy|wiki=Giorgio Sterchele
+-|Alessandro Paroli|GK|Italy
+-|Davide Emmanuel Vitamore|DF|Italy
+-|Fabio Gatti|MF|Italy|wiki=Fabio Gatti
+-|Tiziano Turchetti|MF|Italy
+[left]
+9|Stefano Guidoni|FW|Italy|wiki=Stefano Guidoni
+16|Andrea Sussi|DF|Italy|wiki=Andrea Sussi
+-|Cataldo Montesanto|MF|Italy
+-|Daniele Pellegrini|DF|Italy
+-|Davide Tentoni|MF|Italy
+-|Gabriele Grossi|DF|Italy|wiki=Gabriele Grossi
+-|Jorge Bolaño|MF|Colombia|wiki=Jorge Bolaño
+-|Robson Machado Toledo|FW|Brazil|wiki=Robson Toledo

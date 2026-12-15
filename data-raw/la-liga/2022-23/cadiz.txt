@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_C%C3%A1diz_CF_season
+# verified: false
+# captain: José Mari
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jeremías Ledesma|GK|Argentina|wiki=Jeremías Ledesma
+2|Raúl Parra|DF|Spain|wiki=Raúl Parra
+3|Fali|DF|Spain|wiki=Fali (footballer, born 1993)
+4|Rubén Alcaraz|MF|Spain|wiki=Rubén Alcaraz
+5|Momo Mbaye|DF|Senegal|wiki=Momo Mbaye
+6|José Mari|MF|Spain|wiki=José Mari (footballer, born 1987)
+7|Rubén Sobrino|FW|Spain|wiki=Rubén Sobrino
+8|Álex Fernández|MF|Spain|wiki=Álex Fernández (footballer, born 1992)
+9|Anthony Lozano|FW|Honduras|wiki=Anthony Lozano
+10|Théo Bongonda|FW|DR Congo|wiki=Théo Bongonda
+11|Iván Alejo|FW|Spain|wiki=Iván Alejo
+12|Youba Diarra|MF|Mali|wiki=Youba Diarra
+13|David Gil|GK|Spain|wiki=David Gil (footballer)
+14|Brian Ocampo|DF|Uruguay|wiki=Brian Ocampo
+15|Roger Martí|FW|Spain|wiki=Roger Martí
+16|Chris Ramos|FW|Spain|wiki=Chris Ramos
+17|Gonzalo Escalante|MF|Argentina|wiki=Gonzalo Escalante
+18|Álvaro Negredo|FW|Spain|wiki=Álvaro Negredo
+19|Sergi Guardiola|FW|Spain|wiki=Sergi Guardiola
+20|Iza Carcelén|DF|Spain|wiki=Isaac Carcelén
+21|Santiago Arzamendia|DF|Paraguay|wiki=Santiago Arzamendia
+22|Alfonso Espino|DF|Uruguay|wiki=Alfonso Espino
+23|Luis Hernández|DF|Spain|wiki=Luis Hernández (footballer, born 1989)
+24|Fede San Emeterio|MF|Spain|wiki=Fede San Emeterio
+25|Jorge Meré|DF|Spain|wiki=Jorge Meré
+32|Víctor Chust|DF|Spain|wiki=Víctor Chust
+36|Antonio Blanco|MF|Spain|wiki=Antonio Blanco (footballer)|club=Real Madrid
+-|Joseba Zaldúa|DF|Spain|wiki=Joseba Zaldúa
+-|Juan Cala|DF|Spain|wiki=Cala (footballer, born 1989)
+[loaned-out]
+-|Álvaro Jiménez|MF|Spain|wiki=Álvaro Jiménez (Spanish footballer)|club=Las Palmas
+-|Awer Mabil|FW|Australia|wiki=Awer Mabil|club=Sparta Prague
+-|Iván Chapela|FW|Spain|wiki=Iván Chapela|club=Unionistas
+-|Juan Flere|GK|Argentina|wiki=Juan Flere|club=Algeciras
+-|Martín Calderón|MF|Spain|wiki=Martín Calderón (footballer, born 1999)|club=Celta B
+-|Milutin Osmajić|FW|Montenegro|wiki=Milutin Osmajić|club=Vizela
+-|Tomás Alarcón|MF|Chile|wiki=Tomás Alarcón|club=Zaragoza

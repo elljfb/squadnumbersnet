@@ -1,0 +1,31 @@
+# source: https://it.wikipedia.org/wiki/Deutscher_Sportclub_Arminia_Bielefeld_1996-1997
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Uli Stein|GK|Germany|wiki=Uli Stein
+2|Sonny Silooy|DF|Netherlands|wiki=Sonny Silooy
+3|Michael Molata|DF|Germany
+4|Ralf Voigt|DF|Germany
+5|Thomas Stratos|DF|Germany
+6|Rob Maas|MF|Netherlands|wiki=Rob Maas
+7|Peter Quallo|DF|Italy
+8|Jörg Reeb|MF|Germany
+9|Fritz Walter|FW|Germany|wiki=Fritz Walter
+10|Thomas von Heesen|MF|Germany|wiki=Thomas von Heesen
+11|Stefan Kuntz|FW|Germany|wiki=Stefan Kuntz
+12|Ronald Maul|MF|Germany|wiki=Ronald Maul
+13|Giuseppe Reina|FW|Italy|wiki=Giuseppe Reina
+14|Heiko Gerber|MF|Germany|wiki=Heiko Gerber
+15|Jörg Bode|MF|Germany|wiki=Jörg Bode (footballer)
+16|Silvio Meißner|MF|Germany|wiki=Silvio Meißner
+19|Josef Ivanović|FW|North Macedonia|wiki=Josef Ivanović
+21|Zdenko Miletić|GK|Croatia|wiki=Zdenko Miletić
+22|Johann Stenzel|DF|Germany
+23|Peter Hobday|DF|England|wiki=Peter Hobday (footballer)
+26|Matthias Breitkreutz|MF|Germany
+28|Uwe Fuchs|FW|Germany|wiki=Uwe Fuchs
+30|Günther Schäfer|DF|Germany|wiki=Günther Schäfer
+31|Frederik Gößling|GK|Germany
+32|Geirmund Brendesæter|DF|Norway|wiki=Geirmund Brendesæter
+36|Danny Milošević|GK|Australia

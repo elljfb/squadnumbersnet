@@ -1,0 +1,182 @@
+{
+  "season": "2010-11",
+  "competition": "bundesliga",
+  "team": "st-pauli",
+  "source": "https://en.wikipedia.org/wiki/2010%E2%80%9311_FC_St._Pauli_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "zg9qwy",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "37a9hh",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ynkyek",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6mmv3c",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "svr4zq",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "wxcvqm",
+      "status": "squad",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": 7,
+      "player": "w2grx8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "tdm2gb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "k4dgkd",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "hn6mnh",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "bazxj9",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "2rwd76",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "38zh69",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "39nzwh",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ew43d9",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "7tvcfk",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "jq9cvp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "jyewrw",
+      "status": "squad",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": 20,
+      "player": "r66sqb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "eryjwc",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "e5ajnv",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "mjq7cj",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "d976pg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "e85hj8",
+      "status": "squad",
+      "otherClub": "1. FC Köln",
+      "otherTeam": "koln"
+    },
+    {
+      "number": 27,
+      "player": "sng5kw",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "849wfx",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "nded47",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "9dqcdd",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rrz9fx",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "ekzwtw",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "txjsyq",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "as6yny",
+      "status": "left",
+      "otherClub": "Carl Zeiss Jena"
+    },
+    {
+      "number": 32,
+      "player": "vmk6gh",
+      "status": "left",
+      "otherClub": "Esbjerg"
+    }
+  ]
+}

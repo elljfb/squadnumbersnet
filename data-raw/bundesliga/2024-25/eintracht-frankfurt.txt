@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Eintracht_Frankfurt_season
+# verified: false
+# captain: Kevin Trapp
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kevin Trapp|GK|Germany|wiki=Kevin Trapp
+3|Arthur Theate|DF|Belgium|wiki=Arthur Theate
+4|Robin Koch|DF|Germany|wiki=Robin Koch
+5|Aurèle Amenda|DF|Switzerland|wiki=Aurèle Amenda
+6|Oscar Højlund|MF|Denmark|wiki=Oscar Højlund
+7|Omar Marmoush|FW|Egypt|wiki=Omar Marmoush
+8|Farès Chaïbi|FW|Algeria|wiki=Farès Chaïbi
+9|Igor Matanović|FW|Croatia|wiki=Igor Matanović
+11|Hugo Ekitike|FW|France|wiki=Hugo Ekitike
+13|Rasmus Kristensen|DF|Denmark|wiki=Rasmus Kristensen|club=Leeds United
+15|Ellyes Skhiri|MF|Tunisia|wiki=Ellyes Skhiri
+16|Hugo Larsson|MF|Sweden|wiki=Hugo Larsson (footballer)
+17|Elye Wahi|FW|France|wiki=Elye Wahi
+18|Mahmoud Dahoud|MF|Syria|wiki=Mahmoud Dahoud
+19|Jean-Mattéo Bahoya|FW|France|wiki=Jean-Mattéo Bahoya
+20|Can Uzun|MF|Turkey|wiki=Can Uzun
+21|Nathaniel Brown|DF|Germany|wiki=Nathaniel Brown (footballer)
+22|Timothy Chandler|DF|United States|wiki=Timothy Chandler
+23|Krisztián Lisztes|MF|Hungary|wiki=Krisztián Lisztes (footballer, born 2005)
+26|Éric Junior Dina Ebimbe|MF|France|wiki=Éric Junior Dina Ebimbe
+27|Mario Götze|MF|Germany|wiki=Mario Götze
+28|Marcel Wenig|MF|Germany|wiki=Marcel Wenig
+29|Niels Nkounkou|DF|France|wiki=Niels Nkounkou
+30|Michy Batshuayi|FW|Belgium|wiki=Michy Batshuayi
+33|Jens Grahl|GK|Germany|wiki=Jens Grahl
+34|Nnamdi Collins|DF|Germany|wiki=Nnamdi Collins
+35|Tuta|DF|Brazil|wiki=Tuta (footballer, born 1999)
+36|Ansgar Knauff|FW|Germany|wiki=Ansgar Knauff
+38|Ebu Bekir Is|MF|Germany|wiki=Ebu Bekir Is
+40|Kauã Santos|GK|Brazil|wiki=Kauã Santos
+41|Jérôme Onguéné|DF|Cameroon|wiki=Jérôme Onguéné
+44|Davis Bautista|DF|Ecuador|wiki=Davis Bautista
+45|Mehdi Loune|MF|Germany|wiki=Mehdi Loune
+47|Noah Fenyő|MF|Hungary|wiki=Noah Fenyő
+48|Junior Awusi|FW|Spain
+49|Anas Alaoui|FW|Morocco
+49|Harpreet Ghotra|MF|Germany
+[left]
+-|Aurélio Buta|DF|Portugal|wiki=Aurélio Buta|club=Reims
+-|Elias Baum|DF|Germany|club=SV Elversberg
+-|Hrvoje Smolčić|DF|Croatia|wiki=Hrvoje Smolčić|club=LASK
+-|Jessic Ngankam|FW|Germany|wiki=Jessic Ngankam|club=Hannover 96
+-|Nacho Ferri|FW|Spain|wiki=Nacho Ferri|club=Kortrijk
+-|Paxten Aaronson|MF|United States|wiki=Paxten Aaronson|club=Utrecht
+-|Simon Simoni|GK|Albania|wiki=Simon Simoni|club=1. FC Kaiserslautern

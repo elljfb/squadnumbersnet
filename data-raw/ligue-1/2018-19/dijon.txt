@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Dijon_FCO_season
+# verified: false
+# captain: Júlio Tavares
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Rúnar Alex Rúnarsson|GK|Iceland|wiki=Rúnar Alex Rúnarsson
+2|Mickaël Alphonse|DF|Guadeloupe|wiki=Mickaël Alphonse
+3|Arnold Bouka Moutou|DF|Congo|wiki=Arnold Bouka Moutou
+4|Nayef Aguerd|DF|Morocco|wiki=Nayef Aguerd
+5|Oussama Haddadi|DF|Tunisia|wiki=Oussama Haddadi
+6|Laurent Ciman|DF|Belgium|wiki=Laurent Ciman
+7|Frédéric Sammaritano|MF|France|wiki=Frédéric Sammaritano
+8|Mehdi Abeid|MF|Algeria|wiki=Mehdi Abeid
+9|Wesley Saïd|FW|France|wiki=Wesley Saïd
+10|Naïm Sliti|MF|Tunisia|wiki=Naïm Sliti
+11|Júlio Tavares|FW|Cape Verde|wiki=Júlio Tavares
+12|Enzo Loiodice|MF|France|wiki=Enzo Loiodice
+14|Jordan Marié|MF|France|wiki=Jordan Marié
+15|Florent Balmont|MF|France|wiki=Florent Balmont
+16|Bobby Allain|GK|France|wiki=Bobby Allain
+18|Cédric Yambéré|DF|Central African Republic|wiki=Cédric Yambéré
+19|Valentin Rosier|DF|France|wiki=Valentin Rosier
+20|Romain Amalfitano|MF|France|wiki=Romain Amalfitano
+22|Kwon Chang-hoon|MF|South Korea|wiki=Kwon Chang-hoon
+23|Jules Keita|FW|Guinea|wiki=Jules Keita
+24|Wesley Lautoa|DF|New Caledonia|wiki=Wesley Lautoa
+25|Senou Coulibaly|DF|France|wiki=Senou Coulibaly
+26|Fouad Chafik|DF|Morocco|wiki=Fouad Chafik
+28|Sory Kaba|FW|Guinea|wiki=Sory Kaba
+28|Yoann Gourcuff|MF|France|wiki=Yoann Gourcuff
+29|Benjamin Jeannot|FW|France|wiki=Benjamin Jeannot
+30|Lévi Ntumba|GK|France
+[loaned-out]
+-|Eden Massouema|MF|France|wiki=Eden Massouema|club=Valenciennes

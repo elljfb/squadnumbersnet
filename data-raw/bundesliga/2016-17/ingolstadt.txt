@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_FC_Ingolstadt_04_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ørjan Nyland|GK|Norway|wiki=Ørjan Nyland
+1|Ramazan Özcan|GK|Austria|wiki=Ramazan Özcan
+3|Anthony Jung|MF|Germany|wiki=Anthony Jung|club=RB Leipzig
+5|Benjamin Hübner|DF|Germany|wiki=Benjamin Hübner
+6|Alfredo Morales|MF|United States|wiki=Alfredo Morales
+7|Mathew Leckie|FW|Australia|wiki=Mathew Leckie
+8|Roger|MF|Brazil|wiki=Roger de Oliveira Bernardo
+9|Moritz Hartmann|FW|Germany|wiki=Moritz Hartmann (footballer)
+10|Pascal Groß|MF|Germany|wiki=Pascal Groß
+11|Darío Lezcano|FW|Paraguay|wiki=Darío Lezcano
+13|Robert Leipertz|FW|Germany|wiki=Robert Leipertz
+14|Stefan Lex|MF|Germany|wiki=Stefan Lex
+15|Danilo|DF|Brazil|wiki=Danilo Soares
+16|Lukas Hinterseer|FW|Austria|wiki=Lukas Hinterseer
+17|Hauke Wahl|DF|Germany|wiki=Hauke Wahl
+18|Romain Brégerie|DF|France|wiki=Romain Brégerie
+19|Max Christiansen|MF|Germany|wiki=Max Christiansen
+20|Konstantin Engel|DF|Kazakhstan|wiki=Konstantin Engel
+21|Danny da Costa|DF|Germany|wiki=Danny da Costa
+21|Sonny Kittel|MF|Germany|wiki=Sonny Kittel
+22|Nico Rinderknecht|MF|Germany|wiki=Nico Rinderknecht
+24|Fabijan Buntić|GK|Croatia|wiki=Fabijan Buntić
+25|Elias Kachunga|FW|Germany|wiki=Elias Kachunga|club=Huddersfield Town
+28|Tobias Levels|DF|Germany|wiki=Tobias Levels
+29|Markus Suttner|DF|Austria|wiki=Markus Suttner
+31|Maurice Multhaup|MF|Germany|wiki=Maurice Multhaup
+32|Marcel Tisserand|MF|DR Congo|wiki=Marcel Tisserand
+33|Florent Hadergjonaj|DF|Switzerland|wiki=Florent Hadergjonaj
+34|Marvin Matip|DF|Cameroon|wiki=Marvin Matip
+35|Martin Hansen|GK|Denmark|wiki=Martin Hansen (footballer)
+36|Almog Cohen|MF|Israel|wiki=Almog Cohen (footballer)
+39|Christian Ortag|GK|Germany
+-|Kerem Bülbül|MF|Germany|wiki=Kerem Bülbül

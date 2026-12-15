@@ -1,0 +1,177 @@
+{
+  "season": "2011-12",
+  "competition": "bundesliga",
+  "team": "stuttgart",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_VfB_Stuttgart_season",
+  "verified": false,
+  "captain": "3vag34",
+  "entries": [
+    {
+      "number": 1,
+      "player": "v2mk7w",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "wqytmm",
+      "status": "squad",
+      "otherClub": "Albirex Niigata"
+    },
+    {
+      "number": 3,
+      "player": "3xengn",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "c8raxh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3vag34",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bfnvmw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jfcztd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "y7n69h",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "3j2pa2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "wmphd3",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "zeddzs",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "vne9hn",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "w4f2vj",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "8ymzwb",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "fbfdk4",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "724nz5",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "cvg92a",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "rveesn",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "z2fj68",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7pdpqg",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "gsfa7m",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "gt8t9a",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "g64khh",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "6anfxx",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "bpdszj",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "qvr2qq",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "3vyjqz",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "mnwhna",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "8zxpph",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "dgvkec",
+      "status": "left",
+      "otherClub": "Fulham",
+      "otherTeam": "fulham"
+    },
+    {
+      "number": 30,
+      "player": "grp7a6",
+      "status": "left",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": 38,
+      "player": "dhvcnz",
+      "status": "left",
+      "otherClub": "Eintracht Braunschweig",
+      "otherTeam": "eintracht-braunschweig"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+# source: https://it.wikipedia.org/wiki/Torino_Football_Club_2007-2008
+# verified: false
+# captain: Gianluca Comotto
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Matteo Sereni|GK|Italy|wiki=Matteo Sereni
+2|Gianluca Comotto|DF|Italy|wiki=Gianluca Comotto
+3|Marco Pisano|DF|Italy|wiki=Marco Pisano
+4|Álvaro Recoba|FW|Uruguay|wiki=Álvaro Recoba
+5|Eugenio Corini|MF|Italy|wiki=Eugenio Corini
+7|Marco Motta|DF|Italy|wiki=Marco Motta
+8|Simone Barone|MF|Italy|wiki=Simone Barone
+9|Nicola Ventola|FW|Italy|wiki=Nicola Ventola
+10|Alessandro Rosina|MF|Italy|wiki=Alessandro Rosina
+11|Nikola Lazetić|MF|Serbia|wiki=Nikola Lazetić
+13|Vincenzo Grella|MF|Australia|wiki=Vince Grella
+14|Cesare Natali|DF|Italy|wiki=Cesare Natali
+15|Paolo Dellafiore|DF|Italy|wiki=Paolo Dellafiore
+16|Masashi Ōguro|FW|Japan|wiki=Masashi Oguro
+17|David Di Michele|MF|Italy|wiki=David Di Michele
+19|Aimo Diana|MF|Italy|wiki=Aimo Diana
+20|Saša Bjelanović|FW|Croatia|wiki=Saša Bjelanović
+21|Ivan Franceschini|DF|Italy|wiki=Ivan Franceschini
+22|Marco Di Loreto|DF|Italy|wiki=Marco Di Loreto
+23|Salvatore Lanna|DF|Italy|wiki=Salvatore Lanna
+24|Kwadwo Asamoah|MF|Ghana|wiki=Kwadwo Asamoah
+24|Stefano Procida|DF|Italy
+25|Davide Cristino|DF|Italy
+26|Domenico Bettini|FW|Italy
+27|Paolo Zanetti|MF|Italy|wiki=Paolo Zanetti
+29|Davide Bottone|MF|Italy|wiki=Davide Bottone
+30|Vincenzo Nitride|MF|Italy
+31|Alberto Maria Fontana|GK|Italy|wiki=Alberto Fontana (footballer, born 1974)
+32|Loreto Lo Bosco|FW|Italy
+33|Matteo Rubin|DF|Italy|wiki=Matteo Rubin
+34|Jacopo Ferretti|DF|Italy
+35|Simone Benedetti|DF|Italy|wiki=Simone Benedetti
+36|Gianmario Comi|FW|Italy|wiki=Gianmario Comi
+44|Umberto Ferrauto|GK|Italy
+75|Gabriele Cioffi|DF|Italy|wiki=Gabriele Cioffi
+77|Roberto Stellone|FW|Italy|wiki=Roberto Stellone
+87|Mattia Masiero|DF|Italy
+89|Lys Gomis|GK|Senegal|wiki=Lys Gomis
+92|Dominique Malonga|FW|France|wiki=Dominique Malonga (footballer)
+[left]
+18|Angelo Ogbonna|DF|Italy|wiki=Angelo Ogbonna
+28|Tommaso Vailatti|MF|Italy|wiki=Tommaso Vailatti
+79|Matteo Melara|DF|Italy|wiki=Matteo Melara

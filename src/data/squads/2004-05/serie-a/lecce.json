@@ -1,0 +1,160 @@
+{
+  "season": "2004-05",
+  "competition": "serie-a",
+  "team": "lecce",
+  "source": "https://it.wikipedia.org/wiki/Unione_Sportiva_Lecce_2004-2005",
+  "verified": false,
+  "captain": "taw73e",
+  "entries": [
+    {
+      "number": 1,
+      "player": "vjkv9c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "3w5szh",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "28ps37",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "37xyfv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "vpzsvn",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "w5vwj5",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6x87pf",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "e3g65t",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "j64de2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "nvt4dk",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "7ccgg7",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "hhpz85",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hzyhaz",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fvyv27",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3es782",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "taw73e",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "smy3ec",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dsccqe",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wcj5tk",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rdv9c9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "wkt8ph",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ssg7nf",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "j6pv4z",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "a6hz6w",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "ekbjbr",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "g8dxs2",
+      "status": "squad"
+    },
+    {
+      "number": 81,
+      "player": "wr8m42",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "wvjwch",
+      "status": "left"
+    },
+    {
+      "number": 19,
+      "player": "8bqm53",
+      "status": "left"
+    },
+    {
+      "number": 20,
+      "player": "rxzz3b",
+      "status": "left"
+    }
+  ]
+}

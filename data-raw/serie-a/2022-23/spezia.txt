@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Spezia_Calcio_season
+# verified: false
+# captain: Emmanuel Gyasi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jeroen Zoet|GK|Netherlands|wiki=Jeroen Zoet
+2|Emil Holm|DF|Sweden|wiki=Emil Holm (footballer)
+4|Ethan Ampadu|DF|Wales|wiki=Ethan Ampadu|club=Chelsea
+5|João Moutinho|DF|Portugal|wiki=João Moutinho (footballer, born 1998)
+6|Mehdi Bourabia|MF|Morocco|wiki=Mehdi Bourabia
+7|Jacopo Sala|MF|Italy|wiki=Jacopo Sala
+8|Albin Ekdal|MF|Sweden|wiki=Albin Ekdal
+10|Daniele Verde|FW|Italy|wiki=Daniele Verde
+11|Emmanuel Gyasi|FW|Ghana|wiki=Emmanuel Gyasi
+13|Arkadiusz Reca|DF|Poland|wiki=Arkadiusz Reca
+14|Eldor Shomurodov|FW|Uzbekistan|wiki=Eldor Shomurodov|club=Roma
+16|Julius Beck|MF|Denmark|wiki=Julius Beck (footballer, born 2005)
+18|M'Bala Nzola|FW|Angola|wiki=M'Bala Nzola
+19|Raimonds Krollis|FW|Latvia|wiki=Raimonds Krollis
+20|Simone Bastoni|DF|Italy|wiki=Simone Bastoni
+21|Salva Ferrer|DF|Spain|wiki=Salva Ferrer
+22|Federico Marchetti|GK|Italy|wiki=Federico Marchetti
+24|Viktor Kovalenko|MF|Ukraine|wiki=Viktor Kovalenko (footballer)|club=Atalanta
+25|Salvatore Esposito|MF|Italy|wiki=Salvatore Esposito (footballer, born 2000)|club=SPAL
+27|Kelvin Amian|DF|France|wiki=Kelvin Amian
+29|Mattia Caldara|DF|Italy|wiki=Mattia Caldara|club=Milan
+30|Daniel Maldini|MF|Italy|wiki=Daniel Maldini|club=Milan
+33|Kevin Agudelo|MF|Colombia|wiki=Kevin Agudelo
+40|Petar Zovko|GK|Bosnia and Herzegovina|wiki=Petar Zovko
+43|Dimitrios Nikolaou|DF|Greece|wiki=Dimitrios Nikolaou
+55|Przemysław Wiśniewski|DF|Poland|wiki=Przemysław Wiśniewski
+69|Bartłomiej Drągowski|GK|Poland|wiki=Bartłomiej Drągowski
+72|Tio Cipot|MF|Slovenia|wiki=Tio Cipot
+77|Szymon Żurkowski|MF|Poland|wiki=Szymon Żurkowski|club=Fiorentina
+[loaned-out]
+-|Aimar Sher|MF|Sweden|wiki=Aimar Sher|club=Groningen
+-|Aurélien Nguiamba|MF|France|wiki=Aurélien Nguiamba|club=Jagiellonia
+-|David Strelec|FW|Slovakia|wiki=David Strelec|club=Reggina
+-|Emil Kornvig|MF|Denmark|wiki=Emil Kornvig|club=Cosenza
+-|Henoc N'Gbesso|FW|Italy|wiki=Henoc N'Gbesso|club=Alessandria
+-|Laurens Serpe|DF|Italy|wiki=Laurens Serpe|club=Imolese
+-|Leandro Sanca|FW|Portugal|wiki=Leandro Sanca|club=Famalicão
+-|Leonardo Gabelli|DF|Italy|wiki=Leonardo Gabelli|club=Pergolettese
+-|Lorenzo Colombini|DF|Italy|wiki=Lorenzo Colombini|club=Renate
+-|Nicolò Bertola|DF|Italy|wiki=Nicolò Bertola|club=Montevarchi
+-|Petko Hristov|DF|Bulgaria|wiki=Petko Hristov|club=Venezia
+-|Samuel Mráz|FW|Slovakia|wiki=Samuel Mráz|club=Anorthosis
+-|Suf Podgoreanu|MF|Israel|wiki=Suf Podgoreanu|club=Maccabi Haifa

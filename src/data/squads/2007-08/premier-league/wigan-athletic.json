@@ -1,0 +1,172 @@
+{
+  "season": "2007-08",
+  "competition": "premier-league",
+  "team": "wigan-athletic",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Wigan_Athletic_F.C._season",
+  "verified": false,
+  "captain": "csf4d6",
+  "entries": [
+    {
+      "number": 1,
+      "player": "8wprrw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "3vjh38",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wkntqk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "j9zk5e",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "e9xn9f",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "8pqpz3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "83n68n",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "dqxhz3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mm4v3c",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hqxcdp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "25nkfv",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "prygz2",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "6pp6p3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "adzf84",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9b8fws",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "x2svm6",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3zspzy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vwyy9y",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "8qnss9",
+      "status": "squad",
+      "otherClub": "Charlton Athletic",
+      "otherTeam": "charlton-athletic"
+    },
+    {
+      "number": 24,
+      "player": "yep9ca",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "csf4d6",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "bqg22t",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "jg2qv8",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "5zmfbc",
+      "status": "squad",
+      "otherClub": "Olimpia"
+    },
+    {
+      "number": 32,
+      "player": "hpbasb",
+      "status": "squad",
+      "otherClub": "Zenit St. Petersburg"
+    },
+    {
+      "number": 4,
+      "player": "9fa8f8",
+      "status": "loaned-out",
+      "otherClub": "Helsingborg"
+    },
+    {
+      "number": 7,
+      "player": "zn2xvc",
+      "status": "loaned-out",
+      "otherClub": "West Ham United",
+      "otherTeam": "west-ham-united"
+    },
+    {
+      "number": 13,
+      "player": "6yp8gd",
+      "status": "loaned-out",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 22,
+      "player": "ary2t4",
+      "status": "loaned-out",
+      "otherClub": "Sheffield United",
+      "otherTeam": "sheffield-united"
+    },
+    {
+      "number": null,
+      "player": "bsqexd",
+      "status": "loaned-out",
+      "otherClub": "Rangers"
+    }
+  ]
+}

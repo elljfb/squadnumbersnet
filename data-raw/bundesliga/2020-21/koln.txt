@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_1._FC_K%C3%B6ln_season
+# verified: false
+# captain: Jonas Hector
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Timo Horn|GK|Germany|wiki=Timo Horn
+2|Benno Schmitz|DF|Germany|wiki=Benno Schmitz
+3|Noah Katterbach|DF|Germany|wiki=Noah Katterbach
+4|Robert Voloder|DF|Germany|wiki=Robert Voloder
+5|Rafael Czichos|DF|Germany|wiki=Rafael Czichos
+6|Marco Höger|MF|Germany|wiki=Marco Höger
+7|Tolu Arokodare|FW|Nigeria|wiki=Tolu Arokodare|club=Valmieras
+8|Ismail Jakobs|DF|Germany|wiki=Ismail Jakobs
+9|Sebastian Andersson|FW|Sweden|wiki=Sebastian Andersson
+11|Florian Kainz|MF|Austria|wiki=Florian Kainz
+13|Max Meyer|MF|Germany|wiki=Max Meyer (footballer)
+14|Jonas Hector|MF|Germany|wiki=Jonas Hector
+15|Dimitrios Limnios|MF|Greece|wiki=Dimitrios Limnios
+15|Jhon Córdoba|FW|Colombia|wiki=Jhon Córdoba
+16|Ron-Robert Zieler|GK|Germany|wiki=Ron-Robert Zieler|club=Hannover 96
+17|Christian Clemens|MF|Germany|wiki=Christian Clemens
+18|Ondrej Duda|MF|Slovakia|wiki=Ondrej Duda
+19|Kingsley Ehizibue|DF|Netherlands|wiki=Kingsley Ehizibue
+20|Elvis Rexhbeçaj|MF|Germany|wiki=Elvis Rexhbeçaj|club=VfL Wolfsburg
+21|Salih Özcan|MF|Germany|wiki=Salih Özcan
+22|Jorge Meré|DF|Spain|wiki=Jorge Meré
+23|Jannes Horn|DF|Germany|wiki=Jannes Horn
+24|Dominick Drexler|MF|Germany|wiki=Dominick Drexler
+25|Tim Lemperle|MF|Germany|wiki=Tim Lemperle
+26|Sava-Arangel Cestic|DF|Serbia|wiki=Sava-Arangel Cestic
+27|Anthony Modeste|FW|France|wiki=Anthony Modeste (footballer, born 1988)
+28|Ellyes Skhiri|MF|Tunisia|wiki=Ellyes Skhiri
+29|Jan Thielmann|MF|Germany|wiki=Jan Thielmann
+30|Frederik Sørensen|DF|Denmark|wiki=Frederik Sørensen
+31|Marius Wolf|MF|Germany|wiki=Marius Wolf|club=Borussia Dortmund
+32|Julian Krahl|GK|Germany
+33|Sebastiaan Bornauw|DF|Belgium|wiki=Sebastiaan Bornauw
+43|Emmanuel Dennis|FW|Nigeria|wiki=Emmanuel Dennis|club=Club Brugge
+[left]
+-|Birger Verstraete|MF|Belgium|wiki=Birger Verstraete|club=Royal Antwerp
+-|Kingsley Schindler|FW|Germany|wiki=Kingsley Schindler|club=Hannover 96
+-|Lasse Sobiech|DF|Germany|wiki=Lasse Sobiech|club=FC Zürich
+-|Louis Schaub|MF|Austria|wiki=Louis Schaub|club=FC Luzern
+-|Marcel Risse|MF|Germany|wiki=Marcel Risse|club=Viktoria Köln
+-|Niklas Hauptmann|MF|Germany|wiki=Niklas Hauptmann|club=Holstein Kiel
+-|Tomáš Ostrák|MF|Czech Republic|wiki=Tomáš Ostrák|club=MFK Karvina
+-|Vincent Koziello|MF|France|wiki=Vincent Koziello|club=CD Nacional
+-|Yann Aurel Bisseck|DF|Germany|wiki=Yann Aurel Bisseck|club=Vitória de Guimarães

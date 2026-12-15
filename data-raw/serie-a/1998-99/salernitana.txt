@@ -1,0 +1,45 @@
+# source: https://it.wikipedia.org/wiki/Salernitana_Sport_1998-1999
+# verified: false
+# captain: Roberto Breda
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Daniele Balli|GK|Italy|wiki=Daniele Balli
+2|Alessandro Del Grosso|DF|Italy|wiki=Alessandro Del Grosso
+3|Vittorio Tosto|DF|Italy|wiki=Vittorio Tosto
+4|Roberto Breda|MF|Italy|wiki=Roberto Breda
+5|Salvatore Monaco|DF|Italy
+6|Gennaro Gattuso|MF|Italy|wiki=Gennaro Gattuso
+8|Raffaele Ametrano|MF|Italy|wiki=Raffaele Ametrano
+9|Antonino Bernardini|MF|Italy|wiki=Antonino Bernardini
+10|Giacomo Tedesco|MF|Italy|wiki=Giacomo Tedesco
+11|Marco Di Vaio|FW|Italy|wiki=Marco Di Vaio
+12|Andrea Ivan|GK|Italy|wiki=Andrea Ivan
+13|Aleksandar Kristić|DF|Serbia|wiki=Aleksandar Kristić
+15|Luca Fusco|DF|Italy|wiki=Luca Fusco
+16|Dražen Bolić|DF|Serbia|wiki=Dražen Bolić
+20|David Di Michele|FW|Italy|wiki=David Di Michele
+22|Crescenzo De Vito|GK|Italy
+23|Ighli Vannucchi|MF|Italy|wiki=Ighli Vannucchi
+24|Giampaolo Parisi|DF|Italy|wiki=Giampaolo Parisi
+25|Marco Rossi|MF|Italy|wiki=Marco Rossi (footballer, born 1978)
+27|Vincenzo Chianese|FW|Italy|wiki=Vincenzo Chianese
+28|Václav Koloušek|MF|Czech Republic|wiki=Václav Koloušek
+30|Michele Fini|MF|Italy|wiki=Michele Fini
+32|Federico Giampaolo|FW|Italy|wiki=Federico Giampaolo
+33|Salvatore Fresi|DF|Italy|wiki=Salvatore Fresi
+-|Gaetano Iossa|DF|Italy
+-|Lennart Kristensen Bak|MF|Denmark|wiki=Lennart Bak
+-|Luca Lacrimi|DF|Italy
+-|Roberto Cardinale|DF|Italy|wiki=Roberto Cardinale
+[left]
+6|Ciro Ferrara|DF|Italy
+7|Carlo Ricchetti|MF|Italy
+8|Giovanni Tedesco|MF|Italy|wiki=Giovanni Tedesco
+9|Renato Greco|FW|Italy|wiki=Renato Greco
+14|Emilio Belmonte|FW|Italy
+17|Francesco Galeoto|DF|Italy|wiki=Francesco Galeoto
+18|Francesco De Francesco|FW|Italy|wiki=Francesco De Francesco
+21|Ciro De Cesare|FW|Italy|wiki=Ciro De Cesare
+24|Dragan Vukoja|FW|Croatia|wiki=Dragan Vukoja
+26|Rigobert Song|DF|Cameroon|wiki=Rigobert Song

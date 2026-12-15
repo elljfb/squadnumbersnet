@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/Valencia_CF
+# verified: false
+# captain: César Tárrega
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Stole Dimitrievski|GK|North Macedonia|wiki=Stole Dimitrievski
+2|Guido Rodríguez|MF|Argentina|wiki=Guido Rodríguez
+3|José Copete|DF|Spain|wiki=José Manuel Copete
+4|Mouctar Diakhaby|DF|Guinea|wiki=Mouctar Diakhaby
+5|César Tárrega|DF|Spain|wiki=César Tárrega
+6|Umar Sadiq|FW|Nigeria|wiki=Umar Sadiq
+7|Arnaut Danjuma|FW|Netherlands|wiki=Arnaut Danjuma
+8|Javi Guerra|MF|Spain|wiki=Javi Guerra (footballer, born 2003)
+9|Hugo Duro|FW|Spain|wiki=Hugo Duro
+10|Harvey Elliott|FW|England|wiki=Harvey Elliott|club=Liverpool
+11|Luis Rioja|FW|Spain|wiki=Luis Rioja
+12|Justin de Haas|DF|Netherlands|wiki=Justin de Haas
+13|Cristian Rivero|GK|Spain|wiki=Cristian Rivero (footballer)
+14|José Gayà|DF|Spain|wiki=José Gayà
+15|Aliou Dieng|MF|Mali|wiki=Aliou Dieng
+16|Diego López|FW|Spain|wiki=Diego López (footballer, born May 2002)
+18|Pepelu|MF|Spain|wiki=Pepelu
+19|Dani Raba|FW|Spain|wiki=Dani Raba
+20|Dimitri Foulquier|DF|Guadeloupe|wiki=Dimitri Foulquier
+21|Jesús Vázquez|DF|Spain|wiki=Jesús Vázquez (footballer, born 2003)
+22|Arnau Martínez|DF|Spain|wiki=Arnau Martínez
+23|Filip Ugrinić|MF|Switzerland|wiki=Filip Ugrinić
+24|Pablo Maffeo|DF|Argentina|wiki=Pablo Maffeo|club=Olympiacos
+25|Kayne van Oevelen|GK|Netherlands|wiki=Kayne van Oevelen|club=Ipswich Town
+39|Ryūnosuke Satō|MF|Japan|wiki=Ryūnosuke Satō
+-|Sergi Canós|FW|Spain|wiki=Sergi Canós
+[loaned-out]
+-|André Almeida|MF|Portugal|wiki=André Almeida (footballer, born 2000)|club=Racing Santander
+-|Lucas Núñez|MF|Spain|wiki=Lucas Núñez|club=Eibar
+-|Mario Domínguez|FW|Spain|wiki=Mario Domínguez (footballer, born 2004)|club=Excelsior
+-|Vicent Abril|GK|Spain|wiki=Vicent Abril|club=Gimnàstic
+-|Víctor Fernández|FW|Spain|wiki=Víctor Fernández (footballer, born 2007)|club=Valladolid

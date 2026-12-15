@@ -1,0 +1,27 @@
+# source: https://it.wikipedia.org/wiki/Real_Racing_Club_de_Santander_2010-2011
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Fabio Coltorti|GK|Switzerland|wiki=Fabio Coltorti
+2|Henrique|DF|Brazil|wiki=Henrique (footballer, born October 1986)
+3|Christian Fernández|DF|Spain|wiki=Christian Fernández
+4|Osmar Barba|DF|Spain|wiki=Osmar (footballer, born 1988)
+5|Mehdi Lacen|MF|Algeria|wiki=Medhi Lacen
+6|Domingo Cisma|DF|Spain|wiki=Domingo Cisma
+7|Manuel Arana|MF|Spain|wiki=Manuel Arana
+8|Gonzalo Colsa|MF|Spain|wiki=Gonzalo Colsa
+9|Iván Bolado|FW|Spain|wiki=Iván Bolado
+10|Pedro Munitis|FW|Spain|wiki=Pedro Munitis
+11|Óscar Serrano|MF|Spain|wiki=Óscar Serrano (footballer)
+12|Markus Rosenberg|FW|Sweden|wiki=Markus Rosenberg
+13|Toño|GK|Spain|wiki=Toño (footballer, born 1979)
+14|Pablo Pinillos|DF|Spain|wiki=Pablo Pinillos
+15|Francis|DF|Spain
+16|Kennedy Bakircioglü|MF|Sweden|wiki=Kennedy Bakircioglu
+19|Marc Torrejón|DF|Spain|wiki=Marc Torrejón
+20|Alexandros Tziolīs|MF|Greece|wiki=Alexandros Tziolis
+21|Papa Kouli Diop|MF|Senegal|wiki=Papakouli Diop
+22|Ariel Nahuelpan|FW|Argentina|wiki=Ariel Nahuelpán
+23|Adrián González|MF|Spain|wiki=Adrián González (footballer, born 1988)
+25|Mario Fernández|GK|Spain|wiki=Mario Fernández (footballer, born 1988)

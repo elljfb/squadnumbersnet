@@ -1,0 +1,36 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2011-2012_du_Stade_Malherbe_Caen
+# verified: false
+# captain: Nicolas Seube
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Alexis Thébaux|GK|France|wiki=Alexis Thébaux
+2|Nicolas Seube|MF|France|wiki=Nicolas Seube
+3|Yannick M'Boné|MF|Cameroon|wiki=Yannick M'Boné
+4|Molla Wagué|DF|France|wiki=Molla Wagué
+5|Thomas Heurtaux|DF|France|wiki=Thomas Heurtaux
+6|Branko Lazarevic|DF|Serbia|wiki=Branko Lazarević
+7|Anthony Deroin|MF|France|wiki=Anthony Deroin
+8|Aurélien Montaroup|DF|France|wiki=Aurélien Montaroup
+8|Damien Marcq|MF|France|wiki=Damien Marcq
+9|M'Baye Niang|FW|France|wiki=M'Baye Niang
+10|Benjamin Nivet|MF|France|wiki=Benjamin Nivet
+11|Pierre-Alain Frau|FW|France|wiki=Pierre-Alain Frau
+12|Grégory Proment|MF|France|wiki=Grégory Proment
+13|Émeric Dudouit|MF|France|wiki=Emeric Dudouit
+14|Jerry Vandam|DF|France|wiki=Jerry Vandam
+15|Lenny Nangis|FW|France|wiki=Lenny Nangis
+16|Damien Perquis|GK|France|wiki=Damien Perquis (footballer, born 1986)
+17|Frédéric Bulot|MF|France|wiki=Frédéric Bulot
+18|Kandia Traoré|FW|Ivory Coast|wiki=Kandia Traoré
+19|Jérémy Sorbon|DF|France|wiki=Jérémy Sorbon
+20|Romain Hamouma|MF|France|wiki=Romain Hamouma
+21|Livio Nabab|FW|France|wiki=Livio Nabab
+22|Alexandre Raineau|DF|France|wiki=Alexandre Raineau
+23|Grégory Tafforeau|DF|France|wiki=Grégory Tafforeau
+24|Grégory Leca|DF|France|wiki=Grégory Leca
+25|Sambou Yatabaré|MF|Mali|wiki=Sambou Yatabaré
+26|Ibrahima Tandia|MF|France|wiki=Ibrahima Tandia
+28|Benjamin Morel|FW|France|wiki=Benjamin Morel
+29|Fayçal Fajr|MF|France|wiki=Fayçal Fajr
+30|Thomas Bosmel|GK|France

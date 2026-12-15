@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Borussia_Dortmund_season
+# verified: false
+# captain: Mats Hummels
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Roman Weidenfeller|GK|Germany|wiki=Roman Weidenfeller
+4|Neven Subotić|DF|Serbia|wiki=Neven Subotić
+5|Sebastian Kehl|MF|Germany|wiki=Sebastian Kehl
+6|Sven Bender|MF|Germany|wiki=Sven Bender
+7|Jonas Hofmann|MF|Germany|wiki=Jonas Hofmann
+7|Shinji Kagawa|MF|Japan|wiki=Shinji Kagawa
+8|İlkay Gündoğan|MF|Germany|wiki=İlkay Gündoğan
+9|Ciro Immobile|FW|Italy|wiki=Ciro Immobile
+10|Henrikh Mkhitaryan|MF|Armenia|wiki=Henrikh Mkhitaryan
+11|Marco Reus|FW|Germany|wiki=Marco Reus
+14|Miloš Jojić|MF|Serbia|wiki=Miloš Jojić
+15|Mats Hummels|DF|Germany|wiki=Mats Hummels
+16|Jakub Błaszczykowski|MF|Poland|wiki=Jakub Błaszczykowski
+17|Pierre-Emerick Aubameyang|FW|Gabon|wiki=Pierre-Emerick Aubameyang
+18|Nuri Şahin|MF|Turkey|wiki=Nuri Şahin
+19|Kevin Großkreutz|MF|Germany|wiki=Kevin Großkreutz
+20|Adrián Ramos|FW|Colombia|wiki=Adrián Ramos
+21|Oliver Kirch|MF|Germany|wiki=Oliver Kirch
+22|Mitchell Langerak|GK|Australia|wiki=Mitchell Langerak
+23|Kevin Kampl|MF|Slovenia|wiki=Kevin Kampl
+24|Marian Sarr|DF|Germany|wiki=Marian Sarr
+25|Sokratis Papastathopoulos|DF|Greece|wiki=Sokratis Papastathopoulos
+26|Łukasz Piszczek|DF|Poland|wiki=Łukasz Piszczek
+28|Matthias Ginter|DF|Germany|wiki=Matthias Ginter
+29|Marcel Schmelzer|DF|Germany|wiki=Marcel Schmelzer
+31|Mitsuru Maruoka|MF|Japan|wiki=Mitsuru Maruoka
+33|Zlatan Alomerović|GK|Germany|wiki=Zlatan Alomerović
+37|Erik Durm|DF|Germany|wiki=Erik Durm
+38|Joe Gyau|MF|United States|wiki=Joe Gyau
+39|Hendrik Bonmann|GK|Germany|wiki=Hendrik Bonmann
+40|Jeremy Dudziak|MF|Germany|wiki=Jeremy Dudziak
+-|Jannik Bandowski|DF|Germany|wiki=Jannik Bandowski
+-|Ji Dong-won|FW|South Korea|wiki=Ji Dong-won

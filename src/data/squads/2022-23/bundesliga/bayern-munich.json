@@ -1,0 +1,172 @@
+{
+  "season": "2022-23",
+  "competition": "bundesliga",
+  "team": "bayern-munich",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_FC_Bayern_Munich_season",
+  "verified": false,
+  "captain": "r9bejv",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r9bejv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "66bgjf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "78fn9n",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "m8qptv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "meexdn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qehs8h",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ye8e9f",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "d53x68",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "nzdcxp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dgnt6p",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "kedc96",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6a24pk",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tqpws9",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8zfds4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xq9jp7",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "eex38b",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "e9rzfs",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 23,
+      "player": "kk7ynn",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "99d5zb",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "egdp73",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "v2mk7w",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "qjcwmn",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "xkhdxy",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "b47qmn",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "afeg4w",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "gjrvap",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "2t4g9j",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "3634fz",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "n98nag",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "wzdp93",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "py4gh9",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "2nywmn",
+      "status": "squad"
+    }
+  ]
+}

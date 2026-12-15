@@ -1,0 +1,36 @@
+# asOf: 2026-09-02
+# source: https://en.wikipedia.org/wiki/Leeds_United_F.C.
+# verified: false
+# captain: Ethan Ampadu
+[squad]
+1|James Trafford|GK|England
+2|Jayden Bogle|DF|England
+3|Gabriel Gudmundsson|DF|Sweden
+4|Ethan Ampadu|MF|Wales
+5|Tarik Muharemović|DF|Bosnia and Herzegovina
+6|Joe Rodon|DF|Wales
+7|Daniel James|MF|Wales
+8|Sean Longstaff|MF|England
+9|Dominic Calvert-Lewin|FW|England
+10|Harry Wilson|MF|Wales
+11|Brenden Aaronson|MF|United States
+14|Lukas Nmecha|FW|Germany
+15|Jaka Bijol|DF|Slovenia
+16|Michael Zetterer|GK|Germany
+18|Anton Stach|MF|Germany
+19|Noah Okafor|FW|Switzerland
+21|Alex Cairns|GK|England
+22|Ao Tanaka|MF|Japan
+23|Jean-Mattéo Bahoya|FW|France
+24|James Justin|DF|England
+26|Melvin Bard|DF|France
+30|Nico Elvedi|DF|Switzerland
+44|Ilia Gruev|MF|Bulgaria
+65|Jayden Lienou|DF|Wales
+[loaned-out]
+29|Wilfried Gnonto|FW|Italy
+33|Sebastiaan Bornauw|DF|Belgium
+42|Sam Chambers|MF|Scotland
+-|Lucas Perri|GK|Brazil
+-|Joël Piroe|FW|Suriname
+-|Largie Ramazani|FW|Belgium

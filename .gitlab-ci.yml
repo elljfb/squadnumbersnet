@@ -1,0 +1,17 @@
+# Build the site and publish it with GitLab Pages on every push to the default branch.
+# Set the custom domain (squadnumbers.net) in the project's Deploy > Pages settings.
+pages:
+  image: node:24
+  cache:
+    key:
+      files: [package-lock.json]
+    paths: [.npm/]
+  script:
+    - npm ci --cache .npm --prefer-offline
+    - npm run build
+  pages:
+    publish: dist # Astro's output folder (GitLab 17.9+; older versions only publish ./public)
+  artifacts:
+    paths: [dist]
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

@@ -1,0 +1,56 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_Coventry_City_F.C._season
+# verified: false
+# captain: Gary McAllister
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Magnus Hedman|GK|Sweden|wiki=Magnus Hedman
+2|Roland Nilsson|DF|Sweden|wiki=Roland Nilsson
+3|David Burrows|DF|England|wiki=David Burrows (footballer)
+4|Paul Williams|DF|England|wiki=Paul Williams (footballer, born 1971)
+5|Richard Shaw|DF|England|wiki=Richard Shaw (footballer)
+6|Gary Breen|DF|Republic of Ireland|wiki=Gary Breen
+7|Darren Huckerby|FW|England|wiki=Darren Huckerby
+8|Noel Whelan|FW|England|wiki=Noel Whelan (footballer)
+8|Noel Whelan|FW|England|wiki=Noel Whelan
+9|Darren Jackson|FW|Scotland|wiki=Darren Jackson (Scottish footballer)
+9|Dion Dublin|FW|England|wiki=Dion Dublin
+9|Muhamed Konjić|DF|Bosnia and Herzegovina|wiki=Muhamed Konjić
+10|Gary McAllister|MF|Scotland|wiki=Gary McAllister
+11|George Boateng|MF|Netherlands|wiki=George Boateng
+12|Paul Telfer|MF|Scotland|wiki=Paul Telfer (footballer)
+13|Jean-Guy Wallemme|MF|France|wiki=Jean-Guy Wallemme
+13|Stefano Gioacchini|FW|Italy|wiki=Stefano Gioacchini
+14|Trond Egil Soltvedt|MF|Norway|wiki=Trond Egil Soltvedt
+15|Paul Hall|FW|Jamaica|wiki=Paul Hall (footballer)
+16|Steve Ogrizovic|GK|England|wiki=Steve Ogrizovic
+17|Ian Brightwell|DF|England|wiki=Ian Brightwell
+18|Philippe Clement|DF|Belgium|wiki=Philippe Clement
+19|Marcus Hall|DF|England|wiki=Marcus Hall
+20|Gavin Strachan|MF|Scotland|wiki=Gavin Strachan
+21|Andy Ducros|FW|England|wiki=Andy Ducros
+22|Laurent Delorge|MF|Belgium|wiki=Laurent Delorge
+22|Simon Haworth|FW|Wales|wiki=Simon Haworth
+23|Tynan Scope|GK|Australia
+24|Liam Daish|DF|Republic of Ireland|wiki=Liam Daish
+25|Willie Boland|MF|Republic of Ireland|wiki=Willie Boland
+26|Steve Froggatt|MF|England|wiki=Steve Froggatt
+27|Marc Edworthy|DF|England|wiki=Marc Edworthy
+28|John Aloisi|FW|Australia|wiki=John Aloisi
+29|Sam Shilton|DF|England|wiki=Sam Shilton
+30|Barry Quinn|DF|Republic of Ireland|wiki=Barry Quinn
+31|Chris Barnett|MF|England
+32|John Eustace|MF|England|wiki=John Eustace
+33|Mark Burrows|DF|England
+34|Richard Colwell|DF|England
+35|Martin Devaney|FW|Republic of Ireland|wiki=Martin Devaney
+36|Jamie Williams|DF|England
+37|Craig Faulconbridge|FW|England|wiki=Craig Faulconbridge
+38|Barry Prenderville|DF|Republic of Ireland|wiki=Barry Prenderville
+39|Rob Miller|MF|England|wiki=Rob Miller (footballer)
+40|Gary McSheffrey|FW|England|wiki=Gary McSheffrey
+41|Craig Strachan|MF|Scotland|wiki=Craig Strachan (footballer)
+42|Chukki Eribenne|FW|England|wiki=Chukki Eribenne
+43|Chris Kirkland|GK|England|wiki=Chris Kirkland
+44|Craig Pead|DF|England|wiki=Craig Pead
+45|Gerard Mooney|DF|Scotland
+46|Stephen McPhee|FW|Scotland|wiki=Stephen McPhee

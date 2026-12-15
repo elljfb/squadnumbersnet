@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Middlesbrough_F.C._season
+# verified: false
+# captain: Gareth Southgate
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Schwarzer|GK|Australia|wiki=Mark Schwarzer
+2|Michael Reiziger|DF|Netherlands|wiki=Michael Reiziger
+3|Franck Queudrue|DF|France|wiki=Franck Queudrue
+4|Ugo Ehiogu|DF|England|wiki=Ugo Ehiogu
+5|Chris Riggott|DF|England|wiki=Chris Riggott
+6|Gareth Southgate|DF|England|wiki=Gareth Southgate
+7|George Boateng|MF|Netherlands|wiki=George Boateng
+8|Szilárd Németh|FW|Slovakia|wiki=Szilárd Németh (footballer)
+9|Massimo Maccarone|FW|Italy|wiki=Massimo Maccarone
+11|Malcolm Christie|FW|England|wiki=Malcolm Christie
+12|Carlo Nash|GK|England|wiki=Carlo Nash
+14|Gaizka Mendieta|MF|Spain|wiki=Gaizka Mendieta
+15|Ray Parlour|MF|England|wiki=Ray Parlour
+16|Joseph-Désiré Job|FW|Cameroon|wiki=Joseph-Désiré Job
+17|Mark Wilson|MF|England|wiki=Mark Wilson (English footballer)
+18|Jimmy Floyd Hasselbaink|FW|Netherlands|wiki=Jimmy Floyd Hasselbaink
+19|Stewart Downing|MF|England|wiki=Stewart Downing
+20|Doriva|MF|Brazil|wiki=Doriva
+21|Stuart Parnaby|DF|England|wiki=Stuart Parnaby
+22|Brad Jones|GK|Australia|wiki=Brad Jones (footballer)
+23|Colin Cooper|DF|England|wiki=Colin Cooper
+24|Andrew Davies|DF|England|wiki=Andrew Davies (footballer)
+25|James Morrison|MF|England|wiki=James Morrison (footballer)
+26|Matthew Bates|DF|England|wiki=Matthew Bates
+27|Ross Turnbull|GK|England|wiki=Ross Turnbull
+28|Andrew Taylor|DF|England|wiki=Andrew Taylor (footballer born 1986)
+29|Anthony McMahon|DF|England|wiki=Anthony McMahon
+30|Danny Graham|FW|England|wiki=Danny Graham (footballer)
+31|David Wheater|DF|England|wiki=David Wheater
+32|Boudewijn Zenden|MF|Netherlands|wiki=Boudewijn Zenden
+33|Anthony Peacock|MF|England|wiki=Anthony Peacock
+34|Jason Kennedy|MF|England|wiki=Jason Kennedy (footballer)
+35|David Knight|GK|England|wiki=David Knight (English footballer)
+36|Mark Viduka|FW|Australia|wiki=Mark Viduka
+37|Adam Johnson|MF|England|wiki=Adam Johnson (footballer)
+38|Chris Pennock|GK|England

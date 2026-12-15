@@ -1,0 +1,27 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Celta_de_Vigo_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Álvarez|GK|Spain|wiki=Sergio Álvarez Conde
+2|Hugo Mallo|DF|Spain|wiki=Hugo Mallo
+3|Andreu Fontàs|DF|Spain|wiki=Andreu Fontàs
+6|Nemanja Radoja|MF|Serbia|wiki=Nemanja Radoja
+7|Theo Bongonda|FW|Belgium|wiki=Theo Bongonda
+8|Pablo Hernández|MF|Chile|wiki=Pedro Pablo Hernández
+9|Iago Aspas|FW|Spain|wiki=Iago Aspas
+10|Nolito|MF|Spain|wiki=Nolito
+11|John Guidetti|FW|Sweden|wiki=John Guidetti
+13|Rubén Blanco|GK|Spain|wiki=Rubén Blanco Veiga
+14|Fabián Orellana|MF|Chile|wiki=Fabián Orellana
+16|Dejan Dražić|MF|Serbia|wiki=Dejan Dražić
+17|Lévy Madinda|MF|Gabon|wiki=Lévy Madinda
+18|Daniel Wass|MF|Denmark|wiki=Daniel Wass
+19|Jonny|DF|Spain|wiki=Jonathan Castro Otto
+20|Sergi Gómez|DF|Spain|wiki=Sergi Gómez
+21|Carles Planas|DF|Spain|wiki=Carles Planas
+22|Gustavo Cabral|DF|Argentina|wiki=Gustavo Cabral
+23|Josep Señé|MF|Spain|wiki=Josep Señé
+[loaned-out]
+-|Álex López|MF|Spain|wiki=Álex López (footballer, born 1988)|club=Sheffield Wednesday
+-|David Costas|DF|Spain|wiki=David Costas|club=Mallorca
+-|Yelko Pino|MF|Spain|club=Swindon Town

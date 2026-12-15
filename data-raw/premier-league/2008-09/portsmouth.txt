@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_Portsmouth_F.C._season
+# verified: false
+# captain: Sol Campbell
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David James|GK|England|wiki=David James (footballer, born 1970)
+2|Linvoy Primus|DF|England|wiki=Linvoy Primus
+3|Younès Kaboul|DF|France|wiki=Younès Kaboul
+4|Lauren|DF|Cameroon|wiki=Lauren (Cameroonian footballer)
+5|Glen Johnson|DF|England|wiki=Glen Johnson (English footballer)
+6|Hayden Mullins|MF|England|wiki=Hayden Mullins
+7|Hermann Hreiðarsson|DF|Iceland|wiki=Hermann Hreiðarsson
+8|Papa Bouba Diop|MF|Senegal|wiki=Papa Bouba Diop
+9|Peter Crouch|FW|England|wiki=Peter Crouch
+10|David Nugent|FW|England|wiki=David Nugent
+11|Jerome Thomas|MF|England|wiki=Jerome Thomas
+13|Jermaine Pennant|MF|England|wiki=Jermaine Pennant|club=Liverpool
+15|Sylvain Distin|DF|France|wiki=Sylvain Distin
+16|Noé Pamarot|DF|France|wiki=Noé Pamarot
+17|John Utaka|FW|Nigeria|wiki=John Utaka
+18|Arnold Mvuemba|MF|France|wiki=Arnold Mvuemba
+19|Niko Kranjčar|MF|Croatia|wiki=Niko Kranjčar
+20|Martin Cranie|DF|England|wiki=Martin Cranie
+21|Jamie Ashdown|GK|England|wiki=Jamie Ashdown
+22|Richard Hughes|MF|Scotland|wiki=Richard Hughes (footballer)
+23|Sol Campbell|DF|England|wiki=Sol Campbell
+26|Pelé|MF|Portugal|wiki=Pelé (footballer, born 1987)|club=Porto
+27|Nwankwo Kanu|FW|Nigeria|wiki=Nwankwo Kanu
+28|Sean Davis|MF|England|wiki=Sean Davis (footballer, born 1979)
+29|Theofanis Gekas|FW|Greece|wiki=Theofanis Gekas|club=Bayer Leverkusen
+30|Armand Traoré|DF|France|wiki=Armand Traoré|club=Arsenal
+31|Asmir Begović|GK|Bosnia and Herzegovina|wiki=Asmir Begović
+33|Angelos Basinas|FW|Greece|wiki=Angelos Basinas
+35|Marc Wilson|DF|Republic of Ireland|wiki=Marc Wilson (Irish footballer)
+39|Nadir Belhadj|DF|Algeria|wiki=Nadir Belhadj

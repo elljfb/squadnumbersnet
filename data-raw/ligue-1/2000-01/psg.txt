@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Paris_Saint-Germain_FC_season
+# verified: false
+# captain: Frédéric Déhu
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Dominique Casagrande|GK|France|wiki=Dominique Casagrande
+3|Vampeta|MF|Brazil|wiki=Vampeta
+4|Mikel Arteta|MF|Spain|wiki=Mikel Arteta|club=Barcelona B
+5|Peter Luccin|MF|France|wiki=Peter Luccin
+6|Godwin Okpara|DF|Nigeria|wiki=Godwin Okpara
+7|Christian|FW|Brazil|wiki=Christian (footballer, born 1975)
+8|Ali Benarbia|MF|Algeria|wiki=Ali Benarbia
+9|Nicolas Anelka|FW|France|wiki=Nicolas Anelka
+10|Jay-Jay Okocha|MF|Nigeria|wiki=Jay-Jay Okocha
+11|Laurent Robert|FW|France|wiki=Laurent Robert
+13|Frédéric Déhu|DF|France|wiki=Frédéric Déhu
+14|Mauricio Pochettino|DF|Argentina|wiki=Mauricio Pochettino
+15|Éric Rabésandratana|DF|France|wiki=Éric Rabésandratana
+16|Lionel Letizi|GK|France|wiki=Lionel Letizi
+17|Jimmy Algerino|DF|France|wiki=Jimmy Algerino
+19|Laurent Leroy|FW|France|wiki=Laurent Leroy
+20|Édouard Cissé|MF|France|wiki=Édouard Cissé
+21|Sylvain Distin|DF|France|wiki=Sylvain Distin
+22|Igor Yanovsky|MF|Russia|wiki=Igor Yanovsky
+23|Pierre Ducrocq|MF|France|wiki=Pierre Ducrocq
+24|Bernard Mendy|DF|France|wiki=Bernard Mendy
+25|Grégory Paisley|DF|France|wiki=Grégory Paisley
+26|Aliou Cissé|DF|Senegal|wiki=Aliou Cissé
+27|Enrique de Lucas|MF|Spain|wiki=Enrique de Lucas|club=Espanyol
+28|Mickaël Madar|FW|France|wiki=Mickaël Madar
+30|Thomas Levaux|GK|France|wiki=Thomas Levaux

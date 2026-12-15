@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_AS_Roma_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Devyne Rensch|DF|Netherlands|wiki=Devyne Rensch
+3|Angeliño|DF|Spain|wiki=Angeliño
+4|Bryan Cristante|MF|Italy|wiki=Bryan Cristante
+5|Evan Ndicka|DF|Ivory Coast|wiki=Evan Ndicka
+7|Lorenzo Pellegrini|MF|Italy|wiki=Lorenzo Pellegrini
+8|Neil El Aynaoui|MF|Morocco|wiki=Neil El Aynaoui
+9|Artem Dovbyk|FW|Ukraine|wiki=Artem Dovbyk
+11|Evan Ferguson|FW|Republic of Ireland|wiki=Evan Ferguson
+12|Kostas Tsimikas|DF|Greece|wiki=Kostas Tsimikas
+14|Donyell Malen|FW|Netherlands|wiki=Donyell Malen
+17|Manu Koné|MF|France|wiki=Manu Koné
+18|Matías Soulé|FW|Argentina|wiki=Matías Soulé
+19|Zeki Çelik|DF|Turkey|wiki=Zeki Çelik
+20|Lorenzo Venturino|FW|Italy|wiki=Lorenzo Venturino
+21|Paulo Dybala|FW|Argentina|wiki=Paulo Dybala
+22|Mario Hermoso|DF|Spain|wiki=Mario Hermoso
+23|Gianluca Mancini|DF|Italy|wiki=Gianluca Mancini
+24|Jan Ziółkowski|DF|Poland|wiki=Jan Ziółkowski
+31|Leon Bailey|FW|Jamaica|wiki=Leon Bailey
+32|Devis Vásquez|GK|Colombia|wiki=Devis Vásquez
+35|Tommaso Baldanzi|FW|Italy|wiki=Tommaso Baldanzi
+43|Wesley|DF|Brazil|wiki=Wesley França
+60|Alessandro Romano|MF|Switzerland|wiki=Alessandro Romano (footballer, born 2006)
+61|Niccolò Pisilli|MF|Italy|wiki=Niccolò Pisilli
+66|Buba Sangaré|DF|Spain|wiki=Buba Sangaré
+68|Antonio Arena|FW|Italy|wiki=Antonio Arena
+75|Mattia Della Rocca|FW|Italy
+78|Robinio Vaz|FW|France|wiki=Robinio Vaz
+87|Daniele Ghilardi|DF|Italy|wiki=Daniele Ghilardi
+91|Radosław Żelezny|GK|Poland|wiki=Radosław Żelezny
+92|Stephan El Shaarawy|FW|Italy|wiki=Stephan El Shaarawy
+95|Pierluigi Gollini|GK|Italy|wiki=Pierluigi Gollini
+97|Bryan Zaragoza|FW|Spain|wiki=Bryan Zaragoza
+99|Mile Svilar|GK|Serbia|wiki=Mile Svilar
+[loaned-out]
+-|Anass Salah-Eddine|DF|Morocco|wiki=Anass Salah-Eddine|club=PSV
+-|Eldor Shomurodov|FW|Uzbekistan|wiki=Eldor Shomurodov|club=İstanbul Başakşehir
+-|Filippo Reale|DF|Italy|club=Avellino
+-|Francesco Ferrara|MF|Italy|club=Sampdoria
+-|Giorgio Stomeo|GK|Italy|club=Prato
+-|Luigi Cherubini|FW|Italy|wiki=Luigi Cherubini (footballer)|club=Sampdoria
+-|Marash Kumbulla|DF|Albania|wiki=Marash Kumbulla|club=Mallorca
+-|Mattia Mannini|DF|Italy|wiki=Mattia Mannini|club=Juve Stabia
+-|Riccardo Pagano|MF|Italy|wiki=Riccardo Pagano|club=Bari
+-|Saud Abdulhamid|DF|Saudi Arabia|wiki=Saud Abdulhamid|club=Lens
+-|Valerio Cinti|FW|Italy|club=Sampdoria

@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_RC_Lens_season
+# verified: false
+# captain: Brice Samba
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Ruben Aguilar|DF|France|wiki=Ruben Aguilar
+3|Deiver Machado|DF|Colombia|wiki=Deiver Machado
+4|Kevin Danso|DF|Austria|wiki=Kevin Danso
+6|Salis Abdul Samed|MF|Ghana|wiki=Salis Abdul Samed
+7|Florian Sotoca|FW|France|wiki=Florian Sotoca
+9|Elye Wahi|FW|France|wiki=Elye Wahi
+10|David Costa|MF|Portugal|wiki=David Da Costa (footballer, born 2001)
+11|Angelo Fulgini|MF|France|wiki=Angelo Fulgini
+13|Jhoanner Chávez|DF|Ecuador|wiki=Jhoanner Chávez|club=Bahia
+14|Facundo Medina|DF|Argentina|wiki=Facundo Medina
+16|Jean-Louis Leca|GK|France|wiki=Jean-Louis Leca
+18|Andy Diouf|MF|France|wiki=Andy Diouf
+19|Jimmy Cabot|MF|France|wiki=Jimmy Cabot
+21|Massadio Haïdara|DF|Mali|wiki=Massadio Haïdara
+22|Wesley Saïd|FW|France|wiki=Wesley Saïd
+23|Neil El Aynaoui|MF|Morocco|wiki=Neil El Aynaoui
+24|Jonathan Gradit|DF|France|wiki=Jonathan Gradit
+25|Abdukodir Khusanov|DF|Uzbekistan|wiki=Abdukodir Khusanov
+26|Nampalys Mendy|MF|Senegal|wiki=Nampalys Mendy
+27|Morgan Guilavogui|FW|Guinea|wiki=Morgan Guilavogui
+28|Adrien Thomasson|MF|France|wiki=Adrien Thomasson
+29|Przemysław Frankowski|MF|Poland|wiki=Przemysław Frankowski
+30|Brice Samba|GK|France|wiki=Brice Samba
+36|Ibrahima Baldé|FW|France|wiki=Ibrahima Baldé (footballer, born 2003)
+40|Yannick Pandor|GK|Comoros|wiki=Yannick Pandor
+[loaned-out]
+5|Stijn Spierings|MF|Netherlands|wiki=Stijn Spierings|club=Toulouse
+15|Óscar Cortés|FW|Colombia|wiki=Óscar Cortés (footballer, born 2003)|club=Rangers
+-|Adam Buksa|FW|Poland|wiki=Adam Buksa|club=Antalyaspor
+-|Julien Le Cardinal|DF|France|wiki=Julien Le Cardinal|club=Brest
+-|Łukasz Poręba|MF|Poland|wiki=Łukasz Poręba|club=Hamburger SV
+-|Mamadou Camara|MF|Mali|wiki=Mamadou Camara (footballer, born 2002)|club=Nancy
+-|Rémy Labeau|MF|Guadeloupe|wiki=Rémy Labeau|club=Laval

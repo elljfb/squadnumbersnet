@@ -1,0 +1,189 @@
+{
+  "season": "1999-00",
+  "competition": "premier-league",
+  "team": "newcastle-united",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Newcastle_United_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "fg7gfd",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ch8xq3",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "q5dtcf",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "6qtm72",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "rx7vnq",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "t3ag9w",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "t6ky97",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "acg6q5",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "kdy6d6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "4fa4xj",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "mfsfm7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "443z6s",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "bff7qk",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "95zhjd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "rv5qgq",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "99g84n",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "y7zkm9",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5ktwfw",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2mk9yd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "6mb9gy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "xxpszg",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "g6nmzf",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "5ydvay",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "6w4q2d",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "jp6hsd",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rh3bsb",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "76ea4y",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "n35c9w",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "jcjse8",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "4pymea",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "nx9j2k",
+      "status": "squad",
+      "otherClub": "Deportivo de La Coruña"
+    },
+    {
+      "number": null,
+      "player": "dy7anr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "e96qhd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "4qc25q",
+      "status": "left",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": 32,
+      "player": "q3jer4",
+      "status": "left",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    }
+  ]
+}

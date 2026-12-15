@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Newcastle_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Steve Harper|GK|England|wiki=Steve Harper (footballer)
+2|Fabricio Coloccini|DF|Argentina|wiki=Fabricio Coloccini
+3|José Enrique|DF|Spain|wiki=José Enrique (footballer, born 1986)
+4|Kevin Nolan|MF|England|wiki=Kevin Nolan
+5|Sol Campbell|DF|England|wiki=Sol Campbell
+6|Mike Williamson|DF|England|wiki=Mike Williamson (footballer)
+7|Joey Barton|MF|England|wiki=Joey Barton
+8|Danny Guthrie|MF|England|wiki=Danny Guthrie
+11|Peter Løvenkrands|FW|Denmark|wiki=Peter Løvenkrands
+12|Danny Simpson|DF|England|wiki=Danny Simpson
+14|James Perch|DF|England|wiki=James Perch
+15|Dan Gosling|MF|England|wiki=Dan Gosling
+16|Ryan Taylor|DF|England|wiki=Ryan Taylor (footballer, born 1984)
+17|Alan Smith|FW|England|wiki=Alan Smith (footballer, born 1980)
+18|Jonás Gutiérrez|MF|Argentina|wiki=Jonás Gutiérrez
+20|Leon Best|FW|Republic of Ireland|wiki=Leon Best
+22|Stephen Ireland|MF|Republic of Ireland|wiki=Stephen Ireland|club=Aston Villa
+23|Shola Ameobi|FW|England|wiki=Shola Ameobi
+24|Cheick Tioté|MF|Ivory Coast|wiki=Cheick Tioté
+25|Kazenga LuaLua|MF|DR Congo|wiki=Kazenga LuaLua
+26|Tim Krul|GK|Netherlands|wiki=Tim Krul
+27|Steven Taylor|DF|England|wiki=Steven Taylor (footballer)
+28|Tamás Kádár|DF|Hungary|wiki=Tamás Kádár
+29|Haris Vučkić|MF|Slovenia|wiki=Haris Vučkić
+30|Nile Ranger|FW|England|wiki=Nile Ranger
+31|Shane Ferguson|MF|Northern Ireland|wiki=Shane Ferguson
+32|Ryan Donaldson|FW|England|wiki=Ryan Donaldson
+34|James Tavernier|DF|England|wiki=James Tavernier
+37|Hatem Ben Arfa|MF|France|wiki=Hatem Ben Arfa|club=Marseille
+38|Phil Airey|FW|England|wiki=Phil Airey
+42|Shefki Kuqi|FW|Finland|wiki=Shefki Kuqi
+44|Sammy Ameobi|MF|England|wiki=Sammy Ameobi
+-|Alieu Darbo|MF|Gambia|wiki=Alieu Darbo
+-|Billy Knott|MF|England|wiki=Billy Knott
+-|Nassim Boukhelifa|MF|France|wiki=Nassim Boukhelifa
+[left]
+9|Andy Carroll|FW|England|wiki=Andy Carroll|club=Liverpool
+10|Wayne Routledge|MF|England|wiki=Wayne Routledge|club=Queens Park Rangers
+19|Xisco|FW|Spain|wiki=Xisco|club=Deportivo La Coruña
+21|Fraser Forster|GK|England|wiki=Fraser Forster|club=Celtic

@@ -1,0 +1,40 @@
+# source: https://it.wikipedia.org/wiki/Football_Club_de_Metz_2025-2026
+# verified: false
+# captain: Gauthier Hein
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Jonathan Fischer|GK|Denmark|wiki=Jonathan Fischer
+2|Maxime Colin|DF|France|wiki=Maxime Colin
+3|Moustapha Diop|DF|Senegal
+4|Urie-Michel Mboula|DF|Gabon|wiki=Urie-Michel Mboula
+5|Jean-Philippe Gbamin|MF|Ivory Coast|wiki=Jean-Philippe Gbamin
+7|Giorgi Ts'it'aishvili|FW|Georgia|wiki=Giorgi Tsitaishvili
+8|Boubacar Traoré|MF|Mali|wiki=Boubacar Traoré (footballer, born 2001)
+9|Giorgi Abuashvili|FW|Georgia|wiki=Giorgi Abuashvili
+10|Gauthier Hein|MF|France|wiki=Gauthier Hein
+11|Malick Mbaye|FW|Senegal|wiki=Malick Mbaye (footballer, born 2004)
+12|Alpha Touré|MF|Senegal|wiki=Alpha Touré
+14|Cheikh Tidiane Sabaly|FW|Senegal|wiki=Cheikh Sabaly
+15|Terry Yegbe|DF|Ghana|wiki=Terry Yegbe
+16|Romain Jean-Baptiste|GK|France
+17|Joseph Mangondo|FW|France
+19|Morgan Bokele|FW|Cameroon|wiki=Morgan Bokele
+20|Jessy Deminguet|MF|France|wiki=Jessy Deminguet
+21|Benjamin Stambouli|MF|France|wiki=Benjamin Stambouli
+23|Ibou Sané|FW|Senegal|wiki=Ibou Sané
+24|Brian Madjo|FW|Luxembourg|wiki=Brian Madjo
+25|Cléo Mélierès|DF|France
+27|Yannis Lawson|DF|Belgium
+29|Ismaël Guerti|MF|Morocco
+30|Habib Diallo|FW|Senegal|wiki=Habib Diallo
+33|Believe Munongo|MF|France|wiki=Believe Munongo
+38|Sadibou Sané|DF|Senegal|wiki=Sadibou Sané
+39|Koffi Kouao|DF|Ivory Coast|wiki=Koffi Kouao
+40|Ousmane Ba|GK|Senegal
+61|Pape Mamadou Sy|GK|Senegal|wiki=Pape Sy (footballer)
+97|Fodé Ballo-Touré|DF|Senegal|wiki=Fodé Ballo-Touré
+99|Joel Asoro|FW|Sweden|wiki=Joel Asoro
+[left]
+6|Joseph Nduquidi|MF|France|wiki=Joseph Nduquidi
+18|Idrissa Gueye|FW|Senegal|wiki=Idrissa Gueye (footballer, born 2006)

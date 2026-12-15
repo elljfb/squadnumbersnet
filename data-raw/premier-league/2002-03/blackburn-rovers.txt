@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Blackburn_Rovers_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Brad Friedel|GK|United States|wiki=Brad Friedel
+2|Lucas Neill|DF|Australia|wiki=Lucas Neill
+3|Tugay Kerimoğlu|MF|Turkey|wiki=Tugay Kerimoğlu
+4|Andy Todd|DF|England|wiki=Andy Todd (footballer, born 1974)
+5|Stig Inge Bjørnebye|DF|Norway|wiki=Stig Inge Bjørnebye
+6|Craig Short|DF|England|wiki=Craig Short
+7|Garry Flitcroft|MF|England|wiki=Garry Flitcroft
+8|David Dunn|MF|England|wiki=David Dunn
+9|Andy Cole|FW|England|wiki=Andy Cole
+10|Matt Jansen|FW|England|wiki=Matt Jansen
+11|Damien Duff|MF|Republic of Ireland|wiki=Damien Duff
+12|Corrado Grabbi|FW|Italy|wiki=Corrado Grabbi
+13|Alan Kelly|GK|Republic of Ireland|wiki=Alan Kelly Jr.
+14|Nils-Eric Johansson|DF|Sweden|wiki=Nils-Eric Johansson
+15|Craig Hignett|FW|England|wiki=Craig Hignett
+16|Alan Mahon|MF|Republic of Ireland|wiki=Alan Mahon
+17|John Curtis|DF|England|wiki=John Curtis (footballer, born 1978)
+18|Keith Gillespie|MF|Northern Ireland|wiki=Keith Gillespie
+19|Dwight Yorke|FW|Trinidad and Tobago|wiki=Dwight Yorke
+20|David Thompson|MF|England|wiki=David Thompson (footballer, born 1977)
+21|Martin Taylor|DF|England|wiki=Martin Taylor (footballer, born 1979)
+22|Egil Østenstad|FW|Norway|wiki=Egil Østenstad
+23|Sebastian Pelzer|DF|Germany|wiki=Sebastian Pelzer
+25|Henning Berg|DF|Norway|wiki=Henning Berg
+26|Vratislav Greško|DF|Slovakia|wiki=Vratislav Greško|club=Parma
+29|Jonathan Douglas|MF|Republic of Ireland|wiki=Jonathan Douglas
+31|Paul Gallagher|FW|Scotland|wiki=Paul Gallagher (footballer)
+33|Hakan Şükür|FW|Turkey|wiki=Hakan Şükür
+34|Jay McEveley|DF|England|wiki=Jay McEveley
+35|Neil Danns|MF|England|wiki=Neil Danns
+36|Marc Richards|FW|England|wiki=Marc Richards
+[left]
+20|Hakan Ünsal|MF|Turkey|wiki=Hakan Ünsal|club=Galatasaray
+27|Alan Miller|GK|England|wiki=Alan Miller (footballer)

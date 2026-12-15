@@ -1,0 +1,167 @@
+{
+  "season": "2017-18",
+  "competition": "ligue-1",
+  "team": "toulouse",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Toulouse_FC_season",
+  "verified": false,
+  "captain": "fmben8",
+  "entries": [
+    {
+      "number": 1,
+      "player": "rm2ybg",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "mws4dc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "r5rtqn",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xb9zt6",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "fmben8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ffdc4k",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6bs8xk",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "2szrmy",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2ysmp4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "v6vdpq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "j6xkzn",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8vbftg",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "r3wwmc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zffskf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "try9hf",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kdt9w8",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2nwya3",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "jgq4z8",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "yn222d",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2ynyer",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "cbbbwr",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "8aqrgq",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "t3wrh4",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "nqvwd6",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "gs6gyw",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8bks28",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "h5c478",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "sjm765",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "wr42hq",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "cfnhj4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "xnranp",
+      "status": "loaned-out",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    }
+  ]
+}

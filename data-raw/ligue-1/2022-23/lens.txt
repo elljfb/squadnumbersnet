@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_RC_Lens_season
+# verified: false
+# captain: Seko Fofana
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Wuilker Faríñez|GK|Venezuela|wiki=Wuilker Faríñez
+3|Deiver Machado|DF|Colombia|wiki=Deiver Machado
+4|Kevin Danso|DF|Austria|wiki=Kevin Danso
+6|Jean Onana|MF|Cameroon|wiki=Jean Onana
+7|Florian Sotoca|FW|France|wiki=Florian Sotoca
+8|Seko Fofana|MF|Ivory Coast|wiki=Seko Fofana
+9|Adam Buksa|FW|Poland|wiki=Adam Buksa
+10|David Costa|MF|Portugal|wiki=David Da Costa (footballer, born 2001)
+11|Loïs Openda|FW|Belgium|wiki=Loïs Openda
+13|Łukasz Poręba|MF|Poland|wiki=Łukasz Poręba
+14|Facundo Medina|DF|Argentina|wiki=Facundo Medina
+15|Steven Fortès|DF|Cape Verde|wiki=Steven Fortès
+16|Jean-Louis Leca|GK|France|wiki=Jean-Louis Leca
+18|Alexis Claude-Maurice|FW|France|wiki=Alexis Claude-Maurice|club=Nice
+19|Jimmy Cabot|MF|France|wiki=Jimmy Cabot
+20|Angelo Fulgini|MF|France|wiki=Angelo Fulgini|club=Mainz 05
+21|Massadio Haïdara|DF|Mali|wiki=Massadio Haïdara
+22|Wesley Saïd|FW|France|wiki=Wesley Saïd
+23|Ismaël Boura|DF|Comoros|wiki=Ismaël Boura
+24|Jonathan Gradit|DF|France|wiki=Jonathan Gradit
+25|Julien Le Cardinal|DF|France|wiki=Julien Le Cardinal
+26|Salis Abdul Samed|MF|Ghana|wiki=Salis Abdul Samed
+28|Adrien Thomasson|MF|France|wiki=Adrien Thomasson
+29|Przemysław Frankowski|MF|Poland|wiki=Przemysław Frankowski
+30|Brice Samba|GK|France|wiki=Brice Samba
+31|Rémy Labeau|FW|France|wiki=Rémy Labeau
+34|Yaya Fofana|MF|Mali
+35|Adrien Louveau|DF|France|wiki=Adrien Louveau
+40|Yannick Pandor|GK|Comoros|wiki=Yannick Pandor
+-|Mamadou Camara|MF|Senegal|wiki=Mamadou Camara (footballer, born 2002)
+-|Nolan Hamidou Bonte|MF|France|wiki=Nolan Hamidou Bonte
+[loaned-out]
+-|Ibrahima Baldé|FW|France|wiki=Ibrahima Baldé (footballer, born 2003)|club=Annecy
+-|Tom Ducrocq|MF|France|wiki=Tom Ducrocq|club=Bastia

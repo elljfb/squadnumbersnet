@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Arsenal_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+2|William Saliba|DF|Unknown|wiki=William Saliba
+3|Kieran Tierney|DF|Unknown|wiki=Kieran Tierney
+4|Ben White|DF|Unknown|wiki=Ben White (footballer)
+5|Thomas Partey|MF|Unknown|wiki=Thomas Partey
+6|Gabriel Magalhães|DF|Unknown|wiki=Gabriel Magalhães
+7|Bukayo Saka|FW|Unknown|wiki=Bukayo Saka
+8|Martin Ødegaard|MF|Unknown|wiki=Martin Ødegaard
+9|Gabriel Jesus|FW|Unknown|wiki=Gabriel Jesus
+11|Gabriel Martinelli|FW|Unknown|wiki=Gabriel Martinelli
+12|Jurriën Timber|DF|Unknown|wiki=Jurriën Timber
+15|Jakub Kiwior|DF|Unknown|wiki=Jakub Kiwior
+17|Oleksandr Zinchenko|DF|Unknown|wiki=Oleksandr Zinchenko (footballer)
+18|Takehiro Tomiyasu|DF|Unknown|wiki=Takehiro Tomiyasu
+19|Leandro Trossard|FW|Unknown|wiki=Leandro Trossard
+20|Jorginho|MF|Unknown|wiki=Jorginho (footballer, born December 1991)
+21|Fábio Vieira|MF|Unknown|wiki=Fábio Vieira (footballer, born 2000)
+22|David Raya|GK|Unknown|wiki=David Raya
+23|Mikel Merino|MF|Unknown|wiki=Mikel Merino
+24|Reiss Nelson|FW|Unknown|wiki=Reiss Nelson
+27|Marquinhos|FW|Unknown|wiki=Marquinhos (footballer, born 2003)
+29|Kai Havertz|FW|Unknown|wiki=Kai Havertz
+30|Raheem Sterling|FW|Unknown|wiki=Raheem Sterling
+31|Karl Hein|GK|Unknown|wiki=Karl Hein (footballer)
+32|Neto|GK|Unknown|wiki=Neto (footballer, born 1989)
+33|Riccardo Calafiori|DF|Unknown|wiki=Riccardo Calafiori
+41|Declan Rice|MF|Unknown|wiki=Declan Rice
+-|Albert Sambi Lokonga|MF|Unknown|wiki=Albert Sambi Lokonga
+-|Nuno Tavares|DF|Unknown|wiki=Nuno Tavares

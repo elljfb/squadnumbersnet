@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Valencia_CF_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Santiago Cañizares|GK|Spain|wiki=Santiago Cañizares
+2|Ángel Amarilla|DF|Paraguay|wiki=Ángel Amarilla
+3|Fábio Aurélio|DF|Brazil|wiki=Fábio Aurélio
+4|Roberto Ayala|DF|Argentina|wiki=Roberto Ayala
+5|Carlos Marchena|DF|Spain|wiki=Carlos Marchena
+6|David Albelda|MF|Spain|wiki=David Albelda
+7|Stefano Fiore|MF|Italy|wiki=Stefano Fiore
+8|Rubén Baraja|MF|Spain|wiki=Rubén Baraja
+9|Bernardo Corradi|FW|Italy|wiki=Bernardo Corradi
+10|Miguel Ángel Angulo|MF|Spain|wiki=Miguel Ángel Angulo
+11|Marco Di Vaio|FW|Italy|wiki=Marco Di Vaio
+12|Marco Caneira|DF|Portugal|wiki=Marco Caneira
+13|Andrés Palop|GK|Spain|wiki=Andrés Palop
+14|Vicente|MF|Spain|wiki=Vicente Rodríguez
+15|Amedeo Carboni|DF|Italy|wiki=Amedeo Carboni
+16|Mohamed Sissoko|MF|Mali|wiki=Mohamed Sissoko
+17|David Navarro|DF|Spain|wiki=David Navarro (footballer)
+18|Xisco|MF|Spain|wiki=Xisco (footballer, born 1980)
+19|Francisco Rufete|MF|Spain|wiki=Francisco Rufete
+20|Mista|FW|Spain|wiki=Mista (footballer)
+21|Pablo Aimar|MF|Argentina|wiki=Pablo Aimar
+23|Curro Torres|DF|Spain|wiki=Curro Torres
+24|Emiliano Moretti|DF|Italy|wiki=Emiliano Moretti
+25|Ludovic Butelle|GK|France|wiki=Ludovic Butelle
+30|Hector Pilán|DF|Spain|wiki=Hector Pilán
+31|Nicolas Karlamoff|MF|France|wiki=Nicolas Karlamoff
+33|Gio|FW|Spain|wiki=Giovanni Pérez Rodríguez
+34|Juanlu|MF|Spain|wiki=Juanlu (footballer, born 1984)
+35|Miguel Pallardó|MF|Spain|wiki=Miguel Pallardó
+36|Santacruz|DF|Spain|wiki=Rafael Carlos Santacruz
+37|Manuel Ruz|DF|Spain|wiki=Manuel Ruz
+[left]
+2|Mauricio Pellegrino|DF|Argentina|wiki=Mauricio Pellegrino|club=Liverpool
+22|Gonzalo de los Santos|MF|Uruguay|wiki=Gonzalo de los Santos|club=Mallorca
+32|David Silva|MF|Spain|wiki=David Silva|club=Eibar

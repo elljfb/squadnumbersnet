@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Torino_FC_season
+# verified: false
+# captain: Rolando Bianchi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jean-François Gillet|GK|Belgium|wiki=Jean-François Gillet
+2|Guillermo Rodríguez|DF|Uruguay|wiki=Guillermo Daniel Rodríguez
+3|Danilo D'Ambrosio|DF|Italy|wiki=Danilo D'Ambrosio
+4|Migjen Basha|MF|Albania|wiki=Migjen Basha
+5|Valerio Di Cesare|DF|Italy|wiki=Valerio Di Cesare
+6|Angelo Ogbonna|DF|Italy|wiki=Angelo Ogbonna
+7|Mario Santana|MF|Argentina|wiki=Mario Santana|club=Napoli
+8|Sergiu Suciu|MF|Romania|wiki=Sergiu Suciu
+9|Rolando Bianchi|FW|Italy|wiki=Rolando Bianchi
+10|Alessandro Sgrigna|FW|Italy|wiki=Alessandro Sgrigna
+10|Barreto|FW|Brazil|wiki=Paulo Vitor Barreto
+11|Alessio Cerci|MF|Italy|wiki=Alessio Cerci
+13|Damiano Ferronetti|DF|Italy|wiki=Damiano Ferronetti
+14|Alessandro Gazzi|MF|Italy|wiki=Alessandro Gazzi
+15|Pablo Cáceres|DF|Uruguay|wiki=Pablo Cáceres Rodríguez|club=Mallorca
+17|Salvatore Masiello|DF|Italy|wiki=Salvatore Masiello
+18|Marko Bakić|MF|Montenegro|wiki=Marko Bakić
+19|Alen Stevanović|MF|Serbia|wiki=Alen Stevanović
+20|Giuseppe Vives|MF|Italy|wiki=Giuseppe Vives
+21|Nicolás Gorobsov|MF|Argentina|wiki=Nicolás Gorobsov
+23|Lys Gomis|GK|Senegal|wiki=Lys Gomis
+24|Gianluca Sansone|FW|Italy|wiki=Gianluca Sansone
+25|Kamil Glik|DF|Poland|wiki=Kamil Glik
+26|Alfred Gomis|GK|Italy|wiki=Alfred Gomis
+27|Giuseppe De Feudis|MF|Italy|wiki=Giuseppe De Feudis
+29|Dolly Menga|FW|Belgium|wiki=Dolly Menga
+31|Alessandro Agostini|DF|Italy|wiki=Alessandro Agostini
+33|Matteo Brighi|MF|Italy|wiki=Matteo Brighi|club=Roma
+35|Ferdinando Coppola|GK|Italy|wiki=Ferdinando Coppola
+36|Matteo Darmian|DF|Italy|wiki=Matteo Darmian
+51|Davide Cinaglia|DF|Italy|wiki=Davide Cinaglia
+53|Marco Migliorini|MF|Italy|wiki=Marco Migliorini
+69|Riccardo Meggiorini|FW|Italy|wiki=Riccardo Meggiorini
+77|Simone Verdi|MF|Italy|wiki=Simone Verdi
+80|Jonathas|FW|Brazil|wiki=Jonathas de Jesus
+86|Valter Birsa|FW|Slovenia|wiki=Valter Birsa|club=Genoa
+93|Abou Diop|FW|Senegal|wiki=Abou Diop
+94|Willyan Barbosa|MF|Brazil|wiki=Willyan da Silva Barbosa

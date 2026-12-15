@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Leicester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Danny Ward|GK|Wales|wiki=Danny Ward (Welsh footballer)
+1|Kasper Schmeichel|GK|Denmark|wiki=Kasper Schmeichel
+2|James Justin|DF|England|wiki=James Justin
+3|Wesley Fofana|DF|France|wiki=Wesley Fofana (footballer)
+3|Wout Faes|DF|Belgium|wiki=Wout Faes
+4|Çağlar Söyüncü|DF|Turkey|wiki=Çağlar Söyüncü
+5|Ryan Bertrand|DF|England|wiki=Ryan Bertrand
+6|Jonny Evans|DF|Northern Ireland|wiki=Jonny Evans
+7|Harvey Barnes|MF|England|wiki=Harvey Barnes
+8|Youri Tielemans|MF|Belgium|wiki=Youri Tielemans
+9|Jamie Vardy|FW|England|wiki=Jamie Vardy
+10|James Maddison|MF|England|wiki=James Maddison
+11|Marc Albrighton|MF|England|wiki=Marc Albrighton
+12|Alex Smithies|GK|England|wiki=Alex Smithies
+14|Kelechi Iheanacho|FW|Nigeria|wiki=Kelechi Iheanacho
+15|Harry Souttar|DF|Australia|wiki=Harry Souttar
+16|Victor Kristiansen|DF|Denmark|wiki=Victor Kristiansen
+17|Ayoze Pérez|FW|Spain|wiki=Ayoze Pérez
+18|Daniel Amartey|DF|Ghana|wiki=Daniel Amartey
+20|Patson Daka|FW|Zambia|wiki=Patson Daka
+21|Ricardo Pereira|DF|Portugal|wiki=Ricardo Pereira (footballer, born 1993)
+22|Kiernan Dewsbury-Hall|MF|England|wiki=Kiernan Dewsbury-Hall
+23|Jannik Vestergaard|DF|Denmark|wiki=Jannik Vestergaard
+24|Nampalys Mendy|MF|Senegal|wiki=Nampalys Mendy
+25|Wilfred Ndidi|MF|Nigeria|wiki=Wilfred Ndidi
+26|Dennis Praet|MF|Belgium|wiki=Dennis Praet
+27|Timothy Castagne|DF|Belgium|wiki=Timothy Castagne
+29|Hamza Choudhury|MF|England|wiki=Hamza Choudhury
+31|Daniel Iversen|GK|Denmark|wiki=Daniel Iversen
+33|Luke Thomas|DF|England|wiki=Luke Thomas (footballer, born 2001)
+34|Lewis Brunt|DF|England|wiki=Lewis Brunt
+37|Tetê|MF|Brazil|wiki=Tetê
+40|Wanya Marçal-Madivadua|MF|Portugal|wiki=Wanya Marçal-Madivadua
+41|Jakub Stolarczyk|GK|Poland|wiki=Jakub Stolarczyk
+42|Boubakary Soumaré|MF|France|wiki=Boubakary Soumaré
+44|Sammy Braybrooke|MF|England|wiki=Sammy Braybrooke
+47|Kasey McAteer|MF|England|wiki=Kasey McAteer
+57|Will Alves|MF|England|wiki=Will Alves
+60|Joe Wormleighton|DF|England

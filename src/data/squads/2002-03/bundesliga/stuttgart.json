@@ -1,0 +1,171 @@
+{
+  "season": "2002-03",
+  "competition": "bundesliga",
+  "team": "stuttgart",
+  "source": "https://en.wikipedia.org/wiki/2002%E2%80%9303_VfB_Stuttgart_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "f9n37c",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jbgm45",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "m6geev",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "sj6dnm",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "eye2nz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "73yb87",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "e6f5j8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "hg5pqm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "qzz2xv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6v9xv3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "qknfjj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "sc5fre",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "8ygwaj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "x7fjeg",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4xc2yx",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "rqp98m",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "7nh2tj",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "8qsgxj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5xcwjx",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "4ksvtk",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "tgcg8w",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dd3kgs",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "s3y7da",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ywkx9w",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "3n7g2z",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "pdhz4g",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "68wwtg",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "23fvcv",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "k3r3xh",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "s5a7vs",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fxmcy4",
+      "status": "left",
+      "otherClub": "São Caetano"
+    },
+    {
+      "number": 23,
+      "player": "67qe5h",
+      "status": "left",
+      "otherClub": "VfB Stuttgart II"
+    }
+  ]
+}

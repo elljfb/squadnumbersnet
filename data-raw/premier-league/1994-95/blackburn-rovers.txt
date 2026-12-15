@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/1994%E2%80%9395_Blackburn_Rovers_F.C._season
+# verified: false
+# captain: Tim Sherwood
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tim Flowers|GK|England|wiki=Tim Flowers
+2|Tony Gale|DF|England|wiki=Tony Gale
+3|Jeff Kenna|DF|Republic of Ireland|wiki=Jeff Kenna
+4|Tim Sherwood|MF|England|wiki=Tim Sherwood
+5|Colin Hendry|DF|Scotland|wiki=Colin Hendry
+6|Graeme Le Saux|DF|England|wiki=Graeme Le Saux
+7|Stuart Ripley|MF|England|wiki=Stuart Ripley
+8|Kevin Gallacher|FW|Scotland|wiki=Kevin Gallacher
+9|Alan Shearer|FW|England|wiki=Alan Shearer
+10|Mike Newell|FW|England|wiki=Mike Newell (footballer)
+11|Jason Wilcox|MF|England|wiki=Jason Wilcox
+12|Nicky Marker|DF|England|wiki=Nicky Marker
+13|Bobby Mimms|GK|England|wiki=Bobby Mimms
+14|Lee Makel|DF|England|wiki=Lee Makel
+15|Richard Witschge|MF|Netherlands|wiki=Richard Witschge|club=Bordeaux
+16|Chris Sutton|FW|England|wiki=Chris Sutton
+17|Robbie Slater|MF|Australia|wiki=Robbie Slater
+20|Henning Berg|DF|Norway|wiki=Henning Berg
+21|Paul Harford|MF|England|wiki=Paul Harford
+22|Mark Atkins|MF|England|wiki=Mark Atkins (footballer)
+23|David Batty|MF|England|wiki=David Batty
+24|Paul Warhurst|MF|England|wiki=Paul Warhurst
+25|Ian Pearce|DF|England|wiki=Ian Pearce (footballer)
+26|Frank Talia|GK|Australia|wiki=Frank Talia
+31|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+[left]
+3|Alan Wright|DF|England|wiki=Alan Wright|club=Aston Villa
+15|Richard Brown|DF|England|wiki=Richard Brown (footballer)|club=Stockport County
+18|Andy Morrison|DF|Scotland|wiki=Andy Morrison|club=Blackpool
+19|Peter Thorne|FW|England|wiki=Peter Thorne (English footballer)|club=Swindon Town

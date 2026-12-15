@@ -1,0 +1,182 @@
+{
+  "season": "2022-23",
+  "competition": "bundesliga",
+  "team": "borussia-monchengladbach",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Borussia_M%C3%B6nchengladbach_season",
+  "verified": false,
+  "captain": "4vt5m6",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mkhv96",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "qjcwmn",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "tybfgm",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "35wvdm",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "xbekr2",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "yzzykx",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "c4w5h7",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gtzyxc",
+      "status": "squad",
+      "otherClub": "Benfica"
+    },
+    {
+      "number": 10,
+      "player": "q82xzg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "gne4nc",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "4vt5m6",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "9yv2ds",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9mqjwg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "gspnj5",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "mme6hz",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "d4vg8s",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "43qfgg",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "e6yexz",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "245mnc",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "r7kbc3",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "hszgtq",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ed7gsg",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "h5dfcp",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ee3k8y",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "d576ky",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "syyjt4",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "sddmxs",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "je54j7",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "snd5ms",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "w9n7sk",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "ph796c",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "pezhkm",
+      "status": "squad"
+    },
+    {
+      "number": 48,
+      "player": "zd5ad6",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "snnzwr",
+      "status": "loaned-out",
+      "otherClub": "SV Meppen"
+    }
+  ]
+}

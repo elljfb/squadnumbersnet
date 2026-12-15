@@ -1,0 +1,157 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { CONTACT_EMAIL, POLICIES_UPDATED, SITE_NAME } from '../lib/site';
+// Review before launch, and update POLICIES_UPDATED whenever this page changes (new ad partners,
+// analytics, forms, a different host…).
+---
+<BaseLayout title="Privacy policy" description="How SquadNumbers.net handles your data: hosting, Ahrefs Web Analytics, Google AdSense advertising and cookies, and your choices.">
+  <div class="wrap prose">
+    <header class="page-head">
+      <Breadcrumbs items={[{ label: 'Privacy' }]} />
+      <h1>Privacy policy</h1>
+      <p class="muted">Last updated: {POLICIES_UPDATED}</p>
+    </header>
+
+    <h2 id="summary">Summary</h2>
+    <ul>
+      <li>You don't need an account, and we never ask for your name or contact details to use the site.</li>
+      <li>We count visits with Ahrefs Web Analytics, which doesn't use cookies or collect personal data.</li>
+      <li>The site is funded by Google AdSense ads. Google and its partners may use cookies to show and measure ads, including personalised ads if you agree to them.</li>
+      <li>Player search runs entirely in your browser. What you type isn't sent to us.</li>
+      <li>We don't sell your personal data.</li>
+    </ul>
+
+    <h2 id="who">Who we are</h2>
+    <p>
+      {SITE_NAME} ("we", "us") is an independent website based in the United Kingdom. We're the data controller for the
+      personal data described here. You can reach us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+    </p>
+
+    <h2 id="hosting">Hosting</h2>
+    <p>
+      The site is hosted on GitLab Pages, provided by GitLab Inc. To deliver pages and protect the service from abuse,
+      GitLab's servers process technical information sent by your browser with every request, such as your IP address,
+      browser type and the page requested, and may keep it in short-term server logs. We don't use these logs to identify
+      visitors. See <a href="https://about.gitlab.com/privacy/" rel="noopener">GitLab's privacy statement</a>.
+    </p>
+
+    <h2 id="analytics">Analytics: Ahrefs Web Analytics</h2>
+    <p>
+      We use <a href="https://ahrefs.com/web-analytics" rel="noopener">Ahrefs Web Analytics</a>, provided by Ahrefs Pte. Ltd.,
+      to understand which pages are popular and how people find the site. It's designed to avoid personal data: it
+      doesn't set cookies, doesn't store your IP address with the analytics data, and doesn't follow you across days or
+      across other websites. We see only totals, such as page views, referring sites, countries and device types.
+    </p>
+    <p>
+      Ahrefs says it may use the aggregated data to improve its own services, such as its traffic estimates. See
+      <a href="https://help.ahrefs.com/en/articles/10247870-about-ahrefs-web-analytics" rel="noopener">about Ahrefs Web Analytics</a>
+      and <a href="https://ahrefs.com/privacy-policy" rel="noopener">Ahrefs' privacy policy</a>. Our lawful basis is our
+      legitimate interest in understanding how the site is used so we can improve it.
+    </p>
+
+    <h2 id="advertising">Advertising: Google AdSense</h2>
+    <p>
+      The site shows ads served by Google AdSense. Third-party vendors, including Google, use cookies and similar
+      technologies to serve ads based on your prior visits to this website or other websites, to limit how often you see
+      an ad, and to measure ads' performance and prevent fraud.
+    </p>
+    <p>
+      Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this
+      site and/or other sites on the internet. Other ad networks and vendors that Google works with may also place
+      cookies or read information from your browser to serve and measure ads. In the UK, the European Economic Area and
+      Switzerland, Google shows you the full list of these vendors in the consent message.
+    </p>
+    <p>Learn more about how Google uses this data:</p>
+    <ul>
+      <li><a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites that use its services</a></li>
+      <li><a href="https://policies.google.com/technologies/ads" rel="noopener">How Google uses cookies in advertising</a></li>
+      <li><a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a></li>
+    </ul>
+
+    <h3 id="consent">Your consent (UK, EEA and Switzerland)</h3>
+    <p>
+      If you visit from the UK, the EEA or Switzerland, a consent message from Google, a certified consent management
+      platform, asks whether you agree to cookies and to personalised ads before any are used. If you don't agree, Google
+      may still show non-personalised ads, chosen from the page you're reading and your general location, and use only
+      the cookies needed to serve them and prevent fraud. You can change your choice at any time with the "Privacy and
+      cookie settings" link the consent message adds to the site, or by clearing this site's cookies in your browser.
+      Our lawful basis for personalised advertising is your consent.
+    </p>
+
+    <h3 id="us-states">US state privacy laws</h3>
+    <p>
+      Where US state laws give you the right to opt out of the "sale" or "sharing" of personal information for targeted
+      advertising, Google shows an opt-out message on this site that lets you do so.
+    </p>
+
+    <h3 id="opt-out">Opting out of personalised ads</h3>
+    <ul>
+      <li>Turn off personalised ads from Google in <a href="https://myadcenter.google.com/" rel="noopener">My Ad Center</a> (Ads Settings).</li>
+      <li>Opt out of other vendors' cookies for personalised advertising at <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a> or, in Europe, <a href="https://www.youronlinechoices.eu/" rel="noopener">youronlinechoices.eu</a>.</li>
+      <li>Block or delete cookies in your browser's settings. Ads will still appear, but won't be personalised.</li>
+    </ul>
+
+    <h2 id="cookies">Cookies</h2>
+    <p>
+      {SITE_NAME} doesn't set any cookies of its own. The only cookies used on the site are set by Google and its
+      advertising partners for the purposes above (for example Google's <code>__gads</code>, <code>__gpi</code> and
+      <code>__eoi</code> cookies, and cookies on Google's own domains). In the UK, the EEA and Switzerland they're only used
+      as your consent choices allow. Ahrefs Web Analytics doesn't use cookies.
+    </p>
+
+    <h2 id="search">Player search</h2>
+    <p>
+      The player search downloads a list of player names to your browser and filters it there. Your searches never
+      reach us or anyone else, other than the page address if you share a search link.
+    </p>
+
+    <h2 id="email">If you email us</h2>
+    <p>
+      If you contact us, we use your email address and message only to reply and to act on your request, such as making
+      a correction. We don't add you to a mailing list or share your details with anyone. We keep correspondence only as
+      long as we need it to deal with your message and keep a record of corrections, then delete it. Our lawful basis is
+      our legitimate interest in answering messages and keeping the data accurate.
+    </p>
+
+    <h2 id="players">Information about players</h2>
+    <p>
+      Player pages contain only publicly reported information about players' professional careers: name, nationality,
+      playing position, clubs and squad numbers, taken from public sources such as Wikipedia. We publish it in our
+      legitimate interest, and the public's, in a historical reference to professional football. If you're a player, or
+      represent one, and want something corrected or have an objection, please <a href="/contact/">contact us</a> and
+      we'll look at it promptly.
+    </p>
+
+    <h2 id="transfers">International transfers</h2>
+    <p>
+      GitLab and Google are based in the United States and Ahrefs in Singapore, so information processed by them may be
+      handled outside the UK. They protect it with safeguards recognised under UK data protection law, such as the UK
+      Extension to the EU-US Data Privacy Framework or standard contractual clauses.
+    </p>
+
+    <h2 id="children">Children</h2>
+    <p>
+      The site isn't aimed at children under 13, and we don't knowingly collect personal data from them.
+    </p>
+
+    <h2 id="rights">Your rights</h2>
+    <p>
+      Under UK data protection law (and the EU GDPR, if you're in the EEA) you can ask for a copy of the personal data we
+      hold about you, and ask us to correct it, delete it, restrict how we use it or stop using it. Where we rely on your
+      consent, you can withdraw it at any time. Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. For data
+      that Google or Ahrefs hold, you can also go to them directly using the links above.
+    </p>
+    <p>
+      If you're unhappy with how we've handled your data, you can complain to the Information Commissioner's Office at
+      <a href="https://ico.org.uk/make-a-complaint/" rel="noopener">ico.org.uk</a>, or to the data protection authority
+      where you live.
+    </p>
+
+    <h2 id="changes">Changes to this policy</h2>
+    <p>
+      If we change how the site handles data, for example by adding an ad partner or a feature that collects
+      information, we'll update this page first and change the date at the top.
+    </p>
+  </div>
+</BaseLayout>

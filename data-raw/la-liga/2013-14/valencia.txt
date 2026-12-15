@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Valencia_CF_season
+# verified: false
+# captain: Vicente Guaita
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Diego Alves|GK|Brazil|wiki=Diego Alves
+2|Pablo Piatti|FW|Argentina|wiki=Pablo Piatti
+3|Rúben Vezo|DF|Portugal|wiki=Rúben Vezo
+4|Adil Rami|DF|France|wiki=Adil Rami
+4|Philippe Senderos|DF|Switzerland|wiki=Philippe Senderos
+5|Víctor Ruiz|DF|Spain|wiki=Víctor Ruiz (Spanish footballer)
+5|Víctor Ruiz|DF|Spain|wiki=Víctor Ruiz (footballer, born 1989)
+6|Oriol Romeu|MF|Spain|wiki=Oriol Romeu|club=Chelsea
+7|Jonas|FW|Brazil|wiki=Jonas Gonçalves Oliveira
+8|Sofiane Feghouli|MF|Algeria|wiki=Sofiane Feghouli
+9|Hélder Postiga|FW|Portugal|wiki=Hélder Postiga
+10|Éver Banega|MF|Argentina|wiki=Éver Banega
+11|Dorlan Pabón|FW|Colombia|wiki=Dorlan Pabón
+11|Seydou Keita|MF|Mali|wiki=Seydou Keita
+12|João Pereira|DF|Portugal|wiki=João Pereira (footballer, born 1984)
+13|Vicente Guaita|GK|Spain|wiki=Vicente Guaita
+14|Juan Bernat|MF|Spain|wiki=Juan Bernat
+15|Javi Fuego|MF|Spain|wiki=Javi Fuego
+16|Paco Alcácer|FW|Spain|wiki=Paco Alcácer
+17|Eduardo Vargas|FW|Chile|wiki=Eduardo Vargas|club=Napoli
+17|Jonathan Viera|MF|Spain|wiki=Jonathan Viera
+18|Andrés Guardado|MF|Mexico|wiki=Andrés Guardado
+19|Antonio Barragán|DF|Spain|wiki=Antonio Barragán
+20|Ricardo Costa|DF|Portugal|wiki=Ricardo Costa (footballer, born 1981)
+21|Dani Parejo|MF|Spain|wiki=Dani Parejo
+22|Jérémy Mathieu|DF|France|wiki=Jérémy Mathieu
+23|Sergio Canales|MF|Spain|wiki=Sergio Canales
+24|Míchel|MF|Spain|wiki=Míchel (footballer, born 1988)
+25|Vinícius Araújo|FW|Brazil|wiki=Vinícius Araújo
+26|Jaume Domènech|GK|Spain|wiki=Jaume Domènech
+28|Fede Cartabia|MF|Argentina|wiki=Federico Cartabia
+28|Fede Cartabia|MF|Argentina|wiki=Fede Cartabia
+29|Portu|MF|Spain|wiki=Portu
+31|José Luis Gayà|DF|Spain|wiki=José Luis Gayà
+-|Alberto Tendillo|DF|Spain|wiki=Alberto Tendillo
+-|Carlos Delgado|DF|Spain|wiki=Carlos Delgado (footballer, born 1990)
+-|Mario Arqués|MF|Spain|wiki=Mario Arqués
+-|Robert|FW|Spain|wiki=Robert Ibáñez
+-|Salva Ruiz|DF|Spain|wiki=Salva Ruiz
+[loaned-out]
+3|Aly Cissokho|DF|France|wiki=Aly Cissokho|club=Liverpool
+-|Carles Gil|MF|Spain|wiki=Carles Gil|club=Elche
+-|Nicolás Otamendi|DF|Argentina|wiki=Nicolás Otamendi|club=Atlético Mineiro

@@ -1,0 +1,4152 @@
+# Import report
+
+2026-12-15T11:10:46.886Z: 2875 squad files, 24501 players (15533 new).
+
+## Duplicates merged (0)
+
+Their Wikipedia titles lead to the same article. The first id is retired; its page now belongs to the second.
+
+
+## Unused players removed (5)
+
+- jpcckn Ayyoub Bouaddi
+- kjbcr7 Ibrahim Mbaye
+- zq2q8b Matias Fernandez-Pardo
+- bbqgkf Nobel Mendy
+- x7kgy5 Rayan Aït-Nouri
+
+## Name-only merges to review (393)
+
+A player from one source was matched to an existing player by name and nationality alone. Check these are the same person; if not, pin the row with id= or fix the wiki=.
+
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1996-97\schalke-04.txt:19: "Michael Prus" (Michael Prus) merged into existing fwdqz9 "Michael Prus" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1997-98\bayer-leverkusen.txt:23: "Dirk Heinen" (Dirk Heinen) merged into existing qexqpp "Dirk Heinen" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1997-98\bayer-leverkusen.txt:24: "Sebastian Helbig" (Sebastian Helbig) merged into existing k8fwsr "Sebastian Helbig" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1997-98\bayer-leverkusen.txt:28: "Jörg Schmadtke" (Jörg Schmadtke) merged into existing 3ntekd "Jörg Schmadtke" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1997-98\hansa-rostock.txt:9: "Martin Groth" (Martin Groth) merged into existing kqgrjr "Martin Groth" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1997-98\hansa-rostock.txt:11: "Toni Micevski" (Toni Micevski) merged into existing caaaga "Toni Mičevski" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1997-98\hansa-rostock.txt:12: "Enrico Röver" (Enrico Röver) merged into existing 7mfceg "Enrico Röver" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1997-98\hansa-rostock.txt:17: "Thomas Gansauge" (Thomas Gansauge) merged into existing wmcws4 "Thomas Gansauge" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1997-98\hansa-rostock.txt:20: "Stefan Studer" (Stefan Studer) merged into existing 9n88dh "Stefan Studer" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1997-98\hansa-rostock.txt:25: "Marco Zallmann" (Marco Zallmann) merged into existing x8hfkw "Marco Zallmann" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1997-98\hansa-rostock.txt:30: "Christian Beeck" (Christian Beeck) merged into existing zgvwrv "Christian Beeck" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1997-98\hansa-rostock.txt:31: "Thomas Ziemer" (Thomas Ziemer) merged into existing m5vps4 "Thomas Ziemer" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1997-98\hansa-rostock.txt:32: "Sławomir Chałaśkiewicz" (Sławomir Chałaśkiewicz) merged into existing nxbhs8 "Sławomir Chałaśkiewicz" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1998-99\eintracht-frankfurt.txt:10: "Petar Hubchev" (Petar Hubchev) merged into existing bmxgdb "Petar Hubchev" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1998-99\schalke-04.txt:24: "Mark Schierenberg" (Mark Schierenberg) merged into existing p4c5me "Mark Schierenberg" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\1860-munich.txt:5: "Michael Hofmann" (Michael Hofmann (footballer, born 1972)) merged into existing 2phpac "Michael Hofmann" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\1860-munich.txt:20: "Guido Gorges" (Guido Gorges) merged into existing ax75rj "Guido Gorges" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\1860-munich.txt:23: "Daniel Hoffmann" (Daniel Hoffmann) merged into existing pvswgd "Daniel Hoffmann" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\1860-munich.txt:28: "Awudu Issaka" (Awudu Issaka) merged into existing 3jav32 "Awudu Issaka" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\1860-munich.txt:34: "Thomas Richter" (Thomas Richter (footballer, born 1970)) merged into existing 9ta8zq "Thomas Richter" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\eintracht-frankfurt.txt:22: "Thomas Reichenberger" (Thomas Reichenberger) merged into existing 7xpc27 "Thomas Reichenberger" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\hamburger-sv.txt:12: "Jacek Dembiński" (Jacek Dembiński) merged into existing naqjav "Jacek Dembiński" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\hamburger-sv.txt:25: "Harald Spörl" (Harald Spörl) merged into existing rhqbx5 "Harald Spörl" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\hamburger-sv.txt:30: "Saša Ilić" (Saša Ilić (footballer, born 1970)) merged into existing dtm4c9 "Saša Ilić" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\hamburger-sv.txt:32: "Christof Babatz" (Christof Babatz) merged into existing cf26r4 "Christof Babatz" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\hertha-bsc.txt:8: "Dick van Burik" (Dick van Burik) merged into existing kherww "Dick van Burik" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\hertha-bsc.txt:20: "Sixten Veit" (Sixten Veit) merged into existing mqf9mx "Sixten Veit" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\hertha-bsc.txt:33: "René Renno" (René Renno) merged into existing fdh7h8 "Rene Renno" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\msv-duisburg.txt:7: "Torsten Wohlert" (Torsten Wohlert) merged into existing 5sc8kz "Torsten Wohlert" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\msv-duisburg.txt:10: "Markus Osthoff" (Markus Osthoff) merged into existing dkqzax "Markus Osthoff" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\msv-duisburg.txt:13: "Andreas Voss" (Andreas Voss (footballer)) merged into existing vrwqrb "Andreas Voss" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\msv-duisburg.txt:14: "Markus Beierle" (Markus Beierle) merged into existing kvne45 "Markus Beierle" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\msv-duisburg.txt:19: "Uwe Spies" (Uwe Spies) merged into existing zqcrg4 "Uwe Spies" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\msv-duisburg.txt:22: "Thomas Vana" (Thomas Vana) merged into existing b2f5t8 "Thomas Vana" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\msv-duisburg.txt:27: "Carsten Krämer" (Carsten Krämer) merged into existing kkssxa "Carsten Krämer" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\werder-bremen.txt:15: "Stefan Brasas" (Stefan Brasas) merged into existing t55gmh "Stefan Brasas" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\werder-bremen.txt:18: "Pascal Borel" (Pascal Borel) merged into existing 6nm66m "Pascal Borel" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\werder-bremen.txt:24: "Sören Seidel" (Sören Seidel) merged into existing s6gsp6 "Sören Seidel" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\werder-bremen.txt:30: "Mike Barten" (Mike Barten) merged into existing 5qtsdg "Mike Barten" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\werder-bremen.txt:33: "Björn Schierenbeck" (Björn Schierenbeck) merged into existing n5t8d5 "Björn Schierenbeck" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\werder-bremen.txt:34: "Danny Fütterer" (Danny Fütterer) merged into existing 22k3az "Danny Fütterer" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\werder-bremen.txt:36: "Lodewijk Roembiak" (Lodewijk Roembiak) merged into existing xszwrv "Lodewijk Roembiak" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\werder-bremen.txt:37: "Dirk Weetendorf" (Dirk Weetendorf) merged into existing gt9tez "Dirk Weetendorf" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\werder-bremen.txt:38: "Sven Benken" (Sven Benken) merged into existing xj498e "Sven Benken" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\wolfsburg.txt:7: "Matthias Stammann" (Matthias Stammann) merged into existing q5y6e9 "Matthias Stammann" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\wolfsburg.txt:8: "Nico Däbritz" (Nico Däbritz) merged into existing tn3twq "Nico Däbritz" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\wolfsburg.txt:12: "Holger Ballwanz" (de:Holger Ballwanz) merged into existing 8sbxtc "Holger Ballwanz" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\wolfsburg.txt:15: "Waldemar Kryger" (Waldemar Kryger) merged into existing hfv9gm "Waldemar Kryger" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\wolfsburg.txt:18: "Peter Kleeschätzky" (de:Peter Kleeschätzky) merged into existing k7q9nb "Peter Kleeschätzky" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\wolfsburg.txt:25: "Holger Hiemann" (Holger Hiemann) merged into existing ew94kn "Holger Hiemann" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\wolfsburg.txt:31: "Gerald Schröder" (de:Gerald Schröder) merged into existing qmmfby "Gerald Schröder" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\wolfsburg.txt:32: "Guido Koltermann" (de:Guido Koltermann) merged into existing f8nn4h "Guido Koltermann" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2000-01\bochum.txt:35: "Mike Rietpietsch" (Mike Rietpietsch) merged into existing hm2eye "Mike Rietpietsch" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2000-01\eintracht-frankfurt.txt:10: "Markus Lösch" (Markus Lösch) merged into existing qhfkee "Markus Lösch" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2000-01\energie-cottbus.txt:29: "Ronny Thielemann" (Ronny Thielemann) merged into existing jpnrcs "Ronny Thielemann" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2000-01\hamburger-sv.txt:6: "Jochen Kientz" (Jochen Kientz) merged into existing bf76gt "Jochen Kientz" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2000-01\hamburger-sv.txt:30: "Marcel Ketelaer" (Marcel Ketelaer) merged into existing cz7k4c "Marcel Ketelaer" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2001-02\bayer-leverkusen.txt:26: "Thorsten Wittek" (Thorsten Wittek) merged into existing dg4fv4 "Thorsten Wittek" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2001-02\kaiserslautern.txt:20: "Markus Kullig" (Markus Kullig) merged into existing 8edcv9 "Markus Kullig" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2001-02\st-pauli.txt:12: "Henning Bürger" (Henning Bürger) merged into existing mmrfds "Henning Bürger" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2001-02\werder-bremen.txt:7: "Stefan Blank" (Stefan Blank) merged into existing xb2q58 "Stefan Blank" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2001-02\wolfsburg.txt:31: "Benjamin Siegert" (Benjamin Siegert) merged into existing 92rwd5 "Benjamin Siegert" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2001-02\wolfsburg.txt:37: "Stefan Lorenz" (Stefan Lorenz) merged into existing 6rpcj3 "Stefan Lorenz" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\arminia-bielefeld.txt:7: "Márcio Borges" (Márcio Borges) merged into existing 4xbpp2 "Márcio Borges" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\bochum.txt:28: "Mike Busch" (Mike Busch (footballer)) merged into existing 2pas79 "Mike Busch" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\hertha-bsc.txt:36: "Joël Tchami" (Joël Tchami) merged into existing 7wvbvs "Joël Tchami" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\nurnberg.txt:5: "Darius Kampa" (Darius Kampa) merged into existing 64wwca "Darius Kampa" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\nurnberg.txt:6: "Tomasz Kos" (Tomasz Kos) merged into existing zgc5nd "Tomasz Kos" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\nurnberg.txt:12: "Martin Driller" (Martin Driller) merged into existing 2ns53m "Martin Driller" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\nurnberg.txt:21: "Thomas Stehle" (Thomas Stehle) merged into existing m3y5m3 "Thomas Stehle" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\nurnberg.txt:30: "Pavel David" (Pavel David) merged into existing cbmbsy "Pavel David" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2003-04\1860-munich.txt:35: "Torben Hoffmann" (Torben Hoffmann) merged into existing dbab86 "Torben Hoffmann" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2003-04\eintracht-frankfurt.txt:6: "Sven Günther" (Sven Günther) merged into existing emaxw7 "Sven Günther" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2003-04\eintracht-frankfurt.txt:15: "Nico Frommer" (Nico Frommer) merged into existing 7zpgwe "Nico Frommer" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2004-05\hamburger-sv.txt:27: "Boris Leschinski" (Boris Leschinski) merged into existing vjzhcx "Boris Leschinski" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2004-05\hamburger-sv.txt:28: "Alexander Laas" (Alexander Laas) merged into existing ksjq7m "Alexander Laas" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2004-05\hamburger-sv.txt:30: "Eren Şen" (Eren Şen) merged into existing e7r42d "Eren Sen" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2004-05\hertha-bsc.txt:22: "Oliver Schröder" (Oliver Schröder) merged into existing yed6be "Oliver Schröder" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2004-05\kaiserslautern.txt:30: "Patrick Wittich" (Patrick Wittich) merged into existing 7dr745 "Patrick Wittich" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2004-05\kaiserslautern.txt:38: "Thomas Drescher" (Thomas Drescher) merged into existing ggvj3a "Thomas Drescher" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2004-05\mainz.txt:11: "Fabian Gerber" (Fabian Gerber) merged into existing 6ay9sd "Fabian Gerber" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2004-05\mainz.txt:36: "Markus Dworrak" (Markus Dworrak) merged into existing v5r2xw "Markus Dworrak" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2005-06\borussia-dortmund.txt:31: "Sascha Rammel" (Sascha Rammel) merged into existing 28zwpk "Sascha Rammel" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\bayer-leverkusen.txt:31: "Thomas Hübener" (Thomas Hübener) merged into existing 48gx6r "Thomas Hübener" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\bayern-munich.txt:29: "Stefan Maierhofer" (Stefan Maierhofer) merged into existing 6kehx9 "Stefan Maierhofer" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\energie-cottbus.txt:10: "Vragel da Silva" (Vragel da Silva) merged into existing qf8m8f "Vragel da Silva" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\energie-cottbus.txt:12: "Lawrence Aidoo" (Lawrence Aidoo) merged into existing nj866z "Lawrence Aidoo" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2007-08\hansa-rostock.txt:21: "Amir Shapourzadeh" (Amir Shapourzadeh) merged into existing q5p7dq "Amir Shapourzadeh" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2007-08\hansa-rostock.txt:36: "Marcel Schied" (Marcel von Walsleben-Schied) merged into existing jzjne6 "Marcel von Walsleben-Schied" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2007-08\karlsruher.txt:9: "Godfried Aduobe" (Godfried Aduobe) merged into existing 6np6dy "Godfried Aduobe" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2008-09\borussia-monchengladbach.txt:24: "Frederic Löhe" (Frederic Löhe) merged into existing 7wchv8 "Frederic Löhe" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2008-09\energie-cottbus.txt:6: "Thomas Franke" (Thomas Franke) merged into existing x8js7b "Thomas Franke" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2008-09\energie-cottbus.txt:21: "Łukasz Kanik" (Łukasz Kanik) merged into existing ww2hbc "Łukasz Kanik" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2008-09\energie-cottbus.txt:32: "Michael Lerchl" (Michael Lerchl) merged into existing nv9y9p "Michael Lerchl" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2008-09\koln.txt:13: "Matthias Scherz" (Matthias Scherz) merged into existing 7jb4mt "Matthias Scherz" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2008-09\koln.txt:31: "Michael Niedrig" (Michael Niedrig) merged into existing aqnsex "Michael Niedrig" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2008-09\wolfsburg.txt:41: "Bernd Korzynietz" (Bernd Korzynietz) merged into existing xyex25 "Bernd Korzynietz" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\hannover-96.txt:31: "Morten Jensen" (Morten Jensen (footballer)) merged into existing 4ps593 "Morten Jensen" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\hannover-96.txt:32: "Tim Hofmann" (Tim Hofmann) merged into existing wknzmm "Tim Hofmann" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\hannover-96.txt:37: "Hendrik Hahne" (Hendrik Hahne) merged into existing k3mxjv "Hendrik Hahne" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\mainz.txt:12: "Eugen Polanski" (Eugen Polanski) merged into existing cckgky "Eugen Polański" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\freiburg.txt:26: "Manuel Salz" (Manuel Salz) merged into existing tz5g2p "Manuel Salz" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\mainz.txt:9: "Eugen Gopko" (Eugen Gopko) merged into existing v845f6 "Eugen Gopko" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\schalke-04.txt:38: "Marco Quotschalla" (Marco Quotschalla) merged into existing 9pqqy6 "Marco Quotschalla" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\bayern-munich.txt:26: "Rouven Sattelmaier" (Rouven Sattelmaier) merged into existing 6qqkp8 "Rouven Sattelmaier" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\kaiserslautern.txt:26: "Marco Knaller" (Marco Knaller) merged into existing 4tnjwk "Marco Knaller" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\augsburg.txt:30: "Moritz Nebel" (Moritz Nebel) merged into existing 5hcyeb "Moritz Nebel" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\borussia-dortmund.txt:34: "Marvin Bakalorz" (Marvin Bakalorz) merged into existing zk4n6y "Marvin Bakalorz" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\borussia-monchengladbach.txt:31: "Niklas Dams" (Niklas Dams) merged into existing wxyr68 "Niklas Dams" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\freiburg.txt:28: "Marc Lais" (Marc Lais) merged into existing c85q8z "Marc Lais" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\eintracht-frankfurt.txt:33: "Erik Wille" (Erik Wille) merged into existing ztev9p "Erik Wille" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\freiburg.txt:24: "Simon Brandstetter" (Simon Brandstetter) merged into existing gpq652 "Simon Brandstetter" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\hannover-96.txt:30: "Deniz Kadah" (Deniz Kadah) merged into existing rtybr8 "Deniz Kadah" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\hannover-96.txt:34: "Yannik Schulze" (Yannik Schulze) merged into existing 5raerb "Yannik Schulze" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\schalke-04.txt:13: "Leon Goretzka" (Leon Goretzka) merged into existing ye8e9f "Leon Goretzka" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2014-15\koln.txt:6: "Timo Horn" (Timo Horn) merged into existing 74yyyy "Timo Horn" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2015-16\borussia-monchengladbach.txt:26: "Nico Elvedi" (Nico Elvedi) merged into existing syyjt4 "Nico Elvedi" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2015-16\hoffenheim.txt:21: "Mark Uth" (Mark Uth) merged into existing 2hztmc "Mark Uth" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2015-16\stuttgart.txt:35: "Benjamin Uphoff" (Benjamin Uphoff) merged into existing mvqsdf "Benjamin Uphoff" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2015-16\werder-bremen.txt:31: "Michael Zetterer" (Michael Zetterer) merged into existing c6hcc9 "Michael Zetterer" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2016-17\bayern-munich.txt:28: "Fabian Benko" (Fabian Benko) merged into existing jgbfh3 "Fabian Benko" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2016-17\eintracht-frankfurt.txt:10: "Jesús Vallejo" (Jesús Vallejo) merged into existing yz6yrr "Jesús Vallejo" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2016-17\schalke-04.txt:37: "Haji Wright" (Haji Wright) merged into existing ca6fvh "Haji Wright" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2017-18\hoffenheim.txt:31: "Dennis Geiger" (Dennis Geiger (footballer, born 1998)) merged into existing jjf2ny "Dennis Geiger" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\bayer-leverkusen.txt:24: "Exequiel Palacios" (Exequiel Palacios) merged into existing kxhcen "Exequiel Palacios" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\borussia-dortmund.txt:27: "Luca Unbehaun" (Luca Unbehaun) merged into existing wnfrgv "Luca Unbehaun" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\borussia-dortmund.txt:39: "Tobias Raschl" (Tobias Raschl) merged into existing wzjzr7 "Tobias Raschl" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\borussia-monchengladbach.txt:35: "Keanan Bennetts" (Keanan Bennetts) merged into existing d5sy26 "Keanan Bennetts" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\werder-bremen.txt:42: "Jean-Manuel Mbom" (Jean-Manuel Mbom) merged into existing nps5w8 "Jean-Manuel Mbom" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\wolfsburg.txt:27: "Xaver Schlager" (Xaver Schlager) merged into existing 528zra "Xaver Schlager" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\bayern-munich.txt:42: "Bright Arrey-Mbi" (Bright Arrey-Mbi) merged into existing qqc6ft "Bright Arrey-Mbi" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\borussia-dortmund.txt:24: "Thomas Meunier" (Thomas Meunier) merged into existing xbt2rp "Thomas Meunier" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\werder-bremen.txt:38: "David Philipp" (David Philipp (footballer)) merged into existing x8ya2c "David Philipp" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\hertha-bsc.txt:45: "Julian Albrecht" (Julian Albrecht) merged into existing 9r53gv "Julian Albrecht" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\wolfsburg.txt:43: "Lino Kasten" (Lino Kasten) merged into existing m5pj8q "Lino Kasten" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\borussia-monchengladbach.txt:40: "Jonas Kersken" (Jonas Kersken) merged into existing snnzwr "Jonas Kersken" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\eintracht-frankfurt.txt:45: "Antonio Foti" (Antonio Foti) merged into existing aqn3t3 "Antonio Foti" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\rb-leipzig.txt:42: "Mehmet Ibrahimi" (Mehmet Ibrahimi) merged into existing 2hmq9s "Mehmet Ibrahimi" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\union-berlin.txt:47: "Yannic Stein" (Yannic Stein) merged into existing jbpvfk "Yannic Stein" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\wolfsburg.txt:35: "Philipp Schulze" (Philipp Schulze) merged into existing b6kc28 "Philipp Schulze" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\wolfsburg.txt:41: "Felix Lange" (Felix Lange) merged into existing b9xcs4 "Felix Lange" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\eintracht-frankfurt.txt:9: "Aurèle Amenda" (Aurèle Amenda) merged into existing asrnqd "Aurèle Amenda" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\eintracht-frankfurt.txt:37: "Davis Bautista" (Davis Bautista) merged into existing h52eya "Davis Bautista" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\eintracht-frankfurt.txt:38: "Mehdi Loune" (Mehdi Loune) merged into existing zeje3z "Mehdi Loune" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\freiburg.txt:32: "Johan Manzambi" (Johan Manzambi) merged into existing hm4x9s "Johan Manzambi" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\hoffenheim.txt:29: "Bazoumana Touré" (Bazoumana Touré) merged into existing pekdb8 "Bazoumana Touré" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\wolfsburg.txt:29: "Niklas Klinger" (Niklas Klinger) merged into existing m36hrz "Niklas Klinger" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\augsburg.txt:22: "Daniel Klein" (Daniel Klein (footballer)) merged into existing wvgpth "Daniel Klein" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\borussia-monchengladbach.txt:35: "Charles Herrmann" (Charles Herrmann) merged into existing j3ggbs "Charles Herrmann" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\eintracht-frankfurt.txt:24: "Arnaud Kalimuendo" (Arnaud Kalimuendo) merged into existing gvs8cj "Arnaud Kalimuendo" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\mainz.txt:33: "Ben Bobzien" (Ben Bobzien) merged into existing pbkw5v "Ben Bobzien" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\stuttgart.txt:33: "Chema Andrés" (Chema Andrés) merged into existing xa3n83 "Chema Andrés" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\union-berlin.txt:12: "Ilyas Ansah" (Ilyas Ansah) merged into existing vemse3 "Ilyas Ansah" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1995-96\barcelona.txt:29: "Juan Carlos" (Juan Carlos Moreno (Spanish footballer)) merged into existing g82ckj "Juan Carlos" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1995-96\tenerife.txt:14: "Felipe" (Felipe Miñambres) merged into existing z6rz8p "Felipe" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1995-96\valencia.txt:32: "Raúl Martínez" (Raúl Martínez (Spanish footballer)) merged into existing pyftbg "Raul Martinez" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1996-97\tenerife.txt:23: "Dani" (Daniel González Sanz) merged into existing r47sh4 "Dani" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1998-99\celta-vigo.txt:26: "Josema" (José María López Echevarría) merged into existing kq9vm7 "Josema" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1998-99\extremadura.txt:16: "David Castedo" (David Castedo) merged into existing xjztgh "David Castedo" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2002-03\osasuna.txt:10: "Alfredo" (Alfredo Sánchez (Spanish footballer)) merged into existing 247n9x "Alfredo" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2002-03\osasuna.txt:12: "César Palacios" (César Palacios (footballer, born 1974)) merged into existing x2fvza "César Palacios" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2003-04\espanyol.txt:19: "Claudiu Răducanu" (Claudiu Răducanu) merged into existing 5e972t "Claudiu Răducanu" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2006-07\zaragoza.txt:17: "Miguel" (Miguel Martínez (Spanish footballer)) merged into existing gettdr "Miguel Martínez" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2006-07\zaragoza.txt:32: "Jorge Zaparaín" (Jorge Zaparaín) merged into existing enbz7t "Jorge Zaparaín" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2007-08\sevilla.txt:31: "Pablo Vargas" (Pablo Vargas) merged into existing 93djvb "Pablo Vargas" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2008-09\sporting-gijon.txt:32: "José Ángel" (Cote (footballer)) merged into existing chqfhw "Jose Angel" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2010-11\espanyol.txt:32: "Raúl Rodríguez" (Raúl Rodríguez (footballer)) merged into existing 3rsf66 "Raul Rodriguez" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2011-12\mallorca.txt:17: "Pablo Cáceres" (Pablo Cáceres) merged into existing 7y6dyp "Pablo Cáceres" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2011-12\zaragoza.txt:26: "Kevin Lacruz" (Kevin Lacruz) merged into existing xwrs99 "Kevin Lacruz" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2014-15\real-sociedad.txt:5: "Gerónimo Rulli" (Gerónimo Rulli) merged into existing r9ms5a "Gerónimo Rulli" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2015-16\espanyol.txt:7: "Rober" (Rober Correa) merged into existing tftp5a "Rober" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2015-16\las-palmas.txt:13: "Willian José" (Willian José) merged into existing mhv92a "Willian José" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2015-16\sporting-gijon.txt:27: "Jony" (Jony Rodríguez) merged into existing d6cxtn "Jony" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2016-17\sporting-gijon.txt:31: "Pablo Fernández" (Pablo Fernández (footballer)) merged into existing 46bkkk "Pablo Fernández" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2019-20\levante.txt:31: "Gonzalo" (Gonzalo Pereira) merged into existing n54f5j "Gonzalo" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2020-21\barcelona.txt:22: "Francisco Trincão" (Francisco Trincão) merged into existing njpwrc "Francisco Trincão" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2020-21\barcelona.txt:31: "Óscar Mingueza" (Óscar Mingueza) merged into existing fjq528 "Óscar Mingueza" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2020-21\eibar.txt:33: "Ekhi Bravo" (Ekhi Bravo) merged into existing w3wsxe "Ekhi Bravo" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2020-21\eibar.txt:34: "Miguel Marí" (Miguel Marí) merged into existing xm78g9 "Miguel Marí" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2020-21\huesca.txt:34: "Juan Peñaloza" (Juan Peñaloza) merged into existing cehek4 "Juan Peñaloza" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2020-21\osasuna.txt:40: "Gorka Zabarte" (Gorka Zabarte) merged into existing pt73dh "Gorka Zabarte" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2021-22\rayo-vallecano.txt:40: "Miguel Morro" (Miguel Morro) merged into existing cx3fz2 "Miguel Morro" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2021-22\sevilla.txt:34: "Juanlu" (Juanlu Sánchez) merged into existing sbtvqm "Juanlu Sánchez" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2022-23\cadiz.txt:10: "Momo Mbaye" (Momo Mbaye) merged into existing wm72sa "Momo Mbaye" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2022-23\rayo-vallecano.txt:20: "Pep Chavarría" (Pep Chavarría) merged into existing h22s7b "Pep Chavarría" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2022-23\real-madrid.txt:32: "Álvaro Rodríguez" (Álvaro Rodríguez (footballer, born 2004)) merged into existing ev3vdd "Álvaro Rodríguez" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2022-23\real-sociedad.txt:16: "Momo Cho" (Mohamed-Ali Cho) merged into existing jvp62s "Mohamed-Ali Cho" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2023-24\cadiz.txt:36: "Álvaro Bastida" (Álvaro Bastida) merged into existing pnwmdh "Álvaro Bastida" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2023-24\real-madrid.txt:33: "Gonzalo García" (Gonzalo García (footballer, born 2004)) merged into existing v4p4z6 "Gonzalo García" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2024-25\espanyol.txt:35: "Kenneth Soler" (Kenneth Soler) merged into existing 4h8cgz "Kenneth Soler" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2024-25\real-madrid.txt:38: "Víctor Muñoz" (Víctor Muñoz (footballer, born 2003)) merged into existing y65dfk "Víctor Muñoz" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2025-26\atletico-madrid.txt:8: "Matteo Ruggeri" (Matteo Ruggeri) merged into existing vdanj5 "Matteo Ruggeri" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2025-26\elche.txt:28: "David Affengruber" (David Affengruber (footballer, born 2001)) merged into existing wzbd55 "David Affengruber" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2025-26\getafe.txt:14: "Abu Kamara" (Abu Kamara (footballer, born 2003)) merged into existing d3tn8m "Abu Kamara" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2025-26\real-madrid.txt:34: "Manuel Ángel" (Manuel Ángel) merged into existing vrmczm "Manuel Ángel" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1996-97\lens.txt:20: "David Régis" (David Regis) merged into existing wkdjn7 "David Régis" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1997-98\auxerre.txt:10: "Christian Henna" (Christian Henna) merged into existing g6pt48 "Christian Henna" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1997-98\auxerre.txt:16: "Éric Assati" (Éric Assati) merged into existing 7avdpq "Eric Assati" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1997-98\auxerre.txt:19: "Fabrice Lepaul" (Fabrice Lepaul) merged into existing d2ym8g "Fabrice Lepaul" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1997-98\auxerre.txt:22: "Thomas Deniaud" (Thomas Deniaud) merged into existing 3hcm78 "Thomas Deniaud" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1997-98\auxerre.txt:23: "David Recorbet" (David Recorbet) merged into existing 3yg7rn "David Recorbet" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1997-98\auxerre.txt:26: "Frédéric Jay" (Frédéric Jay) merged into existing 3mhza8 "Frédéric Jay" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1997-98\bastia.txt:9: "Christophe Deguerville" (Christophe Deguerville) merged into existing w9jedj "Christophe Deguerville" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1997-98\bastia.txt:24: "Laurent Casanova" (Laurent Casanova (footballer)) merged into existing rt8s5y "Laurent Casanova" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1997-98\monaco.txt:22: "Costinha" (Costinha) merged into existing q46yb7 "Costinha" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1998-99\marseille.txt:30: "François Lemasson" (François Lemasson) merged into existing pst9ch "François Lemasson" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1998-99\metz.txt:17: "Stéphane Rondelaere" (Stéphane Rondelaere) merged into existing syhs7g "Stéphane Rondelaere" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1998-99\metz.txt:21: "Franck Histilloles" (Franck Histilloles) merged into existing fqss8k "Franck Histilloles" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1998-99\metz.txt:24: "Didier Neumann" (Didier Neumann) merged into existing nq4rrk "Didier Neumann" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1998-99\metz.txt:34: "Christophe Le Grix" (Christophe Le Grix) merged into existing gxnxbd "Christophe Le Grix" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1998-99\nantes.txt:31: "Éric Loussouarn" (Éric Loussouarn) merged into existing wbhr8y "Éric Loussouarn" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1999-00\lens.txt:12: "Stéphane Collet" (Stéphane Collet) merged into existing gqa2c8 "Stéphane Collet" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1999-00\lyon.txt:22: "Cédric Uras" (Cédric Uras) merged into existing qa792z "Cédric Uras" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1999-00\monaco.txt:17: "Fabien Lefèvre" (fr:Fabien Lefèvre (football)) merged into existing 3hxytr "Fabien Lefèvre" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1999-00\montpellier.txt:27: "Romain Ferrier" (Romain Ferrier) merged into existing b2wdx7 "Romain Ferrier" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\strasbourg.txt:15: "Diego Garay" (Diego Garay) merged into existing jfdsna "Diego Garay" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\strasbourg.txt:17: "Joseph N'Do" (Joseph Ndo) merged into existing 75ammr "Joseph N'Do" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\strasbourg.txt:27: "Stéphane Roda" (Stéphane Roda) merged into existing cc7kpy "Stéphane Roda" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\lens.txt:8: "Mathieu Bucher" (Mathieu Bucher) merged into existing mawjth "Mathieu Bucher" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\lorient.txt:28: "Richard Martini" (Richard Martini (footballer)) merged into existing tztexn "Richard Martini" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\marseille.txt:19: "Karim Dahou" (Karim Dahou) merged into existing bd2t8g "Karim Dahou" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\marseille.txt:28: "Guillaume Deschamps" (Guillaume Deschamps) merged into existing 83msvq "Guillaume Deschamps" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\marseille.txt:35: "Sébastien Grégori" (Sébastien Grégori) merged into existing qzdkdx "Sébastien Gregori" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\sochaux.txt:15: "Stéphane Crucet" (Stéphane Crucet) merged into existing 7n7x8n "Stéphane Crucet" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\sochaux.txt:25: "Kamal Tassali" (Kamal Tassali) merged into existing b5d7rc "Kamal Tassali" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\nice.txt:8: "Everson" (Everson (footballer, born 1975)) merged into existing dbdf4e "Everson" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\nice.txt:29: "Oumar Bakari" (Oumar Bakari) merged into existing dtc8gd "Oumar Bakari" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\nice.txt:30: "Hilaire Muñoz" (Hilaire Muñoz) merged into existing 925ajj "Hilaire Munoz" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\nice.txt:33: "Cédric Mionnet" (Cédric Mionnet) merged into existing b5prft "Cédric Mionnet" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\auxerre.txt:32: "Baptiste Chabert" (Baptiste Chabert) merged into existing bg5b8w "Baptiste Chabert" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\auxerre.txt:35: "Ferdinand Bitangane" (Ferdinand Bitangane) merged into existing mmkt4d "Ferdinand Bitangane" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2006-07\lens.txt:37: "Simon Feindouno" (Simon Feindouno) merged into existing 3255sb "Simon Feindouno" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2006-07\lille.txt:29: "Laurent Pichon" (Laurent Pichon (footballer)) merged into existing jrfpqa "Laurent Pichon" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2007-08\nice.txt:22: "Ismaël Gace" (Ismaël Gace) merged into existing cazqbz "Ismaël Gacé" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2007-08\nice.txt:33: "Jérémy Moreau" (Jérémy Moreau) merged into existing 5vptkc "Jérémy Moreau" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\montpellier.txt:32: "Guillaume Legras" (Guillaume Legras) merged into existing 6a64kh "Guillaume Legras" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\nancy.txt:38: "Rémi Pillot" (Rémi Pillot) merged into existing ytas6j "Rémi Pillot" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\nice.txt:27: "Esmaël Gonçalves" (Esmaël Gonçalves) merged into existing 4x6hzs "Esmaël Gonçalves" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\nice.txt:32: "Cyril Hennion" (Cyril Hennion) merged into existing sdw9j9 "Cyril Hennion" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\saint-etienne.txt:32: "Abdoulaye Coulibaly" (Abdoulaye Coulibaly (footballer, born 1988)) merged into existing ra67kx "Abdoulaye Coulibaly" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\toulouse.txt:19: "Marc Vidal" (Marc Vidal (footballer, born 1991)) merged into existing try9hf "Marc Vidal" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\ajaccio.txt:31: "David Oberhauser" (David Oberhauser) merged into existing ctzhzt "David Oberhauser" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\montpellier.txt:35: "Adrien Coulomb" (Adrien Coulomb) merged into existing 2hm8ke "Adrien Coulomb" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\nancy.txt:21: "Fouad Rachid" (Fouad Rachid) merged into existing mnfwy4 "Fouad Rachid" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\nice.txt:29: "Diacko Fofana" (Diacko Fofana) merged into existing jfyhmd "Diacko Fofana" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\reims.txt:7: "Johan Liébus" (Johan Liébus) merged into existing xwxybr "Johan Liebus" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\sochaux.txt:34: "Papa Demba Camara" (Papa Demba Camara) merged into existing jvdf33 "Papa Demba Camara" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\sochaux.txt:37: "Lionel Zouma" (Lionel Zouma) merged into existing nqyy7h "Lionel Zouma" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\ajaccio.txt:30: "Anthony Scribe" (Anthony Scribe) merged into existing 9w2kpx "Anthony Scribe" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\lille.txt:14: "Souahilo Meïté" (Soualiho Meïté) merged into existing jsqxzf "Souahilo Meite" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\nice.txt:19: "Grégoire Puel" (Grégoire Puel) merged into existing 5d72cf "Grégoire Puel" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\rennes.txt:20: "Abdoulaye Diallo" (Abdoulaye Diallo) merged into existing w6mw8g "Abdoulaye Diallo" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\valenciennes.txt:32: "Yves-Marie Kerjean" (Yves-Marie Kerjean) merged into existing q6ffew "Yves-Marie Kerjean" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\caen.txt:14: "Dennis Appiah" (Dennis Appiah) merged into existing adkk8a "Dennis Appiah" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\evian.txt:30: "Nadjib Baouia" (Nadjib Baouia) merged into existing 9r9qjk "Nadjib Baouia" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\lorient.txt:15: "Pierre Lavenant" (Pierre Lavenant) merged into existing vbhdha "Pierre Lavenant" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\lorient.txt:34: "Denis Bouanga" (Denis Bouanga) merged into existing j56x5a "Denis Bouanga" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\montpellier.txt:31: "Quentin Cornette" (Quentin Cornette) merged into existing dzc2g9 "Quentin Cornette" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\nantes.txt:16: "Wilfried Moimbé" (Wilfried Moimbé) merged into existing qgj4w7 "Wilfried Moimbé" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\nantes.txt:18: "Léo Dubois" (Léo Dubois) merged into existing xtrqgn "Léo Dubois" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\nantes.txt:36: "Amine Oudrhiri" (Amine Oudrhiri) merged into existing 9spdns "Amine Oudrhiri" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\nice.txt:21: "Stéphan Raheriharimanana" (Stéphan Raheriharimanana) merged into existing ahag64 "Stéphan Raheriharimanana" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\nice.txt:28: "Yoan Cardinale" (Yoan Cardinale) merged into existing 4djjh5 "Yoan Cardinale" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\reims.txt:34: "Grejohn Kyei" (Grejohn Kyei) merged into existing pzq83a "Grejohn Kyei" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\guingamp.txt:35: "Karim Achahbar" (Karim Achahbar) merged into existing 7heedq "Karim Achahbar" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\metz.txt:5: "Thomas Didillon" (Thomas Didillon-Hödl) merged into existing zfqbep "Thomas Didillon" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\dijon.txt:35: "Erwan Maury" (Erwan Maury) merged into existing n6bq9w "Erwan Maury" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\strasbourg.txt:7: "Abdallah N'Dour" (Abdallah Ndour) merged into existing a5wvb2 "Abdallah Ndour" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\bordeaux.txt:21: "Gaëtan Poussin" (Gaëtan Poussin) merged into existing yer6t6 "Gaëtan Poussin" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\caen.txt:34: "Aly Ndom" (Aly Ndom) merged into existing qn43f5 "Aly Ndom" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\amiens.txt:23: "Sanasi Sy" (Sanasi Sy) merged into existing z7y4yp "Sanasi Sy" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\montpellier.txt:29: "Clément Vidal" (Clément Vidal) merged into existing 59sa5j "Clément Vidal" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\nantes.txt:26: "Thomas Basila" (Thomas Basila) merged into existing sz52da "Thomas Basila" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\nantes.txt:27: "Élie Youan" (Élie Youan) merged into existing yyrf82 "Elie Youan" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\nice.txt:19: "Yannis Clementia" (Yannis Clementia) merged into existing y3qfmp "Yannis Clementia" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\strasbourg.txt:33: "Duplexe Tchamba" (Duplexe Tchamba) merged into existing qrvzr9 "Duplexe Tchamba" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\toulouse.txt:16: "Mathieu Gonçalves" (Mathieu Gonçalves) merged into existing 9qrwh3 "Mathieu Goncalves" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\toulouse.txt:32: "Adil Taoui" (Adil Taoui) merged into existing 27h2wh "Adil Taoui" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\brest.txt:34: "Guillaume Buon" (Guillaume Buon) merged into existing fwt9eg "Guillaume Buon" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\dijon.txt:6: "Anthony Racioppi" (Anthony Racioppi) merged into existing s9tbzk "Anthony Racioppi" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\lille.txt:48: "Scotty Sadzoute" (Scotty Sadzoute) merged into existing rkmr43 "Scotty Sadzoute" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\lorient.txt:40: "Quentin Lecoeuche" (Quentin Lecoeuche) merged into existing kcmsdc "Quentin Lecoeuche" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\metz.txt:17: "Lamine Gueye" (Lamine Gueye (footballer)) merged into existing nge4f7 "Lamine Gueye" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\monaco.txt:31: "Eliot Matazo" (Eliot Matazo) merged into existing 53rtb8 "Eliot Matazo" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\montpellier.txt:37: "Kylian Kaïboué" (Kylian Kaïboué) merged into existing r7q94e "Kylian Kaïboué" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\saint-etienne.txt:32: "Lucas Gourna-Douath" (Lucas Gourna-Douath) merged into existing 4ccmz4 "Lucas Gourna-Douath" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\bordeaux.txt:32: "Davy Rouyard" (Davy Rouyard) merged into existing s4ns9n "Davy Rouyard" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\lyon.txt:38: "Bradley Barcola" (Bradley Barcola) merged into existing 24y4hh "Bradley Barcola" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\montpellier.txt:32: "Béni Makouana" (Béni Makouana) merged into existing 3sra76 "Béni Makouana" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\reims.txt:24: "Azor Matusiwa" (Azor Matusiwa) merged into existing zwa6ey "Azor Matusiwa" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\troyes.txt:17: "Dylan Chambost" (Dylan Chambost) merged into existing 8m2c7e "Dylan Chambost" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\lens.txt:35: "Mamadou Camara" (Mamadou Camara (footballer, born 2002)) merged into existing p27m7w "Mamadou Camara" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\strasbourg.txt:33: "Alaa Bellaarouch" (Alaa Bellaarouch) merged into existing b58rtt "Alaa Bellaarouch" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\clermont.txt:19: "Théo Borne" (Théo Borne) merged into existing 42374y "Théo Borne" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\clermont.txt:29: "Jérémy Jacquet" (Jérémy Jacquet) merged into existing 79e4dk "Jérémy Jacquet" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\le-havre.txt:40: "Mohamed Koné" (Mohamed Koné (footballer, born 2002)) merged into existing dqsyx9 "Mohamed Koné" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\lyon.txt:16: "Malick Fofana" (Malick Fofana) merged into existing nzrjcn "Malick Fofana" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\monaco.txt:32: "Antonin Cartillier" (Antonin Cartillier) merged into existing mp2qbq "Antonin Cartillier" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\strasbourg.txt:14: "Emanuel Emegha" (Emmanuel Emegha) merged into existing f4bra8 "Emmanuel Emegha" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\marseille.txt:38: "Amar Dedić" (Amar Dedić) merged into existing gqd5cw "Amar Dedić" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\nantes.txt:18: "Sorba Thomas" (Sorba Thomas) merged into existing pyyakb "Sorba Thomas" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\saint-etienne.txt:17: "Boubacar Fall" (Boubacar Fall) merged into existing x9kwcn "Boubacar Fall" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\strasbourg.txt:35: "Abdoul Ouattara" (Abdoul Ouattara) merged into existing k74arr "Abdoul Ouattara" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\auxerre.txt:34: "Ibrahim Osman" (Ibrahim Osman (footballer, born 2004)) merged into existing 6abb2y "Ibrahim Osman" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\lens.txt:12: "Mamadou Sangaré" (Mamadou Sangaré) merged into existing naybc9 "Mamadou Sangaré" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\marseille.txt:31: "Quinten Timber" (Quinten Timber) merged into existing fsdp7e "Quinten Timber" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\monaco.txt:29: "Aladji Bamba" (Aladji Bamba) merged into existing ky6yn5 "Aladji Bamba" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\toulouse.txt:22: "Emersonn" (Emersonn) merged into existing ep7h6k "Emersonn" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\toulouse.txt:27: "Dayann Methalie" (Dayann Methalie) merged into existing d4rfd5 "Dayann Methalie" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\toulouse.txt:37: "Edhy Zuliani" (Edhy Zuliani) merged into existing vht2nd "Edhy Zuliani" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1996-97\udinese.txt:10: "David Stefani" (it:David Stefani) merged into existing 67ahbc "David Stefani" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1996-97\udinese.txt:16: "Massimiliano Caniato" (Massimiliano Caniato) merged into existing d382wv "Massimiliano Caniato" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1996-97\udinese.txt:19: "Luca Compagnon" (Luca Compagnon) merged into existing d2decd "Luca Compagnon" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1997-98\fiorentina.txt:25: "Mirko Benin" (Mirko Benin) merged into existing 8g6mg9 "Mirko Benin" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1997-98\fiorentina.txt:30: "Danilo Stefani" (Danilo Stefani) merged into existing qdbnhg "Danilo Stefani" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2000-01\brescia.txt:24: "Francesco Marino" (Francesco Marino) merged into existing gy9dn4 "Francesco Marino" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2001-02\parma.txt:36: "Saccani" (Manuel Saccani) merged into existing xstd8z "Saccani" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\parma.txt:26: "Alex Gibbs" (Alex Gibbs (footballer)) merged into existing 4tk43e "Alex Gibbs" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\udinese.txt:19: "Massimo Gotti" (Massimo Gotti) merged into existing e56smj "Massimo Gotti" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2006-07\chievo.txt:56: "Mattia Passarini" (Mattia Passarini) merged into existing vrk2ht "Mattia Passarini" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2006-07\udinese.txt:16: "Emanuele Politti" (Emanuele Politti) merged into existing w4qrhf "Emanuele Politti" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\fiorentina.txt:35: "Edoardo Pazzagli" (Edoardo Pazzagli) merged into existing dwhk2j "Edoardo Pazzagli" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\fiorentina.txt:37: "Massimiliano Tagliani" (Massimiliano Tagliani) merged into existing rwaskn "Massimiliano Tagliani" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\juventus.txt:18: "Jess Vanstrattan" (Jess Vanstrattan) merged into existing m3b2b3 "Jess Vanstrattan" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\lazio.txt:24: "Ivan Artipoli" (Ivan Artipoli) merged into existing w8re23 "Ivan Artipoli" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\parma.txt:34: "Alessio Tombesi" (Alessio Tombesi) merged into existing 5jtvt9 "Alessio Tombesi" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\atalanta.txt:10: "Alessio Manzoni" (Alessio Manzoni) merged into existing peyrsz "Alessio Manzoni" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\lecce.txt:23: "Davide Petrachi" (Davide Petrachi) merged into existing f5qnb2 "Davide Petrachi" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\parma.txt:31: "Riccardo Pasi" (Riccardo Pasi) merged into existing 6fth25 "Riccardo Pasi" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\sampdoria.txt:41: "Guido Marilungo" (Guido Marilungo) merged into existing 9srqhc "Guido Marilungo" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2010-11\genoa.txt:49: "Andrea Signorini" (Andrea Signorini) merged into existing mwn3sr "Andrea Signorini" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2010-11\genoa.txt:52: "Carlo Polli" (Carlo Polli) merged into existing 5h57cc "Carlo Polli" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2010-11\genoa.txt:70: "Matteo D'Alessandro" (Matteo D'Alessandro) merged into existing xqt9by "Matteo D'Alessandro" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2010-11\juventus.txt:32: "Vincenzo Camilleri" (Vincenzo Camilleri) merged into existing z5tmrk "Vincenzo Camilleri" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2010-11\sampdoria.txt:28: "Jonathan Rossini" (Jonathan Rossini) merged into existing 9j7tzp "Jonathan Rossini" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2011-12\bologna.txt:29: "Filippo Lombardi" (Filippo Lombardi (footballer)) merged into existing rp9dhe "Filippo Lombardi" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2011-12\cesena.txt:30: "Ştefan Popescu" (Ștefan Popescu) merged into existing jnxsf9 "Stefan Popescu" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2011-12\chievo.txt:26: "Nestor Djengoue" (Nestor Djengoue) merged into existing hweyky "Nestor Djengoue" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2011-12\lazio.txt:31: "Enrico Zampa" (Enrico Zampa) merged into existing s7r4v8 "Enrico Zampa" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2011-12\lecce.txt:27: "Luigi Falcone" (Luigi Falcone) merged into existing 9a342k "Luigi Falcone" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2011-12\lecce.txt:35: "Gianmarco Ingrosso" (Gianmarco Ingrosso) merged into existing esartr "Gianmarco Ingrosso" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2011-12\siena.txt:16: "Simone Farelli" (Simone Farelli) merged into existing m4a4c7 "Simone Farelli" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\bologna.txt:41: "Giacomo Venturi" (Giacomo Venturi) merged into existing jf6p47 "Giacomo Venturi" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\cagliari.txt:36: "Daniele Giorico" (Daniele Giorico) merged into existing qajgs6 "Daniele Giorico" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\cagliari.txt:38: "Marco Ruzittu" (Marco Ruzittu) merged into existing yxe3xw "Marco Ruzittu" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\cagliari.txt:39: "Mattia Gallon" (Mattia Gallon) merged into existing wbqavm "Mattia Gallon" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\cagliari.txt:40: "Paolo Dametto" (Paolo Dametto) merged into existing 99jpey "Paolo Dametto" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\catania.txt:39: "Andrea D'Amico" (Andrea D'Amico (footballer)) merged into existing c4ffqa "Andrea D'Amico" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\chievo.txt:45: "Amadou Samb" (Amadou Samb) merged into existing hgstbq "Amadou Samb" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\chievo.txt:62: "Valerio Anastasi" (Valerio Anastasi) merged into existing r4sey2 "Valerio Anastasi" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\genoa.txt:24: "Alberto Marchiori" (Alberto Marchiori) merged into existing gf2caw "Alberto Marchiori" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2013-14\hellas-verona.txt:26: "Alejandro González" (Alejandro González (Uruguayan footballer)) merged into existing 9x9c7z "Alejandro González" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2013-14\sampdoria.txt:42: "Mirko Eramo" (Mirko Eramo) merged into existing q74vg6 "Mirko Eramo" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\genoa.txt:9: "Armando Izzo" (Armando Izzo) merged into existing 5ab2jk "Armando Izzo" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\atalanta.txt:25: "Andrea Conti" (Andrea Conti (footballer, born 1994)) merged into existing 9m57me "Andrea Conti" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\bologna.txt:11: "Filippo Falco" (Filippo Falco) merged into existing mq9ers "Filippo Falco" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\hellas-verona.txt:41: "Luca Checchin" (Luca Checchin) merged into existing fvx2gc "Luca Checchin" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2016-17\crotone.txt:19: "Andrea Barberis" (Andrea Barberis) merged into existing mcj454 "Andrea Barberis" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2016-17\sassuolo.txt:34: "Cristian Dell'Orco" (Cristian Dell'Orco) merged into existing yrpjxk "Cristian Dell'Orco" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2017-18\crotone.txt:12: "Andrea Nalini" (Andrea Nalini) merged into existing 28qvyg "Andrea Nalini" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2017-18\crotone.txt:21: "Giuseppe Cuomo" (Giuseppe Cuomo) merged into existing hdaya9 "Giuseppe Cuomo" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2017-18\hellas-verona.txt:6: "Nícolas" (Nícolas (footballer, born 1988)) merged into existing 2pv8hp "Nícolas" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2017-18\sassuolo.txt:32: "Leonardo Marson" (Leonardo Marson) merged into existing bqypyj "Leonardo Marson" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2017-18\torino.txt:19: "Manuel De Luca" (Manuel De Luca) merged into existing zg9x9p "Manuel De Luca" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2018-19\chievo.txt:16: "Mehdi Léris" (Mehdi Léris) merged into existing camchq "Mehdi Léris" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2019-20\cagliari.txt:35: "Luca Gagliano" (Luca Gagliano) merged into existing 83dfm2 "Luca Gagliano" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2019-20\fiorentina.txt:35: "Federico Brancolini" (Federico Brancolini) merged into existing ajqfbb "Federico Brancolini" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2019-20\hellas-verona.txt:27: "Alessandro Berardi" (Alessandro Berardi) merged into existing gaxem6 "Alessandro Berardi" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2019-20\parma.txt:28: "Fabrizio Alastra" (Fabrizio Alastra) merged into existing xas6d9 "Fabrizio Alastra" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\crotone.txt:36: "Aniello Viscovo" (Aniello Viscovo) merged into existing 3xqcmd "Aniello Viscovo" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\hellas-verona.txt:46: "Lucas Felippe" (Lucas Felippe) merged into existing tj8s3w "Lucas Felippe" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\lazio.txt:34: "Abukar Mohamed" (Abukar Mohamed) merged into existing nfh856 "Abukar Mohamed" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\cagliari.txt:53: "Roberto Biancu" (Roberto Biancu) merged into existing ps5v43 "Roberto Biancu" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\hellas-verona.txt:50: "Nunzio Brandi" (Nunzio Brandi) merged into existing hfjt34 "Nunzio Brandi" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\salernitana.txt:43: "Alessandro Micai" (Alessandro Micai) merged into existing 8js9zy "Alessandro Micai" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\spezia.txt:46: "Matteo Figoli" (Matteo Figoli) merged into existing tjmyay "Matteo Figoli" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\udinese.txt:43: "Manuel Gasparini" (Manuel Gasparini) merged into existing v6e8cy "Manuel Gasparini" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\venezia.txt:30: "Michael Svoboda" (Michael Svoboda) merged into existing xdnqjy "Michael Svoboda" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2022-23\cremonese.txt:13: "Gianluca Saro" (Gianluca Saro) merged into existing p2hcbw "Gianluca Saro" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2022-23\empoli.txt:18: "Emmanuel Ekong" (Emmanuel Ekong) merged into existing 39szrv "Emmanuel Ekong" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2022-23\empoli.txt:49: "Niccolò Chiorra" (Niccolò Chiorra) merged into existing pavzhd "Niccolò Chiorra" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2022-23\fiorentina.txt:28: "Alessandro Bianco" (Alessandro Bianco) merged into existing x4tgpb "Alessandro Bianco" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2023-24\atalanta.txt:32: "Marco Palestra" (Marco Palestra) merged into existing g98znn "Marco Palestra" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2023-24\fiorentina.txt:32: "Niccolò Pierozzi" (Niccolò Pierozzi) merged into existing 977jzd "Niccolò Pierozzi" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2023-24\frosinone.txt:26: "Sergio Kalaj" (Sergio Kalaj) merged into existing vh7age "Sergio Kalaj" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2023-24\lecce.txt:42: "Mats Lemmens" (Mats Lemmens) merged into existing nzwsr5 "Mats Lemmens" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2023-24\roma.txt:40: "Davide Mastrantonio" (Davide Mastrantonio) merged into existing eytet8 "Davide Mastrantonio" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\genoa.txt:14: "Brooke Norton-Cuffy" (Brooke Norton-Cuffy) merged into existing kkv3qx "Brooke Norton-Cuffy" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\hellas-verona.txt:36: "Federico Magro" (Federico Magro) merged into existing pq8rkp "Federico Magro" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\napoli.txt:47: "Giuseppe D'Agostino" (Giuseppe D'Agostino) merged into existing xvf4tq "Giuseppe D'Agostino" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\napoli.txt:52: "Matteo Marchisano" (Matteo Marchisano) merged into existing h4x4y9 "Matteo Marchisano" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\parma.txt:28: "Zion Suzuki" (Zion Suzuki) merged into existing 7vkdba "Zion Suzuki" by name + nationality
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2025-26\sassuolo.txt:33: "Tarik Muharemović" (Tarik Muharemović) merged into existing nqvbe4 "Tarik Muharemović" by name + nationality
+
+## Warnings (3735)
+
+- 1995-96/eintracht-frankfurt.txt: #30 used twice in squad (often a mid-season change)
+- 1995-96/stuttgart.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1996-97\1860-munich.txt:23: "Miroslav Stević" matched 7wphb3 but nationality differs (FR Yugoslavia vs Serbia). Same person? Pin with id= if not.
+- 1996-97/bochum.txt: #11 used twice in squad (often a mid-season change)
+- 1996-97/bochum.txt: #17 used twice in squad (often a mid-season change)
+- 1996-97/bochum.txt: #24 used twice in squad (often a mid-season change)
+- 1996-97/bochum.txt: #31 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1996-97\fortuna-dusseldorf.txt:23: "Rudi Istenič" matched 44fg4x but nationality differs (Germany vs Slovenia). Same person? Pin with id= if not.
+- 1996-97/schalke-04.txt: #12 used twice in squad (often a mid-season change)
+- 1996-97/stuttgart.txt: #21 used twice in squad (often a mid-season change)
+- 1996-97/werder-bremen.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1997-98\1860-munich.txt:24: "Miroslav Stević" matched 7wphb3 but nationality differs (Serbia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- 1997-98/bochum.txt: #12 used twice in squad (often a mid-season change)
+- 1997-98/bochum.txt: #13 used twice in squad (often a mid-season change)
+- 1997-98/bochum.txt: #18 used twice in squad (often a mid-season change)
+- 1997-98/bochum.txt: #19 used twice in squad (often a mid-season change)
+- 1997-98/bochum.txt: #23 used twice in squad (often a mid-season change)
+- 1997-98/bochum.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1997-98\msv-duisburg.txt:12: "Slobodan Komljenović" matched r69sfn but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- 1998-99/1860-munich.txt: #16 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1998-99\bayer-leverkusen.txt:19: "Paulo Rink" matched z4qgmc but nationality differs (Brazil vs Germany). Same person? Pin with id= if not.
+- 1998-99/bochum.txt: #1 used twice in squad (often a mid-season change)
+- 1998-99/bochum.txt: #6 used twice in squad (often a mid-season change)
+- 1998-99/bochum.txt: #9 used twice in squad (often a mid-season change)
+- 1998-99/bochum.txt: #10 used twice in squad (often a mid-season change)
+- 1998-99/bochum.txt: #11 used twice in squad (often a mid-season change)
+- 1998-99/bochum.txt: #14 used twice in squad (often a mid-season change)
+- 1998-99/bochum.txt: #15 used twice in squad (often a mid-season change)
+- 1998-99/bochum.txt: #15 used twice in squad (often a mid-season change)
+- 1998-99/bochum.txt: #16 used twice in squad (often a mid-season change)
+- 1998-99/bochum.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1998-99\borussia-dortmund.txt:7: "Miroslav Stević" matched 7wphb3 but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1998-99\eintracht-frankfurt.txt:16: "Thomas Sobotzik" matched cnk7za but nationality differs (Germany vs Poland). Same person? Pin with id= if not.
+- 1998-99/eintracht-frankfurt.txt: #4 used twice in squad (often a mid-season change)
+- 1998-99/eintracht-frankfurt.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1998-99\hansa-rostock.txt:31: "Oliver Neuville" matched 37chqa but nationality differs (Switzerland vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1998-99\msv-duisburg.txt:26: "Gintaras Staučė" matched rbfm6d but nationality differs (Lithuania vs Russia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\1860-munich.txt:12: "Martin Max" matched rzdysx but nationality differs (Germany vs Poland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\1860-munich.txt:15: "Filip Tapalović" matched x55gbr but nationality differs (Croatia vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\borussia-dortmund.txt:15: "Giuseppe Reina" matched myejsd but nationality differs (Italy vs Germany). Same person? Pin with id= if not.
+- 1999-00/eintracht-frankfurt.txt: #7 used twice in squad (often a mid-season change)
+- 1999-00/eintracht-frankfurt.txt: #25 used twice in squad (often a mid-season change)
+- 1999-00/eintracht-frankfurt.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\hamburger-sv.txt:27: "Mahmut Yılmaz" matched 6hx45s but nationality differs (Turkey vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\hamburger-sv.txt:34: "Josip Šimunić" matched shpb4h but nationality differs (Croatia vs Australia). Same person? Pin with id= if not.
+- 1999-00/hertha-bsc.txt: #34 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\kaiserslautern.txt:16: "Slobodan Komljenović" matched r69sfn but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\kaiserslautern.txt:36: "Thomas Sobotzik" matched cnk7za but nationality differs (Poland vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\msv-duisburg.txt:26: "Gintaras Staučė" matched rbfm6d but nationality differs (Russia vs Lithuania). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\1999-00\werder-bremen.txt:12: "Rade Bogdanović" matched taxw6q but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2000-01\1860-munich.txt:14: "Martin Max" matched rzdysx but nationality differs (Poland vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2000-01\1860-munich.txt:17: "Filip Tapalović" matched x55gbr but nationality differs (Germany vs Croatia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2000-01\bochum.txt:19: "Sergei Mandreko" matched ph3acn but nationality differs (Tajikistan vs Russia). Same person? Pin with id= if not.
+- 2000-01/bochum.txt: #3 used twice in squad (often a mid-season change)
+- 2000-01/bochum.txt: #9 used twice in squad (often a mid-season change)
+- 2000-01/bochum.txt: #21 used twice in squad (often a mid-season change)
+- 2000-01/bochum.txt: #25 used twice in squad (often a mid-season change)
+- 2000-01/bochum.txt: #26 used twice in squad (often a mid-season change)
+- 2000-01/borussia-dortmund.txt: #15 used twice in squad (often a mid-season change)
+- 2000-01/borussia-dortmund.txt: #31 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2000-01\eintracht-frankfurt.txt:11: "Thomas Sobotzik" matched cnk7za but nationality differs (Germany vs Poland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2000-01\eintracht-frankfurt.txt:45: "Jermaine Jones" matched vjmjgy but nationality differs (United States vs Germany). Same person? Pin with id= if not.
+- 2000-01/eintracht-frankfurt.txt: #11 used twice in squad (often a mid-season change)
+- 2000-01/eintracht-frankfurt.txt: #14 used twice in squad (often a mid-season change)
+- 2000-01/eintracht-frankfurt.txt: #16 used twice in squad (often a mid-season change)
+- 2000-01/eintracht-frankfurt.txt: #27 used twice in squad (often a mid-season change)
+- 2000-01/freiburg.txt: #12 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2000-01\hertha-bsc.txt:15: "Josip Šimunić" matched shpb4h but nationality differs (Australia vs Croatia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2000-01\koln.txt:14: "Georgi Donkov" matched c4t44t but nationality differs (Bulgaria vs Germany). Same person? Pin with id= if not.
+- 2000-01/spvgg-unterhaching.txt: #32 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2001-02\borussia-dortmund.txt:17: "Guy Demel" matched fjreat but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2001-02\schalke-04.txt:19: "Gerald Asamoah" matched 38zh69 but nationality differs (Germany vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2001-02\stuttgart.txt:26: "Fabio Morena" matched 6mmv3c but nationality differs (Italy vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2001-02\stuttgart.txt:31: "Sean Dundee" matched 8qsgxj but nationality differs (South Africa vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2001-02\wolfsburg.txt:32: "Stephan Loboué" matched d9495w but nationality differs (Ivory Coast vs Germany). Same person? Pin with id= if not.
+- 2002-03/1860-munich.txt: #2 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\arminia-bielefeld.txt:13: "Rade Bogdanovic" matched taxw6q but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\bayer-leverkusen.txt:34: "Mile Božić" matched dkbx7w but nationality differs (Germany vs Croatia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\bochum.txt:44: "Toni Tapalović" matched 52ah6r but nationality differs (Germany vs Croatia). Same person? Pin with id= if not.
+- 2002-03/bochum.txt: #2 used twice in squad (often a mid-season change)
+- 2002-03/bochum.txt: #4 used twice in squad (often a mid-season change)
+- 2002-03/bochum.txt: #12 used twice in squad (often a mid-season change)
+- 2002-03/bochum.txt: #15 used twice in squad (often a mid-season change)
+- 2002-03/bochum.txt: #19 used twice in squad (often a mid-season change)
+- 2002-03/bochum.txt: #23 used twice in squad (often a mid-season change)
+- 2002-03/bochum.txt: #27 used twice in squad (often a mid-season change)
+- 2002-03/bochum.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\borussia-dortmund.txt:24: "Ahmed Reda Madouni" matched nactj4 but nationality differs (Algeria vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\hertha-bsc.txt:19: "Roberto Pinto" matched 54ramv but nationality differs (Portugal vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\nurnberg.txt:13: "Dušan Petković" matched fz4f7v but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\nurnberg.txt:16: "Cacau" matched 724nz5 but nationality differs (Brazil vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\schalke-04.txt:17: "Gerald Asamoah" matched 38zh69 but nationality differs (Ghana vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2002-03\werder-bremen.txt:18: "Mladen Krstajić" matched mnkkxn but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2003-04\1860-munich.txt:38: "Daniel Borimirov" matched fabm7x but nationality differs (Bulgaria vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2003-04\bochum.txt:26: "Miroslav Stević" matched 7wphb3 but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- 2003-04/bochum.txt: #8 used twice in squad (often a mid-season change)
+- 2003-04/bochum.txt: #9 used twice in squad (often a mid-season change)
+- 2003-04/bochum.txt: #17 used twice in squad (often a mid-season change)
+- 2003-04/bochum.txt: #20 used twice in squad (often a mid-season change)
+- 2003-04/bochum.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2003-04\borussia-dortmund.txt:16: "Guy Demel" matched fjreat but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- 2003-04/eintracht-frankfurt.txt: #6 used twice in squad (often a mid-season change)
+- 2003-04/eintracht-frankfurt.txt: #25 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2003-04\hertha-bsc.txt:28: "Sofian Chahed" matched cp7b64 but nationality differs (Tunisia vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2003-04\schalke-04.txt:17: "Gerald Asamoah" matched 38zh69 but nationality differs (Germany vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2003-04\stuttgart.txt:20: "Cacau" matched 724nz5 but nationality differs (Germany vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2003-04\wolfsburg.txt:21: "Miroslav Karhan" matched aa6wg8 but nationality differs (Czech Republic vs Slovakia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2004-05\arminia-bielefeld.txt:25: "Massimilian Porcello" matched mmz97s but nationality differs (Germany vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2004-05\arminia-bielefeld.txt:34: "Roberto Pinto" matched 54ramv but nationality differs (Germany vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2004-05\bayer-leverkusen.txt:32: "Kenan Şahin" matched ymmbxa but nationality differs (Germany vs Turkey). Same person? Pin with id= if not.
+- 2004-05/bochum.txt: #7 used twice in squad (often a mid-season change)
+- 2004-05/bochum.txt: #15 used twice in squad (often a mid-season change)
+- 2004-05/bochum.txt: #16 used twice in squad (often a mid-season change)
+- 2004-05/bochum.txt: #21 used twice in squad (often a mid-season change)
+- 2004-05/bochum.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2004-05\borussia-dortmund.txt:24: "Ahmed Reda Madouni" matched nactj4 but nationality differs (Morocco vs Algeria). Same person? Pin with id= if not.
+- 2004-05/hannover-96.txt: #32 used twice in squad (often a mid-season change)
+- 2004-05/hansa-rostock.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2004-05\hertha-bsc.txt:17: "Ashkan Dejagah" matched 72gmdm but nationality differs (Iran vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2004-05\schalke-04.txt:17: "Gerald Asamoah" matched 38zh69 but nationality differs (Ghana vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2005-06\arminia-bielefeld.txt:20: "Ioannis Masmanidis" matched 5j7ewn but nationality differs (Germany vs Greece). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2005-06\bayer-leverkusen.txt:26: "Gonzalo Castro" matched fqnkap but nationality differs (Germany vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2005-06\eintracht-frankfurt.txt:21: "Francisco Copado" matched pqrght but nationality differs (Spain vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2005-06\hannover-96.txt:13: "Thomas Christiansen" matched jbsmtp but nationality differs (Spain vs Panama). Same person? Pin with id= if not.
+- 2005-06/hannover-96.txt: #40 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2005-06\hertha-bsc.txt:18: "Ashkan Dejagah" matched 72gmdm but nationality differs (Germany vs Iran). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2005-06\hertha-bsc.txt:26: "Sofian Chahed" matched cp7b64 but nationality differs (Germany vs Tunisia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2005-06\koln.txt:25: "Marvin Matip" matched ntg3fy but nationality differs (Germany vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\alemannia-aachen.txt:19: "Sérgio Pinto" matched gaz8gc but nationality differs (Portugal vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\alemannia-aachen.txt:22: "Cristian Fiél" matched cr6jac but nationality differs (Spain vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\arminia-bielefeld.txt:25: "Ioannis Masmanidis" matched 5j7ewn but nationality differs (Greece vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\bayer-leverkusen.txt:26: "Gonzalo Castro" matched fqnkap but nationality differs (Spain vs Germany). Same person? Pin with id= if not.
+- 2006-07/bochum.txt: #1 used twice in squad (often a mid-season change)
+- 2006-07/bochum.txt: #2 used twice in squad (often a mid-season change)
+- 2006-07/bochum.txt: #5 used twice in squad (often a mid-season change)
+- 2006-07/bochum.txt: #20 used twice in squad (often a mid-season change)
+- 2006-07/bochum.txt: #22 used twice in squad (often a mid-season change)
+- 2006-07/bochum.txt: #25 used twice in squad (often a mid-season change)
+- 2006-07/bochum.txt: #26 used twice in squad (often a mid-season change)
+- 2006-07/bochum.txt: #27 used twice in squad (often a mid-season change)
+- 2006-07/bochum.txt: #28 used twice in squad (often a mid-season change)
+- 2006-07/bochum.txt: #29 used twice in squad (often a mid-season change)
+- 2006-07/bochum.txt: #31 used twice in squad (often a mid-season change)
+- 2006-07/borussia-dortmund.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\eintracht-frankfurt.txt:23: "Sotirios Kyrgiakos" matched dzrzzh but nationality differs (Greece vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\hamburger-sv.txt:24: "Besart Berisha" matched p5vmps but nationality differs (Serbia and Montenegro vs Albania). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\hamburger-sv.txt:38: "Danijel Ljuboja" matched tmzpqa but nationality differs (Serbia and Montenegro vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\hertha-bsc.txt:7: "Sofian Chahed" matched cp7b64 but nationality differs (Tunisia vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\hertha-bsc.txt:11: "Marko Pantelić" matched d7wtxh but nationality differs (Serbia and Montenegro vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\hertha-bsc.txt:17: "Ashkan Dejagah" matched 72gmdm but nationality differs (Iran vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\hertha-bsc.txt:18: "Kevin-Prince Boateng" matched y9qmva but nationality differs (Ghana vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\mainz.txt:23: "Ranisav Jovanović" matched dmet6v but nationality differs (Serbia and Montenegro vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\schalke-04.txt:21: "Mladen Krstajić" matched mnkkxn but nationality differs (Serbia and Montenegro vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\schalke-04.txt:31: "Toni Tapalović" matched 52ah6r but nationality differs (Croatia vs Germany). Same person? Pin with id= if not.
+- 2006-07/stuttgart.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2006-07\werder-bremen.txt:35: "Amaury Bischoff" matched vzy657 but nationality differs (France vs Portugal). Same person? Pin with id= if not.
+- 2007-08/arminia-bielefeld.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2007-08\bayer-leverkusen.txt:19: "Lukas Sinkiewicz" matched pxdkx7 but nationality differs (Poland vs Germany). Same person? Pin with id= if not.
+- 2007-08/bochum.txt: #1 used twice in squad (often a mid-season change)
+- 2007-08/bochum.txt: #2 used twice in squad (often a mid-season change)
+- 2007-08/bochum.txt: #9 used twice in squad (often a mid-season change)
+- 2007-08/bochum.txt: #10 used twice in squad (often a mid-season change)
+- 2007-08/bochum.txt: #11 used twice in squad (often a mid-season change)
+- 2007-08/bochum.txt: #16 used twice in squad (often a mid-season change)
+- 2007-08/bochum.txt: #17 used twice in squad (often a mid-season change)
+- 2007-08/bochum.txt: #17 used twice in squad (often a mid-season change)
+- 2007-08/bochum.txt: #21 used twice in squad (often a mid-season change)
+- 2007-08/bochum.txt: #22 used twice in squad (often a mid-season change)
+- 2007-08/bochum.txt: #23 used twice in squad (often a mid-season change)
+- 2007-08/bochum.txt: #26 used twice in squad (often a mid-season change)
+- 2007-08/bochum.txt: #27 used twice in squad (often a mid-season change)
+- 2007-08/bochum.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2007-08\borussia-dortmund.txt:13: "Giovanni Federico" matched k96zhp but nationality differs (Italy vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2007-08\hamburger-sv.txt:25: "Eric Maxim Choupo-Moting" matched dgnt6p but nationality differs (Cameroon vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2007-08\karlsruher.txt:15: "Massimilian Porcello" matched mmz97s but nationality differs (Italy vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2007-08\wolfsburg.txt:31: "Valdet Rama" matched dey39j but nationality differs (Serbia vs Kosovo). Same person? Pin with id= if not.
+- 2008-09/bayern-munich.txt: #23 used twice in squad (often a mid-season change)
+- 2008-09/bochum.txt: #6 used twice in squad (often a mid-season change)
+- 2008-09/bochum.txt: #7 used twice in squad (often a mid-season change)
+- 2008-09/bochum.txt: #14 used twice in squad (often a mid-season change)
+- 2008-09/bochum.txt: #16 used twice in squad (often a mid-season change)
+- 2008-09/bochum.txt: #17 used twice in squad (often a mid-season change)
+- 2008-09/bochum.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2008-09\borussia-dortmund.txt:8: "Neven Subotić" matched 78894q but nationality differs (Germany vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2008-09\borussia-monchengladbach.txt:30: "Moses Lamidi" matched m2h4t8 but nationality differs (Nigeria vs Germany). Same person? Pin with id= if not.
+- 2008-09/borussia-monchengladbach.txt: #8 used twice in squad (often a mid-season change)
+- 2008-09/borussia-monchengladbach.txt: #13 used twice in squad (often a mid-season change)
+- 2008-09/hannover-96.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2008-09\karlsruher.txt:27: "Giovanni Federico" matched k96zhp but nationality differs (Germany vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2008-09\koln.txt:19: "Wilfried Sanou" matched zq9h5f but nationality differs (Burkina Faso vs BUR). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2008-09\stuttgart.txt:20: "Cacau" matched 724nz5 but nationality differs (Brazil vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2008-09\wolfsburg.txt:26: "Ashkan Dejagah" matched 72gmdm but nationality differs (Germany vs Iran). Same person? Pin with id= if not.
+- 2009-10/bayer-leverkusen.txt: #26 used twice in squad (often a mid-season change)
+- 2009-10/bochum.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\borussia-dortmund.txt:28: "Sebastian Tyrała" matched cwmzw5 but nationality differs (Germany vs Poland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\eintracht-frankfurt.txt:34: "Cenk Tosun" matched dd9whn but nationality differs (Turkey vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\eintracht-frankfurt.txt:37: "Timothy Chandler" matched 9ck8ky but nationality differs (United States vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\hamburger-sv.txt:40: "Eric Maxim Choupo-Moting" matched dgnt6p but nationality differs (Germany vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\hannover-96.txt:10: "Sérgio Pinto" matched gaz8gc but nationality differs (Germany vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\hannover-96.txt:24: "Valdet Rama" matched dey39j but nationality differs (Kosovo vs Albania). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\hannover-96.txt:25: "Sofian Chahed" matched cp7b64 but nationality differs (Germany vs Tunisia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\hannover-96.txt:30: "Leon Balogun" matched gmnmxk but nationality differs (Nigeria vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\hannover-96.txt:35: "Konstantin Rausch" matched d8jh76 but nationality differs (Russia vs Germany). Same person? Pin with id= if not.
+- 2009-10/hertha-bsc.txt: #17 used twice in squad (often a mid-season change)
+- 2009-10/hoffenheim.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\koln.txt:39: "Marvin Matip" matched ntg3fy but nationality differs (Cameroon vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2009-10\koln.txt:40: "Wilfried Sanou" matched zq9h5f but nationality differs (BUR vs Burkina Faso). Same person? Pin with id= if not.
+- 2009-10/mainz.txt: #35 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\borussia-monchengladbach.txt:15: "Roman Neustädter" matched pvghxq but nationality differs (Germany vs Russia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\freiburg.txt:28: "Danny Williams" matched r3f9nz but nationality differs (United States vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\freiburg.txt:35: "Ömer Toprak" matched 8qy57g but nationality differs (Turkey vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\hamburger-sv.txt:28: "Änis Ben-Hatira" matched e2yhcr but nationality differs (Germany vs Tunisia). Same person? Pin with id= if not.
+- 2010-11/hannover-96.txt: #4 used twice in squad (often a mid-season change)
+- 2010-11/hannover-96.txt: #14 used twice in squad (often a mid-season change)
+- 2010-11/hannover-96.txt: #16 used twice in squad (often a mid-season change)
+- 2010-11/hannover-96.txt: #20 used twice in squad (often a mid-season change)
+- 2010-11/hannover-96.txt: #25 used twice in squad (often a mid-season change)
+- 2010-11/hannover-96.txt: #28 used twice in squad (often a mid-season change)
+- 2010-11/hannover-96.txt: #30 used twice in squad (often a mid-season change)
+- 2010-11/hannover-96.txt: #36 used twice in squad (often a mid-season change)
+- 2010-11/hannover-96.txt: #37 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\mainz.txt:10: "Marco Caligiuri" matched cyp8gd but nationality differs (Italy vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\mainz.txt:11: "Eugen Polanski" matched cckgky but nationality differs (Poland vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\nurnberg.txt:27: "Timothy Chandler" matched 9ck8ky but nationality differs (Germany vs United States). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\nurnberg.txt:33: "Mehmet Ekici" matched ny353w but nationality differs (Germany vs Turkey). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\schalke-04.txt:28: "Jermaine Jones" matched vjmjgy but nationality differs (Germany vs United States). Same person? Pin with id= if not.
+- 2010-11/schalke-04.txt: #10 used twice in squad (often a mid-season change)
+- 2010-11/schalke-04.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\st-pauli.txt:14: "Charles Takyi" matched hn6mnh but nationality differs (Ghana vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\werder-bremen.txt:7: "Sebastian Boenisch" matched egtt52 but nationality differs (Germany vs Poland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\wolfsburg.txt:25: "Ashkan Dejagah" matched 72gmdm but nationality differs (Iran vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2010-11\wolfsburg.txt:29: "Fabian Johnson" matched fwsk4w but nationality differs (United States vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\augsburg.txt:31: "Mohamed Amsif" matched fcmkkc but nationality differs (Germany vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\borussia-dortmund.txt:32: "Mario Vrančić" matched 4ndk4k but nationality differs (Bosnia and Herzegovina vs Germany). Same person? Pin with id= if not.
+- 2011-12/borussia-monchengladbach.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\freiburg.txt:12: "Garra Dembélé" matched kf58h7 but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\hamburger-sv.txt:26: "Tolgay Arslan" matched fjbxjy but nationality differs (Turkey vs Germany). Same person? Pin with id= if not.
+- 2011-12/hamburger-sv.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\hoffenheim.txt:16: "Danny Williams" matched r3f9nz but nationality differs (Germany vs United States). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\hoffenheim.txt:18: "Peniel Mlapa" matched 4jqppv but nationality differs (Brazil vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\hoffenheim.txt:19: "Fabian Johnson" matched fwsk4w but nationality differs (Germany vs United States). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\hoffenheim.txt:44: "Franco Zuculini" matched dqz9sm but nationality differs (Italy vs Argentina). Same person? Pin with id= if not.
+- 2011-12/hoffenheim.txt: #35 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\kaiserslautern.txt:33: "Willi Orban" matched 87mxxt but nationality differs (Hungary vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\mainz.txt:11: "Eugen Polanski" matched cckgky but nationality differs (Germany vs Poland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\stuttgart.txt:19: "Ibrahima Traoré" matched 8ymzwb but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\stuttgart.txt:38: "Ermin Bičakčić" matched dhvcnz but nationality differs (Germany vs Bosnia and Herzegovina). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\werder-bremen.txt:35: "Leon Balogun" matched gmnmxk but nationality differs (Germany vs Nigeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\wolfsburg.txt:24: "Ashkan Dejagah" matched 72gmdm but nationality differs (Germany vs Iran). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2011-12\wolfsburg.txt:50: "Sotirios Kyrgiakos" matched dzrzzh but nationality differs (Germany vs Greece). Same person? Pin with id= if not.
+- 2011-12/wolfsburg.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\augsburg.txt:24: "Giovanni Sio" matched kfptdm but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\augsburg.txt:27: "Lorenzo Davids" matched f7ekn3 but nationality differs (Suriname vs Netherlands). Same person? Pin with id= if not.
+- 2012-13/augsburg.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\bayer-leverkusen.txt:24: "Ömer Toprak" matched 8qy57g but nationality differs (Germany vs Turkey). Same person? Pin with id= if not.
+- 2012-13/bayer-leverkusen.txt: #19 used twice in squad (often a mid-season change)
+- 2012-13/borussia-dortmund.txt: #6 used twice in squad (often a mid-season change)
+- 2012-13/borussia-dortmund.txt: #8 used twice in squad (often a mid-season change)
+- 2012-13/borussia-dortmund.txt: #18 used twice in squad (often a mid-season change)
+- 2012-13/borussia-dortmund.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\borussia-monchengladbach.txt:10: "Tolga Ciğerci" matched f2x7q7 but nationality differs (Turkey vs Germany). Same person? Pin with id= if not.
+- 2012-13/eintracht-frankfurt.txt: #4 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\fortuna-dusseldorf.txt:11: "Ranisav Jovanović" matched dmet6v but nationality differs (Serbia vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\fortuna-dusseldorf.txt:13: "Adam Bodzek" matched 6f5bs5 but nationality differs (Germany vs Poland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\freiburg.txt:24: "Erik Jendrišek" matched k67k7m but nationality differs (Slovakia vs Slovenia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\freiburg.txt:27: "Karim Guédé" matched xhdhw5 but nationality differs (Slovakia vs Slovenia). Same person? Pin with id= if not.
+- 2012-13/freiburg.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\greuther-furth.txt:8: "Mërgim Mavraj" matched v7s4hh but nationality differs (Germany vs Albania). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\greuther-furth.txt:9: "Genrïx Şmïdtgal'" matched ca746q but nationality differs (Germany vs Kazakhstan). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\hamburger-sv.txt:21: "Tolgay Arslan" matched fjbxjy but nationality differs (Germany vs Turkey). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\hoffenheim.txt:34: "Vincenzo Grifo" matched 6dwxw7 but nationality differs (Italy vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\mainz.txt:12: "Yunus Mallı" matched 44es6s but nationality differs (Turkey vs Germany). Same person? Pin with id= if not.
+- 2012-13/stuttgart.txt: #14 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2012-13\werder-bremen.txt:33: "Aleksandar Stevanović" matched n2gnwc but nationality differs (Serbia vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\augsburg.txt:7: "Ronny Philp" matched bnj72w but nationality differs (Germany vs Romania). Same person? Pin with id= if not.
+- 2013-14/borussia-dortmund.txt: #34 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\borussia-monchengladbach.txt:20: "Peniel Mlapa" matched 4jqppv but nationality differs (Germany vs Togo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\freiburg.txt:18: "Erik Jendrišek" matched k67k7m but nationality differs (Slovenia vs Slovakia). Same person? Pin with id= if not.
+- 2013-14/freiburg.txt: #7 used twice in squad (often a mid-season change)
+- 2013-14/freiburg.txt: #8 used twice in squad (often a mid-season change)
+- 2013-14/freiburg.txt: #9 used twice in squad (often a mid-season change)
+- 2013-14/freiburg.txt: #20 used twice in squad (often a mid-season change)
+- 2013-14/hamburger-sv.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\hannover-96.txt:35: "Ali Gökdemir" matched 4g629n but nationality differs (Turkey vs Azerbaijan). Same person? Pin with id= if not.
+- 2013-14/hannover-96.txt: #16 used twice in squad (often a mid-season change)
+- 2013-14/hannover-96.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\hoffenheim.txt:24: "Kevin Akpoguma" matched rqpy69 but nationality differs (Nigeria vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\hoffenheim.txt:35: "Vincenzo Grifo" matched 6dwxw7 but nationality differs (Germany vs Italy). Same person? Pin with id= if not.
+- 2013-14/hoffenheim.txt: #11 used twice in squad (often a mid-season change)
+- 2013-14/hoffenheim.txt: #13 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\schalke-04.txt:14: "Kevin-Prince Boateng" matched y9qmva but nationality differs (Germany vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\schalke-04.txt:22: "Gerald Asamoah" matched 38zh69 but nationality differs (Germany vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\schalke-04.txt:33: "Roman Neustädter" matched pvghxq but nationality differs (Russia vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\stuttgart.txt:30: "Rani Khedira" matched f4vsnf but nationality differs (Tunisia vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\werder-bremen.txt:19: "Zlatko Junuzovic" matched jk567t but nationality differs (Austria vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\werder-bremen.txt:20: "Aleksandar Ignjovski" matched zk2x6d but nationality differs (Serbia vs Austria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\werder-bremen.txt:30: "Cimo Röcker" matched mnnqxq but nationality differs (Germany vs Turkey). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2013-14\werder-bremen.txt:31: "Özkan Yıldırım" matched tbtegd but nationality differs (Germany vs Turkey). Same person? Pin with id= if not.
+- 2013-14/werder-bremen.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2014-15\augsburg.txt:8: "Ronny Philp" matched bnj72w but nationality differs (Romania vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2014-15\augsburg.txt:34: "Ioannis Gelios" matched tdnnzb but nationality differs (Germany vs Greece). Same person? Pin with id= if not.
+- 2014-15/bayern-munich.txt: #1 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #3 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #4 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #5 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #6 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #7 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #8 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #9 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #10 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #11 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #13 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #14 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #16 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #17 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #18 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #19 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #20 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #22 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #23 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #24 used twice in squad (often a mid-season change)
+- 2014-15/bayern-munich.txt: #25 used twice in squad (often a mid-season change)
+- 2014-15/borussia-dortmund.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2014-15\borussia-monchengladbach.txt:32: "Elias Kachunga" matched 29e4sg but nationality differs (DR Congo vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2014-15\eintracht-frankfurt.txt:29: "Aleksandar Ignjovski" matched zk2x6d but nationality differs (Austria vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2014-15\freiburg.txt:27: "Karim Guédé" matched xhdhw5 but nationality differs (Slovenia vs Slovakia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2014-15\hannover-96.txt:35: "Valmir Sulejmani" matched yay4q5 but nationality differs (Albania vs Kosovo). Same person? Pin with id= if not.
+- 2014-15/hertha-bsc.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2014-15\hoffenheim.txt:13: "Jiloan Hamad" matched w2as4w but nationality differs (Sweden vs Iraq). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2014-15\werder-bremen.txt:11: "Ludovic Obraniak" matched m4wfyw but nationality differs (Serbia vs Poland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2014-15\werder-bremen.txt:17: "Zlatko Junuzović" matched jk567t but nationality differs (Serbia vs Austria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2014-15\werder-bremen.txt:18: "Özkan Yıldırım" matched tbtegd but nationality differs (Turkey vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2015-16\bayer-leverkusen.txt:33: "Kevin Kampl" matched 8jrkrv but nationality differs (Slovenia vs Slovakia). Same person? Pin with id= if not.
+- 2015-16/bayer-leverkusen.txt: #7 used twice in squad (often a mid-season change)
+- 2015-16/bayern-munich.txt: #4 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2015-16\borussia-dortmund.txt:21: "Kevin Kampl" matched 8jrkrv but nationality differs (Slovakia vs Slovenia). Same person? Pin with id= if not.
+- 2015-16/borussia-dortmund.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2015-16\darmstadt-98.txt:9: "Mario Vrančić" matched 4ndk4k but nationality differs (Germany vs Bosnia and Herzegovina). Same person? Pin with id= if not.
+- 2015-16/eintracht-frankfurt.txt: #8 used twice in squad (often a mid-season change)
+- 2015-16/eintracht-frankfurt.txt: #10 used twice in squad (often a mid-season change)
+- 2015-16/eintracht-frankfurt.txt: #32 used twice in squad (often a mid-season change)
+- 2015-16/hamburger-sv.txt: #1 used twice in squad (often a mid-season change)
+- 2015-16/hamburger-sv.txt: #21 used twice in squad (often a mid-season change)
+- 2015-16/hertha-bsc.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2015-16\hoffenheim.txt:13: "Jiloan Hamad" matched w2as4w but nationality differs (Iraq vs Sweden). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2015-16\ingolstadt.txt:29: "Marvin Matip" matched ntg3fy but nationality differs (Germany vs Cameroon). Same person? Pin with id= if not.
+- 2015-16/koln.txt: #25 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2015-16\mainz.txt:14: "Yunus Mallı" matched 44es6s but nationality differs (Germany vs Turkey). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2015-16\stuttgart.txt:21: "Odisseas Vlachodimos" matched dnyj9e but nationality differs (Greece vs Germany). Same person? Pin with id= if not.
+- 2015-16/stuttgart.txt: #9 used twice in squad (often a mid-season change)
+- 2015-16/stuttgart.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2015-16\werder-bremen.txt:23: "Melvyn Lorenzen" matched rxs8z7 but nationality differs (Uganda vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2015-16\wolfsburg.txt:11: "Daniel Caligiuri" matched 5d6hra but nationality differs (Germany vs Italy). Same person? Pin with id= if not.
+- 2015-16/wolfsburg.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2016-17\augsburg.txt:25: "Raúl Bobadilla" matched 2684ma but nationality differs (Argentina vs Paraguay). Same person? Pin with id= if not.
+- 2016-17/borussia-monchengladbach.txt: #4 used twice in squad (often a mid-season change)
+- 2016-17/borussia-monchengladbach.txt: #5 used twice in squad (often a mid-season change)
+- 2016-17/borussia-monchengladbach.txt: #6 used twice in squad (often a mid-season change)
+- 2016-17/darmstadt-98.txt: #36 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2016-17\eintracht-frankfurt.txt:40: "Enis Bunjaki" matched fegv8r but nationality differs (Kosovo vs Germany). Same person? Pin with id= if not.
+- 2016-17/eintracht-frankfurt.txt: #18 used twice in squad (often a mid-season change)
+- 2016-17/eintracht-frankfurt.txt: #30 used twice in squad (often a mid-season change)
+- 2016-17/freiburg.txt: #2 used twice in squad (often a mid-season change)
+- 2016-17/freiburg.txt: #4 used twice in squad (often a mid-season change)
+- 2016-17/freiburg.txt: #11 used twice in squad (often a mid-season change)
+- 2016-17/freiburg.txt: #19 used twice in squad (often a mid-season change)
+- 2016-17/freiburg.txt: #44 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2016-17\hertha-bsc.txt:35: "Jordan Torunarigha" matched r2mf4e but nationality differs (Nigeria vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2016-17\ingolstadt.txt:32: "Florent Hadergjonaj" matched znxhj8 but nationality differs (Kosovo vs Switzerland). Same person? Pin with id= if not.
+- 2016-17/ingolstadt.txt: #1 used twice in squad (often a mid-season change)
+- 2016-17/ingolstadt.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2016-17\koln.txt:21: "Serhou Guirassy" matched w6b5ft but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- 2016-17/mainz.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2016-17\rb-leipzig.txt:10: "Willi Orbán" matched 87mxxt but nationality differs (Germany vs Hungary). Same person? Pin with id= if not.
+- 2016-17/rb-leipzig.txt: #3 used twice in squad (often a mid-season change)
+- 2016-17/rb-leipzig.txt: #17 used twice in squad (often a mid-season change)
+- 2016-17/rb-leipzig.txt: #17 used twice in squad (often a mid-season change)
+- 2016-17/rb-leipzig.txt: #25 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2016-17\schalke-04.txt:19: "Daniel Caligiuri" matched 5d6hra but nationality differs (Italy vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2016-17\werder-bremen.txt:32: "Melvyn Lorenzen" matched rxs8z7 but nationality differs (Germany vs Uganda). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2016-17\wolfsburg.txt:11: "Daniel Caligiuri" matched 5d6hra but nationality differs (Germany vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2016-17\wolfsburg.txt:34: "Amara Condé" matched 8tcfjy but nationality differs (Guinea vs Germany). Same person? Pin with id= if not.
+- 2016-17/wolfsburg.txt: #6 used twice in squad (often a mid-season change)
+- 2016-17/wolfsburg.txt: #10 used twice in squad (often a mid-season change)
+- 2016-17/wolfsburg.txt: #25 used twice in squad (often a mid-season change)
+- 2017-18/borussia-dortmund.txt: #7 used twice in squad (often a mid-season change)
+- 2017-18/borussia-dortmund.txt: #34 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2017-18\eintracht-frankfurt.txt:14: "Sébastien Haller" matched 9nda7x but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- 2017-18/eintracht-frankfurt.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2017-18\hannover-96.txt:34: "Charlison Benschop" matched rkhdqs but nationality differs (Netherlands vs Curaçao). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2017-18\hannover-96.txt:35: "Noah Sarenren Bazee" matched jjr8de but nationality differs (Germany vs Nigeria). Same person? Pin with id= if not.
+- 2017-18/hertha-bsc.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2017-18\hoffenheim.txt:12: "Kerem Demirbay" matched ysdcws but nationality differs (Turkey vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2017-18\rb-leipzig.txt:19: "Ademola Lookman" matched dps49f but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2017-18\schalke-04.txt:17: "Daniel Caligiuri" matched 5d6hra but nationality differs (Italy vs Germany). Same person? Pin with id= if not.
+- 2017-18/werder-bremen.txt: #15 used twice in squad (often a mid-season change)
+- 2018-19/borussia-dortmund.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2018-19\eintracht-frankfurt.txt:6: "Evan Ndicka" matched 8dp5wj but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2018-19\eintracht-frankfurt.txt:7: "Simon Falette" matched a8j4vy but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- 2018-19/eintracht-frankfurt.txt: #7 used twice in squad (often a mid-season change)
+- 2018-19/eintracht-frankfurt.txt: #13 used twice in squad (often a mid-season change)
+- 2018-19/eintracht-frankfurt.txt: #18 used twice in squad (often a mid-season change)
+- 2018-19/eintracht-frankfurt.txt: #26 used twice in squad (often a mid-season change)
+- 2018-19/eintracht-frankfurt.txt: #35 used twice in squad (often a mid-season change)
+- 2018-19/fortuna-dusseldorf.txt: #16 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2018-19\hannover-96.txt:38: "Florent Muslija" matched pmkb7s but nationality differs (Kosovo vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2018-19\mainz.txt:18: "Moussa Niakhaté" matched 6kav72 but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2018-19\nurnberg.txt:11: "Mikael Ishak" matched hz3m9h but nationality differs (Syria vs Sweden). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2018-19\stuttgart.txt:12: "Pablo Maffeo" matched 2xawst but nationality differs (Argentina vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2018-19\wolfsburg.txt:21: "Paul-Georges Ntep" matched 8vwag4 but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2018-19\wolfsburg.txt:26: "John Yeboah" matched yyqrp5 but nationality differs (Ecuador vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\bayern-munich.txt:32: "Oliver Batista Meier" matched 936qve but nationality differs (Germany vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\bayern-munich.txt:39: "Malik Tillman" matched 3vw86w but nationality differs (United States vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\bayern-munich.txt:41: "Jamal Musiala" matched n98nag but nationality differs (Germany vs England). Same person? Pin with id= if not.
+- 2019-20/bayern-munich.txt: #11 used twice in squad (often a mid-season change)
+- 2019-20/bayern-munich.txt: #35 used twice in squad (often a mid-season change)
+- 2019-20/borussia-dortmund.txt: #17 used twice in squad (often a mid-season change)
+- 2019-20/borussia-dortmund.txt: #27 used twice in squad (often a mid-season change)
+- 2019-20/borussia-dortmund.txt: #32 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\eintracht-frankfurt.txt:23: "Almamy Touré" matched 8pfdat but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- 2019-20/eintracht-frankfurt.txt: #3 used twice in squad (often a mid-season change)
+- 2019-20/eintracht-frankfurt.txt: #15 used twice in squad (often a mid-season change)
+- 2019-20/eintracht-frankfurt.txt: #33 used twice in squad (often a mid-season change)
+- 2019-20/fortuna-dusseldorf.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\freiburg.txt:38: "Chima Okoroji" matched 3pbawr but nationality differs (Germany vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\hertha-bsc.txt:40: "Muhammed Kiprit" matched 343a97 but nationality differs (Germany vs Turkey). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\hertha-bsc.txt:42: "Lazar Samardžić" matched gwkkn5 but nationality differs (Serbia vs Germany). Same person? Pin with id= if not.
+- 2019-20/hertha-bsc.txt: #7 used twice in squad (often a mid-season change)
+- 2019-20/hertha-bsc.txt: #33 used twice in squad (often a mid-season change)
+- 2019-20/hoffenheim.txt: #7 used twice in squad (often a mid-season change)
+- 2019-20/hoffenheim.txt: #28 used twice in squad (often a mid-season change)
+- 2019-20/hoffenheim.txt: #32 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\koln.txt:21: "Elvis Rexhbeçaj" matched ns2fmf but nationality differs (Germany vs Kosovo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\mainz.txt:33: "Ahmet Gürleyen" matched dkyfvw but nationality differs (Germany vs Turkey). Same person? Pin with id= if not.
+- 2019-20/rb-leipzig.txt: #3 used twice in squad (often a mid-season change)
+- 2019-20/rb-leipzig.txt: #32 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\schalke-04.txt:9: "captain" matched x6fc43 but nationality differs (Belgium vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\union-berlin.txt:35: "Sheraldo Becker" matched 6jhfvn but nationality differs (Suriname vs Netherlands). Same person? Pin with id= if not.
+- 2019-20/union-berlin.txt: #7 used twice in squad (often a mid-season change)
+- 2019-20/union-berlin.txt: #15 used twice in squad (often a mid-season change)
+- 2019-20/union-berlin.txt: #17 used twice in squad (often a mid-season change)
+- 2019-20/union-berlin.txt: #18 used twice in squad (often a mid-season change)
+- 2019-20/union-berlin.txt: #27 used twice in squad (often a mid-season change)
+- 2019-20/union-berlin.txt: #30 used twice in squad (often a mid-season change)
+- 2019-20/union-berlin.txt: #31 used twice in squad (often a mid-season change)
+- 2019-20/union-berlin.txt: #32 used twice in squad (often a mid-season change)
+- 2019-20/union-berlin.txt: #34 used twice in squad (often a mid-season change)
+- 2019-20/werder-bremen.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2019-20\wolfsburg.txt:37: "Elvis Rexhbeçaj" matched ns2fmf but nationality differs (Kosovo vs Germany). Same person? Pin with id= if not.
+- 2019-20/wolfsburg.txt: #22 used twice in squad (often a mid-season change)
+- 2019-20/wolfsburg.txt: #29 used twice in squad (often a mid-season change)
+- 2019-20/wolfsburg.txt: #37 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\arminia-bielefeld.txt:25: "Anderson Lucoqui" matched zqxk83 but nationality differs (Germany vs Angola). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\augsburg.txt:33: "Lukas Petkov" matched 89knzp but nationality differs (Bulgaria vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\bayer-leverkusen.txt:32: "Demarai Gray" matched 93frc9 but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\bayern-munich.txt:41: "Jamal Musiala" matched n98nag but nationality differs (England vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\bayern-munich.txt:43: "Josip Stanišić" matched py4gh9 but nationality differs (Croatia vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\bayern-munich.txt:49: "Oliver Batista Meier" matched 936qve but nationality differs (Brazil vs Germany). Same person? Pin with id= if not.
+- 2020-21/bayern-munich.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\borussia-dortmund.txt:38: "Immanuel Pherai" matched 5jyank but nationality differs (Suriname vs Netherlands). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\eintracht-frankfurt.txt:30: "Aymen Barkok" matched agasft but nationality differs (Germany vs Morocco). Same person? Pin with id= if not.
+- 2020-21/eintracht-frankfurt.txt: #7 used twice in squad (often a mid-season change)
+- 2020-21/eintracht-frankfurt.txt: #9 used twice in squad (often a mid-season change)
+- 2020-21/eintracht-frankfurt.txt: #32 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\hertha-bsc.txt:45: "Dennis Jastrzembski" matched gh3qqs but nationality differs (Germany vs Poland). Same person? Pin with id= if not.
+- 2020-21/hertha-bsc.txt: #10 used twice in squad (often a mid-season change)
+- 2020-21/hertha-bsc.txt: #23 used twice in squad (often a mid-season change)
+- 2020-21/hertha-bsc.txt: #40 used twice in squad (often a mid-season change)
+- 2020-21/hoffenheim.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\koln.txt:41: "Kingsley Schindler" matched zbrjcb but nationality differs (Ghana vs Germany). Same person? Pin with id= if not.
+- 2020-21/koln.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\mainz.txt:42: "Ahmet Gürleyen" matched dkyfvw but nationality differs (Turkey vs Germany). Same person? Pin with id= if not.
+- 2020-21/mainz.txt: #9 used twice in squad (often a mid-season change)
+- 2020-21/mainz.txt: #22 used twice in squad (often a mid-season change)
+- 2020-21/rb-leipzig.txt: #17 used twice in squad (often a mid-season change)
+- 2020-21/rb-leipzig.txt: #38 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\schalke-04.txt:18: "captain" matched x6fc43 but nationality differs (Spain vs Bosnia and Herzegovina). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\stuttgart.txt:20: "Atakan Karazor" matched esf26c but nationality differs (Turkey vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\werder-bremen.txt:16: "Felix Agu" matched 52qdrq but nationality differs (Nigeria vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2020-21\werder-bremen.txt:35: "Eren Dinkçi" matched vy9jpq but nationality differs (Turkey vs Germany). Same person? Pin with id= if not.
+- 2020-21/werder-bremen.txt: #30 used twice in squad (often a mid-season change)
+- 2020-21/wolfsburg.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\augsburg.txt:22: "Daniel Caligiuri" matched 5d6hra but nationality differs (Germany vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\bayer-leverkusen.txt:33: "Amine Adli" matched fyr4nr but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\bayern-munich.txt:23: "Bouna Sarr" matched xq9jp7 but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\bayern-munich.txt:35: "Malik Tillman" matched 3vw86w but nationality differs (Germany vs United States). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\bayern-munich.txt:37: "Josip Stanišić" matched py4gh9 but nationality differs (Germany vs Croatia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\bochum.txt:19: "Gerrit Holtmann" matched 87tvs6 but nationality differs (Germany vs Philippines). Same person? Pin with id= if not.
+- 2021-22/borussia-dortmund.txt: #36 used twice in squad (often a mid-season change)
+- 2021-22/borussia-dortmund.txt: #37 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\eintracht-frankfurt.txt:18: "Almamy Touré" matched 8pfdat but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\eintracht-frankfurt.txt:48: "Igor Matanović" matched 6cvnwr but nationality differs (Croatia vs Germany). Same person? Pin with id= if not.
+- 2021-22/eintracht-frankfurt.txt: #38 used twice in squad (often a mid-season change)
+- 2021-22/freiburg.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\greuther-furth.txt:25: "Timothy Tillman" matched g53nvc but nationality differs (United States vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\greuther-furth.txt:32: "Jeremy Dudziak" matched gdhqpk but nationality differs (Germany vs Tunisia). Same person? Pin with id= if not.
+- 2021-22/greuther-furth.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\hertha-bsc.txt:41: "Cimo Röcker" matched mnnqxq but nationality differs (Turkey vs Germany). Same person? Pin with id= if not.
+- 2021-22/hertha-bsc.txt: #10 used twice in squad (often a mid-season change)
+- 2021-22/hertha-bsc.txt: #11 used twice in squad (often a mid-season change)
+- 2021-22/hertha-bsc.txt: #30 used twice in squad (often a mid-season change)
+- 2021-22/hertha-bsc.txt: #42 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\hoffenheim.txt:7: "Joshua Brenet" matched nztttc but nationality differs (Netherlands vs Curaçao). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\hoffenheim.txt:29: "Kevin Akpoguma" matched rqpy69 but nationality differs (Germany vs Nigeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\hoffenheim.txt:43: "Fisnik Asllani" matched esbv6r but nationality differs (Kosovo vs Germany). Same person? Pin with id= if not.
+- 2021-22/hoffenheim.txt: #36 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\koln.txt:19: "Kingsley Schindler" matched zbrjcb but nationality differs (Germany vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\koln.txt:21: "Kingsley Ehizibue" matched mdkv4m but nationality differs (Netherlands vs Nigeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\koln.txt:40: "Jens Castrop" matched ykybv6 but nationality differs (South Korea vs Germany). Same person? Pin with id= if not.
+- 2021-22/koln.txt: #5 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\rb-leipzig.txt:35: "Ademola Lookman" matched dps49f but nationality differs (England vs Nigeria). Same person? Pin with id= if not.
+- 2021-22/stuttgart.txt: #18 used twice in squad (often a mid-season change)
+- 2021-22/stuttgart.txt: #19 used twice in squad (often a mid-season change)
+- 2021-22/stuttgart.txt: #42 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\union-berlin.txt:29: "Sheraldo Becker" matched 6jhfvn but nationality differs (Netherlands vs Suriname). Same person? Pin with id= if not.
+- 2021-22/union-berlin.txt: #10 used twice in squad (often a mid-season change)
+- 2021-22/union-berlin.txt: #30 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2021-22\wolfsburg.txt:27: "Felix Nmecha" matched h3fcdp but nationality differs (Germany vs England). Same person? Pin with id= if not.
+- 2021-22/wolfsburg.txt: #7 used twice in squad (often a mid-season change)
+- 2021-22/wolfsburg.txt: #9 used twice in squad (often a mid-season change)
+- 2021-22/wolfsburg.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\augsburg.txt:25: "Daniel Caligiuri" matched 5d6hra but nationality differs (Italy vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\augsburg.txt:40: "Nathanaël Mbuku" matched 5hw9xw but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- 2022-23/augsburg.txt: #7 used twice in squad (often a mid-season change)
+- 2022-23/augsburg.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\bayer-leverkusen.txt:20: "Noah Mbamba" matched nd22bg but nationality differs (DR Congo vs Belgium). Same person? Pin with id= if not.
+- 2022-23/bayer-leverkusen.txt: #17 used twice in squad (often a mid-season change)
+- 2022-23/bayer-leverkusen.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\bayern-munich.txt:16: "Paul Wanner" matched kedc96 but nationality differs (Germany vs Austria). Same person? Pin with id= if not.
+- 2022-23/bayern-munich.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\bochum.txt:24: "Saidy Janko" matched z9he6w but nationality differs (Switzerland vs Gambia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\borussia-dortmund.txt:9: "Salih Özcan" matched 8ryqe6 but nationality differs (Germany vs Turkey). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\borussia-dortmund.txt:12: "Sébastien Haller" matched 9nda7x but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\borussia-monchengladbach.txt:21: "Nathan Ngoumou" matched d4vg8s but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- 2022-23/borussia-monchengladbach.txt: #1 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\eintracht-frankfurt.txt:26: "Éric Junior Dina Ebimbe" matched mj9zxt but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- 2022-23/eintracht-frankfurt.txt: #30 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\hertha-bsc.txt:12: "Tolga Ciğerci" matched f2x7q7 but nationality differs (Germany vs Turkey). Same person? Pin with id= if not.
+- 2022-23/hertha-bsc.txt: #3 used twice in squad (often a mid-season change)
+- 2022-23/hertha-bsc.txt: #6 used twice in squad (often a mid-season change)
+- 2022-23/hertha-bsc.txt: #7 used twice in squad (often a mid-season change)
+- 2022-23/hertha-bsc.txt: #10 used twice in squad (often a mid-season change)
+- 2022-23/hertha-bsc.txt: #24 used twice in squad (often a mid-season change)
+- 2022-23/hertha-bsc.txt: #30 used twice in squad (often a mid-season change)
+- 2022-23/hertha-bsc.txt: #44 used twice in squad (often a mid-season change)
+- 2022-23/hoffenheim.txt: #36 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\koln.txt:21: "Kingsley Schindler" matched zbrjcb but nationality differs (Ghana vs Germany). Same person? Pin with id= if not.
+- 2022-23/koln.txt: #5 used twice in squad (often a mid-season change)
+- 2022-23/koln.txt: #27 used twice in squad (often a mid-season change)
+- 2022-23/koln.txt: #48 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\rb-leipzig.txt:32: "Abdou Diallo" matched arayqt but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- 2022-23/rb-leipzig.txt: #37 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\schalke-04.txt:11: "captain" matched x6fc43 but nationality differs (Bosnia and Herzegovina vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\stuttgart.txt:15: "Serhou Guirassy" matched w6b5ft but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- 2022-23/stuttgart.txt: #9 used twice in squad (often a mid-season change)
+- 2022-23/stuttgart.txt: #17 used twice in squad (often a mid-season change)
+- 2022-23/stuttgart.txt: #31 used twice in squad (often a mid-season change)
+- 2022-23/stuttgart.txt: #42 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\union-berlin.txt:28: "Jérôme Roussillon" matched jskwwr but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- 2022-23/union-berlin.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\wolfsburg.txt:20: "Jérôme Roussillon" matched jskwwr but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2022-23\wolfsburg.txt:27: "Felix Nmecha" matched h3fcdp but nationality differs (England vs Germany). Same person? Pin with id= if not.
+- 2022-23/wolfsburg.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\augsburg.txt:13: "Elvis Rexhbeçaj" matched ns2fmf but nationality differs (Germany vs Kosovo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\augsburg.txt:22: "Noah Sarenren Bazee" matched jjr8de but nationality differs (Nigeria vs Germany). Same person? Pin with id= if not.
+- 2023-24/augsburg.txt: #11 used twice in squad (often a mid-season change)
+- 2023-24/augsburg.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\bayer-leverkusen.txt:24: "Amine Adli" matched fyr4nr but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- 2023-24/bayer-leverkusen.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\bayern-munich.txt:18: "Paul Wanner" matched kedc96 but nationality differs (Austria vs Germany). Same person? Pin with id= if not.
+- 2023-24/bayern-munich.txt: #38 used twice in squad (often a mid-season change)
+- 2023-24/bayern-munich.txt: #41 used twice in squad (often a mid-season change)
+- 2023-24/bayern-munich.txt: #44 used twice in squad (often a mid-season change)
+- 2023-24/bayern-munich.txt: #46 used twice in squad (often a mid-season change)
+- 2023-24/bayern-munich.txt: #46 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\bochum.txt:23: "Jordi Osei-Tutu" matched kzyt9m but nationality differs (England vs Ghana). Same person? Pin with id= if not.
+- 2023-24/bochum.txt: #9 used twice in squad (often a mid-season change)
+- 2023-24/borussia-dortmund.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\eintracht-frankfurt.txt:45: "Igor Matanović" matched 6cvnwr but nationality differs (Germany vs Croatia). Same person? Pin with id= if not.
+- 2023-24/eintracht-frankfurt.txt: #9 used twice in squad (often a mid-season change)
+- 2023-24/eintracht-frankfurt.txt: #11 used twice in squad (often a mid-season change)
+- 2023-24/eintracht-frankfurt.txt: #19 used twice in squad (often a mid-season change)
+- 2023-24/eintracht-frankfurt.txt: #25 used twice in squad (often a mid-season change)
+- 2023-24/eintracht-frankfurt.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\freiburg.txt:21: "Florent Muslija" matched pmkb7s but nationality differs (Germany vs Kosovo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\freiburg.txt:30: "Jordy Makengo" matched qtm4pd but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- 2023-24/freiburg.txt: #31 used twice in squad (often a mid-season change)
+- 2023-24/hoffenheim.txt: #36 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\koln.txt:13: "Denis Huseinbasic" matched 278fkx but nationality differs (Germany vs Bosnia and Herzegovina). Same person? Pin with id= if not.
+- 2023-24/koln.txt: #3 used twice in squad (often a mid-season change)
+- 2023-24/rb-leipzig.txt: #38 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\stuttgart.txt:11: "Mahmoud Dahoud" matched vfpgaw but nationality differs (Germany vs Syria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\stuttgart.txt:27: "Thomas Kastanaras" matched qzgckw but nationality differs (Greece vs Germany). Same person? Pin with id= if not.
+- 2023-24/stuttgart.txt: #5 used twice in squad (often a mid-season change)
+- 2023-24/stuttgart.txt: #20 used twice in squad (often a mid-season change)
+- 2023-24/stuttgart.txt: #42 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2023-24\union-berlin.txt:28: "Jérôme Roussillon" matched jskwwr but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- 2023-24/union-berlin.txt: #11 used twice in squad (often a mid-season change)
+- 2023-24/werder-bremen.txt: #28 used twice in squad (often a mid-season change)
+- 2023-24/wolfsburg.txt: #13 used twice in squad (often a mid-season change)
+- 2023-24/wolfsburg.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\augsburg.txt:19: "Steve Mounié" matched p7bfsp but nationality differs (Benin vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\augsburg.txt:31: "Noahkai Banks" matched nc9ag5 but nationality differs (Germany vs United States). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\augsburg.txt:38: "Arne Engels" matched s3sjgr but nationality differs (Belgium vs Germany). Same person? Pin with id= if not.
+- 2024-25/bayern-munich.txt: #20 used twice in squad (often a mid-season change)
+- 2024-25/bayern-munich.txt: #35 used twice in squad (often a mid-season change)
+- 2024-25/bayern-munich.txt: #36 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\borussia-dortmund.txt:20: "Carney Chukwuemeka" matched c9ynjr but nationality differs (Austria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\borussia-dortmund.txt:40: "Ayman Azhil" matched g3r727 but nationality differs (Morocco vs Germany). Same person? Pin with id= if not.
+- 2024-25/borussia-dortmund.txt: #9 used twice in squad (often a mid-season change)
+- 2024-25/borussia-dortmund.txt: #32 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\eintracht-frankfurt.txt:18: "Elye Wahi" matched 4z7nxd but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- 2024-25/eintracht-frankfurt.txt: #49 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\hoffenheim.txt:41: "Fisnik Asllani" matched esbv6r but nationality differs (Germany vs Kosovo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\mainz.txt:16: "Lennard Maloney" matched dsrwx6 but nationality differs (United States vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\mainz.txt:23: "Andreas Hanche-Olsen" matched jjee2a but nationality differs (Norway vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\rb-leipzig.txt:44: "Yannick Eduardo" matched ahdjcj but nationality differs (Czech Republic vs Netherlands). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\st-pauli.txt:30: "Elias Saad" matched s74wh9 but nationality differs (Tunisia vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\stuttgart.txt:22: "Atakan Karazor" matched esf26c but nationality differs (Germany vs Turkey). Same person? Pin with id= if not.
+- 2024-25/stuttgart.txt: #14 used twice in squad (often a mid-season change)
+- 2024-25/stuttgart.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\union-berlin.txt:26: "Jérôme Roussillon" matched jskwwr but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\werder-bremen.txt:21: "Derrick Köhn" matched medzf9 but nationality differs (Ghana vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\werder-bremen.txt:26: "Felix Agu" matched 52qdrq but nationality differs (Germany vs Nigeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2024-25\werder-bremen.txt:28: "Issa Kaboré" matched d8zbhp but nationality differs (BKF vs Burkina Faso). Same person? Pin with id= if not.
+- 2025-26/bayer-leverkusen.txt: #18 used twice in squad (often a mid-season change)
+- 2025-26/bayer-leverkusen.txt: #21 used twice in squad (often a mid-season change)
+- 2025-26/bayern-munich.txt: #38 used twice in squad (often a mid-season change)
+- 2025-26/bayern-munich.txt: #41 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\borussia-dortmund.txt:19: "Carney Chukwuemeka" matched c9ynjr but nationality differs (England vs Austria). Same person? Pin with id= if not.
+- 2025-26/borussia-dortmund.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\borussia-monchengladbach.txt:20: "Jens Castrop" matched ykybv6 but nationality differs (Germany vs South Korea). Same person? Pin with id= if not.
+- 2025-26/borussia-monchengladbach.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\eintracht-frankfurt.txt:18: "Mahmoud Dahoud" matched vfpgaw but nationality differs (Syria vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\eintracht-frankfurt.txt:53: "Éric Junior Dina Ebimbe" matched mj9zxt but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- 2025-26/eintracht-frankfurt.txt: #29 used twice in squad (often a mid-season change)
+- 2025-26/eintracht-frankfurt.txt: #31 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\freiburg.txt:17: "Eren Dinkçi" matched vy9jpq but nationality differs (Germany vs Turkey). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\hamburger-sv.txt:17: "Damion Downs" matched q3w7na but nationality differs (Germany vs United States). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\hamburger-sv.txt:21: "Jordan Torunarigha" matched r2mf4e but nationality differs (Germany vs Nigeria). Same person? Pin with id= if not.
+- 2025-26/hamburger-sv.txt: #25 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\hoffenheim.txt:11: "Leon Avdullahu" matched ck4cfx but nationality differs (Kosovo vs Switzerland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\hoffenheim.txt:22: "Albian Hajdari" matched m6cd3r but nationality differs (Kosovo vs Switzerland). Same person? Pin with id= if not.
+- 2025-26/rb-leipzig.txt: #10 used twice in squad (often a mid-season change)
+- 2025-26/rb-leipzig.txt: #11 used twice in squad (often a mid-season change)
+- 2025-26/stuttgart.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\union-berlin.txt:10: "Rani Khedira" matched f4vsnf but nationality differs (Germany vs Tunisia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\union-berlin.txt:28: "Derrick Köhn" matched medzf9 but nationality differs (Germany vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2025-26\wolfsburg.txt:11: "Bence Dárdai" matched s947hv but nationality differs (Germany vs Hungary). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2026-27\augsburg.txt:17: "Steve Mounié" matched p7bfsp but nationality differs (France vs Benin). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2026-27\augsburg.txt:31: "Noahkai Banks" matched nc9ag5 but nationality differs (United States vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2026-27\augsburg.txt:36: "Elias Saad" matched s74wh9 but nationality differs (Germany vs Tunisia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2026-27\augsburg.txt:40: "Nathanaël Mbuku" matched 5hw9xw but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2026-27\bayer-leverkusen.txt:45: "Noah Mbamba" matched nd22bg but nationality differs (Belgium vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2026-27\eintracht-frankfurt.txt:35: "Elye Wahi" matched 4z7nxd but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2026-27\elversberg.txt:10: "Amara Condé" matched 8tcfjy but nationality differs (Germany vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2026-27\elversberg.txt:23: "Lukas Petkov" matched 89knzp but nationality differs (Germany vs Bulgaria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2026-27\freiburg.txt:28: "Jordy Makengo" matched qtm4pd but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2026-27\hamburger-sv.txt:12: "Immanuel Pherai" matched 5jyank but nationality differs (Netherlands vs Suriname). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2026-27\hoffenheim.txt:9: "Leon Avdullahu" matched ck4cfx but nationality differs (Switzerland vs Kosovo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2026-27\hoffenheim.txt:22: "Albian Hajdari" matched m6cd3r but nationality differs (Switzerland vs Kosovo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2026-27\hoffenheim.txt:43: "Yannick Eduardo" matched ahdjcj but nationality differs (Netherlands vs Czech Republic). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\bundesliga\2026-27\mainz.txt:16: "Lennard Maloney" matched dsrwx6 but nationality differs (Germany vs United States). Same person? Pin with id= if not.
+- 1995-96/albacete.txt: #5 used twice in squad (often a mid-season change)
+- 1995-96/albacete.txt: #11 used twice in squad (often a mid-season change)
+- 1995-96/compostela.txt: #20 used twice in squad (often a mid-season change)
+- 1995-96/real-madrid.txt: #5 used twice in squad (often a mid-season change)
+- 1995-96/real-madrid.txt: #12 used twice in squad (often a mid-season change)
+- 1995-96/sporting-gijon.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1996-97\barcelona.txt:23: "Juan Antonio Pizzi" matched db66ed but nationality differs (Argentina vs Spain). Same person? Pin with id= if not.
+- 1996-97/betis.txt: #9 used twice in squad (often a mid-season change)
+- 1996-97/celta-vigo.txt: #23 used twice in squad (often a mid-season change)
+- 1996-97/celta-vigo.txt: #26 used twice in squad (often a mid-season change)
+- 1996-97/compostela.txt: #12 used twice in squad (often a mid-season change)
+- 1996-97/compostela.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1996-97\deportivo-a-coruna.txt:24: "Donato" matched jdrydz but nationality differs (Spain vs Brazil). Same person? Pin with id= if not.
+- 1996-97/deportivo-a-coruna.txt: #15 used twice in squad (often a mid-season change)
+- 1996-97/deportivo-a-coruna.txt: #16 used twice in squad (often a mid-season change)
+- 1996-97/deportivo-a-coruna.txt: #22 used twice in squad (often a mid-season change)
+- 1996-97/deportivo-a-coruna.txt: #25 used twice in squad (often a mid-season change)
+- 1996-97/deportivo-a-coruna.txt: #27 used twice in squad (often a mid-season change)
+- 1996-97/deportivo-a-coruna.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1996-97\espanyol.txt:15: "Branko Brnović" matched 3mwhcg but nationality differs (Yugoslavia vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1996-97\espanyol.txt:21: "Goran Bogdanović" matched 6e2vnd but nationality differs (Yugoslavia vs FR Yugoslavia). Same person? Pin with id= if not.
+- 1996-97/espanyol.txt: #14 used twice in squad (often a mid-season change)
+- 1996-97/espanyol.txt: #16 used twice in squad (often a mid-season change)
+- 1996-97/espanyol.txt: #21 used twice in squad (often a mid-season change)
+- 1996-97/espanyol.txt: #23 used twice in squad (often a mid-season change)
+- 1996-97/real-madrid.txt: #5 used twice in squad (often a mid-season change)
+- 1996-97/real-madrid.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1997-98\atletico-madrid.txt:21: "Bogdanovic" matched taxw6q but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1997-98\betis.txt:16: "Albert Nađ" matched snvfb2 but nationality differs (Serbia vs FR Yugoslavia). Same person? Pin with id= if not.
+- 1997-98/betis.txt: #19 used twice in squad (often a mid-season change)
+- 1997-98/compostela.txt: #12 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1997-98\deportivo-a-coruna.txt:26: "Donato" matched jdrydz but nationality differs (Brazil vs Spain). Same person? Pin with id= if not.
+- 1997-98/deportivo-a-coruna.txt: #8 used twice in squad (often a mid-season change)
+- 1997-98/mallorca.txt: #6 used twice in squad (often a mid-season change)
+- 1997-98/mallorca.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1997-98\real-sociedad.txt:14: "Darko Kovačević" matched pajc8b but nationality differs (FR Yugoslavia vs Serbia e Montenegro). Same person? Pin with id= if not.
+- 1997-98/sporting-gijon.txt: #9 used twice in squad (often a mid-season change)
+- 1997-98/sporting-gijon.txt: #14 used twice in squad (often a mid-season change)
+- 1997-98/valencia.txt: #11 used twice in squad (often a mid-season change)
+- 1997-98/valencia.txt: #17 used twice in squad (often a mid-season change)
+- 1997-98/zaragoza.txt: #22 used twice in squad (often a mid-season change)
+- 1998-99/atletico-madrid.txt: #17 used twice in squad (often a mid-season change)
+- 1998-99/atletico-madrid.txt: #31 used twice in squad (often a mid-season change)
+- 1998-99/celta-vigo.txt: #11 used twice in squad (often a mid-season change)
+- 1998-99/espanyol.txt: #9 used twice in squad (often a mid-season change)
+- 1998-99/espanyol.txt: #18 used twice in squad (often a mid-season change)
+- 1998-99/mallorca.txt: #1 used twice in squad (often a mid-season change)
+- 1998-99/real-madrid.txt: #25 used twice in squad (often a mid-season change)
+- 1998-99/real-madrid.txt: #29 used twice in squad (often a mid-season change)
+- 1998-99/real-madrid.txt: #31 used twice in squad (often a mid-season change)
+- 1998-99/valencia.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1998-99\zaragoza.txt:19: "Pablo Diaz" matched hzwzd2 but nationality differs (Spain vs Argentina). Same person? Pin with id= if not.
+- 1998-99/zaragoza.txt: #25 used twice in squad (often a mid-season change)
+- 1999-00/atletico-madrid.txt: #5 used twice in squad (often a mid-season change)
+- 1999-00/atletico-madrid.txt: #14 used twice in squad (often a mid-season change)
+- 1999-00/atletico-madrid.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1999-00\celta-vigo.txt:23: "Benni McCarthy" matched sbvc69 but nationality differs (SAF vs South Africa). Same person? Pin with id= if not.
+- 1999-00/celta-vigo.txt: #12 used twice in squad (often a mid-season change)
+- 1999-00/celta-vigo.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\1999-00\deportivo-a-coruna.txt:24: "Donato" matched jdrydz but nationality differs (Spain vs Brazil). Same person? Pin with id= if not.
+- 1999-00/valencia.txt: #12 used twice in squad (often a mid-season change)
+- 1999-00/valencia.txt: #22 used twice in squad (often a mid-season change)
+- 1999-00/valencia.txt: #27 used twice in squad (often a mid-season change)
+- 1999-00/zaragoza.txt: #2 used twice in squad (often a mid-season change)
+- 2000-01/celta-vigo.txt: #12 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2000-01\deportivo-a-coruna.txt:26: "Donato" matched jdrydz but nationality differs (Brazil vs Spain). Same person? Pin with id= if not.
+- 2000-01/deportivo-a-coruna.txt: #9 used twice in squad (often a mid-season change)
+- 2000-01/mallorca.txt: #1 used twice in squad (often a mid-season change)
+- 2000-01/mallorca.txt: #3 used twice in squad (often a mid-season change)
+- 2000-01/mallorca.txt: #5 used twice in squad (often a mid-season change)
+- 2000-01/mallorca.txt: #6 used twice in squad (often a mid-season change)
+- 2000-01/mallorca.txt: #10 used twice in squad (often a mid-season change)
+- 2000-01/mallorca.txt: #17 used twice in squad (often a mid-season change)
+- 2000-01/mallorca.txt: #17 used twice in squad (often a mid-season change)
+- 2000-01/mallorca.txt: #22 used twice in squad (often a mid-season change)
+- 2000-01/mallorca.txt: #27 used twice in squad (often a mid-season change)
+- 2000-01/mallorca.txt: #30 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2000-01\zaragoza.txt:21: "Pablo Díaz" matched hzwzd2 but nationality differs (Argentina vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2000-01\zaragoza.txt:25: "Roberto Miguel Acuña" matched 8znakq but nationality differs (Paraguay vs Argentina). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2001-02\celta-vigo.txt:26: "Catanha" matched t977tm but nationality differs (Brazil vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2001-02\zaragoza.txt:10: "Slobodan Komljenović" matched r69sfn but nationality differs (FR Yugoslavia vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2001-02\zaragoza.txt:26: "Savo Milošević" matched 3n3vth but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2002-03\alaves.txt:7: "Ivan Tomić" matched 7q4ctt but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2002-03\atletico-madrid.txt:16: "Jovan Stanković" matched mbtsw7 but nationality differs (FR Yugoslavia vs Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2002-03\deportivo-a-coruna.txt:22: "Goran Đorović" matched aywrne but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2002-03\deportivo-a-coruna.txt:28: "Roberto Acuña" matched 8znakq but nationality differs (Argentina vs Paraguay). Same person? Pin with id= if not.
+- 2002-03/deportivo-a-coruna.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2002-03\espanyol.txt:13: "Savo Milošević" matched 3n3vth but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- 2002-03/espanyol.txt: #20 used twice in squad (often a mid-season change)
+- 2002-03/real-madrid.txt: #32 used twice in squad (often a mid-season change)
+- 2002-03/real-madrid.txt: #37 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2002-03\real-sociedad.txt:13: "Darko Kovačević" matched pajc8b but nationality differs (Serbia e Montenegro vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2002-03\valencia.txt:9: "Miroslav Đukić" matched 4mhxx4 but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2003-04\atletico-madrid.txt:23: "Ariel Ibagaza" matched h2ff55 but nationality differs (Argentina vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2003-04\atletico-madrid.txt:25: "Veljko Paunović" matched zwnkx2 but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- 2003-04/barcelona.txt: #3 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2003-04\celta-vigo.txt:13: "Savo Milosevic" matched 3n3vth but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- 2003-04/espanyol.txt: #26 used twice in squad (often a mid-season change)
+- 2003-04/espanyol.txt: #31 used twice in squad (often a mid-season change)
+- 2003-04/real-madrid.txt: #9 used twice in squad (often a mid-season change)
+- 2003-04/valencia.txt: #31 used twice in squad (often a mid-season change)
+- 2003-04/zaragoza.txt: #23 used twice in squad (often a mid-season change)
+- 2004-05/albacete.txt: #8 used twice in squad (often a mid-season change)
+- 2004-05/real-madrid.txt: #43 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2004-05\zaragoza.txt:21: "Goran Drulić" matched 8paw49 but nationality differs (Serbia and Montenegro vs Serbia). Same person? Pin with id= if not.
+- 2005-06/alaves.txt: #6 used twice in squad (often a mid-season change)
+- 2005-06/alaves.txt: #19 used twice in squad (often a mid-season change)
+- 2005-06/athletic-bilbao.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2005-06\cadiz.txt:19: "Benjamín" matched 86efab but nationality differs (Spain vs Equatorial Guinea). Same person? Pin with id= if not.
+- 2005-06/cadiz.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2005-06\celta-vigo.txt:23: "Yago Yao" matched vv74p3 but nationality differs (Equatorial Guinea vs Spain). Same person? Pin with id= if not.
+- 2005-06/deportivo-a-coruna.txt: #10 used twice in squad (often a mid-season change)
+- 2005-06/deportivo-a-coruna.txt: #12 used twice in squad (often a mid-season change)
+- 2005-06/deportivo-a-coruna.txt: #19 used twice in squad (often a mid-season change)
+- 2005-06/deportivo-a-coruna.txt: #35 used twice in squad (often a mid-season change)
+- 2005-06/real-madrid.txt: #24 used twice in squad (often a mid-season change)
+- 2006-07/athletic-bilbao.txt: #16 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2006-07\sevilla.txt:23: "Ivica Dragutinović" matched nnv9dd but nationality differs (Serbia and Montenegro vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2007-08\almeria.txt:12: "Veljko Paunović" matched zwnkx2 but nationality differs (Serbia and Montenegro vs Serbia). Same person? Pin with id= if not.
+- 2007-08/almeria.txt: #25 used twice in squad (often a mid-season change)
+- 2007-08/athletic-bilbao.txt: #45 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2007-08\atletico-madrid.txt:10: "Thiago Motta" matched v2gydt but nationality differs (Brazil vs Italy). Same person? Pin with id= if not.
+- 2007-08/atletico-madrid.txt: #4 used twice in squad (often a mid-season change)
+- 2007-08/deportivo-a-coruna.txt: #7 used twice in squad (often a mid-season change)
+- 2007-08/deportivo-a-coruna.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2007-08\espanyol.txt:10: "Valdo" matched 3bx7ra but nationality differs (Spain vs Cape Verde). Same person? Pin with id= if not.
+- 2007-08/espanyol.txt: #12 used twice in squad (often a mid-season change)
+- 2007-08/espanyol.txt: #13 used twice in squad (often a mid-season change)
+- 2007-08/espanyol.txt: #15 used twice in squad (often a mid-season change)
+- 2008-09/almeria.txt: #9 used twice in squad (often a mid-season change)
+- 2008-09/deportivo-a-coruna.txt: #5 used twice in squad (often a mid-season change)
+- 2008-09/deportivo-a-coruna.txt: #23 used twice in squad (often a mid-season change)
+- 2008-09/real-madrid.txt: #6 used twice in squad (often a mid-season change)
+- 2008-09/real-madrid.txt: #17 used twice in squad (often a mid-season change)
+- 2008-09/real-madrid.txt: #18 used twice in squad (often a mid-season change)
+- 2008-09/real-madrid.txt: #35 used twice in squad (often a mid-season change)
+- 2008-09/sporting-gijon.txt: #10 used twice in squad (often a mid-season change)
+- 2008-09/valencia.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2008-09\villarreal.txt:15: "Ariel Ibagaza" matched h2ff55 but nationality differs (Spain vs Argentina). Same person? Pin with id= if not.
+- 2009-10/deportivo-a-coruna.txt: #29 used twice in squad (often a mid-season change)
+- 2009-10/sporting-gijon.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2009-10\valladolid.txt:27: "Diego Costa" matched q6pbaz but nationality differs (Spain vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2009-10\zaragoza.txt:36: "Roberto Ayala" matched snpze4 but nationality differs (Argentina vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2009-10\zaragoza.txt:38: "Franck Songo'o" matched 5jqfjh but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2010-11\almeria.txt:13: "Sofiane Feghouli" matched nmpyqk but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- 2010-11/almeria.txt: #7 used twice in squad (often a mid-season change)
+- 2010-11/almeria.txt: #13 used twice in squad (often a mid-season change)
+- 2010-11/almeria.txt: #23 used twice in squad (often a mid-season change)
+- 2010-11/atletico-madrid.txt: #20 used twice in squad (often a mid-season change)
+- 2010-11/espanyol.txt: #40 used twice in squad (often a mid-season change)
+- 2010-11/real-madrid.txt: #6 used twice in squad (often a mid-season change)
+- 2010-11/sporting-gijon.txt: #16 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2011-12\mallorca.txt:12: "Emilio Nsue" matched c3wv2h but nationality differs (Spain vs Equatorial Guinea). Same person? Pin with id= if not.
+- 2011-12/sporting-gijon.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2011-12\valencia.txt:21: "Sofiane Feghouli" matched nmpyqk but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- 2011-12/valencia.txt: #1 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #2 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #3 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #4 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #5 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #6 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #7 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #8 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #9 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #10 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #11 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #12 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #13 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #14 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #15 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #16 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #17 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #18 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #19 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #21 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #22 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #23 used twice in squad (often a mid-season change)
+- 2011-12/valencia.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2012-13\athletic-bilbao.txt:8: "Aymeric Laporte" matched ysdz7z but nationality differs (Spain vs France). Same person? Pin with id= if not.
+- 2012-13/betis.txt: #14 used twice in squad (often a mid-season change)
+- 2012-13/betis.txt: #14 used twice in squad (often a mid-season change)
+- 2012-13/real-madrid.txt: #3 used twice in squad (often a mid-season change)
+- 2012-13/real-madrid.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2012-13\sevilla.txt:26: "Geoffrey Kondogbia" matched tgf5tw but nationality differs (Central African Republic vs France). Same person? Pin with id= if not.
+- 2013-14/almeria.txt: #4 used twice in squad (often a mid-season change)
+- 2013-14/almeria.txt: #21 used twice in squad (often a mid-season change)
+- 2013-14/almeria.txt: #25 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2013-14\atletico-madrid.txt:22: "Diego Costa" matched q6pbaz but nationality differs (Brazil vs Spain). Same person? Pin with id= if not.
+- 2013-14/atletico-madrid.txt: #21 used twice in squad (often a mid-season change)
+- 2013-14/atletico-madrid.txt: #24 used twice in squad (often a mid-season change)
+- 2013-14/atletico-madrid.txt: #26 used twice in squad (often a mid-season change)
+- 2013-14/getafe.txt: #9 used twice in squad (often a mid-season change)
+- 2013-14/getafe.txt: #19 used twice in squad (often a mid-season change)
+- 2013-14/levante.txt: #3 used twice in squad (often a mid-season change)
+- 2013-14/levante.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2013-14\osasuna.txt:27: "Loé" matched hzaf2h but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- 2013-14/sevilla.txt: #12 used twice in squad (often a mid-season change)
+- 2013-14/valencia.txt: #4 used twice in squad (often a mid-season change)
+- 2013-14/valencia.txt: #11 used twice in squad (often a mid-season change)
+- 2013-14/valencia.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2013-14\valladolid.txt:28: "Jeffrén Suárez" matched r32vyz but nationality differs (Venezuela vs Spain). Same person? Pin with id= if not.
+- 2013-14/valladolid.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2014-15\almeria.txt:13: "Thievy Bifouma" matched je7v8x but nationality differs (France vs Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2014-15\athletic-bilbao.txt:30: "Iñaki Williams" matched hmvdkg but nationality differs (Ghana vs Spain). Same person? Pin with id= if not.
+- 2014-15/cordoba.txt: #9 used twice in squad (often a mid-season change)
+- 2014-15/cordoba.txt: #11 used twice in squad (often a mid-season change)
+- 2014-15/cordoba.txt: #20 used twice in squad (often a mid-season change)
+- 2014-15/cordoba.txt: #21 used twice in squad (often a mid-season change)
+- 2014-15/cordoba.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2014-15\deportivo-a-coruna.txt:37: "Hélder Costa" matched s9aq9p but nationality differs (Angola vs Portugal). Same person? Pin with id= if not.
+- 2014-15/deportivo-a-coruna.txt: #21 used twice in squad (often a mid-season change)
+- 2014-15/deportivo-a-coruna.txt: #22 used twice in squad (often a mid-season change)
+- 2014-15/espanyol.txt: #14 used twice in squad (often a mid-season change)
+- 2014-15/getafe.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2014-15\granada.txt:30: "Dimitri Foulquier" matched ey2m5q but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- 2014-15/granada.txt: #7 used twice in squad (often a mid-season change)
+- 2014-15/granada.txt: #12 used twice in squad (often a mid-season change)
+- 2014-15/granada.txt: #19 used twice in squad (often a mid-season change)
+- 2014-15/granada.txt: #21 used twice in squad (often a mid-season change)
+- 2014-15/levante.txt: #5 used twice in squad (often a mid-season change)
+- 2014-15/levante.txt: #14 used twice in squad (often a mid-season change)
+- 2014-15/malaga.txt: #9 used twice in squad (often a mid-season change)
+- 2014-15/rayo-vallecano.txt: #7 used twice in squad (often a mid-season change)
+- 2014-15/sevilla.txt: #2 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2015-16\barcelona.txt:22: "Munir" matched jky3hm but nationality differs (Spain vs Morocco). Same person? Pin with id= if not.
+- 2015-16/barcelona.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2015-16\eibar.txt:47: "Eddy Israfilov" matched yp7rj4 but nationality differs (Spain vs Azerbaijan). Same person? Pin with id= if not.
+- 2015-16/eibar.txt: #2 used twice in squad (often a mid-season change)
+- 2015-16/eibar.txt: #4 used twice in squad (often a mid-season change)
+- 2015-16/eibar.txt: #8 used twice in squad (often a mid-season change)
+- 2015-16/eibar.txt: #9 used twice in squad (often a mid-season change)
+- 2015-16/eibar.txt: #11 used twice in squad (often a mid-season change)
+- 2015-16/eibar.txt: #13 used twice in squad (often a mid-season change)
+- 2015-16/eibar.txt: #15 used twice in squad (often a mid-season change)
+- 2015-16/eibar.txt: #17 used twice in squad (often a mid-season change)
+- 2015-16/eibar.txt: #18 used twice in squad (often a mid-season change)
+- 2015-16/eibar.txt: #19 used twice in squad (often a mid-season change)
+- 2015-16/eibar.txt: #20 used twice in squad (often a mid-season change)
+- 2015-16/eibar.txt: #22 used twice in squad (often a mid-season change)
+- 2015-16/eibar.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2015-16\sevilla.txt:18: "Gaël Kakuta" matched hq4gmt but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- 2015-16/sevilla.txt: #11 used twice in squad (often a mid-season change)
+- 2015-16/sevilla.txt: #16 used twice in squad (often a mid-season change)
+- 2015-16/sevilla.txt: #17 used twice in squad (often a mid-season change)
+- 2015-16/sporting-gijon.txt: #21 used twice in squad (often a mid-season change)
+- 2015-16/valencia.txt: #6 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2015-16\villarreal.txt:29: "Matías Nahuel" matched zy8649 but nationality differs (Argentina vs Spain). Same person? Pin with id= if not.
+- 2016-17/alaves.txt: #2 used twice in squad (often a mid-season change)
+- 2016-17/alaves.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2016-17\barcelona.txt:21: "Munir El Haddadi" matched jky3hm but nationality differs (Morocco vs Spain). Same person? Pin with id= if not.
+- 2016-17/barcelona.txt: #13 used twice in squad (often a mid-season change)
+- 2016-17/barcelona.txt: #17 used twice in squad (often a mid-season change)
+- 2016-17/betis.txt: #7 used twice in squad (often a mid-season change)
+- 2016-17/betis.txt: #21 used twice in squad (often a mid-season change)
+- 2016-17/celta-vigo.txt: #4 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2016-17\granada.txt:18: "Jérémie Boga" matched 6zajaa but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- 2016-17/granada.txt: #1 used twice in squad (often a mid-season change)
+- 2016-17/granada.txt: #7 used twice in squad (often a mid-season change)
+- 2016-17/granada.txt: #8 used twice in squad (often a mid-season change)
+- 2016-17/granada.txt: #11 used twice in squad (often a mid-season change)
+- 2016-17/granada.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2016-17\leganes.txt:15: "Carl Medjani" matched 79g7pc but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2016-17\real-sociedad.txt:22: "David Zurutuza" matched j626ec but nationality differs (France vs Spain). Same person? Pin with id= if not.
+- 2016-17/sevilla.txt: #5 used twice in squad (often a mid-season change)
+- 2016-17/sevilla.txt: #10 used twice in squad (often a mid-season change)
+- 2016-17/sevilla.txt: #14 used twice in squad (often a mid-season change)
+- 2016-17/sporting-gijon.txt: #8 used twice in squad (often a mid-season change)
+- 2016-17/valencia.txt: #5 used twice in squad (often a mid-season change)
+- 2016-17/valencia.txt: #9 used twice in squad (often a mid-season change)
+- 2016-17/valencia.txt: #18 used twice in squad (often a mid-season change)
+- 2017-18/alaves.txt: #10 used twice in squad (often a mid-season change)
+- 2017-18/alaves.txt: #12 used twice in squad (often a mid-season change)
+- 2017-18/alaves.txt: #21 used twice in squad (often a mid-season change)
+- 2017-18/alaves.txt: #23 used twice in squad (often a mid-season change)
+- 2017-18/barcelona.txt: #14 used twice in squad (often a mid-season change)
+- 2017-18/betis.txt: #12 used twice in squad (often a mid-season change)
+- 2017-18/betis.txt: #15 used twice in squad (often a mid-season change)
+- 2017-18/celta-vigo.txt: #9 used twice in squad (often a mid-season change)
+- 2017-18/deportivo-a-coruna.txt: #4 used twice in squad (often a mid-season change)
+- 2017-18/deportivo-a-coruna.txt: #14 used twice in squad (often a mid-season change)
+- 2017-18/deportivo-a-coruna.txt: #14 used twice in squad (often a mid-season change)
+- 2017-18/eibar.txt: #3 used twice in squad (often a mid-season change)
+- 2017-18/espanyol.txt: #8 used twice in squad (often a mid-season change)
+- 2017-18/espanyol.txt: #24 used twice in squad (often a mid-season change)
+- 2017-18/getafe.txt: #6 used twice in squad (often a mid-season change)
+- 2017-18/getafe.txt: #8 used twice in squad (often a mid-season change)
+- 2017-18/getafe.txt: #11 used twice in squad (often a mid-season change)
+- 2017-18/girona.txt: #19 used twice in squad (often a mid-season change)
+- 2017-18/las-palmas.txt: #3 used twice in squad (often a mid-season change)
+- 2017-18/las-palmas.txt: #6 used twice in squad (often a mid-season change)
+- 2017-18/las-palmas.txt: #10 used twice in squad (often a mid-season change)
+- 2017-18/las-palmas.txt: #14 used twice in squad (often a mid-season change)
+- 2017-18/las-palmas.txt: #15 used twice in squad (often a mid-season change)
+- 2017-18/las-palmas.txt: #16 used twice in squad (often a mid-season change)
+- 2017-18/las-palmas.txt: #20 used twice in squad (often a mid-season change)
+- 2017-18/levante.txt: #7 used twice in squad (often a mid-season change)
+- 2017-18/levante.txt: #12 used twice in squad (often a mid-season change)
+- 2017-18/levante.txt: #16 used twice in squad (often a mid-season change)
+- 2017-18/levante.txt: #17 used twice in squad (often a mid-season change)
+- 2017-18/levante.txt: #25 used twice in squad (often a mid-season change)
+- 2017-18/levante.txt: #25 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2017-18\malaga.txt:45: "Juan Cruz" matched wekedz but nationality differs (Spain vs Argentina). Same person? Pin with id= if not.
+- 2017-18/malaga.txt: #2 used twice in squad (often a mid-season change)
+- 2017-18/malaga.txt: #7 used twice in squad (often a mid-season change)
+- 2017-18/malaga.txt: #12 used twice in squad (often a mid-season change)
+- 2017-18/malaga.txt: #17 used twice in squad (often a mid-season change)
+- 2017-18/malaga.txt: #19 used twice in squad (often a mid-season change)
+- 2017-18/malaga.txt: #22 used twice in squad (often a mid-season change)
+- 2017-18/malaga.txt: #25 used twice in squad (often a mid-season change)
+- 2017-18/malaga.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2017-18\real-sociedad.txt:22: "David Zurutuza" matched j626ec but nationality differs (Spain vs France). Same person? Pin with id= if not.
+- 2017-18/real-sociedad.txt: #6 used twice in squad (often a mid-season change)
+- 2017-18/sevilla.txt: #7 used twice in squad (often a mid-season change)
+- 2017-18/sevilla.txt: #8 used twice in squad (often a mid-season change)
+- 2017-18/sevilla.txt: #23 used twice in squad (often a mid-season change)
+- 2017-18/valencia.txt: #7 used twice in squad (often a mid-season change)
+- 2017-18/valencia.txt: #8 used twice in squad (often a mid-season change)
+- 2017-18/valencia.txt: #17 used twice in squad (often a mid-season change)
+- 2017-18/villarreal.txt: #24 used twice in squad (often a mid-season change)
+- 2018-19/alaves.txt: #7 used twice in squad (often a mid-season change)
+- 2018-19/alaves.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2018-19\athletic-bilbao.txt:33: "Kenan Kodro" matched z2mczc but nationality differs (Spain vs Bosnia and Herzegovina). Same person? Pin with id= if not.
+- 2018-19/barcelona.txt: #6 used twice in squad (often a mid-season change)
+- 2018-19/barcelona.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2018-19\betis.txt:25: "Junior Firpo" matched 3bmdnd but nationality differs (Dominican Republic vs Spain). Same person? Pin with id= if not.
+- 2018-19/betis.txt: #10 used twice in squad (often a mid-season change)
+- 2018-19/celta-vigo.txt: #15 used twice in squad (often a mid-season change)
+- 2018-19/celta-vigo.txt: #24 used twice in squad (often a mid-season change)
+- 2018-19/espanyol.txt: #2 used twice in squad (often a mid-season change)
+- 2018-19/espanyol.txt: #11 used twice in squad (often a mid-season change)
+- 2018-19/getafe.txt: #11 used twice in squad (often a mid-season change)
+- 2018-19/getafe.txt: #17 used twice in squad (often a mid-season change)
+- 2018-19/girona.txt: #27 used twice in squad (often a mid-season change)
+- 2018-19/huesca.txt: #1 used twice in squad (often a mid-season change)
+- 2018-19/huesca.txt: #12 used twice in squad (often a mid-season change)
+- 2018-19/huesca.txt: #20 used twice in squad (often a mid-season change)
+- 2018-19/huesca.txt: #21 used twice in squad (often a mid-season change)
+- 2018-19/huesca.txt: #22 used twice in squad (often a mid-season change)
+- 2018-19/leganes.txt: #4 used twice in squad (often a mid-season change)
+- 2018-19/leganes.txt: #8 used twice in squad (often a mid-season change)
+- 2018-19/leganes.txt: #14 used twice in squad (often a mid-season change)
+- 2018-19/levante.txt: #14 used twice in squad (often a mid-season change)
+- 2018-19/rayo-vallecano.txt: #5 used twice in squad (often a mid-season change)
+- 2018-19/rayo-vallecano.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2018-19\real-madrid.txt:24: "Brahim Díaz" matched eefaw4 but nationality differs (Morocco vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2018-19\real-madrid.txt:33: "Álvaro Fidalgo" matched s2pg8f but nationality differs (Mexico vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2018-19\real-sociedad.txt:21: "David Zurutuza" matched j626ec but nationality differs (France vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2018-19\real-sociedad.txt:30: "Robin Le Normand" matched vapdas but nationality differs (Spain vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2018-19\sevilla.txt:32: "Franco Vázquez" matched cxgd8d but nationality differs (Italy vs Argentina). Same person? Pin with id= if not.
+- 2018-19/sevilla.txt: #1 used twice in squad (often a mid-season change)
+- 2018-19/sevilla.txt: #14 used twice in squad (often a mid-season change)
+- 2018-19/sevilla.txt: #19 used twice in squad (often a mid-season change)
+- 2018-19/sevilla.txt: #20 used twice in squad (often a mid-season change)
+- 2018-19/sevilla.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2018-19\valencia.txt:11: "Geoffrey Kondogbia" matched tgf5tw but nationality differs (France vs Central African Republic). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2018-19\valencia.txt:17: "Mouctar Diakhaby" matched 5qn6ft but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- 2018-19/valencia.txt: #4 used twice in squad (often a mid-season change)
+- 2018-19/valencia.txt: #16 used twice in squad (often a mid-season change)
+- 2018-19/valencia.txt: #23 used twice in squad (often a mid-season change)
+- 2018-19/valladolid.txt: #7 used twice in squad (often a mid-season change)
+- 2018-19/valladolid.txt: #12 used twice in squad (often a mid-season change)
+- 2018-19/valladolid.txt: #15 used twice in squad (often a mid-season change)
+- 2018-19/villarreal.txt: #10 used twice in squad (often a mid-season change)
+- 2019-20/alaves.txt: #6 used twice in squad (often a mid-season change)
+- 2019-20/alaves.txt: #10 used twice in squad (often a mid-season change)
+- 2019-20/alaves.txt: #13 used twice in squad (often a mid-season change)
+- 2019-20/alaves.txt: #15 used twice in squad (often a mid-season change)
+- 2019-20/alaves.txt: #16 used twice in squad (often a mid-season change)
+- 2019-20/barcelona.txt: #19 used twice in squad (often a mid-season change)
+- 2019-20/betis.txt: #21 used twice in squad (often a mid-season change)
+- 2019-20/betis.txt: #24 used twice in squad (often a mid-season change)
+- 2019-20/celta-vigo.txt: #3 used twice in squad (often a mid-season change)
+- 2019-20/celta-vigo.txt: #9 used twice in squad (often a mid-season change)
+- 2019-20/celta-vigo.txt: #14 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2019-20\espanyol.txt:40: "Kévin Soni" matched vc47n5 but nationality differs (Senegal vs Cameroon). Same person? Pin with id= if not.
+- 2019-20/espanyol.txt: #7 used twice in squad (often a mid-season change)
+- 2019-20/espanyol.txt: #11 used twice in squad (often a mid-season change)
+- 2019-20/espanyol.txt: #18 used twice in squad (often a mid-season change)
+- 2019-20/espanyol.txt: #23 used twice in squad (often a mid-season change)
+- 2019-20/getafe.txt: #4 used twice in squad (often a mid-season change)
+- 2019-20/getafe.txt: #5 used twice in squad (often a mid-season change)
+- 2019-20/getafe.txt: #6 used twice in squad (often a mid-season change)
+- 2019-20/getafe.txt: #14 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2019-20\granada.txt:9: "Dimitri Foulquier" matched ey2m5q but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- 2019-20/granada.txt: #2 used twice in squad (often a mid-season change)
+- 2019-20/granada.txt: #17 used twice in squad (often a mid-season change)
+- 2019-20/granada.txt: #18 used twice in squad (often a mid-season change)
+- 2019-20/granada.txt: #20 used twice in squad (often a mid-season change)
+- 2019-20/leganes.txt: #9 used twice in squad (often a mid-season change)
+- 2019-20/leganes.txt: #20 used twice in squad (often a mid-season change)
+- 2019-20/leganes.txt: #23 used twice in squad (often a mid-season change)
+- 2019-20/leganes.txt: #26 used twice in squad (often a mid-season change)
+- 2019-20/levante.txt: #1 used twice in squad (often a mid-season change)
+- 2019-20/levante.txt: #18 used twice in squad (often a mid-season change)
+- 2019-20/mallorca.txt: #7 used twice in squad (often a mid-season change)
+- 2019-20/mallorca.txt: #10 used twice in squad (often a mid-season change)
+- 2019-20/osasuna.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2019-20\real-madrid.txt:24: "Brahim Díaz" matched eefaw4 but nationality differs (Spain vs Morocco). Same person? Pin with id= if not.
+- 2019-20/real-sociedad.txt: #9 used twice in squad (often a mid-season change)
+- 2019-20/real-sociedad.txt: #20 used twice in squad (often a mid-season change)
+- 2019-20/real-sociedad.txt: #21 used twice in squad (often a mid-season change)
+- 2019-20/sevilla.txt: #14 used twice in squad (often a mid-season change)
+- 2019-20/sevilla.txt: #15 used twice in squad (often a mid-season change)
+- 2019-20/valencia.txt: #15 used twice in squad (often a mid-season change)
+- 2019-20/valladolid.txt: #3 used twice in squad (often a mid-season change)
+- 2019-20/valladolid.txt: #6 used twice in squad (often a mid-season change)
+- 2019-20/valladolid.txt: #8 used twice in squad (often a mid-season change)
+- 2019-20/valladolid.txt: #13 used twice in squad (often a mid-season change)
+- 2019-20/villarreal.txt: #17 used twice in squad (often a mid-season change)
+- 2019-20/villarreal.txt: #22 used twice in squad (often a mid-season change)
+- 2020-21/alaves.txt: #17 used twice in squad (often a mid-season change)
+- 2020-21/alaves.txt: #37 used twice in squad (often a mid-season change)
+- 2020-21/athletic-bilbao.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2020-21\barcelona.txt:30: "Ilaix Moriba" matched qk9bjf but nationality differs (Guinea vs Spain). Same person? Pin with id= if not.
+- 2020-21/betis.txt: #19 used twice in squad (often a mid-season change)
+- 2020-21/cadiz.txt: #1 used twice in squad (often a mid-season change)
+- 2020-21/cadiz.txt: #12 used twice in squad (often a mid-season change)
+- 2020-21/cadiz.txt: #17 used twice in squad (often a mid-season change)
+- 2020-21/cadiz.txt: #19 used twice in squad (often a mid-season change)
+- 2020-21/cadiz.txt: #21 used twice in squad (often a mid-season change)
+- 2020-21/cadiz.txt: #23 used twice in squad (often a mid-season change)
+- 2020-21/getafe.txt: #1 used twice in squad (often a mid-season change)
+- 2020-21/granada.txt: #12 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2020-21\osasuna.txt:23: "Jonás Ramalho" matched wa2rv6 but nationality differs (Spain vs Angola). Same person? Pin with id= if not.
+- 2020-21/osasuna.txt: #17 used twice in squad (often a mid-season change)
+- 2020-21/real-sociedad.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2020-21\sevilla.txt:15: "Munir" matched jky3hm but nationality differs (Spain vs Morocco). Same person? Pin with id= if not.
+- 2020-21/sevilla.txt: #24 used twice in squad (often a mid-season change)
+- 2020-21/valencia.txt: #6 used twice in squad (often a mid-season change)
+- 2020-21/valencia.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2020-21\valladolid.txt:24: "Saidy Janko" matched z9he6w but nationality differs (Gambia vs Switzerland). Same person? Pin with id= if not.
+- 2020-21/valladolid.txt: #17 used twice in squad (often a mid-season change)
+- 2021-22/alaves.txt: #2 used twice in squad (often a mid-season change)
+- 2021-22/alaves.txt: #7 used twice in squad (often a mid-season change)
+- 2021-22/alaves.txt: #7 used twice in squad (often a mid-season change)
+- 2021-22/alaves.txt: #26 used twice in squad (often a mid-season change)
+- 2021-22/atletico-madrid.txt: #8 used twice in squad (often a mid-season change)
+- 2021-22/atletico-madrid.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2021-22\barcelona.txt:41: "Ilias Akhomach" matched 3jt9tz but nationality differs (Morocco vs Spain). Same person? Pin with id= if not.
+- 2021-22/barcelona.txt: #7 used twice in squad (often a mid-season change)
+- 2021-22/barcelona.txt: #8 used twice in squad (often a mid-season change)
+- 2021-22/barcelona.txt: #11 used twice in squad (often a mid-season change)
+- 2021-22/barcelona.txt: #14 used twice in squad (often a mid-season change)
+- 2021-22/barcelona.txt: #19 used twice in squad (often a mid-season change)
+- 2021-22/barcelona.txt: #22 used twice in squad (often a mid-season change)
+- 2021-22/betis.txt: #16 used twice in squad (often a mid-season change)
+- 2021-22/celta-vigo.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2021-22\espanyol.txt:41: "Luca Koleosho" matched fkmxe3 but nationality differs (Italy vs Canada). Same person? Pin with id= if not.
+- 2021-22/espanyol.txt: #31 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2021-22\osasuna.txt:41: "Kike Saverio" matched srh7f5 but nationality differs (Spain vs Ecuador). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2021-22\rayo-vallecano.txt:14: "Randy Nteka" matched wbfx4y but nationality differs (Angola vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2021-22\rayo-vallecano.txt:15: "Bebé" matched w243ea but nationality differs (Portugal vs Cape Verde). Same person? Pin with id= if not.
+- 2021-22/rayo-vallecano.txt: #11 used twice in squad (often a mid-season change)
+- 2021-22/sevilla.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2021-22\valencia.txt:15: "Hélder Costa" matched s9aq9p but nationality differs (Portugal vs Angola). Same person? Pin with id= if not.
+- 2021-22/valencia.txt: #11 used twice in squad (often a mid-season change)
+- 2021-22/valencia.txt: #21 used twice in squad (often a mid-season change)
+- 2021-22/valencia.txt: #23 used twice in squad (often a mid-season change)
+- 2021-22/valencia.txt: #24 used twice in squad (often a mid-season change)
+- 2021-22/villarreal.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2022-23\almeria.txt:20: "Sergio Akieme" matched s93fcw but nationality differs (Equatorial Guinea vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2022-23\athletic-bilbao.txt:14: "Iñaki Williams" matched hmvdkg but nationality differs (Spain vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2022-23\athletic-bilbao.txt:30: "Álex Padilla" matched 5s324e but nationality differs (Mexico vs Spain). Same person? Pin with id= if not.
+- 2022-23/atletico-madrid.txt: #9 used twice in squad (often a mid-season change)
+- 2022-23/atletico-madrid.txt: #12 used twice in squad (often a mid-season change)
+- 2022-23/barcelona.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2022-23\betis.txt:34: "Juan Cruz" matched wekedz but nationality differs (Argentina vs Spain). Same person? Pin with id= if not.
+- 2022-23/betis.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2022-23\cadiz.txt:15: "Théo Bongonda" matched a45gbb but nationality differs (Belgium vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2022-23\espanyol.txt:34: "Luca Koleosho" matched fkmxe3 but nationality differs (Canada vs Italy). Same person? Pin with id= if not.
+- 2022-23/espanyol.txt: #6 used twice in squad (often a mid-season change)
+- 2022-23/espanyol.txt: #13 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2022-23\real-sociedad.txt:27: "Robin Le Normand" matched vapdas but nationality differs (France vs Spain). Same person? Pin with id= if not.
+- 2022-23/sevilla.txt: #5 used twice in squad (often a mid-season change)
+- 2022-23/sevilla.txt: #18 used twice in squad (often a mid-season change)
+- 2022-23/sevilla.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2022-23\valencia.txt:18: "Mouctar Diakhaby" matched 5qn6ft but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2022-23\valencia.txt:25: "Koba Koindredi" matched hfjs3r but nationality differs (France vs New Caledonia). Same person? Pin with id= if not.
+- 2022-23/valencia.txt: #8 used twice in squad (often a mid-season change)
+- 2022-23/valencia.txt: #9 used twice in squad (often a mid-season change)
+- 2022-23/valencia.txt: #18 used twice in squad (often a mid-season change)
+- 2022-23/valencia.txt: #21 used twice in squad (often a mid-season change)
+- 2022-23/valladolid.txt: #9 used twice in squad (often a mid-season change)
+- 2022-23/valladolid.txt: #19 used twice in squad (often a mid-season change)
+- 2022-23/valladolid.txt: #20 used twice in squad (often a mid-season change)
+- 2023-24/athletic-bilbao.txt: #23 used twice in squad (often a mid-season change)
+- 2023-24/atletico-madrid.txt: #1 used twice in squad (often a mid-season change)
+- 2023-24/atletico-madrid.txt: #4 used twice in squad (often a mid-season change)
+- 2023-24/atletico-madrid.txt: #17 used twice in squad (often a mid-season change)
+- 2023-24/atletico-madrid.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2023-24\betis.txt:41: "Assane Diao" matched ejvvc9 but nationality differs (Senegal vs Spain). Same person? Pin with id= if not.
+- 2023-24/betis.txt: #4 used twice in squad (often a mid-season change)
+- 2023-24/betis.txt: #9 used twice in squad (often a mid-season change)
+- 2023-24/betis.txt: #11 used twice in squad (often a mid-season change)
+- 2023-24/betis.txt: #18 used twice in squad (often a mid-season change)
+- 2023-24/betis.txt: #19 used twice in squad (often a mid-season change)
+- 2023-24/getafe.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2023-24\mallorca.txt:10: "Omar Mascarell" matched nkm5qj but nationality differs (Spain vs Equatorial Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2023-24\mallorca.txt:20: "Pablo Maffeo" matched 2xawst but nationality differs (Spain vs Argentina). Same person? Pin with id= if not.
+- 2023-24/real-sociedad.txt: #2 used twice in squad (often a mid-season change)
+- 2023-24/real-sociedad.txt: #11 used twice in squad (often a mid-season change)
+- 2023-24/real-sociedad.txt: #15 used twice in squad (often a mid-season change)
+- 2023-24/sevilla.txt: #2 used twice in squad (often a mid-season change)
+- 2023-24/sevilla.txt: #4 used twice in squad (often a mid-season change)
+- 2023-24/sevilla.txt: #10 used twice in squad (often a mid-season change)
+- 2023-24/sevilla.txt: #11 used twice in squad (often a mid-season change)
+- 2023-24/sevilla.txt: #13 used twice in squad (often a mid-season change)
+- 2023-24/sevilla.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2023-24\valencia.txt:14: "Peter González" matched 8en83b but nationality differs (Dominican Republic vs Spain). Same person? Pin with id= if not.
+- 2023-24/valencia.txt: #11 used twice in squad (often a mid-season change)
+- 2023-24/valencia.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2023-24\villarreal.txt:34: "Ilias Akhomach" matched 3jt9tz but nationality differs (Spain vs Morocco). Same person? Pin with id= if not.
+- 2023-24/villarreal.txt: #2 used twice in squad (often a mid-season change)
+- 2023-24/villarreal.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2024-25\athletic-bilbao.txt:32: "Álex Padilla" matched 5s324e but nationality differs (Spain vs Mexico). Same person? Pin with id= if not.
+- 2024-25/athletic-bilbao.txt: #21 used twice in squad (often a mid-season change)
+- 2024-25/athletic-bilbao.txt: #23 used twice in squad (often a mid-season change)
+- 2024-25/athletic-bilbao.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2024-25\betis.txt:29: "Nobel Mendy" matched nbgm4j but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- 2024-25/betis.txt: #1 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2024-25\getafe.txt:24: "Peter González" matched 8en83b but nationality differs (Spain vs Dominican Republic). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2024-25\getafe.txt:25: "Yellu Santiago" matched x3wdwf but nationality differs (Spain vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2024-25\leganes.txt:16: "Juan Cruz" matched hspftt but nationality differs (Spain vs Argentina). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2024-25\mallorca.txt:25: "Pablo Maffeo" matched 2xawst but nationality differs (Argentina vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2024-25\osasuna.txt:8: "Juan Cruz" matched hspftt but nationality differs (Argentina vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2024-25\rayo-vallecano.txt:15: "Randy Nteka" matched wbfx4y but nationality differs (France vs Angola). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2024-25\sevilla.txt:33: "Stanis Idumbo" matched khdjdr but nationality differs (DR Congo vs Belgium). Same person? Pin with id= if not.
+- 2024-25/sevilla.txt: #5 used twice in squad (often a mid-season change)
+- 2024-25/sevilla.txt: #15 used twice in squad (often a mid-season change)
+- 2024-25/villarreal.txt: #9 used twice in squad (often a mid-season change)
+- 2024-25/villarreal.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2025-26\athletic-bilbao.txt:18: "Aymeric Laporte" matched ysdz7z but nationality differs (France vs Spain). Same person? Pin with id= if not.
+- 2025-26/atletico-madrid.txt: #4 used twice in squad (often a mid-season change)
+- 2025-26/atletico-madrid.txt: #21 used twice in squad (often a mid-season change)
+- 2025-26/atletico-madrid.txt: #22 used twice in squad (often a mid-season change)
+- 2025-26/atletico-madrid.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2025-26\betis.txt:20: "Álvaro Fidalgo" matched s2pg8f but nationality differs (Spain vs Mexico). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2025-26\betis.txt:28: "Junior Firpo" matched 3bmdnd but nationality differs (Spain vs Dominican Republic). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2025-26\elche.txt:8: "Bambo Diaby" matched 479xdj but nationality differs (Spain vs Senegal). Same person? Pin with id= if not.
+- 2025-26/elche.txt: #3 used twice in squad (often a mid-season change)
+- 2025-26/elche.txt: #15 used twice in squad (often a mid-season change)
+- 2025-26/elche.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2025-26\mallorca.txt:22: "Mateo Joseph" matched wheypb but nationality differs (England vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2025-26\mallorca.txt:27: "Pablo Maffeo" matched 2xawst but nationality differs (Spain vs Argentina). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2025-26\oviedo.txt:14: "Haissem Hassan" matched w32r28 but nationality differs (France vs Egypt). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2025-26\sevilla.txt:5: "Odysseas Vlachodimos" matched dnyj9e but nationality differs (Germany vs Greece). Same person? Pin with id= if not.
+- 2025-26/sevilla.txt: #3 used twice in squad (often a mid-season change)
+- 2025-26/sevilla.txt: #10 used twice in squad (often a mid-season change)
+- 2025-26/sevilla.txt: #17 used twice in squad (often a mid-season change)
+- 2025-26/sevilla.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2025-26\valencia.txt:32: "Dimitri Foulquier" matched ey2m5q but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2025-26\valencia.txt:33: "Mouctar Diakhaby" matched 5qn6ft but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- 2025-26/villarreal.txt: #3 used twice in squad (often a mid-season change)
+- 2025-26/villarreal.txt: #11 used twice in squad (often a mid-season change)
+- 2025-26/villarreal.txt: #21 used twice in squad (often a mid-season change)
+- 2025-26/villarreal.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2026-27\elche.txt:9: "Bambo Diaby" matched 479xdj but nationality differs (Senegal vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2026-27\valencia.txt:9: "Mouctar Diakhaby" matched 5qn6ft but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\la-liga\2026-27\valencia.txt:24: "Dimitri Foulquier" matched ey2m5q but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- 1996-97/nantes.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1996-97\nice.txt:8: "Louis Gomis" matched x5gjk9 but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1996-97\nice.txt:23: "Zoran Milinković" matched m96x6q but nationality differs (Serbia and Montenegro vs Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1996-97\psg.txt:17: "Bernard Allou" matched g39b3j but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- 1997-98/marseille.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1997-98\nantes.txt:30: "Franck Renou" matched rvqcrt but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1997-98\psg.txt:7: "Bernard Allou" matched g39b3j but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1997-98\psg.txt:26: "Marko Pantelić" matched d7wtxh but nationality differs (Serbia vs FR Yugoslavia). Same person? Pin with id= if not.
+- 1997-98/strasbourg.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1998-99\bastia.txt:25: "Nebojša Krupniković" matched x275t8 but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1998-99\bastia.txt:26: "Ousmane Soumah" matched 79dmpa but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- 1998-99/bastia.txt: #22 used twice in squad (often a mid-season change)
+- 1998-99/lens.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1998-99\lorient.txt:16: "Ousmane Soumah" matched 79dmpa but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1998-99\marseille.txt:25: "Hamada Jambay" matched jvvc6e but nationality differs (Madagascar vs Comoros). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1998-99\metz.txt:13: "Vladan Lukić" matched 94hp3f but nationality differs (Yugoslavia vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1998-99\metz.txt:27: "David Regis" matched wkdjn7 but nationality differs (France vs United States). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1998-99\nantes.txt:27: "Patrick Suffo" matched p4xrqh but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1998-99\sochaux.txt:29: "Danijel Ljuboja" matched tmzpqa but nationality differs (Serbia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1999-00\bastia.txt:20: "Franck Matingou" matched rk93x7 but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1999-00\bastia.txt:29: "Ousmane Soumah" matched 79dmpa but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- 1999-00/marseille.txt: #11 used twice in squad (often a mid-season change)
+- 1999-00/marseille.txt: #19 used twice in squad (often a mid-season change)
+- 1999-00/marseille.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1999-00\metz.txt:21: "Nenad Jestrović" matched 8shpzc but nationality differs (FR Yugoslavia vs Yugoslavia). Same person? Pin with id= if not.
+- 1999-00/metz.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1999-00\montpellier.txt:12: "Nenad Džodić" matched js4zev but nationality differs (Yugoslavia vs Serbie-et-Monténégro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1999-00\nantes.txt:30: "Patrick Suffo" matched p4xrqh but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\1999-00\psg.txt:16: "Éric Rabésandratana" matched qsykkb but nationality differs (France vs Madagascar). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\bastia.txt:26: "Franck Matingou" matched rk93x7 but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\bastia.txt:29: "Ousmane Soumah" matched 79dmpa but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\lens.txt:24: "Lamine Sakho" matched tk8kwv but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\lens.txt:27: "Charles-Édouard Coridon" matched 9e47j8 but nationality differs (Martinique vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\lyon.txt:19: "Christophe Delmotte" matched j8m5c2 but nationality differs (France vs Belgium). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\marseille.txt:8: "Manuel Dos Santos" matched p78vpd but nationality differs (France vs Cape Verde). Same person? Pin with id= if not.
+- 2000-01/marseille.txt: #4 used twice in squad (often a mid-season change)
+- 2000-01/marseille.txt: #6 used twice in squad (often a mid-season change)
+- 2000-01/marseille.txt: #7 used twice in squad (often a mid-season change)
+- 2000-01/marseille.txt: #10 used twice in squad (often a mid-season change)
+- 2000-01/metz.txt: #25 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\monaco.txt:34: "Djibril Sidibé" matched de9vnn but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\psg.txt:18: "Éric Rabésandratana" matched qsykkb but nationality differs (Madagascar vs France). Same person? Pin with id= if not.
+- 2000-01/saint-etienne.txt: #5 used twice in squad (often a mid-season change)
+- 2000-01/saint-etienne.txt: #5 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\strasbourg.txt:12: "Danijel Ljuboja" matched tmzpqa but nationality differs (Serbia vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\strasbourg.txt:24: "Fabrice Ehret" matched gyw6yg but nationality differs (France vs Switzerland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\strasbourg.txt:31: "Yacine Abdessadki" matched 54pm2j but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2000-01\strasbourg.txt:35: "Brahim Hemdani" matched evjnwz but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- 2001-02/auxerre.txt: #25 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\bastia.txt:26: "Antar Yahia" matched 44swhg but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\lens.txt:24: "Djimi Traoré" matched c6t88s but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\lens.txt:25: "Nenad Grozdić" matched ns2m32 but nationality differs (Serbia vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\lens.txt:28: "Daouda Jabi" matched hc9by2 but nationality differs (Guinea vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\lorient.txt:13: "Seydou Keita" matched 4ex8jq but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\lorient.txt:18: "Pascal Feindouno" matched 77kkmh but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\marseille.txt:8: "Manuel dos Santos" matched p78vpd but nationality differs (Cape Verde vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\marseille.txt:11: "Brahim Hemdani" matched evjnwz but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\marseille.txt:26: "Lamine Sakho" matched tk8kwv but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\montpellier.txt:12: "Nenad Džodić" matched js4zev but nationality differs (Serbie-et-Monténégro vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\montpellier.txt:30: "Habib Bamogo" matched mmbxyy but nationality differs (France vs Burkina Faso). Same person? Pin with id= if not.
+- 2001-02/nantes.txt: #10 used twice in squad (often a mid-season change)
+- 2001-02/nantes.txt: #12 used twice in squad (often a mid-season change)
+- 2001-02/nantes.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2001-02\sochaux.txt:10: "Niša Saveljić" matched ws62vy but nationality differs (Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\auxerre.txt:8: "Jean-Alain Boumsong" matched anz92t but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\auxerre.txt:31: "Hassan Yebda" matched 2j7s6c but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\bastia.txt:22: "Franck Matingou" matched rk93x7 but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\bastia.txt:23: "Prince Daye" matched v4kmst but nationality differs (Liberia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\bastia.txt:35: "Chaouki Ben Saada" matched bhbqsp but nationality differs (France vs Tunisia). Same person? Pin with id= if not.
+- 2002-03/bastia.txt: #7 used twice in squad (often a mid-season change)
+- 2002-03/bastia.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\lens.txt:33: "Daouda Jabi" matched hc9by2 but nationality differs (Mali vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\lille.txt:16: "Marc-Antoine Fortuné" matched 88pdwj but nationality differs (French Guiana vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\marseille.txt:10: "Eduardo Tuzzio" matched 299hwj but nationality differs (Argentina vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\monaco.txt:9: "Vladimir Jugović" matched vhp8zb but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\montpellier.txt:28: "Habib Bamogo" matched mmbxyy but nationality differs (France vs Burkina Faso). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\psg.txt:11: "André Luiz" matched 3rtyys but nationality differs (Brazil vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\psg.txt:22: "Hugo Leal" matched pz8gx3 but nationality differs (Portugal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\psg.txt:28: "Stéphane Gillet" matched wqpw6d but nationality differs (Luxembourg vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2002-03\sochaux.txt:18: "Francileudo Santos" matched e2pxkn but nationality differs (Brazil vs Tunisia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\bordeaux.txt:14: "Pascal Feindouno" matched 77kkmh but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\bordeaux.txt:19: "Kodjo Afanou" matched 93vt8n but nationality differs (Togo vs France). Same person? Pin with id= if not.
+- 2003-04/lens.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\marseille.txt:10: "Sylvain N'Diaye" matched pj82wp but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\marseille.txt:28: "David Sommeil" matched gsw785 but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\monaco.txt:41: "Djibril Sidibé" matched sf3hkx but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\montpellier.txt:10: "Thierry Gathuessi" matched 7975cw but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\montpellier.txt:11: "Mansour Assoumani" matched mxzcx8 but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\montpellier.txt:24: "Habib Bamogo" matched mmbxyy but nationality differs (France vs Burkina Faso). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\nice.txt:19: "Sammy Traoré" matched px58we but nationality differs (Senegal vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\psg.txt:18: "Selim Benachour" matched sgaz9b but nationality differs (France vs Tunisia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\psg.txt:20: "Hugo Leal" matched pz8gx3 but nationality differs (France vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\psg.txt:25: "Danijel Ljuboja" matched tmzpqa but nationality differs (Serbia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\sochaux.txt:14: "Francileudo Santos" matched e2pxkn but nationality differs (Tunisia vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2003-04\toulouse.txt:18: "Lucien Aubey" matched 9jc5qn but nationality differs (France vs République du Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\auxerre.txt:19: "Hassan Yebda" matched 2j7s6c but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\auxerre.txt:33: "Garra Dembélé" matched kf58h7 but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- 2004-05/bastia.txt: #7 used twice in squad (often a mid-season change)
+- 2004-05/bordeaux.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\lens.txt:34: "Benoît Assou-Ekotto" matched 4jbcmf but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\lyon.txt:17: "Lamine Diatta" matched pe2h2k but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\marseille.txt:5: "Pegguy Arphexad" matched 3ycyyw but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\marseille.txt:28: "Habib Bamogo" matched mmbxyy but nationality differs (France vs Burkina Faso). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\metz.txt:16: "Ludovic Obraniak" matched m4wfyw but nationality differs (Poland vs France). Same person? Pin with id= if not.
+- 2004-05/metz.txt: #5 used twice in squad (often a mid-season change)
+- 2004-05/nantes.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\psg.txt:28: "Charles-Édouard Coridon" matched 9e47j8 but nationality differs (France vs Martinique). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\psg.txt:29: "Danijel Ljuboja" matched tmzpqa but nationality differs (Serbia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\saint-etienne.txt:20: "Lamine Sakho" matched tk8kwv but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\saint-etienne.txt:26: "Hérita Ilunga" matched k3afcx but nationality differs (DR Congo vs Congo). Same person? Pin with id= if not.
+- 2004-05/saint-etienne.txt: #12 used twice in squad (often a mid-season change)
+- 2004-05/saint-etienne.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\sochaux.txt:14: "Francileudo Santos" matched e2pxkn but nationality differs (Brazil vs Tunisia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\sochaux.txt:20: "Sigamary Diarra" matched zr2bf4 but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2004-05\sochaux.txt:38: "Mevlüt Erdinç" matched k83y4e but nationality differs (Turkey vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\bordeaux.txt:17: "David Jemmali" matched b6qwtz but nationality differs (France vs Tunisia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\bordeaux.txt:23: "Kodjo Afanou" matched 93vt8n but nationality differs (France vs Togo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\lyon.txt:7: "Abdullah Bidav" matched 5et8vb but nationality differs (Germany vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\lyon.txt:21: "Lamine Diatta" matched pe2h2k but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- 2005-06/lyon.txt: #22 used twice in squad (often a mid-season change)
+- 2005-06/monaco.txt: #3 used twice in squad (often a mid-season change)
+- 2005-06/monaco.txt: #26 used twice in squad (often a mid-season change)
+- 2005-06/nantes.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\nice.txt:23: "Marama Vahirua" matched 9bqmpc but nationality differs (France vs TAH). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\nice.txt:26: "Kamel Larbi" matched xcr2rd but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\psg.txt:17: "Hocine Ragued" matched kqhw5z but nationality differs (Tunisia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\psg.txt:29: "Mohamed Benhamou" matched ajjgvf but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\psg.txt:42: "Danijel Ljuboja" matched tmzpqa but nationality differs (Serbia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\rennes.txt:6: "Jean-Joël Perrier-Doumbé" matched 3x2ez6 but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\rennes.txt:27: "Arnold Mvuemba" matched 463dxc but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- 2005-06/rennes.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\saint-etienne.txt:18: "Lamine Sakho" matched tk8kwv but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\saint-etienne.txt:22: "Damien Perquis" matched tfhwgb but nationality differs (Poland vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\saint-etienne.txt:26: "Hérita Ilunga" matched k3afcx but nationality differs (Congo vs République Démocratique du Congo). Same person? Pin with id= if not.
+- 2005-06/saint-etienne.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2005-06\sochaux.txt:26: "Duško Tošić" matched xy62vf but nationality differs (Serbia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- 2005-06/sochaux.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2006-07\auxerre.txt:36: "Hassan Yebda" matched 2j7s6c but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2006-07\lens.txt:27: "Lesly Malouda" matched nrxv7v but nationality differs (France vs French Guiana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2006-07\lens.txt:29: "Mohamed Diamé" matched dg7xvs but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2006-07\lens.txt:38: "Adel Taarabt" matched n2bbpr but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2006-07\lille.txt:12: "Ludovic Obraniak" matched m4wfyw but nationality differs (Poland vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2006-07\lille.txt:23: "Milivoje Vitakić" matched wk5aye but nationality differs (Serbie-et-Monténégro vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2006-07\marseille.txt:19: "Ronald Zubar" matched 25pakr but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- 2006-07/monaco.txt: #20 used twice in squad (often a mid-season change)
+- 2006-07/monaco.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2006-07\nantes.txt:15: "Mamadou Diallo" matched 9qf5yr but nationality differs (Mali vs Senegal). Same person? Pin with id= if not.
+- 2006-07/nantes.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2006-07\nice.txt:21: "Marama Vahirua" matched 9bqmpc but nationality differs (TAH vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2006-07\psg.txt:22: "Youssouf Mulumbu" matched sms5fc but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2006-07\saint-etienne.txt:9: "Damien Perquis" matched tfhwgb but nationality differs (Poland vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2006-07\saint-etienne.txt:23: "Hérita Ilunga" matched k3afcx but nationality differs (République Démocratique du Congo vs DR Congo). Same person? Pin with id= if not.
+- 2006-07/saint-etienne.txt: #29 used twice in squad (often a mid-season change)
+- 2006-07/sochaux.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2007-08\lens.txt:21: "Lucien Aubey" matched 9jc5qn but nationality differs (République du Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2007-08\lille.txt:22: "Franck Beria" matched 4k3rgh but nationality differs (France vs Madagascar). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2007-08\lille.txt:27: "Adil Rami" matched csz7sp but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2007-08\lyon.txt:39: "Jean-Alain Boumsong" matched anz92t but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- 2007-08/lyon.txt: #5 used twice in squad (often a mid-season change)
+- 2007-08/lyon.txt: #10 used twice in squad (often a mid-season change)
+- 2007-08/lyon.txt: #20 used twice in squad (often a mid-season change)
+- 2007-08/lyon.txt: #21 used twice in squad (often a mid-season change)
+- 2007-08/lyon.txt: #21 used twice in squad (often a mid-season change)
+- 2007-08/lyon.txt: #22 used twice in squad (often a mid-season change)
+- 2007-08/lyon.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2007-08\marseille.txt:10: "Jacques Faty" matched 7hk28w but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2007-08/monaco.txt: #6 used twice in squad (often a mid-season change)
+- 2007-08/monaco.txt: #8 used twice in squad (often a mid-season change)
+- 2007-08/monaco.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2007-08\nice.txt:8: "Alaeddine Yahia" matched kqvbvh but nationality differs (Tunisia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2007-08\nice.txt:10: "Cédric Kanté" matched 9b8wss but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2007-08\psg.txt:18: "Mateja Kežman" matched bzhvyz but nationality differs (Serbia and Montenegro vs Serbia). Same person? Pin with id= if not.
+- 2007-08/psg.txt: #16 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2007-08\sochaux.txt:26: "Damien Perquis" matched tfhwgb but nationality differs (Poland vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2008-09\bordeaux.txt:23: "Henri Saivet" matched 4rdr66 but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2008-09\grenoble.txt:13: "Sofiane Feghouli" matched nmpyqk but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2008-09\grenoble.txt:27: "Larson Touré" matched b5p88d but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2008-09\lille.txt:20: "Franck Béria" matched 4k3rgh but nationality differs (Madagascar vs France). Same person? Pin with id= if not.
+- 2008-09/lorient.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2008-09\marseille.txt:18: "Ronald Zubar" matched 25pakr but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2008-09\monaco.txt:13: "Yannick Sagbo" matched ds3wqe but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- 2008-09/monaco.txt: #10 used twice in squad (often a mid-season change)
+- 2008-09/monaco.txt: #11 used twice in squad (often a mid-season change)
+- 2008-09/monaco.txt: #25 used twice in squad (often a mid-season change)
+- 2008-09/nice.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2008-09\psg.txt:20: "Larrys Mabiala" matched 5p5rj2 but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2008-09\psg.txt:24: "Jean-Eudes Maurice" matched reqk6f but nationality differs (France vs Haiti). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2008-09\psg.txt:34: "Youssouf Mulumbu" matched sms5fc but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- 2008-09/psg.txt: #29 used twice in squad (often a mid-season change)
+- 2008-09/psg.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\bordeaux.txt:20: "Henri Saivet" matched 4rdr66 but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\lens.txt:9: "Alaeddine Yahia" matched kqvbvh but nationality differs (France vs Tunisia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\lens.txt:19: "Adil Hermach" matched damwkj but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\lens.txt:34: "Mehdi Abeid" matched jn494q but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\lens.txt:35: "Serge Aurier" matched 7yznsm but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\lille.txt:7: "Jerry Vandam" matched 2kjrvm but nationality differs (France vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\lille.txt:28: "Alexandre Oukidja" matched vp33sd but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\lyon.txt:40: "Ishak Belfodil" matched 6966pm but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\lyon.txt:41: "Anthony Lopes" matched mt73dy but nationality differs (Portugal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\monaco.txt:20: "Serge Gakpé" matched dxar7e but nationality differs (France vs Togo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\monaco.txt:21: "Djimi Traoré" matched c6t88s but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\monaco.txt:25: "Yannick Sagbo" matched ds3wqe but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- 2009-10/monaco.txt: #31 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\nancy.txt:29: "Alfred N'Diaye" matched pdrgwq but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\nice.txt:11: "Larrys Mabiala" matched 5p5rj2 but nationality differs (DR Congo vs RDC). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\nice.txt:26: "Habib Bamogo" matched mmbxyy but nationality differs (France vs BUR). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\rennes.txt:25: "Aubey" matched 9jc5qn but nationality differs (France vs Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\saint-etienne.txt:15: "Bakary Sako" matched rdvdnk but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\saint-etienne.txt:30: "Yohan Benalouane" matched 2pv25r but nationality differs (Tunisia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\saint-etienne.txt:33: "Amine Linganzi" matched s2vfkj but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\sochaux.txt:11: "Jacques Faty" matched 7hk28w but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2009-10\sochaux.txt:27: "Damien Perquis" matched tfhwgb but nationality differs (Poland vs France). Same person? Pin with id= if not.
+- 2009-10/valenciennes.txt: #14 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\arles-avignon.txt:34: "Franck Dja Djédjé" matched 2b4sfr but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- 2010-11/arles-avignon.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\auxerre.txt:22: "Roy Contout" matched m5am75 but nationality differs (France vs French Guiana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\auxerre.txt:37: "Paul-Georges Ntep" matched 8vwag4 but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\lens.txt:8: "Serge Aurier" matched 7yznsm but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\lens.txt:33: "Geoffrey Kondogbia" matched tgf5tw but nationality differs (Central African Republic vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\lens.txt:49: "Zakarya Bergdich" matched jg2t3t but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- 2010-11/lens.txt: #33 used twice in squad (often a mid-season change)
+- 2010-11/lorient.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\lyon.txt:6: "Gassama" matched 5tj4g4 but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\lyon.txt:30: "Belfodil" matched 6966pm but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\monaco.txt:32: "Nampalys Mendy" matched m8ky87 but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\monaco.txt:46: "Distel Zola" matched pdd3c7 but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- 2010-11/monaco.txt: #9 used twice in squad (often a mid-season change)
+- 2010-11/monaco.txt: #11 used twice in squad (often a mid-season change)
+- 2010-11/monaco.txt: #14 used twice in squad (often a mid-season change)
+- 2010-11/monaco.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\nice.txt:22: "Larrys Mabiala" matched 5p5rj2 but nationality differs (RDC vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\nice.txt:23: "Habib Bamogo" matched mmbxyy but nationality differs (BUR vs Burkina Faso). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\psg.txt:35: "Neeskens Kebano" matched k7kt5q but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\sochaux.txt:21: "Cédric Bakambu" matched n4ady9 but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\sochaux.txt:27: "Damien Perquis" matched tfhwgb but nationality differs (Poland vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\sochaux.txt:30: "Rafaël Dias" matched qxwvn2 but nationality differs (France vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\toulouse.txt:16: "Cheikh M'Bengue" matched m5srdz but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- 2010-11/toulouse.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2010-11\valenciennes.txt:17: "Rémi Gomis" matched 5sazvf but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\ajaccio.txt:8: "Jackson Mendy" matched ctwasx but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\auxerre.txt:9: "Steeven Langil" matched zs7t7x but nationality differs (Martinique vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\auxerre.txt:14: "Willy Boly" matched 2d7sxe but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\auxerre.txt:26: "Roy Contout" matched m5am75 but nationality differs (French Guiana vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\auxerre.txt:35: "Delvin Ndinga" matched mefbn3 but nationality differs (Congo vs République du Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\auxerre.txt:37: "Sébastien Haller" matched 9nda7x but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\auxerre.txt:39: "Paul-Georges Ntep" matched 8vwag4 but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- 2011-12/auxerre.txt: #1 used twice in squad (often a mid-season change)
+- 2011-12/auxerre.txt: #1 used twice in squad (often a mid-season change)
+- 2011-12/auxerre.txt: #1 used twice in squad (often a mid-season change)
+- 2011-12/auxerre.txt: #1 used twice in squad (often a mid-season change)
+- 2011-12/auxerre.txt: #2 used twice in squad (often a mid-season change)
+- 2011-12/auxerre.txt: #2 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\bordeaux.txt:20: "Henri Saivet" matched 4rdr66 but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\brest.txt:11: "Oscar Ewolo" matched 5crkb5 but nationality differs (Congo vs République du Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\brest.txt:27: "Ousmane Coulibaly" matched dpssye but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\caen.txt:10: "Molla Wagué" matched txxder but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\caen.txt:21: "Jerry Vandam" matched 2kjrvm but nationality differs (Ghana vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\caen.txt:24: "Frédéric Bulot" matched ty6p3t but nationality differs (Gabon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\caen.txt:35: "Fayçal Fajr" matched cxxes6 but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- 2011-12/caen.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\dijon.txt:19: "Gaël Kakuta" matched hq4gmt but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- 2011-12/dijon.txt: #7 used twice in squad (often a mid-season change)
+- 2011-12/dijon.txt: #18 used twice in squad (often a mid-season change)
+- 2011-12/evian.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\lorient.txt:7: "Lamine Koné" matched vq3csg but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\lorient.txt:12: "Arnold Mvuemba" matched 463dxc but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- 2011-12/lyon.txt: #8 used twice in squad (often a mid-season change)
+- 2011-12/lyon.txt: #15 used twice in squad (often a mid-season change)
+- 2011-12/lyon.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\montpellier.txt:21: "Karim Aït-Fana" matched e5qzjc but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\nancy.txt:36: "Salif Sané" matched 8fz4qy but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2011-12/nancy.txt: #6 used twice in squad (often a mid-season change)
+- 2011-12/nancy.txt: #8 used twice in squad (often a mid-season change)
+- 2011-12/nancy.txt: #15 used twice in squad (often a mid-season change)
+- 2011-12/nancy.txt: #20 used twice in squad (often a mid-season change)
+- 2011-12/nancy.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\nice.txt:15: "Éric Mouloungui" matched mfyr8z but nationality differs (Gabon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\psg.txt:25: "Jean-Eudes Maurice" matched reqk6f but nationality differs (Haiti vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\psg.txt:33: "Neeskens Kebano" matched k7kt5q but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- 2011-12/psg.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\sochaux.txt:26: "Cédric Bakambu" matched n4ady9 but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\toulouse.txt:8: "Mohamed Fofana" matched grz78k but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\toulouse.txt:22: "Serge Aurier" matched 7yznsm but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- 2011-12/toulouse.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\valenciennes.txt:16: "Rémi Gomis" matched 5sazvf but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2011-12\valenciennes.txt:21: "Kenny Lala" matched c9hpcf but nationality differs (Martinique vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\ajaccio.txt:6: "Ricardo Faty" matched x9ng9h but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\bastia.txt:13: "Wahbi Khazri" matched cgepft but nationality differs (Tunisia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\bastia.txt:17: "Claudio Beauvue" matched hyvrqb but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- 2012-13/bastia.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\brest.txt:14: "Magaye Gueye" matched wv65hv but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\brest.txt:18: "Abel Khaled" matched c9mn96 but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\brest.txt:19: "Alexandre Alphonse" matched vab94c but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\brest.txt:28: "Charlison Benschop" matched rkhdqs but nationality differs (Curaçao vs Netherlands). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\brest.txt:31: "Abdoulwhaid Sissoko" matched t52bdz but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\evian.txt:30: "Youssef Adnane" matched wws94h but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\lille.txt:16: "Adama Soumaoro" matched 34gcpq but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\lille.txt:18: "Djibril Sidibé" matched de9vnn but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\lorient.txt:8: "Lamine Koné" matched vq3csg but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\lorient.txt:28: "Wesley Lautoa" matched nn9xa8 but nationality differs (Mali vs Nouvelle-Calédonie). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\lorient.txt:30: "Rémi Mulumba" matched r9kbsp but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\lyon.txt:19: "Anthony Lopes" matched mt73dy but nationality differs (France vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\lyon.txt:29: "Arnold Mvuemba" matched 463dxc but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\lyon.txt:30: "Rachid Ghezzal" matched 4pedf7 but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\montpellier.txt:21: "Karim Aït-Fana" matched e5qzjc but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\nancy.txt:9: "Yassine Jebbour" matched wdx7bd but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\nancy.txt:24: "Lossémy Karaboué" matched wbbhhm but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\nancy.txt:25: "Marama Vahirua" matched 9bqmpc but nationality differs (France vs Tahiti). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\nancy.txt:26: "Salif Sané" matched 8fz4qy but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2012-13/nancy.txt: #2 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\psg.txt:32: "Granddi Ngoyi" matched 57xykq but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\psg.txt:42: "Jean-Eudes Maurice" matched reqk6f but nationality differs (France vs Haiti). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\rennes.txt:17: "Jean-Armel Kana-Biyik" matched afjsem but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\rennes.txt:26: "Dimitri Foulquier" matched ey2m5q but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\rennes.txt:30: "Abdoulaye Doucouré" matched dj97rn but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\rennes.txt:37: "Abdoulrazak Boukari" matched sj9s7q but nationality differs (France vs Togo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\rennes.txt:39: "Yacine Brahimi" matched e6zr25 but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- 2012-13/rennes.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\saint-etienne.txt:13: "Faouzi Ghoulam" matched 5jeza6 but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\sochaux.txt:11: "Cédric Kanté" matched 9b8wss but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\sochaux.txt:26: "Cédric Bakambu" matched n4ady9 but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\toulouse.txt:7: "Jean-Daniel Akpa Akpro" matched 5q4vg5 but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\toulouse.txt:18: "Adrien Regattin" matched tx3qt4 but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\toulouse.txt:27: "Ali Ahamada" matched 2rsrwp but nationality differs (France vs Comoros). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2012-13\valenciennes.txt:16: "Rémi Gomis" matched 5sazvf but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\ajaccio.txt:12: "Ronald Zubar" matched 25pakr but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\ajaccio.txt:18: "Mehdi Mostefa" matched kjsy55 but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\ajaccio.txt:24: "Salim Arrache" matched tfttxs but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\bastia.txt:11: "Wahbi Khazri" matched cgepft but nationality differs (France vs Tunisia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\bastia.txt:18: "Florian Raspentino" matched b945rc but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\bordeaux.txt:12: "Henri Saivet" matched 4rdr66 but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\bordeaux.txt:22: "Julien Faubert" matched r9hx3j but nationality differs (France vs Martinique). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\bordeaux.txt:26: "Grégory Sertic" matched yf77xy but nationality differs (France vs Croatia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\bordeaux.txt:29: "Kevin Olimpa" matched mpd4n2 but nationality differs (France vs Martinique). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\evian.txt:23: "Youssouf Sabaly" matched 3rvdjn but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\guingamp.txt:12: "Claudio Beauvue" matched hyvrqb but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\lille.txt:13: "Ryan Mendes" matched ncsx5x but nationality differs (Cape Verde vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\lille.txt:21: "Julian Jeanvier" matched kqt5rh but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\lyon.txt:28: "Yassine Benzia" matched 9bkgj4 but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\marseille.txt:13: "Kevin Osei" matched c6xf8y but nationality differs (France vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\marseille.txt:14: "Mario Lemina" matched nxab9e but nationality differs (Gabon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\marseille.txt:35: "Larry Azouni" matched skzk93 but nationality differs (Tunisia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\monaco.txt:22: "Mounir Obbadi" matched 44wg72 but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\monaco.txt:29: "Delvin N'Dinga" matched mefbn3 but nationality differs (République du Congo vs Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\monaco.txt:30: "Geoffrey Kondogbia" matched tgf5tw but nationality differs (Central African Republic vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\monaco.txt:32: "Emmanuel Rivière" matched dmy6mw but nationality differs (France vs Martinique). Same person? Pin with id= if not.
+- 2013-14/monaco.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\nantes.txt:11: "Rémi Gomis" matched 5sazvf but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\psg.txt:46: "Youssouf Sabaly" matched 3rvdjn but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\reims.txt:33: "Johny Placide" matched jwar97 but nationality differs (France vs Haiti). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\rennes.txt:14: "Sadio Diallo" matched cvra4a but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\rennes.txt:27: "Dimitri Foulquier" matched ey2m5q but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- 2013-14/rennes.txt: #12 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\sochaux.txt:26: "Cédric Bakambu" matched n4ady9 but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\toulouse.txt:32: "Ali Ahamada" matched 2rsrwp but nationality differs (Comoros vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\valenciennes.txt:8: "Arthur Masuaku" matched xwbqfa but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2013-14\valenciennes.txt:11: "Tongo Doumbia" matched pxmqj7 but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\bastia.txt:23: "Giovanni Sio" matched kfptdm but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\bordeaux.txt:15: "Grégory Sertić" matched yf77xy but nationality differs (Croatia vs France). Same person? Pin with id= if not.
+- 2014-15/bordeaux.txt: #11 used twice in squad (often a mid-season change)
+- 2014-15/bordeaux.txt: #12 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\caen.txt:8: "Yannick M'Bone" matched j44bkw but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\caen.txt:11: "Sloan Privat" matched cfavr3 but nationality differs (France vs French Guiana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\evian.txt:21: "Youssouf Sabaly" matched 3rvdjn but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\guingamp.txt:18: "Ladislas Douniama" matched bdncb9 but nationality differs (France vs Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\lens.txt:24: "Jean-Philippe Gbamin" matched 3eqfav but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\lille.txt:11: "Sofiane Boufal" matched 6sp2c6 but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\lille.txt:16: "Adama Soumaoro" matched 34gcpq but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\lorient.txt:8: "Mehdi Mostefa" matched kjsy55 but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\lorient.txt:10: "Sadio Diallo" matched cvra4a but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\lorient.txt:24: "Wesley Lautoa" matched nn9xa8 but nationality differs (Nouvelle-Calédonie vs New Caledonia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\lorient.txt:26: "Yoann Wachter" matched qwy8ec but nationality differs (Gabon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\lyon.txt:7: "Mehdi Zeffane" matched zg9scz but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\lyon.txt:27: "Yassine Benzia" matched 9bkgj4 but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\lyon.txt:28: "Maxwel Cornet" matched t35vhj but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\lyon.txt:29: "Arnold Mvuemba" matched 463dxc but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\marseille.txt:21: "Brice Samba" matched 9bhc7f but nationality differs (France vs Congo). Same person? Pin with id= if not.
+- 2014-15/marseille.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\metz.txt:13: "Bouna Sarr" matched xq9jp7 but nationality differs (Senegal vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\monaco.txt:26: "Geoffrey Kondogbia" matched tgf5tw but nationality differs (Central African Republic vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\monaco.txt:32: "Aboubakar Kamara" matched qbhhz6 but nationality differs (Mauritania vs France). Same person? Pin with id= if not.
+- 2014-15/monaco.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\nice.txt:6: "Mouez Hassen" matched e3hxd6 but nationality differs (Tunisia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\nice.txt:8: "Kévin Gomis" matched cmqmpy but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\psg.txt:44: "Youssouf Sabaly" matched 3rvdjn but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\reims.txt:13: "Prince Oniangue" matched 5k8jr4 but nationality differs (République du Congo vs Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\reims.txt:18: "Chris Mavinga" matched 9e4qtv but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\reims.txt:27: "Omenuke Mfulu" matched kvakm5 but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\reims.txt:28: "Christopher Glombard" matched j9e7sx but nationality differs (France vs Martinique). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\reims.txt:34: "Atila Turan" matched bpyysj but nationality differs (France vs Turkey). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\rennes.txt:10: "Paul-Georges Ntep" matched 8vwag4 but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\saint-etienne.txt:33: "Jonathan Bamba" matched ey9pqw but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2014-15\toulouse.txt:26: "Marcel Tisserand" matched vmvxcx but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\angers.txt:6: "Denis Petrić" matched zdpp2v but nationality differs (Slovenia vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\angers.txt:39: "Nicolas Pépé" matched xe9y2k but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\bastia.txt:9: "Seko Fofana" matched 6mgk4x but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\bordeaux.txt:18: "Thomas Touré" matched g9rr25 but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\caen.txt:23: "Hervé Bazile" matched txxbjw but nationality differs (France vs Haiti). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\caen.txt:26: "Ronny Rodelin" matched nsg3mp but nationality differs (France vs Réunion). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\guingamp.txt:17: "Younousse Sankharé" matched nawvqn but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\guingamp.txt:23: "Ludovic Blas" matched z5jesb but nationality differs (Martinique vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\lille.txt:20: "Steeve Elana" matched 4dm6h2 but nationality differs (France vs Martinique). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\lille.txt:39: "Ronny Rodelin" matched nsg3mp but nationality differs (Réunion vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\lille.txt:40: "Ryan Mendes" matched ncsx5x but nationality differs (Portugal vs Cape Verde). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\lille.txt:41: "Serhou Guirassy" matched w6b5ft but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\lorient.txt:14: "Rafidine Abdullah" matched 4n5pbm but nationality differs (France vs Comoros). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\lyon.txt:14: "Claudio Beauvue" matched hyvrqb but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\lyon.txt:16: "Rachid Ghezzal" matched 4pedf7 but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\lyon.txt:30: "Yassine Benzia" matched 9bkgj4 but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\lyon.txt:33: "Arnold Mvuemba" matched 463dxc but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- 2015-16/lyon.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\marseille.txt:6: "Brice Samba" matched 9bhc7f but nationality differs (Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\marseille.txt:40: "Gaël Andonian" matched ttx8mx but nationality differs (France vs Armenia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\monaco.txt:23: "Hélder Costa" matched s9aq9p but nationality differs (Angola vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\monaco.txt:41: "Yhoan Andzouana" matched kyscqx but nationality differs (Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\monaco.txt:46: "Abdou Diallo" matched arayqt but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\monaco.txt:55: "Quentin Ngakoutou" matched 5m2x35 but nationality differs (France vs Central African Republic). Same person? Pin with id= if not.
+- 2015-16/monaco.txt: #9 used twice in squad (often a mid-season change)
+- 2015-16/monaco.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\montpellier.txt:28: "Djamel Bakar" matched qaca4n but nationality differs (France vs Comoros). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\nantes.txt:14: "Yacine Bammou" matched 8hyaeq but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\nantes.txt:17: "Youssouf Sabaly" matched 3rvdjn but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\psg.txt:29: "Youssouf Sabaly" matched 3rvdjn but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\psg.txt:33: "Hervin Ongenda" matched z48cn8 but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\reims.txt:18: "Hassane Kamara" matched e27t4e but nationality differs (Ivory Coast vs Gambia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\reims.txt:23: "Frédéric Bulot" matched ty6p3t but nationality differs (France vs Gabon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\rennes.txt:12: "Paul-Georges Ntep" matched 8vwag4 but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\rennes.txt:32: "Abdoulaye Diallo" matched w6mw8g but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\saint-etienne.txt:39: "Benjamin Karamoko" matched ddajne but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\saint-etienne.txt:40: "Benoît Assou-Ekotto" matched 4jbcmf but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- 2015-16/saint-etienne.txt: #7 used twice in squad (often a mid-season change)
+- 2015-16/saint-etienne.txt: #11 used twice in squad (often a mid-season change)
+- 2015-16/saint-etienne.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\toulouse.txt:10: "Issa Diop" matched xb9zt6 but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\toulouse.txt:29: "Marcel Tisserand" matched vmvxcx but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2015-16\troyes.txt:24: "Lossémy Karaboué" matched wbbhhm but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\angers.txt:25: "Jonathan Bamba" matched ey9pqw but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\angers.txt:36: "Aïssa Laïdouni" matched 28dqtm but nationality differs (Tunisia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\angers.txt:39: "Yoane Wissa" matched azfa2x but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\bordeaux.txt:24: "Youssouf Sabaly" matched 3rvdjn but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\bordeaux.txt:33: "Cédric Yambéré" matched 4khj72 but nationality differs (France vs Central African Republic). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\dijon.txt:22: "Mehdi Abeid" matched jn494q but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\dijon.txt:23: "Frédéric Sammaritano" matched mfn62r but nationality differs (France vs Bretagne). Same person? Pin with id= if not.
+- 2016-17/dijon.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\guingamp.txt:7: "Jordan Ikoko" matched ky3jkp but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\lille.txt:12: "Yassine Benzia" matched 9bkgj4 but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\lorient.txt:37: "Denis Bouanga" matched j56x5a but nationality differs (France vs Gabon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\lorient.txt:43: "Yoann Wachter" matched qwy8ec but nationality differs (France vs Gabon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\lyon.txt:9: "Mouctar Diakhaby" matched 5qn6ft but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\lyon.txt:29: "Maxwel Cornet" matched t35vhj but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- 2016-17/lyon.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\metz.txt:9: "Simon Falette" matched a8j4vy but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\metz.txt:30: "Iván Balliu" matched fm5s2r but nationality differs (Albania vs Spain). Same person? Pin with id= if not.
+- 2016-17/metz.txt: #11 used twice in squad (often a mid-season change)
+- 2016-17/metz.txt: #23 used twice in squad (often a mid-season change)
+- 2016-17/metz.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\monaco.txt:30: "Abdou Diallo" matched arayqt but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\monaco.txt:52: "Quentin Ngakoutou" matched 5m2x35 but nationality differs (Central African Republic vs France). Same person? Pin with id= if not.
+- 2016-17/monaco.txt: #45 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\nancy.txt:23: "Dialo Guidileye" matched k5zcgm but nationality differs (France vs Mauritania). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\nantes.txt:10: "Jules Iloki" matched kpxswg but nationality differs (Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\nantes.txt:16: "Amine Harit" matched grb88v but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\nantes.txt:19: "Anthony Walongwa" matched dwebj3 but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\nice.txt:13: "Albert Rafetraniaina" matched chb2vg but nationality differs (France vs Madagascar). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\nice.txt:22: "Mounir Obbadi" matched 44wg72 but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- 2016-17/nice.txt: #23 used twice in squad (often a mid-season change)
+- 2016-17/nice.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\psg.txt:33: "Hervin Ongenda" matched z48cn8 but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\rennes.txt:31: "Joris Gnagnon" matched 5h27hw but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\saint-etienne.txt:31: "Dylan Saint-Louis" matched e96zk4 but nationality differs (France vs Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2016-17\saint-etienne.txt:33: "Benjamin Karamoko" matched ddajne but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- 2016-17/saint-etienne.txt: #31 used twice in squad (often a mid-season change)
+- 2016-17/saint-etienne.txt: #32 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\angers.txt:8: "Rayan Aït-Nouri" matched qhwxef but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\angers.txt:15: "Gilles Sunu" matched khj8vd but nationality differs (France vs Togo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\caen.txt:23: "Hervé Bazile" matched txxbjw but nationality differs (Haiti vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\caen.txt:33: "Brice Samba" matched 9bhc7f but nationality differs (France vs Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\caen.txt:42: "Yann Karamoh" matched skbnbb but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\dijon.txt:12: "Frédéric Sammaritano" matched mfn62r but nationality differs (Bretagne vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\dijon.txt:26: "Dylan Bahamboula" matched ajpp57 but nationality differs (France vs Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\guingamp.txt:15: "Abdoul Razzagui Camara" matched sez79j but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\guingamp.txt:17: "Yeni Ngbakoto" matched qtr3ed but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\guingamp.txt:32: "Denis Petrić" matched zdpp2v but nationality differs (Serbia vs Slovenia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\lille.txt:14: "Yassine Benzia" matched 9bkgj4 but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\lille.txt:29: "Fodé Ballo-Touré" matched jnr633 but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\lyon.txt:9: "Mouctar Diakhaby" matched 5qn6ft but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\lyon.txt:24: "Amine Gouiri" matched ezav4k but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- 2017-18/lyon.txt: #16 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\metz.txt:24: "Opa Nguette" matched 4b64hm but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\metz.txt:34: "Matthieu Dossevi" matched vx845g but nationality differs (France vs Togo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\metz.txt:44: "Farid Boulaya" matched w9nh8w but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- 2017-18/metz.txt: #1 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #6 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #7 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #8 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #9 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #10 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #11 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #12 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #14 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #16 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #17 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #18 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #19 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #20 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #21 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #22 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #24 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #26 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #27 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #28 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #29 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #30 used twice in squad (often a mid-season change)
+- 2017-18/metz.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\monaco.txt:35: "Moussa Sylla" matched fw22ne but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- 2017-18/monaco.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\nice.txt:31: "Albert Rafetraniaina" matched chb2vg but nationality differs (Madagascar vs France). Same person? Pin with id= if not.
+- 2017-18/psg.txt: #38 used twice in squad (often a mid-season change)
+- 2017-18/psg.txt: #40 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\rennes.txt:12: "Theoson Siebatcheu" matched b74ff8 but nationality differs (United States vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\saint-etienne.txt:13: "Paul-Georges Ntep" matched 8vwag4 but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\saint-etienne.txt:20: "Jonathan Bamba" matched ey9pqw but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\saint-etienne.txt:21: "Saidy Janko" matched z9he6w but nationality differs (Gambia vs Switzerland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\saint-etienne.txt:38: "Benjamin Karamoko" matched ddajne but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- 2017-18/saint-etienne.txt: #7 used twice in squad (often a mid-season change)
+- 2017-18/saint-etienne.txt: #31 used twice in squad (often a mid-season change)
+- 2017-18/saint-etienne.txt: #32 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\strasbourg.txt:6: "Dimitri Foulquier" matched ey2m5q but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\strasbourg.txt:15: "Idriss Saadi" matched 2sw9yr but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\strasbourg.txt:20: "Alexandre Oukidja" matched vp33sd but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\strasbourg.txt:22: "Stéphane Bahoken" matched tp5bea but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\strasbourg.txt:30: "Bingourou Kamara" matched epv2vj but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2017-18\strasbourg.txt:34: "Kévin Zohi" matched px9b2y but nationality differs (Mali vs Ivory Coast). Same person? Pin with id= if not.
+- 2017-18/strasbourg.txt: #33 used twice in squad (often a mid-season change)
+- 2017-18/toulouse.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\amiens.txt:26: "Jordan Lefort" matched c6ns64 but nationality differs (Mauritania vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\angers.txt:16: "Wilfried Kanga" matched rdjcj3 but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\bordeaux.txt:33: "Josh Maja" matched hwsy4f but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- 2018-19/bordeaux.txt: #8 used twice in squad (often a mid-season change)
+- 2018-19/bordeaux.txt: #19 used twice in squad (often a mid-season change)
+- 2018-19/bordeaux.txt: #24 used twice in squad (often a mid-season change)
+- 2018-19/bordeaux.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\caen.txt:15: "Claudio Beauvue" matched hyvrqb but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\caen.txt:30: "Brice Samba" matched 9bhc7f but nationality differs (Congo vs France). Same person? Pin with id= if not.
+- 2018-19/dijon.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\lille.txt:18: "Jonathan Bamba" matched ey9pqw but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\lyon.txt:19: "Jérémy Morel" matched qtajgf but nationality differs (France vs Madagascar). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\lyon.txt:30: "Oumar Solet" matched hckbyv but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- 2018-19/lyon.txt: #9 used twice in squad (often a mid-season change)
+- 2018-19/lyon.txt: #25 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\monaco.txt:41: "Moussa Sylla" matched fw22ne but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\monaco.txt:42: "Wilson Isidor" matched 5pyrv5 but nationality differs (Haiti vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\monaco.txt:43: "Sofiane Diop" matched bzdw53 but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\monaco.txt:67: "Pierre-Daniel N'Guinda" matched rntheh but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- 2018-19/monaco.txt: #11 used twice in squad (often a mid-season change)
+- 2018-19/monaco.txt: #14 used twice in squad (often a mid-season change)
+- 2018-19/monaco.txt: #15 used twice in squad (often a mid-season change)
+- 2018-19/monaco.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\nantes.txt:23: "Randal Kolo" matched dn34dp but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\nantes.txt:36: "Santy Ngom" matched 6ym53a but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\nantes.txt:41: "Imran Louza" matched apm8ks but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- 2018-19/nantes.txt: #5 used twice in squad (often a mid-season change)
+- 2018-19/nantes.txt: #5 used twice in squad (often a mid-season change)
+- 2018-19/nantes.txt: #11 used twice in squad (often a mid-season change)
+- 2018-19/nantes.txt: #27 used twice in squad (often a mid-season change)
+- 2018-19/nantes.txt: #34 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\nice.txt:6: "Mouez Hassen" matched e3hxd6 but nationality differs (France vs Tunisia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\reims.txt:22: "Thomas Fontaine" matched fpfydr but nationality differs (France vs Madagascar). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\reims.txt:33: "Boulaye Dia" matched rqzds4 but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\rennes.txt:14: "Jordan Siebatcheu" matched b74ff8 but nationality differs (United States vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\rennes.txt:16: "M'Baye Niang" matched 27ke2e but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\saint-etienne.txt:44: "Jorginho" matched etcj47 but nationality differs (Portugal vs Guinea-Bissau). Same person? Pin with id= if not.
+- 2018-19/saint-etienne.txt: #8 used twice in squad (often a mid-season change)
+- 2018-19/saint-etienne.txt: #16 used twice in squad (often a mid-season change)
+- 2018-19/saint-etienne.txt: #32 used twice in squad (often a mid-season change)
+- 2018-19/saint-etienne.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\strasbourg.txt:33: "Kévin Lucien Zohi" matched px9b2y but nationality differs (Ivory Coast vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2018-19\toulouse.txt:17: "John Bostock" matched mtwd4z but nationality differs (England vs Trinidad and Tobago). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\amiens.txt:14: "Serhou Guirassy" matched w6b5ft but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\angers.txt:14: "Wilfried Kanga" matched rdjcj3 but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\angers.txt:21: "Sada Thioub" matched yy4qzz but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\angers.txt:27: "Mathias Pereira Lage" matched zaz242 but nationality differs (France vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\bordeaux.txt:15: "Josh Maja" matched hwsy4f but nationality differs (England vs Nigeria). Same person? Pin with id= if not.
+- 2019-20/bordeaux.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\brest.txt:19: "Donovan Léon" matched xvangk but nationality differs (France vs French Guiana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\lille.txt:17: "Jonathan Bamba" matched ey9pqw but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- 2019-20/lille.txt: #20 used twice in squad (often a mid-season change)
+- 2019-20/lyon.txt: #17 used twice in squad (often a mid-season change)
+- 2019-20/marseille.txt: #1 used twice in squad (often a mid-season change)
+- 2019-20/marseille.txt: #34 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\monaco.txt:22: "Adama Traoré" matched 6hycx5 but nationality differs (Mali vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\monaco.txt:31: "Moussa Sylla" matched fw22ne but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\monaco.txt:48: "Pelé" matched 7rksk4 but nationality differs (Guinea vs Guinea-Bissau). Same person? Pin with id= if not.
+- 2019-20/monaco.txt: #7 used twice in squad (often a mid-season change)
+- 2019-20/monaco.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\montpellier.txt:13: "Andy Delort" matched v6vdpq but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\montpellier.txt:19: "Bilal Boutobba" matched nfmac2 but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\montpellier.txt:30: "Amir Adouyev" matched j9mphx but nationality differs (France vs Russia). Same person? Pin with id= if not.
+- 2019-20/montpellier.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\nantes.txt:21: "Samuel Moutoussamy" matched xd9cgk but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\nantes.txt:41: "Randal Kolo" matched dn34dp but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\nice.txt:9: "Adrien Tameze" matched asra7s but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\nice.txt:14: "Adam Ounas" matched n5kxdv but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\nice.txt:35: "Evann Guessand" matched qbyc7v but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\psg.txt:36: "Adil Aouchiche" matched ejmd7x but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- 2019-20/psg.txt: #16 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\reims.txt:16: "Boulaye Dia" matched rqzds4 but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\reims.txt:17: "Hassane Kamara" matched e27t4e but nationality differs (Gambia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\reims.txt:24: "Tristan Dingomé" matched ejard3 but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\reims.txt:25: "Moreto Cassamá" matched gfhyxq but nationality differs (Portugal vs Guinea-Bissau). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\reims.txt:31: "Yehvann Diouf" matched hxsqpx but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\reims.txt:33: "Nathanaël Mbuku" matched 5hw9xw but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- 2019-20/reims.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\rennes.txt:13: "Jordan Siebatcheu" matched b74ff8 but nationality differs (United States vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\rennes.txt:41: "Lilian Brassier" matched tswh28 but nationality differs (Togo vs France). Same person? Pin with id= if not.
+- 2019-20/strasbourg.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\toulouse.txt:25: "Moussa Diarra" matched cbtmtb but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\toulouse.txt:31: "Amine Adli" matched fyr4nr but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2019-20\toulouse.txt:38: "John Bostock" matched mtwd4z but nationality differs (Trinidad and Tobago vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\angers.txt:10: "Enzo Ebosse" matched 357yca but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\angers.txt:28: "Mathias Pereira Lage" matched zaz242 but nationality differs (France vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\brest.txt:8: "Lilian Brassier" matched tswh28 but nationality differs (Togo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\dijon.txt:11: "Pape Cheikh Diop" matched qyvje2 but nationality differs (Spain vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\dijon.txt:13: "Éric Ebimbe" matched mj9zxt but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\dijon.txt:30: "Aboubakar Kamara" matched qbhhz6 but nationality differs (France vs Mauritania). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\lens.txt:12: "Seko Fofana" matched 6mgk4x but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\lens.txt:24: "Cheick Traoré" matched 7gbcsh but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\lens.txt:25: "Massadio Haïdara" matched c4gbnt but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\lens.txt:37: "Ismaël Boura" matched m7nmqe but nationality differs (Comoros vs France). Same person? Pin with id= if not.
+- 2020-21/lens.txt: #9 used twice in squad (often a mid-season change)
+- 2020-21/lens.txt: #19 used twice in squad (often a mid-season change)
+- 2020-21/lens.txt: #35 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\lille.txt:11: "Jonathan Bamba" matched ey9pqw but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\lorient.txt:11: "Stéphane Diarra" matched rykbd7 but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\lorient.txt:20: "Houboulang Mendes" matched 9875md but nationality differs (Guinea-Bissau vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\lorient.txt:22: "Yoane Wissa" matched azfa2x but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- 2020-21/lyon.txt: #3 used twice in squad (often a mid-season change)
+- 2020-21/lyon.txt: #17 used twice in squad (often a mid-season change)
+- 2020-21/lyon.txt: #20 used twice in squad (often a mid-season change)
+- 2020-21/lyon.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\marseille.txt:21: "Bouna Sarr" matched xq9jp7 but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\marseille.txt:27: "Pape Gueye" matched e4tffg but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2020-21/marseille.txt: #8 used twice in squad (often a mid-season change)
+- 2020-21/marseille.txt: #17 used twice in squad (often a mid-season change)
+- 2020-21/marseille.txt: #29 used twice in squad (often a mid-season change)
+- 2020-21/marseille.txt: #34 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\metz.txt:39: "Georges Mikautadze" matched ytm3hg but nationality differs (Georgia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\monaco.txt:6: "Fodé Ballo-Touré" matched jnr633 but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\montpellier.txt:24: "Elye Wahi" matched 4z7nxd but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\nimes.txt:15: "Mattéo Ahlinvi" matched 6fg67z but nationality differs (France vs Benin). Same person? Pin with id= if not.
+- 2020-21/psg.txt: #30 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\reims.txt:18: "Nathanaël Mbuku" matched 5hw9xw but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\reims.txt:31: "Ilan Kebbal" matched pmcgze but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\reims.txt:32: "Logan Costa" matched vmefyf but nationality differs (Cape Verde vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\rennes.txt:15: "Serhou Guirassy" matched w6b5ft but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\rennes.txt:16: "Theoson Siebatcheu" matched b74ff8 but nationality differs (United States vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\rennes.txt:32: "Lilian Brassier" matched tswh28 but nationality differs (Togo vs France). Same person? Pin with id= if not.
+- 2020-21/rennes.txt: #7 used twice in squad (often a mid-season change)
+- 2020-21/rennes.txt: #9 used twice in squad (often a mid-season change)
+- 2020-21/rennes.txt: #16 used twice in squad (often a mid-season change)
+- 2020-21/rennes.txt: #24 used twice in squad (often a mid-season change)
+- 2020-21/rennes.txt: #32 used twice in squad (often a mid-season change)
+- 2020-21/rennes.txt: #35 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\saint-etienne.txt:20: "Adil Aouchiche" matched ejmd7x but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- 2020-21/saint-etienne.txt: #14 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\strasbourg.txt:19: "Jean-Ricner Bellegarde" matched 7xw8np but nationality differs (Haiti vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\strasbourg.txt:25: "Alexander Djiku" matched 3k4tef but nationality differs (France vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2020-21\strasbourg.txt:31: "Bingourou Kamara" matched epv2vj but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\angers.txt:9: "Enzo Ebosse" matched 357yca but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\angers.txt:27: "Mathias Pereira Lage" matched zaz242 but nationality differs (France vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\brest.txt:8: "Lilian Brassier" matched tswh28 but nationality differs (Togo vs France). Same person? Pin with id= if not.
+- 2021-22/brest.txt: #11 used twice in squad (often a mid-season change)
+- 2021-22/brest.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\clermont.txt:7: "Cédric Hountondji" matched zbj28e but nationality differs (France vs Benin). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\lens.txt:21: "Ismaël Boura" matched m7nmqe but nationality differs (France vs Comoros). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\lens.txt:25: "Simon Banza" matched 7yy935 but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- 2021-22/lens.txt: #15 used twice in squad (often a mid-season change)
+- 2021-22/lens.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\lille.txt:12: "Jonathan Bamba" matched ey9pqw but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- 2021-22/lille.txt: #10 used twice in squad (often a mid-season change)
+- 2021-22/lille.txt: #11 used twice in squad (often a mid-season change)
+- 2021-22/lyon.txt: #20 used twice in squad (often a mid-season change)
+- 2021-22/lyon.txt: #27 used twice in squad (often a mid-season change)
+- 2021-22/lyon.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\marseille.txt:6: "Simon Ngapandouetnbu" matched bd2cpg but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- 2021-22/marseille.txt: #7 used twice in squad (often a mid-season change)
+- 2021-22/marseille.txt: #9 used twice in squad (often a mid-season change)
+- 2021-22/marseille.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\metz.txt:28: "Manuel Cabit" matched d2px6a but nationality differs (France vs Martinique). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\metz.txt:47: "Sofiane Alakouch" matched atzgbh but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\metz.txt:49: "Warren Tchimbembé" matched bq945w but nationality differs (France vs Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\montpellier.txt:26: "Elye Wahi" matched 4z7nxd but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- 2021-22/montpellier.txt: #9 used twice in squad (often a mid-season change)
+- 2021-22/montpellier.txt: #10 used twice in squad (often a mid-season change)
+- 2021-22/montpellier.txt: #22 used twice in squad (often a mid-season change)
+- 2021-22/montpellier.txt: #34 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\nice.txt:18: "Hassane Kamara" matched e27t4e but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\nice.txt:23: "Mario Lemina" matched nxab9e but nationality differs (France vs Gabon). Same person? Pin with id= if not.
+- 2021-22/nice.txt: #7 used twice in squad (often a mid-season change)
+- 2021-22/nice.txt: #14 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\psg.txt:31: "Éric Junior Dina Ebimbe" matched mj9zxt but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\psg.txt:39: "Ismaël Gharbi" matched 7j67nb but nationality differs (Tunisia vs France). Same person? Pin with id= if not.
+- 2021-22/psg.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\reims.txt:15: "Nathanaël Mbuku" matched 5hw9xw but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\rennes.txt:16: "Junior Kadile" matched dqcvec but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\rennes.txt:26: "Warmed Omari" matched 3q2pyg but nationality differs (Comoros vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\rennes.txt:39: "James Léa Siliki" matched 7kpdan but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- 2021-22/rennes.txt: #10 used twice in squad (often a mid-season change)
+- 2021-22/rennes.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\saint-etienne.txt:20: "Adil Aouchiche" matched ejmd7x but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\saint-etienne.txt:28: "Bakary Sako" matched rdvdnk but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\strasbourg.txt:30: "Habib Diarra" matched 62q3hq but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\strasbourg.txt:36: "Marvin Senaya" matched j8n8g9 but nationality differs (Ghana vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2021-22\troyes.txt:11: "Yoann Touzghar" matched av9cbt but nationality differs (France vs Tunisia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\ajaccio.txt:23: "Cédric Avinel" matched mwd7nn but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\angers.txt:15: "Himad Abdelli" matched x3bsrb but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\angers.txt:22: "Ulrick Eneme Ella" matched mteyc7 but nationality differs (France vs Gabon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\angers.txt:29: "Ousmane Camara" matched 8rxp37 but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\angers.txt:35: "Yan Valery" matched s3pymd but nationality differs (France vs Tunisia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\auxerre.txt:16: "Akim Zedadka" matched c967k3 but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\auxerre.txt:20: "Kays Ruiz-Atil" matched e2wshe but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\auxerre.txt:25: "Julian Jeanvier" matched kqt5rh but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\auxerre.txt:34: "Théo De Percin" matched 7mv8c9 but nationality differs (France vs Martinique). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\auxerre.txt:35: "Elisha Owusu" matched 3gtvt5 but nationality differs (France vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\auxerre.txt:43: "Clément Akpa" matched n4snnw but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\brest.txt:8: "Lilian Brassier" matched tswh28 but nationality differs (Togo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\brest.txt:28: "Mathias Pereira Lage" matched zaz242 but nationality differs (France vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\clermont.txt:22: "Baïla Diallo" matched bnr92y but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\clermont.txt:26: "Jérémie Bela" matched bvw49b but nationality differs (France vs Angola). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\clermont.txt:29: "Mory Diaw" matched sxr766 but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\lens.txt:31: "Rémy Labeau" matched v56xkv but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- 2022-23/lille.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\lorient.txt:12: "Adil Aouchiche" matched ejmd7x but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\lyon.txt:11: "Amin Sarr" matched h9q7y2 but nationality differs (France vs Sweden). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\lyon.txt:13: "Houssem Aouar" matched qp72sf but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\lyon.txt:32: "Mamadou Sarr" matched dc6jdg but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2022-23/lyon.txt: #7 used twice in squad (often a mid-season change)
+- 2022-23/lyon.txt: #10 used twice in squad (often a mid-season change)
+- 2022-23/lyon.txt: #11 used twice in squad (often a mid-season change)
+- 2022-23/lyon.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\marseille.txt:6: "Simon Ngapandouetnbu" matched bd2cpg but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- 2022-23/marseille.txt: #8 used twice in squad (often a mid-season change)
+- 2022-23/marseille.txt: #9 used twice in squad (often a mid-season change)
+- 2022-23/marseille.txt: #18 used twice in squad (often a mid-season change)
+- 2022-23/marseille.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\monaco.txt:16: "Ismail Jakobs" matched 5v7rvy but nationality differs (Germany vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\monaco.txt:32: "Eliesse Ben Seghir" matched thyr47 but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\montpellier.txt:24: "Yanis Guermouche" matched 7nek6x but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\montpellier.txt:25: "Elye Wahi" matched 4z7nxd but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\nantes.txt:24: "Denis Petrić" matched zdpp2v but nationality differs (Slovenia vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\nice.txt:14: "Amine Gouiri" matched ezav4k but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\nice.txt:31: "Antoine Mendy" matched hg2zhp but nationality differs (Senegal vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\nice.txt:32: "Badredine Bouanani" matched p2zv4j but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\nice.txt:33: "Reda Belahyane" matched hvt3dn but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- 2022-23/nice.txt: #10 used twice in squad (often a mid-season change)
+- 2022-23/nice.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\psg.txt:30: "Ismaël Gharbi" matched 7j67nb but nationality differs (Tunisia vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\psg.txt:42: "Éric Junior Dina Ebimbe" matched mj9zxt but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- 2022-23/psg.txt: #8 used twice in squad (often a mid-season change)
+- 2022-23/psg.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\rennes.txt:21: "Amine Gouiri" matched ezav4k but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\rennes.txt:25: "Warmed Omari" matched 3q2pyg but nationality differs (Comoros vs France). Same person? Pin with id= if not.
+- 2022-23/rennes.txt: #9 used twice in squad (often a mid-season change)
+- 2022-23/rennes.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\strasbourg.txt:27: "Nordine Kandil" matched h4vkbq but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- 2022-23/toulouse.txt: #13 used twice in squad (often a mid-season change)
+- 2022-23/toulouse.txt: #15 used twice in squad (often a mid-season change)
+- 2022-23/toulouse.txt: #19 used twice in squad (often a mid-season change)
+- 2022-23/toulouse.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2022-23\troyes.txt:35: "Yasser Larouci" matched jreca9 but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\brest.txt:7: "Lilian Brassier" matched tswh28 but nationality differs (Togo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\brest.txt:26: "Mathias Pereira Lage" matched zaz242 but nationality differs (France vs Portugal). Same person? Pin with id= if not.
+- 2023-24/brest.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\clermont.txt:13: "Bilal Boutobba" matched nfmac2 but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\clermont.txt:38: "Ouparine Djoco" matched yhywpf but nationality differs (France vs Guinea-Bissau). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\clermont.txt:40: "Yadaly Diaby" matched zmpcxf but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\le-havre.txt:18: "Kandet Diawara" matched bdge9n but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\le-havre.txt:25: "Josué Casimir" matched 926t4r but nationality differs (Haiti vs Guadeloupe). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\le-havre.txt:28: "Simon Ebonog" matched zrvwps but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\le-havre.txt:36: "Abdoulaye Touré" matched xx9b8c but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\lens.txt:11: "Elye Wahi" matched 4z7nxd but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\lens.txt:24: "Nampalys Mendy" matched m8ky87 but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\lens.txt:37: "Mamadou Camara" matched p27m7w but nationality differs (Senegal vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\lens.txt:38: "Rémy Labeau" matched v56xkv but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\lyon.txt:11: "Amin Sarr" matched h9q7y2 but nationality differs (France vs Sweden). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\lyon.txt:25: "Diego Moreira" matched rxrz6s but nationality differs (Belgium vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\lyon.txt:33: "Mamadou Sarr" matched dc6jdg but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2023-24/lyon.txt: #7 used twice in squad (often a mid-season change)
+- 2023-24/lyon.txt: #11 used twice in squad (often a mid-season change)
+- 2023-24/lyon.txt: #17 used twice in squad (often a mid-season change)
+- 2023-24/marseille.txt: #6 used twice in squad (often a mid-season change)
+- 2023-24/marseille.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\metz.txt:25: "Christophe Hérelle" matched 4dpgre but nationality differs (France vs Martinique). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\montpellier.txt:9: "Modibo Sagnan" matched eq6s2c but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\montpellier.txt:18: "Dimitry Bertaud" matched 9xsezt but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\nantes.txt:7: "Jean-Kévin Duverne" matched 3pm734 but nationality differs (France vs Haiti). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\nantes.txt:14: "Marcus Coco" matched ne3ge2 but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\nantes.txt:26: "Denis Petrić" matched zdpp2v but nationality differs (Serbia vs Slovenia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\nice.txt:10: "Jérémie Boga" matched 6zajaa but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\nice.txt:13: "Sofiane Diop" matched bzdw53 but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\nice.txt:28: "Evann Guessand" matched qbyc7v but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\nice.txt:32: "Antoine Mendy" matched hg2zhp but nationality differs (Italy vs France). Same person? Pin with id= if not.
+- 2023-24/nice.txt: #32 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\psg.txt:43: "Ilyes Housni" matched 38fgts but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\psg.txt:44: "Ismaël Gharbi" matched 7j67nb but nationality differs (Tunisia vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\rennes.txt:13: "Amine Gouiri" matched ezav4k but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\rennes.txt:19: "Warmed Omari" matched 3q2pyg but nationality differs (Comoros vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\strasbourg.txt:25: "Ibrahima Sissoko" matched 52v5ef but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2023-24\toulouse.txt:19: "Yanis Begraoui" matched qnn4cp but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\angers.txt:13: "Himad Abdelli" matched x3bsrb but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\angers.txt:32: "Yahia Fofana" matched btys54 but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\auxerre.txt:6: "Gabriel Osho" matched 8qcp4f but nationality differs (England vs Nigeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\auxerre.txt:28: "Théo De Percin" matched 7mv8c9 but nationality differs (Martinique vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\auxerre.txt:31: "Clément Akpa" matched n4snnw but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\brest.txt:24: "Mathias Pereira Lage" matched zaz242 but nationality differs (France vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\brest.txt:36: "Lilian Brassier" matched tswh28 but nationality differs (Togo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\le-havre.txt:33: "Kandet Diawara" matched bdge9n but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\lens.txt:32: "Rémy Labeau Lascary" matched v56xkv but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- 2024-25/lille.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\lyon.txt:22: "Moussa Niakhaté" matched 6kav72 but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- 2024-25/lyon.txt: #1 used twice in squad (often a mid-season change)
+- 2024-25/lyon.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\marseille.txt:14: "Elye Wahi" matched 4z7nxd but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\marseille.txt:15: "Mason Greenwood" matched znsg2z but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\marseille.txt:23: "Lilian Brassier" matched tswh28 but nationality differs (Togo vs France). Same person? Pin with id= if not.
+- 2024-25/marseille.txt: #9 used twice in squad (often a mid-season change)
+- 2024-25/marseille.txt: #22 used twice in squad (often a mid-season change)
+- 2024-25/monaco.txt: #8 used twice in squad (often a mid-season change)
+- 2024-25/monaco.txt: #14 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\montpellier.txt:23: "Khalil Fayad" matched qw6r3n but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\nice.txt:26: "Antoine Mendy" matched hg2zhp but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\nice.txt:34: "Aliou Baldé" matched dyqejj but nationality differs (Senegal vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\rennes.txt:9: "Lilian Brassier" matched tswh28 but nationality differs (Togo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\saint-etienne.txt:28: "Aïmen Moueffek" matched tx7ytk but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\strasbourg.txt:7: "Andrew Omobamidele" matched zj5g5f but nationality differs (Republic of Ireland vs République d'Irlande). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\strasbourg.txt:21: "Habib Diarra" matched 62q3hq but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2024-25\strasbourg.txt:24: "Mamadou Sarr" matched dc6jdg but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2024-25/toulouse.txt: #10 used twice in squad (often a mid-season change)
+- 2024-25/toulouse.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\auxerre.txt:9: "Josué Casimir" matched 926t4r but nationality differs (Guadeloupe vs Haiti). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\auxerre.txt:22: "Lamine Sy" matched 7tfx4q but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\le-havre.txt:21: "Simon Ebonog" matched zrvwps but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\le-havre.txt:26: "Kenny Quetant" matched kh8khh but nationality differs (Haiti vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\lens.txt:25: "Ismaëlo Ganiou" matched naemac but nationality differs (France vs Burkina Faso). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\lens.txt:27: "Arthur Masuaku" matched xwbqfa but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\lens.txt:32: "Rayan Fofana" matched 8ae28d but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\lens.txt:37: "Angelo Fulgini" matched 7zzc5y but nationality differs (France vs New Caledonia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\lens.txt:46: "Rémy Labeau Lascary" matched v56xkv but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\lille.txt:11: "Matias Fernandez-Pardo" matched 8rzegr but nationality differs (Spain vs Belgium). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\lille.txt:32: "Ayyoub Bouaddi" matched 3w3p59 but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- 2025-26/lille.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\lorient.txt:13: "Noah Cadiou" matched 8k4w8k but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\lyon.txt:29: "Mathys De Carvalho" matched pxzk87 but nationality differs (France vs Portugal). Same person? Pin with id= if not.
+- 2025-26/lyon.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\marseille.txt:15: "Mason Greenwood" matched znsg2z but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- 2025-26/marseille.txt: #6 used twice in squad (often a mid-season change)
+- 2025-26/marseille.txt: #8 used twice in squad (often a mid-season change)
+- 2025-26/marseille.txt: #17 used twice in squad (often a mid-season change)
+- 2025-26/marseille.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\nantes.txt:13: "Bahereba Guirassy" matched v6ga6d but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\nantes.txt:20: "Mohamed Kaba" matched pfza26 but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\nantes.txt:21: "Mathieu Acapandié" matched r6npjp but nationality differs (France vs Madagascar). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\nice.txt:12: "Sofiane Diop" matched bzdw53 but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\nice.txt:13: "Elye Wahi" matched 4z7nxd but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\nice.txt:24: "Kaïl Boudache" matched y6yc3h but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\nice.txt:25: "Antoine Mendy" matched hg2zhp but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\nice.txt:33: "Yehvann Diouf" matched hxsqpx but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\paris-fc.txt:13: "Ilan Kebbal" matched pmcgze but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\paris-fc.txt:19: "Adama Camara" matched zkgazr but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\psg.txt:29: "Ibrahim Mbaye" matched j5jfp5 but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\rennes.txt:6: "Lilian Brassier" matched tswh28 but nationality differs (Togo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\strasbourg.txt:7: "Andrew Omobamidele" matched zj5g5f but nationality differs (République d'Irlande vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2025-26\strasbourg.txt:11: "Diego Moreira" matched rxrz6s but nationality differs (Portugal vs Belgium). Same person? Pin with id= if not.
+- 2025-26/toulouse.txt: #21 used twice in squad (often a mid-season change)
+- 2025-26/toulouse.txt: #37 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\angers.txt:8: "Ousmane Camara" matched 8rxp37 but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\angers.txt:21: "Jordan Lefort" matched c6ns64 but nationality differs (France vs Mauritania). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\auxerre.txt:21: "Lamine Sy" matched 7tfx4q but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\auxerre.txt:23: "Marvin Senaya" matched j8n8g9 but nationality differs (France vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\brest.txt:28: "Kenny Lala" matched c9hpcf but nationality differs (France vs Martinique). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\le-havre.txt:25: "Rayan Fofana" matched 8ae28d but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\le-mans.txt:31: "Yasser Larouci" matched jreca9 but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\lens.txt:26: "Ismaëlo Ganiou" matched naemac but nationality differs (Burkina Faso vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\lens.txt:28: "Junior Kadile" matched dqcvec but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\lorient.txt:10: "Noah Cadiou" matched 8k4w8k but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\lyon.txt:25: "Kaïl Boudache" matched y6yc3h but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\monaco.txt:19: "Stanis Idumbo" matched khdjdr but nationality differs (Belgium vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\nice.txt:11: "Sofiane Diop" matched bzdw53 but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\nice.txt:19: "Nathan Ngoumou" matched d4vg8s but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\nice.txt:20: "Antoine Mendy" matched hg2zhp but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\paris-fc.txt:19: "Adama Camara" matched zkgazr but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\ligue-1\2026-27\rennes.txt:10: "Ludovic Blas" matched z5jesb but nationality differs (France vs Martinique). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1993-94\chelsea.txt:11: "Frank Sinclair" matched 7v68gc but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1993-94\chelsea.txt:35: "Muzzy Izzet" matched dw5wyt but nationality differs (Turkey vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1993-94\coventry-city.txt:27: "Leigh Jenkinson" matched 42dx5g but nationality differs (Wales vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1993-94\leeds-united.txt:24: "Kevin Sharp" matched r6zz55 but nationality differs (England vs Canada). Same person? Pin with id= if not.
+- 1993-94/leeds-united.txt: #14 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1993-94\liverpool.txt:26: "Dominic Matteo" matched xvnne4 but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1993-94\newcastle-united.txt:10: "Ruel Fox" matched rf2a3j but nationality differs (Montserrat vs England). Same person? Pin with id= if not.
+- 1993-94/newcastle-united.txt: #5 used twice in squad (often a mid-season change)
+- 1993-94/newcastle-united.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1993-94\norwich-city.txt:23: "Andy Johnson" matched dhwc2a but nationality differs (Wales vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1993-94\norwich-city.txt:30: "Ade Akinbiyi" matched sh8p36 but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- 1993-94/southampton.txt: #1 used twice in squad (often a mid-season change)
+- 1993-94/southampton.txt: #4 used twice in squad (often a mid-season change)
+- 1993-94/southampton.txt: #8 used twice in squad (often a mid-season change)
+- 1993-94/tottenham-hotspur.txt: #8 used twice in squad (often a mid-season change)
+- 1993-94/tottenham-hotspur.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1993-94\wimbledon.txt:8: "Vinnie Jones" matched hjvw48 but nationality differs (Wales vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1993-94\wimbledon.txt:12: "Robbie Earle" matched 7cwtvd but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1993-94\wimbledon.txt:23: "Marcus Gayle" matched b3nap2 but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1993-94\wimbledon.txt:26: "Neil Sullivan" matched fqd42p but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- 1994-95/aston-villa.txt: #2 used twice in squad (often a mid-season change)
+- 1994-95/aston-villa.txt: #14 used twice in squad (often a mid-season change)
+- 1994-95/aston-villa.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1994-95\crystal-palace.txt:28: "George Ndah" matched jk456h but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1994-95\liverpool.txt:29: "Tony Warner" matched 8g29nz but nationality differs (Trinidad and Tobago vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1994-95\newcastle-united.txt:9: "Ruel Fox" matched rf2a3j but nationality differs (England vs Montserrat). Same person? Pin with id= if not.
+- 1994-95/newcastle-united.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1994-95\nottingham-forest.txt:22: "Kingsley Black" matched sbw4rn but nationality differs (England vs Northern Ireland). Same person? Pin with id= if not.
+- 1994-95/nottingham-forest.txt: #19 used twice in squad (often a mid-season change)
+- 1994-95/nottingham-forest.txt: #20 used twice in squad (often a mid-season change)
+- 1994-95/nottingham-forest.txt: #30 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1994-95\sheffield-wednesday.txt:7: "Ian Nolan" matched 5zzvqw but nationality differs (Northern Ireland vs England). Same person? Pin with id= if not.
+- 1994-95/southampton.txt: #2 used twice in squad (often a mid-season change)
+- 1994-95/southampton.txt: #9 used twice in squad (often a mid-season change)
+- 1994-95/southampton.txt: #16 used twice in squad (often a mid-season change)
+- 1994-95/southampton.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1994-95\west-ham-united.txt:35: "Don Hutchison" matched gsb7dw but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- 1994-95/west-ham-united.txt: #3 used twice in squad (often a mid-season change)
+- 1994-95/west-ham-united.txt: #8 used twice in squad (often a mid-season change)
+- 1994-95/west-ham-united.txt: #16 used twice in squad (often a mid-season change)
+- 1994-95/west-ham-united.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1994-95\wimbledon.txt:8: "Vinnie Jones" matched hjvw48 but nationality differs (England vs Wales). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1994-95\wimbledon.txt:37: "Jason Euell" matched p8q635 but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1994-95\wimbledon.txt:39: "Jon Goodman" matched bkt76m but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\aston-villa.txt:13: "Savo Milošević" matched 3n3vth but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- 1995-96/aston-villa.txt: #15 used twice in squad (often a mid-season change)
+- 1995-96/blackburn-rovers.txt: #14 used twice in squad (often a mid-season change)
+- 1995-96/blackburn-rovers.txt: #22 used twice in squad (often a mid-season change)
+- 1995-96/blackburn-rovers.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\bolton-wanderers.txt:5: "Keith Branagan" matched 4vf2hx but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\coventry-city.txt:39: "Leigh Jenkinson" matched 42dx5g but nationality differs (England vs Wales). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\leeds-united.txt:24: "Kevin Sharp" matched r6zz55 but nationality differs (Canada vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\leeds-united.txt:31: "Andy Gray" matched hfs3vb but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\newcastle-united.txt:17: "Shaka Hislop" matched xan4be but nationality differs (Trinidad and Tobago vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\newcastle-united.txt:31: "Ruel Fox" matched rf2a3j but nationality differs (Montserrat vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\nottingham-forest.txt:20: "Kingsley Black" matched sbw4rn but nationality differs (Northern Ireland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\queens-park-rangers.txt:24: "Nigel Quashie" matched fm2dpm but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- 1995-96/queens-park-rangers.txt: #12 used twice in squad (often a mid-season change)
+- 1995-96/queens-park-rangers.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\sheffield-wednesday.txt:7: "Ian Nolan" matched 5zzvqw but nationality differs (England vs Northern Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\sheffield-wednesday.txt:16: "Dejan Stefanović" matched vt23b4 but nationality differs (Serbia vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\sheffield-wednesday.txt:22: "Darko Kovačević" matched pajc8b but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- 1995-96/southampton.txt: #19 used twice in squad (often a mid-season change)
+- 1995-96/southampton.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\tottenham-hotspur.txt:12: "Ruel Fox" matched rf2a3j but nationality differs (England vs Montserrat). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\tottenham-hotspur.txt:22: "Andy Turner" matched q882rb but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1995-96\west-ham-united.txt:20: "Don Hutchison" matched gsb7dw but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- 1995-96/west-ham-united.txt: #16 used twice in squad (often a mid-season change)
+- 1995-96/west-ham-united.txt: #25 used twice in squad (often a mid-season change)
+- 1996-97/arsenal.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1996-97\aston-villa.txt:13: "Savo Milošević" matched 3n3vth but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1996-97\chelsea.txt:25: "Frank Sinclair" matched 7v68gc but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1996-97\coventry-city.txt:17: "Paul Telfer" matched tc44wd but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- 1996-97/coventry-city.txt: #16 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1996-97\derby-county.txt:9: "Darryl Powell" matched htwq2b but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1996-97\derby-county.txt:20: "Paul Trollope" matched 2rch8d but nationality differs (Wales vs England). Same person? Pin with id= if not.
+- 1996-97/everton.txt: #17 used twice in squad (often a mid-season change)
+- 1996-97/leeds-united.txt: #17 used twice in squad (often a mid-season change)
+- 1996-97/leeds-united.txt: #30 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1996-97\leicester-city.txt:11: "Muzzy Izzet" matched dw5wyt but nationality differs (England vs Turkey). Same person? Pin with id= if not.
+- 1996-97/liverpool.txt: #3 used twice in squad (often a mid-season change)
+- 1996-97/middlesbrough.txt: #7 used twice in squad (often a mid-season change)
+- 1996-97/middlesbrough.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1996-97\newcastle-united.txt:18: "Shaka Hislop" matched xan4be but nationality differs (England vs Trinidad and Tobago). Same person? Pin with id= if not.
+- 1996-97/sheffield-wednesday.txt: #8 used twice in squad (often a mid-season change)
+- 1996-97/southampton.txt: #8 used twice in squad (often a mid-season change)
+- 1996-97/southampton.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1996-97\tottenham-hotspur.txt:26: "Neale Fenn" matched 26q84r but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1996-97\tottenham-hotspur.txt:41: "Andy Turner" matched q882rb but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1996-97\west-ham-united.txt:29: "Mark Bowen" matched f6szbe but nationality differs (Wales vs England). Same person? Pin with id= if not.
+- 1996-97/west-ham-united.txt: #9 used twice in squad (often a mid-season change)
+- 1996-97/west-ham-united.txt: #10 used twice in squad (often a mid-season change)
+- 1996-97/west-ham-united.txt: #11 used twice in squad (often a mid-season change)
+- 1996-97/west-ham-united.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1996-97\wimbledon.txt:5: "Neil Sullivan" matched fqd42p but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1996-97\wimbledon.txt:10: "Ben Thatcher" matched g2avk5 but nationality differs (Wales vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1996-97\wimbledon.txt:12: "Robbie Earle" matched 7cwtvd but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1996-97\wimbledon.txt:18: "Jon Goodman" matched bkt76m but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1997-98\aston-villa.txt:13: "Savo Milošević" matched 3n3vth but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1997-98\aston-villa.txt:30: "Darren Byfield" matched njpx9v but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- 1997-98/aston-villa.txt: #24 used twice in squad (often a mid-season change)
+- 1997-98/aston-villa.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1997-98\coventry-city.txt:19: "Paul Telfer" matched tc44wd but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1997-98\coventry-city.txt:24: "George Boateng" matched 2wqs8m but nationality differs (Netherlands vs Ghana). Same person? Pin with id= if not.
+- 1997-98/coventry-city.txt: #15 used twice in squad (often a mid-season change)
+- 1997-98/coventry-city.txt: #16 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1997-98\crystal-palace.txt:41: "Clinton Morrison" matched e93sjt but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- 1997-98/crystal-palace.txt: #4 used twice in squad (often a mid-season change)
+- 1997-98/crystal-palace.txt: #11 used twice in squad (often a mid-season change)
+- 1997-98/crystal-palace.txt: #12 used twice in squad (often a mid-season change)
+- 1997-98/crystal-palace.txt: #15 used twice in squad (often a mid-season change)
+- 1997-98/crystal-palace.txt: #17 used twice in squad (often a mid-season change)
+- 1997-98/crystal-palace.txt: #18 used twice in squad (often a mid-season change)
+- 1997-98/crystal-palace.txt: #27 used twice in squad (often a mid-season change)
+- 1997-98/crystal-palace.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1997-98\derby-county.txt:9: "Darryl Powell" matched htwq2b but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1997-98\derby-county.txt:36: "Paul Trollope" matched 2rch8d but nationality differs (England vs Wales). Same person? Pin with id= if not.
+- 1997-98/everton.txt: #7 used twice in squad (often a mid-season change)
+- 1997-98/everton.txt: #10 used twice in squad (often a mid-season change)
+- 1997-98/everton.txt: #15 used twice in squad (often a mid-season change)
+- 1997-98/sheffield-wednesday.txt: #15 used twice in squad (often a mid-season change)
+- 1997-98/sheffield-wednesday.txt: #20 used twice in squad (often a mid-season change)
+- 1997-98/sheffield-wednesday.txt: #21 used twice in squad (often a mid-season change)
+- 1997-98/sheffield-wednesday.txt: #22 used twice in squad (often a mid-season change)
+- 1997-98/sheffield-wednesday.txt: #27 used twice in squad (often a mid-season change)
+- 1997-98/southampton.txt: #4 used twice in squad (often a mid-season change)
+- 1997-98/southampton.txt: #13 used twice in squad (often a mid-season change)
+- 1997-98/southampton.txt: #14 used twice in squad (often a mid-season change)
+- 1997-98/southampton.txt: #17 used twice in squad (often a mid-season change)
+- 1997-98/southampton.txt: #18 used twice in squad (often a mid-season change)
+- 1997-98/southampton.txt: #20 used twice in squad (often a mid-season change)
+- 1997-98/southampton.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1997-98\tottenham-hotspur.txt:41: "Peter Gain" matched 22ej3k but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- 1997-98/west-ham-united.txt: #8 used twice in squad (often a mid-season change)
+- 1997-98/west-ham-united.txt: #13 used twice in squad (often a mid-season change)
+- 1997-98/west-ham-united.txt: #24 used twice in squad (often a mid-season change)
+- 1997-98/west-ham-united.txt: #30 used twice in squad (often a mid-season change)
+- 1997-98/west-ham-united.txt: #30 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1997-98\wimbledon.txt:18: "Marcus Gayle" matched b3nap2 but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1997-98\wimbledon.txt:33: "Damien Francis" matched esqm8z but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- 1997-98/wimbledon.txt: #10 used twice in squad (often a mid-season change)
+- 1997-98/wimbledon.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1998-99\arsenal.txt:30: "Kaba Diawara" matched 4jqq4p but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1998-99\aston-villa.txt:27: "Darren Byfield" matched njpx9v but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- 1998-99/aston-villa.txt: #6 used twice in squad (often a mid-season change)
+- 1998-99/aston-villa.txt: #10 used twice in squad (often a mid-season change)
+- 1998-99/aston-villa.txt: #24 used twice in squad (often a mid-season change)
+- 1998-99/aston-villa.txt: #26 used twice in squad (often a mid-season change)
+- 1998-99/blackburn-rovers.txt: #14 used twice in squad (often a mid-season change)
+- 1998-99/blackburn-rovers.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1998-99\charlton-athletic.txt:19: "Mark Bowen" matched f6szbe but nationality differs (England vs Wales). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1998-99\charlton-athletic.txt:26: "Kevin Lisbie" matched t9hvbr but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- 1998-99/chelsea.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1998-99\coventry-city.txt:19: "George Boateng" matched 2wqs8m but nationality differs (Ghana vs Netherlands). Same person? Pin with id= if not.
+- 1998-99/coventry-city.txt: #9 used twice in squad (often a mid-season change)
+- 1998-99/coventry-city.txt: #9 used twice in squad (often a mid-season change)
+- 1998-99/coventry-city.txt: #13 used twice in squad (often a mid-season change)
+- 1998-99/coventry-city.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1998-99\liverpool.txt:21: "Sean Dundee" matched 8qsgxj but nationality differs (Germany vs South Africa). Same person? Pin with id= if not.
+- 1998-99/liverpool.txt: #4 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1998-99\middlesbrough.txt:34: "Jason Gavin" matched v7pf33 but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1998-99\nottingham-forest.txt:13: "Andy Johnson" matched dhwc2a but nationality differs (England vs Wales). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1998-99\nottingham-forest.txt:29: "Andy Gray" matched hfs3vb but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- 1998-99/sheffield-wednesday.txt: #12 used twice in squad (often a mid-season change)
+- 1998-99/sheffield-wednesday.txt: #25 used twice in squad (often a mid-season change)
+- 1998-99/southampton.txt: #4 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1998-99\tottenham-hotspur.txt:42: "Neale Fenn" matched 26q84r but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1998-99\tottenham-hotspur.txt:43: "Peter Gain" matched 22ej3k but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- 1998-99/tottenham-hotspur.txt: #4 used twice in squad (often a mid-season change)
+- 1998-99/tottenham-hotspur.txt: #5 used twice in squad (often a mid-season change)
+- 1998-99/west-ham-united.txt: #10 used twice in squad (often a mid-season change)
+- 1998-99/west-ham-united.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1998-99\wimbledon.txt:37: "Patrick Agyemang" matched yd7s8x but nationality differs (Ghana vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1999-00\arsenal.txt:31: "Rhys Weston" matched nep7kh but nationality differs (England vs Wales). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1999-00\aston-villa.txt:28: "Jlloyd Samuel" matched a3wsd7 but nationality differs (Trinidad and Tobago vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1999-00\bradford-city.txt:38: "Darren Moore" matched evzrey but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- 1999-00/coventry-city.txt: #7 used twice in squad (often a mid-season change)
+- 1999-00/coventry-city.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1999-00\leicester-city.txt:23: "Pegguy Arphexad" matched 3ycyyw but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1999-00\liverpool.txt:27: "Djimi Traoré" matched c6t88s but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1999-00\middlesbrough.txt:30: "Robbie Stockdale" matched qj2sbm but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- 1999-00/southampton.txt: #10 used twice in squad (often a mid-season change)
+- 1999-00/southampton.txt: #21 used twice in squad (often a mid-season change)
+- 1999-00/southampton.txt: #26 used twice in squad (often a mid-season change)
+- 1999-00/sunderland.txt: #4 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1999-00\tottenham-hotspur.txt:22: "Ruel Fox" matched rf2a3j but nationality differs (Montserrat vs England). Same person? Pin with id= if not.
+- 1999-00/tottenham-hotspur.txt: #12 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\1999-00\west-ham-united.txt:18: "Frédéric Kanouté" matched hfe3c9 but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2000-01\arsenal.txt:34: "Rhys Weston" matched nep7kh but nationality differs (Wales vs England). Same person? Pin with id= if not.
+- 2000-01/arsenal.txt: #38 used twice in squad (often a mid-season change)
+- 2000-01/bradford-city.txt: #2 used twice in squad (often a mid-season change)
+- 2000-01/bradford-city.txt: #5 used twice in squad (often a mid-season change)
+- 2000-01/bradford-city.txt: #9 used twice in squad (often a mid-season change)
+- 2000-01/bradford-city.txt: #19 used twice in squad (often a mid-season change)
+- 2000-01/chelsea.txt: #19 used twice in squad (often a mid-season change)
+- 2000-01/coventry-city.txt: #5 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2000-01\ipswich-town.txt:23: "Keith Branagan" matched 4vf2hx but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2000-01\leeds-united.txt:24: "Dominic Matteo" matched xvnne4 but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2000-01\leicester-city.txt:23: "Ade Akinbiyi" matched sh8p36 but nationality differs (England vs Nigeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2000-01\liverpool.txt:31: "Djimi Traoré" matched c6t88s but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- 2000-01/manchester-city.txt: #12 used twice in squad (often a mid-season change)
+- 2000-01/manchester-city.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2000-01\middlesbrough.txt:31: "Robbie Stockdale" matched qj2sbm but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2000-01\newcastle-united.txt:26: "Shola Ameobi" matched cqy7nm but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- 2000-01/southampton.txt: #24 used twice in squad (often a mid-season change)
+- 2000-01/sunderland.txt: #2 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2000-01\tottenham-hotspur.txt:34: "Ruel Fox" matched rf2a3j but nationality differs (England vs Montserrat). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2000-01\west-ham-united.txt:18: "Frédéric Kanouté" matched hfe3c9 but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- 2001-02/blackburn-rovers.txt: #9 used twice in squad (often a mid-season change)
+- 2001-02/blackburn-rovers.txt: #14 used twice in squad (often a mid-season change)
+- 2001-02/blackburn-rovers.txt: #17 used twice in squad (often a mid-season change)
+- 2001-02/blackburn-rovers.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2001-02\charlton-athletic.txt:30: "Kevin Lisbie" matched t9hvbr but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- 2001-02/derby-county.txt: #7 used twice in squad (often a mid-season change)
+- 2001-02/derby-county.txt: #7 used twice in squad (often a mid-season change)
+- 2001-02/derby-county.txt: #20 used twice in squad (often a mid-season change)
+- 2001-02/derby-county.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2001-02\fulham.txt:28: "Calum Willock" matched hhvmwn but nationality differs (Saint Kitts and Nevis vs England). Same person? Pin with id= if not.
+- 2001-02/leeds-united.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2001-02\liverpool.txt:34: "Djimi Traoré" matched c6t88s but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- 2001-02/liverpool.txt: #9 used twice in squad (often a mid-season change)
+- 2001-02/manchester-united.txt: #6 used twice in squad (often a mid-season change)
+- 2001-02/middlesbrough.txt: #10 used twice in squad (often a mid-season change)
+- 2001-02/middlesbrough.txt: #14 used twice in squad (often a mid-season change)
+- 2001-02/newcastle-united.txt: #7 used twice in squad (often a mid-season change)
+- 2001-02/southampton.txt: #6 used twice in squad (often a mid-season change)
+- 2001-02/southampton.txt: #29 used twice in squad (often a mid-season change)
+- 2001-02/sunderland.txt: #4 used twice in squad (often a mid-season change)
+- 2001-02/sunderland.txt: #7 used twice in squad (often a mid-season change)
+- 2001-02/sunderland.txt: #16 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2001-02\tottenham-hotspur.txt:10: "Goran Bunjevcevic" matched mz3drx but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2001-02\west-ham-united.txt:16: "Frédéric Kanouté" matched hfe3c9 but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- 2002-03/aston-villa.txt: #6 used twice in squad (often a mid-season change)
+- 2002-03/aston-villa.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2002-03\birmingham-city.txt:22: "Clinton Morrison" matched e93sjt but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- 2002-03/birmingham-city.txt: #21 used twice in squad (often a mid-season change)
+- 2002-03/birmingham-city.txt: #25 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2002-03\blackburn-rovers.txt:33: "Jay McEveley" matched 4bn5fq but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- 2002-03/leeds-united.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2002-03\liverpool.txt:23: "Pegguy Arphexad" matched 3ycyyw but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2002-03\liverpool.txt:33: "Djimi Traoré" matched c6t88s but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2002-03\manchester-city.txt:15: "Jon Macken" matched svhnva but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2002-03\middlesbrough.txt:31: "Jason Gavin" matched v7pf33 but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- 2002-03/middlesbrough.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2002-03\newcastle-united.txt:25: "Shola Ameobi" matched cqy7nm but nationality differs (England vs Nigeria). Same person? Pin with id= if not.
+- 2002-03/sunderland.txt: #22 used twice in squad (often a mid-season change)
+- 2002-03/sunderland.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2002-03\tottenham-hotspur.txt:9: "Goran Bunjevčević" matched mz3drx but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2002-03\tottenham-hotspur.txt:20: "Ben Thatcher" matched g2avk5 but nationality differs (England vs Wales). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2002-03\west-bromwich-albion.txt:9: "Darren Moore" matched evzrey but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2002-03\west-ham-united.txt:18: "Frédéric Kanouté" matched hfe3c9 but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- 2002-03/west-ham-united.txt: #5 used twice in squad (often a mid-season change)
+- 2003-04/arsenal.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2003-04\aston-villa.txt:7: "Jlloyd Samuel" matched a3wsd7 but nationality differs (England vs Trinidad and Tobago). Same person? Pin with id= if not.
+- 2003-04/birmingham-city.txt: #9 used twice in squad (often a mid-season change)
+- 2003-04/birmingham-city.txt: #15 used twice in squad (often a mid-season change)
+- 2003-04/blackburn-rovers.txt: #18 used twice in squad (often a mid-season change)
+- 2003-04/everton.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2003-04\fulham.txt:31: "Zesh Rehman" matched q2exgn but nationality differs (Pakistan vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2003-04\fulham.txt:38: "Calum Willock" matched hhvmwn but nationality differs (England vs Saint Kitts and Nevis). Same person? Pin with id= if not.
+- 2003-04/fulham.txt: #7 used twice in squad (often a mid-season change)
+- 2003-04/fulham.txt: #8 used twice in squad (often a mid-season change)
+- 2003-04/leeds-united.txt: #15 used twice in squad (often a mid-season change)
+- 2003-04/leicester-city.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2003-04\liverpool.txt:23: "Djimi Traoré" matched c6t88s but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- 2003-04/manchester-city.txt: #1 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2003-04\manchester-united.txt:33: "Phil Bardsley" matched 9spz6q but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2003-04\middlesbrough.txt:33: "James Morrison" matched 5y2sx3 but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2003-04\portsmouth.txt:7: "Dejan Stefanović" matched vt23b4 but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2003-04\portsmouth.txt:15: "Nigel Quashie" matched fm2dpm but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- 2003-04/portsmouth.txt: #31 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2003-04\wolverhampton-wanderers.txt:12: "c" matched x6fc43 but nationality differs (Germany vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2003-04\wolverhampton-wanderers.txt:22: "George Ndah" matched jk456h but nationality differs (England vs Nigeria). Same person? Pin with id= if not.
+- 2003-04/wolverhampton-wanderers.txt: #20 used twice in squad (often a mid-season change)
+- 2003-04/wolverhampton-wanderers.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2004-05\arsenal.txt:34: "Quincy Owusu-Abeyie" matched mrys74 but nationality differs (Ghana vs Netherlands). Same person? Pin with id= if not.
+- 2004-05/aston-villa.txt: #14 used twice in squad (often a mid-season change)
+- 2004-05/birmingham-city.txt: #7 used twice in squad (often a mid-season change)
+- 2004-05/birmingham-city.txt: #8 used twice in squad (often a mid-season change)
+- 2004-05/birmingham-city.txt: #9 used twice in squad (often a mid-season change)
+- 2004-05/birmingham-city.txt: #14 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2004-05\blackburn-rovers.txt:38: "Alex Bruce" matched ha8q2r but nationality differs (Northern Ireland vs England). Same person? Pin with id= if not.
+- 2004-05/blackburn-rovers.txt: #15 used twice in squad (often a mid-season change)
+- 2004-05/blackburn-rovers.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2004-05\charlton-athletic.txt:12: "Jason Euell" matched p8q635 but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2004-05\chelsea.txt:15: "Mateja Kežman" matched bzhvyz but nationality differs (Serbia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2004-05\crystal-palace.txt:15: "Mikele Leigertwood" matched 7gvgdb but nationality differs (Antigua and Barbuda vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2004-05\crystal-palace.txt:22: "Emmerson Boyce" matched adzf84 but nationality differs (Barbados vs England). Same person? Pin with id= if not.
+- 2004-05/fulham.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2004-05\manchester-city.txt:12: "Jon Macken" matched svhnva but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2004-05\newcastle-united.txt:25: "Shola Ameobi" matched cqy7nm but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2004-05\norwich-city.txt:22: "Damien Francis" matched esqm8z but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2004-05\southampton.txt:19: "Danny Higginbotham" matched pr97ck but nationality differs (England vs Gibraltar). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2004-05\southampton.txt:25: "Leon Best" matched ttpmxs but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2004-05\tottenham-hotspur.txt:16: "Mounir El Hamdaoui" matched emntej but nationality differs (Morocco vs Netherlands). Same person? Pin with id= if not.
+- 2004-05/tottenham-hotspur.txt: #12 used twice in squad (often a mid-season change)
+- 2004-05/tottenham-hotspur.txt: #15 used twice in squad (often a mid-season change)
+- 2004-05/tottenham-hotspur.txt: #19 used twice in squad (often a mid-season change)
+- 2004-05/tottenham-hotspur.txt: #21 used twice in squad (often a mid-season change)
+- 2004-05/west-bromwich-albion.txt: #12 used twice in squad (often a mid-season change)
+- 2005-06/arsenal.txt: #25 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2005-06\aston-villa.txt:7: "Jlloyd Samuel" matched a3wsd7 but nationality differs (Trinidad and Tobago vs England). Same person? Pin with id= if not.
+- 2005-06/aston-villa.txt: #11 used twice in squad (often a mid-season change)
+- 2005-06/aston-villa.txt: #16 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2005-06\birmingham-city.txt:28: "Alex Bruce" matched ha8q2r but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2005-06\birmingham-city.txt:38: "Sone Aluko" matched bqbct9 but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- 2005-06/birmingham-city.txt: #8 used twice in squad (often a mid-season change)
+- 2005-06/blackburn-rovers.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2005-06\fulham.txt:29: "Tony Warner" matched 8g29nz but nationality differs (England vs Trinidad and Tobago). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2005-06\fulham.txt:35: "Zesh Rehman" matched q2exgn but nationality differs (England vs Pakistan). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2005-06\liverpool.txt:40: "Carl Medjani" matched 79g7pc but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- 2005-06/liverpool.txt: #5 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2005-06\manchester-united.txt:18: "Nemanja Vidić" matched 84c97b but nationality differs (Serbia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- 2005-06/middlesbrough.txt: #2 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2005-06\portsmouth.txt:21: "Ognjen Koroman" matched xwcntk but nationality differs (Serbia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2005-06\portsmouth.txt:22: "Franck Songo'o" matched 5jqfjh but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2005-06\sunderland.txt:18: "Nyron Nosworthy" matched gkf5sc but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- 2005-06/sunderland.txt: #4 used twice in squad (often a mid-season change)
+- 2005-06/tottenham-hotspur.txt: #8 used twice in squad (often a mid-season change)
+- 2005-06/tottenham-hotspur.txt: #9 used twice in squad (often a mid-season change)
+- 2005-06/west-ham-united.txt: #2 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\arsenal.txt:33: "Armand Traoré" matched xkgejz but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2006-07/blackburn-rovers.txt: #9 used twice in squad (often a mid-season change)
+- 2006-07/charlton-athletic.txt: #22 used twice in squad (often a mid-season change)
+- 2006-07/fulham.txt: #11 used twice in squad (often a mid-season change)
+- 2006-07/fulham.txt: #23 used twice in squad (often a mid-season change)
+- 2006-07/fulham.txt: #25 used twice in squad (often a mid-season change)
+- 2006-07/liverpool.txt: #2 used twice in squad (often a mid-season change)
+- 2006-07/manchester-city.txt: #3 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\manchester-united.txt:17: "Nemanja Vidić" matched 84c97b but nationality differs (Serbia and Montenegro vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\manchester-united.txt:30: "Ryan Shawcross" matched 3qjmjf but nationality differs (England vs Wales). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\newcastle-united.txt:46: "Garra Dembélé" matched kf58h7 but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- 2006-07/newcastle-united.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\portsmouth.txt:8: "Dejan Stefanović" matched vt23b4 but nationality differs (Serbia and Montenegro vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\portsmouth.txt:19: "Ognjen Koroman" matched xwcntk but nationality differs (Serbia and Montenegro vs Serbia). Same person? Pin with id= if not.
+- 2006-07/portsmouth.txt: #6 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\reading.txt:30: "Simon Cox" matched 2dsaja but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\reading.txt:33: "Alex Pearce" matched hy9vhb but nationality differs (Republic of Ireland vs Scotland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\sheffield-united.txt:21: "David Sommeil" matched gsw785 but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\sheffield-united.txt:28: "Mikele Leigertwood" matched 7gvgdb but nationality differs (England vs Antigua and Barbuda). Same person? Pin with id= if not.
+- 2006-07/sheffield-united.txt: #7 used twice in squad (often a mid-season change)
+- 2006-07/sheffield-united.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\tottenham-hotspur.txt:32: "Benoît Assou-Ekotto" matched 4jbcmf but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\watford.txt:29: "Adrian Mariappa" matched 5fckte but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\watford.txt:40: "Cédric Avinel" matched mwd7nn but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- 2006-07/watford.txt: #15 used twice in squad (often a mid-season change)
+- 2006-07/watford.txt: #25 used twice in squad (often a mid-season change)
+- 2006-07/watford.txt: #31 used twice in squad (often a mid-season change)
+- 2006-07/watford.txt: #32 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\west-ham-united.txt:8: "Tyrone Mears" matched g6yv5f but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- 2006-07/west-ham-united.txt: #2 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2006-07\wigan-athletic.txt:23: "Emmerson Boyce" matched adzf84 but nationality differs (England vs Barbados). Same person? Pin with id= if not.
+- 2006-07/wigan-athletic.txt: #2 used twice in squad (often a mid-season change)
+- 2006-07/wigan-athletic.txt: #8 used twice in squad (often a mid-season change)
+- 2006-07/wigan-athletic.txt: #15 used twice in squad (often a mid-season change)
+- 2006-07/wigan-athletic.txt: #20 used twice in squad (often a mid-season change)
+- 2006-07/wigan-athletic.txt: #22 used twice in squad (often a mid-season change)
+- 2006-07/wigan-athletic.txt: #25 used twice in squad (often a mid-season change)
+- 2007-08/birmingham-city.txt: #16 used twice in squad (often a mid-season change)
+- 2007-08/birmingham-city.txt: #19 used twice in squad (often a mid-season change)
+- 2007-08/blackburn-rovers.txt: #8 used twice in squad (often a mid-season change)
+- 2007-08/bolton-wanderers.txt: #15 used twice in squad (often a mid-season change)
+- 2007-08/bolton-wanderers.txt: #25 used twice in squad (often a mid-season change)
+- 2007-08/chelsea.txt: #2 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2007-08\derby-county.txt:8: "Jay McEveley" matched 4bn5fq but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2007-08\derby-county.txt:24: "Tyrone Mears" matched g6yv5f but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2007-08\derby-county.txt:26: "Giles Barnes" matched 5b4zge but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- 2007-08/everton.txt: #15 used twice in squad (often a mid-season change)
+- 2007-08/manchester-city.txt: #20 used twice in squad (often a mid-season change)
+- 2007-08/middlesbrough.txt: #32 used twice in squad (often a mid-season change)
+- 2007-08/newcastle-united.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2007-08\portsmouth.txt:7: "Lucien Aubey" matched 9jc5qn but nationality differs (Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2007-08\portsmouth.txt:33: "Asmir Begović" matched 9kvf5w but nationality differs (Bosnia and Herzegovina vs Canada). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2007-08\portsmouth.txt:34: "Franck Songo'o" matched 5jqfjh but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2007-08\portsmouth.txt:35: "Frank Songo'o" matched 5jqfjh but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- 2007-08/portsmouth.txt: #6 used twice in squad (often a mid-season change)
+- 2007-08/portsmouth.txt: #14 used twice in squad (often a mid-season change)
+- 2007-08/reading.txt: #19 used twice in squad (often a mid-season change)
+- 2007-08/sunderland.txt: #14 used twice in squad (often a mid-season change)
+- 2007-08/sunderland.txt: #20 used twice in squad (often a mid-season change)
+- 2007-08/sunderland.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2007-08\tottenham-hotspur.txt:19: "Kevin-Prince Boateng" matched y9qmva but nationality differs (Ghana vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2007-08\west-ham-united.txt:25: "Julien Faubert" matched r9hx3j but nationality differs (Martinique vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\arsenal.txt:12: "Eduardo" matched pzygk8 but nationality differs (Croatia vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\arsenal.txt:22: "Johan Djourou" matched ww49qg but nationality differs (Switzerland vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\arsenal.txt:30: "Amaury Bischoff" matched vzy657 but nationality differs (Portugal vs France). Same person? Pin with id= if not.
+- 2008-09/bolton-wanderers.txt: #18 used twice in squad (often a mid-season change)
+- 2008-09/chelsea.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\everton.txt:28: "Lukas Jutkiewicz" matched fpgcyb but nationality differs (England vs Poland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\fulham.txt:11: "Giles Barnes" matched 5b4zge but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\fulham.txt:39: "Neil Etheridge" matched k52qnr but nationality differs (Philippines vs England). Same person? Pin with id= if not.
+- 2008-09/fulham.txt: #7 used twice in squad (often a mid-season change)
+- 2008-09/fulham.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\manchester-united.txt:44: "James Chester" matched n84emw but nationality differs (Wales vs England). Same person? Pin with id= if not.
+- 2008-09/manchester-united.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\newcastle-united.txt:34: "Dionatan Teixeira" matched 7kk9xp but nationality differs (Slovakia vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\portsmouth.txt:21: "Arnold Mvuemba" matched 463dxc but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\portsmouth.txt:32: "Asmir Begović" matched 9kvf5w but nationality differs (Canada vs Bosnia and Herzegovina). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\stoke-city.txt:7: "Danny Higginbotham" matched pr97ck but nationality differs (Gibraltar vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\stoke-city.txt:21: "Ryan Shawcross" matched 3qjmjf but nationality differs (Wales vs England). Same person? Pin with id= if not.
+- 2008-09/stoke-city.txt: #8 used twice in squad (often a mid-season change)
+- 2008-09/stoke-city.txt: #22 used twice in squad (often a mid-season change)
+- 2008-09/stoke-city.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\sunderland.txt:10: "Nyron Nosworthy" matched gkf5sc but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\sunderland.txt:55: "Michael Liddle" matched d4b3yj but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- 2008-09/sunderland.txt: #12 used twice in squad (often a mid-season change)
+- 2008-09/sunderland.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\tottenham-hotspur.txt:23: "Adel Taarabt" matched n2bbpr but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- 2008-09/tottenham-hotspur.txt: #9 used twice in squad (often a mid-season change)
+- 2008-09/tottenham-hotspur.txt: #21 used twice in squad (often a mid-season change)
+- 2008-09/tottenham-hotspur.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\west-bromwich-albion.txt:29: "James Morrison" matched 5y2sx3 but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\west-bromwich-albion.txt:34: "Marc-Antoine Fortuné" matched 88pdwj but nationality differs (France vs French Guiana). Same person? Pin with id= if not.
+- 2008-09/west-bromwich-albion.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2008-09\west-ham-united.txt:28: "Julien Faubert" matched r9hx3j but nationality differs (Martinique vs France). Same person? Pin with id= if not.
+- 2008-09/west-ham-united.txt: #3 used twice in squad (often a mid-season change)
+- 2008-09/west-ham-united.txt: #10 used twice in squad (often a mid-season change)
+- 2008-09/wigan-athletic.txt: #5 used twice in squad (often a mid-season change)
+- 2008-09/wigan-athletic.txt: #8 used twice in squad (often a mid-season change)
+- 2008-09/wigan-athletic.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2009-10\arsenal.txt:13: "Eduardo" matched pzygk8 but nationality differs (Brazil vs Croatia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2009-10\arsenal.txt:42: "Gilles Sunu" matched khj8vd but nationality differs (Togo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2009-10\aston-villa.txt:32: "Ciaran Clark" matched dazbkh but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- 2009-10/birmingham-city.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2009-10\blackburn-rovers.txt:17: "Amine Linganzi" matched s2vfkj but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2009-10\bolton-wanderers.txt:7: "Jlloyd Samuel" matched a3wsd7 but nationality differs (England vs Trinidad and Tobago). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2009-10\chelsea.txt:33: "Gaël Kakuta" matched hq4gmt but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- 2009-10/everton.txt: #5 used twice in squad (often a mid-season change)
+- 2009-10/everton.txt: #23 used twice in squad (often a mid-season change)
+- 2009-10/fulham.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2009-10\portsmouth.txt:35: "Matt Ritchie" matched tpx6s4 but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2009-10\portsmouth.txt:45: "Quincy Owusu-Abeyie" matched mrys74 but nationality differs (Netherlands vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2009-10\stoke-city.txt:38: "Matthew Lund" matched 6qzavj but nationality differs (Northern Ireland vs England). Same person? Pin with id= if not.
+- 2009-10/stoke-city.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2009-10\sunderland.txt:7: "Phil Bardsley" matched 9spz6q but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2009-10\sunderland.txt:42: "Michael Liddle" matched d4b3yj but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- 2009-10/sunderland.txt: #4 used twice in squad (often a mid-season change)
+- 2009-10/sunderland.txt: #6 used twice in squad (often a mid-season change)
+- 2009-10/sunderland.txt: #7 used twice in squad (often a mid-season change)
+- 2009-10/sunderland.txt: #15 used twice in squad (often a mid-season change)
+- 2009-10/sunderland.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2009-10\west-ham-united.txt:27: "Julien Faubert" matched r9hx3j but nationality differs (Martinique vs France). Same person? Pin with id= if not.
+- 2009-10/west-ham-united.txt: #19 used twice in squad (often a mid-season change)
+- 2009-10/west-ham-united.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2009-10\wolverhampton-wanderers.txt:11: "c" matched x6fc43 but nationality differs (Germany vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2009-10\wolverhampton-wanderers.txt:26: "Ronald Zubar" matched 25pakr but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- 2009-10/wolverhampton-wanderers.txt: #25 used twice in squad (often a mid-season change)
+- 2009-10/wolverhampton-wanderers.txt: #34 used twice in squad (often a mid-season change)
+- 2009-10/wolverhampton-wanderers.txt: #35 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\arsenal.txt:31: "Emmanuel Frimpong" matched s9azv5 but nationality differs (Ghana vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\aston-villa.txt:24: "Ciaran Clark" matched dazbkh but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\aston-villa.txt:37: "Daniel Johnson" matched hjdtyf but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- 2010-11/birmingham-city.txt: #11 used twice in squad (often a mid-season change)
+- 2010-11/birmingham-city.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\blackpool.txt:26: "Matt Phillips" matched e9e48d but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- 2010-11/blackpool.txt: #33 used twice in squad (often a mid-season change)
+- 2010-11/bolton-wanderers.txt: #15 used twice in squad (often a mid-season change)
+- 2010-11/bolton-wanderers.txt: #31 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\chelsea.txt:30: "Gaël Kakuta" matched hq4gmt but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\fulham.txt:28: "Gaël Kakuta" matched hq4gmt but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\fulham.txt:41: "Neil Etheridge" matched k52qnr but nationality differs (England vs Philippines). Same person? Pin with id= if not.
+- 2010-11/fulham.txt: #3 used twice in squad (often a mid-season change)
+- 2010-11/fulham.txt: #22 used twice in squad (often a mid-season change)
+- 2010-11/liverpool.txt: #1 used twice in squad (often a mid-season change)
+- 2010-11/liverpool.txt: #4 used twice in squad (often a mid-season change)
+- 2010-11/liverpool.txt: #9 used twice in squad (often a mid-season change)
+- 2010-11/liverpool.txt: #38 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\manchester-united.txt:37: "Bébé" matched w243ea but nationality differs (Cape Verde vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\newcastle-united.txt:20: "Leon Best" matched ttpmxs but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\newcastle-united.txt:36: "Sammy Ameobi" matched emjwm9 but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\stoke-city.txt:34: "Matthew Lund" matched 6qzavj but nationality differs (England vs Northern Ireland). Same person? Pin with id= if not.
+- 2010-11/sunderland.txt: #11 used twice in squad (often a mid-season change)
+- 2010-11/sunderland.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\west-bromwich-albion.txt:36: "Simon Cox" matched 2dsaja but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\west-bromwich-albion.txt:40: "Romaine Sawyers" matched e4kk2z but nationality differs (Saint Kitts and Nevis vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\west-ham-united.txt:26: "Benni McCarthy" matched sbvc69 but nationality differs (South Africa vs SAF). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\west-ham-united.txt:29: "Julien Faubert" matched r9hx3j but nationality differs (Martinique vs France). Same person? Pin with id= if not.
+- 2010-11/west-ham-united.txt: #21 used twice in squad (often a mid-season change)
+- 2010-11/west-ham-united.txt: #32 used twice in squad (often a mid-season change)
+- 2010-11/wigan-athletic.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\wolverhampton-wanderers.txt:12: "c" matched x6fc43 but nationality differs (Germany vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2010-11\wolverhampton-wanderers.txt:29: "Ronald Zubar" matched 25pakr but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- 2010-11/wolverhampton-wanderers.txt: #19 used twice in squad (often a mid-season change)
+- 2010-11/wolverhampton-wanderers.txt: #19 used twice in squad (often a mid-season change)
+- 2010-11/wolverhampton-wanderers.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\arsenal.txt:29: "Emmanuel Frimpong" matched s9azv5 but nationality differs (England vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\arsenal.txt:43: "Armand Traoré" matched xkgejz but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\aston-villa.txt:31: "Daniel Johnson" matched hjdtyf but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\bolton-wanderers.txt:31: "Gaël Kakuta" matched hq4gmt but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- 2011-12/everton.txt: #7 used twice in squad (often a mid-season change)
+- 2011-12/everton.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\fulham.txt:25: "Kerim Frei" matched pjt4vy but nationality differs (Turkey vs Switzerland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\manchester-united.txt:35: "Bebé" matched w243ea but nationality differs (Cape Verde vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\manchester-united.txt:40: "Michael Keane" matched tfyn4y but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\newcastle-united.txt:25: "Shola Ameobi" matched cqy7nm but nationality differs (England vs Nigeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\norwich-city.txt:26: "Marc Tierney" matched wwq3hz but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\queens-park-rangers.txt:23: "Patrick Agyemang" matched yd7s8x but nationality differs (England vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\queens-park-rangers.txt:33: "Michael Doughty" matched rtwb2j but nationality differs (England vs Wales). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\queens-park-rangers.txt:42: "Michael Harriman" matched 2xybcy but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- 2011-12/sunderland.txt: #3 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\west-bromwich-albion.txt:42: "Romaine Sawyers" matched e4kk2z but nationality differs (England vs Saint Kitts and Nevis). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\wigan-athletic.txt:25: "Mohamed Diamé" matched dg7xvs but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- 2011-12/wigan-athletic.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\wolverhampton-wanderers.txt:17: "c" matched x6fc43 but nationality differs (Germany vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2011-12\wolverhampton-wanderers.txt:28: "Ronald Zubar" matched 25pakr but nationality differs (France vs Guadeloupe). Same person? Pin with id= if not.
+- 2011-12/wolverhampton-wanderers.txt: #21 used twice in squad (often a mid-season change)
+- 2011-12/wolverhampton-wanderers.txt: #22 used twice in squad (often a mid-season change)
+- 2012-13/chelsea.txt: #49 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2012-13\everton.txt:19: "Magaye Gueye" matched wv65hv but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2012-13\fulham.txt:25: "Kerim Frei" matched pjt4vy but nationality differs (Switzerland vs Turkey). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2012-13\manchester-united.txt:34: "Bebé" matched w243ea but nationality differs (Cape Verde vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2012-13\manchester-united.txt:39: "Michael Keane" matched tfyn4y but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2012-13\newcastle-united.txt:23: "Gaël Bigirimana" matched hg7w6r but nationality differs (England vs Burundi). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2012-13\newcastle-united.txt:40: "Massadio Haïdara" matched c4gbnt but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2012-13\norwich-city.txt:26: "Marc Tierney" matched wwq3hz but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2012-13\reading.txt:9: "Alex Pearce" matched hy9vhb but nationality differs (Scotland vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2012-13\reading.txt:10: "Adrian Mariappa" matched 5fckte but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2012-13\sunderland.txt:7: "Alfred N'Diaye" matched pdrgwq but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2012-13/sunderland.txt: #9 used twice in squad (often a mid-season change)
+- 2012-13/sunderland.txt: #11 used twice in squad (often a mid-season change)
+- 2012-13/sunderland.txt: #18 used twice in squad (often a mid-season change)
+- 2012-13/sunderland.txt: #34 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2012-13\swansea-city.txt:26: "Dwight Tiendalli" matched 7y8hke but nationality differs (Suriname vs Netherlands). Same person? Pin with id= if not.
+- 2012-13/swansea-city.txt: #11 used twice in squad (often a mid-season change)
+- 2012-13/swansea-city.txt: #14 used twice in squad (often a mid-season change)
+- 2012-13/west-ham-united.txt: #8 used twice in squad (often a mid-season change)
+- 2012-13/wigan-athletic.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\arsenal.txt:38: "Gedion Zelalem" matched d3ymbk but nationality differs (United States vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\aston-villa.txt:35: "Callum Robinson" matched k46x5w but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\cardiff-city.txt:36: "Wilfried Zaha" matched k6s326 but nationality differs (Ivory Coast vs England). Same person? Pin with id= if not.
+- 2013-14/cardiff-city.txt: #9 used twice in squad (often a mid-season change)
+- 2013-14/cardiff-city.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\crystal-palace.txt:37: "Kwesi Appiah" matched mc2kq5 but nationality differs (Ghana vs England). Same person? Pin with id= if not.
+- 2013-14/crystal-palace.txt: #26 used twice in squad (often a mid-season change)
+- 2013-14/everton.txt: #7 used twice in squad (often a mid-season change)
+- 2013-14/everton.txt: #28 used twice in squad (often a mid-season change)
+- 2013-14/fulham.txt: #4 used twice in squad (often a mid-season change)
+- 2013-14/fulham.txt: #9 used twice in squad (often a mid-season change)
+- 2013-14/fulham.txt: #10 used twice in squad (often a mid-season change)
+- 2013-14/fulham.txt: #18 used twice in squad (often a mid-season change)
+- 2013-14/fulham.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\hull-city.txt:9: "Alex Bruce" matched ha8q2r but nationality differs (Republic of Ireland vs Northern Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\hull-city.txt:10: "James Chester" matched n84emw but nationality differs (England vs Wales). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\hull-city.txt:31: "Sone Aluko" matched bqbct9 but nationality differs (England vs Nigeria). Same person? Pin with id= if not.
+- 2013-14/hull-city.txt: #18 used twice in squad (often a mid-season change)
+- 2013-14/hull-city.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\manchester-united.txt:32: "Wilfried Zaha" matched k6s326 but nationality differs (Ivory Coast vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\manchester-united.txt:36: "Bebé" matched w243ea but nationality differs (Cape Verde vs Portugal). Same person? Pin with id= if not.
+- 2013-14/manchester-united.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\newcastle-united.txt:20: "Massadio Haïdara" matched c4gbnt but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\newcastle-united.txt:21: "Gaël Bigirimana" matched hg7w6r but nationality differs (Burundi vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\newcastle-united.txt:22: "Rob Elliot" matched 23r484 but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- 2013-14/newcastle-united.txt: #18 used twice in squad (often a mid-season change)
+- 2013-14/norwich-city.txt: #32 used twice in squad (often a mid-season change)
+- 2013-14/stoke-city.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\sunderland.txt:21: "El Hadji Ba" matched fh79dj but nationality differs (France vs Mauritania). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\sunderland.txt:35: "Cabral" matched fgggp9 but nationality differs (Switzerland vs Cape Verde). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\west-bromwich-albion.txt:36: "Thievy Bifouma" matched je7v8x but nationality differs (Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2013-14\west-ham-united.txt:39: "Pelly Ruddock Mpanzu" matched k46dw5 but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- 2013-14/west-ham-united.txt: #8 used twice in squad (often a mid-season change)
+- 2013-14/west-ham-united.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\burnley.txt:20: "Lukas Jutkiewicz" matched fpgcyb but nationality differs (Poland vs England). Same person? Pin with id= if not.
+- 2014-15/burnley.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\crystal-palace.txt:16: "Wilfried Zaha" matched k6s326 but nationality differs (Ivory Coast vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\crystal-palace.txt:37: "Kwesi Appiah" matched mc2kq5 but nationality differs (England vs Ghana). Same person? Pin with id= if not.
+- 2014-15/crystal-palace.txt: #9 used twice in squad (often a mid-season change)
+- 2014-15/crystal-palace.txt: #17 used twice in squad (often a mid-season change)
+- 2014-15/crystal-palace.txt: #22 used twice in squad (often a mid-season change)
+- 2014-15/hull-city.txt: #9 used twice in squad (often a mid-season change)
+- 2014-15/hull-city.txt: #17 used twice in squad (often a mid-season change)
+- 2014-15/hull-city.txt: #28 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\leicester-city.txt:38: "Chris Wood" matched mhxna9 but nationality differs (New Zealand vs NZ). Same person? Pin with id= if not.
+- 2014-15/leicester-city.txt: #14 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\manchester-united.txt:30: "Wilfried Zaha" matched k6s326 but nationality differs (Ivory Coast vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\manchester-united.txt:38: "Saidy Janko" matched z9he6w but nationality differs (Gambia vs Switzerland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\newcastle-united.txt:19: "Massadio Haïdara" matched c4gbnt but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\newcastle-united.txt:21: "Rob Elliot" matched 23r484 but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\newcastle-united.txt:27: "Sammy Ameobi" matched emjwm9 but nationality differs (England vs Nigeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\queens-park-rangers.txt:11: "Matt Phillips" matched e9e48d but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\queens-park-rangers.txt:35: "Michael Doughty" matched rtwb2j but nationality differs (Wales vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\queens-park-rangers.txt:36: "Michael Harriman" matched 2xybcy but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- 2014-15/queens-park-rangers.txt: #17 used twice in squad (often a mid-season change)
+- 2014-15/queens-park-rangers.txt: #19 used twice in squad (often a mid-season change)
+- 2014-15/southampton.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\stoke-city.txt:27: "Dionatan Teixeira" matched 7kk9xp but nationality differs (Brazil vs Slovakia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\sunderland.txt:16: "Cabral" matched fgggp9 but nationality differs (Cape Verde vs Switzerland). Same person? Pin with id= if not.
+- 2014-15/sunderland.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\swansea-city.txt:9: "Ashley Williams" matched pnpr4c but nationality differs (Wales vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\swansea-city.txt:19: "Dwight Tiendalli" matched 7y8hke but nationality differs (Netherlands vs Suriname). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2014-15\swansea-city.txt:33: "Modou Barrow" matched mx58zw but nationality differs (Sweden vs Gambia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\arsenal.txt:39: "Gedion Zelalem" matched d3ymbk but nationality differs (Germany vs United States). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\bournemouth.txt:24: "Benik Afobe" matched 84smy2 but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\bournemouth.txt:30: "Lewis Grabban" matched wd2x2z but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\bournemouth.txt:31: "Matt Ritchie" matched tpx6s4 but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\chelsea.txt:31: "Ola Aina" matched txzxx2 but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\chelsea.txt:37: "Fikayo Tomori" matched mxvkyd but nationality differs (England vs Canada). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\crystal-palace.txt:14: "Wilfried Zaha" matched k6s326 but nationality differs (Ivory Coast vs England). Same person? Pin with id= if not.
+- 2015-16/everton.txt: #14 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\leicester-city.txt:30: "Yohan Benalouane" matched 2pv25r but nationality differs (France vs Tunisia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\manchester-united.txt:35: "Axel Tuanzebe" matched s2wnjd but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\newcastle-united.txt:22: "Massadio Haïdara" matched c4gbnt but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\newcastle-united.txt:29: "Karl Darlow" matched e756w7 but nationality differs (Wales vs England). Same person? Pin with id= if not.
+- 2015-16/norwich-city.txt: #7 used twice in squad (often a mid-season change)
+- 2015-16/norwich-city.txt: #11 used twice in squad (often a mid-season change)
+- 2015-16/norwich-city.txt: #17 used twice in squad (often a mid-season change)
+- 2015-16/stoke-city.txt: #21 used twice in squad (often a mid-season change)
+- 2015-16/sunderland.txt: #22 used twice in squad (often a mid-season change)
+- 2015-16/sunderland.txt: #23 used twice in squad (often a mid-season change)
+- 2015-16/sunderland.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\swansea-city.txt:13: "André Ayew" matched gyzbkk but nationality differs (Ghana vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\swansea-city.txt:25: "Federico Fernández" matched cyg2wx but nationality differs (Argentina vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\swansea-city.txt:28: "Modou Barrow" matched mx58zw but nationality differs (Gambia vs Sweden). Same person? Pin with id= if not.
+- 2015-16/west-bromwich-albion.txt: #6 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\west-ham-united.txt:14: "Pedro Obiang" matched 7g5gsb but nationality differs (Equatorial Guinea vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2015-16\west-ham-united.txt:26: "Michail Antonio" matched r6ae63 but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2016-17\bournemouth.txt:14: "Benik Afobe" matched 84smy2 but nationality differs (England vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2016-17\bournemouth.txt:30: "Lewis Grabban" matched wd2x2z but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- 2016-17/burnley.txt: #18 used twice in squad (often a mid-season change)
+- 2016-17/burnley.txt: #19 used twice in squad (often a mid-season change)
+- 2016-17/crystal-palace.txt: #10 used twice in squad (often a mid-season change)
+- 2016-17/crystal-palace.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2016-17\everton.txt:9: "Ashley Williams" matched pnpr4c but nationality differs (England vs Wales). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2016-17\everton.txt:32: "Mason Holgate" matched pywdf7 but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2016-17\everton.txt:33: "Ademola Lookman" matched dps49f but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- 2016-17/hull-city.txt: #10 used twice in squad (often a mid-season change)
+- 2016-17/hull-city.txt: #14 used twice in squad (often a mid-season change)
+- 2016-17/hull-city.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2016-17\leicester-city.txt:27: "Nampalys Mendy" matched m8ky87 but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2016-17\manchester-city.txt:27: "Pablo Maffeo" matched 2xawst but nationality differs (Argentina vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2016-17\manchester-city.txt:29: "Angus Gunn" matched 7s3pj6 but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2016-17\manchester-united.txt:35: "Axel Tuanzebe" matched s2wnjd but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- 2016-17/sunderland.txt: #3 used twice in squad (often a mid-season change)
+- 2016-17/sunderland.txt: #4 used twice in squad (often a mid-season change)
+- 2016-17/sunderland.txt: #17 used twice in squad (often a mid-season change)
+- 2016-17/west-bromwich-albion.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2016-17\west-ham-united.txt:28: "Arthur Masuaku" matched xwbqfa but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2016-17\west-ham-united.txt:36: "Declan Rice" matched nfqneq but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- 2016-17/west-ham-united.txt: #11 used twice in squad (often a mid-season change)
+- 2016-17/west-ham-united.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\burnley.txt:13: "Chris Wood" matched mhxna9 but nationality differs (NZ vs New Zealand). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\crystal-palace.txt:32: "Aaron Wan-Bissaka" matched a4t8kk but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\everton.txt:19: "Cenk Tosun" matched dd9whn but nationality differs (Germany vs Turkey). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\everton.txt:35: "Ademola Lookman" matched dps49f but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\everton.txt:40: "Beni Baningime" matched c9qdsv but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- 2017-18/everton.txt: #11 used twice in squad (often a mid-season change)
+- 2017-18/everton.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\huddersfield-town.txt:13: "Elias Kachunga" matched 29e4sg but nationality differs (Germany vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\huddersfield-town.txt:15: "Abdelhamid Sabiri" matched mx9gvc but nationality differs (Germany vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\leicester-city.txt:27: "Nampalys Mendy" matched m8ky87 but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\leicester-city.txt:37: "Hamza Choudhury" matched amh3kt but nationality differs (Bangladesh vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\manchester-city.txt:13: "Aymeric Laporte" matched ysdz7z but nationality differs (Spain vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\manchester-city.txt:28: "Lukas Nmecha" matched d6kws3 but nationality differs (Germany vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\manchester-city.txt:30: "Brahim" matched eefaw4 but nationality differs (Morocco vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\manchester-united.txt:33: "Axel Tuanzebe" matched s2wnjd but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\newcastle-united.txt:29: "Massadio Haïdara" matched c4gbnt but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\stoke-city.txt:35: "Harry Souttar" matched fbj24h but nationality differs (Australia vs Scotland). Same person? Pin with id= if not.
+- 2017-18/stoke-city.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\swansea-city.txt:21: "C" matched x6fc43 but nationality differs (Germany vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\swansea-city.txt:25: "Federico Fernández" matched cyg2wx but nationality differs (Italy vs Argentina). Same person? Pin with id= if not.
+- 2017-18/watford.txt: #7 used twice in squad (often a mid-season change)
+- 2017-18/watford.txt: #20 used twice in squad (often a mid-season change)
+- 2017-18/watford.txt: #30 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2017-18\west-ham-united.txt:26: "Arthur Masuaku" matched xwbqfa but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\cardiff-city.txt:18: "Bobby Decordova-Reid" matched pfy576 but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\everton.txt:30: "Ademola Lookman" matched dps49f but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\everton.txt:31: "Beni Baningime" matched c9qdsv but nationality differs (England vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\fulham.txt:32: "Matt O'Riley" matched x3xpmv but nationality differs (Denmark vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\huddersfield-town.txt:27: "Florent Hadergjonaj" matched znxhj8 but nationality differs (Switzerland vs Kosovo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\leicester-city.txt:28: "Nampalys Mendy" matched m8ky87 but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2018-19/leicester-city.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\manchester-city.txt:8: "(c)" matched x6fc43 but nationality differs (Germany vs Belgium). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\manchester-city.txt:13: "Aymeric Laporte" matched ysdz7z but nationality differs (Spain vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\manchester-united.txt:32: "Axel Tuanzebe" matched s2wnjd but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\southampton.txt:31: "Yan Valery" matched s3pymd but nationality differs (Tunisia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\watford.txt:14: "Adam Masina" matched b4bfjy but nationality differs (Morocco vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\west-ham-united.txt:16: "Pedro Obiang" matched 7g5gsb but nationality differs (Spain vs Equatorial Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\west-ham-united.txt:30: "Declan Rice" matched nfqneq but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\west-ham-united.txt:31: "Grady Diangana" matched vew53z but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2018-19\wolverhampton-wanderers.txt:11: "Hélder Costa" matched s9aq9p but nationality differs (Angola vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2019-20\brighton.txt:6: "Tariq Lamptey" matched e65gqy but nationality differs (Ghana vs England). Same person? Pin with id= if not.
+- 2019-20/brighton.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2019-20\chelsea.txt:26: "Fikayo Tomori" matched mxvkyd but nationality differs (Canada vs England). Same person? Pin with id= if not.
+- 2019-20/everton.txt: #20 used twice in squad (often a mid-season change)
+- 2019-20/everton.txt: #27 used twice in squad (often a mid-season change)
+- 2019-20/everton.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2019-20\leicester-city.txt:27: "Nampalys Mendy" matched m8ky87 but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2019-20\leicester-city.txt:37: "George Hirst" matched g4ar49 but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2019-20\manchester-city.txt:13: "Aymeric Laporte" matched ysdz7z but nationality differs (Spain vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2019-20\manchester-united.txt:37: "Axel Tuanzebe" matched s2wnjd but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- 2019-20/manchester-united.txt: #18 used twice in squad (often a mid-season change)
+- 2019-20/norwich-city.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2019-20\sheffield-united.txt:6: "George Baldock" matched 9be2tb but nationality differs (Greece vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2019-20\sheffield-united.txt:15: "Callum Robinson" matched k46x5w but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- 2019-20/sheffield-united.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2019-20\southampton.txt:12: "Ché Adams" matched ch5wnn but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2019-20\southampton.txt:31: "Yan Valery" matched s3pymd but nationality differs (Tunisia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2019-20\southampton.txt:34: "Nathan Tella" matched g395gp but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2019-20\watford.txt:33: "Dimitri Foulquier" matched ey2m5q but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- 2019-20/watford.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2019-20\west-ham-united.txt:21: "Sébastien Haller" matched 9nda7x but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- 2019-20/wolverhampton-wanderers.txt: #10 used twice in squad (often a mid-season change)
+- 2020-21/arsenal.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\aston-villa.txt:6: "Matty Cash" matched dkebeh but nationality differs (Poland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\aston-villa.txt:18: "Bertrand Traoré" matched 449xdd but nationality differs (Burkina Faso vs BUR). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\aston-villa.txt:46: "Carney Chukwuemeka" matched c9ynjr but nationality differs (Austria vs England). Same person? Pin with id= if not.
+- 2020-21/aston-villa.txt: #25 used twice in squad (often a mid-season change)
+- 2020-21/brighton.txt: #6 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\everton.txt:20: "Abdoulaye Doucouré" matched dj97rn but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- 2020-21/everton.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\fulham.txt:19: "Bobby Decordova-Reid" matched pfy576 but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\fulham.txt:24: "Ademola Lookman" matched dps49f but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\fulham.txt:37: "Ola Aina" matched txzxx2 but nationality differs (England vs Nigeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\fulham.txt:40: "Fábio Carvalho" matched 58hgqw but nationality differs (Portugal vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\manchester-united.txt:39: "Axel Tuanzebe" matched s2wnjd but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\manchester-united.txt:44: "Hannibal Mejbri" matched ch54n5 but nationality differs (Tunisia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\sheffield-united.txt:33: "Iliman Ndiaye" matched 58trvb but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\sheffield-united.txt:34: "Daniel Jebbison" matched 557bdc but nationality differs (Canada vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\southampton.txt:13: "Ché Adams" matched ch5wnn but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\southampton.txt:21: "Nathan Tella" matched g395gp but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\west-bromwich-albion.txt:14: "Grady Diangana" matched vew53z but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- 2020-21/west-bromwich-albion.txt: #17 used twice in squad (often a mid-season change)
+- 2020-21/west-ham-united.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2020-21\wolverhampton-wanderers.txt:14: "Willy Boly" matched 2d7sxe but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- 2020-21/wolverhampton-wanderers.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\arsenal.txt:29: "Folarin Balogun" matched 4paav2 but nationality differs (United States vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\aston-villa.txt:6: "Matty Cash" matched dkebeh but nationality differs (England vs Poland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\aston-villa.txt:18: "Bertrand Traoré" matched 449xdd but nationality differs (Burkina Faso vs BUR). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\aston-villa.txt:19: "Axel Tuanzebe" matched s2wnjd but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\aston-villa.txt:35: "Carney Chukwuemeka" matched c9ynjr but nationality differs (Austria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\aston-villa.txt:58: "Finn Azaz" matched g7mqg5 but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- 2021-22/aston-villa.txt: #16 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\brentford.txt:22: "Bryan Mbeumo" matched b6ahyc but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- 2021-22/brentford.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\brighton.txt:37: "Tom McGill" matched dnb99w but nationality differs (Canada vs England). Same person? Pin with id= if not.
+- 2021-22/burnley.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\everton.txt:34: "Donny van de Beek" matched hbqjmj but nationality differs (Netherlands vs HOL). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\everton.txt:43: "Isaac Price" matched mw2v5x but nationality differs (Northern Ireland vs England). Same person? Pin with id= if not.
+- 2021-22/everton.txt: #19 used twice in squad (often a mid-season change)
+- 2021-22/everton.txt: #31 used twice in squad (often a mid-season change)
+- 2021-22/everton.txt: #34 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\leeds-united.txt:7: "Junior Firpo" matched 3bmdnd but nationality differs (Dominican Republic vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\leicester-city.txt:39: "Kasey McAteer" matched 338qp5 but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- 2021-22/manchester-united.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\southampton.txt:24: "Nathan Tella" matched g395gp but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\southampton.txt:30: "Yan Valery" matched s3pymd but nationality differs (Tunisia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\watford.txt:10: "Imrân Louza" matched apm8ks but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\watford.txt:14: "Adam Masina" matched b4bfjy but nationality differs (Italy vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\west-ham-united.txt:11: "Michail Antonio" matched r6ae63 but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2021-22\wolverhampton-wanderers.txt:43: "Dexter Lembikisa" matched kyjqjv but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\aston-villa.txt:13: "Bertrand Traoré" matched 449xdd but nationality differs (Burkina Faso vs BUR). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\aston-villa.txt:34: "Finn Azaz" matched g7mqg5 but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- 2022-23/aston-villa.txt: #9 used twice in squad (often a mid-season change)
+- 2022-23/bournemouth.txt: #11 used twice in squad (often a mid-season change)
+- 2022-23/bournemouth.txt: #18 used twice in squad (often a mid-season change)
+- 2022-23/bournemouth.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\brentford.txt:22: "Bryan Mbeumo" matched b6ahyc but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\brighton.txt:6: "Tariq Lamptey" matched e65gqy but nationality differs (England vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\brighton.txt:24: "Kaoru Mitoma" matched c9y689 but nationality differs (Japan vs JAP). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\brighton.txt:36: "Tom McGill" matched dnb99w but nationality differs (England vs Canada). Same person? Pin with id= if not.
+- 2022-23/brighton.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\chelsea.txt:36: "Omari Hutchinson" matched t9n8s7 but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\everton.txt:14: "Demarai Gray" matched 93frc9 but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\everton.txt:30: "Thomas Cannon" matched 2b8nak but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\everton.txt:34: "Isaac Price" matched mw2v5x but nationality differs (England vs Northern Ireland). Same person? Pin with id= if not.
+- 2022-23/everton.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\fulham.txt:45: "Martial Godo" matched 52e5sf but nationality differs (Ivory Coast vs England). Same person? Pin with id= if not.
+- 2022-23/fulham.txt: #12 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\leeds-united.txt:7: "Junior Firpo" matched 3bmdnd but nationality differs (Dominican Republic vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\leeds-united.txt:35: "Mateo Joseph" matched wheypb but nationality differs (Spain vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\leicester-city.txt:20: "Harry Souttar" matched fbj24h but nationality differs (Scotland vs Australia). Same person? Pin with id= if not.
+- 2022-23/leicester-city.txt: #1 used twice in squad (often a mid-season change)
+- 2022-23/leicester-city.txt: #3 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\manchester-united.txt:37: "Axel Tuanzebe" matched s2wnjd but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- 2022-23/manchester-united.txt: #31 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\newcastle-united.txt:30: "Elliot Anderson" matched mzg9gn but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- 2022-23/newcastle-united.txt: #8 used twice in squad (often a mid-season change)
+- 2022-23/nottingham-forest.txt: #6 used twice in squad (often a mid-season change)
+- 2022-23/nottingham-forest.txt: #12 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\wolverhampton-wanderers.txt:7: "Rayan Aït-Nouri" matched qhwxef but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2022-23\wolverhampton-wanderers.txt:53: "Dexter Lembikisa" matched kyjqjv but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- 2022-23/wolverhampton-wanderers.txt: #6 used twice in squad (often a mid-season change)
+- 2022-23/wolverhampton-wanderers.txt: #15 used twice in squad (often a mid-season change)
+- 2022-23/wolverhampton-wanderers.txt: #18 used twice in squad (often a mid-season change)
+- 2022-23/wolverhampton-wanderers.txt: #21 used twice in squad (often a mid-season change)
+- 2022-23/wolverhampton-wanderers.txt: #25 used twice in squad (often a mid-season change)
+- 2023-24/bournemouth.txt: #8 used twice in squad (often a mid-season change)
+- 2023-24/bournemouth.txt: #26 used twice in squad (often a mid-season change)
+- 2023-24/brentford.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2023-24\brighton.txt:22: "Kaoru Mitoma" matched c9y689 but nationality differs (JAP vs Japan). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2023-24\chelsea.txt:18: "Carney Chukwuemeka" matched c9ynjr but nationality differs (Austria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2023-24\chelsea.txt:35: "Diego Moreira" matched rxrz6s but nationality differs (Belgium vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2023-24\everton.txt:30: "Thomas Cannon" matched 2b8nak but nationality differs (Republic of Ireland vs England). Same person? Pin with id= if not.
+- 2023-24/fulham.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2023-24\luton-town.txt:6: "Gabriel Osho" matched 8qcp4f but nationality differs (Nigeria vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2023-24\luton-town.txt:16: "Issa Kaboré" matched d8zbhp but nationality differs (Burkina Faso vs BKF). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2023-24\luton-town.txt:21: "Pelly Ruddock Mpanzu" matched k46dw5 but nationality differs (England vs DR Congo). Same person? Pin with id= if not.
+- 2023-24/luton-town.txt: #23 used twice in squad (often a mid-season change)
+- 2023-24/nottingham-forest.txt: #20 used twice in squad (often a mid-season change)
+- 2023-24/nottingham-forest.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2023-24\sheffield-united.txt:6: "George Baldock" matched 9be2tb but nationality differs (England vs Greece). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2023-24\sheffield-united.txt:31: "Yasser Larouci" matched jreca9 but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2023-24\sheffield-united.txt:39: "Daniel Jebbison" matched 557bdc but nationality differs (England vs Canada). Same person? Pin with id= if not.
+- 2023-24/sheffield-united.txt: #11 used twice in squad (often a mid-season change)
+- 2023-24/sheffield-united.txt: #39 used twice in squad (often a mid-season change)
+- 2023-24/tottenham-hotspur.txt: #22 used twice in squad (often a mid-season change)
+- 2023-24/wolverhampton-wanderers.txt: #14 used twice in squad (often a mid-season change)
+- 2023-24/wolverhampton-wanderers.txt: #20 used twice in squad (often a mid-season change)
+- 2024-25/aston-villa.txt: #17 used twice in squad (often a mid-season change)
+- 2024-25/aston-villa.txt: #21 used twice in squad (often a mid-season change)
+- 2024-25/aston-villa.txt: #23 used twice in squad (often a mid-season change)
+- 2024-25/aston-villa.txt: #23 used twice in squad (often a mid-season change)
+- 2024-25/brighton.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2024-25\chelsea.txt:21: "Mamadou Sarr" matched dc6jdg but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2024-25\chelsea.txt:47: "Carney Chukwuemeka" matched c9ynjr but nationality differs (Austria vs England). Same person? Pin with id= if not.
+- 2024-25/crystal-palace.txt: #5 used twice in squad (often a mid-season change)
+- 2024-25/crystal-palace.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2024-25\everton.txt:7: "Mason Holgate" matched pywdf7 but nationality differs (England vs Jamaica). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2024-25\ipswich-town.txt:23: "Omari Hutchinson" matched t9n8s7 but nationality differs (Jamaica vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2024-25\ipswich-town.txt:30: "George Hirst" matched g4ar49 but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2024-25\leicester-city.txt:18: "Hamza Choudhury" matched amh3kt but nationality differs (England vs Bangladesh). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2024-25\leicester-city.txt:30: "Kasey McAteer" matched 338qp5 but nationality differs (England vs Republic of Ireland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2024-25\nottingham-forest.txt:9: "Elliot Anderson" matched mzg9gn but nationality differs (Scotland vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2024-25\wolverhampton-wanderers.txt:40: "Mateus Mané" matched az7kah but nationality differs (Portugal vs England). Same person? Pin with id= if not.
+- 2024-25/wolverhampton-wanderers.txt: #5 used twice in squad (often a mid-season change)
+- 2024-25/wolverhampton-wanderers.txt: #10 used twice in squad (often a mid-season change)
+- 2025-26/brentford.txt: #11 used twice in squad (often a mid-season change)
+- 2025-26/crystal-palace.txt: #10 used twice in squad (often a mid-season change)
+- 2025-26/crystal-palace.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2025-26\fulham.txt:27: "Issa Diop" matched xb9zt6 but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2025-26\leeds-united.txt:25: "Karl Darlow" matched e756w7 but nationality differs (England vs Wales). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2025-26\nottingham-forest.txt:18: "Angus Gunn" matched 7s3pj6 but nationality differs (England vs Scotland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2025-26\sunderland.txt:22: "Wilson Isidor" matched 5pyrv5 but nationality differs (France vs Haiti). Same person? Pin with id= if not.
+- 2025-26/sunderland.txt: #9 used twice in squad (often a mid-season change)
+- 2025-26/sunderland.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2025-26\west-ham-united.txt:30: "Aaron Wan-Bissaka" matched a4t8kk but nationality differs (England vs DR Congo). Same person? Pin with id= if not.
+- 2025-26/west-ham-united.txt: #5 used twice in squad (often a mid-season change)
+- 2025-26/west-ham-united.txt: #11 used twice in squad (often a mid-season change)
+- 2025-26/west-ham-united.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2025-26\wolverhampton-wanderers.txt:28: "Jean‐Ricner Bellegarde" matched 7xw8np but nationality differs (France vs Haiti). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\premier-league\2025-26\wolverhampton-wanderers.txt:32: "Mateus Mané" matched az7kah but nationality differs (England vs Portugal). Same person? Pin with id= if not.
+- 2025-26/wolverhampton-wanderers.txt: #9 used twice in squad (often a mid-season change)
+- 1995-96/atalanta.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1995-96\bari.txt:22: "Guerrero" matched zvdjxr but nationality differs (Spain vs Colombia). Same person? Pin with id= if not.
+- 1995-96/bari.txt: #8 used twice in squad (often a mid-season change)
+- 1995-96/bari.txt: #17 used twice in squad (often a mid-season change)
+- 1995-96/bari.txt: #20 used twice in squad (often a mid-season change)
+- 1995-96/bari.txt: #21 used twice in squad (often a mid-season change)
+- 1995-96/bari.txt: #26 used twice in squad (often a mid-season change)
+- 1995-96/bari.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1995-96\juventus.txt:23: "Vladimir Jugović" matched vhp8zb but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- 1995-96/juventus.txt: #24 used twice in squad (often a mid-season change)
+- 1995-96/lazio.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1995-96\napoli.txt:6: "Roberto Ayala" matched snpze4 but nationality differs (Spain vs Argentina). Same person? Pin with id= if not.
+- 1995-96/sampdoria.txt: #25 used twice in squad (often a mid-season change)
+- 1996-97/ac-milan.txt: #16 used twice in squad (often a mid-season change)
+- 1996-97/ac-milan.txt: #27 used twice in squad (often a mid-season change)
+- 1996-97/ac-milan.txt: #39 used twice in squad (often a mid-season change)
+- 1996-97/ac-milan.txt: #40 used twice in squad (often a mid-season change)
+- 1996-97/bologna.txt: #11 used twice in squad (often a mid-season change)
+- 1996-97/bologna.txt: #12 used twice in squad (often a mid-season change)
+- 1996-97/inter-milan.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1996-97\juventus.txt:24: "Vladimir Jugović" matched vhp8zb but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- 1996-97/juventus.txt: #30 used twice in squad (often a mid-season change)
+- 1996-97/juventus.txt: #31 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1996-97\napoli.txt:6: "Roberto Ayala" matched snpze4 but nationality differs (Spain vs Argentina). Same person? Pin with id= if not.
+- 1996-97/roma.txt: #22 used twice in squad (often a mid-season change)
+- 1996-97/sampdoria.txt: #4 used twice in squad (often a mid-season change)
+- 1996-97/sampdoria.txt: #22 used twice in squad (often a mid-season change)
+- 1996-97/vicenza.txt: #3 used twice in squad (often a mid-season change)
+- 1996-97/vicenza.txt: #9 used twice in squad (often a mid-season change)
+- 1996-97/vicenza.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1997-98\ac-milan.txt:40: "Samir Beloufa" matched angb8w but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- 1997-98/ac-milan.txt: #12 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1997-98\atalanta.txt:10: "Zoran Mirković" matched e4veqz but nationality differs (FR Yugoslavia vs Yugoslavia). Same person? Pin with id= if not.
+- 1997-98/bologna.txt: #11 used twice in squad (often a mid-season change)
+- 1997-98/bologna.txt: #12 used twice in squad (often a mid-season change)
+- 1997-98/bologna.txt: #13 used twice in squad (often a mid-season change)
+- 1997-98/bologna.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1997-98\empoli.txt:7: "Miodrag Vukotić" matched 9q942a but nationality differs (FR Yugoslavia vs Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1997-98\fiorentina.txt:29: "Luís Oliveira" matched vgrkky but nationality differs (Belgium vs Brazil). Same person? Pin with id= if not.
+- 1997-98/fiorentina.txt: #16 used twice in squad (often a mid-season change)
+- 1997-98/fiorentina.txt: #21 used twice in squad (often a mid-season change)
+- 1997-98/fiorentina.txt: #32 used twice in squad (often a mid-season change)
+- 1997-98/inter-milan.txt: #22 used twice in squad (often a mid-season change)
+- 1997-98/juventus.txt: #30 used twice in squad (often a mid-season change)
+- 1997-98/juventus.txt: #32 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1997-98\lazio.txt:25: "Vladimir Jugović" matched vhp8zb but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- 1997-98/lazio.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1997-98\napoli.txt:10: "Roberto Ayala" matched snpze4 but nationality differs (Spain vs Argentina). Same person? Pin with id= if not.
+- 1997-98/parma.txt: #23 used twice in squad (often a mid-season change)
+- 1997-98/parma.txt: #29 used twice in squad (often a mid-season change)
+- 1997-98/parma.txt: #33 used twice in squad (often a mid-season change)
+- 1997-98/sampdoria.txt: #22 used twice in squad (often a mid-season change)
+- 1997-98/udinese.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1998-99\ac-milan.txt:18: "Roberto Ayala" matched snpze4 but nationality differs (Spain vs Argentina). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1998-99\ac-milan.txt:23: "Samir Beloufa" matched angb8w but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- 1998-99/ac-milan.txt: #13 used twice in squad (often a mid-season change)
+- 1998-99/ac-milan.txt: #21 used twice in squad (often a mid-season change)
+- 1998-99/bologna.txt: #25 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1998-99\fiorentina.txt:28: "Luís Oliveira" matched vgrkky but nationality differs (Brazil vs Belgium). Same person? Pin with id= if not.
+- 1998-99/inter-milan.txt: #20 used twice in squad (often a mid-season change)
+- 1998-99/inter-milan.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1998-99\juventus.txt:8: "Zoran Mirković" matched e4veqz but nationality differs (Yugoslavia vs FR Yugoslavia). Same person? Pin with id= if not.
+- 1998-99/juventus.txt: #27 used twice in squad (often a mid-season change)
+- 1998-99/juventus.txt: #28 used twice in squad (often a mid-season change)
+- 1998-99/juventus.txt: #30 used twice in squad (often a mid-season change)
+- 1998-99/juventus.txt: #32 used twice in squad (often a mid-season change)
+- 1998-99/juventus.txt: #33 used twice in squad (often a mid-season change)
+- 1998-99/lazio.txt: #6 used twice in squad (often a mid-season change)
+- 1998-99/lazio.txt: #31 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1998-99\roma.txt:20: "Ivan Tomić" matched 7q4ctt but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1998-99\sampdoria.txt:33: "Nenad Sakić" matched 7tzgjg but nationality differs (Yugoslavia vs FR Yugoslavia). Same person? Pin with id= if not.
+- 1998-99/sampdoria.txt: #4 used twice in squad (often a mid-season change)
+- 1998-99/sampdoria.txt: #7 used twice in squad (often a mid-season change)
+- 1998-99/sampdoria.txt: #24 used twice in squad (often a mid-season change)
+- 1998-99/sampdoria.txt: #24 used twice in squad (often a mid-season change)
+- 1998-99/sampdoria.txt: #29 used twice in squad (often a mid-season change)
+- 1998-99/venezia.txt: #11 used twice in squad (often a mid-season change)
+- 1998-99/venezia.txt: #13 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1999-00\ac-milan.txt:16: "Ibrahim Ba" matched ng2f7w but nationality differs (France vs Senegal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1999-00\ac-milan.txt:18: "Roberto Ayala" matched snpze4 but nationality differs (Spain vs Argentina). Same person? Pin with id= if not.
+- 1999-00/ac-milan.txt: #13 used twice in squad (often a mid-season change)
+- 1999-00/ac-milan.txt: #19 used twice in squad (often a mid-season change)
+- 1999-00/fiorentina.txt: #13 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1999-00\inter-milan.txt:13: "Vladimir Jugović" matched vhp8zb but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- 1999-00/inter-milan.txt: #6 used twice in squad (often a mid-season change)
+- 1999-00/inter-milan.txt: #14 used twice in squad (often a mid-season change)
+- 1999-00/inter-milan.txt: #16 used twice in squad (often a mid-season change)
+- 1999-00/inter-milan.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1999-00\juventus.txt:21: "Darko Kovačević" matched pajc8b but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- 1999-00/juventus.txt: #34 used twice in squad (often a mid-season change)
+- 1999-00/juventus.txt: #34 used twice in squad (often a mid-season change)
+- 1999-00/parma.txt: #5 used twice in squad (often a mid-season change)
+- 1999-00/parma.txt: #16 used twice in squad (often a mid-season change)
+- 1999-00/parma.txt: #23 used twice in squad (often a mid-season change)
+- 1999-00/parma.txt: #32 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1999-00\roma.txt:22: "Tomić" matched 7q4ctt but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- 1999-00/roma.txt: #1 used twice in squad (often a mid-season change)
+- 1999-00/roma.txt: #8 used twice in squad (often a mid-season change)
+- 1999-00/roma.txt: #25 used twice in squad (often a mid-season change)
+- 1999-00/torino.txt: #17 used twice in squad (often a mid-season change)
+- 1999-00/torino.txt: #20 used twice in squad (often a mid-season change)
+- 1999-00/torino.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\1999-00\venezia.txt:42: "Dejan Petković" matched hmkhws but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2000-01\atalanta.txt:12: "Ljubisa Dundjerski" matched qate8h but nationality differs (Yugoslavia vs FR Yugoslavia). Same person? Pin with id= if not.
+- 2000-01/atalanta.txt: #2 used twice in squad (often a mid-season change)
+- 2000-01/atalanta.txt: #3 used twice in squad (often a mid-season change)
+- 2000-01/atalanta.txt: #17 used twice in squad (often a mid-season change)
+- 2000-01/atalanta.txt: #28 used twice in squad (often a mid-season change)
+- 2000-01/atalanta.txt: #33 used twice in squad (often a mid-season change)
+- 2000-01/atalanta.txt: #37 used twice in squad (often a mid-season change)
+- 2000-01/brescia.txt: #5 used twice in squad (often a mid-season change)
+- 2000-01/fiorentina.txt: #36 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2000-01\inter-milan.txt:14: "Vladimir Jugović" matched vhp8zb but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- 2000-01/inter-milan.txt: #7 used twice in squad (often a mid-season change)
+- 2000-01/inter-milan.txt: #11 used twice in squad (often a mid-season change)
+- 2000-01/inter-milan.txt: #16 used twice in squad (often a mid-season change)
+- 2000-01/inter-milan.txt: #17 used twice in squad (often a mid-season change)
+- 2000-01/inter-milan.txt: #18 used twice in squad (often a mid-season change)
+- 2000-01/inter-milan.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2000-01\juventus.txt:23: "Darko Kovačević" matched pajc8b but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- 2000-01/juventus.txt: #36 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2000-01\lazio.txt:20: "Guerino Gottardi" matched 9cfsd9 but nationality differs (Switzerland vs Italy). Same person? Pin with id= if not.
+- 2000-01/lazio.txt: #6 used twice in squad (often a mid-season change)
+- 2000-01/lecce.txt: #16 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2000-01\napoli.txt:40: "Damir Stojak" matched gztz8s but nationality differs (FR Yugoslavia vs Serbia e Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2000-01\parma.txt:14: "Savo Milošević" matched 3n3vth but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- 2000-01/parma.txt: #6 used twice in squad (often a mid-season change)
+- 2000-01/parma.txt: #32 used twice in squad (often a mid-season change)
+- 2000-01/parma.txt: #35 used twice in squad (often a mid-season change)
+- 2000-01/parma.txt: #36 used twice in squad (often a mid-season change)
+- 2000-01/parma.txt: #37 used twice in squad (often a mid-season change)
+- 2000-01/parma.txt: #38 used twice in squad (often a mid-season change)
+- 2000-01/roma.txt: #13 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2000-01\udinese.txt:44: "Mauricio Pineda" matched 8xx8gw but nationality differs (Argentina vs Uruguay). Same person? Pin with id= if not.
+- 2000-01/udinese.txt: #12 used twice in squad (often a mid-season change)
+- 2000-01/udinese.txt: #28 used twice in squad (often a mid-season change)
+- 2001-02/bologna.txt: #15 used twice in squad (often a mid-season change)
+- 2001-02/brescia.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2001-02\chievo.txt:17: "Daniel Ola" matched qdfsat but nationality differs (Ghana vs Nigeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2001-02\chievo.txt:19: "Christian Manfredini" matched e4w4ta but nationality differs (Italy vs Ivory Coast). Same person? Pin with id= if not.
+- 2001-02/chievo.txt: #1 used twice in squad (often a mid-season change)
+- 2001-02/chievo.txt: #8 used twice in squad (often a mid-season change)
+- 2001-02/chievo.txt: #18 used twice in squad (often a mid-season change)
+- 2001-02/chievo.txt: #29 used twice in squad (often a mid-season change)
+- 2001-02/chievo.txt: #90 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2001-02\hellas-verona.txt:18: "Mauro Germán Camoranesi" matched zd2vzs but nationality differs (Italy vs Argentina). Same person? Pin with id= if not.
+- 2001-02/inter-milan.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2001-02\lazio.txt:14: "Kovacevic" matched pajc8b but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2001-02\lazio.txt:45: "Daniel Ola" matched qdfsat but nationality differs (Nigeria vs Ghana). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2001-02\parma.txt:13: "Milosevic" matched 3n3vth but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- 2001-02/parma.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2001-02\roma.txt:26: "Ivan Tomić" matched 7q4ctt but nationality differs (Serbia and Montenegro vs FR Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2001-02\torino.txt:46: "Krunoslav Jurčić" matched cpxt42 but nationality differs (Croatia vs Yugoslavia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2001-02\udinese.txt:22: "Mauricio Pineda" matched 8xx8gw but nationality differs (Uruguay vs Argentina). Same person? Pin with id= if not.
+- 2001-02/udinese.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2002-03\bologna.txt:21: "Vlado Šmit" matched 6fgvq2 but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2002-03\bologna.txt:33: "Mourad Meghni" matched smmrr4 but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- 2002-03/bologna.txt: #6 used twice in squad (often a mid-season change)
+- 2002-03/bologna.txt: #23 used twice in squad (often a mid-season change)
+- 2002-03/brescia.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2002-03\como.txt:41: "Luís Carlos Bertolo Oliveira" matched vgrkky but nationality differs (Belgium vs Brazil). Same person? Pin with id= if not.
+- 2002-03/inter-milan.txt: #19 used twice in squad (often a mid-season change)
+- 2002-03/inter-milan.txt: #65 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2002-03\lazio.txt:9: "Dejan Stanković" matched x32mq3 but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2002-03\lazio.txt:14: "Siniša Mihajlović" matched 7w2b3f but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2002-03\lazio.txt:18: "Guerino Gottardi" matched 9cfsd9 but nationality differs (Italy vs Switzerland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2002-03\lazio.txt:29: "Christian Manfredini" matched e4w4ta but nationality differs (Italy vs Ivory Coast). Same person? Pin with id= if not.
+- 2002-03/parma.txt: #4 used twice in squad (often a mid-season change)
+- 2002-03/parma.txt: #7 used twice in squad (often a mid-season change)
+- 2002-03/parma.txt: #11 used twice in squad (often a mid-season change)
+- 2002-03/parma.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2003-04\bologna.txt:34: "Mourad Meghni" matched smmrr4 but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- 2003-04/brescia.txt: #22 used twice in squad (often a mid-season change)
+- 2003-04/inter-milan.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2003-04\juventus.txt:20: "Mauro Camoranesi" matched zd2vzs but nationality differs (Italy vs Argentina). Same person? Pin with id= if not.
+- 2003-04/juventus.txt: #36 used twice in squad (often a mid-season change)
+- 2003-04/juventus.txt: #50 used twice in squad (often a mid-season change)
+- 2003-04/lazio.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2003-04\lecce.txt:13: "Mirko Vučinić" matched 6x87pf but nationality differs (Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- 2003-04/parma.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2003-04\perugia.txt:49: "Massimo Margiotta" matched 5s4t5k but nationality differs (Venezuela vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2003-04\sampdoria.txt:16: "Bratislav Živković" matched 9f9645 but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2003-04\sampdoria.txt:23: "Nenad Sakić" matched 7tzgjg but nationality differs (FR Yugoslavia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2003-04\udinese.txt:22: "Henok Goitom" matched kbyf59 but nationality differs (Sweden vs ERI). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\bologna.txt:24: "Mourad Meghni" matched smmrr4 but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\bologna.txt:33: "Vlado Šmit" matched 6fgvq2 but nationality differs (Serbia and Montenegro vs Serbia). Same person? Pin with id= if not.
+- 2004-05/bologna.txt: #24 used twice in squad (often a mid-season change)
+- 2004-05/juventus.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\lazio.txt:43: "Oscar López Hernández" matched ae2t8k but nationality differs (Spain vs Argentina). Same person? Pin with id= if not.
+- 2004-05/lecce.txt: #13 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\livorno.txt:12: "Tomas Danilevičius" matched bpeaa2 but nationality differs (LIT vs Lithuania). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:6: "Marco Storari" matched h4tz83 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:8: "Filippo Cristante" matched a8dnhd but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:9: "Massimo Donati" matched m7y7yk but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:10: "Salvatore Aronica" matched 22z26s but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:11: "Gaetano D'Agostino" matched 6je3dr but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:15: "Arturo Di Napoli" matched nazssm but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:20: "Nicola Amoruso" matched 3d5w82 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:22: "Atsushi Yanagisawa" matched wby55a but nationality differs (Japan vs Giappone). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:25: "José Mamede" matched wdkkkt but nationality differs (Portugal vs Portogallo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:26: "Carmine Coppola" matched pahwa2 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:27: "Luca Fusco" matched skn5hd but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:28: "Marco Zanchi" matched 8zege4 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:29: "Alessandro Cucciari" matched z32499 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:46: "Raffaele Ametrano" matched cathn7 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\messina.txt:48: "Mirko Conte" matched kv9me3 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- 2004-05/parma.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\roma.txt:22: "Gaetano D'Agostino" matched 6je3dr but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- 2004-05/roma.txt: #25 used twice in squad (often a mid-season change)
+- 2004-05/roma.txt: #28 used twice in squad (often a mid-season change)
+- 2004-05/siena.txt: #7 used twice in squad (often a mid-season change)
+- 2004-05/siena.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2004-05\udinese.txt:32: "Henok Goitom" matched kbyf59 but nationality differs (Sweden vs ERI). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\ac-milan.txt:34: "Dimitrios Eleftheropoulos" matched 2fj8vn but nationality differs (Grecia vs Greece). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\ascoli.txt:9: "Domenico Giampà" matched stebyp but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- 2005-06/ascoli.txt: #20 used twice in squad (often a mid-season change)
+- 2005-06/chievo.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:7: "Stefano Lucchini" matched 2fsx8x but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:10: "Andrea Coda" matched xmneaj but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:11: "Nicola Pozzi" matched f256mt but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:12: "Vittorio Tosto" matched bxfw89 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:13: "Francesco Tavano" matched nfaaff but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:14: "Richard Vanigli" matched hh8cqj but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:16: "Matteo Serafini" matched s2shjx but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:18: "Francesco Lodi" matched 3zye33 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:19: "Daniele Balli" matched hpvg3z but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:20: "Antonio Buscè" matched 7erpfc but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:21: "Fabrizio Ficini" matched qvfct4 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:22: "Paolo Zanetti" matched dc3rqs but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:25: "Andrea Raggi" matched 2rmk78 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:26: "Francesco Pratali" matched sje3my but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:27: "Ighli Vannucchi" matched ghbbre but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:28: "Christian Riganò" matched 2sjha8 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:31: "Gianluca Berti" matched r9rfe7 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:32: "Riccardo Bonetto" matched jb8kjf but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\empoli.txt:33: "Mirco Gasparetto" matched kzmm2v but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\fiorentina.txt:40: "Gianluca Berti" matched r9rfe7 but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- 2005-06/fiorentina.txt: #11 used twice in squad (often a mid-season change)
+- 2005-06/fiorentina.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\livorno.txt:35: "Nikola Lazetić" matched 86bmcc but nationality differs (Serbia and Montenegro vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:6: "Marco Storari" matched h4tz83 but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:8: "Filippo Cristante" matched a8dnhd but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:9: "Massimo Donati" matched m7y7yk but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:10: "Salvatore Aronica" matched 22z26s but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:12: "Marco Zoro" matched 3tmc8b but nationality differs (Costa d'Avorio vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:15: "Arturo Di Napoli" matched nazssm but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:18: "Alessandro Parisi" matched b4kbde but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:20: "Carmine Coppola" matched pahwa2 but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:22: "Marco Zanchi" matched 8zege4 but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:25: "Salvatore Sullo" matched 8ayzs3 but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:34: "Riccardo Zampagna" matched ggaphr but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:35: "Ivica Iliev" matched 2sm2j4 but nationality differs (Serbia vs Serbia and Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:36: "Atsushi Yanagisawa" matched wby55a but nationality differs (Giappone vs Japan). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:38: "Luca Fusco" matched skn5hd but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\messina.txt:39: "José Mamede" matched wdkkkt but nationality differs (Portogallo vs Portugal). Same person? Pin with id= if not.
+- 2005-06/palermo.txt: #1 used twice in squad (often a mid-season change)
+- 2005-06/palermo.txt: #99 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\reggina.txt:19: "Nicola Amoruso" matched 3d5w82 but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- 2005-06/siena.txt: #81 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\treviso.txt:11: "Jehad Muntasser" matched mfadg2 but nationality differs (Libya vs Libia 1977-2011). Same person? Pin with id= if not.
+- 2005-06/treviso.txt: #16 used twice in squad (often a mid-season change)
+- 2005-06/treviso.txt: #25 used twice in squad (often a mid-season change)
+- 2005-06/treviso.txt: #30 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2005-06\udinese.txt:14: "Al-Saadi Gaddafi" matched bew8q9 but nationality differs (Libia 1977-2011 vs Libya). Same person? Pin with id= if not.
+- 2006-07/ac-milan.txt: #1 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2006-07\ascoli.txt:28: "Paolo Zanetti" matched dc3rqs but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- 2006-07/cagliari.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2006-07\empoli.txt:14: "Francesco Marianini" matched dsccqe but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2006-07\empoli.txt:17: "Luca Saudati" matched jjtx8c but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2006-07\empoli.txt:19: "Daniele Adani" matched kkdqdv but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2006-07\empoli.txt:21: "Lino Marzorati" matched tbgkrv but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2006-07\empoli.txt:34: "Andrea Raggi" matched 2rmk78 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2006-07\fiorentina.txt:42: "Christian Riganò" matched 2sjha8 but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2006-07\inter-milan.txt:8: "Stankovic" matched x32mq3 but nationality differs (Serbia and Montenegro vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2006-07\lazio.txt:7: "Riccardo Bonetto" matched jb8kjf but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- 2006-07/palermo.txt: #18 used twice in squad (often a mid-season change)
+- 2006-07/palermo.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2006-07\roma.txt:16: "Ricardo Faty" matched x9ng9h but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2006-07\roma.txt:24: "Mirko Vučinić" matched 6x87pf but nationality differs (Serbia and Montenegro vs Montenegro). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2006-07\udinese.txt:10: "Andrea Coda" matched xmneaj but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\ac-milan.txt:38: "Aubameyang" matched 9jh9bp but nationality differs (Gabon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\catania.txt:18: "Takayuki Morimoto" matched rat4xn but nationality differs (Japan vs Giappone). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\empoli.txt:8: "Felice Piccolo" matched 786s65 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\empoli.txt:12: "Ignazio Abate" matched jfjx88 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\empoli.txt:24: "Claudio Marchisio" matched s749fm but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\empoli.txt:29: "Rey Volpato" matched czkajb but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\empoli.txt:31: "Alessandro Budel" matched mwmr8n but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\empoli.txt:32: "Andrea Raggi" matched 2rmk78 but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\empoli.txt:34: "Luca Antonini" matched cp9m7x but nationality differs (Italy vs Italia). Same person? Pin with id= if not.
+- 2007-08/fiorentina.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\lazio.txt:25: "Mourad Meghni" matched smmrr4 but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- 2007-08/livorno.txt: #24 used twice in squad (often a mid-season change)
+- 2007-08/napoli.txt: #5 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\palermo.txt:13: "Amauri" matched q98xfm but nationality differs (Brazil vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\parma.txt:36: "Davide Matteini" matched 8f4qzt but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2007-08\sampdoria.txt:10: "Stefano Lucchini" matched 2fsx8x but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- 2007-08/siena.txt: #9 used twice in squad (often a mid-season change)
+- 2007-08/torino.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\ac-milan.txt:34: "Luca Antonini" matched cp9m7x but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- 2008-09/atalanta.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\catania.txt:21: "Takayuki Morimoto" matched rat4xn but nationality differs (Giappone vs Japan). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\chievo.txt:36: "Mirco Gasparetto" matched kzmm2v but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\juventus.txt:11: "Amauri" matched q98xfm but nationality differs (Italy vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\juventus.txt:21: "Claudio Marchisio" matched s749fm but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\juventus.txt:22: "Sebastian Giovinco" matched 4afhcw but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\lazio.txt:21: "Goran Pandev" matched 3qn4vj but nationality differs (North Macedonia vs Republic of Macedonia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\lazio.txt:25: "Mourad Meghni" matched smmrr4 but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\lecce.txt:17: "Hemza Mihoubi" matched 76znet but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\palermo.txt:5: "Samir Ujkani" matched f9k7h7 but nationality differs (Kosovo vs Albania). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\siena.txt:13: "Houssine Kharja" matched 4bmyzv but nationality differs (Morocco vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\torino.txt:21: "Ignazio Abate" matched jfjx88 but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2008-09\torino.txt:30: "Francesco Pratali" matched sje3my but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\ac-milan.txt:58: "Willy Aubameyang" matched axpd24 but nationality differs (France vs Gabon). Same person? Pin with id= if not.
+- 2009-10/ac-milan.txt: #5 used twice in squad (often a mid-season change)
+- 2009-10/ac-milan.txt: #16 used twice in squad (often a mid-season change)
+- 2009-10/ac-milan.txt: #20 used twice in squad (often a mid-season change)
+- 2009-10/ac-milan.txt: #22 used twice in squad (often a mid-season change)
+- 2009-10/ac-milan.txt: #30 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\bari.txt:36: "Pedro Kamata" matched nk2eza but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\bologna.txt:23: "Antonio Buscè" matched 7erpfc but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\cagliari.txt:20: "Lino Marzoratti" matched tbgkrv but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\genoa.txt:10: "Houssine Kharja" matched 4bmyzv but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\inter-milan.txt:11: "Thiago Motta" matched v2gydt but nationality differs (Italy vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\inter-milan.txt:27: "Goran Pandev" matched 3qn4vj but nationality differs (Republic of Macedonia vs North Macedonia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\lazio.txt:21: "Mourad Meghni" matched smmrr4 but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- 2009-10/lazio.txt: #87 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\livorno.txt:23: "Davide Moro" matched mv647b but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\parma.txt:22: "Nicola Amoruso" matched 3d5w82 but nationality differs (Italy vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\parma.txt:24: "Alessandro Budel" matched mwmr8n but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\roma.txt:16: "Ricardo Faty" matched x9ng9h but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\sampdoria.txt:12: "Nicola Pozzi" matched f256mt but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\siena.txt:25: "Mato Jajalo" matched wbrbh7 but nationality differs (Croatia vs Bosnia and Herzegovina). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\siena.txt:36: "Mihail Ivanov" matched 8etx95 but nationality differs (Italy vs Bulgaria). Same person? Pin with id= if not.
+- 2009-10/siena.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\udinese.txt:29: "Alexandre Geijo" matched dr8542 but nationality differs (Switzerland vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2009-10\udinese.txt:35: "Francesco Lodi" matched 3zye33 but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- 2010-11/genoa.txt: #5 used twice in squad (often a mid-season change)
+- 2010-11/genoa.txt: #9 used twice in squad (often a mid-season change)
+- 2010-11/genoa.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2010-11\juventus.txt:13: "Amauri" matched q98xfm but nationality differs (Brazil vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2010-11\juventus.txt:15: "Armand Traoré" matched xkgejz but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2010-11\juventus.txt:28: "Marcel Büchel" matched sea4w4 but nationality differs (Liechtenstein vs Austria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2010-11\lazio.txt:27: "Cristian Ledesma" matched wcj5tk but nationality differs (Argentina vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2010-11\lazio.txt:29: "Mourad Meghni" matched smmrr4 but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2010-11\parma.txt:39: "Paolo Dellafiore" matched 47gbhg but nationality differs (Italy vs Argentina). Same person? Pin with id= if not.
+- 2010-11/parma.txt: #11 used twice in squad (often a mid-season change)
+- 2010-11/parma.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2010-11\sampdoria.txt:18: "Pedro Obiang" matched 7g5gsb but nationality differs (Equatorial Guinea vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2010-11\sampdoria.txt:23: "Marco Padalino" matched 9psavw but nationality differs (Switzerland vs Italy). Same person? Pin with id= if not.
+- 2010-11/sampdoria.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2010-11\udinese.txt:22: "Cristian Battocchio" matched e47mg2 but nationality differs (Italy vs Argentina). Same person? Pin with id= if not.
+- 2010-11/udinese.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2011-12\ac-milan.txt:33: "Alexander Merkel" matched q52tee but nationality differs (Kazakhstan vs Germany). Same person? Pin with id= if not.
+- 2011-12/atalanta.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2011-12\bologna.txt:35: "Ishak Belfodil" matched 6966pm but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- 2011-12/fiorentina.txt: #10 used twice in squad (often a mid-season change)
+- 2011-12/fiorentina.txt: #11 used twice in squad (often a mid-season change)
+- 2011-12/inter-milan.txt: #9 used twice in squad (often a mid-season change)
+- 2011-12/juventus.txt: #20 used twice in squad (often a mid-season change)
+- 2011-12/lecce.txt: #10 used twice in squad (often a mid-season change)
+- 2011-12/lecce.txt: #11 used twice in squad (often a mid-season change)
+- 2011-12/lecce.txt: #13 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2011-12\novara.txt:7: "Samir Ujkani" matched f9k7h7 but nationality differs (Albania vs Kosovo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2011-12\novara.txt:17: "Paolo Hernán Dellafiore" matched 47gbhg but nationality differs (Argentina vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2011-12\novara.txt:20: "Francesco Marianini" matched dsccqe but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- 2011-12/palermo.txt: #5 used twice in squad (often a mid-season change)
+- 2011-12/palermo.txt: #16 used twice in squad (often a mid-season change)
+- 2011-12/palermo.txt: #19 used twice in squad (often a mid-season change)
+- 2011-12/palermo.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2011-12\parma.txt:31: "Gianluca Musacci" matched webshy but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- 2011-12/parma.txt: #11 used twice in squad (often a mid-season change)
+- 2011-12/parma.txt: #15 used twice in squad (often a mid-season change)
+- 2011-12/parma.txt: #19 used twice in squad (often a mid-season change)
+- 2011-12/parma.txt: #21 used twice in squad (often a mid-season change)
+- 2011-12/parma.txt: #32 used twice in squad (often a mid-season change)
+- 2011-12/roma.txt: #7 used twice in squad (often a mid-season change)
+- 2011-12/siena.txt: #7 used twice in squad (often a mid-season change)
+- 2011-12/siena.txt: #14 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\ac-milan.txt:19: "M'Baye Niang" matched 27ke2e but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2012-13/atalanta.txt: #5 used twice in squad (often a mid-season change)
+- 2012-13/atalanta.txt: #7 used twice in squad (often a mid-season change)
+- 2012-13/atalanta.txt: #13 used twice in squad (often a mid-season change)
+- 2012-13/atalanta.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\bologna.txt:9: "Saphir Taïder" matched h3yxyy but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- 2012-13/bologna.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\chievo.txt:37: "Samir Ujkani" matched f9k7h7 but nationality differs (Kosovo vs Albania). Same person? Pin with id= if not.
+- 2012-13/chievo.txt: #17 used twice in squad (often a mid-season change)
+- 2012-13/fiorentina.txt: #5 used twice in squad (often a mid-season change)
+- 2012-13/fiorentina.txt: #15 used twice in squad (often a mid-season change)
+- 2012-13/genoa.txt: #14 used twice in squad (often a mid-season change)
+- 2012-13/genoa.txt: #20 used twice in squad (often a mid-season change)
+- 2012-13/genoa.txt: #21 used twice in squad (often a mid-season change)
+- 2012-13/napoli.txt: #6 used twice in squad (often a mid-season change)
+- 2012-13/napoli.txt: #9 used twice in squad (often a mid-season change)
+- 2012-13/palermo.txt: #4 used twice in squad (often a mid-season change)
+- 2012-13/palermo.txt: #8 used twice in squad (often a mid-season change)
+- 2012-13/palermo.txt: #14 used twice in squad (often a mid-season change)
+- 2012-13/palermo.txt: #16 used twice in squad (often a mid-season change)
+- 2012-13/palermo.txt: #17 used twice in squad (often a mid-season change)
+- 2012-13/palermo.txt: #18 used twice in squad (often a mid-season change)
+- 2012-13/palermo.txt: #19 used twice in squad (often a mid-season change)
+- 2012-13/parma.txt: #5 used twice in squad (often a mid-season change)
+- 2012-13/parma.txt: #19 used twice in squad (often a mid-season change)
+- 2012-13/pescara.txt: #3 used twice in squad (often a mid-season change)
+- 2012-13/pescara.txt: #6 used twice in squad (often a mid-season change)
+- 2012-13/pescara.txt: #7 used twice in squad (often a mid-season change)
+- 2012-13/pescara.txt: #15 used twice in squad (often a mid-season change)
+- 2012-13/pescara.txt: #18 used twice in squad (often a mid-season change)
+- 2012-13/pescara.txt: #23 used twice in squad (often a mid-season change)
+- 2012-13/pescara.txt: #32 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\sampdoria.txt:20: "Pedro Obiang" matched 7g5gsb but nationality differs (Equatorial Guinea vs Spain). Same person? Pin with id= if not.
+- 2012-13/sampdoria.txt: #12 used twice in squad (often a mid-season change)
+- 2012-13/siena.txt: #3 used twice in squad (often a mid-season change)
+- 2012-13/siena.txt: #5 used twice in squad (often a mid-season change)
+- 2012-13/siena.txt: #10 used twice in squad (often a mid-season change)
+- 2012-13/siena.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\torino.txt:23: "Alen Stevanović" matched 3t7t6p but nationality differs (Switzerland vs Serbia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2012-13\torino.txt:29: "Alfred Gomis" matched 6tmn5e but nationality differs (Senegal vs Italy). Same person? Pin with id= if not.
+- 2012-13/torino.txt: #10 used twice in squad (often a mid-season change)
+- 2012-13/udinese.txt: #13 used twice in squad (often a mid-season change)
+- 2012-13/udinese.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2013-14\ac-milan.txt:44: "M'Baye Niang" matched 27ke2e but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2013-14/ac-milan.txt: #17 used twice in squad (often a mid-season change)
+- 2013-14/ac-milan.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2013-14\atalanta.txt:25: "Yohan Benalouane" matched 2pv25r but nationality differs (Tunisia vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2013-14\bologna.txt:27: "Dejan Stojanović" matched 5znw26 but nationality differs (North Macedonia vs Austria). Same person? Pin with id= if not.
+- 2013-14/cagliari.txt: #4 used twice in squad (often a mid-season change)
+- 2013-14/catania.txt: #7 used twice in squad (often a mid-season change)
+- 2013-14/catania.txt: #10 used twice in squad (often a mid-season change)
+- 2013-14/chievo.txt: #10 used twice in squad (often a mid-season change)
+- 2013-14/chievo.txt: #11 used twice in squad (often a mid-season change)
+- 2013-14/chievo.txt: #27 used twice in squad (often a mid-season change)
+- 2013-14/chievo.txt: #33 used twice in squad (often a mid-season change)
+- 2013-14/fiorentina.txt: #3 used twice in squad (often a mid-season change)
+- 2013-14/genoa.txt: #2 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2013-14\hellas-verona.txt:20: "Juan Iturbe" matched x2ygwj but nationality differs (Paraguay vs Argentina). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2013-14\lazio.txt:15: "Keita Baldé" matched 6y5vcj but nationality differs (Senegal vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2013-14\lazio.txt:20: "Gaël Kakuta" matched hq4gmt but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2013-14\livorno.txt:7: "Giuseppe Gemiti" matched yy9fvs but nationality differs (Germany vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2013-14\napoli.txt:12: "Jorginho" matched 4fys39 but nationality differs (Italy vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2013-14\parma.txt:31: "Gabriel Paletta" matched deteaa but nationality differs (Argentina vs Italy). Same person? Pin with id= if not.
+- 2013-14/parma.txt: #3 used twice in squad (often a mid-season change)
+- 2013-14/parma.txt: #10 used twice in squad (often a mid-season change)
+- 2013-14/parma.txt: #23 used twice in squad (often a mid-season change)
+- 2013-14/parma.txt: #31 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2013-14\sampdoria.txt:19: "Pedro Obiang" matched 7g5gsb but nationality differs (Equatorial Guinea vs Spain). Same person? Pin with id= if not.
+- 2013-14/torino.txt: #29 used twice in squad (often a mid-season change)
+- 2014-15/atalanta.txt: #10 used twice in squad (often a mid-season change)
+- 2014-15/cagliari.txt: #2 used twice in squad (often a mid-season change)
+- 2014-15/cagliari.txt: #10 used twice in squad (often a mid-season change)
+- 2014-15/cagliari.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\cesena.txt:26: "Gaby Mudingayi" matched z6f3pc but nationality differs (Belgium vs DR Congo). Same person? Pin with id= if not.
+- 2014-15/cesena.txt: #27 used twice in squad (often a mid-season change)
+- 2014-15/chievo.txt: #7 used twice in squad (often a mid-season change)
+- 2014-15/chievo.txt: #9 used twice in squad (often a mid-season change)
+- 2014-15/chievo.txt: #10 used twice in squad (often a mid-season change)
+- 2014-15/chievo.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\empoli.txt:32: "Davide Bassi" matched 67nv3s but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- 2014-15/empoli.txt: #1 used twice in squad (often a mid-season change)
+- 2014-15/empoli.txt: #5 used twice in squad (often a mid-season change)
+- 2014-15/empoli.txt: #25 used twice in squad (often a mid-season change)
+- 2014-15/empoli.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\genoa.txt:6: "Alassane També" matched cb63k5 but nationality differs (Mali vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\genoa.txt:13: "M'Baye Niang" matched 27ke2e but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2014-15/genoa.txt: #18 used twice in squad (often a mid-season change)
+- 2014-15/genoa.txt: #19 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\hellas-verona.txt:12: "Mounir Obbadi" matched 44wg72 but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- 2014-15/inter-milan.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\juventus.txt:6: "Rômulo" matched hwgjmn but nationality differs (Brazil vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\lazio.txt:17: "Keita Baldé" matched 6y5vcj but nationality differs (Senegal vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\napoli.txt:12: "Jorginho" matched 4fys39 but nationality differs (Italy vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\palermo.txt:5: "Samir Ujkani" matched f9k7h7 but nationality differs (Albania vs Kosovo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\palermo.txt:18: "Emerson Palmieri" matched gsjv2r but nationality differs (Italy vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\palermo.txt:21: "Granddi Ngoyi" matched 57xykq but nationality differs (DR Congo vs France). Same person? Pin with id= if not.
+- 2014-15/palermo.txt: #3 used twice in squad (often a mid-season change)
+- 2014-15/palermo.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\parma.txt:14: "José Mauri" matched sj236c but nationality differs (Argentina vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\parma.txt:54: "Abel Gigli" matched y47pgc but nationality differs (SOM vs Italy). Same person? Pin with id= if not.
+- 2014-15/parma.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\roma.txt:11: "Juan Iturbe" matched x2ygwj but nationality differs (Paraguay vs Argentina). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\sampdoria.txt:18: "Pedro Obiang" matched 7g5gsb but nationality differs (Equatorial Guinea vs Spain). Same person? Pin with id= if not.
+- 2014-15/sassuolo.txt: #14 used twice in squad (often a mid-season change)
+- 2014-15/sassuolo.txt: #21 used twice in squad (often a mid-season change)
+- 2014-15/torino.txt: #1 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2014-15\udinese.txt:44: "Alexandre Geijo" matched dr8542 but nationality differs (Switzerland vs Spain). Same person? Pin with id= if not.
+- 2014-15/udinese.txt: #9 used twice in squad (often a mid-season change)
+- 2014-15/udinese.txt: #21 used twice in squad (often a mid-season change)
+- 2014-15/udinese.txt: #33 used twice in squad (often a mid-season change)
+- 2014-15/udinese.txt: #94 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\ac-milan.txt:19: "M'Baye Niang" matched 27ke2e but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2015-16/atalanta.txt: #4 used twice in squad (often a mid-season change)
+- 2015-16/atalanta.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\bologna.txt:28: "Adam Masina" matched b4bfjy but nationality differs (Morocco vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\bologna.txt:32: "Dejan Stojanović" matched 5znw26 but nationality differs (Austria vs North Macedonia). Same person? Pin with id= if not.
+- 2015-16/bologna.txt: #11 used twice in squad (often a mid-season change)
+- 2015-16/bologna.txt: #21 used twice in squad (often a mid-season change)
+- 2015-16/carpi.txt: #2 used twice in squad (often a mid-season change)
+- 2015-16/carpi.txt: #7 used twice in squad (often a mid-season change)
+- 2015-16/carpi.txt: #10 used twice in squad (often a mid-season change)
+- 2015-16/carpi.txt: #14 used twice in squad (often a mid-season change)
+- 2015-16/chievo.txt: #2 used twice in squad (often a mid-season change)
+- 2015-16/chievo.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\empoli.txt:24: "Alberto Pelagotti" matched x9m4cs but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\empoli.txt:34: "Marcel Büchel" matched sea4w4 but nationality differs (Austria vs Liechtenstein). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\genoa.txt:7: "Alassane També" matched cb63k5 but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- 2015-16/genoa.txt: #11 used twice in squad (often a mid-season change)
+- 2015-16/genoa.txt: #27 used twice in squad (often a mid-season change)
+- 2015-16/hellas-verona.txt: #4 used twice in squad (often a mid-season change)
+- 2015-16/hellas-verona.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\inter-milan.txt:8: "Geoffrey Kondogbia" matched tgf5tw but nationality differs (Central African Republic vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\inter-milan.txt:21: "Éder" matched 3tshzb but nationality differs (Brazil vs Italy). Same person? Pin with id= if not.
+- 2015-16/inter-milan.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\juventus.txt:33: "Emil Audero" matched jn8gjr but nationality differs (Indonesia vs Italy). Same person? Pin with id= if not.
+- 2015-16/juventus.txt: #18 used twice in squad (often a mid-season change)
+- 2015-16/palermo.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\roma.txt:30: "Emerson" matched gsjv2r but nationality differs (Italy vs Brazil). Same person? Pin with id= if not.
+- 2015-16/roma.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\sampdoria.txt:36: "Milan Škriniar" matched aqew46 but nationality differs (Slovakia vs Slovenia). Same person? Pin with id= if not.
+- 2015-16/sampdoria.txt: #11 used twice in squad (often a mid-season change)
+- 2015-16/sampdoria.txt: #22 used twice in squad (often a mid-season change)
+- 2015-16/sampdoria.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2015-16\udinese.txt:29: "Alexander Merkel" matched q52tee but nationality differs (Germany vs Kazakhstan). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2016-17\ac-milan.txt:15: "M'Baye Niang" matched 27ke2e but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- 2016-17/ac-milan.txt: #7 used twice in squad (often a mid-season change)
+- 2016-17/ac-milan.txt: #11 used twice in squad (often a mid-season change)
+- 2016-17/atalanta.txt: #4 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2016-17\bologna.txt:29: "Adam Masina" matched b4bfjy but nationality differs (Morocco vs Italy). Same person? Pin with id= if not.
+- 2016-17/bologna.txt: #23 used twice in squad (often a mid-season change)
+- 2016-17/bologna.txt: #97 used twice in squad (often a mid-season change)
+- 2016-17/cagliari.txt: #16 used twice in squad (often a mid-season change)
+- 2016-17/cagliari.txt: #26 used twice in squad (often a mid-season change)
+- 2016-17/cagliari.txt: #30 used twice in squad (often a mid-season change)
+- 2016-17/cagliari.txt: #32 used twice in squad (often a mid-season change)
+- 2016-17/cagliari.txt: #32 used twice in squad (often a mid-season change)
+- 2016-17/cagliari.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2016-17\chievo.txt:6: "Jonathan de Guzmán" matched acg63p but nationality differs (Netherlands vs Canada). Same person? Pin with id= if not.
+- 2016-17/crotone.txt: #11 used twice in squad (often a mid-season change)
+- 2016-17/crotone.txt: #20 used twice in squad (often a mid-season change)
+- 2016-17/crotone.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2016-17\empoli.txt:19: "Frédéric Veseli" matched wc7jp5 but nationality differs (Switzerland vs Albania). Same person? Pin with id= if not.
+- 2016-17/empoli.txt: #10 used twice in squad (often a mid-season change)
+- 2016-17/empoli.txt: #17 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2016-17\fiorentina.txt:18: "Kevin Diks" matched ysgsrk but nationality differs (Indonesia vs Netherlands). Same person? Pin with id= if not.
+- 2016-17/genoa.txt: #11 used twice in squad (often a mid-season change)
+- 2016-17/genoa.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2016-17\inter-milan.txt:10: "Geoffrey Kondogbia" matched tgf5tw but nationality differs (Central African Republic vs France). Same person? Pin with id= if not.
+- 2016-17/inter-milan.txt: #5 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2016-17\juventus.txt:28: "Emil Audero" matched jn8gjr but nationality differs (Indonesia vs Italy). Same person? Pin with id= if not.
+- 2016-17/napoli.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2016-17\palermo.txt:15: "Carlos Embaló" matched bvyehw but nationality differs (Portugal vs Guinea-Bissau). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2016-17\palermo.txt:28: "Mato Jajalo" matched wbrbh7 but nationality differs (Croatia vs Bosnia and Herzegovina). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2016-17\pescara.txt:35: "Adrián Cubas" matched 596pbf but nationality differs (Paraguay vs Argentina). Same person? Pin with id= if not.
+- 2016-17/pescara.txt: #9 used twice in squad (often a mid-season change)
+- 2016-17/pescara.txt: #13 used twice in squad (often a mid-season change)
+- 2016-17/pescara.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2016-17\roma.txt:27: "Emerson" matched gsjv2r but nationality differs (Italy vs Brazil). Same person? Pin with id= if not.
+- 2016-17/roma.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2016-17\sassuolo.txt:40: "Claud Adjapong" matched b4rwdg but nationality differs (Ghana vs Italy). Same person? Pin with id= if not.
+- 2016-17/sassuolo.txt: #9 used twice in squad (often a mid-season change)
+- 2016-17/sassuolo.txt: #10 used twice in squad (often a mid-season change)
+- 2016-17/torino.txt: #5 used twice in squad (often a mid-season change)
+- 2016-17/torino.txt: #20 used twice in squad (often a mid-season change)
+- 2016-17/udinese.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2017-18\ac-milan.txt:35: "M'Baye Niang" matched 27ke2e but nationality differs (Senegal vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2017-18\benevento.txt:32: "Jean-Claude Billong" matched mkzbh4 but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2017-18\benevento.txt:47: "Andreaw Gravillon" matched s4jbjh but nationality differs (Guadeloupe vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2017-18\bologna.txt:30: "Adam Masina" matched b4bfjy but nationality differs (Morocco vs Italy). Same person? Pin with id= if not.
+- 2017-18/bologna.txt: #7 used twice in squad (often a mid-season change)
+- 2017-18/bologna.txt: #8 used twice in squad (often a mid-season change)
+- 2017-18/cagliari.txt: #22 used twice in squad (often a mid-season change)
+- 2017-18/cagliari.txt: #24 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2017-18\crotone.txt:20: "Daniel Pavlović" matched s86h3w but nationality differs (Switzerland vs Bosnia and Herzegovina). Same person? Pin with id= if not.
+- 2017-18/crotone.txt: #11 used twice in squad (often a mid-season change)
+- 2017-18/crotone.txt: #21 used twice in squad (often a mid-season change)
+- 2017-18/genoa.txt: #9 used twice in squad (often a mid-season change)
+- 2017-18/genoa.txt: #13 used twice in squad (often a mid-season change)
+- 2017-18/hellas-verona.txt: #23 used twice in squad (often a mid-season change)
+- 2017-18/hellas-verona.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2017-18\lazio.txt:27: "Luiz Felipe" matched g6p5rr but nationality differs (Italy vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2017-18\lazio.txt:36: "Mamadou Tounkara" matched tm5trr but nationality differs (Spain vs Senegal). Same person? Pin with id= if not.
+- 2017-18/roma.txt: #33 used twice in squad (often a mid-season change)
+- 2017-18/sampdoria.txt: #1 used twice in squad (often a mid-season change)
+- 2018-19/atalanta.txt: #17 used twice in squad (often a mid-season change)
+- 2018-19/bologna.txt: #4 used twice in squad (often a mid-season change)
+- 2018-19/cagliari.txt: #3 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2018-19\chievo.txt:18: "Sofian Kiyine" matched amgsx5 but nationality differs (Belgium vs Morocco). Same person? Pin with id= if not.
+- 2018-19/chievo.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2018-19\empoli.txt:30: "Kevin Diks" matched ysgsrk but nationality differs (Indonesia vs Netherlands). Same person? Pin with id= if not.
+- 2018-19/empoli.txt: #6 used twice in squad (often a mid-season change)
+- 2018-19/empoli.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2018-19\fiorentina.txt:16: "Bryan Dabo" matched xv2z9v but nationality differs (France vs Burkina Faso). Same person? Pin with id= if not.
+- 2018-19/frosinone.txt: #4 used twice in squad (often a mid-season change)
+- 2018-19/frosinone.txt: #20 used twice in squad (often a mid-season change)
+- 2018-19/genoa.txt: #8 used twice in squad (often a mid-season change)
+- 2018-19/genoa.txt: #9 used twice in squad (often a mid-season change)
+- 2018-19/juventus.txt: #4 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2018-19\lazio.txt:6: "Luiz Felipe" matched g6p5rr but nationality differs (Italy vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2018-19\lazio.txt:28: "Rômulo" matched hwgjmn but nationality differs (Italy vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2018-19\parma.txt:6: "Simone Iacoponi" matched avsven but nationality differs (Italia vs Italy). Same person? Pin with id= if not.
+- 2018-19/parma.txt: #8 used twice in squad (often a mid-season change)
+- 2018-19/parma.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2018-19\sampdoria.txt:5: "Emil Audero" matched jn8gjr but nationality differs (Indonesia vs Italy). Same person? Pin with id= if not.
+- 2018-19/spal.txt: #11 used twice in squad (often a mid-season change)
+- 2018-19/udinese.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2019-20\atalanta.txt:9: "Adrien Tameze" matched asra7s but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- 2019-20/atalanta.txt: #4 used twice in squad (often a mid-season change)
+- 2019-20/atalanta.txt: #5 used twice in squad (often a mid-season change)
+- 2019-20/atalanta.txt: #7 used twice in squad (often a mid-season change)
+- 2019-20/bologna.txt: #6 used twice in squad (often a mid-season change)
+- 2019-20/bologna.txt: #99 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2019-20\brescia.txt:31: "Rômulo" matched hwgjmn but nationality differs (Brazil vs Italy). Same person? Pin with id= if not.
+- 2019-20/brescia.txt: #16 used twice in squad (often a mid-season change)
+- 2019-20/brescia.txt: #23 used twice in squad (often a mid-season change)
+- 2019-20/brescia.txt: #32 used twice in squad (often a mid-season change)
+- 2019-20/cagliari.txt: #9 used twice in squad (often a mid-season change)
+- 2019-20/cagliari.txt: #20 used twice in squad (often a mid-season change)
+- 2019-20/fiorentina.txt: #9 used twice in squad (often a mid-season change)
+- 2019-20/fiorentina.txt: #15 used twice in squad (often a mid-season change)
+- 2019-20/fiorentina.txt: #19 used twice in squad (often a mid-season change)
+- 2019-20/fiorentina.txt: #32 used twice in squad (often a mid-season change)
+- 2019-20/genoa.txt: #5 used twice in squad (often a mid-season change)
+- 2019-20/genoa.txt: #10 used twice in squad (often a mid-season change)
+- 2019-20/hellas-verona.txt: #8 used twice in squad (often a mid-season change)
+- 2019-20/hellas-verona.txt: #16 used twice in squad (often a mid-season change)
+- 2019-20/hellas-verona.txt: #23 used twice in squad (often a mid-season change)
+- 2019-20/hellas-verona.txt: #29 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2019-20\lazio.txt:7: "Luiz Felipe" matched g6p5rr but nationality differs (Italy vs Brazil). Same person? Pin with id= if not.
+- 2019-20/lecce.txt: #6 used twice in squad (often a mid-season change)
+- 2019-20/lecce.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2019-20\sampdoria.txt:5: "Emil Audero" matched jn8gjr but nationality differs (Indonesia vs Italy). Same person? Pin with id= if not.
+- 2019-20/sampdoria.txt: #17 used twice in squad (often a mid-season change)
+- 2019-20/sampdoria.txt: #21 used twice in squad (often a mid-season change)
+- 2019-20/spal.txt: #19 used twice in squad (often a mid-season change)
+- 2019-20/spal.txt: #94 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\ac-milan.txt:22: "Brahim Díaz" matched eefaw4 but nationality differs (Morocco vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\atalanta.txt:7: "Rafael Tolói" matched mpfm83 but nationality differs (Brazil vs Italy). Same person? Pin with id= if not.
+- 2020-21/atalanta.txt: #20 used twice in squad (often a mid-season change)
+- 2020-21/bologna.txt: #6 used twice in squad (often a mid-season change)
+- 2020-21/cagliari.txt: #14 used twice in squad (often a mid-season change)
+- 2020-21/cagliari.txt: #19 used twice in squad (often a mid-season change)
+- 2020-21/cagliari.txt: #24 used twice in squad (often a mid-season change)
+- 2020-21/cagliari.txt: #32 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\crotone.txt:34: "Emmanuel Rivière" matched dmy6mw but nationality differs (France vs Martinique). Same person? Pin with id= if not.
+- 2020-21/crotone.txt: #26 used twice in squad (often a mid-season change)
+- 2020-21/fiorentina.txt: #21 used twice in squad (often a mid-season change)
+- 2020-21/fiorentina.txt: #25 used twice in squad (often a mid-season change)
+- 2020-21/genoa.txt: #20 used twice in squad (often a mid-season change)
+- 2020-21/genoa.txt: #30 used twice in squad (often a mid-season change)
+- 2020-21/genoa.txt: #32 used twice in squad (often a mid-season change)
+- 2020-21/genoa.txt: #99 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\hellas-verona.txt:45: "Karim Laribi" matched mkgey6 but nationality differs (Italy vs Tunisia). Same person? Pin with id= if not.
+- 2020-21/hellas-verona.txt: #29 used twice in squad (often a mid-season change)
+- 2020-21/hellas-verona.txt: #33 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\lazio.txt:7: "Luiz Felipe" matched g6p5rr but nationality differs (Italy vs Brazil). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\lazio.txt:44: "André Anderson" matched davnfh but nationality differs (Brazil vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\napoli.txt:16: "Nikita Contini" matched za4vne but nationality differs (Ukraine vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\parma.txt:12: "Riccardo Gagliolo" matched frcs32 but nationality differs (Italy vs Sweden). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\parma.txt:68: "Walid Cheddira" matched myvwxt but nationality differs (Morocco vs Italy). Same person? Pin with id= if not.
+- 2020-21/parma.txt: #5 used twice in squad (often a mid-season change)
+- 2020-21/parma.txt: #17 used twice in squad (often a mid-season change)
+- 2020-21/parma.txt: #21 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\sampdoria.txt:6: "Emil Audero" matched jn8gjr but nationality differs (Indonesia vs Italy). Same person? Pin with id= if not.
+- 2020-21/sampdoria.txt: #5 used twice in squad (often a mid-season change)
+- 2020-21/sampdoria.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\sassuolo.txt:30: "Mehdi Bourabia" matched f9qq77 but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\spezia.txt:21: "M'Bala Nzola" matched ae2h3q but nationality differs (Angola vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2020-21\udinese.txt:22: "Tolgay Arslan" matched fjbxjy but nationality differs (Turkey vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\ac-milan.txt:12: "Brahim Díaz" matched eefaw4 but nationality differs (Morocco vs Spain). Same person? Pin with id= if not.
+- 2021-22/atalanta.txt: #7 used twice in squad (often a mid-season change)
+- 2021-22/atalanta.txt: #99 used twice in squad (often a mid-season change)
+- 2021-22/bologna.txt: #11 used twice in squad (often a mid-season change)
+- 2021-22/bologna.txt: #14 used twice in squad (often a mid-season change)
+- 2021-22/bologna.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\cagliari.txt:15: "João Pedro" matched kjfrjj but nationality differs (Brazil vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\cagliari.txt:54: "Senna Miangué" matched t3ezq3 but nationality differs (Belgium vs Congo). Same person? Pin with id= if not.
+- 2021-22/cagliari.txt: #4 used twice in squad (often a mid-season change)
+- 2021-22/cagliari.txt: #9 used twice in squad (often a mid-season change)
+- 2021-22/cagliari.txt: #27 used twice in squad (often a mid-season change)
+- 2021-22/empoli.txt: #7 used twice in squad (often a mid-season change)
+- 2021-22/fiorentina.txt: #9 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\genoa.txt:46: "Abdoulaye Touré" matched xx9b8c but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- 2021-22/genoa.txt: #8 used twice in squad (often a mid-season change)
+- 2021-22/genoa.txt: #9 used twice in squad (often a mid-season change)
+- 2021-22/genoa.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\hellas-verona.txt:34: "Adrien Tameze" matched asra7s but nationality differs (France vs Cameroon). Same person? Pin with id= if not.
+- 2021-22/hellas-verona.txt: #10 used twice in squad (often a mid-season change)
+- 2021-22/juventus.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\napoli.txt:8: "Axel Tuanzebe" matched s2wnjd but nationality differs (DR Congo vs England). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\roma.txt:32: "Cristian Volpato" matched nmcvkp but nationality differs (Australia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\sampdoria.txt:6: "Emil Audero" matched jn8gjr but nationality differs (Indonesia vs Italy). Same person? Pin with id= if not.
+- 2021-22/sampdoria.txt: #5 used twice in squad (often a mid-season change)
+- 2021-22/sampdoria.txt: #11 used twice in squad (often a mid-season change)
+- 2021-22/sampdoria.txt: #14 used twice in squad (often a mid-season change)
+- 2021-22/sampdoria.txt: #20 used twice in squad (often a mid-season change)
+- 2021-22/sampdoria.txt: #21 used twice in squad (often a mid-season change)
+- 2021-22/sampdoria.txt: #26 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\sassuolo.txt:65: "Martin Erlic" matched pqang3 but nationality differs (Croatia vs Italy). Same person? Pin with id= if not.
+- 2021-22/sassuolo.txt: #7 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\spezia.txt:21: "Janis Antiste" matched vt5tm5 but nationality differs (Martinique vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\spezia.txt:24: "Martin Erlic" matched pqang3 but nationality differs (Italy vs Croatia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\torino.txt:43: "Ibrahim Karamoko" matched a78tp7 but nationality differs (Guinea vs France). Same person? Pin with id= if not.
+- 2021-22/torino.txt: #23 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\udinese.txt:15: "Beto" matched y7hvs5 but nationality differs (Guinea-Bissau vs Portugal). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2021-22\udinese.txt:32: "Fernando Forestieri" matched m3setj but nationality differs (Italy vs Argentina). Same person? Pin with id= if not.
+- 2021-22/udinese.txt: #7 used twice in squad (often a mid-season change)
+- 2021-22/udinese.txt: #9 used twice in squad (often a mid-season change)
+- 2021-22/venezia.txt: #20 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2022-23\ac-milan.txt:12: "Brahim Díaz" matched eefaw4 but nationality differs (Morocco vs Spain). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2022-23\fiorentina.txt:15: "Youssef Maleh" matched wqjv2t but nationality differs (Morocco vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2022-23\lecce.txt:28: "Youssef Maleh" matched wqjv2t but nationality differs (Italy vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2022-23\napoli.txt:25: "Karim Zedadka" matched xbgy8j but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- 2022-23/roma.txt: #14 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2022-23\sampdoria.txt:6: "Emil Audero" matched jn8gjr but nationality differs (Indonesia vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2022-23\sampdoria.txt:14: "Abdelhamid Sabiri" matched mx9gvc but nationality differs (Germany vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2022-23\sampdoria.txt:31: "Mehdi Léris" matched camchq but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2022-23\sampdoria.txt:43: "Ernesto Torregrossa" matched p7q4bf but nationality differs (Italy vs Venezuela). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2022-23\udinese.txt:27: "Lazar Samardžić" matched gwkkn5 but nationality differs (Germany vs Serbia). Same person? Pin with id= if not.
+- 2022-23/udinese.txt: #8 used twice in squad (often a mid-season change)
+- 2023-24/bologna.txt: #8 used twice in squad (often a mid-season change)
+- 2023-24/bologna.txt: #10 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2023-24\cagliari.txt:10: "Gianluca Lapadula" matched dskmcz but nationality differs (Italy vs Peru). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2023-24\frosinone.txt:29: "Farès Ghedjemis" matched 9zts8m but nationality differs (Algeria vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2023-24\hellas-verona.txt:30: "Jackson Tchatchoua" matched 5ghwpk but nationality differs (Cameroon vs Belgium). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2023-24\inter-milan.txt:30: "Emil Audero" matched jn8gjr but nationality differs (Indonesia vs Italy). Same person? Pin with id= if not.
+- 2023-24/juventus.txt: #26 used twice in squad (often a mid-season change)
+- 2023-24/monza.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2023-24\roma.txt:9: "Evan Ndicka" matched 8dp5wj but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2023-24\sassuolo.txt:22: "Cristian Volpato" matched nmcvkp but nationality differs (Italy vs Australia). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2023-24\sassuolo.txt:23: "Daniel Boloca" matched rpg7ag but nationality differs (Romania vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2023-24\torino.txt:7: "Brian Bayeye" matched 3ngqzr but nationality differs (France vs DR Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2023-24\torino.txt:31: "Adrien Tamèze" matched asra7s but nationality differs (Cameroon vs France). Same person? Pin with id= if not.
+- 2023-24/torino.txt: #6 used twice in squad (often a mid-season change)
+- 2024-25/ac-milan.txt: #7 used twice in squad (often a mid-season change)
+- 2024-25/ac-milan.txt: #32 used twice in squad (often a mid-season change)
+- 2024-25/atalanta.txt: #5 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\como.txt:41: "Assane Diao" matched ejvvc9 but nationality differs (Spain vs Senegal). Same person? Pin with id= if not.
+- 2024-25/como.txt: #11 used twice in squad (often a mid-season change)
+- 2024-25/como.txt: #19 used twice in squad (often a mid-season change)
+- 2024-25/como.txt: #23 used twice in squad (often a mid-season change)
+- 2024-25/como.txt: #28 used twice in squad (often a mid-season change)
+- 2024-25/como.txt: #90 used twice in squad (often a mid-season change)
+- 2024-25/fiorentina.txt: #4 used twice in squad (often a mid-season change)
+- 2024-25/fiorentina.txt: #8 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\hellas-verona.txt:20: "Abdou Harroui" matched q95kpe but nationality differs (Morocco vs Netherlands). Same person? Pin with id= if not.
+- 2024-25/inter-milan.txt: #8 used twice in squad (often a mid-season change)
+- 2024-25/inter-milan.txt: #11 used twice in squad (often a mid-season change)
+- 2024-25/juventus.txt: #6 used twice in squad (often a mid-season change)
+- 2024-25/juventus.txt: #18 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\lazio.txt:21: "Reda Belahyane" matched hvt3dn but nationality differs (France vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\lecce.txt:14: "Konan N’Dri" matched 4jpjxj but nationality differs (Niger vs Ivory Coast). Same person? Pin with id= if not.
+- 2024-25/monza.txt: #11 used twice in squad (often a mid-season change)
+- 2024-25/monza.txt: #18 used twice in squad (often a mid-season change)
+- 2024-25/monza.txt: #22 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\napoli.txt:27: "Luis Hasa" matched 68rdcw but nationality differs (Albania vs Italy). Same person? Pin with id= if not.
+- 2024-25/napoli.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\parma.txt:11: "Gabriel Charpentier" matched m8cajv but nationality differs (France vs Congo). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\parma.txt:14: "Ange-Yoan Bonny" matched 49rfwq but nationality differs (Ivory Coast vs France). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\roma.txt:26: "Anass Salah-Eddine" matched 6q485w but nationality differs (Morocco vs Netherlands). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\udinese.txt:15: "Matteo Palma" matched mpenfg but nationality differs (Italy vs Germany). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\udinese.txt:17: "Kingsley Ehizibue" matched mdkv4m but nationality differs (Nigeria vs Netherlands). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2024-25\venezia.txt:13: "John Yeboah" matched yyqrp5 but nationality differs (Germany vs Ecuador). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2025-26\atalanta.txt:29: "Honest Ahanor" matched y8cs28 but nationality differs (Italy vs Nigeria). Same person? Pin with id= if not.
+- 2025-26/como.txt: #15 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2025-26\hellas-verona.txt:22: "Abdou Harroui" matched q95kpe but nationality differs (Netherlands vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2025-26\inter-milan.txt:16: "Ange-Yoan Bonny" matched 49rfwq but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.
+- 2025-26/juventus.txt: #11 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2025-26\lecce.txt:13: "Konan N'Dri" matched 4jpjxj but nationality differs (Ivory Coast vs Niger). Same person? Pin with id= if not.
+- 2025-26/napoli.txt: #27 used twice in squad (often a mid-season change)
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2025-26\roma.txt:27: "Alessandro Romano" matched 2943g8 but nationality differs (Italy vs Switzerland). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2025-26\roma.txt:40: "Anass Salah-Eddine" matched 6q485w but nationality differs (Netherlands vs Morocco). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2025-26\sassuolo.txt:24: "Woyo Coulibaly" matched jc9kt8 but nationality differs (France vs Mali). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2026-27\cagliari.txt:9: "Alessandro Romano" matched 2943g8 but nationality differs (Switzerland vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2026-27\frosinone.txt:10: "Farès Ghedjemis" matched 9zts8m but nationality differs (France vs Algeria). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2026-27\frosinone.txt:26: "Luis Hasa" matched 68rdcw but nationality differs (Italy vs Albania). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2026-27\lecce.txt:34: "Mohamed Kaba" matched pfza26 but nationality differs (France vs Guinea). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2026-27\napoli.txt:16: "Nikita Contini" matched za4vne but nationality differs (Italy vs Ukraine). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2026-27\sassuolo.txt:13: "Daniel Boloca" matched rpg7ag but nationality differs (Italy vs Romania). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2026-27\sassuolo.txt:47: "Janis Antiste" matched vt5tm5 but nationality differs (France vs Martinique). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2026-27\udinese.txt:17: "Matteo Palma" matched mpenfg but nationality differs (Germany vs Italy). Same person? Pin with id= if not.
+- C:\Users\Ell\Documents\Code\squadnumbers\data-raw\serie-a\2026-27\udinese.txt:22: "Oumar Solet" matched hckbyv but nationality differs (France vs Ivory Coast). Same person? Pin with id= if not.

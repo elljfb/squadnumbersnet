@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Leicester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kasper Schmeichel|GK|Denmark|wiki=Kasper Schmeichel
+2|James Justin|DF|England|wiki=James Justin
+3|Wesley Fofana|DF|France|wiki=Wesley Fofana (footballer)
+4|Çağlar Söyüncü|DF|Turkey|wiki=Çağlar Söyüncü
+5|Ryan Bertrand|DF|England|wiki=Ryan Bertrand
+6|Jonny Evans|DF|Northern Ireland|wiki=Jonny Evans
+7|Harvey Barnes|MF|England|wiki=Harvey Barnes
+8|Youri Tielemans|MF|Belgium|wiki=Youri Tielemans
+9|Jamie Vardy|FW|England|wiki=Jamie Vardy
+10|James Maddison|MF|England|wiki=James Maddison
+11|Marc Albrighton|MF|England|wiki=Marc Albrighton
+12|Danny Ward|GK|Wales|wiki=Danny Ward (Welsh footballer)
+14|Kelechi Iheanacho|FW|Nigeria|wiki=Kelechi Iheanacho
+17|Ayoze Pérez|FW|Spain|wiki=Ayoze Pérez
+18|Daniel Amartey|DF|Ghana|wiki=Daniel Amartey
+20|Hamza Choudhury|MF|England|wiki=Hamza Choudhury
+21|Ricardo Pereira|DF|Portugal|wiki=Ricardo Pereira (footballer, born 1993)
+22|Kiernan Dewsbury-Hall|MF|England|wiki=Kiernan Dewsbury-Hall
+23|Jannik Vestergaard|DF|Denmark|wiki=Jannik Vestergaard
+24|Nampalys Mendy|MF|Senegal|wiki=Nampalys Mendy
+25|Wilfred Ndidi|MF|Nigeria|wiki=Wilfred Ndidi
+26|Dennis Praet|MF|Belgium|wiki=Dennis Praet
+27|Timothy Castagne|DF|Belgium|wiki=Timothy Castagne
+29|Patson Daka|FW|Zambia|wiki=Patson Daka
+32|Kamal Sowah|MF|Ghana|wiki=Kamal Sowah
+33|Luke Thomas|DF|England|wiki=Luke Thomas (footballer, born 2001)
+34|Filip Benković|DF|Croatia|wiki=Filip Benković
+35|Eldin Jakupović|GK|Switzerland|wiki=Eldin Jakupović
+37|Ademola Lookman|FW|Nigeria|wiki=Ademola Lookman
+38|Vontae Daley-Campbell|DF|England|wiki=Vontae Daley-Campbell
+41|Jakub Stolarczyk|GK|Poland
+42|Boubakary Soumaré|MF|France|wiki=Boubakary Soumaré
+45|Ben Nelson|DF|England
+48|Thanawat Suengchitthawon|MF|Thailand|wiki=Thanawat Suengchitthawon
+49|Kasey McAteer|MF|England|wiki=Kasey McAteer
+51|Chituru Odunze|GK|United States|wiki=Chituru Odunze
+53|Oliver Ewing|MF|Wales
+54|Wanya Marçal-Madivadua|MF|Portugal|wiki=Wanya Marçal-Madivadua
+62|Lewis Brunt|MF|England|wiki=Lewis Brunt
+74|Sammy Braybrooke|MF|England
+77|Will Alves|MF|England|wiki=Will Alves

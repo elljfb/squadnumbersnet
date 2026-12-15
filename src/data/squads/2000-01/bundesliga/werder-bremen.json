@@ -1,0 +1,169 @@
+{
+  "season": "2000-01",
+  "competition": "bundesliga",
+  "team": "werder-bremen",
+  "source": "https://en.wikipedia.org/wiki/2000%E2%80%9301_SV_Werder_Bremen_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "kxa7s4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "wbk9vt",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7ssxdr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2majsc",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "dzaqcr",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "2qc7e6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "taxw6q",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xakdvm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8tyxvf",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "t55gmh",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dz4fcg",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "6j3mcq",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "arca5d",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "6nm66m",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "eekwsy",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "c6gck5",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "39bbgb",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mnkkxn",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "bpevhb",
+      "status": "squad",
+      "otherClub": "Pohang Steelers"
+    },
+    {
+      "number": 22,
+      "player": "wse7kp",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "xkdg52",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "er7f3j",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "6pngtm",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "vvscc4",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "mr4ykh",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "5qtsdg",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "e6fqff",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "n5t8d5",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "22k3az",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cmmtjd",
+      "status": "left",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 4,
+      "player": "2g7apw",
+      "status": "left",
+      "otherClub": "Arminia Bielefeld",
+      "otherTeam": "arminia-bielefeld"
+    }
+  ]
+}

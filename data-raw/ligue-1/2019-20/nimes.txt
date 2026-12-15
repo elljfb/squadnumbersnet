@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_N%C3%AEmes_Olympique_season
+# verified: false
+# captain: Anthony Briançon
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+4|Pablo Martinez|DF|France|wiki=Pablo Martinez (French footballer)
+5|Loïck Landre|DF|France|wiki=Loïck Landre
+6|Sidy Sarr|MF|Senegal|wiki=Sidy Sarr
+7|Romain Philippoteaux|MF|France|wiki=Romain Philippoteaux
+8|Lucas Deaux|MF|France|wiki=Lucas Deaux
+9|Clément Depres|FW|France|wiki=Clément Depres
+10|Zinedine Ferhat|MF|Algeria|wiki=Zinedine Ferhat
+11|Vlatko Stojanovski|FW|North Macedonia|wiki=Vlatko Stojanovski
+12|Lamine Fomba|MF|France|wiki=Lamine Fomba
+14|Antoine Valério|MF|France|wiki=Antoine Valério
+15|Gaëtan Paquiez|DF|France|wiki=Gaëtan Paquiez
+16|Lucas Dias|GK|France|wiki=Lucas Dias (footballer, born 1999)
+17|Haris Duljević|MF|Bosnia and Herzegovina|wiki=Haris Duljević
+18|Theo Valls|MF|France|wiki=Theo Valls
+19|Lucas Buadés|DF|France|wiki=Lucas Buadés
+20|Renaud Ripart|FW|France|wiki=Renaud Ripart
+21|Kelyan Guessoum|DF|France|wiki=Kelyan Guessoum
+22|Yassine Benrahou|MF|Morocco|wiki=Yassine Benrahou|club=Bordeaux
+23|Anthony Briançon|DF|France|wiki=Anthony Briançon
+24|Sami Ben Amar|FW|Morocco|wiki=Sami Ben Amar
+26|Florian Miguel|DF|France|wiki=Florian Miguel
+27|Kévin Denkey|FW|Togo|wiki=Kévin Denkey
+29|Sofiane Alakouch|DF|France|wiki=Sofiane Alakouch
+30|Paul Bernardoni|GK|France|wiki=Paul Bernardoni|club=Bordeaux
+[loaned-out]
+-|Théo Sainte-Luce|DF|France|wiki=Théo Sainte-Luce|club=Gazélec

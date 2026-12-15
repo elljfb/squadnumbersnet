@@ -1,0 +1,330 @@
+{
+  "season": "2012-13",
+  "competition": "serie-a",
+  "team": "juventus",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Juventus_FC_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "3hdmqp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "hn3xfj",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "kpmb5x",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "44jgkp",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "32ahzf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "te84sq",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "s749fm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6x87pf",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "5g7at9",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "4afhcw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "tcjq6j",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "vr2h29",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "asrjmm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2234ga",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "weken6",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rt8eke",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2ffmj9",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "qj6fdb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pt53h8",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jh748j",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "gscq25",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "fc477a",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "h4tz83",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "5v9y6j",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "935jxh",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "d7axf8",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "766qsm",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "jta6q2",
+      "status": "loaned-out",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": null,
+      "player": "b2wjaq",
+      "status": "loaned-out",
+      "otherClub": "Ternana"
+    },
+    {
+      "number": null,
+      "player": "vpdmk3",
+      "status": "loaned-out",
+      "otherClub": "Ascoli",
+      "otherTeam": "ascoli"
+    },
+    {
+      "number": null,
+      "player": "h5v8s8",
+      "status": "loaned-out",
+      "otherClub": "Brescia",
+      "otherTeam": "brescia"
+    },
+    {
+      "number": null,
+      "player": "j9kqwc",
+      "status": "loaned-out",
+      "otherClub": "Galatasaray"
+    },
+    {
+      "number": null,
+      "player": "n4pyhb",
+      "status": "loaned-out",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": null,
+      "player": "j7axex",
+      "status": "loaned-out",
+      "otherClub": "Carrarese"
+    },
+    {
+      "number": null,
+      "player": "tmzcwx",
+      "status": "loaned-out",
+      "otherClub": "Pro Vercelli"
+    },
+    {
+      "number": null,
+      "player": "h7ba7s",
+      "status": "loaned-out",
+      "otherClub": "CFR Cluj"
+    },
+    {
+      "number": null,
+      "player": "pcrdty",
+      "status": "loaned-out",
+      "otherClub": "Empoli",
+      "otherTeam": "empoli"
+    },
+    {
+      "number": null,
+      "player": "4ez5as",
+      "status": "loaned-out",
+      "otherClub": "Pescara",
+      "otherTeam": "pescara"
+    },
+    {
+      "number": null,
+      "player": "p9qfms",
+      "status": "loaned-out",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": null,
+      "player": "qx6y79",
+      "status": "loaned-out",
+      "otherClub": "Vicenza",
+      "otherTeam": "vicenza"
+    },
+    {
+      "number": null,
+      "player": "sea4w4",
+      "status": "loaned-out",
+      "otherClub": "Siena",
+      "otherTeam": "siena"
+    },
+    {
+      "number": null,
+      "player": "vab25k",
+      "status": "loaned-out",
+      "otherClub": "Vallée d’Aoste"
+    },
+    {
+      "number": null,
+      "player": "cpa4fz",
+      "status": "loaned-out",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": null,
+      "player": "9zz9sg",
+      "status": "loaned-out",
+      "otherClub": "Perugia",
+      "otherTeam": "perugia"
+    },
+    {
+      "number": null,
+      "player": "t5mbx8",
+      "status": "loaned-out",
+      "otherClub": "Modena",
+      "otherTeam": "modena"
+    },
+    {
+      "number": null,
+      "player": "kxtw6x",
+      "status": "loaned-out",
+      "otherClub": "Virtus Lanciano"
+    },
+    {
+      "number": null,
+      "player": "34engc",
+      "status": "loaned-out",
+      "otherClub": "Vicenza",
+      "otherTeam": "vicenza"
+    },
+    {
+      "number": null,
+      "player": "6amfdk",
+      "status": "loaned-out",
+      "otherClub": "Brescia",
+      "otherTeam": "brescia"
+    },
+    {
+      "number": null,
+      "player": "dzyzwk",
+      "status": "loaned-out",
+      "otherClub": "Vicenza",
+      "otherTeam": "vicenza"
+    },
+    {
+      "number": null,
+      "player": "znnqp4",
+      "status": "loaned-out",
+      "otherClub": "Honvéd"
+    },
+    {
+      "number": null,
+      "player": "b6mctw",
+      "status": "loaned-out",
+      "otherClub": "Carpi",
+      "otherTeam": "carpi"
+    },
+    {
+      "number": null,
+      "player": "zyjtj2",
+      "status": "loaned-out",
+      "otherClub": "Fenerbahçe"
+    },
+    {
+      "number": null,
+      "player": "7z9j6t",
+      "status": "loaned-out",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": null,
+      "player": "b7rxfn",
+      "status": "loaned-out",
+      "otherClub": "Venezia",
+      "otherTeam": "venezia"
+    },
+    {
+      "number": null,
+      "player": "j7cnxe",
+      "status": "loaned-out",
+      "otherClub": "Juve Stabia"
+    }
+  ]
+}

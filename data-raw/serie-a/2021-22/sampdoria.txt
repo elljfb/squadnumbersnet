@@ -1,0 +1,58 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_UC_Sampdoria_season
+# verified: false
+# captain: Albin Ekdal
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Emil Audero|GK|Italy|wiki=Emil Audero
+2|Morten Thorsby|MF|Norway|wiki=Morten Thorsby
+3|Tommaso Augello|DF|Italy|wiki=Tommaso Augello
+4|Jeff Chabot|DF|Germany|wiki=Jeff Chabot
+5|Adrien Silva|MF|Portugal|wiki=Adrien Silva
+5|Stefano Sensi|MF|Italy|wiki=Stefano Sensi|club=Inter
+6|Albin Ekdal|MF|Sweden|wiki=Albin Ekdal
+7|Vladyslav Supryaha|FW|Ukraine|wiki=Vladyslav Supryaha|club=Dynamo Kyiv
+8|Valerio Verre|MF|Italy|wiki=Valerio Verre
+9|Ernesto Torregrossa|FW|Italy|wiki=Ernesto Torregrossa
+10|Francesco Caputo|FW|Italy|wiki=Francesco Caputo|club=Sassuolo
+11|Abdelhamid Sabiri|MF|Germany|wiki=Abdelhamid Sabiri|club=Ascoli
+11|Riccardo Ciervo|FW|Italy|wiki=Riccardo Ciervo
+12|Fabio Depaoli|DF|Italy|wiki=Fabio Depaoli
+13|Andrea Conti|DF|Italy|wiki=Andrea Conti (footballer, born 1994)
+14|Jakub Jankto|MF|Czech Republic|wiki=Jakub Jankto
+14|Ronaldo Vieira|MF|England|wiki=Ronaldo Vieira (footballer, born 1998)
+15|Omar Colley|DF|Gambia|wiki=Omar Colley
+16|Kristoffer Askildsen|MF|Norway|wiki=Kristoffer Askildsen
+17|Gianluca Caprari|FW|Italy|wiki=Gianluca Caprari
+19|Radu Dragusin|DF|Romania|wiki=Radu Dragusin
+20|Antonino La Gumina|FW|Italy|wiki=Antonino La Gumina
+20|Mohamed Ihattaren|MF|Netherlands|wiki=Mohamed Ihattaren
+21|Lorenzo Tonelli|DF|Italy|wiki=Lorenzo Tonelli
+21|Sebastian Giovinco|FW|Italy|wiki=Sebastian Giovinco
+22|Maya Yoshida|DF|Japan|wiki=Maya Yoshida
+23|Manolo Gabbiadini|FW|Italy|wiki=Manolo Gabbiadini
+24|Bartosz Bereszyński|DF|Poland|wiki=Bartosz Bereszyński
+25|Alex Ferrari|DF|Italy|wiki=Alex Ferrari (footballer)
+26|Giangiacomo Magnani|DF|Italy|wiki=Giangiacomo Magnani|club=Hellas Verona
+26|Mehdi Léris|MF|France|wiki=Mehdi Léris
+27|Fabio Quagliarella|FW|Italy|wiki=Fabio Quagliarella
+28|Gerard Yepes|MF|Spain|wiki=Gerard Yepes
+29|Nicola Murru|DF|Italy|wiki=Nicola Murru
+30|Nicola Ravaglia|GK|Italy|wiki=Nicola Ravaglia
+33|Wladimiro Falcone|GK|Italy|wiki=Wladimiro Falcone
+38|Mikkel Damsgaard|MF|Denmark|wiki=Mikkel Damsgaard
+42|Kaique Rocha|DF|Brazil|wiki=Kaique Rocha
+87|Antonio Candreva|MF|Italy|wiki=Antonio Candreva
+88|Tomás Rincón|MF|Venezuela|wiki=Tomás Rincón|club=Torino
+92|Jeison Murillo|DF|Colombia|wiki=Jeison Murillo
+[loaned-out]
+-|Antony Angileri|DF|Italy|club=ACR Messina
+-|Erik Gerbi|FW|Italy|wiki=Erik Gerbi|club=SSU P. Timisoara
+-|Federico Bonazzoli|FW|Italy|wiki=Federico Bonazzoli|club=Salernitana
+-|Felice D'Amico|FW|Italy|wiki=Felice D'Amico|club=Gubbio
+-|Leonardo Benedetti|DF|Italy|wiki=Leonardo Benedetti|club=Imola
+-|Manuel De Luca|FW|Italy|wiki=Manuel De Luca|club=Perugia
+-|Matteo Stoppa|FW|Italy|wiki=Matteo Stoppa|club=Juve Stabia
+-|Nicolò Francofonte|MF|Italy|club=Gubbio
+-|Nik Prelec|FW|Slovenia|club=Olimpija Ljubljana
+-|Simone Giordano|DF|Italy|wiki=Simone Giordano|club=Piacenza
+-|Tommaso Farabegoli|DF|Italy|wiki=Tommaso Farabegoli|club=Feralpisalò

@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Aston_Villa_F.C._season
+# verified: false
+# captain: Gareth Southgate
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|David James|GK|England|wiki=David James (footballer, born 1970)
+2|Mark Delaney|DF|Wales|wiki=Mark Delaney (footballer)
+3|Alan Wright|DF|England|wiki=Alan Wright
+4|Gareth Southgate|DF|England|wiki=Gareth Southgate
+6|George Boateng|MF|Netherlands|wiki=George Boateng
+7|Ian Taylor|MF|England|wiki=Ian Taylor (footballer, born 1968)
+8|Juan Pablo Ángel|FW|Colombia|wiki=Juan Pablo Ángel
+9|Dion Dublin|FW|England|wiki=Dion Dublin
+10|Paul Merson|MF|England|wiki=Paul Merson
+11|Steve Staunton|DF|Republic of Ireland|wiki=Steve Staunton
+12|Julian Joachim|FW|England|wiki=Julian Joachim
+14|David Ginola|MF|France|wiki=David Ginola
+15|Gareth Barry|DF|England|wiki=Gareth Barry
+16|Alpay Özalan|DF|Turkey|wiki=Alpay Özalan
+17|Lee Hendrie|MF|England|wiki=Lee Hendrie
+18|Steve Stone|MF|England|wiki=Steve Stone (footballer)
+19|Richard Walker|FW|England|wiki=Richard Walker (footballer, born 1977)
+21|Thomas Hitzlsperger|MF|Germany|wiki=Thomas Hitzlsperger
+22|Darius Vassell|FW|England|wiki=Darius Vassell
+24|John McGrath|MF|Republic of Ireland|wiki=John McGrath (footballer, born 1980)
+29|Stephen Cooke|MF|England|wiki=Stephen Cooke
+31|Jlloyd Samuel|DF|England|wiki=Jlloyd Samuel
+-|Duncan McArthur|MF|England|wiki=Duncan McArthur (footballer)
+-|Fernando Pelado|MF|Brazil|wiki=Fernando Pelado
+-|Lloyd Dyer|MF|England|wiki=Lloyd Dyer
+-|Milton Núñez|FW|Honduras|wiki=Milton Núñez
+-|Stuart Thornley|DF|Wales|wiki=Stuart Thornley
+-|Wesley Meacham|DF|Unknown|wiki=Wesley Meacham
+[left]
+5|Ugo Ehiogu|DF|England|wiki=Ugo Ehiogu|club=Middlesbrough
+11|Alan Thompson|MF|England|wiki=Alan Thompson (footballer, born 1973)|club=Celtic
+20|Luc Nilis|FW|Belgium|wiki=Luc Nilis
+23|Najwan Ghrayib|DF|Israel|wiki=Najwan Ghrayib|club=Hapoel Haifa
+25|Gilles De Bilde|FW|Belgium|wiki=Gilles De Bilde|club=Sheffield Wednesday
+32|Aaron Lescott|DF|England|wiki=Aaron Lescott|club=Sheffield Wednesday
+35|Neil Tarrant|FW|Scotland|wiki=Neil Tarrant|club=York City
+40|Matthew Ghent|GK|England|wiki=Matthew Ghent|club=Lincoln City

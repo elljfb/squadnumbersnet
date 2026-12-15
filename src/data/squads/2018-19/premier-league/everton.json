@@ -1,0 +1,154 @@
+{
+  "season": "2018-19",
+  "competition": "premier-league",
+  "team": "everton",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Everton_F.C._season",
+  "verified": false,
+  "captain": "advdsq",
+  "entries": [
+    {
+      "number": 1,
+      "player": "v9dcts",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "pywdf7",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hppn3f",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tfyn4y",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "qb27bb",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 6,
+      "player": "advdsq",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "e5jtzz",
+      "status": "squad",
+      "otherClub": "Barcelona",
+      "otherTeam": "barcelona"
+    },
+    {
+      "number": 9,
+      "player": "r5eset",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "s9nxfx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "w6ay7w",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "r3vjvw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "nebr7f",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "dd9whn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "kw9erg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "53n6ne",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "p9ns97",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "w7wx5n",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "vzjnrs",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ed5etd",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mz7s94",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ancpy9",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ej7m7z",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "825qqh",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "exnn3p",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "dps49f",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "c9qdsv",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "289hq9",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "y3xwqa",
+      "status": "squad"
+    }
+  ]
+}

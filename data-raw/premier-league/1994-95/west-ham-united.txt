@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/1994%E2%80%9395_West_Ham_United_F.C._season
+# verified: false
+# captain: Julian Dicks
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Luděk Mikloško|GK|Czech Republic|wiki=Luděk Mikloško
+2|Tim Breacker|DF|England|wiki=Tim Breacker
+3|David Burrows|DF|England|wiki=David Burrows (footballer)
+3|Julian Dicks|DF|England|wiki=Julian Dicks
+4|Steve Potts|DF|England|wiki=Steve Potts (footballer)
+5|Alvin Martin|DF|England|wiki=Alvin Martin
+6|Martin Allen|MF|England|wiki=Martin Allen
+7|Ian Bishop|MF|England|wiki=Ian Bishop (footballer)
+8|Marc Rieper|DF|Denmark|wiki=Marc Rieper
+8|Peter Butler|MF|England|wiki=Peter Butler (footballer, born 1966)
+9|Trevor Morley|FW|England|wiki=Trevor Morley
+10|John Moncur|MF|England|wiki=John Moncur
+11|Matty Holmes|MF|England|wiki=Matty Holmes
+12|Keith Rowland|DF|Northern Ireland|wiki=Keith Rowland
+14|Matthew Rush|MF|England|wiki=Matthew Rush (footballer)
+15|Kenny Brown|DF|England|wiki=Kenny Brown (footballer born 1967)
+15|Kenny Brown|DF|England|wiki=Kenny Brown (footballer, born 1967)
+16|Dieter Eckstein|FW|Germany|wiki=Dieter Eckstein|club=Schalke
+16|Lee Chapman|FW|England|wiki=Lee Chapman
+17|Michael Hughes|MF|Northern Ireland|wiki=Michael Hughes (footballer)|club=Strasbourg
+17|Steve Jones|FW|England|wiki=Steve Jones (footballer, born March 1970)
+18|Simon Webster|DF|England|wiki=Simon Webster (footballer)
+19|Mike Marsh|FW|England|wiki=Mike Marsh (footballer)
+20|Danny Williamson|MF|England|wiki=Danny Williamson (footballer)
+21|Ian Feuer|GK|United States|wiki=Ian Feuer
+22|Adrian Whitbread|DF|England|wiki=Adrian Whitbread
+23|Dale Gordon|MF|England|wiki=Dale Gordon
+24|Paul Mitchell|MF|England|wiki=Paul Mitchell (footballer born 1971)
+25|Jeroen Boere|FW|Netherlands|wiki=Jeroen Boere
+26|Don Hutchison|MF|England|wiki=Don Hutchison
+27|Tony Cottee|FW|England|wiki=Tony Cottee
+30|Les Sealey|GK|England|wiki=Les Sealey
+[left]
+28|Matt Holland|MF|Republic of Ireland|wiki=Matt Holland|club=Bournemouth

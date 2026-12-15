@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Torino_Football_Club_2025-2026
+# verified: false
+# captain: Duván Zapata
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Alberto Paleari|GK|Italy|wiki=Alberto Paleari
+4|Matteo Prati|MF|Italy|wiki=Matteo Prati
+6|Emirhan İlkhan|MF|Turkey|wiki=Emirhan İlkhan
+7|Zakaria Aboukhlal|MF|Morocco|wiki=Zakaria Aboukhlal
+8|Ivan Ilić|MF|Serbia|wiki=Ivan Ilić (footballer, born 2001)
+10|Nikola Vlašić|MF|Croatia|wiki=Nikola Vlašić
+13|Guillermo Maripán|DF|Chile|wiki=Guillermo Maripán
+14|Tino Anjorin|MF|England|wiki=Tino Anjorin
+15|Saba Sazonov|DF|Georgia|wiki=Saba Sazonov
+16|Marcus Pedersen|DF|Norway|wiki=Marcus Holmgren Pedersen
+17|Sandro Kulenović|FW|Croatia|wiki=Sandro Kulenović
+18|Giovanni Simeone|FW|Argentina|wiki=Giovanni Simeone
+19|Ché Adams|FW|Scotland|wiki=Ché Adams
+20|Valentino Lazaro|DF|Austria|wiki=Valentino Lazaro
+22|Cesare Casadei|MF|Italy|wiki=Cesare Casadei
+23|Saúl Coco|DF|Equatorial Guinea|wiki=Saúl Coco
+25|Niels Nkounkou|DF|France|wiki=Niels Nkounkou
+33|Rafael Obrador|DF|Spain|wiki=Rafael Obrador
+34|Cristiano Biraghi|DF|Italy|wiki=Cristiano Biraghi
+35|Luca Marianucci|DF|Italy|wiki=Luca Marianucci
+44|Ardian Ismajli|DF|Albania|wiki=Ardian Ismajli
+61|Adrien Tameze|MF|France|wiki=Adrien Tameze
+66|Gvidas Gineitis|MF|Lithuania|wiki=Gvidas Gineitis
+77|Enzo Ebosse|DF|Cameroon|wiki=Enzo Ebosse
+81|Franco Israel|GK|Uruguay|wiki=Franco Israel
+91|Duván Zapata|FW|Colombia|wiki=Duván Zapata
+92|Alieu Njie|FW|Sweden|wiki=Alieu Njie (footballer, born 2005)
+99|Lapo Siviero|GK|Italy
+[left]
+5|Adam Masina|DF|Morocco|wiki=Adam Masina
+21|Ali Dembélé|DF|France|wiki=Ali Dembélé
+26|Cyril Ngonge|FW|Belgium|wiki=Cyril Ngonge
+32|Kristjan Asllani|MF|Albania|wiki=Kristjan Asllani

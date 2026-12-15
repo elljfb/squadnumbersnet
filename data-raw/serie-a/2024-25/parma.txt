@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Parma_Calcio_1913_season
+# verified: false
+# captain: Enrico Delprato
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+3|Yordan Osorio|DF|Venezuela|wiki=Yordan Osorio
+4|Botond Balogh|DF|Hungary|wiki=Botond Balogh
+5|Lautaro Valenti|DF|Argentina|wiki=Lautaro Valenti
+7|Adrian Benedyczak|FW|Poland|wiki=Adrian Benedyczak
+8|Nahuel Estévez|MF|Argentina|wiki=Nahuel Estévez
+9|Gabriel Charpentier|FW|Congo|wiki=Gabriel Charpentier
+10|Adrián Bernabé|MF|Spain|wiki=Adrián Bernabé
+11|Pontus Almqvist|FW|Sweden|wiki=Pontus Almqvist
+13|Ange-Yoan Bonny|FW|France|wiki=Ange-Yoan Bonny
+14|Emanuele Valeri|DF|Italy|wiki=Emanuele Valeri
+15|Enrico Delprato|DF|Italy|wiki=Enrico Del Prato
+16|Mandela Keita|MF|Belgium|wiki=Mandela Keita
+17|Jacob Ondrejka|FW|Sweden|wiki=Jacob Ondrejka
+18|Mathias Løvik|DF|Norway|wiki=Mathias Fjørtoft Løvik
+19|Simon Sohm|MF|Switzerland|wiki=Simon Sohm
+20|Antoine Hainaut|MF|France|wiki=Antoine Hainaut
+21|Alessandro Vogliacco|DF|Italy|wiki=Alessandro Vogliacco|club=Genoa
+22|Matteo Cancellieri|FW|Italy|wiki=Matteo Cancellieri|club=Lazio
+23|Drissa Camara|MF|Ivory Coast|wiki=Drissa Camara
+27|Hernani|MF|Brazil|wiki=Hernani (footballer, born 1994)
+28|Valentin Mihăilă|FW|Romania|wiki=Valentin Mihăilă
+30|Milan Đurić|FW|Bosnia and Herzegovina|wiki=Milan Đurić (footballer, born 1990)
+31|Zion Suzuki|GK|Japan|wiki=Zion Suzuki
+32|Mateo Pellegrino|FW|Argentina|wiki=Mateo Pellegrino
+33|Richard Marcone|GK|Italy|wiki=Richard Marcone
+39|Alessandro Circati|DF|Australia|wiki=Alessandro Circati
+40|Edoardo Corvi|GK|Italy|wiki=Edoardo Corvi
+46|Giovanni Leoni|DF|Italy|wiki=Giovanni Leoni
+61|Anas Haj Mohamed|FW|Tunisia|wiki=Anas Haj Mohamed
+62|Mateusz Kowalski|FW|Poland|wiki=Mateusz Kowalski (footballer, born 2005)
+98|Dennis Man|FW|Romania|wiki=Dennis Man

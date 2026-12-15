@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Villarreal_CF_season
+# verified: false
+# captain: Bruno
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Asenjo|GK|Spain|wiki=Sergio Asenjo
+2|Mario|DF|Spain|wiki=Mario Gaspar Pérez
+3|Bojan Jokić|DF|Slovenia|wiki=Bojan Jokić
+4|Tomás Pina|MF|Spain|wiki=Tomás Pina Isla
+4|Tomás Pina|MF|Spain|wiki=Tomás Pina
+5|Mateo Musacchio|DF|Argentina|wiki=Mateo Musacchio
+6|Víctor Ruiz|DF|Spain|wiki=Víctor Ruiz (footballer, born 1989)
+7|Samu|MF|Spain|wiki=Samuel García Sánchez
+8|Jonathan dos Santos|MF|Mexico|wiki=Jonathan dos Santos
+9|Roberto Soldado|FW|Spain|wiki=Roberto Soldado
+10|Léo Baptistão|FW|Brazil|wiki=Léo Baptistão|club=Atlético Madrid
+11|Jaume Costa|DF|Spain|wiki=Jaume Costa
+13|Alphonse Areola|GK|France|wiki=Alphonse Areola|club=Paris Saint-Germain
+14|Manu Trigueros|MF|Spain|wiki=Manu Trigueros
+17|Cédric Bakambu|FW|DR Congo|wiki=Cédric Bakambu
+18|Denis Suárez|MF|Spain|wiki=Denis Suárez
+19|Samu Castillejo|MF|Spain|wiki=Samu Castillejo
+20|Adrián|FW|Spain|wiki=Adrián López|club=Porto
+21|Bruno|MF|Spain|wiki=Bruno Soriano
+22|Antonio Rukavina|DF|Serbia|wiki=Antonio Rukavina
+23|Daniele Bonera|DF|Italy|wiki=Daniele Bonera
+24|Eric Bailly|DF|Ivory Coast|wiki=Eric Bailly
+25|Mariano Barbosa|GK|Argentina|wiki=Mariano Barbosa
+26|Matías Nahuel|MF|Spain|wiki=Matías Nahuel
+27|Adrián Marín|DF|Spain|wiki=Adrián Marín Gómez
+28|Alfonso Pedraza|MF|Spain|wiki=Alfonso Pedraza
+29|Rodri|MF|Spain|wiki=Rodri (footballer, born 1996)
+44|Pablo Íñiguez|DF|Spain|wiki=Pablo Íñiguez
+48|Miguelón|DF|Spain|wiki=Miguelón (footballer)
+[loaned-out]
+-|Aleksandar Pantić|DF|Serbia|wiki=Aleksandar Pantić (footballer, born 1992)|club=Eibar
+-|Javier Espinosa|MF|Spain|wiki=Javier Espinosa|club=Elche
+-|Moi Gómez|MF|Spain|wiki=Moi Gómez|club=Getafe
+-|Sergio Marcos|MF|Spain|wiki=Sergio Marcos González|club=Lugo

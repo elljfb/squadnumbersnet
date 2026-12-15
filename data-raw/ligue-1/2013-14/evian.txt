@@ -1,0 +1,33 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2013-2014_de_l'%C3%89vian_Thonon_Gaillard_Football_Club
+# verified: false
+# captain: Olivier Sorlin
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Johann Durand|GK|France|wiki=Johann Durand
+2|Kassim Abdallah|DF|Comoros|wiki=Kassim Abdallah
+4|Eric Tié Bi|MF|Ivory Coast|wiki=Éric Tié Bi
+5|Diaranké Fofana|DF|France
+6|Djakaridja Koné|MF|Burkina Faso|wiki=Djakaridja Koné
+7|Facundo Bertoglio|MF|Argentina|wiki=Facundo Bertoglio
+8|Nadjib Baouia|FW|France
+9|Kévin Bérigaud|FW|France|wiki=Kévin Bérigaud
+10|Nicolas Benezet|MF|France|wiki=Nicolas Benezet
+11|Ilan Boccara|MF|Netherlands
+12|Maxime Blanc|MF|France
+13|Túlio de Melo|FW|Brazil|wiki=Túlio de Melo
+14|Cédric Barbosa|MF|France|wiki=Cédric Barbosa
+16|Bertrand Laquait|GK|France|wiki=Bertrand Laquait
+17|Aldo Angoula|DF|France|wiki=Aldo Angoula
+18|Daniel Wass|DF|Denmark|wiki=Daniel Wass
+19|Youssouf Sabaly|DF|France|wiki=Youssouf Sabaly
+20|Modou Sougou|FW|Senegal|wiki=Modou Sougou
+21|Cédric Mongongu|DF|DR Congo|wiki=Cédric Mongongu
+22|Cédric Cambon|DF|France|wiki=Cédric Cambon
+24|Olivier Sorlin|MF|France|wiki=Olivier Sorlin
+25|Jonathan Mensah|DF|Ghana|wiki=Jonathan Mensah
+27|Clarck N'Sikulu|FW|France|wiki=Clarck Nsikulu
+28|Fabrice Ehret|DF|France|wiki=Fabrice Ehret
+29|Marco Ruben|FW|Argentina|wiki=Marco Ruben
+30|Jesper Hansen|GK|Denmark|wiki=Jesper Hansen (footballer, born 1985)
+40|Mickaël Salamone|GK|France

@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Stade_Rennais_FC_season
+# verified: false
+# captain: Damien Da Silva
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Romain Salin|GK|France|wiki=Romain Salin
+2|Sacha Boey|DF|France|wiki=Sacha Boey
+3|Damien Da Silva|DF|France|wiki=Damien Da Silva
+4|Gerzino Nyamsi|DF|France|wiki=Gerzino Nyamsi
+5|Dalbert|DF|Brazil|wiki=Dalbert Henrique|club=Inter Milan
+6|Nayef Aguerd|DF|Morocco|wiki=Nayef Aguerd
+7|Martin Terrier|FW|France|wiki=Martin Terrier
+7|Raphinha|MF|Brazil|wiki=Raphinha (footballer, born 1996)
+8|Clément Grenier|MF|France|wiki=Clément Grenier
+9|Serhou Guirassy|FW|France|wiki=Serhou Guirassy
+9|Theoson Siebatcheu|FW|France|wiki=Theoson Siebatcheu
+10|Eduardo Camavinga|MF|France|wiki=Eduardo Camavinga
+11|M'Baye Niang|FW|Senegal|wiki=M'Baye Niang
+12|James Lea Siliki|MF|France|wiki=James Lea Siliki
+12|James Léa Siliki|MF|France|wiki=James Léa Siliki
+14|Benjamin Bourigeaud|MF|France|wiki=Benjamin Bourigeaud
+15|Steven Nzonzi|MF|France|wiki=Steven Nzonzi|club=Roma
+16|Alfred Gomis|GK|Senegal|wiki=Alfred Gomis
+16|Édouard Mendy|GK|Senegal|wiki=Édouard Mendy
+17|Faitout Maouassa|DF|France|wiki=Faitout Maouassa
+18|Jérémy Doku|FW|Belgium|wiki=Jérémy Doku
+19|Yann Gboho|MF|France|wiki=Yann Gboho
+20|Flavien Tait|MF|France|wiki=Flavien Tait
+22|Romain Del Castillo|FW|France|wiki=Romain Del Castillo
+23|Adrien Hunou|MF|France|wiki=Adrien Hunou
+24|Daniele Rugani|DF|Italy|wiki=Daniele Rugani
+24|Lilian Brassier|DF|France|wiki=Lilian Brassier
+25|Armand Laurienté|FW|France|wiki=Armand Laurienté
+26|Jérémy Gelin|DF|France|wiki=Jérémy Gelin
+27|Hamari Traoré|DF|Mali|wiki=Hamari Traoré
+28|Jonas Martin|MF|France|wiki=Jonas Martin
+30|Pépé Bonet|GK|DR Congo|wiki=Pépé Bonet
+31|Adrien Truffert|DF|France|wiki=Adrien Truffert
+32|Andy Diouf|MF|France|wiki=Andy Diouf
+32|Lucas Da Cunha|FW|France|wiki=Lucas Da Cunha
+33|Chimuanya Ugochukwu|MF|France|wiki=Chimuanya Ugochukwu
+34|Brandon Soppy|DF|France|wiki=Brandon Soppy
+35|Georginio Rutter|FW|France|wiki=Georginio Rutter
+35|Matthis Abline|MF|France|wiki=Matthis Abline
+36|Namakoro Diallo|DF|France|wiki=Namakoro Diallo
+43|Hakim El Mokeddem|MF|France|wiki=Hakim El Mokeddem
+[loaned-out]
+-|Metehan Güçlü|FW|Turkey|wiki=Metehan Güçlü|club=Valenciennes
+-|Rafik Guitane|MF|France|wiki=Rafik Guitane|club=Marítimo

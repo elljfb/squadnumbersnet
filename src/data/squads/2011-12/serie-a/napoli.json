@@ -1,0 +1,136 @@
+{
+  "season": "2011-12",
+  "competition": "serie-a",
+  "team": "napoli",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_SSC_Napoli_season",
+  "verified": false,
+  "captain": "m6jh2j",
+  "entries": [
+    {
+      "number": 1,
+      "player": "98f4fa",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "gcpx45",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wjdky2",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "mqcpmf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "22z26s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nv235c",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "cm4fr5",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "pktj3e",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "qv99hx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4yy8ns",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "tmxgdw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6kbd3n",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2pbqks",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "sjjgvt",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "cyg2wx",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "j2pb32",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "p9zxwf",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "m6jh2j",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "3qn4vj",
+      "status": "squad",
+      "otherClub": "Internazionale"
+    },
+    {
+      "number": 31,
+      "player": "88a8px",
+      "status": "squad"
+    },
+    {
+      "number": 83,
+      "player": "smy3ec",
+      "status": "squad"
+    },
+    {
+      "number": 85,
+      "player": "2fswys",
+      "status": "squad"
+    },
+    {
+      "number": 88,
+      "player": "4en9sv",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "2f5asv",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "wha3v8",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_US_Sassuolo_Calcio_season
+# verified: false
+# captain: Francesco Magnanelli
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+3|Edoardo Goldaniga|DF|Italy|wiki=Edoardo Goldaniga
+4|Francesco Magnanelli|MF|Italy|wiki=Francesco Magnanelli
+5|Kaan Ayhan|DF|Turkey|wiki=Kaan Ayhan
+6|Rogério|DF|Brazil|wiki=Rogério (footballer, born 1998)
+7|Brian Oddei|FW|Italy|wiki=Brian Oddei
+7|Jérémie Boga|FW|Ivory Coast|wiki=Jérémie Boga
+8|Maxime Lopez|MF|France|wiki=Maxime Lopez
+9|Francesco Caputo|FW|Italy|wiki=Francesco Caputo
+10|Filip Djuricic|MF|Serbia|wiki=Filip Djuricic
+10|Filip Đuričić|MF|Serbia|wiki=Filip Đuričić
+11|Riccardo Ciervo|FW|Italy|wiki=Riccardo Ciervo|club=Roma
+13|Federico Peluso|DF|Italy|wiki=Federico Peluso
+14|Pedro Obiang|MF|Equatorial Guinea|wiki=Pedro Obiang
+15|Emil Ceïde|FW|Norway|wiki=Emil Konradsen Ceide|club=Rosenborg
+16|Davide Frattesi|MF|Italy|wiki=Davide Frattesi
+17|Mert Müldür|DF|Turkey|wiki=Mert Müldür
+18|Giacomo Raspadori|FW|Italy|wiki=Giacomo Raspadori
+19|Filippo Romagna|DF|Italy|wiki=Filippo Romagna
+20|Abdou Harroui|MF|Morocco|wiki=Abdou Harroui|club=Sparta Rotterdam
+21|Vlad Chiriches|DF|Romania|wiki=Vlad Chiriches
+21|Vlad Chiricheș|DF|Romania|wiki=Vlad Chiricheș
+22|Jeremy Toljan|DF|Germany|wiki=Jeremy Toljan
+23|Hamed Traorè|MF|Ivory Coast|wiki=Hamed Traorè
+24|Giacomo Satalino|GK|Italy|wiki=Giacomo Satalino
+25|Domenico Berardi|FW|Italy|wiki=Domenico Berardi
+29|Luigi Samele|FW|Italy|wiki=Luigi Samele (footballer)
+31|Gian Marco Ferrari|DF|Italy|wiki=Gian Marco Ferrari
+44|Ruan|DF|Brazil|wiki=Ruan Tressoldi
+47|Andrea Consigli|GK|Italy|wiki=Andrea Consigli
+56|Gianluca Pegolo|GK|Italy|wiki=Gianluca Pegolo
+68|Salim Abubakar|DF|Ghana|wiki=Salim Abubakar
+77|Georgios Kyriakopoulos|DF|Greece|wiki=Georgios Kyriakopoulos
+77|Giorgos Kyriakopoulos|DF|Greece|wiki=Giorgos Kyriakopoulos
+91|Gianluca Scamacca|FW|Italy|wiki=Gianluca Scamacca
+92|Grégoire Defrel|FW|France|wiki=Grégoire Defrel
+97|Matheus Henrique|MF|Brazil|wiki=Matheus Henrique|club=Grêmio
+[loaned-out]
+-|Alessandro Mercati|MF|Italy|wiki=Alessandro Mercati|club=Montevarchi
+-|Alessandro Pilati|DF|Italy|wiki=Alessandro Pilati|club=Mantova
+-|Alessandro Russo|GK|Italy|wiki=Alessandro Russo (footballer, born 2001)|club=Sint-Truiden
+-|Andrea Ghion|MF|Italy|wiki=Andrea Ghion|club=Perugia
+-|Andrea Mattioli|FW|Italy|wiki=Andrea Mattioli (footballer)|club=Pontedera
+-|Andrea Meroni|DF|Italy|wiki=Andrea Meroni|club=Cremonese
+-|Andrei Mărginean|MF|Romania|wiki=Andrei Mărginean|club=ACR Messina
+-|Claud Adjapong|DF|Italy|wiki=Claud Adjapong|club=Reggina
+-|Davide Manarelli|DF|Italy|wiki=Davide Manarelli|club=Renate
+-|Emiliano Gómez|FW|Uruguay|wiki=Emiliano Gómez (Uruguayan footballer)|club=Albacete
+-|Enrico Brignola|FW|Italy|wiki=Enrico Brignola|club=Benevento
+-|Federico Artioli|MF|Italy|wiki=Federico Artioli|club=Grosseto
+-|Giacomo Manzari|FW|Italy|wiki=Giacomo Manzari|club=Frosinone
+-|Giuseppe Aurelio|DF|Italy|wiki=Giuseppe Aurelio|club=Gubbio
+-|Jacopo Pellegrini|FW|Italy|wiki=Jacopo Pellegrini|club=Pordenone
+-|Jens Odgaard|FW|Denmark|wiki=Jens Odgaard|club=RKC Waalwijk
+-|Leonardo Sernicola|DF|Italy|wiki=Leonardo Sernicola|club=Cremonese
+-|Luca Moro|FW|Italy|wiki=Luca Moro (footballer)|club=Catania
+-|Lukáš Haraslín|MF|Slovakia|wiki=Lukáš Haraslín|club=Sparta Prague
+-|Manuel Locatelli|MF|Italy|wiki=Manuel Locatelli|club=Juventus
+-|Marco Pinato|MF|Italy|wiki=Marco Pinato|club=Pordenone
+-|Marco Sala|MF|Italy|wiki=Marco Sala (footballer, born 1999)|club=Crotone
+-|Martin Erlic|DF|Italy|wiki=Martin Erlic|club=Spezia
+-|Matteo Campani|GK|Italy|wiki=Matteo Campani|club=Vis Pesaro
+-|Matteo Pinelli|DF|Italy|wiki=Matteo Pinelli|club=NK Krško
+-|Matteo Saccani|DF|Italy|wiki=Matteo Saccani|club=Vis Pesaro
+-|Mehdi Bourabia|MF|Morocco|wiki=Mehdi Bourabia|club=Spezia
+-|Riccardo Marchizza|DF|Italy|wiki=Riccardo Marchizza|club=Empoli
+-|Stefano Piccinini|DF|Italy|wiki=Stefano Piccinini|club=Vis Pesaro
+-|Stefano Turati|GK|Italy|wiki=Stefano Turati|club=Reggina

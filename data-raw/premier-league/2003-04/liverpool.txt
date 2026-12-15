@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jerzy Dudek|GK|Poland|wiki=Jerzy Dudek
+2|Stéphane Henchoz|DF|Switzerland|wiki=Stéphane Henchoz
+3|Steve Finnan|DF|Republic of Ireland|wiki=Steve Finnan
+4|Sami Hyypiä|DF|Finland|wiki=Sami Hyypiä
+5|Milan Baroš|FW|Czech Republic|wiki=Milan Baroš
+6|Markus Babbel|DF|Germany|wiki=Markus Babbel
+7|Harry Kewell|MF|Australia|wiki=Harry Kewell
+8|Emile Heskey|FW|England|wiki=Emile Heskey
+9|El Hadji Diouf|FW|Senegal|wiki=El Hadji Diouf
+10|Michael Owen|FW|England|wiki=Michael Owen
+11|Vladimír Šmicer|MF|Czech Republic|wiki=Vladimír Šmicer
+12|Paul Jones|GK|Wales|wiki=Paul Jones (footballer, born 1967)
+13|Danny Murphy|MF|England|wiki=Danny Murphy (footballer, born 1977)
+15|Salif Diao|MF|Senegal|wiki=Salif Diao
+16|Dietmar Hamann|MF|Germany|wiki=Dietmar Hamann
+17|Steven Gerrard|MF|England|wiki=Steven Gerrard
+18|John Arne Riise|DF|Norway|wiki=John Arne Riise
+20|Anthony Le Tallec|MF|France|wiki=Anthony Le Tallec
+21|Djimi Traoré|DF|France|wiki=Djimi Traoré
+22|Chris Kirkland|GK|England|wiki=Chris Kirkland
+23|Jamie Carragher|DF|England|wiki=Jamie Carragher
+24|Florent Sinama Pongolle|FW|France|wiki=Florent Sinama Pongolle
+25|Igor Bišćan|MF|Croatia|wiki=Igor Bišćan
+28|Bruno Cheyrou|DF|France|wiki=Bruno Cheyrou
+29|Patrice Luzi|GK|France|wiki=Patrice Luzi
+32|John Welsh|MF|England|wiki=John Welsh (English footballer)
+36|Jon Otsemobor|DF|England|wiki=Jon Otsemobor
+[left]
+7|Daniel Sjölund|FW|Finland|wiki=Daniel Sjölund|club=Djurgårdens IF

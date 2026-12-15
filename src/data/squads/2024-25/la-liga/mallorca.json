@@ -1,0 +1,125 @@
+{
+  "season": "2024-25",
+  "competition": "la-liga",
+  "team": "mallorca",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_RCD_Mallorca_season",
+  "verified": false,
+  "captain": "x5sfrs",
+  "entries": [
+    {
+      "number": 1,
+      "player": "5xjpc3",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "cmapv5",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "w5ahnv",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "fthf3e",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nkm5qj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5rg9g8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "7m58k8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "svjpj2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hz7bvn",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jkdj3g",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "pptr4g",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "7qxe3h",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dmvpjr",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "tbsjgx",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "t5646e",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9yb8ve",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xwaa66",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "x5sfrs",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wsfv2s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "2xawst",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "69fjzz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "skn8p9",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "3sey97",
+      "status": "squad"
+    }
+  ]
+}

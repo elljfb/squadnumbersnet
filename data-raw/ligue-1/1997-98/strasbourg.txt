@@ -1,0 +1,36 @@
+# source: https://it.wikipedia.org/wiki/Racing_Club_de_Strasbourg_1997-1998
+# verified: false
+# captain: Gérald Baticle
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Alexander Vencel|GK|Slovakia|wiki=Alexander Vencel (footballer, born 1967)
+2|Philippe Raschke|DF|France|wiki=Philippe Raschke
+3|Yannick Rott|DF|France|wiki=Yannick Rott
+4|Jan Suchopárek|DF|Czech Republic|wiki=Jan Suchopárek
+5|Jean-Luc Dogon|DF|France|wiki=Jean-Luc Dogon
+6|Godwin Okpara|MF|Nigeria|wiki=Godwin Okpara
+7|Stéphane Collet|MF|France
+8|Frédéric Arpinon|MF|France
+9|Gérald Baticle|FW|France|wiki=Gérald Baticle
+10|Corentin Martins|MF|France|wiki=Corentin Martins
+11|David Zitelli|FW|France|wiki=David Zitelli
+12|Denni Conteh|FW|Denmark|wiki=Denni Conteh
+13|Karim M'Goghi|DF|Belgium
+14|Olivier Dacourt|MF|France|wiki=Olivier Dacourt
+15|Franck Bernhard|DF|France
+16|David Klein|GK|France
+17|Christophe Kinet|MF|Belgium
+18|Aziz Rabbah|DF|Morocco
+19|Raphaël Miceli|MF|Belgium
+20|Luciano Zavagno|DF|Argentina|wiki=Luciano Zavagno
+20|Valérien Ismaël|DF|France|wiki=Valérien Ismaël
+21|Pascal Nouma|FW|France|wiki=Pascal Nouma
+23|François Keller|MF|France
+24|Kim Ekroos|GK|Finland
+25|Éric Vogel|DF|France
+26|Morten Nielsen|DF|Denmark
+27|Seo Jung-won|FW|South Korea|wiki=Seo Jung-won
+28|Peter Frank Andersen|DF|Denmark
+29|Christophe Avril|DF|France
+30|Thierry Debès|GK|France|wiki=Thierry Debès

@@ -1,0 +1,297 @@
+{
+  "season": "2026-27",
+  "competition": "premier-league",
+  "team": "chelsea",
+  "asOf": "2026-09-01",
+  "source": "https://en.wikipedia.org/wiki/Chelsea_F.C.",
+  "verified": false,
+  "captain": "x6cbsx",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9ejqgq",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "g98znn",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "gjvfbw",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "eyfxde",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "82yysp",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "fj6pfk",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "xjshpm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rb5mdj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "dqjjdr",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "hhx6c3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "je7swf",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "4hgrr7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "wt5xbe",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "npf3ah",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "f4bra8",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qnb4ed",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "x6cbsx",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "qysakm",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "jzfh59",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "cxhcfq",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "h22s7b",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "rbfyea",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "cdyxz9",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "vg74cn",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "fzbvjj",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "2y28az",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "pcb6nk",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "an8g32",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "jt88dh",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "8zta7e",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tzs2dh",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "7jz94n",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "wjg6w8",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "yfvbsf",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "abc3gr",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "76z9m3",
+      "status": "loaned-out",
+      "otherClub": "Crystal Palace",
+      "otherTeam": "crystal-palace"
+    },
+    {
+      "number": null,
+      "player": "q55pf6",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "dc6jdg",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "s7cwvc",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "s4qfxt",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "7w2hah",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "s39vdh",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "qznq78",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "8m5kgh",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "5e4rx7",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "gbw7rj",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "m48ycg",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "td2r88",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "36bfhg",
+      "status": "loaned-out",
+      "otherClub": "Aston Villa",
+      "otherTeam": "aston-villa"
+    },
+    {
+      "number": null,
+      "player": "d5eb57",
+      "status": "loaned-out",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": null,
+      "player": "tk7je4",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "9afbef",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "36x2qt",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "zd4b32",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "qapjqg",
+      "status": "loaned-out"
+    },
+    {
+      "number": null,
+      "player": "tnajx9",
+      "status": "loaned-out"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Bayer_04_Leverkusen_season
+# verified: false
+# captain: Lukas Hradecky
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Lukas Hradecky|GK|Finland|wiki=Lukas Hradecky
+3|Piero Hincapié|DF|Ecuador|wiki=Piero Hincapié
+4|Jonathan Tah|DF|Germany|wiki=Jonathan Tah
+5|Mario Hermoso|DF|Spain|wiki=Mario Hermoso|club=Roma
+7|Jonas Hofmann|MF|Germany|wiki=Jonas Hofmann
+8|Robert Andrich|MF|Germany|wiki=Robert Andrich
+10|Florian Wirtz|FW|Germany|wiki=Florian Wirtz
+11|Martin Terrier|MF|France|wiki=Martin Terrier
+12|Edmond Tapsoba|DF|Burkina Faso|wiki=Edmond Tapsoba
+13|Arthur|DF|Brazil|wiki=Arthur (footballer, born 2003)
+14|Patrik Schick|FW|Czech Republic|wiki=Patrik Schick
+16|Emiliano Buendía|MF|Argentina|wiki=Emiliano Buendía|club=Aston Villa
+17|Matěj Kovář|GK|Czech Republic|wiki=Matěj Kovář
+18|Alejo Sarco|FW|Argentina|wiki=Alejo Sarco
+19|Nathan Tella|MF|Nigeria|wiki=Nathan Tella
+20|Álex Grimaldo|DF|Spain|wiki=Álex Grimaldo
+21|Amine Adli|MF|Morocco|wiki=Amine Adli
+22|Victor Boniface|FW|Nigeria|wiki=Victor Boniface
+23|Nordi Mukiele|DF|France|wiki=Nordi Mukiele|club=Paris Saint-Germain
+24|Aleix García|MF|Spain|wiki=Aleix García
+25|Exequiel Palacios|MF|Argentina|wiki=Exequiel Palacios
+29|Artem Stepanov|FW|Ukraine|wiki=Artem Stepanov
+30|Jeremie Frimpong|DF|Netherlands|wiki=Jeremie Frimpong
+33|Sadik Fofana|DF|Togo|wiki=Sadik Fofana
+34|Granit Xhaka|MF|Switzerland|wiki=Granit Xhaka
+36|Niklas Lomb|GK|Germany|wiki=Niklas Lomb
+40|Francis Onyeka|FW|Germany|wiki=Francis Onyeka
+44|Jeanuël Belocian|DF|France|wiki=Jeanuël Belocian
+[left]
+-|Gustavo Puerta|MF|Colombia|wiki=Gustavo Puerta|club=Hull City
+-|Noah Mbamba|MF|Belgium|wiki=Noah Mbamba|club=Fortuna Düsseldorf
+-|Odilon Kossounou|DF|Ivory Coast|wiki=Odilon Kossounou|club=Atalanta

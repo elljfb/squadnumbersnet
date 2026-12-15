@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_West_Bromwich_Albion_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Russell Hoult|GK|England|wiki=Russell Hoult
+2|Riccardo Scimeca|DF|England|wiki=Riccardo Scimeca
+3|Paul Robinson|DF|England|wiki=Paul Robinson (footballer, born December 1978)
+4|Thomas Gaardsøe|DF|Denmark|wiki=Thomas Gaardsøe
+5|Darren Moore|DF|Jamaica|wiki=Darren Moore
+6|Darren Purse|DF|England|wiki=Darren Purse
+7|Jason Koumas|MF|Wales|wiki=Jason Koumas
+8|Jonathan Greening|MF|England|wiki=Jonathan Greening
+9|Geoff Horsfield|FW|England|wiki=Geoff Horsfield
+10|Andy Johnson|MF|Wales|wiki=Andy Johnson (Welsh footballer)
+11|Zoltán Gera|MF|Hungary|wiki=Zoltán Gera
+12|Richard Chaplow|MF|England|wiki=Richard Chaplow
+12|Scott Dobie|FW|Scotland|wiki=Scott Dobie
+14|Martin Albrechtsen|DF|Denmark|wiki=Martin Albrechtsen
+15|Kieran Richardson|MF|England|wiki=Kieran Richardson|club=Manchester United
+16|Cosmin Contra|DF|Romania|wiki=Cosmin Contra
+17|Rob Hulse|FW|England|wiki=Rob Hulse
+18|Lloyd Dyer|MF|England|wiki=Lloyd Dyer
+19|Neil Clement|DF|England|wiki=Neil Clement
+20|Artim Šakiri|MF|North Macedonia|wiki=Artim Šakiri
+21|Kevin Campbell|FW|England|wiki=Kevin Campbell (footballer)
+22|Bernt Haas|DF|Switzerland|wiki=Bernt Haas
+23|James O'Connor|MF|Republic of Ireland|wiki=James O'Connor (footballer, born 1979)
+24|Ronnie Wallwork|DF|England|wiki=Ronnie Wallwork
+25|Nwankwo Kanu|FW|Nigeria|wiki=Nwankwo Kanu
+28|Joe Murphy|GK|Republic of Ireland|wiki=Joe Murphy (footballer, born 1981)
+29|Tomasz Kuszczak|GK|Poland|wiki=Tomasz Kuszczak
+33|Junichi Inamoto|MF|Japan|wiki=Junichi Inamoto
+34|Robert Earnshaw|FW|Wales|wiki=Robert Earnshaw
+[left]
+15|Sean Gregan|DF|England|wiki=Sean Gregan|club=Leeds United
+21|Lárus Sigurðsson|DF|Iceland|wiki=Lárus Sigurðsson
+26|Sékou Berthé|DF|Mali|wiki=Sékou Berthé
+27|James Chambers|DF|England|wiki=James Chambers (English footballer)|club=Watford
+30|Simon Miotto|GK|Australia|wiki=Simon Miotto
+31|Phillip Midworth|DF|England|club=Burton Albion
+32|Adam Chambers|DF|England|wiki=Adam Chambers (footballer)|club=Kidderminster Harriers
+-|Lee Marshall|DF|England|wiki=Lee Marshall (footballer, born 1979)
+-|Simon Brown|MF|England|wiki=Simon Brown (footballer, born 1983)|club=Mansfield Town

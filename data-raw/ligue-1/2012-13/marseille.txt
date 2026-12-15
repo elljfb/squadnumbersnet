@@ -1,0 +1,29 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2012-2013_de_l'Olympique_de_Marseille
+# verified: false
+# captain: Steve Mandanda
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Gennaro Bracigliano|GK|France|wiki=Gennaro Bracigliano
+2|Kassim Abdallah|DF|Comoros|wiki=Kassim Abdallah
+3|Nicolas Nkoulou|DF|Cameroon|wiki=Nicolas Nkoulou
+4|Lucas Mendes|DF|Brazil|wiki=Lucas Mendes (footballer, born 1990)
+5|Leyti N'Diaye|DF|Senegal|wiki=Leyti N'Diaye
+6|Joey Barton|MF|England|wiki=Joey Barton
+7|Benoît Cheyrou|MF|France|wiki=Benoît Cheyrou
+8|Jordan Ayew|FW|Ghana|wiki=Jordan Ayew
+9|André-Pierre Gignac|FW|France|wiki=André-Pierre Gignac
+10|André Ayew|FW|Ghana|wiki=André Ayew
+12|Kevin Osei|MF|Ghana
+13|Rafidine Abdullah|MF|France|wiki=Rafidine Abdullah
+14|Foued Kadir|MF|Algeria|wiki=Foued Kadir
+15|Jérémy Morel|DF|France|wiki=Jérémy Morel
+16|Brice Samba|GK|France|wiki=Brice Samba
+18|Morgan Amalfitano|MF|France|wiki=Morgan Amalfitano
+20|Alaixys Romao|MF|Togo|wiki=Alaixys Romao
+21|Souleymane Diawara|DF|Senegal|wiki=Souleymane Diawara
+24|Rod Fanni|DF|France|wiki=Rod Fanni
+25|Billel Omrani|FW|France|wiki=Billel Omrani
+27|Modou Sougou|FW|Senegal|wiki=Modou Sougou
+28|Mathieu Valbuena|MF|France|wiki=Mathieu Valbuena
+30|Steve Mandanda|GK|France|wiki=Steve Mandanda

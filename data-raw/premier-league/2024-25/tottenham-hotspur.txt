@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Tottenham_Hotspur_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Guglielmo Vicario|GK|Italy|wiki=Guglielmo Vicario
+3|Sergio Reguilón|DF|Spain|wiki=Sergio Reguilón
+4|Kevin Danso|DF|Austria|wiki=Kevin Danso
+5|Pierre-Emile Højbjerg|MF|Denmark|wiki=Pierre-Emile Højbjerg
+6|Radu Drăgușin|DF|Romania|wiki=Radu Drăgușin
+7|Son Heung-min|FW|South Korea|wiki=Son Heung-min
+8|Yves Bissouma|MF|Mali|wiki=Yves Bissouma
+9|Richarlison|FW|Brazil|wiki=Richarlison
+10|James Maddison|MF|England|wiki=James Maddison
+11|Mathys Tel|FW|France|wiki=Mathys Tel
+13|Destiny Udogie|DF|Italy|wiki=Destiny Udogie
+14|Archie Gray|MF|England|wiki=Archie Gray
+15|Lucas Bergvall|MF|Sweden|wiki=Lucas Bergvall
+16|Timo Werner|FW|Germany|wiki=Timo Werner
+17|Cristian Romero|DF|Argentina|wiki=Cristian Romero (Argentine footballer)
+18|Yang Min-hyeok|FW|South Korea|wiki=Yang Min-hyeok
+19|Dominic Solanke|FW|England|wiki=Dominic Solanke
+20|Fraser Forster|GK|England|wiki=Fraser Forster
+21|Dejan Kulusevski|MF|Sweden|wiki=Dejan Kulusevski
+22|Brennan Johnson|FW|Wales|wiki=Brennan Johnson
+23|Pedro Porro|DF|Spain|wiki=Pedro Porro
+24|Djed Spence|DF|England|wiki=Djed Spence
+27|Manor Solomon|FW|Israel|wiki=Manor Solomon
+28|Wilson Odobert|FW|France|wiki=Wilson Odobert
+29|Pape Matar Sarr|MF|Senegal|wiki=Pape Matar Sarr
+30|Rodrigo Bentancur|MF|Uruguay|wiki=Rodrigo Bentancur
+31|Antonín Kinský|GK|Czech Republic|wiki=Antonín Kinský (footballer, born 2003)
+33|Ben Davies|DF|Wales|wiki=Ben Davies (footballer, born 1993)
+35|Ashley Phillips|DF|England|wiki=Ashley Phillips
+36|Alejo Véliz|FW|Argentina|wiki=Alejo Véliz (footballer)
+37|Micky van de Ven|DF|Netherlands|wiki=Micky van de Ven
+40|Brandon Austin|GK|United States|wiki=Brandon Austin
+41|Alfie Whiteman|GK|England|wiki=Alfie Whiteman
+44|Dane Scarlett|FW|England|wiki=Dane Scarlett
+45|Alfie Devine|MF|England|wiki=Alfie Devine
+-|Bryan Gil|FW|Spain|wiki=Bryan Gil

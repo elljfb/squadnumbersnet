@@ -1,0 +1,36 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2011-2012_de_l'%C3%89vian_Thonon_Gaillard_Football_Club
+# verified: false
+# captain: Olivier Sorlin
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Johann Durand|GK|France|wiki=Johann Durand
+2|Mohammed Rabiu|MF|Ghana|wiki=Mohammed Rabiu
+3|Guillaume Rippert|DF|France|wiki=Guillaume Rippert
+4|Eric Tié Bi|MF|Ivory Coast|wiki=Éric Tié Bi
+5|Felipe Saad|DF|Brazil|wiki=Felipe Saad
+6|Jérôme Leroy|MF|France|wiki=Jérôme Leroy (footballer)
+7|Ali M'Madi|FW|Comoros|wiki=Ali M'Madi
+8|Sidney Govou|MF|France|wiki=Sidney Govou
+9|Kévin Bérigaud|FW|France|wiki=Kévin Bérigaud
+10|Hervé Bugnet|FW|France|wiki=Hervé Bugnet
+11|Thomas Kahlenberg|MF|Denmark|wiki=Thomas Kahlenberg
+11|Youssef Adnane|FW|France|wiki=Youssef Adnane
+12|Christian Poulsen|MF|Denmark|wiki=Christian Poulsen
+14|Cédric Barbosa|MF|France|wiki=Cédric Barbosa
+15|Saša Cilinšek|DF|Serbia|wiki=Saša Cilinšek
+16|Bertrand Laquait|GK|France|wiki=Bertrand Laquait
+17|Aldo Angoula|DF|France|wiki=Aldo Angoula
+18|Daniel Wass|MF|Denmark|wiki=Daniel Wass
+19|Guillaume Lacour|MF|France|wiki=Guillaume Lacour
+20|Yannick Sagbo|FW|Ivory Coast|wiki=Yannick Sagbo
+21|Cédric Mongongu|DF|DR Congo|wiki=Cédric Mongongu
+22|Cédric Cambon|DF|France|wiki=Cédric Cambon
+23|Nicolas Farina|MF|France|wiki=Nicolas Farina
+24|Olivier Sorlin|MF|France|wiki=Olivier Sorlin
+25|Jonathan Mensah|DF|Ghana|wiki=Jonathan Mensah
+26|Brice Dja Djédjé|DF|Ivory Coast|wiki=Brice Dja Djédjé
+28|Fabrice Ehret|DF|France|wiki=Fabrice Ehret
+29|Saber Khalifa|FW|Tunisia|wiki=Saber Khalifa
+30|Stephan Andersen|GK|Denmark|wiki=Stephan Andersen
+40|Quentin Westberg|GK|United States|wiki=Quentin Westberg

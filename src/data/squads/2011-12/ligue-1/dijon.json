@@ -1,0 +1,180 @@
+{
+  "season": "2011-12",
+  "competition": "ligue-1",
+  "team": "dijon",
+  "source": "https://fr.wikipedia.org/wiki/Saison_2011-2012_du_Dijon_FCO",
+  "verified": false,
+  "captain": "thd39x",
+  "entries": [
+    {
+      "number": 1,
+      "player": "85bc7e",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "z3gmkc",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "d3wtk6",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "thd39x",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "x2f58t",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "hz2agz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ggrq5r",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "2y7zsx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "nawvqn",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hr25t4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "sg66n2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "sjkz7k",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "hq4gmt",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "7sny4z",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "6najd3",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "r7bfkd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "9ens3y",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bkwamh",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "877jat",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "h8j9t9",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "sfxvbk",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "cvd2sx",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "3bz3k4",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "f8as3s",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "dwa975",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "6xkcxr",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "nrxv7v",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "hhsgbh",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "hxdgt9",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "2vxb8h",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "zsbvmq",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "35znry",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "346s64",
+      "status": "squad"
+    },
+    {
+      "number": 50,
+      "player": "3p5efd",
+      "status": "squad"
+    }
+  ]
+}

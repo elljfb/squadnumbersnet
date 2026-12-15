@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_RCD_Espanyol_season
+# verified: false
+# captain: Leandro Cabrera
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ángel Fortuño|GK|Spain|wiki=Ángel Fortuño
+2|Rubén Sánchez|DF|Spain|wiki=Rubén Sánchez (footballer, born 2001)
+4|Urko González de Zárate|MF|Spain|wiki=Urko González de Zárate
+5|Fernando Calero|DF|Spain|wiki=Fernando Calero
+6|Leandro Cabrera|DF|Uruguay|wiki=Leandro Cabrera
+7|Javi Puado|FW|Spain|wiki=Javi Puado
+8|Edu Expósito|MF|Spain|wiki=Edu Expósito
+9|Roberto Fernández|FW|Spain|wiki=Roberto Fernández (footballer, born 2002)
+10|Pol Lozano|MF|Spain|wiki=Pol Lozano
+11|Pere Milla|FW|Spain|wiki=Pere Milla
+12|José Salinas|DF|Spain|wiki=José Salinas (footballer)
+13|Marko Dmitrović|GK|Serbia|wiki=Marko Dmitrović
+14|Ramon Terrats|MF|Spain|wiki=Ramon Terrats|club=Villarreal
+15|Miguel Rubio|DF|Spain|wiki=Miguel Rubio (footballer, born 1998)
+16|Cyril Ngonge|FW|Belgium|wiki=Cyril Ngonge|club=Napoli
+17|Jofre Carreras|FW|Spain|wiki=Jofre Carreras
+18|Charles Pickel|MF|DR Congo|wiki=Charles Pickel
+19|Kike García|FW|Spain|wiki=Kike García (Spanish footballer)
+20|Antoniu Roca|MF|Spain|wiki=Antoniu Roca
+22|Carlos Romero|DF|Spain|wiki=Carlos Romero (footballer, born 2001)|club=Villarreal
+23|Omar El Hilali|DF|Morocco|wiki=Omar El Hilali
+24|Tyrhys Dolan|FW|England|wiki=Tyrhys Dolan
+38|Clemens Riedel|DF|Germany|wiki=Clemens Riedel
+[loaned-out]
+-|Hugo Pérez|DF|Spain|wiki=Hugo Pérez (footballer, born 2002)|club=Huesca
+-|José Gragera|MF|Spain|wiki=José Gragera|club=Deportivo La Coruña
+-|Justin Smith|MF|Canada|wiki=Justin Smith (soccer)|club=Sporting Gijón
+-|Marcos Fernández|FW|Spain|wiki=Marcos Fernández (footballer, born May 2003)|club=Ceuta
+-|Omar Sadik|FW|Morocco|wiki=Omar Sadik|club=Pau
+-|Pablo Ramón|DF|Spain|wiki=Pablo Ramón|club=Racing Santander
+-|Rafel Bauzà|MF|Spain|wiki=Rafel Bauzà|club=Mirandés
+-|Roger Hinojo|DF|Spain|wiki=Roger Hinojo|club=Cultural Leonesa

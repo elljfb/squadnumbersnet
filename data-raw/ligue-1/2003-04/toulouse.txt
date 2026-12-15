@@ -1,0 +1,33 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2003-2004_du_Toulouse_Football_Club
+# verified: false
+# captain: William Prunier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Christophe Revault|GK|France|wiki=Christophe Revault
+2|Predrag Ocokoljić|DF|Serbia|wiki=Predrag Ocokoljić
+3|William Prunier|DF|France|wiki=William Prunier
+4|Mathieu Puig|DF|France|wiki=Mathieu Puig
+5|Ludovic Clément|MF|France|wiki=Ludovic Clément
+6|Julien Cardy|MF|France|wiki=Julien Cardy
+7|Stéphane Lièvre|DF|France|wiki=Stéphane Lièvre
+8|Thibault Giresse|MF|France|wiki=Thibault Giresse
+9|Issoumaïla Dao|DF|Ivory Coast|wiki=Issoumaïla Dao
+10|Nabil Taïder|MF|Tunisia|wiki=Nabil Taïder
+11|Sylvain Didot|MF|France|wiki=Sylvain Didot
+12|Lucien Aubey|DF|République du Congo|wiki=Lucien Aubey
+13|Albin Ebondo|DF|France|wiki=Albin Ebondo
+14|Florent Balmont|MF|France|wiki=Florent Balmont
+15|Christophe Avezac|MF|France|wiki=Christophe Avezac
+16|Jérémy Moreau|GK|France
+17|Anthony Braizat|MF|France|wiki=Anthony Braizat
+19|Henri Bedimo|DF|Cameroon|wiki=Henri Bedimo
+20|Achille Emana|MF|Cameroon|wiki=Achille Emaná
+21|Othmane Hamama|DF|France
+22|Aurélien Mazel|DF|France|wiki=Aurélien Mazel
+23|Eduardo Adelino da Silva|FW|Brazil|wiki=Eduardo (footballer, born 1979)
+24|Cédric Fauré|FW|France|wiki=Cédric Fauré
+25|Nicolas Dieuze|FW|France|wiki=Nicolas Dieuze
+26|Ousmane N'Doye|MF|Senegal|wiki=Ousmane N'Doye
+30|Benoît Benvegnu|GK|France|wiki=Benoît Benvegnu
+-|Ulrick Chavas|MF|France|wiki=Ulrick Chavas

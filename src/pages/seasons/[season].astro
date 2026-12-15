@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import TeamMark from '../../components/TeamMark.astro';
+import { allSeasons, leagueSeasonsFor, url, type Season } from '../../lib/data';
+
+export async function getStaticPaths() {
+  const seasons = await allSeasons();
+  return seasons.map((season) => ({ params: { season: season.id }, props: { season } }));
+}
+
+const { season } = Astro.props as { season: Season };
+const leagues = await leagueSeasonsFor(season.id);
+---
+<BaseLayout
+  title={`${season.label} squad numbers`}
+  description={`${season.label} squad numbers by league: ${leagues.map((l) => l.competition.name).join(', ')}.`}
+>
+  <div class="wrap">
+    <header class="page-head">
+      <Breadcrumbs items={[{ label: 'Seasons', href: url.seasons() }, { label: season.label }]} />
+      <h1>{season.label} squad numbers</h1>
+      <p class="lede">{leagues.length} {leagues.length === 1 ? 'league' : 'leagues'} covered in {season.label}. Pick one to see every squad.</p>
+    </header>
+
+    {leagues.map((ls) => (
+      <section class="card" style="margin-bottom:1rem">
+        <h2 style="margin:0 0 .25rem"><a href={url.leagueSeason(ls.competition, season)}>{ls.competition.name} {season.label}</a></h2>
+        <p class="muted">{ls.competition.country} · {ls.teams.length} clubs</p>
+        <ul class="team-strip">
+          {ls.teams.map((t) => (
+            <li><a href={url.teamSeason(t, season)}><TeamMark team={t} size="sm" />{t.shortName}</a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

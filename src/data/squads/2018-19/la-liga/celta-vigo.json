@@ -1,0 +1,171 @@
+{
+  "season": "2018-19",
+  "competition": "la-liga",
+  "team": "celta-vigo",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Celta_de_Vigo_season",
+  "verified": false,
+  "captain": "ghytsw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "7kag4s",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ghytsw",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "nhbncy",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "br5f8j",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4zsstr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "k9ag3d",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "v8ey6f",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "87xzns",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "yzryrw",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cqmgar",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "p7q8vm",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "6cf4wp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "z8k8rq",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "4fgz9z",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "49xz73",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8t7vfz",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "wpyzjr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "cj2pqr",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "26mb77",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "6sp2c6",
+      "status": "squad",
+      "otherClub": "Southampton",
+      "otherTeam": "southampton"
+    },
+    {
+      "number": 20,
+      "player": "4tv5h9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "nhjwdf",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "enh5qa",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "h3p346",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "j6zy65",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5rvxj6",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4x3373",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "qjkhmn",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "yybcjd",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "hyvrqb",
+      "status": "loaned-out",
+      "otherClub": "Caen",
+      "otherTeam": "caen"
+    },
+    {
+      "number": null,
+      "player": "gpvvra",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    }
+  ]
+}

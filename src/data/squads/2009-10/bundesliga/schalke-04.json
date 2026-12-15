@@ -1,0 +1,227 @@
+{
+  "season": "2009-10",
+  "competition": "bundesliga",
+  "team": "schalke-04",
+  "source": "https://en.wikipedia.org/wiki/2009%E2%80%9310_FC_Schalke_04_season",
+  "verified": false,
+  "captain": "468wf6",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r9bejv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "468wf6",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "xbvqvq",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cf763r",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "eye2nz",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "gyfkye",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "y5htaj",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "yfjtfb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "9znraj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "amkmb2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "stpaej",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "4bbnsm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "vjmjgy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "38zh69",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "atsg7d",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "3782ht",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "q4wnym",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "zs6pe7",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "f7hrdv",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "afsfmc",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "fn527f",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "dd3kgs",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "yq3h66",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "skawns",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "svr4zq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "qxfvpn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "d78622",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "r9z9n3",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "w4fxrc",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "z9zgkk",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "85pakb",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "74x74g",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "g6gpxb",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "27wtqr",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "fcmkkc",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "ab2ajp",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "7bdr7m",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "p4r6dr",
+      "status": "left",
+      "otherClub": "Hertha BSC",
+      "otherTeam": "hertha-bsc"
+    },
+    {
+      "number": 7,
+      "player": "hdas94",
+      "status": "left",
+      "otherClub": "Bochum"
+    },
+    {
+      "number": 19,
+      "player": "bjhmsy",
+      "status": "left",
+      "otherClub": "Eintracht Frankfurt",
+      "otherTeam": "eintracht-frankfurt"
+    },
+    {
+      "number": 21,
+      "player": "kba3j7",
+      "status": "left",
+      "otherClub": "Danubio"
+    },
+    {
+      "number": 29,
+      "player": "xwd73s",
+      "status": "left",
+      "otherClub": "Spartak Trnava"
+    }
+  ]
+}

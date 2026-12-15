@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_Inter_Milan_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Samir Handanović|GK|Slovenia|wiki=Samir Handanović
+2|Diego Godín|DF|Uruguay|wiki=Diego Godín
+5|Roberto Gagliardini|MF|Italy|wiki=Roberto Gagliardini
+6|Stefan de Vrij|DF|Netherlands|wiki=Stefan de Vrij
+7|Alexis Sánchez|FW|Chile|wiki=Alexis Sánchez
+8|Matías Vecino|MF|Uruguay|wiki=Matías Vecino
+9|Romelu Lukaku|FW|Belgium|wiki=Romelu Lukaku
+10|Lautaro Martínez|FW|Argentina|wiki=Lautaro Martínez
+11|Victor Moses|MF|Nigeria|wiki=Victor Moses
+12|Stefano Sensi|MF|Italy|wiki=Stefano Sensi
+13|Andrea Ranocchia|DF|Italy|wiki=Andrea Ranocchia
+15|Ashley Young|DF|England|wiki=Ashley Young
+16|Matteo Politano|FW|Italy|wiki=Matteo Politano
+18|Kwadwo Asamoah|DF|Ghana|wiki=Kwadwo Asamoah
+19|Valentino Lazaro|MF|Austria|wiki=Valentino Lazaro
+20|Borja Valero|MF|Spain|wiki=Borja Valero
+21|Federico Dimarco|DF|Italy|wiki=Federico Dimarco
+23|Nicolò Barella|MF|Italy|wiki=Nicolò Barella
+24|Christian Eriksen|MF|Denmark|wiki=Christian Eriksen
+27|Daniele Padelli|GK|Italy|wiki=Daniele Padelli
+30|Sebastiano Esposito|FW|Italy|wiki=Sebastiano Esposito
+31|Lorenzo Pirola|DF|Italy|wiki=Lorenzo Pirola
+32|Lucien Agoumé|MF|France|wiki=Lucien Agoumé
+33|Danilo D'Ambrosio|DF|Italy|wiki=Danilo D'Ambrosio
+34|Cristiano Biraghi|DF|Italy|wiki=Cristiano Biraghi
+37|Milan Škriniar|DF|Slovakia|wiki=Milan Škriniar
+77|Marcelo Brozović|MF|Croatia|wiki=Marcelo Brozović
+87|Antonio Candreva|MF|Italy|wiki=Antonio Candreva
+95|Alessandro Bastoni|DF|Italy|wiki=Alessandro Bastoni

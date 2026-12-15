@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Fulham_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Crossley|GK|Wales|wiki=Mark Crossley
+2|Moritz Volz|DF|Germany|wiki=Moritz Volz
+3|Carlos Bocanegra|DF|United States|wiki=Carlos Bocanegra
+4|Steed Malbranque|MF|France|wiki=Steed Malbranque
+5|Sylvain Legwinski|MF|France|wiki=Sylvain Legwinski
+6|Zat Knight|DF|England|wiki=Zat Knight
+7|Mark Pembridge|MF|Wales|wiki=Mark Pembridge
+8|Claus Jensen|MF|Denmark|wiki=Claus Jensen
+9|Michael Brown|MF|England|wiki=Michael Brown (footballer, born 1977)
+10|Heiðar Helguson|FW|Iceland|wiki=Heiðar Helguson
+11|Luís Boa Morte|FW|Portugal|wiki=Luís Boa Morte
+13|Tomasz Radzinski|FW|Canada|wiki=Tomasz Radzinski
+14|Papa Bouba Diop|MF|Senegal|wiki=Papa Bouba Diop
+15|Collins John|FW|Netherlands|wiki=Collins John
+16|Ricardo Batista|GK|Portugal|wiki=Ricardo Batista (footballer)
+17|Liam Rosenior|DF|England|wiki=Liam Rosenior
+18|Ahmad Elrich|MF|Australia|wiki=Ahmad Elrich
+19|Philippe Christanval|DF|France|wiki=Philippe Christanval
+20|Brian McBride|FW|United States|wiki=Brian McBride
+22|Dean Leacock|DF|England|wiki=Dean Leacock
+23|Michael Timlin|MF|Republic of Ireland|wiki=Michael Timlin
+24|Alain Goma|DF|France|wiki=Alain Goma
+27|Simon Elliott|MF|New Zealand|wiki=Simon Elliott
+29|Antti Niemi|GK|Finland|wiki=Antti Niemi (footballer)
+30|Tony Warner|GK|Trinidad and Tobago|wiki=Tony Warner
+31|Wayne Bridge|DF|England|wiki=Wayne Bridge|club=Chelsea
+33|Niclas Jensen|DF|Denmark|wiki=Niclas Jensen
+35|Ian Pearce|DF|England|wiki=Ian Pearce (footballer)
+[left]
+19|Elvis Hammond|FW|Ghana|wiki=Elvis Hammond|club=Leicester City
+21|Zesh Rehman|DF|Pakistan|wiki=Zesh Rehman|club=Norwich City
+25|Jaroslav Drobný|GK|Czech Republic|wiki=Jaroslav Drobný (footballer)|club=ADO Den Haag
+26|Adam Green|DF|England|wiki=Adam Green (footballer)|club=Bristol City
+28|Liam Fontaine|DF|England|wiki=Liam Fontaine|club=Bristol City
+31|Darren Pratley|MF|England|wiki=Darren Pratley|club=Brentford
+-|Facundo Sava|FW|Argentina|wiki=Facundo Sava|club=Lorca
+-|Steve Marlet|FW|France|wiki=Steve Marlet|club=VfL Wolfsburg

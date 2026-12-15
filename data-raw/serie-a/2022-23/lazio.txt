@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_SS_Lazio_season
+# verified: false
+# captain: Ciro Immobile
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Luís Maximiano|GK|Portugal|wiki=Luís Maximiano
+3|Luca Pellegrini|DF|Italy|wiki=Luca Pellegrini (footballer, born 1999)|club=Juventus
+4|Patric|MF|Spain|wiki=Patric (Spanish footballer)
+4|Patric|DF|Spain|wiki=Patric (footballer, born 1993)
+5|Matías Vecino|MF|Uruguay|wiki=Matías Vecino
+6|Marcos Antônio|MF|Brazil|wiki=Marcos Antônio (footballer, born 2000)
+7|Felipe Anderson|MF|Brazil|wiki=Felipe Anderson
+9|Pedro|FW|Spain|wiki=Pedro (footballer, born 1987)
+10|Luis Alberto|FW|Spain|wiki=Luis Alberto (footballer, born 1992)
+11|Matteo Cancellieri|FW|Italy|wiki=Matteo Cancellieri|club=Hellas Verona
+13|Alessio Romagnoli|DF|Italy|wiki=Alessio Romagnoli
+15|Nicolò Casale|DF|Italy|wiki=Nicolò Casale
+16|Dimitrije Kamenović|DF|Serbia|wiki=Dimitrije Kamenović
+17|Ciro Immobile|FW|Italy|wiki=Ciro Immobile
+18|Luka Romero|FW|Argentina|wiki=Luka Romero
+20|Mattia Zaccagni|MF|Italy|wiki=Mattia Zaccagni
+21|Sergej Milinković-Savić|MF|Serbia|wiki=Sergej Milinković-Savić
+22|Diego González|FW|Paraguay|wiki=Diego González (footballer, born 2003)|club=Celaya
+23|Elseid Hysaj|DF|Albania|wiki=Elseid Hysaj
+26|Ștefan Radu|DF|Romania|wiki=Ștefan Radu
+29|Manuel Lazzari|MF|Italy|wiki=Manuel Lazzari
+31|Marius Adamonis|GK|Lithuania|wiki=Marius Adamonis
+32|Danilo Cataldi|MF|Italy|wiki=Danilo Cataldi
+34|Mario Gila|DF|Spain|wiki=Mario Gila
+44|Romano Floriani Mussolini|DF|Italy|wiki=Romano Floriani Mussolini
+50|Marco Bertini|MF|Italy|wiki=Marco Bertini
+61|Federico Magro|GK|Italy
+77|Adam Marušić|DF|Montenegro|wiki=Adam Marušić
+88|Toma Bašić|MF|Croatia|wiki=Toma Bašić
+94|Ivan Provedel|GK|Italy|wiki=Ivan Provedel
+96|Mohamed Farès|MF|Algeria|wiki=Mohamed Farès

@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Cagliari_Calcio_season
+# verified: false
+# captain: Daniele Conti
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Michael Agazzi|GK|Italy|wiki=Michael Agazzi
+2|Vincenzo Camilleri|DF|Italy|wiki=Vincenzo Camilleri|club=Reggina
+3|Lorenzo Ariaudo|DF|Italy|wiki=Lorenzo Ariaudo
+4|Radja Nainggolan|MF|Belgium|wiki=Radja Nainggolan
+5|Daniele Conti|MF|Italy|wiki=Daniele Conti
+7|Andrea Cossu|MF|Italy|wiki=Andrea Cossu (footballer, born 1980)
+8|Danilo Avelar|DF|Brazil|wiki=Danilo Fernando Avelar|club=Karpaty Lviv
+9|Joaquín Larrivey|FW|Argentina|wiki=Joaquín Larrivey
+13|Davide Astori|DF|Italy|wiki=Davide Astori
+14|Francesco Pisano|DF|Italy|wiki=Francesco Pisano
+15|Luca Rossettini|DF|Italy|wiki=Luca Rossettini
+16|Sebastian Eriksson|MF|Sweden|wiki=Sebastian Eriksson
+18|Nenê|FW|Brazil|wiki=Ânderson Miguel da Silva
+19|Thiago Ribeiro|FW|Brazil|wiki=Thiago Ribeiro
+20|Albin Ekdal|MF|Sweden|wiki=Albin Ekdal
+21|Daniele Dessena|MF|Italy|wiki=Daniele Dessena
+22|Matías Cabrera|MF|Uruguay|wiki=Matías Cabrera
+23|Víctor Ibarbo|FW|Colombia|wiki=Víctor Ibarbo
+24|Gabriele Perico|DF|Italy|wiki=Gabriele Perico
+25|Vlada Avramov|GK|Serbia|wiki=Vlada Avramov
+26|Riccardo Anedda|GK|Italy|wiki=Riccardo Anedda
+27|Marco Sau|FW|Italy|wiki=Marco Sau
+29|Nicola Murru|DF|Italy|wiki=Nicola Murru
+30|Pablo Ceppelini|MF|Uruguay|wiki=Pablo Ceppelini
+32|Federico Casarini|MF|Italy|wiki=Federico Casarini|club=Bologna
+33|Marco Piredda|MF|Italy|wiki=Marco Piredda
+34|Dario Del Fabro|DF|Italy|wiki=Dario Del Fabro
+51|Mauricio Pinilla|FW|Chile|wiki=Mauricio Pinilla
+-|Rui Sampaio|MF|Portugal|wiki=Rui Sampaio
+[loaned-out]
+-|Daniele Giorico|MF|Italy|wiki=Daniele Giorico|club=Lumezzane
+-|Luigi Sanna|MF|Italy|wiki=Luigi Sanna|club=Sant'Elia
+-|Marco Ruzittu|GK|Italy|wiki=Marco Ruzittu|club=Casale
+-|Mattia Gallon|FW|Italy|wiki=Mattia Gallon|club=Savona
+-|Paolo Dametto|DF|Italy|wiki=Paolo Dametto|club=Lumezzane

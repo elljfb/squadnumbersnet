@@ -1,0 +1,127 @@
+{
+  "season": "2011-12",
+  "competition": "la-liga",
+  "team": "zaragoza",
+  "source": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Real_Zaragoza_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "26bzsw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ptnx4e",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "sw29gt",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "hdq2nk",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 5,
+      "player": "tzq6yz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "wphjcb",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kaxg65",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wk845h",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mtrbns",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "k3fbhd",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "e9gfek",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "gxkdj7",
+      "status": "squad",
+      "otherClub": "Dynamo Moscow"
+    },
+    {
+      "number": 16,
+      "player": "z9nmkk",
+      "status": "squad",
+      "otherClub": "West Ham United",
+      "otherTeam": "west-ham-united"
+    },
+    {
+      "number": 17,
+      "player": "jxdwmf",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "p83brc",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": 20,
+      "player": "dqz9sm",
+      "status": "squad",
+      "otherClub": "1899 Hoffenheim"
+    },
+    {
+      "number": 21,
+      "player": "ga66z6",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "579kqj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "gvph8y",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "4nt488",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4vpzvx",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "xwrs99",
+      "status": "squad"
+    }
+  ]
+}

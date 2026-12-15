@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Villarreal_CF_season
+# verified: false
+# captain: Marcos Senna
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Xavi Oliva|GK|Spain|wiki=Javier Oliva González
+2|Gonzalo Rodríguez|DF|Argentina|wiki=Gonzalo Javier Rodríguez
+4|Diego Godín|DF|Uruguay|wiki=Diego Godín
+5|Joan Capdevila|DF|Spain|wiki=Joan Capdevila
+7|Robert Pirès|MF|France|wiki=Robert Pirès
+8|Santi Cazorla|MF|Spain|wiki=Santi Cazorla
+9|Joseba Llorente|FW|Spain|wiki=Joseba Llorente Etxarri
+10|Cani|MF|Spain|wiki=Rubén Gracia
+11|Ariel Ibagaza|MF|Argentina|wiki=Ariel Ibagaza
+12|Nilmar|FW|Brazil|wiki=Nilmar Honorato da Silva
+13|Diego López|GK|Spain|wiki=Diego López Rodríguez
+14|David Fuster|MF|Spain|wiki=David Fuster
+17|Javi Venta|DF|Spain|wiki=Javier Rodríguez Venta
+18|Ángel López|DF|Spain|wiki=Ángel López (footballer, born 1981)
+19|Marcos Senna|MF|Spain|wiki=Marcos Senna
+20|Iván Marcano|DF|Spain|wiki=Iván Marcano
+21|Bruno Soriano|MF|Spain|wiki=Bruno Soriano Llido
+22|Giuseppe Rossi|FW|Italy|wiki=Giuseppe Rossi
+24|Damián Escudero|MF|Argentina|wiki=Damián Escudero
+28|Marco Ruben|FW|Argentina|wiki=Marco Ruben
+31|Javier Matilla|MF|Spain|wiki=Javier Matilla
+41|Mateo Musacchio|DF|Argentina|wiki=Mateo Musacchio
+[loaned-out]
+-|Bruno Renan|MF|Brazil|wiki=Bruno Renan Trombelli|club=Grêmio
+-|Jozy Altidore|FW|United States|wiki=Jozy Altidore|club=Hull City
+-|Sebastián Eguren|MF|Uruguay|wiki=Sebastián Eguren|club=AIK
+-|Tiago Dutra|MF|Brazil|wiki=Tiago da Silva Dutra|club=Maccabi Haifa

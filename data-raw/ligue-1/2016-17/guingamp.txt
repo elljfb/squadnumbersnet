@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_En_Avant_de_Guingamp_season
+# verified: false
+# captain: Jimmy Briand
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Karl-Johan Johnsson|GK|Sweden|wiki=Karl-Johan Johnsson
+2|Jordan Ikoko|DF|DR Congo|wiki=Jordan Ikoko
+3|Marçal|DF|Brazil|wiki=Fernando Marçal|club=Benfica
+4|Benjamin Angoua|DF|Ivory Coast|wiki=Benjamin Angoua
+5|Mustapha Diallo|MF|Senegal|wiki=Mustapha Diallo
+6|Baïssama Sankoh|DF|Guinea|wiki=Baïssama Sankoh
+7|Dorian Lévêque|DF|France|wiki=Dorian Lévêque
+8|Lucas Deaux|MF|France|wiki=Lucas Deaux
+9|Alexandre Mendy|FW|France|wiki=Alexandre Mendy (footballer, born 1994)
+10|Nicolas Benezet|MF|France|wiki=Nicolas Benezet
+11|Sloan Privat|FW|French Guiana|wiki=Sloan Privat
+12|Nill de Pauw|MF|Belgium|wiki=Nill de Pauw
+14|Sullivan Martinet|FW|France|wiki=Sullivan Martinet
+15|Jérémy Sorbon|DF|France|wiki=Jérémy Sorbon
+16|Théo Guivarch|GK|France|wiki=Théo Guivarch
+17|Étienne Didot|MF|France|wiki=Étienne Didot
+19|Yannis Salibur|FW|France|wiki=Yannis Salibur
+21|Ludovic Blas|MF|France|wiki=Ludovic Blas
+22|Jonathan Martins Pereira|DF|France|wiki=Jonathan Martins Pereira
+23|Jimmy Briand|FW|France|wiki=Jimmy Briand
+24|Marcus Coco|MF|France|wiki=Marcus Coco
+25|Reynald Lemaître|DF|France|wiki=Reynald Lemaître
+26|Thibault Giresse|MF|France|wiki=Thibault Giresse
+29|Christophe Kerbrat|DF|France|wiki=Christophe Kerbrat
+30|Romain Salin|GK|France|wiki=Romain Salin
+31|Jérémy Livolant|MF|France|wiki=Jérémy Livolant
+32|Alexis Mané|MF|France|wiki=Alexis Mané
+33|Fousseni Diabaté|FW|Mali|wiki=Fousseni Diabaté
+-|Franck Héry|DF|France|wiki=Franck Héry|club=Les Herbiers
+-|Karim Achahbar|FW|Morocco|wiki=Karim Achahbar|club=Quevilly-Rouen

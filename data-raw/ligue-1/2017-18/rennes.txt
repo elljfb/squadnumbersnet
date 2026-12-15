@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Stade_Rennais_FC_season
+# verified: false
+# captain: Benjamin André
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Abdoulaye Diallo|GK|Senegal|wiki=Abdoulaye Diallo
+2|Mehdi Zeffane|DF|Algeria|wiki=Mehdi Zeffane
+3|Damien Da Silva|DF|France|wiki=Damien Da Silva
+4|Mexer|DF|Mozambique|wiki=Mexer
+7|Ismaïla Sarr|FW|Senegal|wiki=Ismaïla Sarr
+8|Clément Grenier|MF|France|wiki=Clément Grenier
+9|Theoson Siebatcheu|FW|France|wiki=Theoson Siebatcheu
+12|James Lea Siliki|MF|France|wiki=James Lea Siliki
+14|Benjamin Bourigeaud|MF|France|wiki=Benjamin Bourigeaud
+15|Ramy Bensebaini|DF|Algeria|wiki=Ramy Bensebaini
+17|Faitout Maouassa|MF|France|wiki=Faitout Maouassa
+21|Benjamin André|MF|France|wiki=Benjamin André
+22|Sabri Toufiqui|MF|France
+23|Adrien Hunou|MF|France|wiki=Adrien Hunou
+24|Ludovic Baal|DF|French Guiana|wiki=Ludovic Baal
+25|Diafra Sakho|FW|Senegal|wiki=Diafra Sakho
+26|Jérémy Gelin|DF|France|wiki=Jérémy Gelin
+27|Hamari Traoré|DF|Mali|wiki=Hamari Traoré
+28|Denis-Will Poha|MF|France|wiki=Denis-Will Poha
+29|Romain Danzé|DF|France|wiki=Romain Danzé
+30|Edvinas Gertmonas|GK|Lithuania|wiki=Edvinas Gertmonas
+35|Nicolas Janvier|MF|France|wiki=Nicolas Janvier
+36|Namakoro Diallo|DF|France|wiki=Namakoro Diallo
+40|Tomáš Koubek|GK|Czech Republic|wiki=Tomáš Koubek
+-|Anthony Ribelin|MF|France|wiki=Anthony Ribelin
+-|Clément Chantôme|MF|France|wiki=Clément Chantôme
+-|Rafik Guitane|MF|France|wiki=Rafik Guitane
+-|Romain Del Castillo|MF|France|wiki=Romain Del Castillo

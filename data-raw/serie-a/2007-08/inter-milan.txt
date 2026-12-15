@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Inter_Milan_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Toldo|GK|Italy|wiki=Francesco Toldo
+2|Cordoba|DF|Colombia|wiki=Iván Córdoba
+4|Zanetti J|MF|Argentina|wiki=Javier Zanetti
+5|Stankovic|MF|Serbia|wiki=Dejan Stanković
+6|Maxwell|DF|Brazil|wiki=Maxwell (footballer, born 1981)
+7|Figo|MF|Portugal|wiki=Luís Figo
+8|Ibrahimovic|FW|Sweden|wiki=Zlatan Ibrahimović
+9|Julio Cruz|FW|Argentina|wiki=Julio Ricardo Cruz
+10|Adriano|FW|Brazil|wiki=Adriano (footballer, born February 1982)
+11|Jiménez|MF|Chile|wiki=Luis Antonio Jiménez
+12|Júlio César|GK|Brazil|wiki=Júlio César (football goalkeeper, born 1979)
+13|Maicon|DF|Brazil|wiki=Maicon Sisenando
+14|Vieira|MF|France|wiki=Patrick Vieira
+15|Dacourt|MF|France|wiki=Olivier Dacourt
+16|Burdisso|DF|Argentina|wiki=Nicolás Burdisso
+18|Crespo|FW|Argentina|wiki=Hernán Crespo
+19|Cambiasso|MF|Argentina|wiki=Esteban Cambiasso
+20|Suazo|FW|Honduras|wiki=David Suazo
+21|Solari|MF|Argentina|wiki=Santiago Solari
+22|Orlandoni|GK|Italy|wiki=Paolo Orlandoni
+23|Materazzi|DF|Italy|wiki=Marco Materazzi
+24|Rivas|DF|Colombia|wiki=Nelson Rivas
+25|Samuel|DF|Argentina|wiki=Walter Samuel
+26|Chivu|DF|Romania|wiki=Christian Chivu
+28|Maniche|MF|Portugal|wiki=Maniche
+30|Pelé|MF|Portugal|wiki=Pelé (footballer, born 1987)
+31|César|MF|Brazil|wiki=César Aparecido Rodrigues
+36|Bolzoni|FW|Italy|wiki=Francesco Bolzoni
+37|Puccio|FW|Italy|wiki=Gabriele Puccio
+45|Balotelli|FW|Italy|wiki=Mario Balotelli
+-|Alfonso|GK|Italy|wiki=Enrico Alfonso
+-|Fatic|DF|Montenegro|wiki=Ivan Fatic

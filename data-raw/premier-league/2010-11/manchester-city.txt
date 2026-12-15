@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Manchester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+2|Micah Richards|DF|England|wiki=Micah Richards
+3|Wayne Bridge|DF|England|wiki=Wayne Bridge
+4|Vincent Kompany|DF|Belgium|wiki=Vincent Kompany
+5|Pablo Zabaleta|DF|Argentina|wiki=Pablo Zabaleta
+7|James Milner|MF|England|wiki=James Milner
+8|Shaun Wright-Phillips|MF|England|wiki=Shaun Wright-Phillips
+9|Emmanuel Adebayor|FW|Togo|wiki=Emmanuel Adebayor
+10|Edin Džeko|FW|Bosnia and Herzegovina|wiki=Edin Džeko
+11|Adam Johnson|MF|England|wiki=Adam Johnson (footballer)
+12|Stuart Taylor|GK|England|wiki=Stuart Taylor (footballer, born 1980)
+13|Aleksandar Kolarov|DF|Serbia|wiki=Aleksandar Kolarov
+14|Roque Santa Cruz|FW|Paraguay|wiki=Roque Santa Cruz
+17|Jérôme Boateng|DF|Germany|wiki=Jérôme Boateng
+18|Gareth Barry|MF|England|wiki=Gareth Barry
+19|Joleon Lescott|DF|England|wiki=Joleon Lescott
+21|David Silva|MF|Spain|wiki=David Silva
+22|Greg Cunningham|MF|Republic of Ireland|wiki=Greg Cunningham
+24|Patrick Vieira|DF|France|wiki=Patrick Vieira
+25|Joe Hart|GK|England|wiki=Joe Hart
+27|Jô|FW|Brazil|wiki=Jô
+28|Kolo Touré|DF|Ivory Coast|wiki=Kolo Touré
+32|Carlos Tevez|FW|Argentina|wiki=Carlos Tevez
+34|Nigel de Jong|MF|Netherlands|wiki=Nigel de Jong
+36|Javan Vidal|DF|England|wiki=Javan Vidal
+38|Dedryck Boyata|DF|Belgium|wiki=Dedryck Boyata
+41|Ben Mee|DF|England|wiki=Ben Mee
+42|Yaya Touré|MF|Ivory Coast|wiki=Yaya Touré
+43|Alex Nimely|FW|England|wiki=Alex Nimely
+45|Mario Balotelli|FW|Italy|wiki=Mario Balotelli
+48|Ryan McGivern|DF|Northern Ireland|wiki=Ryan McGivern
+50|Abdisalam Ibrahim|FW|Norway|wiki=Abdisalam Ibrahim
+53|Chris Chantler|MF|England|wiki=Chris Chantler (footballer)
+57|Reece Wabara|DF|England|wiki=Reece Wabara
+60|John Guidetti|FW|Sweden|wiki=John Guidetti
+62|Abdul Razak|MF|Ivory Coast|wiki=Abdul Razak (footballer)

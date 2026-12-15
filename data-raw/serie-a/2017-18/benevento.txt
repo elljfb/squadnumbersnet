@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Benevento_Calcio_season
+# verified: false
+# captain: Fabio Lucioni
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Vid Belec|GK|Slovenia|wiki=Vid Belec
+2|Christian Rutjens Oliva|DF|Spain
+3|Gaetano Letizia|DF|Italy|wiki=Gaetano Letizia
+4|Lorenzo Del Pinto|MF|Italy|wiki=Lorenzo Del Pinto
+5|Fabio Lucioni|DF|Italy|wiki=Fabio Lucioni
+6|Berat Djimsiti|DF|Albania|wiki=Berat Djimsiti|club=Atalanta
+7|Marco D'Alessandro|MF|Italy|wiki=Marco D'Alessandro|club=Atalanta
+8|Danilo Cataldi|MF|Italy|wiki=Danilo Cataldi|club=Lazio
+9|Fabio Ceravolo|FW|Italy|wiki=Fabio Ceravolo
+10|Amato Ciciretti|MF|Italy|wiki=Amato Ciciretti
+11|Massimo Coda|FW|Italy|wiki=Massimo Coda
+12|Riccardo Piscitelli|GK|Italy|wiki=Riccardo Piscitelli
+13|Raman Chibsah|MF|Ghana|wiki=Raman Chibsah
+14|Nicolas Viola|MF|Italy|wiki=Nicolas Viola
+15|Michele Camporese|DF|Italy|wiki=Michele Camporese
+16|Alin Toșca|DF|Romania|wiki=Alin Toșca|club=Real Betis
+17|Gianluca Di Chiara|DF|Italy|wiki=Gianluca Di Chiara
+18|Bright Gyamfi|DF|Ghana|wiki=Bright Gyamfi
+19|Karamoko Cissé|FW|Guinea|wiki=Karamoko Cissé
+20|Ledian Memushaj|MF|Albania|wiki=Ledian Memushaj|club=Pescara
+21|Andrea Costa|DF|Italy|wiki=Andrea Costa (footballer)
+22|Alberto Brignoli|GK|Italy|wiki=Alberto Brignoli|club=Juventus
+23|Lorenzo Venuti|DF|Italy|wiki=Lorenzo Venuti|club=Fiorentina
+24|Mamadou Kanoute|FW|Senegal|wiki=Mamadou Kanoute
+25|Cheick Diabaté|FW|Mali|wiki=Cheick Diabaté (footballer, born 1988)|club=Osmanlıspor
+26|Vittorio Parigini|FW|Italy|wiki=Vittorio Parigini|club=Torino
+29|Jean-Claude Billong|DF|France|wiki=Jean-Claude Billong
+30|Sandro|MF|Brazil|wiki=Sandro (footballer, born 1989)|club=Antalyaspor
+31|Filip Đuričić|MF|Serbia|wiki=Filip Đuričić|club=Sampdoria
+32|George Pușcaș|FW|Romania|wiki=George Pușcaș
+33|Pietro Iemmello|FW|Italy|wiki=Pietro Iemmello|club=Sassuolo
+60|Siriki Sanogo|FW|Ivory Coast|wiki=Siriki Sanogo
+66|Guilherme|MF|Brazil|wiki=Guilherme Costa Marques
+73|Giovanni Volpicelli|MF|Italy|wiki=Giovanni Volpicelli
+77|Achraf Lazaar|MF|Morocco|wiki=Achraf Lazaar|club=Newcastle
+81|Christian Puggioni|GK|Italy|wiki=Christian Puggioni
+83|Bacary Sagna|DF|France|wiki=Bacary Sagna
+87|Cristiano Lombardi|FW|Italy|wiki=Cristiano Lombardi|club=Lazio
+88|Luca Antei|DF|Italy|wiki=Luca Antei|club=Sassuolo
+90|Samuel Armenteros|FW|Sweden|wiki=Samuel Armenteros
+91|Luca Sparandeo|DF|Italy|wiki=Luca Sparandeo
+95|Andreaw Gravillon|DF|France|wiki=Andreaw Gravillon
+98|Alessio Donnarumma|MF|Italy|wiki=Alessio Donnarumma
+99|Enrico Brignola|FW|Italy|wiki=Enrico Brignola

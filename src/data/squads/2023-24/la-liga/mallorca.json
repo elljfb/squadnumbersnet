@@ -1,0 +1,180 @@
+{
+  "season": "2023-24",
+  "competition": "la-liga",
+  "team": "mallorca",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_RCD_Mallorca_season",
+  "verified": false,
+  "captain": "x5sfrs",
+  "entries": [
+    {
+      "number": 1,
+      "player": "eqwpkm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "fpe9rx",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "w5ahnv",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "fthf3e",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "nkm5qj",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5rg9g8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "7m58k8",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "svjpj2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "hz7bvn",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jkdj3g",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2hxshf",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "7qxe3h",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "5xjpc3",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "tbsjgx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "2xawst",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "t5646e",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9yb8ve",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xwaa66",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "z66jb8",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "x5sfrs",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ahcdem",
+      "status": "squad",
+      "otherClub": "Osasuna",
+      "otherTeam": "osasuna"
+    },
+    {
+      "number": 23,
+      "player": "meravn",
+      "status": "squad",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": 24,
+      "player": "69fjzz",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "skn8p9",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3nwapg",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": null,
+      "player": "3sey97",
+      "status": "loaned-out",
+      "otherClub": "Mirandés"
+    },
+    {
+      "number": null,
+      "player": "xqn8tt",
+      "status": "loaned-out",
+      "otherClub": "Elche",
+      "otherTeam": "elche"
+    },
+    {
+      "number": null,
+      "player": "v9grdd",
+      "status": "loaned-out",
+      "otherClub": "Almería",
+      "otherTeam": "almeria"
+    },
+    {
+      "number": null,
+      "player": "nde27a",
+      "status": "loaned-out",
+      "otherClub": "Amorebieta"
+    },
+    {
+      "number": null,
+      "player": "dmvpjr",
+      "status": "loaned-out",
+      "otherClub": "Oviedo",
+      "otherTeam": "oviedo"
+    },
+    {
+      "number": null,
+      "player": "n8z5qy",
+      "status": "loaned-out",
+      "otherClub": "Sestao River"
+    }
+  ]
+}

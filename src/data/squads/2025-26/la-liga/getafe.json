@@ -1,0 +1,179 @@
+{
+  "season": "2025-26",
+  "competition": "la-liga",
+  "team": "getafe",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Getafe_CF_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "8en8n2",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "2xswt7",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "qspmjd",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zdgdqx",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "rezyt4",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 7,
+      "player": "fe5247",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "z52bpj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "h4znjk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jnnfxa",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 11,
+      "player": "d3tn8m",
+      "status": "squad",
+      "otherClub": "Hull City",
+      "otherTeam": "hull-city"
+    },
+    {
+      "number": 12,
+      "player": "5ht827",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6xd3mw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wyftdh",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "jm9ec5",
+      "status": "squad",
+      "otherClub": "River Plate"
+    },
+    {
+      "number": 16,
+      "player": "nqw7p6",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6fyb9v",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5ce5r9",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "f4yb2e",
+      "status": "squad",
+      "otherClub": "Anderlecht"
+    },
+    {
+      "number": 20,
+      "player": "5pwanf",
+      "status": "squad",
+      "otherClub": "Sparta Prague"
+    },
+    {
+      "number": 21,
+      "player": "jsna5q",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "6bzeeg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ahtqbd",
+      "status": "squad",
+      "otherClub": "Zaragoza",
+      "otherTeam": "zaragoza"
+    },
+    {
+      "number": 24,
+      "player": "z7yckr",
+      "status": "squad",
+      "otherClub": "Club Brugge"
+    },
+    {
+      "number": 26,
+      "player": "dq59k4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "kb8amh",
+      "status": "loaned-out",
+      "otherClub": "Crystal Palace",
+      "otherTeam": "crystal-palace"
+    },
+    {
+      "number": null,
+      "player": "pa8j3z",
+      "status": "loaned-out",
+      "otherClub": "Anderlecht"
+    },
+    {
+      "number": null,
+      "player": "drwzze",
+      "status": "loaned-out",
+      "otherClub": "Atlanta United"
+    },
+    {
+      "number": null,
+      "player": "8en83b",
+      "status": "loaned-out",
+      "otherClub": "Valladolid",
+      "otherTeam": "valladolid"
+    },
+    {
+      "number": null,
+      "player": "6df8w7",
+      "status": "loaned-out",
+      "otherClub": "Villarreal B"
+    },
+    {
+      "number": null,
+      "player": "556asa",
+      "status": "loaned-out",
+      "otherClub": "Al-Okhdood"
+    }
+  ]
+}

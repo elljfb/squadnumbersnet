@@ -1,0 +1,224 @@
+{
+  "season": "2019-20",
+  "competition": "la-liga",
+  "team": "getafe",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Getafe_CF_season",
+  "verified": false,
+  "captain": "4s6n3h",
+  "entries": [
+    {
+      "number": 1,
+      "player": "rgxdqz",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "2xswt7",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "z7z6m5",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cnsadd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8shygf",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "5jvd38",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4j2k7x",
+      "status": "squad",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 6,
+      "player": "h4wc7b",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "bcz9yq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ybpjpd",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "q8a6ve",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "9nzjts",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3ben67",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "3nwapg",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "5ht827",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6xd3mw",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "5qvzws",
+      "status": "squad",
+      "otherClub": "Palmeiras"
+    },
+    {
+      "number": 14,
+      "player": "stya7d",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "y6j2c4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "v88ast",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "aqwmew",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "z52bpj",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "4s6n3h",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wmwgry",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "cxxes6",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "a7d3nj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "wjhq48",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 24,
+      "player": "snft8m",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xpmsjv",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 26,
+      "player": "k263z7",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ctmmyp",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zj59s2",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "g7pdwe",
+      "status": "loaned-out",
+      "otherClub": "Albacete",
+      "otherTeam": "albacete"
+    },
+    {
+      "number": null,
+      "player": "229kn5",
+      "status": "loaned-out",
+      "otherClub": "Girona",
+      "otherTeam": "girona"
+    },
+    {
+      "number": null,
+      "player": "rac5dc",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    },
+    {
+      "number": null,
+      "player": "44a5vy",
+      "status": "loaned-out",
+      "otherClub": "Alcorcón"
+    },
+    {
+      "number": null,
+      "player": "b66868",
+      "status": "loaned-out",
+      "otherClub": "Almería",
+      "otherTeam": "almeria"
+    },
+    {
+      "number": null,
+      "player": "nbgxft",
+      "status": "loaned-out",
+      "otherClub": "NK Osijek"
+    },
+    {
+      "number": null,
+      "player": "zanvaz",
+      "status": "loaned-out",
+      "otherClub": "Huesca",
+      "otherTeam": "huesca"
+    }
+  ]
+}

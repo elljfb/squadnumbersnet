@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/OGC_Nice
+# verified: false
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+2|Ali Abdi|DF|Tunisia|wiki=Ali Abdi (footballer)
+5|Mohamed Abdelmonem|DF|Egypt|wiki=Mohamed Abdelmonem
+6|Hicham Boudaoui|MF|Algeria|wiki=Hicham Boudaoui
+7|Gauthier Hein|FW|France|wiki=Gauthier Hein
+8|Morgan Sanson|MF|France|wiki=Morgan Sanson
+9|Mohamed Amoura|FW|Algeria|wiki=Mohamed Amoura|club=VfL Wolfsburg
+10|Sofiane Diop|FW|Morocco|wiki=Sofiane Diop
+11|Elye Wahi|FW|Ivory Coast|wiki=Elye Wahi|club=Eintracht Frankfurt
+19|Laurent Abergel|MF|France|wiki=Laurent Abergel
+21|Isak Jansson|FW|Sweden|wiki=Isak Jansson
+22|Issiaga Camara|MF|Guinea|wiki=Issiaga Camara
+23|Yehvann Diouf|GK|Senegal|wiki=Yehvann Diouf
+27|Niels Nkounkou|DF|France|wiki=Niels Nkounkou|club=Eintracht Frankfurt
+28|Axel Witsel|MF|Belgium|wiki=Axel Witsel
+29|Nathan Ngoumou|FW|Cameroon|wiki=Nathan Ngoumou
+33|Antoine Mendy|DF|Senegal|wiki=Antoine Mendy (footballer)
+34|Nassim Laarej|MF|France
+35|Xavier Mandza|DF|France|wiki=Xavier Mandza
+36|Alidu Seidu|DF|Ghana|wiki=Alidu Seidu|club=Rennes
+39|Djibril Coulibaly|MF|France|wiki=Djibril Coulibaly (footballer, born 2008)
+44|Zoumana Diallo|FW|France|wiki=Zoumana Diallo
+55|Youssouf Ndayishimiye|DF|Burundi|wiki=Youssouf Ndayishimiye
+60|Martin Ponsot|GK|France
+64|Moïse Bombito|DF|Canada|wiki=Moïse Bombito
+77|Teddy Boulhendi|GK|Algeria|wiki=Teddy Boulhendi
+84|Hamza Koutoune|DF|Morocco|wiki=Hamza Koutoune
+87|Everton Pereira|MF|France|wiki=Everton Pereira (footballer)
+92|Jonathan Clauss|DF|France|wiki=Jonathan Clauss
+99|Salis Abdul Samed|MF|Ghana|wiki=Salis Abdul Samed
+[loaned-out]
+-|Brad Mantsounga|DF|Congo|wiki=Brad Mantsounga|club=Virton
+-|Kevin Carlos|FW|Spain|wiki=Kevin Carlos|club=Cagliari
+-|Melvin Bard|DF|France|wiki=Melvin Bard|club=Leeds United
+-|Victor Orakpo|FW|Nigeria|wiki=Victor Orakpo|club=Gençlerbirliği

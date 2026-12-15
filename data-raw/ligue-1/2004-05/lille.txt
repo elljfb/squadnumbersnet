@@ -1,0 +1,31 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2004-2005_du_LOSC_Lille_M%C3%A9tropole
+# verified: false
+# captain: Philippe Brunel
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Tony Sylva|GK|Senegal|wiki=Tony Sylva
+2|Mathieu Debuchy|DF|France|wiki=Mathieu Debuchy
+4|Efstáthios Tavlarídis|DF|Greece|wiki=Stathis Tavlaridis
+5|Rafael Schmitz|DF|Brazil|wiki=Rafael Schmitz
+6|Dante|DF|Brazil|wiki=Dante (footballer)
+7|Yohan Cabaye|MF|France|wiki=Yohan Cabaye
+8|Geoffrey Dernis|MF|France|wiki=Geoffrey Dernis
+9|Matt Moussilou|FW|Congo|wiki=Matt Moussilou
+10|Philippe Brunel|MF|France|wiki=Philippe Brunel
+12|Mathieu Bodmer|MF|France|wiki=Mathieu Bodmer
+13|Nicolas Fauvergue|FW|France|wiki=Nicolas Fauvergue
+14|Peter Odemwingie|FW|Nigeria|wiki=Peter Odemwingie
+15|Milenko Ačimovič|MF|Slovenia|wiki=Milenko Ačimovič
+16|Grégory Malicki|GK|France|wiki=Grégory Malicki
+17|Jean II Makoun|MF|Cameroon|wiki=Jean Makoun
+20|Grégory Tafforeau|DF|France|wiki=Grégory Tafforeau
+21|Matthieu Chalmé|DF|France|wiki=Matthieu Chalmé
+22|Milivoje Vitakić|DF|Serbie-et-Monténégro|wiki=Milivoje Vitakić
+23|Johan Audel|FW|France|wiki=Johan Audel
+24|Christophe Landrin|MF|France|wiki=Christophe Landrin
+25|Nicolas Plestan|DF|France|wiki=Nicolas Plestan
+26|Benoît Angbwa|DF|Cameroon|wiki=Benoît Angbwa
+27|Kevin Mirallas|FW|Belgium|wiki=Kevin Mirallas
+29|Stéphane Dumont|MF|France|wiki=Stéphane Dumont
+30|Laurent Pichon|GK|France

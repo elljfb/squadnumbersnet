@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Michael Dawson
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Heurelho Gomes|GK|Brazil|wiki=Heurelho Gomes
+2|Alan Hutton|DF|Scotland|wiki=Alan Hutton
+3|Gareth Bale|MF|Wales|wiki=Gareth Bale
+4|Younès Kaboul|DF|France|wiki=Younès Kaboul
+6|Tom Huddlestone|MF|England|wiki=Tom Huddlestone
+7|Aaron Lennon|MF|England|wiki=Aaron Lennon
+8|Jermaine Jenas|MF|England|wiki=Jermaine Jenas
+9|Roman Pavlyuchenko|FW|Russia|wiki=Roman Pavlyuchenko
+11|Rafael van der Vaart|MF|Netherlands|wiki=Rafael van der Vaart
+12|Wilson Palacios|MF|Honduras|wiki=Wilson Palacios
+13|William Gallas|DF|France|wiki=William Gallas
+14|Luka Modrić|MF|Croatia|wiki=Luka Modrić
+15|Peter Crouch|FW|England|wiki=Peter Crouch
+18|Jermain Defoe|FW|England|wiki=Jermain Defoe
+19|Sébastien Bassong|DF|Cameroon|wiki=Sébastien Bassong
+20|Michael Dawson|DF|England|wiki=Michael Dawson (footballer)
+21|Niko Kranjčar|MF|Croatia|wiki=Niko Kranjčar
+22|Vedran Ćorluka|DF|Croatia|wiki=Vedran Ćorluka
+23|Carlo Cudicini|GK|Italy|wiki=Carlo Cudicini
+26|Ledley King|DF|England|wiki=Ledley King
+27|Ben Alnwick|GK|England|wiki=Ben Alnwick
+30|Sandro|MF|Brazil|wiki=Sandro (footballer, born 1989)
+31|Andros Townsend|MF|England|wiki=Andros Townsend
+32|Benoît Assou-Ekotto|DF|Cameroon|wiki=Benoît Assou-Ekotto
+36|Bongani Khumalo|DF|South Africa|wiki=Bongani Khumalo
+37|Stipe Pletikosa|GK|Croatia|wiki=Stipe Pletikosa|club=Spartak Moscow
+39|Jonathan Woodgate|DF|England|wiki=Jonathan Woodgate
+40|Steven Pienaar|MF|South Africa|wiki=Steven Pienaar

@@ -1,0 +1,40 @@
+# source: https://it.wikipedia.org/wiki/Hannoverscher_Sportverein_von_1896_2008-2009
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Robert Enke|GK|Germany|wiki=Robert Enke
+2|Vinícius Bergantin|DF|Brazil|wiki=Vinícius Bergantin
+3|Leon Andreasen|MF|Denmark|wiki=Leon Andreasen
+5|Mario Eggimann|DF|Switzerland|wiki=Mario Eggimann
+6|Steve Cherundolo|DF|United States|wiki=Steve Cherundolo
+7|Sérgio Pinto|MF|Germany|wiki=Sérgio Pinto (footballer, born 1980)
+8|Altin Lala|MF|Albania|wiki=Altin Lala
+9|Mike Hanke|FW|Germany|wiki=Mike Hanke
+10|Arnold Bruggink|MF|Netherlands|wiki=Arnold Bruggink
+13|Jan Schlaudraff|FW|Germany|wiki=Jan Schlaudraff
+14|Hanno Balitsch|MF|Germany|wiki=Hanno Balitsch
+15|Salvatore Zizzo|MF|United States|wiki=Sal Zizzo
+17|Gaetan Krebs|MF|France
+18|Michael Tarnat|DF|Germany|wiki=Michael Tarnat
+19|Christian Schulz|DF|Germany|wiki=Christian Schulz
+20|Jacek Krzynówek|MF|Poland|wiki=Jacek Krzynówek
+22|Frank Fahrenhorst|DF|Germany|wiki=Frank Fahrenhorst
+23|Čavdar Jankov|MF|Bulgaria|wiki=Chavdar Yankov
+24|Jiří Štajner|FW|Czech Republic|wiki=Jiří Štajner
+25|Valérien Ismaël|DF|France|wiki=Valérien Ismaël
+26|Jan Rosenthal|MF|Germany|wiki=Jan Rosenthal
+27|Florian Fromlowitz|GK|Germany|wiki=Florian Fromlowitz
+28|Leon Balogun|DF|Nigeria|wiki=Leon Balogun
+30|Morten Jensen|GK|Germany
+31|Tim Hofmann|DF|Germany
+32|Mikael Forssell|FW|Finland|wiki=Mikael Forssell
+33|Ferhat Bıkmaz|MF|Turkey
+33|Manuel Schmiedebach|MF|Germany|wiki=Manuel Schmiedebach
+34|Konstantin Rausch|MF|Russia|wiki=Konstantin Rausch
+35|Bastian Schulz|MF|Germany|wiki=Bastian Schulz
+36|Hendrik Hahne|MF|Germany
+37|Patrick Herrmann|DF|Germany|wiki=Patrick Herrmann
+38|Fatih Yiğituşağı|FW|Turkey
+39|Johannes Ibelherr|DF|Germany
+-|Marcel Maluck|GK|Germany

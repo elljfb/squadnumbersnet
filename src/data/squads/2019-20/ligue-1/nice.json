@@ -1,0 +1,184 @@
+{
+  "season": "2019-20",
+  "competition": "ligue-1",
+  "team": "nice",
+  "source": "https://en.wikipedia.org/wiki/2019%E2%80%9320_OGC_Nice_season",
+  "verified": false,
+  "captain": "g2gyc3",
+  "entries": [
+    {
+      "number": 2,
+      "player": "vebc6s",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "mhewfz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "g2gyc3",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "asra7s",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tq8dyp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "pywgxa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bjyvje",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "eef948",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "n5kxdv",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 11,
+      "player": "cmnyg6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "sp84zj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "8w8y3y",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ekh4gw",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "y3qfmp",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "vgnbm4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wc2q6w",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "gfkaw8",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8pq5eq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "rstp6e",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rnned4",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ewa728",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "4f6w8p",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ddvess",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7sdqjv",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "4dpgre",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "4djjh5",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "qz9jjs",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "ybcfx4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qbyc7v",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "3vrwn6",
+      "status": "loaned-out",
+      "otherClub": "Auxerre",
+      "otherTeam": "auxerre"
+    },
+    {
+      "number": null,
+      "player": "s69xyd",
+      "status": "loaned-out",
+      "otherClub": "Troyes",
+      "otherTeam": "troyes"
+    },
+    {
+      "number": null,
+      "player": "2k6a7z",
+      "status": "loaned-out",
+      "otherClub": "Toulouse",
+      "otherTeam": "toulouse"
+    },
+    {
+      "number": null,
+      "player": "27kzad",
+      "status": "loaned-out",
+      "otherClub": "Red Star"
+    }
+  ]
+}

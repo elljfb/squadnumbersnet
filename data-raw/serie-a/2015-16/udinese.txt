@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Udinese_Calcio_season
+# verified: false
+# captain: Antonio Di Natale
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Molla Wagué|DF|Mali|wiki=Molla Wagué|club=Granada
+5|Danilo|DF|Brazil|wiki=Danilo Larangeira
+7|Emmanuel Agyemang-Badu|MF|Ghana|wiki=Emmanuel Agyemang-Badu
+8|Bruno Fernandes|MF|Portugal|wiki=Bruno Fernandes
+9|Duván Zapata|FW|Colombia|wiki=Duván Zapata|club=Napoli
+10|Antonio Di Natale|FW|Italy|wiki=Antonio Di Natale
+11|Maurizio Domizzi|DF|Italy|wiki=Maurizio Domizzi
+13|Emanuel Insúa|DF|Argentina|wiki=Emanuel Insúa
+16|Manuel Iturra|MF|Chile|wiki=Manuel Iturra
+17|Pablo Armero|DF|Colombia|wiki=Pablo Armero
+18|Stipe Perica|FW|Croatia|wiki=Stipe Perica|club=Chelsea
+19|Guilherme|MF|Brazil|wiki=Guilherme dos Santos Torres
+20|Francesco Lodi|MF|Italy|wiki=Francesco Lodi
+21|Edenílson|DF|Brazil|wiki=Edenílson
+22|Zdravko Kuzmanović|MF|Serbia|wiki=Zdravko Kuzmanović|club=Basel
+23|Marquinho|MF|Brazil|wiki=Marquinho (footballer, born July 1986)
+26|Giovanni Pasquale|MF|Italy|wiki=Giovanni Pasquale
+27|Silvan Widmer|DF|Switzerland|wiki=Silvan Widmer
+30|Felipe|DF|Brazil|wiki=Felipe dal Belo
+31|Orestis Karnezis|GK|Greece|wiki=Orestis Karnezis
+33|Panagiotis Kone|MF|Greece|wiki=Panagiotis Kone
+40|Samuele Perisan|GK|Italy|wiki=Samuele Perisan
+41|Simone Pontisso|MF|Italy|wiki=Simone Pontisso
+52|Alexander Merkel|MF|Kazakhstan|wiki=Alexander Merkel
+53|Ali Adnan Kadhim|DF|Iraq|wiki=Ali Adnan Kadhim
+55|Emil Hallfreðsson|MF|Iceland|wiki=Emil Hallfreðsson
+74|Rodrigo Aguirre|FW|Uruguay|wiki=Rodrigo Aguirre
+75|Thomas Heurtaux|DF|France|wiki=Thomas Heurtaux
+77|Cyril Théréau|FW|France|wiki=Cyril Théréau
+88|Ryder Matos|FW|Brazil|wiki=Ryder Matos
+89|Iván Piris|DF|Paraguay|wiki=Iván Piris
+90|Rafael Romo|GK|Venezuela|wiki=Rafael Romo
+95|Lucas Evangelista|MF|Brazil|wiki=Lucas Evangelista
+97|Alex Meret|GK|Italy|wiki=Alex Meret
+99|Andrija Balić|MF|Croatia|wiki=Andrija Balić

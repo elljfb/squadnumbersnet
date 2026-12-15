@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Chelsea_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Asmir Begović|GK|Bosnia and Herzegovina|wiki=Asmir Begović
+2|Branislav Ivanović|DF|Serbia|wiki=Branislav Ivanović
+3|Marcos Alonso|DF|Spain|wiki=Marcos Alonso (footballer, born 1990)
+4|Cesc Fàbregas|MF|Spain|wiki=Cesc Fàbregas
+5|Kurt Zouma|DF|France|wiki=Kurt Zouma
+6|Nathan Aké|MF|Netherlands|wiki=Nathan Aké
+7|N'Golo Kanté|MF|France|wiki=N'Golo Kanté
+8|Oscar|MF|Brazil|wiki=Oscar (footballer, born 1991)
+10|Eden Hazard|MF|Belgium|wiki=Eden Hazard
+11|Pedro|MF|Spain|wiki=Pedro (footballer, born July 1987)
+12|Mikel John Obi|MF|Nigeria|wiki=Mikel John Obi
+13|Thibaut Courtois|GK|Belgium|wiki=Thibaut Courtois
+14|Ruben Loftus-Cheek|MF|England|wiki=Ruben Loftus-Cheek
+15|Victor Moses|MF|Nigeria|wiki=Victor Moses
+16|Kenedy|MF|Brazil|wiki=Kenedy (footballer)
+19|Diego Costa|FW|Spain|wiki=Diego Costa
+21|Nemanja Matić|MF|Serbia|wiki=Nemanja Matić
+22|Willian|MF|Brazil|wiki=Willian (footballer, born 1988)
+23|Michy Batshuayi|FW|Belgium|wiki=Michy Batshuayi
+24|Gary Cahill|DF|England|wiki=Gary Cahill
+26|John Terry|DF|England|wiki=John Terry
+28|César Azpilicueta|DF|Spain|wiki=César Azpilicueta
+29|Nathaniel Chalobah|MF|England|wiki=Nathaniel Chalobah
+30|David Luiz|DF|Brazil|wiki=David Luiz
+34|Ola Aina|DF|England|wiki=Ola Aina
+35|Charly Musonda|MF|Belgium|wiki=Charly Musonda (footballer, born 1996)
+37|Eduardo|GK|Portugal|wiki=Eduardo Carvalho
+41|Dominic Solanke|FW|England|wiki=Dominic Solanke

@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_Bradford_City_A.F.C._season
+# verified: false
+# captain: David Wetherall
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Gary Walsh|GK|England|wiki=Gary Walsh
+2|Stephen Wright|DF|Scotland|wiki=Stephen Wright (Scottish footballer)
+3|Andy Myers|DF|England|wiki=Andy Myers
+4|Stuart McCall|MF|Scotland|wiki=Stuart McCall
+5|David Wetherall|DF|England|wiki=David Wetherall
+6|Ashley Westwood|DF|England|wiki=Ashley Westwood (footballer born 1976)
+7|Jamie Lawrence|MF|Jamaica|wiki=Jamie Lawrence (footballer, born 1970)
+8|Robbie Blake|FW|England|wiki=Robbie Blake
+9|Lee Mills|FW|England|wiki=Lee Mills|club=Manchester City
+10|Gareth Whalley|MF|Republic of Ireland|wiki=Gareth Whalley
+11|Peter Beagrie|MF|England|wiki=Peter Beagrie
+12|Lee Todd|DF|England|wiki=Lee Todd (footballer)
+13|Matt Clarke|GK|England|wiki=Matt Clarke (footballer born 1973)
+14|Andy O'Brien|DF|Republic of Ireland|wiki=Andy O'Brien (footballer)
+15|Dean Windass|FW|England|wiki=Dean Windass
+16|Lee Sharpe|MF|England|wiki=Lee Sharpe
+18|Gunnar Halle|DF|Norway|wiki=Gunnar Halle
+19|Isaiah Rankin|FW|England|wiki=Isaiah Rankin
+20|John Dreyer|DF|England|wiki=John Dreyer (footballer)
+22|Wayne Jacobs|DF|England|wiki=Wayne Jacobs
+23|Mark Bower|DF|England|wiki=Mark Bower
+24|Gareth Grant|FW|England|wiki=Gareth Grant
+25|Andrew Patterson|MF|Scotland
+27|Scott Kerr|MF|England|wiki=Scott Kerr
+28|Dean Saunders|FW|Wales|wiki=Dean Saunders
+30|Danny Taylor|GK|England
+31|Aidan Davison|GK|Northern Ireland|wiki=Aidan Davison
+32|Neville Southall|GK|Wales|wiki=Neville Southall
+33|Jorge Cadete|FW|Portugal|wiki=Jorge Cadete|club=Benfica
+34|Ademola Bankole|GK|Nigeria|wiki=Ademola Bankole|club=QPR
+[left]
+17|Mark Prudhoe|GK|England|wiki=Mark Prudhoe|club=Southend United
+21|Darren Moore|DF|England|wiki=Darren Moore|club=Portsmouth
+26|Neil Redfearn|MF|England|wiki=Neil Redfearn|club=Wigan Athletic
+29|Bruno Rodriguez|FW|France|wiki=Bruno Rodriguez (footballer)|club=Paris Saint-Germain

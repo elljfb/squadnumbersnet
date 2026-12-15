@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_FC_Schalke_04_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Manuel Neuer|GK|Germany|wiki=Manuel Neuer
+2|Heiko Westermann|DF|Germany|wiki=Heiko Westermann
+3|Levan Kobiashvili|DF|Georgia|wiki=Levan Kobiashvili
+4|Mathias Abel|DF|Germany|wiki=Mathias Abel
+5|Marcelo Bordon|DF|Brazil|wiki=Marcelo Bordon
+6|Albert Streit|MF|Germany|wiki=Albert Streit
+7|Gustavo Varela|MF|Uruguay|wiki=Gustavo Varela (footballer, born 1978)
+8|Fabian Ernst|MF|Germany|wiki=Fabian Ernst
+9|Søren Larsen|FW|Denmark|wiki=Søren Larsen
+10|Ivan Rakitić|MF|Croatia|wiki=Ivan Rakitić
+11|Peter Løvenkrands|FW|Denmark|wiki=Peter Løvenkrands
+13|Jermaine Jones|MF|Germany|wiki=Jermaine Jones
+14|Gerald Asamoah|MF|Germany|wiki=Gerald Asamoah
+15|Zé Roberto|MF|Brazil|wiki=José Roberto de Oliveira
+18|Rafinha|DF|Brazil|wiki=Rafinha (footballer, born 1985)
+19|Halil Altıntop|MF|Turkey|wiki=Halil Altıntop
+20|Mladen Krstajić|DF|Serbia|wiki=Mladen Krstajić
+21|Carlos Grossmüller|MF|Uruguay|wiki=Carlos Grossmüller
+22|Kevin Kurányi|FW|Germany|wiki=Kevin Kurányi
+23|Benedikt Höwedes|DF|Germany|wiki=Benedikt Höwedes
+24|Christian Pander|DF|Germany|wiki=Christian Pander
+25|Zlatan Bajramović|MF|Bosnia and Herzegovina|wiki=Zlatan Bajramović
+27|Vicente Sánchez|MF|Uruguay|wiki=Vicente Sánchez
+28|Markus Heppke|MF|Germany|wiki=Markus Heppke
+30|Dominique Wassi|FW|Cameroon|wiki=Dominique Wassi
+31|Carlos Zambrano|DF|Peru|wiki=Carlos Zambrano (footballer)
+32|Ralf Fährmann|GK|Germany|wiki=Ralf Fährmann
+33|Mathias Schober|GK|Germany|wiki=Mathias Schober
+34|Toni Tapalović|GK|Germany|wiki=Toni Tapalović
+[left]
+16|Darío Rodríguez|DF|Uruguay|wiki=Darío Rodríguez (Uruguayan footballer)|club=Peñarol
+17|Mesut Özil|MF|Germany|wiki=Mesut Özil|club=Werder Bremen
+26|Mimoun Azaouagh|MF|Germany|wiki=Mimoun Azaouagh|club=VfL Bochum
+31|Sebastian Boenisch|DF|Germany|wiki=Sebastian Boenisch|club=Werder Bremen

@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Chelsea_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Asmir Begović|GK|Bosnia and Herzegovina|wiki=Asmir Begović
+2|Branislav Ivanović|DF|Serbia|wiki=Branislav Ivanović
+4|Cesc Fàbregas|MF|Spain|wiki=Cesc Fàbregas
+5|Kurt Zouma|DF|France|wiki=Kurt Zouma
+6|Baba Rahman|DF|Ghana|wiki=Baba Rahman
+7|Ramires|MF|Brazil|wiki=Ramires
+8|Oscar|MF|Brazil|wiki=Oscar (footballer, born 1991)
+9|Radamel Falcao|FW|Colombia|wiki=Radamel Falcao
+10|Eden Hazard|MF|Belgium|wiki=Eden Hazard
+11|Alexandre Pato|FW|Brazil|wiki=Alexandre Pato
+12|John Obi Mikel|MF|Nigeria|wiki=John Obi Mikel
+13|Thibaut Courtois|GK|Belgium|wiki=Thibaut Courtois
+14|Bertrand Traoré|MF|Burkina Faso|wiki=Bertrand Traoré
+15|Papy Djilobodji|DF|Senegal|wiki=Papy Djilobodji
+16|Kenedy|MF|Brazil|wiki=Kenedy (footballer)
+17|Pedro|MF|Spain|wiki=Pedro (footballer, born July 1987)
+18|Loïc Rémy|FW|France|wiki=Loïc Rémy
+19|Diego Costa|FW|Spain|wiki=Diego Costa
+20|Matt Miazga|DF|United States|wiki=Matt Miazga
+21|Nemanja Matić|MF|Serbia|wiki=Nemanja Matić
+22|Willian|MF|Brazil|wiki=Willian (footballer, born 1988)
+24|Gary Cahill|DF|England|wiki=Gary Cahill
+26|John Terry|DF|England|wiki=John Terry
+27|Jamal Blackman|GK|England|wiki=Jamal Blackman
+28|César Azpilicueta|DF|Spain|wiki=César Azpilicueta
+32|Marco Amelia|GK|Italy|wiki=Marco Amelia
+34|Ola Aina|DF|England|wiki=Ola Aina
+36|Ruben Loftus-Cheek|MF|England|wiki=Ruben Loftus-Cheek
+37|Jake Clarke-Salter|DF|England|wiki=Jake Clarke-Salter
+38|Kasey Palmer|MF|England|wiki=Kasey Palmer
+41|Charlie Colkett|MF|England|wiki=Charlie Colkett
+42|Tammy Abraham|FW|England|wiki=Tammy Abraham
+43|Fikayo Tomori|DF|Canada|wiki=Fikayo Tomori
+-|Juan Cuadrado|MF|Colombia|wiki=Juan Cuadrado
+-|Victor Moses|MF|Nigeria|wiki=Victor Moses

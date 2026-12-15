@@ -1,0 +1,174 @@
+{
+  "season": "1997-98",
+  "competition": "serie-a",
+  "team": "brescia",
+  "source": "https://it.wikipedia.org/wiki/Brescia_Calcio_1997-1998",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "6e274e",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "kq832m",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "4k6wax",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "n4kje6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "kkdqdv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "62dszb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "4jh3qg",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mxhxbp",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6znp3v",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "7fjr2e",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "qvpr8a",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "vm274h",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "v7bg5b",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "qnty7y",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "maja5p",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "r5hze3",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ys886q",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2ffmj9",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ekwewh",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "n6g4hs",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "cmcyv4",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "2tjmrj",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "fntp2g",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "xftqpn",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "krctab",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "7xvnbg",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "e3jx44",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "sjrqbx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "d4bjyg",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "cw3ypc",
+      "status": "left"
+    },
+    {
+      "number": 8,
+      "player": "9c86pb",
+      "status": "left"
+    },
+    {
+      "number": 15,
+      "player": "rt2bqj",
+      "status": "left"
+    },
+    {
+      "number": 29,
+      "player": "nfw5sh",
+      "status": "left"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Sevilla_FC_season
+# verified: false
+# captain: Andrés Palop
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Andrés Palop|GK|Spain|wiki=Andrés Palop
+2|Federico Fazio|DF|Argentina|wiki=Federico Fazio
+3|Ivica Dragutinović|DF|Serbia|wiki=Ivica Dragutinović
+4|Martín Cáceres|DF|Uruguay|wiki=Martín Cáceres|club=Barcelona
+5|Fernando Navarro|DF|Spain|wiki=Fernando Navarro (Spanish footballer)
+6|Romaric|MF|Ivory Coast|wiki=Romaric (footballer)
+7|Jesús Navas|MF|Spain|wiki=Jesús Navas
+8|Didier Zokora|MF|Ivory Coast|wiki=Didier Zokora
+9|Diego Perotti|MF|Argentina|wiki=Diego Perotti
+11|Renato|MF|Brazil|wiki=Renato (footballer, born 1979)
+12|Frédéric Kanouté|FW|Mali|wiki=Frédéric Kanouté
+13|Javi Varas|GK|Spain|wiki=Javi Varas
+14|Julien Escudé|DF|France|wiki=Julien Escudé
+15|Alejandro Alfaro|MF|Spain|wiki=Alejandro Alfaro
+16|Diego Capel|MF|Spain|wiki=Diego Capel
+17|Sergio Sánchez|DF|Spain|wiki=Sergio Sánchez Ortega
+18|Álvaro Negredo|FW|Spain|wiki=Álvaro Negredo
+19|Luca Cigarini|MF|Italy|wiki=Luca Cigarini|club=Napoli
+20|Mouhamadou Dabo|DF|France|wiki=Mouhamadou Dabo
+21|Lautaro Acosta|MF|Argentina|wiki=Lautaro Acosta
+22|Arouna Koné|FW|Ivory Coast|wiki=Arouna Koné
+23|Alexis|DF|Spain|wiki=Alexis (footballer, born 1985)
+24|Gary Medel|MF|Chile|wiki=Gary Medel
+25|Ivan Rakitić|MF|Croatia|wiki=Ivan Rakitić
+26|Luis Alberto|FW|Spain|wiki=Luis Alberto (footballer, born 1992)
+29|Dani Jiménez|GK|Spain|wiki=Dani Jiménez
+31|Rodri|FW|Spain|wiki=Rodri (footballer, born 1990)
+-|Tiberio Guarente|MF|Italy|wiki=Tiberio Guarente

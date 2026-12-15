@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import TeamMark from '../../components/TeamMark.astro';
+import { allCompetitions, latestLeagueSeason, url } from '../../lib/data';
+
+// Directory of clubs by the league they're in now. Each league links to its full teams page.
+const comps = await allCompetitions();
+const rows = (await Promise.all(comps.map(async (c) => ({ c, latest: await latestLeagueSeason(c.id) }))))
+  .filter((r) => r.latest);
+---
+<BaseLayout title="Teams" description="Squad numbers by club, grouped by league. Pick a team to see its squad list and number history.">
+  <div class="wrap">
+    <header class="page-head">
+      <Breadcrumbs items={[{ label: 'Teams' }]} />
+      <h1>Teams</h1>
+      <p class="lede">Clubs grouped by the league they're in now.</p>
+    </header>
+
+    {rows.map(({ c, latest }) => (
+      <section class="card" style="margin-bottom:1rem">
+        <h2 style="margin:0 0 .25rem"><a href={url.leagueTeams(c)}>{c.name}</a></h2>
+        <p class="muted">{c.country} · {latest!.season.label} · {latest!.teams.length} clubs</p>
+        <ul class="team-strip">
+          {latest!.teams.map((t) => (
+            <li><a href={url.team(t)}><TeamMark team={t} size="sm" />{t.shortName}</a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

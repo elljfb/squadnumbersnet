@@ -1,0 +1,209 @@
+{
+  "season": "2015-16",
+  "competition": "ligue-1",
+  "team": "bordeaux",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_FC_Girondins_de_Bordeaux_season",
+  "verified": false,
+  "captain": "qnvxbk",
+  "entries": [
+    {
+      "number": 1,
+      "player": "6fv7e4",
+      "status": "squad",
+      "otherClub": "Troyes",
+      "otherTeam": "troyes"
+    },
+    {
+      "number": 2,
+      "player": "dz7x4q",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cmwdzp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "qnmx3t",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "v4zzdg",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "qnvxbk",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "acmtgr",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "yf77xy",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ex8ak6",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "z52bpj",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2379tk",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3f9jzm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "g9rr25",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "xwvvb8",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zsvfxd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "n24fnh",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "75bjx2",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "7q9gmc",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "jp2ysm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "4khj72",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "n5kxdv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "sgk5v9",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "z7gfxg",
+      "status": "squad",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 25,
+      "player": "5cnnwy",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "7yv55p",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xz7yzr",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "vc47n5",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "vrbyzn",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "vysars",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "cgsken",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "tzdfp7",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "x472ez",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "a7vzjx",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ewsqga",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "5drx78",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "fszy45",
+      "status": "loaned-out",
+      "otherClub": "Clermont",
+      "otherTeam": "clermont"
+    },
+    {
+      "number": null,
+      "player": "v42b7b",
+      "status": "loaned-out",
+      "otherClub": "Paris FC",
+      "otherTeam": "paris-fc"
+    },
+    {
+      "number": null,
+      "player": "xsgnpp",
+      "status": "loaned-out",
+      "otherClub": "Red Star"
+    }
+  ]
+}

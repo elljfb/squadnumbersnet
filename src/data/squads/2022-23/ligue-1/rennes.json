@@ -1,0 +1,214 @@
+{
+  "season": "2022-23",
+  "competition": "ligue-1",
+  "team": "rennes",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Stade_Rennais_FC_season",
+  "verified": false,
+  "captain": "7f8p7k",
+  "entries": [
+    {
+      "number": 1,
+      "player": "vryn8f",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "wqzfv3",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 3,
+      "player": "v5sb7r",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "g7dzth",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vg75gy",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ybky73",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "abrcnw",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "gvs8cj",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "w6b5ft",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "dhgaf2",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "j2b473",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zgrfdz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4vqses",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "zn487s",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 18,
+      "player": "4mhrmr",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ezav4k",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wd8f48",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "7d7p8t",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "z3m8kv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3q2pyg",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "c7ztp9",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "7f8p7k",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "6v7anc",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kmkgqv",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "hztf7y",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rbk6gb",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "wbgg6k",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "nyzfae",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "54dbq3",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "hs6j87",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "c795dk",
+      "status": "squad"
+    },
+    {
+      "number": 89,
+      "player": "ccyjjj",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "qzp9pk",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": null,
+      "player": "6tmn5e",
+      "status": "loaned-out",
+      "otherClub": "Como",
+      "otherTeam": "como"
+    },
+    {
+      "number": null,
+      "player": "anfveg",
+      "status": "loaned-out",
+      "otherClub": "Basel"
+    },
+    {
+      "number": null,
+      "player": "dqcvec",
+      "status": "loaned-out",
+      "otherClub": "Famalicão"
+    },
+    {
+      "number": null,
+      "player": "hbg3dv",
+      "status": "loaned-out",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": null,
+      "player": "txtwzj",
+      "status": "loaned-out",
+      "otherClub": "Dijon",
+      "otherTeam": "dijon"
+    }
+  ]
+}

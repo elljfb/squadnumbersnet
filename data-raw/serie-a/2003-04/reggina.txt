@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Reggina_Calcio_2003-2004
+# verified: false
+# captain: Francesco Cozza
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Emanuele Belardi|GK|Italy|wiki=Emanuele Belardi
+2|Gianluca Comotto|DF|Italy|wiki=Gianluca Comotto
+3|Gianluca Falsini|DF|Italy|wiki=Gianluca Falsini
+4|Davide Baiocco|DF|Italy|wiki=Davide Baiocco
+5|Carlos Humberto Paredes|MF|Paraguay|wiki=Carlos Paredes (footballer)
+6|Giovanni Morabito|DF|Italy|wiki=Giovanni Morabito
+7|Roberto Stellone|FW|Italy|wiki=Roberto Stellone
+8|Emiliano Bonazzoli|FW|Italy|wiki=Emiliano Bonazzoli
+9|Stefano Dall'Acqua|FW|Italy|wiki=Stefano Dall'Acqua
+10|Shunsuke Nakamura|MF|Japan|wiki=Shunsuke Nakamura
+12|Graziano Tilaro|GK|Italy
+14|Ivan Franceschini|DF|Italy|wiki=Ivan Franceschini
+17|David Di Michele|FW|Italy|wiki=David Di Michele
+18|Andrea Sottil|DF|Italy|wiki=Andrea Sottil
+19|Giacomo Tedesco|MF|Italy|wiki=Giacomo Tedesco
+20|Giandomenico Mesto|MF|Italy|wiki=Giandomenico Mesto
+21|Stefano Torrisi|DF|Italy|wiki=Stefano Torrisi
+22|Mozart|MF|Brazil|wiki=Mozart (footballer)
+23|Ferdinando Coppola|GK|Italy|wiki=Ferdinando Coppola
+24|Giovanni Lavrendi|MF|Italy
+25|Martin Jiránek|DF|Czech Republic|wiki=Martin Jiránek
+27|Tommaso Salvestroni|MF|Italy
+28|Simone Giacchetta|DF|Italy|wiki=Simone Giacchetta
+29|Francesco Cosenza|DF|Italy|wiki=Francesco Cosenza
+35|Francesco Cozza|MF|Italy|wiki=Francesco Cozza (footballer)
+[left]
+11|Julio César de León|MF|Honduras|wiki=Julio César de León
+16|Martin Lejsal|GK|Czech Republic|wiki=Martin Lejsal
+23|Gonzalo Martínez|DF|Colombia|wiki=Gonzalo Martínez

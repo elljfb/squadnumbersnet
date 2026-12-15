@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Ledley King
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Paul Robinson|GK|England|wiki=Paul Robinson (footballer, born 1979)
+2|Noureddine Naybet|DF|Morocco|wiki=Noureddine Naybet
+4|Sean Davis|MF|England|wiki=Sean Davis (footballer, born 1979)
+5|Goran Bunjevčević|DF|Serbia and Montenegro|wiki=Goran Bunjevčević
+7|Simon Davies|MF|Wales|wiki=Simon Davies (footballer, born 1979)
+8|Pedro Mendes|MF|Portugal|wiki=Pedro Mendes (footballer, born 1979)
+9|Frédéric Kanouté|FW|Mali|wiki=Frédéric Kanouté
+10|Robbie Keane|FW|Republic of Ireland|wiki=Robbie Keane
+11|Michael Brown|MF|England|wiki=Michael Brown (footballer, born 1977)
+12|Gary Doherty|DF|Republic of Ireland|wiki=Gary Doherty
+12|Mounir El Hamdaoui|FW|Netherlands|wiki=Mounir El Hamdaoui
+13|Kasey Keller|GK|United States|wiki=Kasey Keller
+14|Erik Edman|DF|Sweden|wiki=Erik Edman
+15|Jamie Redknapp|MF|England|wiki=Jamie Redknapp
+15|Mido|FW|Egypt|wiki=Mido (footballer)|club=Roma
+16|Reto Ziegler|DF|Switzerland|wiki=Reto Ziegler
+17|Noé Pamarot|DF|France|wiki=Noé Pamarot
+18|Jermain Defoe|FW|England|wiki=Jermain Defoe
+19|Andy Reid|MF|Republic of Ireland|wiki=Andy Reid (Irish footballer)
+19|Calum Davenport|DF|England|wiki=Calum Davenport
+20|Michael Dawson|DF|England|wiki=Michael Dawson (footballer)
+21|Mbulelo Mabizela|DF|South Africa|wiki=Mbulelo Mabizela
+21|Rodrigo Defendi|DF|Brazil|wiki=Rodrigo Defendi
+22|Lee Barnard|FW|England|wiki=Lee Barnard
+23|Michael Carrick|MF|England|wiki=Michael Carrick
+24|Timothée Atouba|DF|Cameroon|wiki=Timothée Atouba
+25|Márton Fülöp|GK|Hungary|wiki=Márton Fülöp
+26|Ledley King|DF|England|wiki=Ledley King
+27|Rohan Ricketts|MF|England|wiki=Rohan Ricketts
+28|Mark Yeates|MF|Republic of Ireland|wiki=Mark Yeates
+29|Philip Ifil|DF|England|wiki=Philip Ifil
+30|Anthony Gardner|DF|England|wiki=Anthony Gardner (footballer)
+31|Dean Marney|MF|England|wiki=Dean Marney (footballer)
+32|Johnnie Jackson|MF|England|wiki=Johnnie Jackson
+34|Stephen Kelly|DF|Republic of Ireland|wiki=Stephen Kelly (Irish footballer)
+35|David Limberský|DF|Czech Republic|wiki=David Limberský|club=Viktoria Plzeň
+36|Emil Hallfreðsson|MF|Iceland|wiki=Emil Hallfreðsson
+37|Radek Černý|GK|Czech Republic|wiki=Radek Černý|club=Slavia Prague
+48|Nicky Eyre|GK|England
+[left]
+3|Mauricio Taricco|DF|Argentina|wiki=Mauricio Taricco|club=West Ham United
+6|Dean Richards|DF|England|wiki=Dean Richards (footballer)
+20|Edson Silva|MF|Portugal|wiki=Edson Silva (footballer, born 1983)|club=ADO Den Haag
+33|Mark Hughes|MF|Northern Ireland|wiki=Mark Hughes (footballer, born 1983)|club=Oldham Athletic
+40|Jamie Slabber|FW|England|wiki=Jamie Slabber|club=Aldershot Town

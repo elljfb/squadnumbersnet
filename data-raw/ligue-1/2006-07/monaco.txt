@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_AS_Monaco_FC_season
+# verified: false
+# captain: Gaël Givet
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Guillaume Warmuz|GK|France|wiki=Guillaume Warmuz
+2|Sylvain Monsoreau|DF|France|wiki=Sylvain Monsoreau
+3|Manuel Dos Santos|DF|France|wiki=Manuel dos Santos Fernandes
+4|François Modesto|DF|France|wiki=François Modesto
+5|Diego Pérez|MF|Uruguay|wiki=Diego Pérez (footballer)
+6|Jaroslav Plašil|MF|Czech Republic|wiki=Jaroslav Plašil
+7|Lucas Bernardi|MF|Argentina|wiki=Lucas Bernardi
+8|Gerard|MF|Spain|wiki=Gerard López
+9|Jan Koller|FW|Czech Republic|wiki=Jan Koller
+10|Jérémy Ménez|FW|France|wiki=Jérémy Ménez
+11|Sébastien Grax|FW|France|wiki=Sébastien Grax
+13|Juan Pablo Pino|FW|Colombia|wiki=Juan Pablo Pino
+14|Malaury Martin|MF|France|wiki=Malaury Martin
+15|Yaya Touré|MF|Ivory Coast|wiki=Yaya Touré
+16|Stéphane Ruffier|GK|France|wiki=Stéphane Ruffier
+17|Serge Gakpe|MF|France|wiki=Serge Gakpe
+18|Mohamed Kallon|FW|Sierra Leone|wiki=Mohamed Kallon
+19|Gonzalo Vargas|FW|Uruguay|wiki=Gonzalo Vargas
+20|Frédéric Piquionne|FW|France|wiki=Frédéric Piquionne|club=Saint-Étienne
+20|Marco Di Vaio|FW|Italy|wiki=Marco Di Vaio
+21|Camel Meriem|MF|France|wiki=Camel Meriem
+22|Bolívar|DF|Brazil|wiki=Bolívar (footballer, born 1980)
+22|David Gigliotti|FW|France|wiki=David Gigliotti
+23|Jerko Leko|MF|Croatia|wiki=Jerko Leko
+24|Cédric Mongongu|DF|DR Congo|wiki=Cédric Mongongu
+25|Leandro Cufré|DF|Argentina|wiki=Leandro Cufré
+26|Massamba Sambou|DF|Senegal|wiki=Massamba Sambou
+27|Frédéric Nimani|FW|France|wiki=Frédéric Nimani
+28|Djamel Bakar|MF|France|wiki=Djamel Bakar
+30|Flavio Roma|GK|Italy|wiki=Flavio Roma
+31|Olivier Veigneau|DF|France|wiki=Olivier Veigneau
+32|Gaël Givet|DF|France|wiki=Gaël Givet
+[loaned-out]
+13|Alexandre Licata|FW|France|wiki=Alexandre Licata|club=Gueugnon
+20|Arnaud Lescure|DF|France|wiki=Arnaud Lescure|club=Toulon
+28|Nicolas Maurice-Belay|MF|France|wiki=Nicolas Maurice-Belay|club=Sedan
+29|Thomas Mangani|DF|France|wiki=Thomas Mangani|club=Stade Brest

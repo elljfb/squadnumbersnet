@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Newcastle_United_F.C._season
+# verified: false
+# captain: Alan Shearer
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+2|Warren Barton|DF|England|wiki=Warren Barton
+3|Marcelino|DF|Spain|wiki=Marcelino Elena
+5|Andy O'Brien|DF|Republic of Ireland|wiki=Andy O'Brien (footballer)
+6|Clarence Acuña|MF|Chile|wiki=Clarence Acuña
+7|Rob Lee|MF|England|wiki=Rob Lee
+8|Kieron Dyer|MF|England|wiki=Kieron Dyer
+9|Alan Shearer|FW|England|wiki=Alan Shearer
+10|Christian Bassedas|MF|Argentina|wiki=Christian Bassedas
+11|Gary Speed|MF|Wales|wiki=Gary Speed
+12|Andy Griffin|DF|England|wiki=Andy Griffin
+13|Steve Harper|GK|England|wiki=Steve Harper
+14|Wayne Quinn|DF|England|wiki=Wayne Quinn
+15|Nolberto Solano|MF|Peru|wiki=Nolberto Solano
+16|Carl Cort|FW|England|wiki=Carl Cort
+17|Daniel Cordone|MF|Argentina|wiki=Daniel Cordone
+18|Aaron Hughes|DF|Northern Ireland|wiki=Aaron Hughes
+19|Stephen Glass|MF|Scotland|wiki=Stephen Glass (footballer)
+20|Lomana LuaLua|FW|DR Congo|wiki=Lomana LuaLua
+21|Diego Gavilán|MF|Paraguay|wiki=Diego Gavilán
+23|Shola Ameobi|FW|England|wiki=Shola Ameobi
+25|Brian Kerr|MF|Scotland|wiki=Brian Kerr (Scottish footballer)
+26|James Coppinger|MF|England|wiki=James Coppinger
+30|Steven Caldwell|DF|Scotland|wiki=Steven Caldwell
+32|Kevin Gallacher|FW|Scotland|wiki=Kevin Gallacher
+34|Nikos Dabizas|DF|Greece|wiki=Nikos Dabizas
+[left]
+4|Didier Domi|DF|France|wiki=Didier Domi|club=Paris Saint-Germain
+5|Alain Goma|DF|France|wiki=Alain Goma|club=Fulham
+24|Garry Brady|MF|Scotland|wiki=Garry Brady|club=Portsmouth
+37|Laurent Charvet|DF|France|wiki=Laurent Charvet|club=Manchester City
+40|Carl Serrant|DF|England|wiki=Carl Serrant

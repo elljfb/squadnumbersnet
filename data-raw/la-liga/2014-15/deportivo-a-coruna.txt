@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# captain: Manuel Pablo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Germán Lux|GK|Argentina|wiki=Germán Lux
+2|Manuel Pablo|DF|Spain|wiki=Manuel Pablo
+3|Roberto Canella|DF|Spain|wiki=Roberto Canella|club=Sporting Gijón
+4|Álex Bergantiños|MF|Spain|wiki=Álex Bergantiños
+5|Pablo Insua|DF|Spain|wiki=Pablo Insua
+6|José Rodríguez|MF|Spain|wiki=José Rodríguez Martínez|club=Real Madrid
+7|Lucas Pérez|FW|Spain|wiki=Lucas Pérez|club=PAOK
+8|Haris Medunjanin|MF|Bosnia and Herzegovina|wiki=Haris Medunjanin
+9|Hélder Postiga|FW|Portugal|wiki=Hélder Postiga
+10|Juan Domínguez|MF|Spain|wiki=Juan Domínguez Lamas
+11|Juanfran|DF|Spain|wiki=Juanfran (footballer, born 1988)|club=Watford
+12|Sidnei|DF|Brazil|wiki=Sidnei (footballer, born 1989)|club=Benfica
+13|Fabri|GK|Spain|wiki=Fabricio Agosto
+13|Fabricio|GK|Spain|wiki=Fabricio Agosto Ramírez
+14|Isaac Cuenca|FW|Spain|wiki=Isaac Cuenca
+15|Laure|DF|Spain|wiki=Laureano Sanabria Ruiz
+16|Luisinho|DF|Portugal|wiki=Luís Carlos Correia Pinto
+17|Diogo Salomão|FW|Portugal|wiki=Diogo Salomão|club=Sporting CP
+18|Toché|FW|Spain|wiki=Toché (footballer)
+19|Ivan Cavaleiro|FW|Portugal|wiki=Ivan Cavaleiro|club=Benfica
+20|Cezary Wilk|MF|Poland|wiki=Cezary Wilk
+21|Modibo Diakité|DF|France|wiki=Modibo Diakité
+21|Oriol Riera|FW|Spain|wiki=Oriol Riera
+22|Celso Borges|MF|Costa Rica|wiki=Celso Borges
+22|Diego Seoane|DF|Spain|wiki=Diego Seoane Pérez
+22|Diego Seoane|DF|Spain|wiki=Diego Seoane (Spanish footballer)
+23|Alberto Lopo|DF|Spain|wiki=Alberto Lopo
+24|Luis Fariña|MF|Argentina|wiki=Luis Fariña|club=Benfica
+25|Juan Carlos|MF|Spain|wiki=Juan Carlos Real Ruiz
+25|Juan Carlos|MF|Spain|wiki=Juan Carlos Real
+28|Marcos Remeseiro|MF|Spain|wiki=Marcos Remeseiro
+32|Hélder Costa|FW|Portugal|wiki=Hélder Costa

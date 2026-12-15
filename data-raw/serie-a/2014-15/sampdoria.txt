@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_UC_Sampdoria_season
+# verified: false
+# captain: Daniele Gastaldello
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Angelo da Costa|GK|Brazil|wiki=Angelo da Costa Júnior
+2|Emiliano Viviano|GK|Italy|wiki=Emiliano Viviano
+3|Djamel Mesbah|DF|Algeria|wiki=Djamel Mesbah
+4|Alessandro De Vitis|MF|Italy|wiki=Alessandro De Vitis
+5|Alessio Romagnoli|DF|Italy|wiki=Alessio Romagnoli|club=Roma
+6|Alfred Duncan|MF|Ghana|wiki=Alfred Duncan
+7|Francesco Fedato|FW|Italy|wiki=Francesco Fedato
+8|Joaquín Correa|FW|Argentina|wiki=Joaquín Correa
+9|Stefano Okaka|FW|Italy|wiki=Stefano Okaka
+10|Nenad Krstičić|MF|Serbia|wiki=Nenad Krstičić
+11|Manolo Gabbiadini|FW|Italy|wiki=Manolo Gabbiadini
+12|Gianluca Sansone|FW|Italy|wiki=Gianluca Sansone
+14|Pedro Obiang|MF|Spain|wiki=Pedro Obiang
+17|Angelo Palombo|MF|Italy|wiki=Angelo Palombo
+18|Gonzalo Bergessio|FW|Argentina|wiki=Gonzalo Bergessio
+19|Vasco Regini|DF|Italy|wiki=Vasco Regini
+20|Ezequiel Muñoz|DF|Argentina|wiki=Ezequiel Muñoz
+21|Roberto Soriano|MF|Italy|wiki=Roberto Soriano
+22|Luca Rizzo|MF|Italy|wiki=Luca Rizzo
+23|Éder|FW|Brazil|wiki=Éder (Italian footballer)
+24|Luis Muriel|FW|Colombia|wiki=Luis Muriel
+25|Andrea Coda|DF|Italy|wiki=Andrea Coda
+26|Matías Silvestre|DF|Argentina|wiki=Matías Silvestre
+27|Luka Đorđević|FW|Montenegro|wiki=Luka Đorđević
+28|Daniele Gastaldello|DF|Italy|wiki=Daniele Gastaldello
+29|Lorenzo De Silvestri|DF|Italy|wiki=Lorenzo De Silvestri
+30|Afriyie Acquah|MF|Ghana|wiki=Afriyie Acquah
+32|Marco Marchionni|MF|Italy|wiki=Marco Marchionni
+33|Sergio Romero|GK|Argentina|wiki=Sergio Romero
+44|Michele Fornasier|DF|Italy|wiki=Michele Fornasier
+77|Paweł Wszołek|FW|Poland|wiki=Paweł Wszołek
+86|Fabrizio Cacciatore|DF|Italy|wiki=Fabrizio Cacciatore
+88|Alberto Frison|GK|Italy|wiki=Alberto Frison
+96|Samuele Massolo|GK|Italy|wiki=Samuele Massolo
+99|Samuel Eto'o|FW|Cameroon|wiki=Samuel Eto'o

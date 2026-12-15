@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Venezia_FC_season
+# verified: false
+# captain: Jesse Joronen
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jesse Joronen|GK|Finland|wiki=Jesse Joronen
+2|Fali Candé|DF|Guinea-Bissau|wiki=Fali Candé|club=Metz
+4|Jay Idzes|DF|Indonesia|wiki=Jay Idzes
+5|Ridgeciano Haps|DF|Suriname|wiki=Ridgeciano Haps
+6|Gianluca Busio|MF|United States|wiki=Gianluca Busio
+7|Francesco Zampano|DF|Italy|wiki=Francesco Zampano
+9|Christian Gytkjær|FW|Denmark|wiki=Christian Gytkjær
+10|John Yeboah|FW|Ecuador|wiki=John Yeboah
+11|Gaetano Oristanio|FW|Italy|wiki=Gaetano Oristanio
+14|Hans Nicolussi Caviglia|MF|Italy|wiki=Hans Nicolussi Caviglia|club=Juventus
+16|Alessandro Marcandalli|DF|Italy|wiki=Alessandro Marcandalli|club=Genoa
+17|Cheick Condé|MF|Guinea|wiki=Cheick Condé
+18|Daniel Fila|FW|Czech Republic|wiki=Daniel Fila
+19|Bjarki Steinn Bjarkason|MF|Iceland|wiki=Bjarki Steinn Bjarkason
+21|Richie Sagrado|DF|Belgium|wiki=Richie Sagrado
+22|Domen Črnigoj|MF|Slovenia|wiki=Domen Črnigoj
+23|Matteo Grandi|GK|Italy|wiki=Matteo Grandi
+24|Alessio Zerbin|MF|Italy|wiki=Alessio Zerbin|club=Napoli
+25|Joël Schingtienne|DF|Belgium|wiki=Joël Schingtienne
+28|Ionuț Radu|GK|Romania|wiki=Ionuț Radu
+30|Michael Svoboda|DF|Austria|wiki=Michael Svoboda
+32|Alfred Duncan|MF|Ghana|wiki=Alfred Duncan
+33|Marin Šverko|DF|Croatia|wiki=Marin Šverko
+35|Filip Stanković|GK|Serbia|wiki=Filip Stanković (footballer, born 2002)|club=Inter Milan
+71|Kike Pérez|MF|Spain|wiki=Kike Pérez
+77|Mikael Egill Ellertsson|MF|Iceland|wiki=Mikael Egill Ellertsson|club=Genoa
+79|Franco Carboni|DF|Argentina|wiki=Franco Carboni|club=Inter Milan
+80|Saad El Haddad|FW|Morocco|wiki=Saad El Haddad
+97|Issa Doumbia|MF|Italy|wiki=Issa Doumbia (footballer)
+99|Mirko Marić|FW|Croatia|wiki=Mirko Marić|club=Monza

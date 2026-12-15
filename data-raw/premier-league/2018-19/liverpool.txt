@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Liverpool_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+3|Fabinho|MF|Brazil|wiki=Fabinho (footballer, born 1993)
+4|Virgil van Dijk|DF|Netherlands|wiki=Virgil van Dijk
+5|Georginio Wijnaldum|MF|Netherlands|wiki=Georginio Wijnaldum
+6|Dejan Lovren|DF|Croatia|wiki=Dejan Lovren
+7|James Milner|MF|England|wiki=James Milner
+8|Naby Keïta|MF|Guinea|wiki=Naby Keïta
+9|Roberto Firmino|FW|Brazil|wiki=Roberto Firmino
+10|Sadio Mané|FW|Senegal|wiki=Sadio Mané
+11|Mohamed Salah|FW|Egypt|wiki=Mohamed Salah
+12|Joe Gomez|DF|England|wiki=Joe Gomez
+13|Alisson Becker|GK|Brazil|wiki=Alisson Becker
+14|Jordan Henderson|MF|England|wiki=Jordan Henderson
+15|Daniel Sturridge|FW|England|wiki=Daniel Sturridge
+18|Alberto Moreno|DF|Spain|wiki=Alberto Moreno (footballer)
+20|Adam Lallana|MF|England|wiki=Adam Lallana
+21|Alex Oxlade-Chamberlain|MF|England|wiki=Alex Oxlade-Chamberlain
+22|Simon Mignolet|GK|Belgium|wiki=Simon Mignolet
+23|Xherdan Shaqiri|MF|Switzerland|wiki=Xherdan Shaqiri
+24|Rhian Brewster|FW|England|wiki=Rhian Brewster
+26|Andy Robertson|DF|Scotland|wiki=Andy Robertson
+27|Divock Origi|FW|Belgium|wiki=Divock Origi
+32|Joël Matip|DF|Cameroon|wiki=Joël Matip
+47|Nat Phillips|DF|England|wiki=Nat Phillips
+48|Curtis Jones|MF|England|wiki=Curtis Jones (footballer, born 2001)
+58|Ben Woodburn|MF|Wales|wiki=Ben Woodburn
+62|Caoimhín Kelleher|GK|Republic of Ireland|wiki=Caoimhín Kelleher
+64|Rafael Camacho|MF|Portugal|wiki=Rafael Camacho
+66|Trent Alexander-Arnold|DF|England|wiki=Trent Alexander-Arnold

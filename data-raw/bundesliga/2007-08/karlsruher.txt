@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Karlsruher_SC_season
+# verified: false
+# captain: Mario Eggimann
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Markus Miller|GK|Germany|wiki=Markus Miller
+2|Christopher Reinhard|DF|Germany|wiki=Christopher Reinhard
+3|Maik Franz|DF|Germany|wiki=Maik Franz
+4|Godfried Aduobe|MF|Ghana|wiki=Godfried Aduobe
+5|Mario Eggimann|DF|Switzerland|wiki=Mario Eggimann
+6|Bradley Carnell|DF|South Africa|wiki=Bradley Carnell
+7|Christian Timm|FW|Germany|wiki=Christian Timm
+8|Timo Staffeldt|MF|Germany|wiki=Timo Staffeldt
+9|Edmond Kapllani|FW|Albania|wiki=Edmond Kapllani
+10|Massimilian Porcello|MF|Germany|wiki=Massimilian Porcello
+13|Michael Mutzel|MF|Germany|wiki=Michael Mutzel
+14|Jean-François Kornetzky|GK|France|wiki=Jean-François Kornetzky
+16|Martin Stoll|DF|Germany|wiki=Martin Stoll
+17|Joshua Kennedy|FW|Australia|wiki=Joshua Kennedy
+18|Sebastian Freis|FW|Germany|wiki=Sebastian Freis
+19|Stefan Buck|DF|Germany|wiki=Stefan Buck
+20|Aleksandr Iashvili|FW|Georgia|wiki=Aleksandr Iashvili
+21|Christian Eichner|DF|Germany|wiki=Christian Eichner
+22|Daniel Brosinski|DF|Germany|wiki=Daniel Brosinski
+23|Florian Dick|DF|Germany|wiki=Florian Dick
+24|Sebastian Langkamp|DF|Germany|wiki=Sebastian Langkamp
+25|Sebastian Fischer|MF|Germany|wiki=Sebastian Fischer (footballer)
+26|Fnan Tewelde|DF|Germany|wiki=Fnan Tewelde
+28|Lars Stindl|FW|Germany|wiki=Lars Stindl
+29|Thomas Unger|GK|Germany|wiki=Thomas Unger
+30|Tamás Hajnal|MF|Hungary|wiki=Tamás Hajnal
+77|Andreas Görlitz|DF|Germany|wiki=Andreas Görlitz|club=Bayern Munich
+[left]
+11|Sanibal Orahovac|FW|Montenegro|wiki=Sanibal Orahovac|club=Erzgebirge Aue
+28|Benjamin Barg|MF|Germany|wiki=Benjamin Barg|club=Sandhausen

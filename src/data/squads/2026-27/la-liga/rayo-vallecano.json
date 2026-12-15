@@ -1,0 +1,153 @@
+{
+  "season": "2026-27",
+  "competition": "la-liga",
+  "team": "rayo-vallecano",
+  "source": "https://en.wikipedia.org/wiki/Rayo_Vallecano",
+  "verified": false,
+  "captain": "dc99ag",
+  "entries": [
+    {
+      "number": 1,
+      "player": "8z675x",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vp2mzn",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "v5y8ng",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 4,
+      "player": "6wdbjp",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "g6p5rr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "t8pxsk",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "446n2g",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "9af4a4",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "knqrbs",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ce7n2h",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "wbfx4y",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "z327p8",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "c3j742",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "cr3mjh",
+      "status": "squad",
+      "otherClub": "Genk"
+    },
+    {
+      "number": 17,
+      "player": "8fe747",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 18,
+      "player": "c7qn73",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "hk7n3y",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "fm5s2r",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "xyvxej",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "bdtk4t",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dc99ag",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "87f7nd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jn8gjr",
+      "status": "squad",
+      "otherClub": "Como",
+      "otherTeam": "como"
+    },
+    {
+      "number": 33,
+      "player": "j85bp8",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "55jfxt",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "g5w5ay",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "d2zqbb",
+      "status": "loaned-out",
+      "otherClub": "Racing Ferrol"
+    }
+  ]
+}

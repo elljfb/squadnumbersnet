@@ -1,0 +1,42 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_ChievoVerona_2002-2003
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Paolo Codognola|GK|Italy
+2|John Mensah|DF|Ghana|wiki=John Mensah
+3|Fredrik Risp|DF|Sweden|wiki=Fredrik Risp
+4|Daniel Andersson|MF|Sweden|wiki=Daniel Andersson (footballer, born 1977)
+5|Eugenio Corini|MF|Italy|wiki=Eugenio Corini
+7|Ivone De Franceschi|MF|Italy|wiki=Ivone De Franceschi
+8|Lorenzo D'Anna|MF|Italy|wiki=Lorenzo D'Anna
+9|Luigi Beghetto|FW|Italy|wiki=Luigi Beghetto
+10|Cristiano Lupatelli|GK|Italy|wiki=Cristiano Lupatelli
+11|Saša Bjelanović|FW|Croatia|wiki=Saša Bjelanović
+12|Mattia Passarini|GK|Italy
+13|Francesco Magnanelli|MF|Italy|wiki=Francesco Magnanelli
+15|Luciano|MF|Brazil|wiki=Luciano (footballer, born 1975)
+16|Ivano Della Morte|MF|Italy|wiki=Ivano Della Morte
+18|Emanuele Pesaresi|DF|Italy|wiki=Emanuele Pesaresi
+19|Daniele Franceschini|MF|Italy|wiki=Daniele Franceschini
+20|Simone Perrotta|MF|Italy|wiki=Simone Perrotta
+21|Oliver Bierhoff|FW|Germany|wiki=Oliver Bierhoff
+23|Salvatore Lanna|DF|Italy|wiki=Salvatore Lanna
+24|Federico Cossato|FW|Italy|wiki=Federico Cossato
+25|Stefano Lorenzi|DF|Italy|wiki=Stefano Lorenzi
+26|Marcos Ariel de Paula|FW|Brazil|wiki=Marcos de Paula
+27|Fabio Moro|DF|Italy|wiki=Fabio Moro
+28|Gianluca Grassadonia|DF|Italy|wiki=Gianluca Grassadonia
+29|Lilian Nalis|MF|France|wiki=Lilian Nalis
+31|Sergio Pellissier|FW|Italy|wiki=Sergio Pellissier
+33|Björn Runström|FW|Sweden|wiki=Björn Runström
+66|Nicola Legrottaglie|DF|Italy|wiki=Nicola Legrottaglie
+67|Marco Ambrosio|GK|Italy|wiki=Marco Ambrosio
+[left]
+3|Tommaso Chiecchi|DF|Italy|wiki=Tommaso Chiecchi
+6|Maurizio D'Angelo|DF|Italy|wiki=Maurizio D'Angelo
+11|Massimo Marazzina|FW|Italy|wiki=Massimo Marazzina
+14|Dario Passoni|MF|Italy|wiki=Dario Passoni
+17|Nikola Lazetić|MF|Serbia and Montenegro|wiki=Nikola Lazetić
+32|Giuseppe Aquaro|DF|Switzerland|wiki=Giuseppe Aquaro
+74|Moreno Longo|DF|Italy|wiki=Moreno Longo

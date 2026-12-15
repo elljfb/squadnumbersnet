@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Southampton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kelvin Davis|GK|England|wiki=Kelvin Davis (footballer)
+2|Cédric Soares|DF|Portugal|wiki=Cédric Soares
+3|Maya Yoshida|DF|Japan|wiki=Maya Yoshida
+4|Jordy Clasie|MF|Netherlands|wiki=Jordy Clasie
+5|Florin Gardoș|DF|Romania|wiki=Florin Gardoș
+6|José Fonte|DF|Portugal|wiki=José Fonte
+7|Shane Long|FW|Republic of Ireland|wiki=Shane Long
+8|Steven Davis|MF|Northern Ireland|wiki=Steven Davis
+9|Jay Rodriguez|FW|England|wiki=Jay Rodriguez
+10|Sadio Mané|FW|Senegal|wiki=Sadio Mané
+11|Dušan Tadić|MF|Serbia|wiki=Dušan Tadić (footballer)
+12|Victor Wanyama|MF|Kenya|wiki=Victor Wanyama
+14|Oriol Romeu|MF|Spain|wiki=Oriol Romeu
+15|Cuco Martina|DF|Curaçao|wiki=Cuco Martina
+16|James Ward-Prowse|MF|England|wiki=James Ward-Prowse
+17|Virgil van Dijk|DF|Netherlands|wiki=Virgil van Dijk
+18|Harrison Reed|MF|England|wiki=Harrison Reed (footballer)
+19|Graziano Pellè|FW|Italy|wiki=Graziano Pellè
+20|Juanmi|FW|Spain|wiki=Juanmi (footballer, born 1993)
+21|Ryan Bertrand|DF|England|wiki=Ryan Bertrand
+22|Maarten Stekelenburg|GK|Netherlands|wiki=Maarten Stekelenburg
+23|Gastón Ramírez|MF|Uruguay|wiki=Gastón Ramírez
+25|Paulo Gazzaniga|GK|Argentina|wiki=Paulo Gazzaniga
+26|Steven Caulker|DF|England|wiki=Steven Caulker
+28|Charlie Austin|FW|England|wiki=Charlie Austin
+33|Matt Targett|DF|England|wiki=Matt Targett (footballer)
+40|Sam Gallagher|FW|England|wiki=Sam Gallagher (footballer, born 1995)
+44|Fraser Forster|GK|England|wiki=Fraser Forster

@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Toulouse_FC_season
+# verified: false
+# captain: Jean-Daniel Akpa Akpro
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mauro Goicoechea|GK|Uruguay|wiki=Mauro Goicoechea
+2|Maxime Spano|DF|France|wiki=Maxime Spano
+3|Jean-Armel Kana-Biyik|DF|Cameroon|wiki=Jean-Armel Kana-Biyik
+4|Tongo Doumbia|MF|Mali|wiki=Tongo Doumbia
+5|Issa Diop|DF|France|wiki=Issa Diop (footballer)
+6|William Matheus|DF|Brazil|wiki=William Matheus
+7|Jean-Daniel Akpa Akpro|MF|Ivory Coast|wiki=Jean-Daniel Akpa Akpro
+8|Étienne Didot|MF|France|wiki=Étienne Didot
+9|Martin Braithwaite|FW|Denmark|wiki=Martin Braithwaite
+10|Wissam Ben Yedder|FW|France|wiki=Wissam Ben Yedder
+11|Aleksandar Pešić|FW|Serbia|wiki=Aleksandar Pešić
+12|Youssef Benali|FW|France|wiki=Youssef Benali (footballer)
+13|Zinédine Machach|MF|France|wiki=Zinédine Machach
+14|Pantxi Sirieix|MF|France|wiki=Pantxi Sirieix
+15|Uroš Spajić|DF|Serbia|wiki=Uroš Spajić
+16|Marc Vidal|GK|France|wiki=Marc Vidal (footballer, born 1991)
+17|Adrien Regattin|MF|Morocco|wiki=Adrien Regattin
+18|Óscar Trejo|MF|Argentina|wiki=Óscar Trejo
+19|Somália|MF|Brazil|wiki=Wergiton do Rosario Calmon
+20|Steeve Yago|DF|Burkina Faso|wiki=Steeve Yago
+23|Yann Bodiger|MF|France|wiki=Yann Bodiger
+24|Pavle Ninkov|DF|Serbia|wiki=Pavle Ninkov
+25|Sana Zaniou|FW|France
+26|Marcel Tisserand|DF|France|wiki=Marcel Tisserand|club=Monaco
+27|Alexis Blin|MF|France|wiki=Alexis Blin
+28|Mihai Roman|MF|Romania|wiki=Mihai Roman
+29|François Moubandje|DF|Switzerland|wiki=François Moubandje
+40|Alban Lafont|GK|France|wiki=Alban Lafont
+[loaned-out]
+-|Abel Aguilar|MF|Colombia|wiki=Abel Aguilar|club=Belenenses
+-|Dominik Furman|MF|Poland|wiki=Dominik Furman|club=Hellas Verona
+-|Dušan Veškovac|DF|Serbia|wiki=Dušan Veškovac|club=Troyes
+-|Issiaga Sylla|DF|Guinea|wiki=Issiaga Sylla|club=Gazélec Ajaccio

@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2003%E2%80%9304_Arsenal_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jens Lehmann|GK|Germany|wiki=Jens Lehmann
+3|Ashley Cole|DF|England|wiki=Ashley Cole
+4|Patrick Vieira|MF|France|wiki=Patrick Vieira
+5|Martin Keown|DF|England|wiki=Martin Keown
+7|Robert Pires|MF|France|wiki=Robert Pires
+8|Freddie Ljungberg|MF|Sweden|wiki=Freddie Ljungberg
+9|Francis Jeffers|FW|England|wiki=Francis Jeffers
+9|José Antonio Reyes|FW|Spain|wiki=José Antonio Reyes
+10|Dennis Bergkamp|FW|Netherlands|wiki=Dennis Bergkamp
+11|Sylvain Wiltord|FW|France|wiki=Sylvain Wiltord
+12|Lauren|DF|Cameroon|wiki=Lauren (Cameroonian footballer)
+14|Thierry Henry|FW|France|wiki=Thierry Henry
+15|Ray Parlour|MF|England|wiki=Ray Parlour
+16|Giovanni van Bronckhorst|MF|Netherlands|wiki=Giovanni van Bronckhorst
+17|Edu|MF|Brazil|wiki=Edu (footballer, born 1978)
+18|Pascal Cygan|DF|France|wiki=Pascal Cygan
+19|Gilberto Silva|MF|Brazil|wiki=Gilberto Silva
+22|Gaël Clichy|DF|France|wiki=Gaël Clichy
+23|Sol Campbell|DF|England|wiki=Sol Campbell
+25|Nwankwo Kanu|FW|Nigeria|wiki=Nwankwo Kanu
+27|Stathis Tavlaridis|DF|Greece|wiki=Stathis Tavlaridis
+28|Kolo Touré|DF|Ivory Coast|wiki=Kolo Touré
+30|Jérémie Aliadière|FW|France|wiki=Jérémie Aliadière
+32|Michal Papadopulos|FW|Czech Republic|wiki=Michal Papadopulos
+33|Graham Stack|GK|Republic of Ireland|wiki=Graham Stack (footballer)
+37|David Bentley|MF|England|wiki=David Bentley
+45|Justin Hoyte|DF|England|wiki=Justin Hoyte
+51|Frank Simek|DF|United States|wiki=Frank Simek
+52|John Spicer|FW|England|wiki=John Spicer (footballer)
+53|Jerome Thomas|MF|England|wiki=Jerome Thomas
+54|Quincy Owusu-Abeyie|FW|Ghana|wiki=Quincy Owusu-Abeyie
+55|Ólafur Ingi Skúlason|MF|Iceland|wiki=Ólafur Ingi Skúlason
+56|Ryan Smith|FW|England|wiki=Ryan Smith (footballer)
+57|Cesc Fàbregas|MF|Spain|wiki=Cesc Fàbregas

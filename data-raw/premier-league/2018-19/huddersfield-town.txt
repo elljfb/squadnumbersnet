@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Huddersfield_Town_A.F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Jonas Lössl|GK|Denmark|wiki=Jonas Lössl
+2|Tommy Smith|DF|England|wiki=Tommy Smith (footballer, born 1992)
+5|Terence Kongolo|DF|Netherlands|wiki=Terence Kongolo
+6|Jonathan Hogg|MF|England|wiki=Jonathan Hogg
+7|Juninho Bacuna|MF|Curaçao|wiki=Juninho Bacuna
+8|Philip Billing|MF|Denmark|wiki=Philip Billing
+9|Elias Kachunga|FW|DR Congo|wiki=Elias Kachunga
+10|Aaron Mooy|MF|Australia|wiki=Aaron Mooy
+11|Adama Diakhaby|FW|France|wiki=Adama Diakhaby
+12|Ben Hamer|GK|England|wiki=Ben Hamer
+13|Joel Coleman|GK|England|wiki=Joel Coleman
+15|Chris Löwe|DF|Germany|wiki=Chris Löwe
+16|Karlan Grant|FW|England|wiki=Karlan Grant
+18|Isaac Mbenza|FW|Belgium|wiki=Isaac Mbenza
+19|Danny Williams|MF|United States|wiki=Danny Williams (soccer, born 1989)
+20|Laurent Depoitre|FW|Belgium|wiki=Laurent Depoitre
+21|Alex Pritchard|MF|England|wiki=Alex Pritchard
+24|Steve Mounié|FW|Benin|wiki=Steve Mounié
+25|Mathias Jørgensen|DF|Denmark|wiki=Mathias Jørgensen
+26|Christopher Schindler|DF|Germany|wiki=Christopher Schindler
+27|Jon Gorenc Stanković|DF|Slovenia|wiki=Jon Gorenc Stanković
+29|Abdelhamid Sabiri|MF|Germany|wiki=Abdelhamid Sabiri
+33|Florent Hadergjonaj|DF|Kosovo|wiki=Florent Hadergjonaj
+37|Erik Durm|DF|Germany|wiki=Erik Durm
+38|Demeaco Duhaney|DF|England|wiki=Demeaco Duhaney
+41|Matty Daly|MF|England|wiki=Matty Daly
+42|Jason Puncheon|MF|England|wiki=Jason Puncheon
+44|Aaron Rowe|MF|England|wiki=Aaron Rowe

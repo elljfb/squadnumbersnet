@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Charlton_Athletic_F.C._season
+# verified: false
+# captain: Mark Kinsella
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Dean Kiely|GK|Republic of Ireland|wiki=Dean Kiely
+2|Radostin Kishishev|DF|Bulgaria|wiki=Radostin Kishishev
+3|Chris Powell|DF|England|wiki=Chris Powell
+4|Graham Stuart|MF|England|wiki=Graham Stuart (footballer)
+5|Richard Rufus|DF|England|wiki=Richard Rufus
+7|Shaun Newton|MF|England|wiki=Shaun Newton
+8|Mark Kinsella|MF|Republic of Ireland|wiki=Mark Kinsella
+9|Andy Hunt|FW|England|wiki=Andy Hunt (footballer)
+10|Clive Mendonca|FW|England|wiki=Clive Mendonca
+11|John Robinson|MF|Wales|wiki=John Robinson (footballer, born 1971)
+12|Steve Brown|DF|England|wiki=Steve Brown (footballer, born 1972)
+13|Saša Ilić|GK|FR Yugoslavia|wiki=Saša Ilić (footballer, born 1972)
+14|Martin Pringle|FW|Sweden|wiki=Martin Pringle
+15|Eddie Youds|DF|England|wiki=Eddie Youds
+16|Greg Shields|DF|Scotland|wiki=Greg Shields
+17|Scott Parker|MF|England|wiki=Scott Parker
+18|Paul Konchesky|DF|England|wiki=Paul Konchesky
+19|Andy Todd|DF|England|wiki=Andy Todd (footballer, born 1974)
+20|Claus Jensen|MF|Denmark|wiki=Claus Jensen
+21|Jonatan Johansson|FW|Finland|wiki=Jonatan Johansson (footballer)
+22|Ben Roberts|GK|England|wiki=Ben Roberts (footballer)
+23|Anthony Allman|DF|England
+24|Jonathan Fortune|DF|England|wiki=Jonathan Fortune
+26|Mathias Svensson|FW|Sweden|wiki=Mathias Svensson
+28|John Salako|MF|England|wiki=John Salako
+29|Kevin Lisbie|FW|England|wiki=Kevin Lisbie
+30|Charlie MacDonald|FW|England|wiki=Charlie MacDonald
+31|Karim Bagheri|MF|Iran|wiki=Karim Bagheri
+32|Danny Shittu|DF|Nigeria|wiki=Danny Shittu
+33|David Collis|MF|England
+34|Mark Royal|FW|England
+35|Tony Caig|GK|England|wiki=Tony Caig
+36|Mark Fish|DF|South Africa|wiki=Mark Fish
+37|Shaun Bartlett|FW|South Africa|wiki=Shaun Bartlett|club=FC Zürich
+[left]
+6|Carl Tiler|DF|England|wiki=Carl Tiler|club=Portsmouth
+25|Leigh Hales|FW|England|club=Dover Athletic
+27|Kemal Izzet|MF|England|wiki=Kemal Izzet|club=Colchester United

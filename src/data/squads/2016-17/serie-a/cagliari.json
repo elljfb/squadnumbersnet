@@ -1,0 +1,204 @@
+{
+  "season": "2016-17",
+  "competition": "serie-a",
+  "team": "cagliari",
+  "source": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Cagliari_Calcio_season",
+  "verified": false,
+  "captain": "zvs5ff",
+  "entries": [
+    {
+      "number": 1,
+      "player": "d2xzrj",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "rda8za",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "935jxh",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zvs5ff",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "pkh9r6",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rkyhcg",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "kjfrjj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "t3ezq3",
+      "status": "squad",
+      "otherClub": "Internazionale"
+    },
+    {
+      "number": 13,
+      "player": "4yy8ns",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "h6ep77",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "q2h23r",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "tb3n2n",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "z97k6m",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ff4zp2",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "mqkfvk",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rt8eke",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "qfd52v",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "9kp3cr",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7a5fy5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "sym2z7",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "jzm5ch",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "d8se68",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "bjgq8c",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "cjm6ge",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "3nktyx",
+      "status": "squad",
+      "otherClub": "Milan"
+    },
+    {
+      "number": 29,
+      "player": "n6hvd7",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kp9dmx",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "h4tz83",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "nphv5f",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "e4kp93",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "6yjcfd",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "6b97wg",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ps5v43",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "sgkfcf",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "yjx259",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "pgfhdp",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "a24zrj",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "66er9c",
+      "status": "squad",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    }
+  ]
+}

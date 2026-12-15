@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_US_Lecce_season
+# verified: false
+# captain: Guillermo Giacomazzi
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Ugo Gabrieli|GK|Italy|wiki=Ugo Gabrieli
+3|Luca Di Matteo|DF|Italy|wiki=Luca Di Matteo|club=Palermo
+5|Andrea Esposito|DF|Italy|wiki=Andrea Esposito|club=Genoa
+6|Manuel Giandonato|MF|Italy|wiki=Manuel Giandonato|club=Juventus
+7|Juan Cuadrado|FW|Colombia|wiki=Juan Cuadrado|club=Udinese
+8|Christian Obodo|MF|Nigeria|wiki=Christian Obodo|club=Udinese
+9|Daniele Corvia|FW|Italy|wiki=Daniele Corvia
+10|Rubén Olivera|MF|Uruguay|wiki=Rubén Olivera
+10|Valeri Bojinov|FW|Bulgaria|wiki=Valeri Bojinov|club=Sporting CP
+11|Djamel Mesbah|MF|Algeria|wiki=Djamel Mesbah
+11|Haris Seferovic|FW|Switzerland|wiki=Haris Seferovic|club=Fiorentina
+12|Barinho|MF|Brazil|club=Bari
+13|Leonardo Migliónico|MF|Uruguay|wiki=Leonardo Migliónico
+13|Stefano Ferrario|DF|Italy|wiki=Stefano Ferrario
+14|Rodney Strasser|MF|Sierra Leone|wiki=Rodney Strasser
+15|Edward Ofere|FW|Nigeria|wiki=Edward Ofere
+16|Souleymane Diamoutene|DF|Mali|wiki=Souleymane Diamoutene
+17|David Di Michele|FW|Italy|wiki=David Di Michele
+18|Guillermo Giacomazzi|MF|Uruguay|wiki=Guillermo Giacomazzi
+21|Carlos Grossmüller|MF|Uruguay|wiki=Carlos Grossmüller
+22|Ignacio Piatti|MF|Argentina|wiki=Ignacio Piatti
+23|Luigi Falcone|FW|Italy|wiki=Luigi Falcone
+24|Luis Muriel|FW|Colombia|wiki=Luis Muriel|club=Udinese
+25|Davide Petrachi|GK|Italy|wiki=Davide Petrachi
+26|Manuele Blasi|MF|Italy|wiki=Manuele Blasi
+27|Júlio Sérgio|GK|Brazil|wiki=Júlio Sérgio|club=Roma
+28|Davide Brivio|DF|Italy|wiki=Davide Brivio
+30|Massimo Oddo|DF|Italy|wiki=Massimo Oddo|club=Milan
+40|Nenad Tomović|DF|Serbia|wiki=Nenad Tomović|club=Genoa
+41|Gianmarco Ingrosso|DF|Italy|wiki=Gianmarco Ingrosso
+50|Luigi Turbacci|GK|Italy
+77|Cristian Pasquato|FW|Italy|wiki=Cristian Pasquato
+80|Moris Carrozzieri|DF|Italy|wiki=Moris Carrozzieri
+81|Massimiliano Benassi|GK|Italy|wiki=Massimiliano Benassi
+82|Gennaro Delvecchio|MF|Italy|wiki=Gennaro Delvecchio
+91|Andrea Bertolacci|MF|Italy|wiki=Andrea Bertolacci|club=Roma
+[loaned-out]
+20|Bryan Bergougnoux|FW|France|wiki=Bryan Bergougnoux|club=Omonia
+-|Antonio Mazzotta|DF|Italy|wiki=Antonio Mazzotta|club=Crotone
+-|Cosimo Chiricò|FW|Italy|wiki=Cosimo Chiricò|club=Virtus Lanciano
+-|Daniele Cacia|FW|Italy|wiki=Daniele Cacia|club=Padova
+-|Jeda|FW|Brazil|wiki=Jedaias Capucho Neves|club=Novara

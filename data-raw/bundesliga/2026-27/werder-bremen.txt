@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/SV_Werder_Bremen
+# verified: false
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Karl Hein|GK|Estonia|wiki=Karl Hein (footballer)
+2|Olivier Deman|DF|Belgium|wiki=Olivier Deman
+3|Oskar Wójcik|DF|Poland|wiki=Oskar Wójcik
+4|Niklas Stark|DF|Germany|wiki=Niklas Stark
+5|Amos Pieper|DF|Germany|wiki=Amos Pieper
+6|Jens Stage|MF|Denmark|wiki=Jens Stage
+8|Mitchell Weiser|DF|Germany|wiki=Mitchell Weiser
+9|Keke Topp|FW|Germany|wiki=Keke Topp
+10|Niclas Füllkrug|FW|Germany|wiki=Niclas Füllkrug|club=West Ham United
+11|Justin Njinmah|FW|Germany|wiki=Justin Njinmah
+13|Arthur|DF|Brazil|wiki=Arthur (footballer, born 2003)|club=Bayer Leverkusen
+14|Senne Lynen|MF|Belgium|wiki=Senne Lynen
+15|Ludovit Reis|MF|Slovakia|wiki=Ludovit Reis
+16|Moussa N'Diaye|DF|Senegal|wiki=Moussa N'Diaye (footballer, born 2002)|club=Anderlecht
+17|Marco Grüll|FW|Austria|wiki=Marco Grüll
+18|Eren Dinkçi|MF|Turkey|wiki=Eren Dinkçi|club=Freiburg
+19|Kenny Quetant|FW|Haiti|wiki=Kenny Quetant
+20|Chuki|MF|Spain|wiki=Chuki (footballer)
+23|Dariusz Stalmach|MF|Poland|wiki=Dariusz Stalmach
+25|Markus Kolke|GK|Germany|wiki=Markus Kolke
+26|Cedric Itten|FW|Switzerland|wiki=Cedric Itten
+27|Felix Agu|DF|Nigeria|wiki=Felix Agu
+28|Skelly Alvero|MF|France|wiki=Skelly Alvero
+29|Salim Musah|FW|Germany|wiki=Salim Musah
+30|Alexander Schlager|GK|Austria|wiki=Alexander Schlager
+32|Marco Friedl|DF|Austria|wiki=Marco Friedl
+33|Mick Schmetgens|DF|Germany|wiki=Mick Schmetgens
+34|Darwin Soylu|MF|Turkey|wiki=Darwin Soylu
+35|Luca Höcker|DF|Germany|wiki=Luca Höcker
+36|Mats Heitmann|DF|Germany|wiki=Mats Heitmann
+37|Stefan Smarkalev|GK|Bulgaria|wiki=Stefan Smarkalev
+38|Paul Erevbenagie|FW|Germany|wiki=Paul Erevbenagie
+44|Youri Regeer|MF|Netherlands|wiki=Youri Regeer|club=Ajax
+[loaned-out]
+-|Julián Malatini|DF|Argentina|wiki=Julián Malatini|club=FC Cincinnati
+-|Leon Opitz|MF|Germany|wiki=Leon Opitz|club=VfL Osnabrück
+-|Patrice Čović|MF|Croatia|wiki=Patrice Čović|club=Dynamo Dresden
+-|Samuel Mbangula|MF|Belgium|wiki=Samuel Mbangula|club=Bologna
+-|Wesley Adeh|MF|Germany|wiki=Wesley Adeh|club=Preußen Münster

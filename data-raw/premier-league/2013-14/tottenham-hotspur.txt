@@ -1,0 +1,30 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Michael Dawson
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Heurelho Gomes|GK|Brazil|wiki=Heurelho Gomes
+2|Kyle Walker|DF|England|wiki=Kyle Walker
+3|Danny Rose|DF|England|wiki=Danny Rose (footballer, born 1990)
+4|Younès Kaboul|DF|France|wiki=Younès Kaboul
+5|Jan Vertonghen|DF|Belgium|wiki=Jan Vertonghen
+6|Vlad Chiricheș|DF|Romania|wiki=Vlad Chiricheș
+7|Aaron Lennon|MF|England|wiki=Aaron Lennon
+8|Paulinho|MF|Brazil|wiki=Paulinho (footballer, born July 1988)
+9|Roberto Soldado|FW|Spain|wiki=Roberto Soldado
+10|Emmanuel Adebayor|FW|Togo|wiki=Emmanuel Adebayor
+11|Erik Lamela|MF|Argentina|wiki=Erik Lamela
+15|Étienne Capoue|MF|France|wiki=Étienne Capoue
+16|Kyle Naughton|DF|England|wiki=Kyle Naughton
+17|Andros Townsend|MF|England|wiki=Andros Townsend
+19|Mousa Dembélé|MF|Belgium|wiki=Mousa Dembélé (Belgian footballer)
+20|Michael Dawson|DF|England|wiki=Michael Dawson (footballer)
+21|Nacer Chadli|MF|Belgium|wiki=Nacer Chadli
+22|Gylfi Sigurðsson|MF|Iceland|wiki=Gylfi Sigurðsson
+23|Christian Eriksen|MF|Denmark|wiki=Christian Eriksen
+24|Brad Friedel|GK|United States|wiki=Brad Friedel
+25|Hugo Lloris|GK|France|wiki=Hugo Lloris
+30|Sandro|MF|Brazil|wiki=Sandro (footballer, born 1989)
+35|Zeki Fryers|DF|England|wiki=Zeki Fryers
+37|Harry Kane|FW|England|wiki=Harry Kane
+42|Nabil Bentaleb|MF|Algeria|wiki=Nabil Bentaleb

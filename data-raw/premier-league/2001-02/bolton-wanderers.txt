@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Bolton_Wanderers_F.C._season
+# verified: false
+# captain: Guðni Bergsson
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Steve Banks|GK|England|wiki=Steve Banks (footballer)
+2|Bruno Ngotty|DF|France|wiki=Bruno Ngotty
+3|Mike Whitlow|DF|England|wiki=Mike Whitlow
+4|Guðni Bergsson|DF|Iceland|wiki=Guðni Bergsson
+5|Colin Hendry|DF|Scotland|wiki=Colin Hendry
+6|Paul Warhurst|DF|England|wiki=Paul Warhurst
+7|Bo Hansen|FW|Denmark|wiki=Bo Hansen
+8|Per Frandsen|MF|Denmark|wiki=Per Frandsen
+9|Henrik Pedersen|FW|Denmark|wiki=Henrik Pedersen (footballer)
+10|Dean Holdsworth|FW|England|wiki=Dean Holdsworth
+11|Ricardo Gardner|MF|Jamaica|wiki=Ricardo Gardner
+12|Dean Holden|DF|England|wiki=Dean Holden
+13|Youri Djorkaeff|FW|France|wiki=Youri Djorkaeff
+14|Gareth Farrelly|MF|Republic of Ireland|wiki=Gareth Farrelly
+15|Kevin Nolan|MF|England|wiki=Kevin Nolan
+16|Fredi Bobic|FW|Germany|wiki=Fredi Bobic|club=Borussia Dortmund
+17|Michael Ricketts|FW|England|wiki=Michael Ricketts
+19|David Norris|MF|England|wiki=David Norris (footballer)
+20|Nicky Southall|MF|England|wiki=Nicky Southall
+21|Rod Wallace|FW|England|wiki=Rod Wallace
+22|Jussi Jääskeläinen|GK|Finland|wiki=Jussi Jääskeläinen
+23|Mario Espartero|MF|France|wiki=Mario Espartero|club=Metz
+24|Anthony Barness|DF|England|wiki=Anthony Barness
+25|Simon Charlton|DF|England|wiki=Simon Charlton
+26|Leam Richardson|DF|England|wiki=Leam Richardson
+28|Jermaine Johnson|MF|Jamaica|wiki=Jermaine Johnson (soccer)
+29|Stig Tøfting|MF|Denmark|wiki=Stig Tøfting
+30|Kevin Poole|GK|England|wiki=Kevin Poole
+32|Jeff Smith|MF|England|wiki=Jeff Smith (footballer, born 1980)
+34|Kostas Konstantinidis|MF|Greece|wiki=Kostas Konstantinidis|club=Hertha Berlin
+38|Wayne Buchanan|MF|Northern Ireland|wiki=Wayne Buchanan
+46|Cleveland Taylor|MF|Jamaica|wiki=Cleveland Taylor
+[left]
+16|Ian Marshall|FW|England|wiki=Ian Marshall (English footballer)|club=Blackpool
+23|Djibril Diawara|MF|Senegal|wiki=Djibril Diawara|club=Torino
+27|Akinori Nishizawa|FW|Japan|wiki=Akinori Nishizawa|club=Cerezo Osaka
+42|Jani Viander|GK|Finland|wiki=Jani Viander|club=HJK
+-|Nicky Summerbee|MF|England|wiki=Nicky Summerbee|club=Manchester City

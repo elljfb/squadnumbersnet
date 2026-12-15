@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_ACF_Fiorentina_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Neto|GK|Brazil|wiki=Neto (footballer, born 1989)
+2|Gonzalo Rodríguez|DF|Argentina|wiki=Gonzalo Rodríguez (footballer, born 1984)
+3|Marcos Alonso|DF|Spain|wiki=Marcos Alonso Mendoza
+3|Modibo Diakité|DF|France|wiki=Modibo Diakité
+4|Facundo Roncaglia|DF|Argentina|wiki=Facundo Roncaglia
+5|Marvin Compper|DF|Germany|wiki=Marvin Compper
+6|Ahmed Hegazi|DF|Egypt|wiki=Ahmed Hegazi (footballer)
+7|David Pizarro|MF|Chile|wiki=David Pizarro
+8|Marko Bakić|MF|Montenegro|wiki=Marko Bakić
+9|Ante Rebić|FW|Croatia|wiki=Ante Rebić
+10|Alberto Aquilani|MF|Italy|wiki=Alberto Aquilani
+11|Juan Cuadrado|MF|Colombia|wiki=Juan Cuadrado
+12|Cristiano Lupatelli|GK|Italy|wiki=Cristiano Lupatelli
+14|Matías Fernández|MF|Chile|wiki=Matías Fernández (footballer, born 1986)
+15|Stefan Savić|DF|Montenegro|wiki=Stefan Savić
+17|Joaquín|MF|Spain|wiki=Joaquín (footballer, born 1981)
+18|Matías Vecino|MF|Uruguay|wiki=Matías Vecino
+20|Borja Valero|MF|Spain|wiki=Borja Valero
+21|Massimo Ambrosini|MF|Italy|wiki=Massimo Ambrosini
+22|Adem Ljajić|FW|Serbia|wiki=Adem Ljajić
+23|Manuel Pasqual|DF|Italy|wiki=Manuel Pasqual
+25|Antonio Rosati|GK|Italy|wiki=Antonio Rosati
+27|Rafał Wolski|MF|Poland|wiki=Rafał Wolski
+30|Ryder Matos|FW|Brazil|wiki=Ryder Matos
+31|Leonardo Capezzi|MF|Italy|wiki=Leonardo Capezzi
+32|Alessandro Matri|FW|Italy|wiki=Alessandro Matri
+33|Mario Gómez|FW|Germany|wiki=Mario Gómez
+40|Nenad Tomović|DF|Serbia|wiki=Nenad Tomović
+49|Giuseppe Rossi|FW|Italy|wiki=Giuseppe Rossi
+66|Juan Manuel Vargas|MF|Peru|wiki=Juan Manuel Vargas
+72|Josip Iličić|MF|Slovenia|wiki=Josip Iličić
+77|Oleksandr Yakovenko|MF|Ukraine|wiki=Oleksandr Pavlovych Yakovenko
+78|Gustavo Munúa|GK|Uruguay|wiki=Gustavo Munúa
+83|Rubén Olivera|MF|Uruguay|wiki=Rubén Olivera
+88|Anderson|MF|Brazil|wiki=Anderson (footballer, born 1988)

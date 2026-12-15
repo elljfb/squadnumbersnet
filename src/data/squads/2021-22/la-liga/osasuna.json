@@ -1,0 +1,193 @@
+{
+  "season": "2021-22",
+  "competition": "la-liga",
+  "team": "osasuna",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_CA_Osasuna_season",
+  "verified": false,
+  "captain": "2prby7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9n93gw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ahcdem",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "hspftt",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "tq49yh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2prby7",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "tk3y44",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "y5tygy",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5tt5cx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2ysk6v",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "d2wynd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4dyyh7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "qsvrqj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "xc2ah5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "gfd877",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wa2rv6",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "chqfhw",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "mq7nkg",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "dqrkgp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xvhtr4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "zj4kfz",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "vpgv8v",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wbz7db",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "y4grzw",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "64j5yz",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "7599kq",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "nc24x5",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "69pnnb",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "ncwtbb",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "tmtprw",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "pt44pb",
+      "status": "squad",
+      "otherClub": "Atlético Madrid",
+      "otherTeam": "atletico-madrid"
+    },
+    {
+      "number": null,
+      "player": "m93n4r",
+      "status": "loaned-out",
+      "otherClub": "Badajoz"
+    },
+    {
+      "number": null,
+      "player": "q9byez",
+      "status": "loaned-out",
+      "otherClub": "Castellón"
+    },
+    {
+      "number": null,
+      "player": "mjjzj6",
+      "status": "loaned-out",
+      "otherClub": "Logroñés",
+      "otherTeam": "logrones"
+    },
+    {
+      "number": null,
+      "player": "srh7f5",
+      "status": "loaned-out",
+      "otherClub": "Ponferradina"
+    },
+    {
+      "number": null,
+      "player": "qc3dcn",
+      "status": "loaned-out",
+      "otherClub": "Go Ahead Eagles"
+    }
+  ]
+}

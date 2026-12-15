@@ -1,0 +1,209 @@
+{
+  "season": "2008-09",
+  "competition": "la-liga",
+  "team": "almeria",
+  "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UD_Almer%C3%ADa_season",
+  "verified": false,
+  "captain": "xpcnpm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "g8ncjy",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jtkzv4",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cjmtvx",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "d6fmde",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "a6pasp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "42jqsf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "s9v5et",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "n5ge7q",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "pjvknp",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xpcnpm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "kyqewh",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "9zz6bb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "jkr767",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zzx9hr",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ff44h4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "259pv3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "d88g7y",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tkpp9c",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "r7sg5f",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "jnmywq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ppsmqh",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "p7qysd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "77e3k6",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ca9hya",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "g2s7ah",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zgvz4b",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "c9x6bk",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "smks2v",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4dnxnb",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "24aqvv",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "nm87nt",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "te7jd5",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ep6jfy",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ndm58e",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zh4hpa",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cysq64",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ax8zfr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "sgxz86",
+      "status": "loaned-out",
+      "otherClub": "Celta Vigo",
+      "otherTeam": "celta-vigo"
+    },
+    {
+      "number": null,
+      "player": "tgp4ry",
+      "status": "loaned-out",
+      "otherClub": "Numancia",
+      "otherTeam": "numancia"
+    }
+  ]
+}

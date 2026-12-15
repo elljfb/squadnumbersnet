@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Chelsea_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ed de Goeij|GK|Netherlands|wiki=Ed de Goeij
+1|Ed de Goey|GK|Netherlands|wiki=Ed de Goey
+3|Celestine Babayaro|DF|Nigeria|wiki=Celestine Babayaro
+6|Marcel Desailly|DF|France|wiki=Marcel Desailly
+8|Frank Lampard|MF|England|wiki=Frank Lampard
+9|Jimmy Floyd Hasselbaink|FW|Netherlands|wiki=Jimmy Floyd Hasselbaink
+10|Slaviša Jokanović|MF|FR Yugoslavia|wiki=Slaviša Jokanović
+11|Boudewijn Zenden|MF|Netherlands|wiki=Boudewijn Zenden
+12|Mario Stanić|FW|Croatia|wiki=Mario Stanić
+13|William Gallas|DF|France|wiki=William Gallas
+14|Graeme Le Saux|DF|England|wiki=Graeme Le Saux
+15|Mario Melchiot|DF|Netherlands|wiki=Mario Melchiot
+17|Emmanuel Petit|MF|France|wiki=Emmanuel Petit
+18|Albert Ferrer|MF|Spain|wiki=Albert Ferrer
+20|Jody Morris|MF|England|wiki=Jody Morris
+22|Eiður Guðjohnsen|FW|Iceland|wiki=Eiður Guðjohnsen
+23|Carlo Cudicini|GK|Italy|wiki=Carlo Cudicini
+24|Samuele Dalla Bona|MF|Italy|wiki=Samuele Dalla Bona
+25|Gianfranco Zola|FW|Italy|wiki=Gianfranco Zola
+26|John Terry|DF|England|wiki=John Terry
+28|Leon Knight|FW|England|wiki=Leon Knight
+29|Robert Huth|DF|Germany|wiki=Robert Huth
+30|Jesper Grønkjær|FW|Denmark|wiki=Jesper Grønkjær
+31|Mark Bosnich|GK|Australia|wiki=Mark Bosnich
+32|Mikael Forssell|FW|Finland|wiki=Mikael Forssell
+33|Joel Kitamirike|DF|England|wiki=Joel Kitamirike
+36|Joe Keenan|MF|England|wiki=Joe Keenan (footballer)
+39|Carlton Cole|FW|England|wiki=Carlton Cole
+[left]
+16|Roberto Di Matteo|MF|Italy|wiki=Roberto Di Matteo
+18|Gabriele Ambrosetti|MF|Italy|wiki=Gabriele Ambrosetti|club=Piacenza
+34|Jon Harley|DF|England|wiki=Jon Harley|club=Fulham

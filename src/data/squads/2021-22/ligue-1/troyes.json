@@ -1,0 +1,210 @@
+{
+  "season": "2021-22",
+  "competition": "ligue-1",
+  "team": "troyes",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_ES_Troyes_AC_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "xmfnb9",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "s4avqv",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "ttzrap",
+      "status": "squad",
+      "otherClub": "Lyon",
+      "otherTeam": "lyon"
+    },
+    {
+      "number": 4,
+      "player": "279z96",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "ejard3",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vrgg9s",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "av9cbt",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "cer2qq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "j3yk8p",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "pebej5",
+      "status": "squad",
+      "otherClub": "Dynamo Kyiv"
+    },
+    {
+      "number": 12,
+      "player": "8fs3kt",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "mfthgr",
+      "status": "squad",
+      "otherClub": "Genk"
+    },
+    {
+      "number": 14,
+      "player": "8m2c7e",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wc8rvc",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "5f6c9c",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "brywj6",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "gawwkf",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3nwdnf",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xb3cpq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "jreca9",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "csz7sp",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "4gst78",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3z4wap",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "v868wy",
+      "status": "squad",
+      "otherClub": "Strasbourg",
+      "otherTeam": "strasbourg"
+    },
+    {
+      "number": 27,
+      "player": "3adfdx",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "gvndd6",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "d8zbhp",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 30,
+      "player": "zqtryx",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "av9yh9",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "74zgda",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "jn25b9",
+      "status": "loaned-out",
+      "otherClub": "Lommel"
+    },
+    {
+      "number": null,
+      "player": "8rvy62",
+      "status": "loaned-out",
+      "otherClub": "Vilafranquense"
+    },
+    {
+      "number": null,
+      "player": "htxkka",
+      "status": "loaned-out",
+      "otherClub": "Leganés",
+      "otherTeam": "leganes"
+    },
+    {
+      "number": null,
+      "player": "fqv9gk",
+      "status": "loaned-out",
+      "otherClub": "Vilafranquense"
+    },
+    {
+      "number": null,
+      "player": "syc529",
+      "status": "loaned-out",
+      "otherClub": "Pau FC"
+    },
+    {
+      "number": null,
+      "player": "jsj6aj",
+      "status": "loaned-out",
+      "otherClub": "OH Leuven"
+    },
+    {
+      "number": null,
+      "player": "wrp2en",
+      "status": "loaned-out",
+      "otherClub": "Paços de Ferreira"
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "season": "2025-26",
+  "competition": "serie-a",
+  "team": "napoli",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season",
+  "verified": false,
+  "captain": "emrfxf",
+  "entries": [
+    {
+      "number": 1,
+      "player": "4s8g7z",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "6n458z",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9hf4vw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "wpkf2n",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "hmcmtn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "skd4bf",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "y26xt2",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "c9n3be",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "7tzhw4",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "r8xef7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "za4vne",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "aqwmew",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5r9t89",
+      "status": "squad",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    },
+    {
+      "number": 20,
+      "player": "naj5p6",
+      "status": "squad",
+      "otherClub": "RB Leipzig",
+      "otherTeam": "rb-leipzig"
+    },
+    {
+      "number": 21,
+      "player": "ywk2jd",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "emrfxf",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "bf4gt5",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "482add",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "v8fb6x",
+      "status": "squad",
+      "otherClub": "Sporting CP"
+    },
+    {
+      "number": 27,
+      "player": "jjh7c7",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "myfrph",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "m9x8pg",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "p895s8",
+      "status": "squad",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": 35,
+      "player": "gzrp2p",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "pcrdty",
+      "status": "squad"
+    },
+    {
+      "number": 68,
+      "player": "4fgz9z",
+      "status": "squad"
+    },
+    {
+      "number": 69,
+      "player": "qerfxy",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "pxxcjk",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "r2rfaf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "vh6y3b",
+      "status": "loaned-out",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": null,
+      "player": "g553ge",
+      "status": "loaned-out",
+      "otherClub": "Cremonese",
+      "otherTeam": "cremonese"
+    },
+    {
+      "number": null,
+      "player": "jfky46",
+      "status": "loaned-out",
+      "otherClub": "Latina"
+    },
+    {
+      "number": null,
+      "player": "cdrgxc",
+      "status": "loaned-out",
+      "otherClub": "Team Altamura"
+    },
+    {
+      "number": null,
+      "player": "43aarm",
+      "status": "loaned-out",
+      "otherClub": "Casertana"
+    },
+    {
+      "number": null,
+      "player": "aw75bk",
+      "status": "loaned-out",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": null,
+      "player": "2ydj4f",
+      "status": "loaned-out",
+      "otherClub": "Bari",
+      "otherTeam": "bari"
+    },
+    {
+      "number": null,
+      "player": "nzrefk",
+      "status": "loaned-out",
+      "otherClub": "Arezzo"
+    },
+    {
+      "number": null,
+      "player": "62yedb",
+      "status": "loaned-out",
+      "otherClub": "Pineto"
+    },
+    {
+      "number": null,
+      "player": "6q3hmk",
+      "status": "loaned-out",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    },
+    {
+      "number": null,
+      "player": "ks9sg3",
+      "status": "loaned-out",
+      "otherClub": "Ipswich Town",
+      "otherTeam": "ipswich-town"
+    },
+    {
+      "number": null,
+      "player": "hgaxm5",
+      "status": "loaned-out",
+      "otherClub": "VfL Wolfsburg",
+      "otherTeam": "wolfsburg"
+    },
+    {
+      "number": null,
+      "player": "nrbfeb",
+      "status": "loaned-out",
+      "otherClub": "Guidonia Montecelio"
+    },
+    {
+      "number": null,
+      "player": "thb2cg",
+      "status": "loaned-out",
+      "otherClub": "Pescara",
+      "otherTeam": "pescara"
+    },
+    {
+      "number": null,
+      "player": "fzyq2z",
+      "status": "loaned-out",
+      "otherClub": "Giugliano"
+    },
+    {
+      "number": null,
+      "player": "68rdcw",
+      "status": "loaned-out",
+      "otherClub": "Carrarese"
+    },
+    {
+      "number": null,
+      "player": "nrh96z",
+      "status": "loaned-out",
+      "otherClub": "Cagliari",
+      "otherTeam": "cagliari"
+    },
+    {
+      "number": null,
+      "player": "sw88j3",
+      "status": "loaned-out",
+      "otherClub": "Empoli",
+      "otherTeam": "empoli"
+    },
+    {
+      "number": null,
+      "player": "h4zm5r",
+      "status": "loaned-out",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": null,
+      "player": "myvwxt",
+      "status": "loaned-out",
+      "otherClub": "Lecce",
+      "otherTeam": "lecce"
+    }
+  ]
+}

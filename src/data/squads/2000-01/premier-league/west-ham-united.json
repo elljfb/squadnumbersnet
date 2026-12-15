@@ -1,0 +1,216 @@
+{
+  "season": "2000-01",
+  "competition": "premier-league",
+  "team": "west-ham-united",
+  "source": "https://en.wikipedia.org/wiki/2000%E2%80%9301_West_Ham_United_F.C._season",
+  "verified": false,
+  "captain": "snqcsn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "xan4be",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "5f5k6w",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "73vzg7",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "vqwsc5",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "n3e7jb",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "mdk6sq",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ktnp83",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "njcd8a",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "bny88h",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "e6hpn3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "snqcsn",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "mbvrwn",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "hfe3c9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "qx6ef9",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "2zzfk2",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "fv96nb",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "mgt7eg",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "swfs3x",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "3hw72g",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2z7qqe",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "8pg5zk",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "zzjzke",
+      "status": "squad",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    },
+    {
+      "number": 25,
+      "player": "4jqq4p",
+      "status": "squad",
+      "otherClub": "Paris Saint-Germain",
+      "otherTeam": "psg"
+    },
+    {
+      "number": 26,
+      "player": "9wyb7j",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "c6abvq",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xsjtbb",
+      "status": "squad",
+      "otherClub": "Metz",
+      "otherTeam": "metz"
+    },
+    {
+      "number": 32,
+      "player": "2rtkcq",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "53s7cs",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "rky9pg",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "g4rxyc",
+      "status": "squad"
+    },
+    {
+      "number": 45,
+      "player": "63jjp5",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "z3dyz7",
+      "status": "left",
+      "otherClub": "Blackburn Rovers",
+      "otherTeam": "blackburn-rovers"
+    },
+    {
+      "number": 15,
+      "player": "n7ch8e",
+      "status": "left",
+      "otherClub": "Leeds United",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": 28,
+      "player": "9gxexr",
+      "status": "left",
+      "otherClub": "Blackburn Rovers",
+      "otherTeam": "blackburn-rovers"
+    },
+    {
+      "number": 28,
+      "player": "nzgfty",
+      "status": "left",
+      "otherClub": "Viking"
+    },
+    {
+      "number": 30,
+      "player": "24vpsh",
+      "status": "left"
+    },
+    {
+      "number": 43,
+      "player": "pwbe7e",
+      "status": "left",
+      "otherClub": "Bristol Rovers"
+    },
+    {
+      "number": null,
+      "player": "2fykyr",
+      "status": "left",
+      "otherClub": "Liverpool",
+      "otherTeam": "liverpool"
+    }
+  ]
+}

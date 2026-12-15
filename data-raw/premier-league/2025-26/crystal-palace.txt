@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2025%E2%80%9326_Crystal_Palace_F.C._season
+# verified: false
+# captain: Dean Henderson
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Dean Henderson|GK|England|wiki=Dean Henderson
+2|Daniel Muñoz|DF|Colombia|wiki=Daniel Muñoz (footballer)
+3|Tyrick Mitchell|DF|England|wiki=Tyrick Mitchell
+5|Maxence Lacroix|DF|France|wiki=Maxence Lacroix
+6|Marc Guéhi|DF|England|wiki=Marc Guéhi
+7|Ismaïla Sarr|FW|Senegal|wiki=Ismaïla Sarr
+8|Jefferson Lerma|MF|Colombia|wiki=Jefferson Lerma
+9|Eddie Nketiah|FW|England|wiki=Eddie Nketiah
+10|Eberechi Eze|FW|England|wiki=Eberechi Eze
+10|Yéremy Pino|MF|Spain|wiki=Yéremy Pino
+11|Brennan Johnson|FW|Wales|wiki=Brennan Johnson
+12|Christantus Uche|FW|Nigeria|wiki=Christantus Uche|club=Getafe
+14|Jean-Philippe Mateta|FW|France|wiki=Jean-Philippe Mateta
+17|Nathaniel Clyne|DF|England|wiki=Nathaniel Clyne
+18|Daichi Kamada|MF|Japan|wiki=Daichi Kamada
+19|Will Hughes|MF|England|wiki=Will Hughes
+20|Adam Wharton|MF|England|wiki=Adam Wharton
+21|Romain Esse|FW|England|wiki=Romain Esse
+22|Jørgen Strand Larsen|FW|Norway|wiki=Jørgen Strand Larsen
+22|Odsonne Édouard|FW|France|wiki=Odsonne Édouard
+23|Jaydee Canvot|DF|France|wiki=Jaydee Canvot
+24|Borna Sosa|DF|Croatia|wiki=Borna Sosa
+26|Chris Richards|DF|United States|wiki=Chris Richards (soccer)
+28|Cheick Doucouré|MF|Mali|wiki=Cheick Doucouré
+29|Evann Guessand|FW|Ivory Coast|wiki=Evann Guessand|club=Aston Villa
+31|Remi Matthews|GK|England|wiki=Remi Matthews
+34|Chadi Riad|DF|Morocco|wiki=Chadi Riad
+38|Caleb Kporha|DF|England|wiki=Caleb Kporha
+42|Kaden Rodney|MF|England|wiki=Kaden Rodney
+44|Walter Benítez|GK|Argentina|wiki=Walter Benítez (footballer)
+55|Justin Devenny|MF|Northern Ireland|wiki=Justin Devenny
+59|Rio Cardines|DF|Trinidad and Tobago|wiki=Rio Cardines
+60|George King|DF|Republic of Ireland|wiki=George King (footballer, born 2007)
+72|Dean Benamar|DF|England|wiki=Dean Benamar
+73|Benjamin Casey|FW|England|wiki=Benjamin Casey
+86|Joél Drakes-Thomas|DF|England|wiki=Joél Drakes-Thomas

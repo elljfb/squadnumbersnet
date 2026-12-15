@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_SD_Huesca_season
+# verified: false
+# captain: Jorge Pulido
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Álvaro Fernández|GK|Spain|wiki=Álvaro Fernández (footballer, born 1998)
+2|Idrissa Doumbia|MF|Ivory Coast|wiki=Idrissa Doumbia|club=Sporting CP
+3|Pablo Maffeo|DF|Spain|wiki=Pablo Maffeo|club=VfB Stuttgart
+4|Pablo Insua|DF|Spain|wiki=Pablo Insua
+5|Pedro Mosquera|MF|Spain|wiki=Pedro Mosquera
+6|Sandro Ramírez|FW|Spain|wiki=Sandro Ramírez
+7|David Ferreiro|MF|Spain|wiki=David Ferreiro
+8|Eugeni|MF|Spain|wiki=Eugeni Valderrama
+9|Rafa Mir|FW|Spain|wiki=Rafa Mir|club=Wolverhampton Wanderers
+10|Sergio Gómez|MF|Spain|wiki=Sergio Gómez Martín|club=Borussia Dortmund
+11|Javi Galán|DF|Spain|wiki=Javi Galán
+12|Shinji Okazaki|FW|Japan|wiki=Shinji Okazaki
+13|Andrés Fernández|GK|Spain|wiki=Andrés Fernández (footballer, born December 1986)
+14|Jorge Pulido|DF|Spain|wiki=Jorge Pulido
+15|Javi Ontiveros|MF|Spain|wiki=Javier Ontiveros|club=Villarreal
+16|Luisinho|DF|Portugal|wiki=Luisinho (footballer, born 1985)
+17|Mikel Rico|MF|Spain|wiki=Mikel Rico
+18|Dimitris Siovas|DF|Greece|wiki=Dimitris Siovas
+19|Pedro López|DF|Spain|wiki=Pedro López Muñoz
+20|Jaime Seoane|MF|Spain|wiki=Jaime Seoane
+21|Juan Carlos|MF|Spain|wiki=Juan Carlos Real
+22|Gastón Silva|DF|Uruguay|wiki=Gastón Silva
+23|Dani Escriche|FW|Spain|wiki=Dani Escriche
+24|Borja García|MF|Spain|wiki=Borja García (footballer, born November 1990)
+25|Denis Vavro|DF|Slovakia|wiki=Denis Vavro|club=Lazio
+30|Antonio Valera|GK|Spain|wiki=Antonio Valera Salmoral
+[loaned-out]
+-|Joaquín Muñoz|MF|Spain|wiki=Joaquín Muñoz (footballer, born 1999)|club=Málaga
+-|Juan Peñaloza|FW|Colombia|wiki=Juan Peñaloza|club=Racing Ferrol
+-|Kelechi Nwakali|MF|Nigeria|wiki=Kelechi Nwakali|club=Alcorcón
+-|Ronald Gbizie|MF|Ivory Coast|wiki=Ronald Gbizie|club=Numancia

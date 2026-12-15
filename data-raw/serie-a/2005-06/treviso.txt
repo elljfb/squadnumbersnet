@@ -1,0 +1,47 @@
+# source: https://it.wikipedia.org/wiki/Treviso_Foot-Ball_Club_1993_2005-2006
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Matteo Sereni|GK|Italy|wiki=Matteo Sereni
+4|Marcello Cottafava|DF|Italy|wiki=Marcello Cottafava
+5|Francesco Parravicini|MF|Italy|wiki=Francesco Parravicini
+6|Carlos Valdez|DF|Uruguay|wiki=Carlos Valdez (footballer, born 1983)
+7|Gianni Guigou|MF|Uruguay|wiki=Gianni Guigou
+8|Jehad Muntasser|MF|Libia 1977-2011|wiki=Jehad Muntasser
+9|Blažej Vaščák|MF|Slovakia|wiki=Blažej Vaščák
+10|Luigi Beghetto|FW|Italy|wiki=Luigi Beghetto
+11|Marco Borriello|FW|Italy|wiki=Marco Borriello
+12|Stefano Dall'Acqua|FW|Italy|wiki=Stefano Dall'Acqua
+13|Daniele Lorenzini|GK|Italy
+14|Antonio Filippini|MF|Italy|wiki=Antonio Filippini
+15|Siumar Ferreira Nazaré|MF|Brazil
+16|Damien Florian|FW|Italy
+16|Fabio Roselli|MF|Italy|wiki=Fabio Roselli (footballer)
+17|Anderson|DF|Brazil
+18|Walter Baseggio|MF|Belgium|wiki=Walter Baseggio
+19|Divine Fonjock|MF|Cameroon
+20|Alberto Giuliatto|DF|Italy|wiki=Alberto Giuliatto
+21|Gustavo|DF|Brazil|wiki=Gustavo Lazzaretti
+23|Marco Mallus|DF|Italy
+24|Andrea Dossena|DF|Italy|wiki=Andrea Dossena
+25|Paolo Hernán Dellafiore|DF|Italy|wiki=Paolo Dellafiore
+25|Wilker|FW|Brazil
+26|Robert Acquafresca|FW|Italy|wiki=Robert Acquafresca
+27|Reginaldo|FW|Brazil|wiki=Reginaldo (footballer, born 1983)
+28|Pinga|MF|Brazil|wiki=Pinga (footballer, born 1981)
+29|Raffaele De Martino|MF|Italy|wiki=Raffaele De Martino
+30|Christian Maggio|MF|Italy|wiki=Christian Maggio
+30|Riccardo Gissi|MF|Italy
+31|Dino Fava Passaro|FW|Italy|wiki=Dino Fava
+33|Andrea Russotto|MF|Italy|wiki=Andrea Russotto
+34|Adriano Zancopè|GK|Italy|wiki=Adriano Zancopè
+55|William Viali|DF|Italy|wiki=William Viali
+75|Emanuele Filippini|MF|Italy|wiki=Emanuele Filippini
+-|Guillaume Valmy|DF|France
+[left]
+1|Samir Handanovič|GK|Slovenia|wiki=Samir Handanović
+7|Roberto Chiappara|MF|Italy
+11|Fabio Gallo|MF|Italy|wiki=Fabio Gallo
+22|Francesco Galeoto|DF|Italy|wiki=Francesco Galeoto
+35|Stefano Lorenzi|DF|Italy|wiki=Stefano Lorenzi

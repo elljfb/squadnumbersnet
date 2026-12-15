@@ -1,0 +1,148 @@
+{
+  "season": "1995-96",
+  "competition": "bundesliga",
+  "team": "borussia-dortmund",
+  "source": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Borussia_Dortmund_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "prw47e",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "7cjz7k",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "jkqk3v",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4hxbwj",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "v6468h",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "aqbpfh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "cfd338",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "7dkhbk",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xb2w68",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "42949v",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "k65pzd",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "24zpgp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ggwtgn",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zqwqgg",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "tjq4zb",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "425c2m",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "yzvx9q",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cn5s57",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rh8cv6",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "btv33v",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fk9pwb",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "2rwejj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "ttx6hn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xx8egw",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "9xkydf",
+      "status": "left",
+      "otherClub": "Schalke"
+    },
+    {
+      "number": 25,
+      "player": "ehg6dr",
+      "status": "left",
+      "otherClub": "Queens Park Rangers",
+      "otherTeam": "queens-park-rangers"
+    },
+    {
+      "number": 26,
+      "player": "gmhha2",
+      "status": "left",
+      "otherClub": "Hertha Berlin"
+    }
+  ]
+}

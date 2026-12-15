@@ -1,0 +1,144 @@
+{
+  "season": "2026-27",
+  "competition": "la-liga",
+  "team": "betis",
+  "source": "https://en.wikipedia.org/wiki/Real_Betis",
+  "verified": false,
+  "captain": "x4hsnt",
+  "entries": [
+    {
+      "number": 1,
+      "player": "dvnyar",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "x4hsnt",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pzhbhp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4mrz38",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "26qq63",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5v58v6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "tc7yps",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "k73d7y",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "t35bnf",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "fqkvye",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "vm6sqp",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "5gfqjb",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "whr23a",
+      "status": "squad",
+      "otherClub": "Villarreal",
+      "otherTeam": "villarreal"
+    },
+    {
+      "number": 14,
+      "player": "phg37c",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "s2pg8f",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "yg3md3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pxfg9h",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "vp7x6z",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "jb2j6e",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "n9v9da",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ahc7fq",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "3na7tg",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "3bmdnd",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "46fk52",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "836waq",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "g7c2sq",
+      "status": "loaned-out",
+      "otherClub": "Cádiz",
+      "otherTeam": "cadiz"
+    }
+  ]
+}

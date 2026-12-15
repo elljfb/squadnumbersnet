@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/Elche_CF
+# verified: false
+# captain: Pedro Bigas
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Matías Dituro|GK|Argentina|wiki=Matías Dituro
+2|Buba Sangaré|DF|Spain|wiki=Buba Sangaré
+3|Roy Revivo|DF|Israel|wiki=Roy Revivo
+4|Bambo Diaby|DF|Spain|wiki=Bambo Diaby
+5|Federico Redondo|MF|Argentina|wiki=Federico Redondo
+6|Pedro Bigas|DF|Spain|wiki=Pedro Bigas
+7|Yago Santiago|MF|Spain|wiki=Yago Santiago
+8|Marc Aguado|MF|Spain|wiki=Marc Aguado
+9|Ezequiel Ponce|FW|Argentina|wiki=Ezequiel Ponce
+10|Facundo Buonanotte|MF|Argentina|wiki=Facundo Buonanotte|club=Brighton & Hove Albion
+11|Germán Valera|MF|Spain|wiki=Germán Valera
+12|Gonzalo Villar|MF|Spain|wiki=Gonzalo Villar (footballer)
+13|Alejandro Iturbe|GK|Spain|wiki=Alejandro Iturbe
+14|Fer Niño|FW|Spain|wiki=Fer Niño
+15|Kevin Lomónaco|DF|Argentina|wiki=Kevin Lomónaco
+16|Martim Neto|MF|Portugal|wiki=Martim Neto
+17|Josan|MF|Spain|wiki=Josan (footballer)
+18|Thomas Lemar|MF|France|wiki=Thomas Lemar|club=Atlético Madrid
+19|Grady Diangana|MF|DR Congo|wiki=Grady Diangana
+20|Tete Morente|FW|Spain|wiki=Tete Morente
+21|Lucas Cepeda|FW|Chile|wiki=Lucas Cepeda
+22|Rubén Sánchez|DF|Spain|wiki=Rubén Sánchez (footballer, born 2001)
+23|Víctor Chust|DF|Spain|wiki=Víctor Chust
+24|Abiel Osorio|FW|Argentina|wiki=Abiel Osorio
+26|Matía Barzić|DF|Croatia|wiki=Matía Barzic
+29|Ali Houary|MF|Morocco|wiki=Ali Houary
+32|Adam Boayar|MF|Morocco|wiki=Adam Boayar
+47|Javi Morcillo|MF|Spain|wiki=Javi Morcillo
+[loaned-out]
+-|Axel Werner|GK|Argentina|wiki=Axel Werner|club=Rosario Central
+-|John Chetauya|DF|Spain|wiki=John Chetauya|club=Mallorca
+-|Nordin Al Lal|FW|Morocco|wiki=Nordin Al lal Milud|club=Extremadura
+-|Pablo Felipe|DF|Spain|wiki=Pablo Felipe Belda|club=Teruel
+-|Tiziano Perrotta|FW|Argentina|wiki=Tiziano Perrotta|club=Defensa y Justicia
+-|Umaru Konare|FW|Spain|wiki=Umaru Konare Tounkara|club=Ceuta

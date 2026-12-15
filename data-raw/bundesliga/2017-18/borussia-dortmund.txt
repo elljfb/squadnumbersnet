@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Borussia_Dortmund_season
+# verified: false
+# captain: Sokratis Papastathopoulos
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Roman Weidenfeller|GK|Germany|wiki=Roman Weidenfeller
+2|Dan-Axel Zagadou|DF|France|wiki=Dan-Axel Zagadou
+4|Neven Subotić|DF|Serbia|wiki=Neven Subotić
+5|Marc Bartra|DF|Spain|wiki=Marc Bartra
+7|Jadon Sancho|MF|England|wiki=Jadon Sancho
+7|Ousmane Dembélé|FW|France|wiki=Ousmane Dembélé
+8|Nuri Şahin|MF|Turkey|wiki=Nuri Şahin
+9|Andriy Yarmolenko|FW|Ukraine|wiki=Andriy Yarmolenko
+10|Mario Götze|MF|Germany|wiki=Mario Götze
+11|Marco Reus|FW|Germany|wiki=Marco Reus
+13|Raphaël Guerreiro|DF|Portugal|wiki=Raphaël Guerreiro
+14|Alexander Isak|FW|Sweden|wiki=Alexander Isak
+15|Jeremy Toljan|DF|Germany|wiki=Jeremy Toljan
+16|Manuel Akanji|DF|Switzerland|wiki=Manuel Akanji
+17|Pierre-Emerick Aubameyang|FW|Gabon|wiki=Pierre-Emerick Aubameyang
+18|Sebastian Rode|MF|Germany|wiki=Sebastian Rode
+19|Mahmoud Dahoud|MF|Germany|wiki=Mahmoud Dahoud
+20|Maximilian Philipp|FW|Germany|wiki=Maximilian Philipp
+21|André Schürrle|FW|Germany|wiki=André Schürrle
+22|Christian Pulisic|MF|United States|wiki=Christian Pulisic
+23|Shinji Kagawa|MF|Japan|wiki=Shinji Kagawa
+24|Jan-Niklas Beste|DF|Germany|wiki=Jan-Niklas Beste
+25|Sokratis Papastathopoulos|DF|Greece|wiki=Sokratis Papastathopoulos
+26|Łukasz Piszczek|DF|Poland|wiki=Łukasz Piszczek
+27|Gonzalo Castro|MF|Germany|wiki=Gonzalo Castro
+29|Marcel Schmelzer|DF|Germany|wiki=Marcel Schmelzer
+30|Felix Passlack|MF|Germany|wiki=Felix Passlack
+33|Julian Weigl|MF|Germany|wiki=Julian Weigl
+34|Jacob Larsen|MF|Denmark|wiki=Jacob Bruun Larsen
+34|Sergio Gómez|MF|Spain|wiki=Sergio Gómez Martín
+35|Dominik Reimann|GK|Germany|wiki=Dominik Reimann
+36|Ömer Toprak|DF|Turkey|wiki=Ömer Toprak
+37|Erik Durm|DF|Germany|wiki=Erik Durm
+38|Roman Bürki|GK|Switzerland|wiki=Roman Bürki
+44|Michy Batshuayi|FW|Belgium|wiki=Michy Batshuayi|club=Chelsea

@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_RB_Leipzig_season
+# verified: false
+# captain: Dominik Kaiser
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Fabio Coltorti|GK|Switzerland|wiki=Fabio Coltorti
+2|John-Patrick Strauß|MF|Philippines|wiki=John-Patrick Strauß
+3|Anthony Jung|MF|Germany|wiki=Anthony Jung|club=FC Ingolstadt
+3|Bernardo|MF|Brazil|wiki=Bernardo Fernandes da Silva Junior
+4|Willi Orbán|DF|Hungary|wiki=Willi Orbán
+5|Kyriakos Papadopoulos|DF|Greece|wiki=Kyriakos Papadopoulos
+6|Rani Khedira|MF|Germany|wiki=Rani Khedira
+7|Marcel Sabitzer|MF|Austria|wiki=Marcel Sabitzer
+8|Naby Keïta|MF|Guinea|wiki=Naby Keïta
+9|Yussuf Poulsen|FW|Denmark|wiki=Yussuf Poulsen
+10|Emil Forsberg|FW|Sweden|wiki=Emil Forsberg
+11|Timo Werner|FW|Germany|wiki=Timo Werner
+13|Stefan Ilsanker|MF|Austria|wiki=Stefan Ilsanker (footballer)
+14|Dominik Franke|DF|Germany|wiki=Dominik Franke
+15|Agyemang Diawusie|FW|Germany
+16|Lukas Klostermann|DF|Germany|wiki=Lukas Klostermann
+17|Dayot Upamecano|DF|France|wiki=Dayot Upamecano
+17|Massimo Bruno|MF|Belgium|wiki=Massimo Bruno
+17|Nils Quaschner|FW|Germany|wiki=Nils Quaschner|club=VfL Bochum
+18|Terrence Boyd|FW|United States|wiki=Terrence Boyd
+19|Oliver Burke|MF|Scotland|wiki=Oliver Burke
+20|Benno Schmitz|DF|Germany|wiki=Benno Schmitz
+21|Marius Müller|GK|Germany|wiki=Marius Müller (footballer, born 1993)
+22|Benjamin Bellot|GK|Germany|wiki=Benjamin Bellot
+23|Marcel Halstenberg|DF|Germany|wiki=Marcel Halstenberg
+24|Dominik Kaiser|MF|Germany|wiki=Dominik Kaiser
+25|Kamil Wojtkowski|MF|Poland|wiki=Kamil Wojtkowski
+25|Stefan Hierländer|MF|Austria|wiki=Stefan Hierländer
+26|Vitaly Janelt|MF|Germany
+27|Davie Selke|FW|Germany|wiki=Davie Selke
+31|Diego Demme|MF|Germany|wiki=Diego Demme
+32|Péter Gulácsi|GK|Hungary|wiki=Péter Gulácsi
+33|Marvin Compper|DF|Germany|wiki=Marvin Compper
+35|Zsolt Kalmár|MF|Hungary|wiki=Zsolt Kalmár|club=FSV Frankfurt
+36|Ken Gipson|DF|Germany|wiki=Ken Gipson
+38|Federico Palacios Martínez|FW|Germany|wiki=Federico Palacios Martínez
+39|Georg Teigl|DF|Austria|wiki=Georg Teigl
+40|Idrissa Touré|MF|Germany|wiki=Idrissa Touré
+-|Omer Damari|FW|Israel|wiki=Omer Damari|club=Maccabi Haifa

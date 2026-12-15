@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Dijon_FCO_season
+# verified: false
+# captain: Cédric Varrault
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Benjamin Leroy|GK|France|wiki=Benjamin Leroy
+2|Ádám Lang|DF|Hungary|wiki=Ádám Lang
+3|Anthony Belmonte|MF|France|wiki=Anthony Belmonte
+4|Papy Djilobodji|DF|Senegal|wiki=Papy Djilobodji
+5|Oussama Haddadi|DF|Tunisia|wiki=Oussama Haddadi
+6|Wesley Lautoa|DF|New Caledonia|wiki=Wesley Lautoa
+7|Frédéric Sammaritano|MF|France|wiki=Frédéric Sammaritano
+8|Mehdi Abeid|MF|Algeria|wiki=Mehdi Abeid
+9|Wesley Saïd|FW|France|wiki=Wesley Saïd
+11|Júlio Tavares|FW|Cape Verde|wiki=Júlio Tavares
+13|Naïm Sliti|MF|Tunisia|wiki=Naïm Sliti|club=Lille
+14|Jordan Marié|MF|France|wiki=Jordan Marié
+15|Florent Balmont|MF|France|wiki=Florent Balmont
+16|Bobby Allain|GK|France
+18|Cédric Yambéré|DF|Central African Republic|wiki=Cédric Yambéré
+19|Valentin Rosier|DF|France|wiki=Valentin Rosier
+20|Romain Amalfitano|MF|France|wiki=Romain Amalfitano
+21|Eden Massouema|MF|France|wiki=Eden Massouema
+22|Kwon Chang-hoon|MF|South Korea|wiki=Kwon Chang-hoon
+23|Vincent Rüfli|DF|Switzerland|wiki=Vincent Rüfli
+24|Dylan Bahamboula|MF|Congo|wiki=Dylan Bahamboula
+25|Arnold Bouka Moutou|DF|Congo|wiki=Arnold Bouka Moutou
+26|Fouad Chafik|DF|Morocco|wiki=Fouad Chafik
+27|Cédric Varrault|DF|France|wiki=Cédric Varrault
+28|Xeka|MF|Portugal|wiki=Xeka
+29|Benjamin Jeannot|FW|France|wiki=Benjamin Jeannot
+30|Baptiste Reynet|GK|France|wiki=Baptiste Reynet
+34|Enzo Loiodice|MF|France|wiki=Enzo Loiodice
+36|Adrián Sahibeddine|MF|France|wiki=Adrián Sahibeddine
+-|Erwan Maury|MF|France|wiki=Erwan Maury
+-|Jessy Bénet|MF|France|wiki=Jessy Bénet
+-|Mamadou Thiam|FW|Senegal|wiki=Mamadou Thiam
+[loaned-out]
+-|Charly Dutournier|FW|France|wiki=Charly Dutournier|club=Avranches
+-|Enzo Basilio|GK|France|wiki=Enzo Basilio|club=Rodez
+-|Guillaume Sarrabayrouse|MF|France|club=Colomiers

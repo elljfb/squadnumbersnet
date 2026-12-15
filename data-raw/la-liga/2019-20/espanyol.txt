@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_RCD_Espanyol_season
+# verified: false
+# captain: David López
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Andrés Prieto|GK|Spain|wiki=Andrés Prieto (footballer, born 1993)
+2|Pipa|DF|Spain|wiki=Pipa (footballer)
+3|Adrià Pedrosa|DF|Spain|wiki=Adrià Pedrosa
+4|Víctor Sánchez|MF|Spain|wiki=Víctor Sánchez (footballer, born 1987)
+5|Naldo|DF|Brazil|wiki=Naldo (footballer, born 1988)
+6|Lluís López|DF|Spain|wiki=Lluís López
+7|Borja Iglesias|FW|Spain|wiki=Borja Iglesias
+7|Wu Lei|FW|China|wiki=Wu Lei
+8|Ander Iturraspe|MF|Spain|wiki=Ander Iturraspe
+9|Facundo Ferreyra|FW|Argentina|wiki=Facundo Ferreyra|club=Benfica
+10|Sergi Darder|MF|Spain|wiki=Sergi Darder
+11|Javi Puado|FW|Spain|wiki=Javi Puado
+11|Raúl de Tomás|FW|Spain|wiki=Raúl de Tomás
+12|Jonathan Calleri|FW|Argentina|wiki=Jonathan Calleri|club=Deportivo Maldonado
+13|Diego López|GK|Spain|wiki=Diego López (footballer, born 3 November 1981)
+14|Óscar Melendo|MF|Spain|wiki=Óscar Melendo
+15|David López|MF|Spain|wiki=David López (footballer, born 1989)
+16|Javi López|DF|Spain|wiki=Javi López (footballer, born 1986)
+17|Dídac Vilà|DF|Spain|wiki=Dídac Vilà
+18|Álex Lopez|MF|Spain|wiki=Álex López (footballer, born 1997)
+18|Leandro Cabrera|DF|Uruguay|wiki=Leandro Cabrera
+19|Pablo Piatti|FW|Argentina|wiki=Pablo Piatti
+20|Bernardo Espinosa|DF|Colombia|wiki=Bernardo Espinosa|club=Girona
+21|Marc Roca|MF|Spain|wiki=Marc Roca (footballer)
+22|Matías Vargas|MF|Argentina|wiki=Matías Vargas (footballer, born 1997)
+23|Adri Embarba|FW|Spain|wiki=Adri Embarba
+23|Esteban Granero|MF|Spain|wiki=Esteban Granero
+24|Fernando Calero|DF|Spain|wiki=Fernando Calero
+25|Oier Olazábal|GK|Spain|wiki=Oier Olazábal
+26|Pol Lozano|MF|Spain|wiki=Pol Lozano
+29|Mohamed Ezzarfani|MF|Morocco|wiki=Mohamed Ezzarfani
+31|Víctor Campuzano|FW|Spain|wiki=Víctor Campuzano
+33|Nico Melamed|MF|Spain|wiki=Nico Melamed
+34|Víctor Gómez|DF|Spain|wiki=Víctor Gómez Perea
+36|Kévin Soni|MF|Cameroon|wiki=Kévin Soni
+37|Ricard Pujol|DF|Spain
+-|Sébastien Corchia|DF|France|wiki=Sébastien Corchia|club=Sevilla
+[loaned-out]
+-|Dani Ribelles|FW|Spain|wiki=Daniel Ribelles|club=Horta
+-|Ferran Brugué|FW|Spain|wiki=Ferran Brugué|club=Sant Andreu
+-|Genar Fornés|DF|Spain|wiki=Genar Fornés|club=L'Hospitalet
+-|Guillem Corominas|DF|Spain|wiki=Guillem Corominas|club=Horta
+-|Óscar Gómez|FW|Spain|wiki=Óscar Gómez Marcos|club=Pobla Mafumet

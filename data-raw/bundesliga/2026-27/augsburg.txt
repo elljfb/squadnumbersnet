@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/FC_Augsburg
+# verified: false
+# captain: Jeffrey Gouweleeuw
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Finn Dahmen|GK|Germany|wiki=Finn Dahmen
+2|Calvin Brackelmann|DF|Germany|wiki=Calvin Brackelmann
+4|Han-Noah Massengo|MF|France|wiki=Han-Noah Massengo
+5|Chrislain Matsima|DF|France|wiki=Chrislain Matsima
+6|Jeffrey Gouweleeuw|DF|Netherlands|wiki=Jeffrey Gouweleeuw
+7|Seol Young-woo|DF|South Korea|wiki=Seol Young-woo
+8|Sima Suso|MF|Germany|wiki=Sima Suso
+9|Rodrigo Ribeiro|FW|Portugal|wiki=Rodrigo Ribeiro (footballer, born 2005)
+10|Mert Kömür|MF|Germany|wiki=Mert Kömür
+11|Michael Gregoritsch|FW|Austria|wiki=Michael Gregoritsch
+14|Yannik Keitel|MF|Germany|wiki=Yannik Keitel|club=VfB Stuttgart
+15|Steve Mounié|FW|Benin|wiki=Steve Mounié
+16|Hennes Behrens|DF|Germany|wiki=Hennes Behrens
+18|Tim Breithaupt|MF|Germany|wiki=Tim Breithaupt
+19|Robin Fellhauer|MF|Germany|wiki=Robin Fellhauer
+20|Alexis Claude-Maurice|MF|France|wiki=Alexis Claude-Maurice
+21|Arijon Ibrahimović|MF|Germany|wiki=Arijon Ibrahimović|club=Bayern Munich
+22|Nediljko Labrović|GK|Croatia|wiki=Nediljko Labrović
+23|Faik Sakar|FW|Germany|wiki=Faik Sakar
+27|Marius Wolf|DF|Germany|wiki=Marius Wolf
+30|Anton Kade|MF|Germany|wiki=Anton Kade
+32|Fabian Rieder|MF|Switzerland|wiki=Fabian Rieder
+35|Juma Bah|DF|Sierra Leone|wiki=Juma Bah|club=Manchester City
+37|Tim Schnitzer|MF|Germany|wiki=Tim Schnitzer
+39|Uchenna Ogundu|FW|Nigeria|wiki=Uchenna Ogundu
+40|Noahkai Banks|DF|Germany|wiki=Noahkai Banks
+42|Mahmut Küçükşahin|MF|Turkey|wiki=Mahmut Küçükşahin
+48|Tom Wisbereit|GK|Germany|wiki=Tom Wisbereit
+[loaned-out]
+-|Aiman Dardari|FW|Luxembourg|wiki=Aiman Dardari|club=Rot-Weiss Essen
+-|Elias Saad|FW|Tunisia|wiki=Elias Saad|club=Nashville
+-|Kristijan Jakić|MF|Croatia|wiki=Kristijan Jakić|club=PAOK
+-|Kyliane Dong|FW|France|wiki=Kyliane Dong|club=Bolton Wanderers
+-|Marcel Łubik|GK|Poland|wiki=Marcel Łubik|club=Wisła Kraków
+-|Nathanaël Mbuku|FW|DR Congo|wiki=Nathanaël Mbuku|club=Sint-Truiden
+-|Yusuf Kabadayı|FW|Germany|wiki=Yusuf Kabadayı|club=Rijeka

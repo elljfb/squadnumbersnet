@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Brescia_Calcio_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Pavel Srníček|GK|Czech Republic|wiki=Pavel Srníček
+2|Aimo Diana|DF|Italy|wiki=Aimo Diana
+3|Marek Koźmiński|DF|Poland|wiki=Marek Koźmiński
+4|Fabio Petruzzi|DF|Italy|wiki=Fabio Petruzzi
+5|Andrea Pirlo|MF|Italy|wiki=Andrea Pirlo
+5|Mero|MF|Italy|wiki=Vittorio Mero
+6|Alessandro Calori|DF|Italy|wiki=Alessandro Calori
+7|Pierluigi Orlandini|MF|Italy|wiki=Pierluigi Orlandini
+8|Pierpaolo Bisoli|MF|Italy|wiki=Pierpaolo Bisoli
+9|Turkyilmaz|FW|Switzerland|wiki=Kubilay Türkyılmaz
+10|Roberto Baggio|FW|Italy|wiki=Roberto Baggio
+11|Dario Hübner|FW|Italy|wiki=Dario Hübner
+12|Luca Castellazzi|GK|Italy|wiki=Luca Castellazzi
+13|Daniele Bonera|DF|Italy|wiki=Daniele Bonera
+14|Andrés Yllana|MF|Argentina|wiki=Andrés Yllana
+15|Alejandro Correa|MF|Uruguay|wiki=Alejandro Correa
+16|Raúl Alberto González|FW|Argentina|wiki=Raúl Alberto González
+17|Emanuele Filippini|MF|Italy|wiki=Emanuele Filippini
+18|Antonio Filippini|MF|Italy|wiki=Antonio Filippini
+20|Francesco Marino|FW|Italy|wiki=Francesco Marino
+21|Filippo Galli|DF|Italy|wiki=Filippo Galli
+22|Agliardi|GK|Italy|wiki=Federico Agliardi
+23|Javorcic|MF|Croatia|wiki=Ivan Javorčić
+25|Simone Del Nero|FW|Italy|wiki=Simone Del Nero
+26|Jonathan Bachini|MF|Italy|wiki=Jonathan Bachini
+27|Igli Tare|FW|Albania|wiki=Igli Tare
+31|Massimiliano Esposito|FW|Italy|wiki=Massimiliano Esposito
+32|Roberto Guana|MF|Italy|wiki=Roberto Guana
+-|Raducioiu|FW|Romania|wiki=Florin Răducioiu

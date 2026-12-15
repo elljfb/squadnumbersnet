@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_Watford_F.C._season
+# verified: false
+# captain: Rob Page
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Alec Chamberlain|GK|England|wiki=Alec Chamberlain
+2|Des Lyttle|DF|England|wiki=Des Lyttle
+3|Peter Kennedy|DF|Northern Ireland|wiki=Peter Kennedy (footballer)
+4|Rob Page|DF|Wales|wiki=Rob Page
+5|Steve Palmer|DF|England|wiki=Steve Palmer (footballer)
+6|Paul Robinson|DF|England|wiki=Paul Robinson (footballer, born December 1978)
+7|Michel Ngonge|FW|DR Congo|wiki=Michel Ngonge
+8|Micah Hyde|MF|England|wiki=Micah Hyde (footballer)
+9|Tommy Mooney|FW|England|wiki=Tommy Mooney
+10|Richard Johnson|MF|Australia|wiki=Richard Johnson (footballer)
+11|Nick Wright|FW|England|wiki=Nick Wright (footballer, born 1975)
+12|Allan Smart|FW|Scotland|wiki=Allan Smart
+13|Chris Day|GK|England|wiki=Chris Day
+14|Nordin Wooter|MF|Netherlands|wiki=Nordin Wooter
+15|Gifton Noel-Williams|FW|England|wiki=Gifton Noel-Williams
+16|Nigel Gibbs|DF|England|wiki=Nigel Gibbs
+17|Tommy Smith|FW|England|wiki=Tommy Smith (footballer, born 1980)
+19|Clint Easton|MF|England|wiki=Clint Easton
+20|Jóhann Guðmundsson|MF|Iceland|wiki=Jóhann Birnir Guðmundsson
+21|Xavier Gravelaine|MF|France|wiki=Xavier Gravelaine
+23|Darren Ward|DF|England|wiki=Darren Ward (footballer, born 1978)
+24|Alex Bonnot|MF|France|wiki=Alex Bonnot
+24|Alexandre Bonnot|MF|France|wiki=Alexandre Bonnot
+25|Adrian Bakalli|MF|Belgium|wiki=Adrian Bakalli
+26|David Perpetuini|DF|England|wiki=David Perpetuini
+27|James Panayi|DF|England|wiki=James Panayi
+31|Steve Brooker|FW|England|wiki=Steve Brooker
+32|Mark Williams|DF|Northern Ireland|wiki=Mark Williams (footballer, born 1970)
+32|Mark Williams|MF|Northern Ireland|wiki=Mark Williams (Northern Ireland footballer)
+33|Dominic Foley|FW|Republic of Ireland|wiki=Dominic Foley
+34|Herwig Walker|GK|Austria|wiki=Herwig Walker
+35|Charlie Miller|MF|Scotland|wiki=Charlie Miller
+36|Neil Cox|DF|England|wiki=Neil Cox (footballer)
+37|Heidar Helguson|FW|Iceland|wiki=Heidar Helguson
+37|Heiðar Helguson|FW|Iceland|wiki=Heiðar Helguson
+[left]
+18|Benedict Iroha|DF|Nigeria|wiki=Benedict Iroha
+21|Keith Millen|DF|England|wiki=Keith Millen|club=Bristol City
+28|Colin Miles|DF|England|wiki=Colin Miles|club=Greenock Morton
+42|Stuart Slater|MF|England|wiki=Stuart Slater|club=Carlton SC

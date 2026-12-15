@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2018%E2%80%9319_Girona_FC_season
+# verified: false
+# captain: Álex Granell
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gorka Iraizoz|GK|Spain|wiki=Gorka Iraizoz
+2|Bernardo Espinosa|DF|Colombia|wiki=Bernardo Espinosa
+3|Johan Mojica|DF|Colombia|wiki=Johan Mojica
+4|Jonás Ramalho|DF|Spain|wiki=Jonás Ramalho
+5|Pedro Alcalá|DF|Spain|wiki=Pedro Alcalá
+6|Álex Granell|MF|Spain|wiki=Álex Granell
+7|Cristhian Stuani|FW|Uruguay|wiki=Cristhian Stuani
+8|Pere Pons|MF|Spain|wiki=Pere Pons
+9|Portu|MF|Spain|wiki=Portu
+10|Borja García|MF|Spain|wiki=Borja García (footballer, born November 1990)
+11|Aday|MF|Spain|wiki=Aday Benítez
+12|Douglas Luiz|MF|Brazil|wiki=Douglas Luiz|club=Manchester City
+13|Yassine Bounou|GK|Morocco|wiki=Yassine Bounou
+14|Raúl García|DF|Spain|wiki=Raúl García Carnero
+15|Juanpe|DF|Spain|wiki=Juanpe (footballer, born 1991)
+17|Patrick Roberts|MF|England|wiki=Patrick Roberts|club=Manchester City
+19|Anthony Lozano|FW|Honduras|wiki=Anthony Lozano
+20|Marc Muniesa|DF|Spain|wiki=Marc Muniesa
+21|Carles Planas|DF|Spain|wiki=Carles Planas
+22|Seydou Doumbia|FW|Ivory Coast|wiki=Seydou Doumbia
+23|Aleix García|MF|Spain|wiki=Aleix García|club=Manchester City
+26|Yhoan Andzouana|MF|Congo|wiki=Yhoan Andzouana
+27|Álex Pachón|FW|Spain|wiki=Alejandro Pachón Parraga
+27|Kévin Soni|FW|Senegal|wiki=Kévin Soni
+28|Èric Montes|DF|Spain
+29|Pedro Porro|MF|Spain|wiki=Pedro Porro
+30|José Aurelio Suárez|GK|Spain|wiki=José Aurelio Suárez
+34|Valery Fernández|MF|Spain|wiki=Valery Fernández
+35|Paik Seung-ho|MF|South Korea|wiki=Paik Seung-ho
+[loaned-out]
+-|Jairo Izquierdo|MF|Spain|wiki=Jairo Izquierdo|club=Cádiz
+-|Sebas Coris|MF|Spain|wiki=Sebas Coris|club=Gimnàstic

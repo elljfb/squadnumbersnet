@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_West_Bromwich_Albion_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ben Foster|GK|England|wiki=Ben Foster (footballer)
+2|Steven Reid|DF|Republic of Ireland|wiki=Steven Reid
+3|Jonas Olsson|DF|Sweden|wiki=Jonas Olsson (footballer, born 1983)
+4|Goran Popov|DF|North Macedonia|wiki=Goran Popov|club=Dynamo Kyiv
+5|Claudio Yacob|MF|Argentina|wiki=Claudio Yacob
+6|Liam Ridgewell|DF|England|wiki=Liam Ridgewell
+7|James Morrison|MF|Scotland|wiki=James Morrison (footballer)
+10|Scott Sinclair|FW|England|wiki=Scott Sinclair|club=Manchester City
+11|Chris Brunt|MF|Northern Ireland|wiki=Chris Brunt
+13|Boaz Myhill|GK|Wales|wiki=Boaz Myhill
+14|Diego Lugano|DF|Uruguay|wiki=Diego Lugano
+16|Victor Anichebe|FW|Nigeria|wiki=Victor Anichebe
+17|Graham Dorrans|MF|Scotland|wiki=Graham Dorrans
+18|Morgan Amalfitano|MF|France|wiki=Morgan Amalfitano|club=Marseille
+19|Luke Daniels|GK|England|wiki=Luke Daniels
+20|Matěj Vydra|FW|Czech Republic|wiki=Matěj Vydra|club=Udinese
+21|Youssuf Mulumbu|MF|DR Congo|wiki=Youssuf Mulumbu
+22|Zoltán Gera|MF|Hungary|wiki=Zoltán Gera
+23|Gareth McAuley|DF|Northern Ireland|wiki=Gareth McAuley
+25|Craig Dawson|DF|England|wiki=Craig Dawson
+28|Billy Jones|DF|England|wiki=Billy Jones (footballer, born 1987)
+29|Stéphane Sessègnon|MF|Benin|wiki=Stéphane Sessègnon
+33|Bradley Garmston|DF|Republic of Ireland|wiki=Bradley Garmston
+34|Kemar Roofe|FW|England|wiki=Kemar Roofe
+36|Adil Nabi|MF|England|wiki=Adil Nabi
+37|Mani O'Sullivan|MF|England|wiki=Mani O'Sullivan
+38|Saido Berahino|FW|England|wiki=Saido Berahino
+40|Liam O'Neil|DF|England|wiki=Liam O'Neil (footballer)
+41|Cameron Gayle|DF|England|wiki=Cameron Gayle
+42|Donervon Daniels|DF|Montserrat|wiki=Donervon Daniels
+44|Callam Jones|DF|England|wiki=Callam Jones
+50|Thievy Bifouma|FW|France|wiki=Thievy Bifouma|club=Espanyol
+[left]
+8|Markus Rosenberg|FW|Sweden|wiki=Markus Rosenberg|club=Malmö FF
+9|Shane Long|FW|Republic of Ireland|wiki=Shane Long|club=Hull City
+12|Lee Camp|GK|Northern Ireland|wiki=Lee Camp (footballer)|club=Bournemouth
+15|George Thorne|MF|England|wiki=George Thorne (footballer)|club=Derby County
+24|Peter Odemwingie|FW|Nigeria|wiki=Peter Odemwingie|club=Cardiff City
+30|Gabriel Tamaș|DF|Romania|wiki=Gabriel Tamaș|club=CFR Cluj
+39|Nicolas Anelka|FW|France|wiki=Nicolas Anelka

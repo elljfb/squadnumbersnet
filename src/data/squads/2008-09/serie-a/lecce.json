@@ -1,0 +1,187 @@
+{
+  "season": "2008-09",
+  "competition": "serie-a",
+  "team": "lecce",
+  "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_US_Lecce_season",
+  "verified": false,
+  "captain": "af2n99",
+  "entries": [
+    {
+      "number": 1,
+      "player": "smy3ec",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "g3sjdn",
+      "status": "squad",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 3,
+      "player": "58nxg9",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "em84kr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "e3g65t",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "af2n99",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "q2h23r",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "k34gzq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "7ga9yn",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zjv7na",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "4nnfag",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "76znet",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "7ccgg7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hzyhaz",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "hjrkry",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "j79j2s",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "rxkck5",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "f5qnb2",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "8afmca",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "yz9tnt",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rdv9c9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "mefz9w",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xy8cft",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "emh8jr",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "z7z6m5",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 35,
+      "player": "zbkdes",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 37,
+      "player": "4j849r",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "3eyabm",
+      "status": "squad"
+    },
+    {
+      "number": 41,
+      "player": "esartr",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "dcgkme",
+      "status": "squad"
+    },
+    {
+      "number": 81,
+      "player": "j3tk3z",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "r2zn93",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "4bke74",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "dw5mgs",
+      "status": "squad",
+      "otherClub": "Grasshopper"
+    }
+  ]
+}

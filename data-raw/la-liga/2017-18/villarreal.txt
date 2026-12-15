@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_Villarreal_CF_season
+# verified: false
+# captain: Bruno
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Asenjo|GK|Spain|wiki=Sergio Asenjo
+2|Mario Gaspar|DF|Spain|wiki=Mario Gaspar
+3|Álvaro|DF|Spain|wiki=Álvaro González (footballer, born 1990)
+4|Rúben Semedo|DF|Portugal|wiki=Rúben Semedo
+5|Adrián Marín|DF|Spain|wiki=Adrián Marín Gómez
+6|Víctor Ruiz|DF|Spain|wiki=Víctor Ruiz (Spanish footballer)
+7|Denis Cheryshev|MF|Russia|wiki=Denis Cheryshev
+8|Pablo Fornals|MF|Spain|wiki=Pablo Fornals
+9|Carlos Bacca|FW|Colombia|wiki=Carlos Bacca
+10|Samu Castillejo|MF|Spain|wiki=Samu Castillejo
+11|Jaume Costa|DF|Spain|wiki=Jaume Costa
+12|Salem Al-Dawsari|MF|Saudi Arabia|wiki=Salem Al-Dawsari|club=Al-Hilal
+13|Andrés Fernández|GK|Spain|wiki=Andrés Fernández (footballer, born December 1986)
+14|Manu Trigueros|MF|Spain|wiki=Manu Trigueros
+15|Enes Ünal|FW|Turkey|wiki=Enes Ünal
+16|Rodri|MF|Spain|wiki=Rodri (footballer, born 1996)
+17|Cédric Bakambu|FW|DR Congo|wiki=Cédric Bakambu
+18|Nicola Sansone|FW|Italy|wiki=Nicola Sansone
+19|Javi Fuego|MF|Spain|wiki=Javi Fuego
+20|Roberto Soriano|MF|Italy|wiki=Roberto Soriano
+21|Bruno|MF|Spain|wiki=Bruno Soriano
+22|Antonio Rukavina|DF|Serbia|wiki=Antonio Rukavina
+23|Daniele Bonera|DF|Italy|wiki=Daniele Bonera
+24|Alfred N'Diaye|MF|Senegal|wiki=Alfred N'Diaye
+24|Roger Martínez|FW|Colombia|wiki=Roger Martínez
+25|Mariano Barbosa|GK|Argentina|wiki=Mariano Barbosa
+26|Ramiro Guerra|MF|Uruguay|wiki=Ramiro Guerra Pereyra
+27|Mario González|FW|Spain|wiki=Mario González Gutiérrez
+28|Raba|MF|Spain|wiki=Dani Raba
+30|Pau Torres|DF|Spain|wiki=Pau Torres (footballer, born 1997)
+31|Ander Cantero|GK|Spain|wiki=Ander Cantero
+33|Chuca|MF|Spain|wiki=Víctor Moya Martínez
+34|Darío Poveda|FW|Spain|wiki=Darío Poveda
+35|Leo Suárez|MF|Argentina|wiki=Leonardo Suárez
+37|Pedrito|MF|Spain|wiki=Pedro Martínez García
+38|Genís Montolio|DF|Spain|wiki=Genís Montolio
+40|Manu Morlanes|MF|Spain|wiki=Manu Morlanes
+51|Sergio Lozano|MF|Spain|wiki=Sergio Lozano (footballer)

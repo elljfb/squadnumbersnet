@@ -1,0 +1,50 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Lille_OSC_season
+# verified: false
+# captain: José Fonte
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Orestis Karnezis|GK|Greece|wiki=Orestis Karnezis
+2|Zeki Çelik|DF|Turkey|wiki=Zeki Çelik
+3|Tiago Djaló|DF|Portugal|wiki=Tiago Djaló
+5|Sven Botman|DF|Netherlands|wiki=Sven Botman
+6|José Fonte|DF|Portugal|wiki=José Fonte
+7|Jonathan Bamba|FW|France|wiki=Jonathan Bamba
+8|Xeka|MF|Portugal|wiki=Xeka
+9|Jonathan David|FW|Canada|wiki=Jonathan David
+10|Jonathan Ikoné|MF|France|wiki=Jonathan Ikoné
+11|Luiz Araújo|FW|Brazil|wiki=Luiz Araújo (footballer)
+12|Yusuf Yazıcı|MF|Turkey|wiki=Yusuf Yazıcı
+15|Eugenio Pizzuto|MF|Mexico|wiki=Eugenio Pizzuto
+16|Mike Maignan|GK|France|wiki=Mike Maignan
+17|Burak Yılmaz|FW|Turkey|wiki=Burak Yılmaz
+18|Renato Sanches|MF|Portugal|wiki=Renato Sanches
+19|Isaac Lihadji|FW|France|wiki=Isaac Lihadji
+21|Benjamin André|MF|France|wiki=Benjamin André
+22|Timothy Weah|FW|United States|wiki=Timothy Weah
+23|Fadiga Ouattara|FW|France
+24|Boubakary Soumaré|MF|France|wiki=Boubakary Soumaré
+25|Adama Soumaoro|DF|France|wiki=Adama Soumaoro
+26|Jérémy Pied|DF|France|wiki=Jérémy Pied
+27|Cheikh Niasse|MF|Senegal|wiki=Cheikh Niasse
+28|Reinildo Mandava|DF|Mozambique|wiki=Reinildo Mandava
+29|Domagoj Bradarić|DF|Croatia|wiki=Domagoj Bradarić
+30|Lucas Chevalier|GK|France|wiki=Lucas Chevalier
+-|Aguibou Camara|MF|Guinea|wiki=Aguibou Camara
+[loaned-out]
+-|Adam Jakubech|GK|Slovakia|wiki=Adam Jakubech|club=Kortrijk
+-|Angel Gomes|MF|England|wiki=Angel Gomes|club=Boavista
+-|Capita|MF|Angola|wiki=Capita (footballer)|club=Mouscron
+-|Charles-Andreas Brym|FW|Canada|wiki=Charles-Andreas Brym|club=Mouscron
+-|Ciro Palmieri|FW|Italy|wiki=Ciro Palmieri|club=Fermana
+-|Darly N'Landu|MF|France|wiki=Darly N'Landu|club=Mouscron
+-|Eric Bocat|DF|France|wiki=Eric Bocat|club=Mouscron
+-|Hervé Koffi|GK|Burkina Faso|wiki=Kouakou Hervé Koffi|club=Mouscron
+-|Jean Onana|MF|Cameroon|wiki=Jean Onana|club=Mouscron
+-|Kouadio-Yves Dabila|DF|Ivory Coast|wiki=Kouadio-Yves Dabila|club=Mouscron
+-|Léo Jardim|GK|Brazil|wiki=Léo Jardim|club=Boavista
+-|Luigi Liguori|FW|Italy|wiki=Luigi Liguori|club=Lecco
+-|Rominigue Kouamé|MF|Mali|wiki=Rominigue Kouamé|club=Troyes
+-|Saad Agouzoul|DF|Morocco|wiki=Saad Agouzoul|club=Mouscron
+-|Scotty Sadzoute|DF|France|wiki=Scotty Sadzoute|club=Pau FC
+-|Show|MF|Angola|wiki=Manuel Cafumana|club=Boavista
+-|Thiago Maia|MF|Brazil|wiki=Thiago Maia|club=Flamengo

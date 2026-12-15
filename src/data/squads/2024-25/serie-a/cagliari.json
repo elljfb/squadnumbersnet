@@ -1,0 +1,139 @@
+{
+  "season": "2024-25",
+  "competition": "serie-a",
+  "team": "cagliari",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Cagliari_Calcio_season",
+  "verified": false,
+  "captain": "24jssk",
+  "entries": [
+    {
+      "number": 1,
+      "player": "bj52cc",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "pwxqqs",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "zazfw7",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gjntxt",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 9,
+      "player": "jqq4ky",
+      "status": "squad",
+      "otherClub": "Al-Gharafa"
+    },
+    {
+      "number": 10,
+      "player": "yz7bf2",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "kp9dmx",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "tsv3qt",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "s26p69",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "aq998h",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "5zd9bd",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "628est",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "mk5ydv",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 26,
+      "player": "nebr7f",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "z6s9bd",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "zew525",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "24jssk",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "frfcka",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "v6xz22",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 71,
+      "player": "fdcq2h",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "365bsg",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "73fhb6",
+      "status": "squad"
+    },
+    {
+      "number": 91,
+      "player": "f4f59d",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 97,
+      "player": "4cp8zw",
+      "status": "squad"
+    }
+  ]
+}

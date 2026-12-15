@@ -1,0 +1,34 @@
+---
+import SquadTable from './SquadTable.astro';
+import { formatDate, type Squad } from '../lib/data';
+
+interface Props {
+  squad: Squad;
+}
+const { squad } = Astro.props;
+const asOf = formatDate(squad.asOf);
+---
+<section>
+  <h2>{squad.season.label} {squad.competition.name} squad</h2>
+  <p class="notice">
+    {asOf ? <>Squad list as of {asOf}.</> : <>Date of this squad list not recorded.</>}
+    {!squad.verified && <> Not yet checked number by number against an official club source.</>}
+    {squad.source && <> <a href={squad.source} rel="nofollow noopener" target="_blank">Source</a>.</>}
+    {' '}Spotted a mistake? <a href="/contact/">Let us know</a>.
+  </p>
+  <SquadTable rows={squad.squad} />
+
+  {squad.left.length > 0 && (
+    <>
+      <h3 style="margin-top:2rem">Left during the season</h3>
+      <SquadTable rows={squad.left} kind="left" />
+    </>
+  )}
+
+  {squad.loanedOut.length > 0 && (
+    <>
+      <h3 style="margin-top:2rem">Out on loan</h3>
+      <SquadTable rows={squad.loanedOut} kind="loaned-out" />
+    </>
+  )}
+</section>

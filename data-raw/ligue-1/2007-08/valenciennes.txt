@@ -1,0 +1,30 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2007-2008_du_Valenciennes_FC
+# verified: false
+# captain: Abdeslam Ouaddou
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Nicolas Penneteau|GK|France|wiki=Nicolas Penneteau
+2|David Ducourtioux|DF|France|wiki=David Ducourtioux
+3|Guillaume Rippert|DF|France|wiki=Guillaume Rippert
+4|David Sommeil|DF|France|wiki=David Sommeil
+5|Khaled Kharroubi|MF|France|wiki=Khaled Kharroubi
+6|Abdeslam Ouaddou|DF|Morocco|wiki=Abdeslam Ouaddou
+7|Johan Audel|FW|France|wiki=Johan Audel
+8|Geoffrey Doumeng|MF|France|wiki=Geoffrey Doumeng
+9|Steve Savidan|FW|France|wiki=Steve Savidan
+10|Djamel Belmadi|MF|Algeria|wiki=Djamel Belmadi
+11|Jeovânio|MF|Brazil|wiki=Jeovânio
+12|Éric Chelle|DF|Mali|wiki=Éric Chelle
+13|Mody Traoré|DF|France|wiki=Mody Traoré
+16|Willy Grondin|GK|France|wiki=Willy Grondin
+17|Carlos Alberto Sánchez Moreno|MF|Colombia|wiki=Carlos Sánchez (footballer, born 1986)
+18|Sébastien Roudet|MF|France|wiki=Sébastien Roudet
+19|Yacine Bezzaz|MF|Algeria|wiki=Yacine Bezzaz
+20|Dame Traoré|DF|France|wiki=Dame Traoré
+21|Williams Martínez|DF|Uruguay|wiki=Williams Martínez
+23|José Saez|MF|France|wiki=José Saez
+25|Rudy Mater|DF|France|wiki=Rudy Mater
+28|Grégory Pujol|FW|France|wiki=Grégory Pujol
+29|Filip Šebo|FW|Slovakia|wiki=Filip Šebo
+30|Stéphane Coque|GK|France

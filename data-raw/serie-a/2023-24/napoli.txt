@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_SSC_Napoli_season
+# verified: false
+# captain: Amir Rrahmani
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alex Meret|GK|Italy|wiki=Alex Meret
+3|Natan|DF|Brazil|wiki=Natan (footballer, born 2001)
+4|Diego Demme|MF|Germany|wiki=Diego Demme
+5|Juan Jesus|DF|Brazil|wiki=Juan Jesus
+6|Mário Rui|DF|Portugal|wiki=Mário Rui
+7|Eljif Elmas|MF|North Macedonia|wiki=Eljif Elmas
+8|Hamed Traorè|MF|Ivory Coast|wiki=Hamed Traorè|club=Bournemouth
+9|Victor Osimhen|FW|Nigeria|wiki=Victor Osimhen
+13|Amir Rrahmani|DF|Kosovo|wiki=Amir Rrahmani
+14|Nikita Contini|GK|Italy|wiki=Nikita Contini
+16|Hubert Idasiak|GK|Poland|wiki=Hubert Idasiak
+17|Mathías Olivera|DF|Uruguay|wiki=Mathías Olivera
+18|Giovanni Simeone|FW|Argentina|wiki=Giovanni Simeone
+20|Piotr Zieliński|MF|Poland|wiki=Piotr Zieliński
+21|Matteo Politano|FW|Italy|wiki=Matteo Politano
+22|Giovanni Di Lorenzo|DF|Italy|wiki=Giovanni Di Lorenzo
+23|Alessio Zerbin|FW|Italy|wiki=Alessio Zerbin
+24|Jens Cajuste|MF|Sweden|wiki=Jens Cajuste
+26|Cyril Ngonge|FW|Belgium|wiki=Cyril Ngonge
+29|Jesper Lindstrøm|MF|Denmark|wiki=Jesper Lindstrøm
+30|Pasquale Mazzocchi|DF|Italy|wiki=Pasquale Mazzocchi
+32|Leander Dendoncker|MF|Belgium|wiki=Leander Dendoncker|club=Aston Villa
+38|Lorenzo Russo|MF|Italy
+55|Leo Skiri Østigård|DF|Norway|wiki=Leo Skiri Østigård
+59|Alessandro Zanoli|DF|Italy|wiki=Alessandro Zanoli
+68|Stanislav Lobotka|MF|Slovakia|wiki=Stanislav Lobotka
+70|Gianluca Gaetano|MF|Italy|wiki=Gianluca Gaetano
+77|Khvicha Kvaratskhelia|FW|Georgia|wiki=Khvicha Kvaratskhelia
+81|Giacomo Raspadori|FW|Italy|wiki=Giacomo Raspadori
+95|Pierluigi Gollini|GK|Italy|wiki=Pierluigi Gollini|club=Atalanta
+99|André-Frank Zambo Anguissa|MF|Cameroon|wiki=André-Frank Zambo Anguissa
+[loaned-out]
+-|Antonio Cioffi|FW|Italy|wiki=Antonio Cioffi|club=Ancona
+-|Antonio Vergara|MF|Italy|wiki=Antonio Vergara|club=Reggiana
+-|Coli Saco|MF|Mali|wiki=Coli Saco|club=Ancona
+-|Elia Caprile|GK|Italy|wiki=Elia Caprile|club=Empoli
+-|Francesco Mezzoni|DF|Italy|wiki=Francesco Mezzoni|club=Perugia
+-|Giuseppe Ambrosino|FW|Italy|wiki=Giuseppe Ambrosino|club=Catanzaro
+-|Giuseppe D'Agostino|FW|Italy|club=Picerno
+-|Lorenzo Sgarbi|FW|Italy|wiki=Lorenzo Sgarbi|club=Avellino
+-|Matteo Marchisano|MF|Italy|club=Potenza
+-|Michael Folorunsho|MF|Italy|wiki=Michael Folorunsho|club=Hellas Verona
+-|Nosa Edward Obaretin|DF|Italy|wiki=Nosa Edward Obaretin|club=Trento
+-|Walid Cheddira|FW|Morocco|wiki=Walid Cheddira|club=Frosinone

@@ -1,0 +1,33 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2004-2005_de_l'AS_Saint-%C3%89tienne
+# verified: false
+# captain: Julien Sablé
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Ronan Le Crom|GK|France|wiki=Ronan Le Crom
+3|Patrice Carteron|DF|France|wiki=Patrice Carteron
+4|Vincent Hognon|DF|France|wiki=Vincent Hognon
+5|Didier Zokora|MF|Ivory Coast|wiki=Didier Zokora
+6|Zoumana Camara|DF|France|wiki=Zoumana Camara
+7|Anthony Le Tallec|FW|France|wiki=Anthony Le Tallec
+8|David Hellebuyck|MF|France|wiki=David Hellebuyck
+9|Frédéric Piquionne|FW|France|wiki=Frédéric Piquionne
+10|Nicolas Marin|FW|France|wiki=Nicolas Marin
+11|Frédéric Mendy|FW|Senegal|wiki=Frédéric Mendy (footballer, born 1981)
+12|Javier Garrido|DF|Spain|wiki=Javier Garrido
+12|Samy Houri|MF|France|wiki=Samy Houri
+14|Pascal Feindouno|MF|Guinea|wiki=Pascal Feindouno
+15|Lamine Sakho|FW|France|wiki=Lamine Sakho
+16|Jérémie Janot|GK|France|wiki=Jérémie Janot
+18|Bafétimbi Gomis|FW|France|wiki=Bafétimbi Gomis
+20|Mickaël Citony|FW|France|wiki=Michaël Citony
+21|Mouhamadou Dabo|MF|France|wiki=Mouhamadou Dabo
+22|Fousseni Diawara|DF|Mali|wiki=Fousseni Diawara
+23|Hérita Ilunga|DF|Congo|wiki=Hérita Ilunga
+24|Loïc Perrin|MF|France|wiki=Loïc Perrin
+25|Lilian Compan|FW|France|wiki=Lilian Compan
+26|Stéphane Hernandez|DF|France|wiki=Stéphane Hernandez
+27|Julien Sablé|MF|France|wiki=Julien Sablé
+29|Abdelaziz Kamara|DF|France|wiki=Abdelaziz Kamara
+29|Alaeddine Yahia|DF|Tunisia|wiki=Alaeddine Yahia
+30|Florent Guillaud|GK|France

@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Bayer_04_Leverkusen_season
+# verified: false
+# captain: Lukas Hradecky
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Lukas Hradecky|GK|Finland|wiki=Lukas Hradecky
+3|Piero Hincapié|DF|Ecuador|wiki=Piero Hincapié
+4|Jonathan Tah|DF|Germany|wiki=Jonathan Tah
+5|Mitchel Bakker|DF|Netherlands|wiki=Mitchel Bakker
+6|Odilon Kossounou|DF|Ivory Coast|wiki=Odilon Kossounou
+7|Paulinho|FW|Brazil|wiki=Paulinho (footballer, born July 2000)
+8|Robert Andrich|MF|Germany|wiki=Robert Andrich
+9|Sardar Azmoun|FW|Iran|wiki=Sardar Azmoun
+10|Kerem Demirbay|MF|Germany|wiki=Kerem Demirbay
+11|Nadiem Amiri|MF|Germany|wiki=Nadiem Amiri
+12|Edmond Tapsoba|DF|Burkina Faso|wiki=Edmond Tapsoba
+14|Patrik Schick|FW|Czech Republic|wiki=Patrik Schick
+17|Callum Hudson-Odoi|FW|England|wiki=Callum Hudson-Odoi|club=Chelsea
+17|Joel Pohjanpalo|FW|Finland|wiki=Joel Pohjanpalo
+18|Noah Mbamba|DF|Belgium|wiki=Noah Mbamba
+19|Moussa Diaby|FW|France|wiki=Moussa Diaby
+20|Charles Aránguiz|MF|Chile|wiki=Charles Aránguiz
+21|Amine Adli|FW|France|wiki=Amine Adli
+22|Daley Sinkgraven|DF|Netherlands|wiki=Daley Sinkgraven
+23|Adam Hložek|FW|Czech Republic|wiki=Adam Hložek
+24|Timothy Fosu-Mensah|DF|Netherlands|wiki=Timothy Fosu-Mensah
+25|Exequiel Palacios|MF|Argentina|wiki=Exequiel Palacios
+27|Florian Wirtz|MF|Germany|wiki=Florian Wirtz
+28|Iker Bravo|FW|Spain|wiki=Iker Bravo
+28|Patrick Pentz|GK|Austria|wiki=Patrick Pentz
+29|Zidan Sertdemir|MF|Denmark|wiki=Zidan Sertdemir
+30|Jeremie Frimpong|DF|Netherlands|wiki=Jeremie Frimpong
+32|Ayman Azhil|MF|Morocco|wiki=Ayman Azhil
+35|Joshua Eze|MF|Germany|wiki=Joshua Eze
+36|Niklas Lomb|GK|Germany|wiki=Niklas Lomb
+38|Karim Bellarabi|FW|Germany|wiki=Karim Bellarabi
+40|Andrey Lunyov|GK|Russia|wiki=Andrey Lunyov
+[left]
+-|Gustavo Puerta|MF|Colombia|wiki=Gustavo Puerta|club=1. FC Nürnberg
+-|Lennart Grill|GK|Germany|wiki=Lennart Grill|club=Union Berlin
+-|Sadik Fofana|DF|Togo|wiki=Sadik Fofana|club=1. FC Nürnberg

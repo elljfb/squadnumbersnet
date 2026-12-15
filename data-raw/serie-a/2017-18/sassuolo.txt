@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2017%E2%80%9318_US_Sassuolo_Calcio_season
+# verified: false
+# captain: Francesco Magnanelli
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+4|Francesco Magnanelli|MF|Italy|wiki=Francesco Magnanelli
+5|Mauricio Lemos|DF|Uruguay|wiki=Mauricio Lemos
+6|Luca Mazzitelli|MF|Italy|wiki=Luca Mazzitelli
+7|Simone Missiroli|MF|Italy|wiki=Simone Missiroli
+8|Davide Biondini|MF|Italy|wiki=Davide Biondini
+10|Alessandro Matri|FW|Italy|wiki=Alessandro Matri
+11|Diego Falcinelli|FW|Italy|wiki=Diego Falcinelli
+12|Stefano Sensi|MF|Italy|wiki=Stefano Sensi
+13|Federico Peluso|DF|Italy|wiki=Federico Peluso
+14|Gianluca Scamacca|FW|Italy|wiki=Gianluca Scamacca
+15|Francesco Acerbi|DF|Italy|wiki=Francesco Acerbi
+16|Matteo Politano|FW|Italy|wiki=Matteo Politano
+17|Nicholas Pierini|FW|Italy|wiki=Nicholas Pierini
+21|Pol Lirola|DF|Spain|wiki=Pol Lirola|club=Juventus
+22|Davide Frattesi|MF|Italy|wiki=Davide Frattesi
+23|Marcello Gazzola|DF|Italy|wiki=Marcello Gazzola
+24|Edoardo Goldaniga|DF|Italy|wiki=Edoardo Goldaniga
+25|Domenico Berardi|FW|Italy|wiki=Domenico Berardi
+26|Rogério|DF|Brazil|wiki=Rogério Oliveira da Silva|club=Juventus
+28|Paolo Cannavaro|DF|Italy|wiki=Paolo Cannavaro
+29|Francesco Cassata|MF|Italy|wiki=Francesco Cassata
+30|Khouma Babacar|FW|Senegal|wiki=Khouma Babacar
+32|Alfred Duncan|MF|Ghana|wiki=Alfred Duncan
+39|Cristian Dell'Orco|DF|Italy|wiki=Cristian Dell'Orco
+47|Andrea Consigli|GK|Italy|wiki=Andrea Consigli
+55|Timo Letschert|DF|Netherlands|wiki=Timo Letschert
+70|Leonardo Marson|GK|Italy|wiki=Leonardo Marson|club=Palermo
+76|Giacomo Satalino|GK|Italy|wiki=Giacomo Satalino
+79|Gianluca Pegolo|GK|Italy|wiki=Gianluca Pegolo
+90|Antonino Ragusa|FW|Italy|wiki=Antonino Ragusa
+98|Claud Adjapong|DF|Italy|wiki=Claud Adjapong

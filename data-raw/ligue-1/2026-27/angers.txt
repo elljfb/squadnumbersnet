@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/Angers_SCO
+# verified: false
+# captain: Haris Belkebla
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Anthony Lopes|GK|Portugal|wiki=Anthony Lopes
+2|Carlens Arcus|DF|Haiti|wiki=Carlens Arcus
+4|Ousmane Camara|DF|Mali|wiki=Ousmane Camara (footballer, born 2003)
+6|Louis Mouton|MF|France|wiki=Louis Mouton
+7|Usman Simbakoli|FW|Central African Republic|wiki=Usman Simbakoli
+8|Branco van den Boomen|MF|Netherlands|wiki=Branco van den Boomen
+9|Prosper Peter|FW|France|wiki=Prosper Peter
+10|Amine Sbaï|FW|Morocco|wiki=Amine Sbaï
+11|Harouna Djibirin|FW|Cameroon|wiki=Harouna Djibirin
+14|Yassin Belkhdim|MF|Morocco|wiki=Yassin Belkhdim
+16|Melvin Zinga|GK|Congo|wiki=Melvin Zinga
+17|Joseph Kalulu|DF|France|wiki=Joseph Kalulu
+18|Jim Allevinah|FW|Gabon|wiki=Jim Allevinah
+19|Amine El Ouazzani|FW|Morocco|wiki=Amine El Ouazzani|club=Braga
+20|Marius Louër|DF|France|wiki=Marius Louër
+21|Jordan Lefort|DF|Mauritania|wiki=Jordan Lefort
+24|Emmanuel Biumla|DF|France|wiki=Emmanuel Biumla
+26|Anthony Bermont|FW|France|wiki=Anthony Bermont|club=Lens
+27|Lilian Raolisoa|DF|France|wiki=Lilian Raolisoa
+34|Maël Gernigon|DF|France|wiki=Maël Gernigon
+36|Bané Diatta|MF|France
+37|Jules Bouffandeau|MF|France
+40|Oumar Pona|GK|Mali|wiki=Oumar Pona
+93|Haris Belkebla|MF|Algeria|wiki=Haris Belkebla
+[loaned-out]
+-|Dan Sinaté|DF|Mali|wiki=Dan Sinaté|club=Amiens
+-|Lanroy Machine|FW|France|wiki=Lanroy Machine|club=Heerenveen
+-|Marius Courcoul|MF|France|wiki=Marius Courcoul|club=RAAL La Louvière

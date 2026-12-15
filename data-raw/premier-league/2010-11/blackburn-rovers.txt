@@ -1,0 +1,32 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Blackburn_Rovers_F.C._season
+# verified: false
+# captain: Christopher Samba
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Paul Robinson|GK|England|wiki=Paul Robinson (footballer, born 1979)
+2|Jermaine Jones|MF|United States|wiki=Jermaine Jones|club=Schalke 04
+3|Martin Olsson|DF|Sweden|wiki=Martin Olsson
+4|Christopher Samba|DF|Congo|wiki=Christopher Samba
+5|Gaël Givet|DF|France|wiki=Gaël Givet
+6|Ryan Nelsen|DF|New Zealand|wiki=Ryan Nelsen
+7|Brett Emerton|MF|Australia|wiki=Brett Emerton
+8|David Dunn|MF|England|wiki=David Dunn
+9|Nikola Kalinić|FW|Croatia|wiki=Nikola Kalinić (footballer)
+10|Mauro Formica|MF|Argentina|wiki=Mauro Formica
+11|Vince Grella|MF|Australia|wiki=Vince Grella
+12|Morten Gamst Pedersen|MF|Norway|wiki=Morten Gamst Pedersen
+13|Mark Bunn|GK|England|wiki=Mark Bunn (English footballer)
+15|Steven Nzonzi|MF|France|wiki=Steven Nzonzi
+17|Keith Andrews|MF|Republic of Ireland|wiki=Keith Andrews (footballer)
+18|Roque Santa Cruz|FW|Paraguay|wiki=Roque Santa Cruz|club=Manchester City
+20|Rubén Rochina|FW|Spain|wiki=Rubén Rochina
+21|Benjani|FW|Zimbabwe|wiki=Benjani Mwaruwari
+23|David Hoilett|FW|Canada|wiki=David Hoilett
+26|Hérold Goulon|MF|France|wiki=Hérold Goulon
+27|Míchel Salgado|DF|Spain|wiki=Míchel Salgado
+28|Phil Jones|DF|England|wiki=Phil Jones (footballer, born 1992)
+30|Jason Roberts|FW|Grenada|wiki=Jason Roberts (footballer)
+31|Grant Hanley|DF|Scotland|wiki=Grant Hanley
+33|Josh Morris|DF|England|wiki=Josh Morris (English footballer)
+36|Michael Potts|MF|England|wiki=Michael Potts (footballer)
+41|Mame Biram Diouf|FW|Senegal|wiki=Mame Biram Diouf|club=Manchester United

@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_VfL_Wolfsburg_season
+# verified: false
+# captain: Diego Benaglio
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Diego Benaglio|GK|Switzerland|wiki=Diego Benaglio
+2|Patrick Ochs|DF|Germany|wiki=Patrick Ochs
+3|Nicklas Bendtner|FW|Denmark|wiki=Nicklas Bendtner
+4|Marcel Schäfer|DF|Germany|wiki=Marcel Schäfer
+5|Timm Klose|DF|Switzerland|wiki=Timm Klose
+6|Slobodan Medojević|MF|Serbia|wiki=Slobodan Medojević
+7|Daniel Caligiuri|MF|Germany|wiki=Daniel Caligiuri
+8|Vieirinha|MF|Portugal|wiki=Vieirinha
+9|Ivan Perišić|MF|Croatia|wiki=Ivan Perišić
+10|Aaron Hunt|MF|Germany|wiki=Aaron Hunt
+11|Ivica Olić|FW|Croatia|wiki=Ivica Olić
+12|Bas Dost|FW|Netherlands|wiki=Bas Dost
+14|Kevin De Bruyne|MF|Belgium|wiki=Kevin De Bruyne
+15|Christian Träsch|DF|Germany|wiki=Christian Träsch
+17|André Schürrle|FW|Germany|wiki=André Schürrle
+19|Junior Malanda|MF|Belgium|wiki=Junior Malanda
+20|Max Grün|GK|Germany|wiki=Max Grün
+21|Patrick Drewes|GK|Germany|wiki=Patrick Drewes
+22|Luiz Gustavo|MF|Brazil|wiki=Luiz Gustavo
+23|Josuha Guilavogui|MF|France|wiki=Josuha Guilavogui|club=Atlético Madrid
+24|Sebastian Jung|DF|Germany|wiki=Sebastian Jung
+25|Naldo|DF|Brazil|wiki=Naldo (footballer, born 1982)
+26|Felipe|DF|Brazil|wiki=Felipe Aliste Lopes
+27|Maximilian Arnold|MF|Germany|wiki=Maximilian Arnold
+28|Mateusz Klich|MF|Poland|wiki=Mateusz Klich
+29|Zhang Xizhe|MF|China|wiki=Zhang Xizhe
+30|Paul Seguin|MF|Germany|wiki=Paul Seguin
+31|Robin Knoche|DF|Germany|wiki=Robin Knoche
+34|Ricardo Rodríguez|DF|Switzerland|wiki=Ricardo Rodríguez (footballer)
+37|Moritz Sprenger|DF|Germany|wiki=Moritz Sprenger
+-|Fagner|DF|Brazil|wiki=Fagner Conserva Lemos
+-|Václav Pilař|MF|Czech Republic|wiki=Václav Pilař

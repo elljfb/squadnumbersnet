@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Chelsea_F.C._season
+# verified: false
+# captain: Marcel Desailly
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ed de Goey|GK|Netherlands|wiki=Ed de Goey
+2|Christian Panucci|DF|Italy|wiki=Christian Panucci
+3|Celestine Babayaro|DF|Nigeria|wiki=Celestine Babayaro
+5|Frank Leboeuf|DF|France|wiki=Frank Leboeuf
+6|Marcel Desailly|DF|France|wiki=Marcel Desailly
+7|Winston Bogarde|DF|Netherlands|wiki=Winston Bogarde
+8|Gus Poyet|MF|Uruguay|wiki=Gus Poyet
+9|Jimmy Floyd Hasselbaink|FW|Netherlands|wiki=Jimmy Floyd Hasselbaink
+10|Slaviša Jokanović|MF|FR Yugoslavia|wiki=Slaviša Jokanović
+11|Dennis Wise|MF|England|wiki=Dennis Wise
+12|Mario Stanić|FW|Croatia|wiki=Mario Stanić
+13|Kevin Hitchcock|GK|England|wiki=Kevin Hitchcock
+14|Graeme Le Saux|DF|England|wiki=Graeme Le Saux
+15|Mario Melchiot|DF|Netherlands|wiki=Mario Melchiot
+16|Roberto Di Matteo|MF|Italy|wiki=Roberto Di Matteo
+17|Albert Ferrer|MF|Spain|wiki=Albert Ferrer
+18|Gabriele Ambrosetti|MF|Italy|wiki=Gabriele Ambrosetti
+19|Pierre Issa|DF|South Africa|wiki=Pierre Issa|club=Marseille
+19|Tore André Flo|FW|Norway|wiki=Tore André Flo
+20|Jody Morris|MF|England|wiki=Jody Morris
+21|Bernard Lambourde|DF|France|wiki=Bernard Lambourde
+22|Eiður Guðjohnsen|FW|Iceland|wiki=Eiður Guðjohnsen
+23|Carlo Cudicini|GK|Italy|wiki=Carlo Cudicini
+24|Samuele Dalla Bona|MF|Italy|wiki=Samuele Dalla Bona
+25|Gianfranco Zola|FW|Italy|wiki=Gianfranco Zola
+26|John Terry|DF|England|wiki=John Terry
+27|Rati Aleksidze|FW|Georgia|wiki=Rati Aleksidze
+28|Danny Slatter|DF|Wales
+30|Jesper Grønkjær|FW|Denmark|wiki=Jesper Grønkjær
+31|Mark Bosnich|GK|Australia|wiki=Mark Bosnich
+32|Mikael Forssell|FW|Finland|wiki=Mikael Forssell
+34|Jon Harley|DF|England|wiki=Jon Harley
+36|Leon Knight|FW|England|wiki=Leon Knight
+37|Mark Nicholls|FW|England|wiki=Mark Nicholls (footballer)|club=Colchester United
+39|Rob Wolleaston|MF|England|wiki=Rob Wolleaston
+[left]
+4|Jes Høgh|DF|Denmark|wiki=Jes Høgh
+30|Emerson Thome|DF|Brazil|wiki=Emerson Thome|club=Sunderland
+33|Luca Percassi|DF|Italy|wiki=Luca Percassi|club=Monza

@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_AFC_Bournemouth_season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Travers|GK|Republic of Ireland|wiki=Mark Travers
+2|Ryan Fredericks|DF|England|wiki=Ryan Fredericks
+3|Jack Stephens|DF|England|wiki=Jack Stephens (footballer)
+4|Lewis Cook|MF|England|wiki=Lewis Cook (footballer, born 1997)
+5|Lloyd Kelly|DF|England|wiki=Lloyd Kelly
+6|Chris Mepham|DF|Wales|wiki=Chris Mepham
+7|David Brooks|MF|Wales|wiki=David Brooks (footballer)
+8|Jefferson Lerma|MF|Colombia|wiki=Jefferson Lerma
+9|Dominic Solanke|FW|England|wiki=Dominic Solanke
+10|Ryan Christie|MF|Scotland|wiki=Ryan Christie
+11|Dango Ouattara|MF|Burkina Faso|wiki=Dango Ouattara
+11|Emiliano Marcondes|MF|Denmark|wiki=Emiliano Marcondes
+13|Neto|GK|Brazil|wiki=Neto (footballer, born 1989)
+14|Joe Rothwell|MF|England|wiki=Joe Rothwell
+15|Adam Smith|DF|England|wiki=Adam Smith (footballer, born 1991)
+16|Marcus Tavernier|MF|England|wiki=Marcus Tavernier
+17|Jack Stacey|DF|England|wiki=Jack Stacey
+18|Jamal Lowe|FW|Jamaica|wiki=Jamal Lowe
+18|Matías Viña|DF|Uruguay|wiki=Matías Viña
+19|Junior Stanislas|MF|England|wiki=Junior Stanislas
+20|Siriki Dembélé|MF|Scotland|wiki=Siriki Dembélé
+21|Kieffer Moore|FW|Wales|wiki=Kieffer Moore
+22|Ben Pearson|MF|England|wiki=Ben Pearson (footballer)
+22|Hamed Traorè|MF|Ivory Coast|wiki=Hamed Traorè
+23|James Hill|MF|England|wiki=James Hill (footballer, born 2002)
+24|Antoine Semenyo|FW|Ghana|wiki=Antoine Semenyo
+25|Marcos Senesi|DF|Argentina|wiki=Marcos Senesi
+27|Illia Zabarnyi|DF|Ukraine|wiki=Illia Zabarnyi
+29|Philip Billing|MF|Denmark|wiki=Philip Billing
+32|Jaidon Anthony|FW|England|wiki=Jaidon Anthony
+33|Jordan Zemura|DF|Zimbabwe|wiki=Jordan Zemura
+35|Owen Bevan|MF|Wales|wiki=Owen Bevan
+38|Christian Saydee|FW|England|wiki=Christian Saydee
+43|Ben Greenwood|DF|Republic of Ireland
+44|Brooklyn Genesini|DF|England|wiki=Brooklyn Genesini
+49|Dominic Sadi|MF|England|wiki=Dominic Sadi

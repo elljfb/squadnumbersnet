@@ -1,0 +1,60 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Juventus_FC_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gianluigi Buffon|GK|Italy|wiki=Gianluigi Buffon
+2|Lúcio|DF|Brazil|wiki=Lúcio
+3|Giorgio Chiellini|DF|Italy|wiki=Giorgio Chiellini
+4|Martín Cáceres|DF|Uruguay|wiki=Martín Cáceres
+6|Paul Pogba|MF|France|wiki=Paul Pogba
+7|Simone Pepe|MF|Italy|wiki=Simone Pepe
+8|Claudio Marchisio|MF|Italy|wiki=Claudio Marchisio
+9|Mirko Vučinić|FW|Montenegro|wiki=Mirko Vučinić
+11|Paolo De Ceglie|DF|Italy|wiki=Paolo De Ceglie
+12|Sebastian Giovinco|FW|Italy|wiki=Sebastian Giovinco
+13|Federico Peluso|DF|Italy|wiki=Federico Peluso
+15|Andrea Barzagli|DF|Italy|wiki=Andrea Barzagli
+17|Nicklas Bendtner|FW|Denmark|wiki=Nicklas Bendtner
+18|Nicolas Anelka|FW|France|wiki=Nicolas Anelka
+19|Leonardo Bonucci|DF|Italy|wiki=Leonardo Bonucci
+20|Simone Padoin|MF|Italy|wiki=Simone Padoin
+21|Andrea Pirlo|MF|Italy|wiki=Andrea Pirlo
+22|Kwadwo Asamoah|MF|Ghana|wiki=Kwadwo Asamoah
+23|Arturo Vidal|MF|Chile|wiki=Arturo Vidal
+24|Emanuele Giaccherini|MF|Italy|wiki=Emanuele Giaccherini
+26|Stephan Lichtsteiner|DF|Switzerland|wiki=Stephan Lichtsteiner
+27|Fabio Quagliarella|FW|Italy|wiki=Fabio Quagliarella
+30|Marco Storari|GK|Italy|wiki=Marco Storari
+32|Alessandro Matri|FW|Italy|wiki=Alessandro Matri
+33|Mauricio Isla|MF|Chile|wiki=Mauricio Isla
+34|Rubinho|GK|Brazil|wiki=Rubinho (footballer)
+39|Luca Marrone|MF|Italy|wiki=Luca Marrone
+[loaned-out]
+-|Alberto Gallinetta|GK|Italy|wiki=Alberto Gallinetta|club=Parma
+-|Alberto Masi|DF|Italy|wiki=Alberto Masi|club=Ternana
+-|Carlo Ilari|MF|Italy|wiki=Carlo Ilari|club=Ascoli
+-|Fausto Rossi|MF|Italy|wiki=Fausto Rossi (footballer)|club=Brescia
+-|Felipe Melo|MF|Brazil|wiki=Felipe Melo|club=Galatasaray
+-|Francesco Anacoura|GK|Italy|wiki=Francesco Anacoura|club=Parma
+-|Francesco Margiotta|FW|Italy|wiki=Francesco Margiotta|club=Carrarese
+-|Gabriel Appelt Pires|MF|Brazil|wiki=Gabriel Appelt Pires|club=Pro Vercelli
+-|Jorge Andrés Martínez|MF|Uruguay|wiki=Jorge Andrés Martínez|club=CFR Cluj
+-|Leonardo Spinazzola|FW|Italy|wiki=Leonardo Spinazzola|club=Empoli
+-|Luca Del Papa|FW|Italy|wiki=Luca Del Papa|club=Pescara
+-|Manolo Gabbiadini|FW|Italy|wiki=Manolo Gabbiadini|club=Atalanta
+-|Manuel Giandonato|MF|Italy|wiki=Manuel Giandonato|club=Vicenza
+-|Marcel Büchel|MF|Austria|wiki=Marcel Büchel|club=Siena
+-|Marco Costantino|GK|Italy|wiki=Marco Costantino|club=Vallée d’Aoste
+-|Marco Motta|DF|Italy|wiki=Marco Motta|club=Bologna
+-|Matteo Liviero|DF|Italy|wiki=Matteo Liviero|club=Perugia
+-|Nazzareno Belfasti|DF|Italy|wiki=Nazzareno Belfasti|club=Modena
+-|Nicola Leali|GK|Italy|wiki=Nicola Leali|club=Virtus Lanciano
+-|Niko Bianconi|FW|Italy|wiki=Niko Bianconi|club=Vicenza
+-|Ouasim Bouy|MF|Netherlands|wiki=Ouasim Bouy|club=Brescia
+-|Prince-Désir Gouano|DF|France|wiki=Prince-Désir Gouano|club=Vicenza
+-|Raffaele Alcibiade|DF|Italy|wiki=Raffaele Alcibiade|club=Honvéd
+-|Raffaele Bianco|MF|Italy|wiki=Raffaele Bianco|club=Carpi
+-|Reto Ziegler|MF|Switzerland|wiki=Reto Ziegler|club=Fenerbahçe
+-|Richmond Boakye|FW|Ghana|wiki=Richmond Boakye|club=Genoa
+-|Salvatore D'Elia|DF|Italy|wiki=Salvatore D'Elia|club=Venezia
+-|Timothy Nocchi|GK|Italy|wiki=Timothy Nocchi|club=Juve Stabia

@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Hamburger_SV_season
+# verified: false
+# captain: David Jarolím
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Frank Rost|GK|Germany|wiki=Frank Rost
+3|David Rozehnal|DF|Czech Republic|wiki=David Rozehnal
+4|Bastian Reinhardt|DF|Germany|wiki=Bastian Reinhardt
+5|Joris Mathijsen|DF|Netherlands|wiki=Joris Mathijsen
+6|Dennis Aogo|DF|Germany|wiki=Dennis Aogo
+7|Marcell Jansen|DF|Germany|wiki=Marcell Jansen
+8|Zé Roberto|DF|Brazil|wiki=Zé Roberto
+9|Paolo Guerrero|FW|Peru|wiki=Paolo Guerrero
+10|Mladen Petrić|FW|Croatia|wiki=Mladen Petrić
+11|Eljero Elia|MF|Netherlands|wiki=Eljero Elia
+12|Wolfgang Hesl|GK|Germany|wiki=Wolfgang Hesl
+13|Robert Tesche|MF|Germany|wiki=Robert Tesche
+14|David Jarolím|MF|Czech Republic|wiki=David Jarolím
+15|Piotr Trochowski|MF|Germany|wiki=Piotr Trochowski
+16|Marcus Berg|FW|Sweden|wiki=Marcus Berg
+17|Jérôme Boateng|DF|Germany|wiki=Jérôme Boateng
+18|Romeo Castelen|MF|Netherlands|wiki=Romeo Castelen
+19|Tolgay Arslan|MF|Turkey|wiki=Tolgay Arslan
+20|Guy Demel|DF|Ivory Coast|wiki=Guy Demel
+21|Jonathan Pitroipa|MF|Burkina Faso|wiki=Jonathan Pitroipa
+22|Ruud van Nistelrooy|FW|Netherlands|wiki=Ruud van Nistelrooy
+24|Christian Groß|MF|Germany|wiki=Christian Groß
+25|Tomás Rincón|MF|Venezuela|wiki=Tomás Rincón
+27|Sören Bertram|MF|Germany|wiki=Sören Bertram
+29|Tom Mickel|GK|Germany|wiki=Tom Mickel
+30|Collin Benjamin|MF|Namibia|wiki=Collin Benjamin
+31|Maximilian Beister|FW|Germany|wiki=Maximilian Beister
+32|Henrik Dettman|DF|Germany|wiki=Henrik Dettmann (footballer)
+33|Miroslav Štěpánek|DF|Czech Republic|wiki=Miroslav Štěpánek (footballer)
+34|Kai-Fabian Schulz|DF|Germany|wiki=Kai-Fabian Schulz
+35|Tunay Torun|FW|Turkey|wiki=Tunay Torun
+36|Hanno Behrens|MF|Germany|wiki=Hanno Behrens
+[left]
+2|Alex Silva|DF|Brazil|wiki=Alex Sandro da Silva|club=São Paulo
+22|Eric Maxim Choupo-Moting|FW|Cameroon|wiki=Eric Maxim Choupo-Moting|club=Nürnberg
+28|Mickaël Tavares|MF|Senegal|wiki=Mickaël Tavares|club=Nürnberg
+32|Änis Ben-Hatira|MF|Germany|wiki=Änis Ben-Hatira|club=MSV Duisburg

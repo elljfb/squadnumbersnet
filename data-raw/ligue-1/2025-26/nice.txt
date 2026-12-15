@@ -1,0 +1,43 @@
+# source: https://it.wikipedia.org/wiki/Olympique_Gymnaste_Club_de_Nice_C%C3%B4te_d'Azur_2025-2026
+# verified: false
+# captain: Dante
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+2|Ali Abdi|DF|Tunisia|wiki=Ali Abdi (footballer)
+4|Dante|DF|Brazil|wiki=Dante (footballer)
+5|Mohamed Abdel Monem|DF|Egypt|wiki=Mohamed Abdelmonem
+6|Hicham Boudaoui|MF|Algeria|wiki=Hicham Boudaoui
+8|Morgan Sanson|MF|France|wiki=Morgan Sanson
+10|Sofiane Diop|MF|France|wiki=Sofiane Diop
+11|Elye Wahi|FW|France|wiki=Elye Wahi
+20|Tom Louchet|FW|France|wiki=Tom Louchet
+21|Isak Jansson|FW|Sweden|wiki=Isak Jansson
+22|Tanguy Ndombele|MF|France|wiki=Tanguy Ndombele
+23|Gabin Bernardeau|MF|France|wiki=Gabin Bernardeau
+24|Charles Vanhoutte|MF|Belgium|wiki=Charles Vanhoutte
+25|Momo Cho|FW|France|wiki=Mohamed-Ali Cho
+26|Melvin Bard|DF|France|wiki=Melvin Bard
+28|Juma Bah|DF|Sierra Leone|wiki=Juma Bah
+30|Bartosz Żelazowski|GK|Poland
+31|Maxime Dupé|GK|France|wiki=Maxime Dupé
+32|Kaïl Boudache|FW|France|wiki=Kaïl Boudache
+33|Antoine Mendy|DF|France|wiki=Antoine Mendy (footballer)
+37|Kojo Peprah Oppong|DF|Ghana|wiki=Kojo Peprah Oppong
+39|Djibril Coulibaly|MF|France
+41|Everton|MF|France
+44|Amidou Doumbouya|DF|France
+47|Tiago Gouveia|FW|Portugal|wiki=Tiago Gouveia
+55|Youssouf Ndayishimiye|DF|Burundi|wiki=Youssouf Ndayishimiye
+64|Moïse Bombito|DF|Canada|wiki=Moïse Bombito
+88|Yehvann Diouf|GK|Senegal|wiki=Yehvann Diouf
+90|Kevin Carlos|FW|Spain|wiki=Kevin Carlos
+92|Jonathan Clauss|DF|France|wiki=Jonathan Clauss
+99|Salis Abdul Samed|MF|Ghana|wiki=Salis Abdul Samed
+[left]
+7|Jérémie Boga|FW|Ivory Coast|wiki=Jérémie Boga
+8|Pablo Rosario|MF|Netherlands|wiki=Pablo Rosario
+9|Terem Moffi|FW|Nigeria|wiki=Terem Moffi
+14|Bilal Brahimi|FW|Algeria|wiki=Bilal Brahimi
+19|Badredine Bouanani|FW|Algeria|wiki=Badredine Bouanani
+49|Bernard Nguene|FW|Cameroon|wiki=Bernard Nguene

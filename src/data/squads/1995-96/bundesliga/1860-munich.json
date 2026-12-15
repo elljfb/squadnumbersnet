@@ -1,0 +1,159 @@
+{
+  "season": "1995-96",
+  "competition": "bundesliga",
+  "team": "1860-munich",
+  "source": "https://en.wikipedia.org/wiki/1995%E2%80%9396_TSV_1860_Munich_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "3zxpmw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "nvh4z7",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8s5k62",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "b6k2be",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "46c74h",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "2qc7e6",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5xcwjx",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "qzy83z",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "bqdbdv",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "r33bvd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "w5hnr7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "s5wb7e",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "scge9m",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "cqmzkz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "7a5646",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "3fr62b",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "fabm7x",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fwssst",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "7wphb3",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "e2rbnh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ynwqa8",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "m33fa5",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xd5x6y",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "7vpben",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "8gz834",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "ety4cd",
+      "status": "left",
+      "otherClub": "Wolfsburg"
+    },
+    {
+      "number": 18,
+      "player": "ft2fm2",
+      "status": "left",
+      "otherClub": "KFC Uerdingen",
+      "otherTeam": "kfc-uerdingen"
+    },
+    {
+      "number": 22,
+      "player": "9e5y5m",
+      "status": "left",
+      "otherClub": "Wolfsburg"
+    },
+    {
+      "number": 25,
+      "player": "9ep2p9",
+      "status": "left",
+      "otherClub": "İstanbulspor"
+    }
+  ]
+}

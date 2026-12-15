@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Borussia_Dortmund_season
+# verified: false
+# captain: Marco Reus
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Gregor Kobel|GK|Switzerland|wiki=Gregor Kobel
+2|Mateu Morey|DF|Spain|wiki=Mateu Morey
+4|Soumaila Coulibaly|DF|France|wiki=Soumaïla Coulibaly (footballer, born 2003)
+5|Dan-Axel Zagadou|DF|France|wiki=Dan-Axel Zagadou
+6|Thomas Delaney|MF|Denmark|wiki=Thomas Delaney
+7|Giovanni Reyna|MF|United States|wiki=Giovanni Reyna
+8|Mahmoud Dahoud|MF|Germany|wiki=Mahmoud Dahoud
+9|Erling Haaland|FW|Norway|wiki=Erling Haaland
+10|Thorgan Hazard|MF|Belgium|wiki=Thorgan Hazard
+11|Marco Reus|FW|Germany|wiki=Marco Reus
+13|Raphaël Guerreiro|DF|Portugal|wiki=Raphaël Guerreiro
+14|Nico Schulz|DF|Germany|wiki=Nico Schulz
+15|Mats Hummels|DF|Germany|wiki=Mats Hummels
+16|Manuel Akanji|DF|Switzerland|wiki=Manuel Akanji
+18|Youssoufa Moukoko|FW|Germany|wiki=Youssoufa Moukoko
+19|Julian Brandt|MF|Germany|wiki=Julian Brandt
+20|Reinier|MF|Brazil|wiki=Reinier Jesus Carvalho|club=Real Madrid
+21|Donyell Malen|FW|Netherlands|wiki=Donyell Malen
+22|Jude Bellingham|MF|England|wiki=Jude Bellingham
+23|Emre Can|MF|Germany|wiki=Emre Can
+24|Thomas Meunier|MF|Belgium|wiki=Thomas Meunier
+25|Luca Unbehaun|GK|Germany|wiki=Luca Unbehaun
+27|Steffen Tigges|FW|Germany|wiki=Steffen Tigges
+28|Axel Witsel|MF|Belgium|wiki=Axel Witsel
+29|Marcel Schmelzer|DF|Germany|wiki=Marcel Schmelzer
+30|Felix Passlack|MF|Germany|wiki=Felix Passlack
+32|Abdoulaye Kamara|MF|Guinea|wiki=Abdoulaye Kamara
+34|Marin Pongračić|DF|Croatia|wiki=Marin Pongračić|club=VfL Wolfsburg
+35|Marwin Hitz|GK|Switzerland|wiki=Marwin Hitz
+36|Ansgar Knauff|FW|Germany|wiki=Ansgar Knauff
+36|Tom Rothe|DF|Germany|wiki=Tom Rothe
+37|Lion Semić|DF|Germany|wiki=Lion Semić
+37|Tobias Raschl|MF|Germany|wiki=Tobias Raschl
+38|Roman Bürki|GK|Switzerland|wiki=Roman Bürki
+39|Marius Wolf|MF|Germany|wiki=Marius Wolf
+40|Stefan Drljača|GK|Germany|wiki=Stefan Drljača
+43|Jamie Bynoe-Gittens|FW|England|wiki=Jamie Bynoe-Gittens
+44|Immanuel Pherai|MF|Netherlands|wiki=Immanuel Pherai
+45|Lennard Maloney|DF|United States|wiki=Lennard Maloney
+46|Marco Pašalić|FW|Croatia|wiki=Marco Pašalić
+47|Antonios Papadopoulos|MF|Germany|wiki=Antonios Papadopoulos (footballer)

@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2002%E2%80%9303_Sunderland_A.F.C._season
+# verified: false
+# captain: Michael Gray
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Thomas Sørensen|GK|Denmark|wiki=Thomas Sørensen
+2|Stephen Wright|DF|England|wiki=Stephen Wright (English footballer)
+3|Michael Gray|DF|England|wiki=Michael Gray (footballer)
+4|Claudio Reyna|MF|United States|wiki=Claudio Reyna
+5|Phil Babb|DF|Republic of Ireland|wiki=Phil Babb
+6|Emerson Thome|DF|Brazil|wiki=Emerson Thome
+7|Matt Piper|MF|England|wiki=Matt Piper
+7|Matthew Piper|MF|England|wiki=Matthew Piper
+8|Gavin McCann|MF|England|wiki=Gavin McCann
+9|Tore André Flo|FW|Norway|wiki=Tore André Flo
+10|Kevin Phillips|FW|England|wiki=Kevin Phillips (footballer)
+11|Kevin Kilbane|MF|Republic of Ireland|wiki=Kevin Kilbane
+12|Joachim Björklund|DF|Sweden|wiki=Joachim Björklund
+14|Thomas Butler|MF|Republic of Ireland|wiki=Thomas Butler (footballer)
+15|David Bellion|FW|France|wiki=David Bellion
+16|Jason McAteer|MF|Republic of Ireland|wiki=Jason McAteer
+17|Jody Craddock|DF|England|wiki=Jody Craddock
+18|Darren Williams|DF|England|wiki=Darren Williams
+19|Kevin Kyle|FW|Scotland|wiki=Kevin Kyle
+20|Stefan Schwarz|MF|Sweden|wiki=Stefan Schwarz
+21|Paul Thirlwell|MF|England|wiki=Paul Thirlwell
+22|Stanislav Varga|DF|Slovakia|wiki=Stanislav Varga
+22|Talal El Karkouri|DF|Morocco|wiki=Talal El Karkouri|club=Paris Saint-Germain
+23|Nicolás Medina|MF|Argentina|wiki=Nicolás Medina
+24|Sean Thornton|MF|Republic of Ireland|wiki=Sean Thornton
+25|Ben Clark|DF|England|wiki=Ben Clark (footballer, born 1983)
+26|Thomas Myhre|GK|Norway|wiki=Thomas Myhre
+27|George McCartney|DF|Northern Ireland|wiki=George McCartney (footballer)
+28|John Oster|MF|Wales|wiki=John Oster
+29|Chris Black|MF|England|wiki=Chris Black (footballer)
+29|Niall Quinn|FW|Republic of Ireland|wiki=Niall Quinn
+30|Jürgen Macho|GK|Austria|wiki=Jürgen Macho
+31|Marcus Stewart|FW|England|wiki=Marcus Stewart
+32|Michael Proctor|FW|England|wiki=Michael Proctor (footballer)
+33|Julio Arca|DF|Argentina|wiki=Julio Arca
+34|Mark Rossiter|DF|Republic of Ireland|wiki=Mark Rossiter
+36|Richie Ryan|MF|Republic of Ireland|wiki=Richie Ryan (footballer)
+37|Jonjo Dickman|MF|England|wiki=Jonjo Dickman
+40|Mart Poom|GK|Estonia|wiki=Mart Poom
+[left]
+22|Bernt Haas|DF|Switzerland|wiki=Bernt Haas|club=Basel

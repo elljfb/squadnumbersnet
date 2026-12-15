@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Liverpool_F.C._season
+# verified: false
+# captain: Steven Gerrard
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+3|Steve Finnan|DF|Republic of Ireland|wiki=Steve Finnan
+4|Sami Hyypiä|DF|Finland|wiki=Sami Hyypiä
+5|Daniel Agger|DF|Denmark|wiki=Daniel Agger
+6|John Arne Riise|DF|Norway|wiki=John Arne Riise
+7|Harry Kewell|MF|Australia|wiki=Harry Kewell
+8|Steven Gerrard|MF|England|wiki=Steven Gerrard
+9|Fernando Torres|FW|Spain|wiki=Fernando Torres
+10|Andriy Voronin|FW|Ukraine|wiki=Andriy Voronin
+11|Yossi Benayoun|MF|Israel|wiki=Yossi Benayoun
+12|Fábio Aurélio|DF|Brazil|wiki=Fábio Aurélio
+14|Xabi Alonso|MF|Spain|wiki=Xabi Alonso
+15|Peter Crouch|FW|England|wiki=Peter Crouch
+16|Jermaine Pennant|MF|England|wiki=Jermaine Pennant
+17|Álvaro Arbeloa|DF|Spain|wiki=Álvaro Arbeloa
+18|Dirk Kuyt|FW|Netherlands|wiki=Dirk Kuyt
+19|Ryan Babel|FW|Netherlands|wiki=Ryan Babel
+20|Javier Mascherano|MF|Argentina|wiki=Javier Mascherano
+21|Lucas|MF|Brazil|wiki=Lucas Leiva
+22|Mohamed Sissoko|MF|Mali|wiki=Mohamed Sissoko
+23|Jamie Carragher|DF|England|wiki=Jamie Carragher
+25|Pepe Reina|GK|Spain|wiki=Pepe Reina
+30|Charles Itandje|GK|France|wiki=Charles Itandje
+33|Sebastián Leto|MF|Argentina|wiki=Sebastián Leto
+34|Jay Spearing|MF|England|wiki=Jay Spearing
+35|Ray Putterill|MF|England|wiki=Ray Putterill
+36|Ryan Flynn|MF|Scotland|wiki=Ryan Flynn (footballer)
+37|Martin Škrtel|DF|Slovakia|wiki=Martin Škrtel
+38|Craig Lindfield|FW|England|wiki=Craig Lindfield
+39|Stephen Darby|DF|England|wiki=Stephen Darby
+40|David Martin|GK|England|wiki=David Martin (footballer, born 1986)
+42|Nabil El Zhar|FW|Morocco|wiki=Nabil El Zhar
+45|Mikel San José|DF|Spain|wiki=Mikel San José
+46|Jack Hobbs|DF|England|wiki=Jack Hobbs (footballer)
+47|Damien Plessis|MF|France|wiki=Damien Plessis
+48|Emiliano Insúa|DF|Argentina|wiki=Emiliano Insúa
+[left]
+44|Robbie Threlfall|DF|England|wiki=Robbie Threlfall

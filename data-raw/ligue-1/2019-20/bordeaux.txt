@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2019%E2%80%9320_FC_Girondins_de_Bordeaux_season
+# verified: false
+# captain: Benoît Costil
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Benoît Costil|GK|France|wiki=Benoît Costil
+3|Pablo|DF|Brazil|wiki=Pablo Nascimento Castro
+3|Pablo|DF|Brazil|wiki=Pablo (footballer, born June 1991)
+4|Mexer|DF|Mozambique|wiki=Mexer
+5|Otávio|MF|Brazil|wiki=Otávio Henrique Santos
+6|Laurent Koscielny|DF|France|wiki=Laurent Koscielny
+7|Jimmy Briand|FW|France|wiki=Jimmy Briand
+8|Aurélien Tchouaméni|MF|France|wiki=Aurélien Tchouaméni
+8|Rubén Pardo|MF|Spain|wiki=Rubén Pardo (footballer)
+9|Josh Maja|FW|Nigeria|wiki=Josh Maja
+10|Samuel Kalu|FW|Nigeria|wiki=Samuel Kalu
+11|François Kamano|FW|Guinea|wiki=François Kamano
+12|Nicolas de Préville|FW|France|wiki=Nicolas de Préville
+14|Vukašin Jovanović|DF|Serbia|wiki=Vukašin Jovanović (footballer, born 1996)
+16|Gaëtan Poussin|GK|France|wiki=Gaëtan Poussin
+17|Youssef Aït Bennasser|MF|Morocco|wiki=Youssef Aït Bennasser|club=Monaco
+18|Hwang Ui-jo|FW|South Korea|wiki=Hwang Ui-jo
+19|Yacine Adli|MF|France|wiki=Yacine Adli
+20|Youssouf Sabaly|DF|Senegal|wiki=Youssouf Sabaly
+23|Loris Benito|DF|Switzerland|wiki=Loris Benito
+24|Albert Lottin|MF|France|wiki=Albert Lottin
+25|Enock Kwateng|DF|France|wiki=Enock Kwateng
+26|Toma Bašić|MF|Croatia|wiki=Toma Bašić
+28|Rémi Oudin|FW|France|wiki=Rémi Oudin
+29|Maxime Poundjé|DF|France|wiki=Maxime Poundjé
+30|Davy Rouyard|GK|France
+34|David Cardoso|DF|MAC|wiki=David Cardoso
+42|Jonathan Cafú|FW|Brazil|wiki=Jonathan Cafú
+44|Paul Baysse|DF|France|wiki=Paul Baysse
+-|Naoufel Khacef|DF|Algeria|wiki=Naoufel Khacef
+[loaned-out]
+-|Aaron Boupendza|FW|Gabon|wiki=Aaron Boupendza|club=Feirense
+-|Alexandre Lauray|DF|France|wiki=Alexandre Lauray|club=Dunkerque
+-|Alexandre Mendy|FW|France|wiki=Alexandre Mendy (footballer, born 1994)|club=Brest
+-|Ibrahim Diarra|FW|France|club=Créteil
+-|Michaël Nilor|FW|France|club=Avranches
+-|Over Mandanda|GK|France|club=Créteil
+-|Paul Bernardoni|GK|France|wiki=Paul Bernardoni|club=Nîmes
+-|Raoul Bellanova|DF|Italy|wiki=Raoul Bellanova|club=Atalanta
+-|Yassine Benrahou|MF|Morocco|wiki=Yassine Benrahou|club=Nîmes

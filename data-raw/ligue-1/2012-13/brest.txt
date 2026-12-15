@@ -1,0 +1,38 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2012-2013_du_Stade_brestois_29
+# verified: false
+# captain: Ahmed Kantari
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Alexis Thébaux|GK|France|wiki=Alexis Thébaux
+3|Tripy Makonda|DF|France|wiki=Tripy Makonda
+4|Johan Martial|DF|France|wiki=Johan Martial
+5|Bernard Mendy|DF|France|wiki=Bernard Mendy
+6|Bruno Grougi|MF|France|wiki=Bruno Grougi
+7|Jonathan Ayité|FW|Togo|wiki=Jonathan Ayité
+8|Ismaël Traoré|DF|Ivory Coast|wiki=Ismaël Traoré
+9|Magaye Gueye|FW|France|wiki=Magaye Gueye
+10|Larsen Touré|FW|Guinea|wiki=Larsen Touré
+11|Richard Soumah|MF|Guinea|wiki=Richard Soumah
+12|Paul Baysse|DF|France|wiki=Paul Baysse
+13|Abel Khaled|MF|Algeria|wiki=Abel Khaled
+14|Alexandre Alphonse|FW|Guadeloupe|wiki=Alexandre Alphonse
+15|Florian Lejeune|DF|France|wiki=Florian Lejeune
+16|Lionel Cappone|GK|France|wiki=Lionel Cappone
+17|Adama Ba|FW|Mauritania|wiki=Adama Ba
+18|Florian Raspentino|FW|Algeria|wiki=Florian Raspentino
+19|Benoît Lesoimier|MF|France|wiki=Benoît Lesoimier
+20|Geoffrey Dernis|MF|France|wiki=Geoffrey Dernis
+21|Brahim Ferradj|DF|Algeria|wiki=Brahim Ferradj
+22|Ousmane Coulibaly|DF|Mali|wiki=Ousmane Coulibaly
+23|Charlison Benschop|FW|Netherlands|wiki=Charlison Benschop
+24|Ahmed Kantari|DF|Morocco|wiki=Ahmed Kantari
+25|Kamel Chafni|MF|Morocco|wiki=Kamel Chafni
+26|Abdoulwhaid Sissoko|MF|Mali|wiki=Abdoul Sissoko
+27|Mario Lička|MF|Czech Republic|wiki=Mario Lička
+28|Timothée Dieng|DF|France
+29|André Auras|MF|Senegal|wiki=André Auras
+30|Joan Hartock|GK|France|wiki=Joan Hartock
+33|Florian Julien|MF|France
+34|Brendan Chardonnet|DF|France|wiki=Brendan Chardonnet
+40|Mathieu Kervestin|GK|France

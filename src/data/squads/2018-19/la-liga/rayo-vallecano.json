@@ -1,0 +1,204 @@
+{
+  "season": "2018-19",
+  "competition": "la-liga",
+  "team": "rayo-vallecano",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Rayo_Vallecano_season",
+  "verified": false,
+  "captain": "kvvv54",
+  "entries": [
+    {
+      "number": 1,
+      "player": "anbfwr",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "vp67jc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4d7y8e",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 5,
+      "player": "xqgrdn",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "e4hazm",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "qt2vgf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fe9an7",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jdyb5k",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ac4npq",
+      "status": "squad",
+      "otherClub": "Real Madrid",
+      "otherTeam": "real-madrid"
+    },
+    {
+      "number": 10,
+      "player": "hq4gmt",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "kvvv54",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "t3wrh4",
+      "status": "squad",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 13,
+      "player": "brkzex",
+      "status": "squad",
+      "otherClub": "Gimnàstic",
+      "otherTeam": "gimnastic"
+    },
+    {
+      "number": 14,
+      "player": "w243ea",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "sqa2ae",
+      "status": "squad",
+      "otherClub": "Betis"
+    },
+    {
+      "number": 15,
+      "player": "8gkkba",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "a29w3s",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "sg4kv4",
+      "status": "squad",
+      "otherClub": "Tigres"
+    },
+    {
+      "number": 18,
+      "player": "c7qn73",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "fb9nza",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "ey6b5c",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "8mpfrb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fr2k6c",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "fzfg5z",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "fmbj3e",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rxchyk",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "bx4h2y",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "sv749k",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "s93fcw",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "vgrygr",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "cx3fz2",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "tqvrmm",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7mdk37",
+      "status": "loaned-out",
+      "otherClub": "Deportivo Fabril"
+    },
+    {
+      "number": null,
+      "player": "c6t8zk",
+      "status": "loaned-out",
+      "otherClub": "Antequera"
+    },
+    {
+      "number": null,
+      "player": "99te62",
+      "status": "loaned-out",
+      "otherClub": "Recreativo"
+    },
+    {
+      "number": null,
+      "player": "4cb8g2",
+      "status": "loaned-out",
+      "otherClub": "Barakaldo"
+    }
+  ]
+}

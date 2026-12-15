@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_CA_Osasuna_season
+# verified: false
+# captain: Patxi Puñal
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Asier Riesgo|GK|Spain|wiki=Asier Riesgo
+2|Marc Bertrán|DF|Spain|wiki=Marc Bertrán Vilanova
+3|Rubén|DF|Spain|wiki=Rubén González Rocha
+4|Miguel Flaño|DF|Spain|wiki=Miguel Flaño
+5|Lolo|DF|Spain|wiki=Manuel Ortiz Toribio
+6|Miguel de las Cuevas|MF|Spain|wiki=Miguel de las Cuevas|club=Sporting
+7|Kike Sola|FW|Spain|wiki=Enrique Sola
+8|Masoud Shojaei|MF|Iran|wiki=Masoud Shojaei
+9|Emiliano Armenteros|MF|Argentina|wiki=Emiliano Armenteros
+10|Patxi Puñal|MF|Spain|wiki=Francisco Puñal
+11|Anthony Annan|MF|Ghana|wiki=Anthony Annan
+12|Joseba Llorente|FW|Spain|wiki=Joseba Llorente
+13|Andrés|GK|Spain|wiki=Andrés Fernández Moreno
+14|Alejandro Arribas|DF|Spain|wiki=Alejandro Arribas
+15|Oier|DF|Spain|wiki=Oier Sanjurjo
+16|Álvaro Cejudo|MF|Spain|wiki=Álvaro Cejudo
+17|Nino|FW|Spain|wiki=Nino (footballer, born 1980)
+18|Manuel Onwu|FW|Spain|wiki=Manuel Onwu
+19|Nano|MF|Spain|wiki=Fernando Macedo da Silva
+20|Francisco Silva|MF|Chile|wiki=Francisco Silva (footballer, born 1986)
+21|Roberto Torres|MF|Spain|wiki=Roberto Torres Morales
+22|David Timor|MF|Spain|wiki=David Timor
+23|Raoul Loé|MF|France|wiki=Raoul Cédric Loé
+24|Damià|DF|Spain|wiki=Damià Abella
+25|Ricardo|GK|Spain|wiki=Ricardo López Felipe
+-|Sisi|MF|Spain|wiki=Sisinio González Martínez

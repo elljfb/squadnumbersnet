@@ -1,0 +1,246 @@
+{
+  "season": "2023-24",
+  "competition": "la-liga",
+  "team": "sevilla",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Sevilla_FC_season",
+  "verified": false,
+  "captain": "ccwdkr",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mne9rp",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "3ctfpx",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "q5xh8d",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "8fe747",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "rg66b8",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "eq7aq9",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tkbqwt",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "q6brjv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5kgb2x",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "954hc7",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2aztgg",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "78bw48",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 10,
+      "player": "amkmb2",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8cy9se",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "8yk4k6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "6enfpk",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "eyrzs9",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "njprgt",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "99d5zb",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "fytkk4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "ccwdkr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "jgrwsy",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "h4vh7z",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "cf2bkd",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "tppk4b",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "dsydcz",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "fv6rzx",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "hbg3dv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7dhx77",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "35eegp",
+      "status": "squad",
+      "otherClub": "Leicester City",
+      "otherTeam": "leicester-city"
+    },
+    {
+      "number": 25,
+      "player": "c3mk2g",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "sbtvqm",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ysr9cp",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "b9ajr8",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "f62g96",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "vg3ak8",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "j9n8y8",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "bwqknm",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 46,
+      "player": "ch54n5",
+      "status": "squad",
+      "otherClub": "Manchester United",
+      "otherTeam": "manchester-united"
+    },
+    {
+      "number": null,
+      "player": "sbqjq9",
+      "status": "loaned-out",
+      "otherClub": "Getafe",
+      "otherTeam": "getafe"
+    },
+    {
+      "number": null,
+      "player": "6z3rec",
+      "status": "loaned-out",
+      "otherClub": "Anderlecht"
+    },
+    {
+      "number": null,
+      "player": "kyeyja",
+      "status": "loaned-out",
+      "otherClub": "Tenerife",
+      "otherTeam": "tenerife"
+    },
+    {
+      "number": null,
+      "player": "n5bj2j",
+      "status": "loaned-out",
+      "otherClub": "Getafe",
+      "otherTeam": "getafe"
+    },
+    {
+      "number": null,
+      "player": "73mmtf",
+      "status": "loaned-out",
+      "otherClub": "Anderlecht"
+    }
+  ]
+}

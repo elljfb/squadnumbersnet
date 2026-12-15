@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_SV_Werder_Bremen_season
+# verified: false
+# captain: Torsten Frings
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Tim Wiese|GK|Germany|wiki=Tim Wiese
+2|Sebastian Boenisch|DF|Germany|wiki=Sebastian Boenisch
+3|Petri Pasanen|DF|Finland|wiki=Petri Pasanen
+4|Naldo|DF|Brazil|wiki=Naldo (footballer, born 1982)
+6|Tim Borowski|MF|Germany|wiki=Tim Borowski
+8|Clemens Fritz|DF|Germany|wiki=Clemens Fritz
+9|Markus Rosenberg|FW|Sweden|wiki=Markus Rosenberg
+10|Marko Marin|MF|Germany|wiki=Marko Marin
+11|Mesut Özil|MF|Germany|wiki=Mesut Özil
+14|Aaron Hunt|MF|Germany|wiki=Aaron Hunt
+15|Sebastian Prödl|DF|Austria|wiki=Sebastian Prödl
+16|Aymen Abdennour|DF|Tunisia|wiki=Aymen Abdennour|club=Étoile du Sahel
+17|Said Husejinović|MF|Bosnia and Herzegovina|wiki=Said Husejinović
+19|Sandro Wagner|FW|Germany|wiki=Sandro Wagner
+20|Daniel Jensen|MF|Denmark|wiki=Daniel Jensen
+21|Sebastian Mielitz|GK|Germany|wiki=Sebastian Mielitz
+22|Torsten Frings|MF|Germany|wiki=Torsten Frings
+23|Hugo Almeida|FW|Portugal|wiki=Hugo Almeida
+24|Claudio Pizarro|FW|Peru|wiki=Claudio Pizarro
+25|Peter Niemeyer|MF|Germany|wiki=Peter Niemeyer
+27|Niklas Andersen|DF|Germany|wiki=Niklas Andersen
+29|Per Mertesacker|DF|Germany|wiki=Per Mertesacker
+30|Márkó Futács|FW|Hungary|wiki=Márkó Futács
+31|Kevin Artmann|MF|Germany|wiki=Kevin Artmann
+32|José-Alex Ikeng|MF|Germany|wiki=José-Alex Ikeng
+33|Christian Vander|GK|Germany|wiki=Christian Vander (footballer)
+41|Dominik Schmidt|DF|Germany|wiki=Dominik Schmidt
+42|Felix Wiedwald|GK|Germany|wiki=Felix Wiedwald
+43|Pascal Testroet|FW|Germany|wiki=Pascal Testroet
+44|Philipp Bargfrede|MF|Germany|wiki=Philipp Bargfrede
+45|Timo Perthel|DF|Germany|wiki=Timo Perthel
+46|Onur Ayık|MF|Turkey|wiki=Onur Ayık
+[left]
+5|Duško Tošić|DF|Serbia|wiki=Duško Tošić
+7|Jurica Vranješ|MF|Croatia|wiki=Jurica Vranješ|club=Gençlerbirliği
+18|Boubacar Sanogo|FW|Ivory Coast|wiki=Boubacar Sanogo|club=Saint-Étienne
+34|Martin Harnik|FW|Austria|wiki=Martin Harnik|club=Fortuna Düsseldorf
+39|Marcelo Moreno|FW|Bolivia|wiki=Marcelo Martins Moreno|club=Shakhtar Donetsk
+47|Torsten Oehrl|FW|Germany|wiki=Torsten Oehrl|club=Fortuna Düsseldorf

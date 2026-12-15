@@ -1,0 +1,51 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_Crystal_Palace_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Julián Speroni|GK|Argentina|wiki=Julián Speroni
+2|Joel Ward|DF|England|wiki=Joel Ward (footballer)
+3|Adrian Mariappa|DF|Jamaica|wiki=Adrian Mariappa
+4|Brede Hangeland|DF|Norway|wiki=Brede Hangeland
+5|Paddy McCarthy|DF|Republic of Ireland|wiki=Paddy McCarthy
+6|Scott Dann|DF|England|wiki=Scott Dann
+7|Yannick Bolasie|MF|DR Congo|wiki=Yannick Bolasie
+8|Adlène Guedioura|MF|Algeria|wiki=Adlène Guedioura
+9|Kevin Doyle|FW|Republic of Ireland|wiki=Kevin Doyle (footballer)
+9|Yaya Sanogo|FW|France|wiki=Yaya Sanogo
+10|Fraizer Campbell|FW|England|wiki=Fraizer Campbell
+11|Wilfried Zaha|MF|England|wiki=Wilfried Zaha
+12|Stuart O'Keefe|MF|England|wiki=Stuart O'Keefe
+13|Wayne Hennessey|GK|Wales|wiki=Wayne Hennessey
+14|Jerome Thomas|MF|England|wiki=Jerome Thomas
+15|Mile Jedinak|MF|Australia|wiki=Mile Jedinak
+16|Dwight Gayle|FW|England|wiki=Dwight Gayle
+17|Andrew Johnson|FW|England|wiki=Andrew Johnson (English footballer)
+17|Glenn Murray|FW|England|wiki=Glenn Murray
+18|James McArthur|MF|Scotland|wiki=James McArthur
+19|Zeki Fryers|DF|England|wiki=Zeki Fryers
+20|Jonathan Williams|MF|Wales|wiki=Jonathan Williams (footballer)
+21|Jerome Williams|DF|England|wiki=Jerome Williams (footballer)
+22|Jack Hunt|DF|England|wiki=Jack Hunt (footballer)
+22|Jordon Mutch|MF|England|wiki=Jordon Mutch
+23|Shola Ameobi|FW|Nigeria|wiki=Shola Ameobi
+24|Lee Chung-yong|MF|South Korea|wiki=Lee Chung-yong
+25|Barry Bannan|MF|Scotland|wiki=Barry Bannan
+26|Chris Kettings|GK|Scotland|wiki=Chris Kettings
+27|Damien Delaney|DF|Republic of Ireland|wiki=Damien Delaney
+28|Joe Ledley|MF|Wales|wiki=Joe Ledley
+29|Marouane Chamakh|FW|Morocco|wiki=Marouane Chamakh
+32|Kwesi Appiah|FW|Ghana|wiki=Kwesi Appiah
+34|Martin Kelly|DF|England|wiki=Martin Kelly (footballer)
+35|Owen Garvan|MF|Republic of Ireland|wiki=Owen Garvan
+36|Hiram Boateng|MF|England|wiki=Hiram Boateng
+37|Sullay Kaikai|MF|England|wiki=Sullay Kaikai
+38|Jake Gray|FW|England|wiki=Jake Gray (footballer)
+40|Pape Souaré|DF|Senegal|wiki=Pape Souaré
+42|Jason Puncheon|MF|England|wiki=Jason Puncheon
+45|Ryan Inniss|DF|England|wiki=Ryan Inniss
+-|Alex Wynter|DF|England|wiki=Alex Wynter
+-|Jimmy Kébé|MF|Mali|wiki=Jimmy Kébé
+-|Kyle De Silva|MF|England|wiki=Kyle De Silva
+-|Lewis Price|GK|Wales|wiki=Lewis Price
+-|Peter Ramage|DF|England|wiki=Peter Ramage
+-|Stephen Dobbie|FW|Scotland|wiki=Stephen Dobbie

@@ -1,0 +1,261 @@
+{
+  "season": "2022-23",
+  "competition": "la-liga",
+  "team": "atletico-madrid",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Atl%C3%A9tico_Madrid_season",
+  "verified": false,
+  "captain": "y2wnab",
+  "entries": [
+    {
+      "number": 1,
+      "player": "akgavr",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "y2wnab",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "2r53k4",
+      "status": "squad",
+      "otherClub": "Tottenham Hotspur",
+      "otherTeam": "tottenham-hotspur"
+    },
+    {
+      "number": 4,
+      "player": "tgf5tw",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "n7b4hs",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "qmtb2a",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jyzf2n",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "35646x",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "4wwc63",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xvmrr8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "vk593m",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "2dfe4t",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "nswa3s",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "dds58e",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "hn6c3q",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "dhcaq3",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "7fjhc5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "namhcf",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bmppsq",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9vnf52",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "65tyb4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rcbp2s",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "j9zsxr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "wea8ck",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "dbwtrd",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xnrrpe",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "9gf4eg",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "vysx95",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "sgkdeb",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "tt66j9",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9hqxwc",
+      "status": "loaned-out",
+      "otherClub": "Tenerife",
+      "otherTeam": "tenerife"
+    },
+    {
+      "number": null,
+      "player": "jrm5f9",
+      "status": "loaned-out",
+      "otherClub": "Córdoba",
+      "otherTeam": "cordoba"
+    },
+    {
+      "number": null,
+      "player": "aj94sc",
+      "status": "loaned-out",
+      "otherClub": "Atlético Ottawa"
+    },
+    {
+      "number": null,
+      "player": "atm8fb",
+      "status": "loaned-out",
+      "otherClub": "Andorra"
+    },
+    {
+      "number": null,
+      "player": "838hvv",
+      "status": "loaned-out",
+      "otherClub": "Zaragoza",
+      "otherTeam": "zaragoza"
+    },
+    {
+      "number": null,
+      "player": "x6arjm",
+      "status": "loaned-out",
+      "otherClub": "Ibiza"
+    },
+    {
+      "number": null,
+      "player": "mk8k7w",
+      "status": "loaned-out",
+      "otherClub": "Atlético San Luis"
+    },
+    {
+      "number": null,
+      "player": "pt44pb",
+      "status": "loaned-out",
+      "otherClub": "Osasuna",
+      "otherTeam": "osasuna"
+    },
+    {
+      "number": null,
+      "player": "qppys2",
+      "status": "loaned-out",
+      "otherClub": "Badajoz"
+    },
+    {
+      "number": null,
+      "player": "pxfg9h",
+      "status": "loaned-out",
+      "otherClub": "Girona",
+      "otherTeam": "girona"
+    },
+    {
+      "number": null,
+      "player": "kwcsf8",
+      "status": "loaned-out",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": null,
+      "player": "ce7n2h",
+      "status": "loaned-out",
+      "otherClub": "Rayo Vallecano",
+      "otherTeam": "rayo-vallecano"
+    },
+    {
+      "number": null,
+      "player": "shkt9w",
+      "status": "loaned-out",
+      "otherClub": "Atlético Ottawa"
+    },
+    {
+      "number": null,
+      "player": "3njrjx",
+      "status": "loaned-out",
+      "otherClub": "Zaragoza",
+      "otherTeam": "zaragoza"
+    },
+    {
+      "number": null,
+      "player": "rbp26a",
+      "status": "loaned-out",
+      "otherClub": "Las Palmas",
+      "otherTeam": "las-palmas"
+    }
+  ]
+}

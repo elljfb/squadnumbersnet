@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_ES_Troyes_AC_season
+# verified: false
+# captain: Adil Rami
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Mateusz Lis|GK|Poland|wiki=Mateusz Lis|club=Southampton
+2|Jackson Porozo|DF|Ecuador|wiki=Jackson Porozo
+3|Thierno Baldé|DF|France|wiki=Thierno Baldé
+4|Erik Palmer-Brown|DF|United States|wiki=Erik Palmer-Brown
+6|Rominigue Kouamé|MF|Mali|wiki=Rominigue Kouamé
+7|Mama Baldé|FW|Guinea-Bissau|wiki=Mama Baldé
+8|Lucien Agoumé|MF|France|wiki=Lucien Agoumé|club=Inter Milan
+9|Iké Ugbo|FW|Canada|wiki=Iké Ugbo
+10|Florian Tardieu|MF|France|wiki=Florian Tardieu
+11|Rony Lopes|MF|Portugal|wiki=Rony Lopes|club=Sevilla
+12|Abdu Conté|DF|Portugal|wiki=Abdu Conté
+14|Jeff Reine-Adélaïde|MF|France|wiki=Jeff Reine-Adélaïde|club=Lyon
+15|Ante Palaversa|MF|Croatia|wiki=Ante Palaversa
+17|Yoann Salmier|DF|French Guiana|wiki=Yoann Salmier
+19|Andreas Bruus|DF|Denmark|wiki=Andreas Bruus
+20|Renaud Ripart|MF|France|wiki=Renaud Ripart
+22|Tanguy Zoukrou|DF|France|wiki=Tanguy Zoukrou
+23|Adil Rami|DF|France|wiki=Adil Rami
+24|Xavier Chavalerin|MF|France|wiki=Xavier Chavalerin
+25|Alexis Tibidi|FW|France|wiki=Alexis Tibidi (footballer, born 2003)
+26|Pape Ndiaga Yade|FW|Mauritania|wiki=Pape Ndiaga Yade|club=Metz
+27|Kyliane Dong|FW|France|wiki=Kyliane Dong
+28|Derek Mazou-Sacko|MF|France|wiki=Derek Mazou-Sacko
+29|Wilson Odobert|MF|France|wiki=Wilson Odobert
+30|Gauthier Gallon|GK|France|wiki=Gauthier Gallon
+31|Danel Dongmo|MF|Cameroon|wiki=Danel Dongmo
+32|Mathis Hamdi|DF|France|wiki=Mathis Hamdi
+36|Ryan Fage|MF|France|wiki=Ryan Fage
+37|Eric N'Jo|DF|France|wiki=Eric N'Jo
+39|Yasser Larouci|DF|France|wiki=Yasser Larouci
+40|Jessy Moulin|GK|France|wiki=Jessy Moulin
+44|Levi Lumeka|FW|England|wiki=Levi Lumeka
+[loaned-out]
+-|Alexis Lefebvre|FW|France|wiki=Alexis Lefebvre|club=Nancy
+-|Amar Abdirahman Ahmed|FW|Sweden|wiki=Amar Abdirahman Ahmed|club=Lommel
+-|Enrik Ostrc|MF|Slovenia|wiki=Enrik Ostrc|club=Lommel
+-|Luka Ilić|MF|Serbia|wiki=Luka Ilić|club=TSC Bačka Topola
+-|Marlos Moreno|FW|Colombia|wiki=Marlos Moreno|club=Konyaspor
+-|Metinho|MF|Brazil|wiki=Metinho|club=Lommel
+-|Mykola Kukharevych|FW|Ukraine|wiki=Mykola Kukharevych|club=Hibernian
+-|Sávio|FW|Brazil|wiki=Sávio (footballer, born 2004)|club=PSV Eindhoven

@@ -1,0 +1,140 @@
+{
+  "season": "2001-02",
+  "competition": "ligue-1",
+  "team": "lille",
+  "source": "https://fr.wikipedia.org/wiki/Saison_2001-2002_du_LOSC_Lille_M%C3%A9tropole",
+  "verified": false,
+  "captain": "nentmq",
+  "entries": [
+    {
+      "number": 1,
+      "player": "9z5jwb",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "27eb5v",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "nentmq",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "wvmbp9",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zqvq76",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "99a4wc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jwy5xr",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "t996jg",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "gj5kn7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "yw3bwb",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "9v26bh",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "vk8dbp",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9h3bp5",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "gvwgzz",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "6r2qsf",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "3j6f7f",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "dpegcx",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wesk7j",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "zrxxa4",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "sd5y83",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "fbfdk4",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "7xywqg",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "pj82wp",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "wh53m3",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "tpcgaa",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "jrfpqa",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "season": "2001-02",
+  "competition": "bundesliga",
+  "team": "bayer-leverkusen",
+  "source": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Bayer_04_Leverkusen_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "pdwacb",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "c8kcfx",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4mx54x",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "zjfaw8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "485hps",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "kmcksx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "3bpawb",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "96rw9d",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8r4rnx",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "gbb2dv",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4nvhcq",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "8he5kx",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "wpd94k",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "hn3xfj",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "2eq379",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "b8xp3m",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "88w8dc",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "45kd85",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "2z8pyn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "37chqa",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "98gsdr",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "dg4fv4",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "rm8dmp",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "trxd4e",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "z6mp6q",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "efs6zd",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "tgsfre",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "dkbx7w",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "mafp35",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "z4qgmc",
+      "status": "left",
+      "otherClub": "1. FC Nürnberg",
+      "otherTeam": "nurnberg"
+    },
+    {
+      "number": 21,
+      "player": "x8mn5y",
+      "status": "left",
+      "otherClub": "Flamengo"
+    },
+    {
+      "number": 30,
+      "player": "4rz8dm",
+      "status": "left",
+      "otherClub": "Alemannia Aachen",
+      "otherTeam": "alemannia-aachen"
+    }
+  ]
+}

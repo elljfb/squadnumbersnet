@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Girondins_de_Bordeaux_season
+# verified: false
+# captain: Ulrich Ramé
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kévin Olimpa|GK|France|wiki=Kévin Olimpa
+3|Carlos Henrique|DF|Brazil|wiki=Henrique (footballer, born 1983)
+4|Alou Diarra|MF|France|wiki=Alou Diarra
+5|Fernando Menegazzo|MF|Brazil|wiki=Fernando Menegazzo
+6|Franck Jurietti|DF|France|wiki=Franck Jurietti
+7|Yoan Gouffran|MF|France|wiki=Yoan Gouffran
+8|Yoann Gourcuff|MF|France|wiki=Yoann Gourcuff|club=Milan
+9|Fernando Cavenaghi|FW|Argentina|wiki=Fernando Cavenaghi
+10|Jussiê|FW|Brazil|wiki=Jussiê Ferreira Vieira
+11|David Bellion|FW|France|wiki=David Bellion
+13|Diego Placente|DF|Argentina|wiki=Diego Placente
+14|Souleymane Diawara|DF|Senegal|wiki=Souleymane Diawara
+16|Ulrich Ramé|GK|France|wiki=Ulrich Ramé
+17|Wendel|MF|Brazil|wiki=Wendel Geraldo Maurício da Silva
+19|Pierre Ducasse|MF|France|wiki=Pierre Ducasse (footballer)
+21|Mathieu Chalmé|DF|France|wiki=Mathieu Chalmé
+24|Abdou Traoré|MF|Mali|wiki=Abdou Traoré (footballer born 1988)
+25|Henri Saivet|FW|France|wiki=Henri Saivet
+27|Marc Planus|DF|France|wiki=Marc Planus
+28|Benoît Trémoulinas|DF|France|wiki=Benoît Trémoulinas
+29|Marouane Chamakh|FW|Morocco|wiki=Marouane Chamakh
+30|Mathieu Valverde|GK|France|wiki=Mathieu Valverde
+33|Grégory Sertic|MF|France|wiki=Grégory Sertic
+40|Gilles Meslien|GK|France
+[loaned-out]
+23|Florian Marange|DF|France|wiki=Florian Marange|club=Le Havre
+26|Gabriel Obertan|FW|France|wiki=Gabriel Obertan|club=Lorient
+-|Cheik Diabaté|FW|Mali|wiki=Cheick Diabaté (footballer, born 1988)|club=Ajaccio
+-|Floyd Ayité|MF|Togo|wiki=Floyd Ayité|club=Angers
+-|Ted Lavie|DF|France|wiki=Ted Lavie|club=Angers
+-|Wilfried Moimbé|MF|France|club=Reims

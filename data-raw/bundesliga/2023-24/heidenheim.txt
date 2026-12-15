@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_1._FC_Heidenheim_season
+# verified: false
+# captain: Marnon Busch
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kevin Müller|GK|Germany|wiki=Kevin Müller (footballer)
+2|Marnon Busch|DF|Germany|wiki=Marnon Busch
+3|Jan Schöppner|MF|Germany|wiki=Jan Schöppner
+4|Tim Siersleben|DF|Germany|wiki=Tim Siersleben
+5|Benedikt Gimber|MF|Germany|wiki=Benedikt Gimber
+6|Patrick Mainka|DF|Germany|wiki=Patrick Mainka
+8|Eren Dinkçi|FW|Germany|wiki=Eren Dinkçi|club=Werder Bremen
+9|Stefan Schimmer|FW|Germany|wiki=Stefan Schimmer
+10|Tim Kleindienst|FW|Germany|wiki=Tim Kleindienst
+11|Denis Thomalla|FW|Germany|wiki=Denis Thomalla
+16|Kevin Sessa|MF|Germany|wiki=Kevin Sessa
+17|Florian Pick|MF|Germany|wiki=Florian Pick
+18|Marvin Pieringer|FW|Germany|wiki=Marvin Pieringer
+19|Jonas Föhrenbach|DF|Germany|wiki=Jonas Föhrenbach
+20|Nikola Dovedan|FW|Austria|wiki=Nikola Dovedan
+21|Adrian Beck|MF|Germany|wiki=Adrian Beck
+22|Vitus Eicher|GK|Germany|wiki=Vitus Eicher
+23|Omar Haktab Traoré|DF|Germany|wiki=Omar Haktab Traoré
+24|Christian Kühlwetter|FW|Germany|wiki=Christian Kühlwetter
+27|Thomas Keller|DF|Germany|wiki=Thomas Keller (footballer)
+30|Norman Theuerkauf|MF|Germany|wiki=Norman Theuerkauf
+33|Lennard Maloney|DF|United States|wiki=Lennard Maloney
+34|Paul Tschernuth|GK|Austria
+36|Luka Janes|MF|Germany
+37|Jan-Niklas Beste|MF|Germany|wiki=Jan-Niklas Beste
+44|Elidon Qenaj|FW|Germany|wiki=Elidon Qenaj
+[loaned-out]
+-|Tim Köther|MF|Germany|club=MSV Duisburg

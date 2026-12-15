@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Blackburn_Rovers_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Brad Friedel|GK|United States|wiki=Brad Friedel
+2|Lucas Neill|DF|Australia|wiki=Lucas Neill
+4|Lorenzo Amoruso|DF|Italy|wiki=Lorenzo Amoruso
+5|Garry Flitcroft|MF|England|wiki=Garry Flitcroft
+6|Craig Short|DF|England|wiki=Craig Short
+7|Brett Emerton|MF|Australia|wiki=Brett Emerton
+8|Tugay Kerimoğlu|MF|Turkey|wiki=Tugay Kerimoğlu
+9|Jon Stead|FW|England|wiki=Jon Stead
+10|Paul Dickov|FW|Scotland|wiki=Paul Dickov
+11|Javier de Pedro|MF|Spain|wiki=Javier de Pedro
+12|Morten Gamst Pedersen|MF|Norway|wiki=Morten Gamst Pedersen
+13|Peter Enckelman|GK|Finland|wiki=Peter Enckelman
+14|Nils-Eric Johansson|DF|Sweden|wiki=Nils-Eric Johansson
+15|Aaron Mokoena|MF|South Africa|wiki=Aaron Mokoena
+15|Dwight Yorke|FW|Trinidad and Tobago|wiki=Dwight Yorke
+15|Youri Djorkaeff|FW|France|wiki=Youri Djorkaeff
+16|Barry Ferguson|MF|Scotland|wiki=Barry Ferguson
+17|Matt Jansen|FW|England|wiki=Matt Jansen
+18|Steven Reid|MF|Republic of Ireland|wiki=Steven Reid
+19|Paul Gallagher|FW|Scotland|wiki=Paul Gallagher (footballer)
+20|David Thompson|MF|England|wiki=David Thompson (footballer, born 1977)
+21|Jonathan Douglas|MF|Republic of Ireland|wiki=Jonathan Douglas
+22|Dominic Matteo|DF|Scotland|wiki=Dominic Matteo
+23|Vratislav Greško|DF|Slovakia|wiki=Vratislav Greško
+24|Andy Todd|DF|England|wiki=Andy Todd (footballer, born 1974)
+25|Jay McEveley|DF|England|wiki=Jay McEveley
+27|Jay Bothroyd|FW|England|wiki=Jay Bothroyd|club=Perugia
+28|Jemal Johnson|FW|United States|wiki=Jemal Johnson
+29|Ryan Nelsen|DF|New Zealand|wiki=Ryan Nelsen
+30|Matt Derbyshire|FW|England|wiki=Matt Derbyshire
+31|Robbie Savage|MF|Wales|wiki=Robbie Savage
+33|Michael Gray|DF|England|wiki=Michael Gray (footballer)
+[left]
+-|Alex Bruce|DF|England|wiki=Alex Bruce (footballer, born 1984)|club=Birmingham City
+-|Ciaran Donnelly|MF|England|wiki=Ciaran Donnelly (footballer)|club=Blackpool
+-|Neil Danns|MF|England|wiki=Neil Danns|club=Colchester United

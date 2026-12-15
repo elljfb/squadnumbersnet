@@ -1,0 +1,161 @@
+{
+  "season": "2013-14",
+  "competition": "serie-a",
+  "team": "bologna",
+  "source": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Bologna_FC_1909_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "5wpth8",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 3,
+      "player": "e2a58a",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "hawaee",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "p9bx8k",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "yq25xh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "n3rs9w",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rz6es3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "asfcmf",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "gn4nfb",
+      "status": "squad",
+      "otherClub": "Internazionale"
+    },
+    {
+      "number": 12,
+      "player": "ndbvwa",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "3w6ynr",
+      "status": "squad",
+      "otherClub": "Internazionale"
+    },
+    {
+      "number": 14,
+      "player": "sss8z6",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "3t5rch",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "8jz2jj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ybrmdh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "jfj8gf",
+      "status": "squad",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": 23,
+      "player": "tvx36k",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jtnb2g",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "9kz4kk",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "8snrzs",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "ydhb7n",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "5znw26",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "63nrcx",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "jm6bv3",
+      "status": "squad"
+    },
+    {
+      "number": 75,
+      "player": "dqg622",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "86xbbg",
+      "status": "squad"
+    },
+    {
+      "number": 90,
+      "player": "e7y94h",
+      "status": "squad"
+    },
+    {
+      "number": 92,
+      "player": "2psxk5",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "q797pg",
+      "status": "squad",
+      "otherClub": "Metalist"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "season": "2010-11",
+  "competition": "la-liga",
+  "team": "almeria",
+  "source": "https://en.wikipedia.org/wiki/2010%E2%80%9311_UD_Almer%C3%ADa_season",
+  "verified": false,
+  "captain": "xpcnpm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "g8ncjy",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "fekdyj",
+      "status": "squad",
+      "otherClub": "AaB"
+    },
+    {
+      "number": 3,
+      "player": "qr5h8h",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "77e3k6",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "d6fmde",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "w7p3m7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "42jqsf",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "nmpyqk",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 8,
+      "player": "s9v5et",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "xpcnpm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "kyqewh",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "e74tfj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "jkr767",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "ddxr4d",
+      "status": "squad",
+      "otherClub": "Sevilla",
+      "otherTeam": "sevilla"
+    },
+    {
+      "number": 15,
+      "player": "ff44h4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "259pv3",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "d88g7y",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tkpp9c",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bzxqfy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "r7sg5f",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "8kmne9",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "kbyf59",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5gkp6y",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "p7qysd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "myznjz",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ca9hya",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "tpf2cf",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "g2s7ah",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "tmad62",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "7xbg8h",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "nqgvxg",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "acefnf",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "bb3nxn",
+      "status": "squad"
+    },
+    {
+      "number": 43,
+      "player": "scc7px",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "srtdjt",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "4a6m6t",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "jkymjf",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ssyte3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "xvcsny",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "6xf9vp",
+      "status": "squad",
+      "otherClub": "Lanús"
+    },
+    {
+      "number": null,
+      "player": "ayh2nk",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "enc4fm",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "qva9yr",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "fsamfg",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cqt5hc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cg67s2",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "6e57z3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wbt8b4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "mwwr86",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "26bzsw",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "sq6q9x",
+      "status": "squad",
+      "otherClub": "Lorca Atlético"
+    },
+    {
+      "number": null,
+      "player": "cjmtvx",
+      "status": "loaned-out",
+      "otherClub": "Real Valladolid"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "season": "2007-08",
+  "competition": "serie-a",
+  "team": "lazio",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_SS_Lazio_season",
+  "verified": false,
+  "captain": "85c6pm",
+  "entries": [
+    {
+      "number": 1,
+      "player": "53n3d5",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ypn5np",
+      "status": "squad",
+      "otherClub": "Dinamo București"
+    },
+    {
+      "number": 3,
+      "player": "5t9n8v",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "awqqqg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "9n57wd",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "eqbchj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "shrv8e",
+      "status": "squad",
+      "otherClub": "Newcastle United",
+      "otherTeam": "newcastle-united"
+    },
+    {
+      "number": 8,
+      "player": "85c6pm",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rz6es3",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 10,
+      "player": "wmjzbm",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "x3pgdm",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "jdcs5h",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "9rzfyv",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "4kk7bz",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "w9ptdm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2dyenq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3qn4vj",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "p4n5dc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "w8re23",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "smmrr4",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wcj5tk",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "ffyy29",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "z6f3pc",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "dcnhvf",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "922k3w",
+      "status": "squad"
+    },
+    {
+      "number": 68,
+      "player": "e4w4ta",
+      "status": "squad"
+    },
+    {
+      "number": 81,
+      "player": "232mrv",
+      "status": "squad"
+    },
+    {
+      "number": 85,
+      "player": "j6jxv4",
+      "status": "squad"
+    }
+  ]
+}

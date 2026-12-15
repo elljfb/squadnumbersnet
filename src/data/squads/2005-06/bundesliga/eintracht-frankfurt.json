@@ -1,0 +1,173 @@
+{
+  "season": "2005-06",
+  "competition": "bundesliga",
+  "team": "eintracht-frankfurt",
+  "source": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Eintracht_Frankfurt_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "nb8r97",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "c6gjjs",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "dz4fcg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5gfsvx",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "7bttqw",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "fmwbze",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "jx3se7",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "d5w8qa",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "8shfy6",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "p7jsdw",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "vjmjgy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "zkbhd4",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "7wk3ef",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "yhhy9b",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2xrc4e",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "qknfjj",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "pqrght",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "g6y2ee",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "vd8nnm",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "jqyhvf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "b3s57a",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "t678nm",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "pgpeet",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "9xsfts",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "2thsqx",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "crw68s",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "rsxxbw",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "pskxes",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "h7x8y3",
+      "status": "left",
+      "otherClub": "Erzgebirge Aue"
+    },
+    {
+      "number": 12,
+      "player": "tjy3hd",
+      "status": "left",
+      "otherClub": "Bayern Munich II"
+    },
+    {
+      "number": 25,
+      "player": "s4stb2",
+      "status": "left",
+      "otherClub": "1899 Hoffenheim"
+    },
+    {
+      "number": 26,
+      "player": "7zpgwe",
+      "status": "left",
+      "otherClub": "Unterhaching"
+    }
+  ]
+}

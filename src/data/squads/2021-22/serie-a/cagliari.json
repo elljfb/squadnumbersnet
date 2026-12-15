@@ -1,0 +1,270 @@
+{
+  "season": "2021-22",
+  "competition": "serie-a",
+  "team": "cagliari",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Cagliari_Calcio_season",
+  "verified": false,
+  "captain": "kjfrjj",
+  "entries": [
+    {
+      "number": 1,
+      "player": "zvrnh7",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "x2b5vv",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "vxr49x",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9796sg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "44jgkp",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "m27xqc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "s26p69",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6q3hmk",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "6y5vcj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "kjfrjj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "996bd8",
+      "status": "squad",
+      "otherClub": "Bordeaux",
+      "otherTeam": "bordeaux"
+    },
+    {
+      "number": 14,
+      "player": "kp9dmx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "kfddn9",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mhqgky",
+      "status": "squad",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": 17,
+      "player": "z97k6m",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "d3cj9r",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "83dfm2",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "fmn49g",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "9qgek2",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4r2pc5",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7a5fy5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "z6s9bd",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "ap2gjw",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "f8n5eg",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "yxe8vf",
+      "status": "squad",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": 28,
+      "player": "8zpebf",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "w62vn7",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 30,
+      "player": "24jssk",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "b47t4e",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "nmpkh5",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "frfcka",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "azy52c",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "d4gf77",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "p97r7b",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "m5nayn",
+      "status": "squad"
+    },
+    {
+      "number": 66,
+      "player": "aq5qtt",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": null,
+      "player": "d7e9wq",
+      "status": "loaned-out",
+      "otherClub": "SPAL",
+      "otherTeam": "spal"
+    },
+    {
+      "number": null,
+      "player": "qqtrpn",
+      "status": "loaned-out",
+      "otherClub": "Grosseto"
+    },
+    {
+      "number": null,
+      "player": "4cnhzd",
+      "status": "loaned-out",
+      "otherClub": "Legnago"
+    },
+    {
+      "number": null,
+      "player": "vrn39g",
+      "status": "loaned-out",
+      "otherClub": "Empoli",
+      "otherTeam": "empoli"
+    },
+    {
+      "number": null,
+      "player": "7sv33p",
+      "status": "loaned-out",
+      "otherClub": "Olbia"
+    },
+    {
+      "number": null,
+      "player": "36wqd9",
+      "status": "loaned-out",
+      "otherClub": "Brescia",
+      "otherTeam": "brescia"
+    },
+    {
+      "number": null,
+      "player": "nk8jgr",
+      "status": "loaned-out",
+      "otherClub": "Vis Pesaro"
+    },
+    {
+      "number": null,
+      "player": "tb3n2n",
+      "status": "loaned-out",
+      "otherClub": "Lecce",
+      "otherTeam": "lecce"
+    },
+    {
+      "number": null,
+      "player": "3yn7nh",
+      "status": "loaned-out",
+      "otherClub": "Olbia"
+    },
+    {
+      "number": null,
+      "player": "ps5v43",
+      "status": "loaned-out",
+      "otherClub": "Olbia"
+    },
+    {
+      "number": null,
+      "player": "t3ezq3",
+      "status": "loaned-out",
+      "otherClub": "Cercle Brugge"
+    }
+  ]
+}

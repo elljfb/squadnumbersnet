@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_AS_Saint-%C3%89tienne_season
+# verified: false
+# captain: Mathieu Debuchy
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Stefan Bajic|GK|France|wiki=Stefan Bajic (footballer, born 2001)
+2|Harold Moukoudi|DF|Cameroon|wiki=Harold Moukoudi
+4|Panagiotis Retsos|DF|Greece|wiki=Panagiotis Retsos|club=Bayer Leverkusen
+5|Timothée Kolodziejczak|DF|France|wiki=Timothée Kolodziejczak
+6|Pape Abou Cissé|DF|Senegal|wiki=Pape Abou Cissé|club=Olympiacos
+7|Ryad Boudebouz|MF|Algeria|wiki=Ryad Boudebouz
+8|Mahdi Camara|MF|France|wiki=Mahdi Camara
+9|Charles Abi|FW|France|wiki=Charles Abi
+10|Wahbi Khazri|FW|Tunisia|wiki=Wahbi Khazri
+11|Gabriel Silva|DF|Brazil|wiki=Gabriel Silva (footballer, born 1991)
+13|Miguel Trauco|DF|Peru|wiki=Miguel Trauco
+14|Anthony Modeste|FW|France|wiki=Anthony Modeste (footballer, born 1988)|club=1. FC Köln
+14|Jean-Philippe Krasso|FW|Ivory Coast|wiki=Jean-Philippe Krasso
+15|Bilal Benkhedim|MF|France|wiki=Bilal Benkhedim
+17|Adil Aouchiche|MF|France|wiki=Adil Aouchiche
+18|Arnaud Nordin|FW|France|wiki=Arnaud Nordin
+19|Yvan Neyou|MF|Cameroon|wiki=Yvan Neyou|club=Braga
+20|Denis Bouanga|MF|Gabon|wiki=Denis Bouanga
+21|Romain Hamouma|FW|France|wiki=Romain Hamouma
+22|Kévin Monnet-Paquet|MF|France|wiki=Kévin Monnet-Paquet
+26|Mathieu Debuchy|DF|France|wiki=Mathieu Debuchy
+27|Yvann Maçon|DF|France|wiki=Yvann Maçon
+28|Zaydou Youssouf|MF|France|wiki=Zaydou Youssouf
+30|Jessy Moulin|GK|France|wiki=Jessy Moulin
+31|Alpha Sissoko|DF|France|wiki=Alpha Sissoko
+32|Maxence Rivera|MF|France|wiki=Maxence Rivera
+33|Lucas Gourna-Douath|MF|France|wiki=Lucas Gourna-Douath
+34|Aimen Moueffek|MF|France|wiki=Aimen Moueffek
+35|Saïdou Sow|DF|Guinea|wiki=Saïdou Sow
+36|Baptiste Gabard|MF|France|wiki=Baptiste Gabard
+37|Mathys Saban|MF|France|wiki=Mathys Saban
+38|Tyrone Tormin|FW|France|wiki=Tyrone Tormin
+40|Etienne Green|GK|England|wiki=Etienne Green
+42|Marvin Tshibuabua|DF|France|wiki=Marvin Tshibuabua
+50|Boubacar Fall|GK|Senegal
+-|Abdoulaye Sidibé|FW|France|wiki=Abdoulaye Sidibé
+-|Rayan Souici|DF|France|wiki=Rayan Souici
+-|Yanis Lhéry|FW|France|wiki=Yanis Lhéry
+[loaned-out]
+-|Alexandros Katranis|DF|Greece|wiki=Alexandros Katranis|club=Hatayspor
+-|Assane Dioussé|MF|Senegal|wiki=Assane Dioussé|club=MKE Ankaragücü
+-|Lamine Ghezali|FW|France|wiki=Lamine Ghezali|club=Sporting Club Lyon
+-|Sergi Palencia|DF|Spain|wiki=Sergi Palencia|club=Leganés

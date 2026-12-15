@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_UD_Las_Palmas_season
+# verified: false
+# captain: David García
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Raúl Lizoain|GK|Spain|wiki=Raúl Lizoain Cruz
+2|David Simón|DF|Spain|wiki=David Simón Rodríguez Santana
+3|Mauricio Lemos|DF|Uruguay|wiki=Mauricio Lemos
+4|Vicente Gómez|MF|Spain|wiki=Vicente Gómez Umpiérrez
+5|David García|DF|Spain|wiki=David García (footballer, born 1982)
+6|Ángel Montoro|MF|Spain|wiki=Ángel Montoro Sánchez
+7|Kevin-Prince Boateng|MF|Ghana|wiki=Kevin-Prince Boateng
+8|Nabil El Zhar|FW|Morocco|wiki=Nabil El Zhar
+9|Marko Livaja|FW|Croatia|wiki=Marko Livaja
+10|Sergio Araujo|FW|Argentina|wiki=Sergio Araujo
+11|Momo|MF|Spain|wiki=Momo (Spanish footballer)
+12|Michel Macedo|DF|Brazil|wiki=Michel Macedo (footballer)
+13|Javi Varas|GK|Spain|wiki=Javi Varas
+14|Hernán|MF|Spain|wiki=Hernán Daniel Santana Trujillo
+15|Roque Mesa|MF|Spain|wiki=Roque Mesa
+16|Aythami Artiles|DF|Spain|wiki=Aythami Artiles
+17|Pedro Bigas|DF|Spain|wiki=Pedro Bigas
+18|Javi Castellano|MF|Spain|wiki=Javi Castellano
+19|Mateo García|MF|Argentina|wiki=Mateo García
+20|Alen Halilović|MF|Croatia|wiki=Alen Halilović
+21|Jonathan Viera|MF|Spain|wiki=Jonathan Viera
+22|Hélder Lopes|DF|Portugal|wiki=Hélder Lopes (footballer)
+23|Dani Castellano|DF|Spain|wiki=Dani Castellano
+24|Tana|MF|Spain|wiki=Tana (footballer)
+25|Asdrúbal|FW|Spain|wiki=Asdrúbal Hernández
+31|David Ramírez|GK|Spain|wiki=David Ramírez López
+-|José Artiles|FW|Spain|wiki=José Manuel Artiles
+[loaned-out]
+-|Alfredo Ortuño|FW|Spain|wiki=Alfredo Ortuño|club=Cádiz
+-|Héctor Figueroa|FW|Spain|wiki=Héctor Figueroa|club=Ponferradina
+-|Jefté Betancor|FW|Spain|wiki=Jefté Betancor|club=Arandina
+-|Leo|MF|Spain|wiki=Leonardo del Cristo Ramírez Rodríguez|club=Arandina

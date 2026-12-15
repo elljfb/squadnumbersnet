@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_FC_Bayern_Munich_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Oliver Kahn|GK|Germany|wiki=Oliver Kahn
+2|Willy Sagnol|DF|France|wiki=Willy Sagnol
+3|Lúcio|DF|Brazil|wiki=Lúcio
+4|Samuel Kuffour|DF|Ghana|wiki=Samuel Kuffour
+5|Robert Kovač|DF|Croatia|wiki=Robert Kovač
+6|Martín Demichelis|DF|Argentina|wiki=Martín Demichelis
+7|Mehmet Scholl|MF|Germany|wiki=Mehmet Scholl
+8|Torsten Frings|MF|Germany|wiki=Torsten Frings
+9|Vahid Hashemian|FW|Iran|wiki=Vahid Hashemian
+10|Roy Makaay|FW|Netherlands|wiki=Roy Makaay
+11|Zé Roberto|MF|Brazil|wiki=Zé Roberto
+13|Michael Ballack|MF|Germany|wiki=Michael Ballack
+14|Claudio Pizarro|FW|Peru|wiki=Claudio Pizarro
+15|Tobias Rau|DF|Germany|wiki=Tobias Rau
+16|Jens Jeremies|MF|Germany|wiki=Jens Jeremies
+18|Andreas Görlitz|DF|Germany|wiki=Andreas Görlitz
+20|Hasan Salihamidžić|MF|Bosnia and Herzegovina|wiki=Hasan Salihamidžić
+21|Alexander Zickler|FW|Germany|wiki=Alexander Zickler
+22|Michael Rensing|GK|Germany|wiki=Michael Rensing
+23|Owen Hargreaves|MF|England|wiki=Owen Hargreaves
+24|Roque Santa Cruz|FW|Paraguay|wiki=Roque Santa Cruz
+25|Thomas Linke|DF|Germany|wiki=Thomas Linke
+26|Sebastian Deisler|MF|Germany|wiki=Sebastian Deisler
+29|Bernd Dreher|GK|Germany|wiki=Bernd Dreher
+31|Bastian Schweinsteiger|MF|Germany|wiki=Bastian Schweinsteiger
+33|Paolo Guerrero|FW|Peru|wiki=Paolo Guerrero
+36|Jan Schlösser|GK|Germany
+39|Andreas Ottl|MF|Germany|wiki=Andreas Ottl
+69|Bixente Lizarazu|DF|France|wiki=Bixente Lizarazu
+[left]
+32|Piotr Trochowski|MF|Germany|wiki=Piotr Trochowski|club=Hamburg

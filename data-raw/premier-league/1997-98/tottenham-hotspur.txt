@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/1997%E2%80%9398_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Gary Mabbutt
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ian Walker|GK|England|wiki=Ian Walker (footballer)
+2|Dean Austin|DF|England|wiki=Dean Austin
+3|Justin Edinburgh|DF|England|wiki=Justin Edinburgh
+4|David Howells|MF|England|wiki=David Howells
+5|Colin Calderwood|DF|Scotland|wiki=Colin Calderwood
+6|Gary Mabbutt|DF|England|wiki=Gary Mabbutt
+7|Ruel Fox|MF|Montserrat|wiki=Ruel Fox
+8|Allan Nielsen|MF|Denmark|wiki=Allan Nielsen
+9|Darren Anderton|MF|England|wiki=Darren Anderton
+10|Les Ferdinand|FW|England|wiki=Les Ferdinand
+11|Chris Armstrong|FW|England|wiki=Chris Armstrong (footballer, born 1971)
+12|Stephen Carr|DF|Republic of Ireland|wiki=Stephen Carr
+13|Espen Baardsen|GK|Norway|wiki=Espen Baardsen
+14|David Ginola|MF|France|wiki=David Ginola
+15|Ramon Vega|DF|Switzerland|wiki=Ramon Vega
+16|Clive Wilson|DF|England|wiki=Clive Wilson
+17|John Scales|DF|England|wiki=John Scales
+18|Steffen Iversen|FW|Norway|wiki=Steffen Iversen
+20|José Dominguez|MF|Portugal|wiki=José Dominguez
+21|Rory Allen|FW|England|wiki=Rory Allen
+22|Andy Sinton|MF|England|wiki=Andy Sinton
+23|Sol Campbell|DF|England|wiki=Sol Campbell
+24|Neale Fenn|FW|Republic of Ireland|wiki=Neale Fenn
+25|Stephen Clemence|MF|England|wiki=Stephen Clemence
+26|Paul McVeigh|FW|Northern Ireland|wiki=Paul McVeigh
+27|Danny Hill|MF|England|wiki=Danny Hill (footballer)
+29|Mark Arber|DF|England|wiki=Mark Arber
+30|Paul Mahorn|MF|England|wiki=Paul Mahorn
+31|Simon Brown|GK|England|wiki=Simon Brown (footballer, born 1976)
+32|Garry Brady|MF|Scotland|wiki=Garry Brady
+33|Jürgen Klinsmann|FW|Germany|wiki=Jürgen Klinsmann
+34|Moussa Saib|MF|Algeria|wiki=Moussa Saib
+34|Moussa Saïb|MF|Algeria|wiki=Moussa Saïb
+35|Nicola Berti|MF|Italy|wiki=Nicola Berti
+36|Frode Grodås|GK|Norway|wiki=Frode Grodås
+37|Peter Gain|MF|Republic of Ireland|wiki=Peter Gain
+[left]
+19|Stuart Nethercott|DF|England|wiki=Stuart Nethercott|club=Millwall
+28|Jamie Clapham|DF|England|wiki=Jamie Clapham|club=Ipswich Town
+-|Kevin Maher|MF|Republic of Ireland|wiki=Kevin Maher|club=Southend United

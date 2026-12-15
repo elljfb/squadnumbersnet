@@ -1,0 +1,190 @@
+{
+  "season": "2014-15",
+  "competition": "serie-a",
+  "team": "hellas-verona",
+  "source": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Hellas_Verona_FC_season",
+  "verified": false,
+  "captain": "pgcr26",
+  "entries": [
+    {
+      "number": 1,
+      "player": "d2xzrj",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "as93p9",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yjtz3g",
+      "status": "squad",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": 4,
+      "player": "x52zbf",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "yq25xh",
+      "status": "squad",
+      "otherClub": "Juventus",
+      "otherTeam": "juventus"
+    },
+    {
+      "number": 7,
+      "player": "pcav85",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "44wg72",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 9,
+      "player": "pgcr26",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mx97zv",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "9ct5vd",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "42rzfg",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "fvx2gc",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "dkgbq5",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "bk73kg",
+      "status": "squad",
+      "otherClub": "Udinese",
+      "otherTeam": "udinese"
+    },
+    {
+      "number": 18,
+      "player": "ba4enz",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "n8g4zy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "asfcmf",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "msawvc",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "4bke74",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qfd52v",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "zq4dff",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "cw3rm4",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "s94yyv",
+      "status": "squad",
+      "otherClub": "AlbinoLeffe"
+    },
+    {
+      "number": 28,
+      "player": "eepm4c",
+      "status": "squad",
+      "otherClub": "Atalanta",
+      "otherTeam": "atalanta"
+    },
+    {
+      "number": 30,
+      "player": "hm4hjf",
+      "status": "squad",
+      "otherClub": "Bragantino"
+    },
+    {
+      "number": 33,
+      "player": "xvjy7x",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "9x9c7z",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "mm4c35",
+      "status": "squad",
+      "otherClub": "Grêmio"
+    },
+    {
+      "number": 71,
+      "player": "7rbf7y",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "66er9c",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 85,
+      "player": "vp7k8g",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "mfzryn",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "n4sdzc",
+      "status": "squad"
+    }
+  ]
+}

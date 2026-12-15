@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_Villarreal_CF_season
+# verified: false
+# captain: Raúl Albiol
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Luiz Júnior|GK|Brazil|wiki=Luiz Júnior (footballer, born 2001)
+2|Logan Costa|DF|Cape Verde|wiki=Logan Costa
+3|Raúl Albiol|DF|Spain|wiki=Raúl Albiol
+4|Eric Bailly|DF|Ivory Coast|wiki=Eric Bailly
+5|Willy Kambwala|DF|DR Congo|wiki=Willy Kambwala
+6|Denis Suárez|MF|Spain|wiki=Denis Suárez
+7|Gerard Moreno|FW|Spain|wiki=Gerard Moreno
+8|Juan Foyth|DF|Argentina|wiki=Juan Foyth
+9|Arnaut Danjuma|FW|Netherlands|wiki=Arnaut Danjuma
+9|Tajon Buchanan|FW|Canada|wiki=Tajon Buchanan|club=Inter Milan
+10|Dani Parejo|MF|Spain|wiki=Dani Parejo
+11|Ilias Akhomach|FW|Morocco|wiki=Ilias Akhomach
+12|Juan Bernat|DF|Spain|wiki=Juan Bernat
+13|Diego Conde|GK|Spain|wiki=Diego Conde
+14|Santi Comesaña|MF|Spain|wiki=Santi Comesaña
+15|Thierno Barry|FW|France|wiki=Thierno Barry (footballer, born 2002)
+16|Álex Baena|MF|Spain|wiki=Álex Baena
+17|Kiko Femenía|DF|Spain|wiki=Kiko Femenía
+18|Pape Gueye|MF|Senegal|wiki=Pape Gueye
+19|Nicolas Pépé|FW|Ivory Coast|wiki=Nicolas Pépé
+20|Ramon Terrats|MF|Spain|wiki=Ramon Terrats
+21|Yeremy Pino|FW|Spain|wiki=Yeremy Pino
+22|Ayoze Pérez|FW|Spain|wiki=Ayoze Pérez
+23|Sergi Cardona|DF|Spain|wiki=Sergi Cardona
+24|Alfonso Pedraza|DF|Spain|wiki=Alfonso Pedraza
+26|Jean Ives Valou|DF|Ivory Coast|wiki=Jean Ives Valou
+26|Pau Navarro|DF|Spain|wiki=Pau Navarro (footballer)
+31|Iker Álvarez|GK|Andorra|wiki=Iker Álvarez
+33|Pau Cabanes|FW|Spain|wiki=Pau Cabanes
+[loaned-out]
+-|Adrià Altimira|DF|Spain|wiki=Adrià Altimira|club=Leganés
+-|Álex Forés|FW|Spain|wiki=Álex Forés|club=Levante
+-|Andrés Ferrari|FW|Uruguay|wiki=Andrés Ferrari|club=Sint-Truiden
+-|Carlo García|MF|Spain|wiki=Carlo Adriano|club=Mirandés
+-|Carlos Romero|DF|Spain|wiki=Carlos Romero (footballer, born 2001)|club=Espanyol
+-|Gerard Hernández|MF|Spain|wiki=Gerard Hernández|club=Elche
+-|Jorge Pascual|FW|Spain|wiki=Jorge Pascual|club=Eibar

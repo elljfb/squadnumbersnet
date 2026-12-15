@@ -1,0 +1,222 @@
+{
+  "season": "1999-00",
+  "competition": "serie-a",
+  "team": "inter-milan",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Inter_Milan_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "3msyc3",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "raa44c",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "habvsg",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "z8agwy",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "q5nmjg",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "kja879",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "vfnjgj",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "2459vp",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "vhp8zb",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "h2n2eh",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "vhaa78",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "rjh3sn",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "jjvmsk",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dgzve5",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "e7gtrk",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "eqbchj",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ra9qqc",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "afz5mv",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "jhxe5y",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "asbm5a",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "k722g2",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "z6jghp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rjxa3e",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "he5f77",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "myp57q",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5nd8f6",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "bwheff",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tv444v",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "4v9ar4",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "rm2s4v",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "pqyrt6",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "2rfenq",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "xckc22",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "9hnknq",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "b6ec27",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "qaed8y",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "wh5vkw",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "phkdkf",
+      "status": "left",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 21,
+      "player": "2ffmj9",
+      "status": "left",
+      "otherClub": "Reggina",
+      "otherTeam": "reggina"
+    },
+    {
+      "number": 26,
+      "player": "5zd6z9",
+      "status": "left",
+      "otherClub": "Bastia",
+      "otherTeam": "bastia"
+    },
+    {
+      "number": 30,
+      "player": "k3bwp3",
+      "status": "left",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    }
+  ]
+}

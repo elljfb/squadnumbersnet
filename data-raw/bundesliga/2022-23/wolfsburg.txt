@@ -1,0 +1,48 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_VfL_Wolfsburg_season
+# verified: false
+# captain: Maximilian Arnold
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Koen Casteels|GK|Belgium|wiki=Koen Casteels
+2|Kilian Fischer|DF|Germany|wiki=Kilian Fischer
+3|Sebastiaan Bornauw|DF|Belgium|wiki=Sebastiaan Bornauw
+4|Maxence Lacroix|DF|France|wiki=Maxence Lacroix
+5|Micky van de Ven|DF|Netherlands|wiki=Micky van de Ven
+6|Paulo Otávio|DF|Brazil|wiki=Paulo Otávio
+7|Luca Waldschmidt|FW|Germany|wiki=Luca Waldschmidt
+8|Aster Vranckx|MF|Belgium|wiki=Aster Vranckx
+8|Nicolas Cozza|DF|France|wiki=Nicolas Cozza
+9|Max Kruse|FW|Germany|wiki=Max Kruse
+10|Lukas Nmecha|FW|Germany|wiki=Lukas Nmecha
+11|Renato Steffen|MF|Switzerland|wiki=Renato Steffen
+12|Pavao Pervan|GK|Austria|wiki=Pavao Pervan
+14|Josip Brekalo|MF|Croatia|wiki=Josip Brekalo
+15|Jérôme Roussillon|DF|France|wiki=Jérôme Roussillon
+16|Jakub Kamiński|MF|Poland|wiki=Jakub Kamiński
+17|Maximilian Philipp|FW|Germany|wiki=Maximilian Philipp
+18|Dzenan Pejcinovic|FW|Germany|wiki=Dzenan Pejcinovic
+18|Dženan Pejčinović|FW|Germany|wiki=Dženan Pejčinović
+20|Ridle Baku|MF|Germany|wiki=Ridle Baku
+21|Bartosz Białek|FW|Poland|wiki=Bartosz Białek
+22|Felix Nmecha|MF|Germany|wiki=Felix Nmecha
+23|Jonas Wind|FW|Denmark|wiki=Jonas Wind
+27|Maximilian Arnold|MF|Germany|wiki=Maximilian Arnold
+29|Josuha Guilavogui|MF|France|wiki=Josuha Guilavogui
+30|Niklas Klinger|GK|Germany
+31|Yannick Gerhardt|MF|Germany|wiki=Yannick Gerhardt
+32|Mattias Svanberg|MF|Sweden|wiki=Mattias Svanberg
+33|Omar Marmoush|FW|Egypt|wiki=Omar Marmoush
+34|Marin Pongračić|DF|Croatia|wiki=Marin Pongračić
+35|Philipp Schulze|GK|Germany
+36|Lukáš Ambros|MF|Czech Republic|wiki=Lukáš Ambros
+38|Bartol Franjić|MF|Croatia|wiki=Bartol Franjić
+39|Patrick Wimmer|FW|Austria|wiki=Patrick Wimmer
+40|Kevin Paredes|MF|United States|wiki=Kevin Paredes
+42|Felix Lange|DF|Germany
+45|Lino Kasten|GK|Germany|wiki=Lino Kasten
+[left]
+18|Anselmo García MacNulty|DF|Republic of Ireland|wiki=Anselmo García MacNulty|club=NAC Breda
+26|Ulysses Llanez|FW|United States|wiki=Ulysses Llanez|club=SKN St. Pölten
+39|Tim Siersleben|DF|Germany|wiki=Tim Siersleben|club=1. FC Heidenheim
+49|Fabio Di Michele Sanchez|MF|Spain|wiki=Fabio Di Michele Sanchez|club=NAC Breda
+-|Bryang Kayo|MF|United States|wiki=Bryang Kayo|club=Nürnberg II

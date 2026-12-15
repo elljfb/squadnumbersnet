@@ -1,0 +1,119 @@
+{
+  "season": "2012-13",
+  "competition": "la-liga",
+  "team": "atletico-madrid",
+  "source": "https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid_2012-2013",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "kj83h8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "x2b5vv",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "2ybtch",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "8gkkba",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "2rb74g",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "qmtb2a",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "6smjvb",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "gjavr8",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "jbcchk",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "2wtd4m",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "3jvsyf",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "4e67aq",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "z7kc2t",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wayfwm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "hg3avr",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "q6pbaz",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "5cd4hr",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "kyv57s",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "9es5js",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "tgp4ry",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "h4cygq",
+      "status": "left"
+    },
+    {
+      "number": 21,
+      "player": "6tbasg",
+      "status": "left"
+    }
+  ]
+}

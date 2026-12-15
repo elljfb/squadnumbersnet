@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Southampton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Fraser Forster|GK|England|wiki=Fraser Forster
+2|Cédric Soares|DF|Portugal|wiki=Cédric Soares
+3|Maya Yoshida|DF|Japan|wiki=Maya Yoshida
+4|Jordy Clasie|MF|Netherlands|wiki=Jordy Clasie
+5|Florin Gardoș|DF|Romania|wiki=Florin Gardoș
+6|José Fonte|DF|Portugal|wiki=José Fonte
+7|Shane Long|FW|Republic of Ireland|wiki=Shane Long
+8|Steven Davis|MF|Northern Ireland|wiki=Steven Davis
+9|Jay Rodriguez|FW|England|wiki=Jay Rodriguez
+10|Charlie Austin|FW|England|wiki=Charlie Austin
+11|Dušan Tadić|MF|Serbia|wiki=Dušan Tadić
+12|Martín Cáceres|DF|Uruguay|wiki=Martín Cáceres
+13|Alex McCarthy|GK|England|wiki=Alex McCarthy
+14|Oriol Romeu|MF|Spain|wiki=Oriol Romeu
+15|Cuco Martina|DF|Curaçao|wiki=Cuco Martina
+16|James Ward-Prowse|MF|England|wiki=James Ward-Prowse
+17|Virgil van Dijk|DF|Netherlands|wiki=Virgil van Dijk
+18|Harrison Reed|MF|England|wiki=Harrison Reed (footballer)
+19|Sofiane Boufal|MF|Morocco|wiki=Sofiane Boufal
+20|Manolo Gabbiadini|FW|Italy|wiki=Manolo Gabbiadini
+21|Ryan Bertrand|DF|England|wiki=Ryan Bertrand
+22|Nathan Redmond|FW|England|wiki=Nathan Redmond
+23|Pierre-Emile Højbjerg|MF|Denmark|wiki=Pierre-Emile Højbjerg
+24|Jack Stephens|DF|England|wiki=Jack Stephens (footballer)
+26|Jérémy Pied|DF|France|wiki=Jérémy Pied
+27|Lloyd Isgrove|MF|Wales|wiki=Lloyd Isgrove
+28|Stuart Taylor|GK|England|wiki=Stuart Taylor (footballer, born 1980)
+32|Olufela Olomola|FW|England|wiki=Olufela Olomola
+33|Matt Targett|DF|England|wiki=Matt Targett (footballer)
+35|Alfie Jones|DF|England
+38|Sam McQueen|DF|England|wiki=Sam McQueen
+39|Josh Sims|MF|England|wiki=Josh Sims (footballer)
+40|Mouez Hassen|GK|Tunisia|wiki=Mouez Hassen
+41|Harry Lewis|GK|England|wiki=Harry Lewis (footballer, born 1997)
+42|Jake Hesketh|MF|England|wiki=Jake Hesketh
+43|Yan Valery|DF|France

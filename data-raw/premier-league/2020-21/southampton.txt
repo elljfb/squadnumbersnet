@@ -1,0 +1,27 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Southampton_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Alex McCarthy|GK|England|wiki=Alex McCarthy
+2|Kyle Walker-Peters|DF|England|wiki=Kyle Walker-Peters
+3|Ryan Bertrand|DF|England|wiki=Ryan Bertrand
+4|Jannik Vestergaard|DF|Denmark|wiki=Jannik Vestergaard
+5|Jack Stephens|DF|England|wiki=Jack Stephens (footballer)
+6|Oriol Romeu|MF|Spain|wiki=Oriol Romeu
+8|James Ward-Prowse|MF|England|wiki=James Ward-Prowse
+9|Danny Ings|FW|England|wiki=Danny Ings
+10|Ché Adams|FW|Scotland|wiki=Ché Adams
+11|Nathan Redmond|MF|England|wiki=Nathan Redmond
+12|Moussa Djenepo|MF|Mali|wiki=Moussa Djenepo
+14|Michael Obafemi|FW|Republic of Ireland|wiki=Michael Obafemi
+17|Stuart Armstrong|MF|Scotland|wiki=Stuart Armstrong
+19|Takumi Minamino|MF|Japan|wiki=Takumi Minamino
+20|Will Smallbone|MF|Republic of Ireland|wiki=Will Smallbone
+22|Mohammed Salisu|DF|Ghana|wiki=Mohammed Salisu
+23|Nathan Tella|MF|England|wiki=Nathan Tella
+27|Ibrahima Diallo|MF|France|wiki=Ibrahima Diallo (footballer, born 1999)
+32|Theo Walcott|FW|England|wiki=Theo Walcott
+35|Jan Bednarek|DF|Poland|wiki=Jan Bednarek (footballer)
+40|Dan Nlundulu|FW|England|wiki=Dan Nlundulu
+41|Harry Lewis|GK|England|wiki=Harry Lewis (footballer, born 1997)
+44|Fraser Forster|GK|England|wiki=Fraser Forster

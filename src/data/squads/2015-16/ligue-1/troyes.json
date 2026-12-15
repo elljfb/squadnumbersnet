@@ -1,0 +1,183 @@
+{
+  "season": "2015-16",
+  "competition": "ligue-1",
+  "team": "troyes",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_ES_Troyes_AC_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "qqnzj3",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "mx3yky",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "9e4qtv",
+      "status": "squad",
+      "otherClub": "Rubin Kazan"
+    },
+    {
+      "number": 5,
+      "player": "xqm9s2",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "dmva7j",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "z3bekd",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "5z63kj",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6dfgsg",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "84qnkf",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "tp592a",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "jfc9tq",
+      "status": "squad",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 14,
+      "player": "54jycy",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "zmgt5r",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "pc7mmd",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "bhbqsp",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wc8rvc",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "732bd8",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2998sf",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "rrbjje",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wbbhhm",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "xnranp",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 26,
+      "player": "5ea3zv",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "2szrmy",
+      "status": "squad",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": 28,
+      "player": "4nr633",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "nck6cv",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "78pgt4",
+      "status": "squad",
+      "otherClub": "Genk"
+    },
+    {
+      "number": 32,
+      "player": "g6t7se",
+      "status": "squad",
+      "otherClub": "Toulouse",
+      "otherTeam": "toulouse"
+    },
+    {
+      "number": 33,
+      "player": "pqq4rv",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "v58t6v",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "vta67z",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "cn6f6g",
+      "status": "loaned-out",
+      "otherClub": "Metz",
+      "otherTeam": "metz"
+    },
+    {
+      "number": null,
+      "player": "6fv7e4",
+      "status": "loaned-out",
+      "otherClub": "Bordeaux",
+      "otherTeam": "bordeaux"
+    }
+  ]
+}

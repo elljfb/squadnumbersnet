@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Deportivo_de_La_Coru%C3%B1a_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Dani Aranzubia|GK|Spain|wiki=Dani Aranzubia
+2|Manuel Pablo|DF|Spain|wiki=Manuel Pablo
+3|Filipe Luís|DF|Brazil|wiki=Filipe Luís
+4|Piscu|DF|Spain|wiki=Adrián López Rodríguez
+5|Zé Castro|DF|Portugal|wiki=Zé Castro
+6|Juca|MF|Brazil|wiki=Juca (footballer, born 1979)
+7|Alberto Lopo|DF|Spain|wiki=Alberto Lopo
+8|Sergio|MF|Spain|wiki=Sergio (footballer, born 1976)
+9|Rodolfo Bodipo|FW|Equatorial Guinea|wiki=Rodolfo Bodipo
+10|Adrián|FW|Spain|wiki=Adrián López
+11|Riki|FW|Spain|wiki=Riki (footballer, born 1980)
+13|Manu|GK|Spain|wiki=Manu Fernández (footballer, born 1986)
+14|Pablo Álvarez|MF|Spain|wiki=Pablo Álvarez (footballer, born 1980)
+15|Laure|DF|Spain|wiki=Laure (footballer)
+16|Antonio Tomás|MF|Spain|wiki=Antonio Tomás
+17|Ángel Lafita|MF|Spain|wiki=Ángel Lafita
+18|Andrés Guardado|MF|Mexico|wiki=Andrés Guardado
+19|Diego Colotto|DF|Argentina|wiki=Diego Colotto
+20|Lassad Nouioui|FW|Tunisia|wiki=Lassad Nouioui
+21|Juan Carlos Valerón|MF|Spain|wiki=Juan Carlos Valerón
+22|Juan Rodríguez|MF|Spain|wiki=Juan Rodríguez (footballer, born 1982)
+23|Iván Pérez|MF|Spain|wiki=Iván Pérez Maceira
+24|Mista|FW|Spain|wiki=Mista (footballer)
+25|Juan Domínguez|MF|Spain|wiki=Juan Domínguez (footballer, born 1990)
+27|David Rochela|DF|Spain|wiki=David Rochela
+29|David Añón|MF|Spain|wiki=David Añón
+29|Jairo|MF|Spain|wiki=Jairo Álvarez Gutiérrez
+31|Dani Rodríguez|MF|Spain|wiki=Dani Rodríguez (footballer, born 1988)
+32|Raúl García|DF|Spain|wiki=Raúl García (footballer, born 1989)
+33|Diego Seoane|DF|Spain|wiki=Diego Seoane (Spanish footballer)
+38|Brayan Angulo|DF|Colombia|wiki=Brayan Angulo (footballer, born 1989)|club=Leixões
+[loaned-out]
+-|Aythami|DF|Spain|wiki=Aythami Artiles|club=Xerez
+-|Rubén Castro|FW|Spain|wiki=Rubén Castro|club=Rayo Vallecano

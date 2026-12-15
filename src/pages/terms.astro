@@ -1,0 +1,95 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { POLICIES_UPDATED, SITE_NAME } from '../lib/site';
+// Review before launch, and update POLICIES_UPDATED whenever this page changes.
+---
+<BaseLayout title="Terms of use" description="Terms of use for SquadNumbers.net: accuracy, reusing the data, trademarks, advertising and links.">
+  <div class="wrap prose">
+    <header class="page-head">
+      <Breadcrumbs items={[{ label: 'Terms' }]} />
+      <h1>Terms of use</h1>
+      <p class="muted">Last updated: {POLICIES_UPDATED}</p>
+    </header>
+
+    <h2 id="using">Using this site</h2>
+    <p>
+      These terms apply to your use of {SITE_NAME}. By using the site you agree to them. If you don't agree, please don't
+      use the site. The site is free, and you don't need an account.
+    </p>
+
+    <h2 id="accuracy">Accuracy</h2>
+    <p>
+      We work to keep squad numbers accurate and up to date, but the information is provided "as is", without any
+      warranty that it's complete, current or correct. Numbers change during a season, historic sources sometimes
+      disagree, and many lists haven't yet been checked against an official club source; each squad page says whether it
+      has. Please don't rely on the site where an error could cost you, such as betting or fantasy football decisions, or
+      buying a printed shirt. Check with the club first.
+    </p>
+
+    <h2 id="data">Squad data and reusing it</h2>
+    <p>
+      Squad lists are compiled from Wikipedia articles, which are shared under the
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)</a>
+      licence. Each squad page links to the article it came from. You may reuse the squad data under the same licence:
+      credit {SITE_NAME} and Wikipedia's contributors, link to the licence, and share anything you make from it under
+      CC BY-SA 4.0 too.
+    </p>
+    <p>
+      The site's own design, code, logo and written text (such as these pages) belong to {SITE_NAME}. Please don't copy
+      them or present the site as your own. If you collect data automatically, keep your request rate low so the site
+      stays fast for everyone.
+    </p>
+
+    <h2 id="trademarks">Independence and trademarks</h2>
+    <p>
+      {SITE_NAME} is independent. It isn't affiliated with, endorsed by or connected to any league, club, player or
+      governing body, or to Wikipedia or the Wikimedia Foundation. Club and competition names, badges and other marks
+      belong to their owners and are used only to identify them. If you own a mark and want it changed or removed,
+      please <a href="/contact/">contact us</a>.
+    </p>
+
+    <h2 id="advertising">Advertising</h2>
+    <p>
+      The site is funded by ads served by Google AdSense. Ads are chosen by Google and its partners, not by us, and an ad
+      appearing here isn't an endorsement of the advertiser or its products. Any purchase you make from an advertiser is
+      between you and them. See the <a href="/privacy/#advertising">privacy policy</a> for how ads use cookies and how to
+      control personalised ads.
+    </p>
+    <p>Please don't click ads, or ask others to, other than out of genuine interest. Doing so breaks Google's rules.</p>
+
+    <h2 id="links">Links to other sites</h2>
+    <p>
+      We link to sources such as Wikipedia and club websites for reference. We aren't responsible for their content,
+      availability or privacy practices.
+    </p>
+
+    <h2 id="acceptable-use">Acceptable use</h2>
+    <p>
+      Please don't try to disrupt the site or the services it runs on, interfere with its ads or analytics, or use it
+      for anything unlawful.
+    </p>
+
+    <h2 id="liability">Liability</h2>
+    <p>
+      To the extent the law allows, we aren't liable for any loss arising from your use of the site or from relying on
+      its information. Nothing in these terms limits liability that can't be limited by law, or your statutory rights as
+      a consumer.
+    </p>
+
+    <h2 id="changes">Changes</h2>
+    <p>
+      We may update these terms from time to time, and may change or remove any part of the site. The date at the top
+      shows when the terms last changed. Using the site after a change means you accept the updated terms.
+    </p>
+
+    <h2 id="law">Governing law</h2>
+    <p>
+      These terms are governed by the law of England and Wales. If you live elsewhere in the UK or in the EU, you can
+      also rely on the mandatory consumer protections of the place where you live.
+    </p>
+
+    <h2 id="contact">Contact</h2>
+    <p>Questions about these terms? <a href="/contact/">Get in touch</a>.</p>
+  </div>
+</BaseLayout>

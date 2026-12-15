@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_Hull_City_A.F.C._season
+# verified: false
+# captain: Robert Koren
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Allan McGregor|GK|Scotland|wiki=Allan McGregor
+2|Liam Rosenior|DF|England|wiki=Liam Rosenior
+3|Maynor Figueroa|DF|Honduras|wiki=Maynor Figueroa
+4|Alex Bruce|DF|Northern Ireland|wiki=Alex Bruce (footballer, born 1984)
+5|James Chester|DF|Wales|wiki=James Chester
+6|Curtis Davies|DF|England|wiki=Curtis Davies
+7|David Meyler|MF|Republic of Ireland|wiki=David Meyler
+8|Tom Huddlestone|MF|England|wiki=Tom Huddlestone
+9|Danny Graham|FW|England|wiki=Danny Graham (footballer)
+10|Robert Koren|MF|Slovenia|wiki=Robert Koren
+11|Robbie Brady|MF|Republic of Ireland|wiki=Robbie Brady
+12|Matty Fryatt|FW|England|wiki=Matty Fryatt
+14|Jake Livermore|MF|England|wiki=Jake Livermore|club=Tottenham Hotspur
+15|Paul McShane|DF|Republic of Ireland|wiki=Paul McShane (footballer)
+15|Paul McShane|DF|Republic of Ireland|wiki=Paul McShane (Irish footballer)
+16|Eldin Jakupović|GK|Switzerland|wiki=Eldin Jakupović
+17|George Boyd|FW|Scotland|wiki=George Boyd (footballer)
+18|Gedo|FW|Egypt|wiki=Gedo (footballer)
+18|Nikica Jelavić|FW|Croatia|wiki=Nikica Jelavić
+19|Joe Dudgeon|DF|Northern Ireland|wiki=Joe Dudgeon
+20|Yannick Sagbo|FW|Ivory Coast|wiki=Yannick Sagbo
+21|Aaron McLean|FW|England|wiki=Aaron McLean
+21|Shane Long|FW|Republic of Ireland|wiki=Shane Long
+22|Steve Harper|GK|England|wiki=Steve Harper
+23|Abdoulaye Faye|DF|Senegal|wiki=Abdoulaye Faye
+24|Sone Aluko|FW|Nigeria|wiki=Sone Aluko
+25|Cameron Stewart|MF|England|wiki=Cameron Stewart (footballer)
+27|Ahmed Elmohamady|MF|Egypt|wiki=Ahmed Elmohamady
+28|Conor Townsend|DF|England|wiki=Conor Townsend
+29|Stephen Quinn|MF|Republic of Ireland|wiki=Stephen Quinn
+30|Conor Henderson|MF|Republic of Ireland|wiki=Conor Henderson
+31|Matthew Fletcher|FW|Australia|wiki=Matthew Fletcher (soccer)
+32|Calaum Jahraldo-Martin|FW|Antigua and Barbuda|wiki=Calaum Jahraldo-Martin
+33|Nick Proschwitz|MF|Germany|wiki=Nick Proschwitz
+-|Dougie Wilson|MF|Northern Ireland|wiki=Dougie Wilson
+-|Joe Cracknell|GK|England|wiki=Joe Cracknell (footballer)
+-|Mark Oxley|GK|England|wiki=Mark Oxley

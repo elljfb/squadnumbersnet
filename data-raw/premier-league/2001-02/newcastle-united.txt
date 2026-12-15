@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_Newcastle_United_F.C._season
+# verified: false
+# captain: Alan Shearer
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+2|Warren Barton|DF|England|wiki=Warren Barton
+3|Robbie Elliott|DF|England|wiki=Robbie Elliott
+4|Nolberto Solano|MF|Peru|wiki=Nolberto Solano
+5|Andy O'Brien|DF|Republic of Ireland|wiki=Andy O'Brien (footballer)
+6|Clarence Acuña|MF|Chile|wiki=Clarence Acuña
+7|Jermaine Jenas|MF|England|wiki=Jermaine Jenas
+7|Rob Lee|MF|England|wiki=Rob Lee
+8|Kieron Dyer|MF|England|wiki=Kieron Dyer
+9|Alan Shearer|FW|England|wiki=Alan Shearer
+10|Christian Bassedas|MF|Argentina|wiki=Christian Bassedas
+11|Gary Speed|MF|Wales|wiki=Gary Speed
+12|Andy Griffin|DF|England|wiki=Andy Griffin
+13|Steve Harper|GK|England|wiki=Steve Harper
+14|Wayne Quinn|DF|England|wiki=Wayne Quinn
+16|Carl Cort|FW|England|wiki=Carl Cort
+17|Craig Bellamy|FW|Wales|wiki=Craig Bellamy
+18|Aaron Hughes|DF|Northern Ireland|wiki=Aaron Hughes
+20|Lomana LuaLua|FW|DR Congo|wiki=Lomana LuaLua
+22|Jamie McClen|MF|England|wiki=Jamie McClen
+23|Shola Ameobi|FW|England|wiki=Shola Ameobi
+24|Sylvain Distin|DF|France|wiki=Sylvain Distin
+25|Brian Kerr|MF|Scotland|wiki=Brian Kerr (Scottish footballer)
+32|Laurent Robert|MF|France|wiki=Laurent Robert
+34|Nikos Dabizas|DF|Greece|wiki=Nikos Dabizas
+35|Olivier Bernard|DF|France|wiki=Olivier Bernard
+-|Carl Finnigan|FW|England|wiki=Carl Finnigan
+-|Daryl Smylie|MF|Northern Ireland|wiki=Daryl Smylie
+-|Dries Boussatta|MF|Netherlands|wiki=Dries Boussatta
+-|Hamed Kavianpour|MF|Iran|wiki=Hamed Kavianpour
+-|Matty Pattison|MF|South Africa|wiki=Matty Pattison

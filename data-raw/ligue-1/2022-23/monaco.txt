@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_AS_Monaco_FC_season
+# verified: false
+# captain: Wissam Ben Yedder
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Vanderson|DF|Brazil|wiki=Vanderson (footballer, born 2001)
+3|Guillermo Maripán|DF|Chile|wiki=Guillermo Maripán
+4|Mohamed Camara|MF|Mali|wiki=Mohamed Camara (footballer, born January 2000)
+5|Benoît Badiashile|DF|France|wiki=Benoît Badiashile
+6|Axel Disasi|DF|France|wiki=Axel Disasi
+7|Sofiane Diop|MF|France|wiki=Sofiane Diop
+9|Myron Boadu|FW|Netherlands|wiki=Myron Boadu
+10|Wissam Ben Yedder|FW|France|wiki=Wissam Ben Yedder
+11|Jean Lucas|MF|Brazil|wiki=Jean Lucas (footballer, born 1998)
+12|Caio Henrique|DF|Brazil|wiki=Caio Henrique
+14|Ismail Jakobs|DF|Senegal|wiki=Ismail Jakobs
+15|Eliot Matazo|MF|Belgium|wiki=Eliot Matazo
+16|Alexander Nübel|GK|Germany|wiki=Alexander Nübel|club=Bayern Munich
+17|Aleksandr Golovin|MF|Russia|wiki=Aleksandr Golovin (footballer)
+18|Takumi Minamino|MF|Japan|wiki=Takumi Minamino
+19|Youssouf Fofana|MF|France|wiki=Youssouf Fofana (footballer, born 1999)
+21|Maghnes Akliouche|MF|France|wiki=Maghnes Akliouche
+23|Malang Sarr|DF|France|wiki=Malang Sarr|club=Chelsea
+26|Ruben Aguilar|DF|France|wiki=Ruben Aguilar
+27|Krépin Diatta|FW|Senegal|wiki=Krépin Diatta
+30|Thomas Didillon|GK|France|wiki=Thomas Didillon|club=Cercle Brugge
+31|Kevin Volland|FW|Germany|wiki=Kevin Volland
+34|Chrislain Matsima|DF|France|wiki=Chrislain Matsima
+36|Breel Embolo|FW|Switzerland|wiki=Breel Embolo
+41|Soungoutou Magassa|MF|France|wiki=Soungoutou Magassa
+42|Edan Diop|MF|France|wiki=Edan Diop
+44|Eliesse Ben Seghir|MF|France|wiki=Eliesse Ben Seghir
+50|Yann Lienard|GK|France|wiki=Yann Lienard
+77|Gelson Martins|MF|Portugal|wiki=Gelson Martins
+99|Yllan Okou|DF|France|wiki=Yllan Okou

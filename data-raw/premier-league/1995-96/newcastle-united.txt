@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/1995%E2%80%9396_Newcastle_United_F.C._season
+# verified: false
+# captain: Rob Lee
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Pavel Srníček|GK|Czech Republic|wiki=Pavel Srníček
+2|Warren Barton|DF|England|wiki=Warren Barton
+3|John Beresford|DF|England|wiki=John Beresford (footballer)
+4|Darren Peacock|DF|England|wiki=Darren Peacock
+6|Steve Howey|DF|England|wiki=Steve Howey (footballer)
+7|Rob Lee|MF|England|wiki=Rob Lee
+8|Peter Beardsley|MF|England|wiki=Peter Beardsley
+9|Les Ferdinand|FW|England|wiki=Les Ferdinand
+10|Lee Clark|MF|England|wiki=Lee Clark (footballer)
+11|Faustino Asprilla|FW|Colombia|wiki=Faustino Asprilla
+14|David Ginola|MF|France|wiki=David Ginola
+15|Shaka Hislop|GK|England|wiki=Shaka Hislop
+16|Darren Huckerby|FW|England|wiki=Darren Huckerby
+17|Jimmy Crawford|MF|Republic of Ireland|wiki=Jim Crawford (footballer)
+18|Keith Gillespie|MF|Northern Ireland|wiki=Keith Gillespie
+19|Steve Watson|DF|England|wiki=Steve Watson
+22|David Batty|MF|England|wiki=David Batty
+23|Chris Holland|MF|England|wiki=Chris Holland
+25|Paul Brayson|FW|England|wiki=Paul Brayson
+26|Robbie Elliott|DF|England|wiki=Robbie Elliott
+27|Philippe Albert|DF|Belgium|wiki=Philippe Albert
+28|Paul Kitson|FW|England|wiki=Paul Kitson
+30|Mike Hooper|GK|England|wiki=Mike Hooper (footballer)
+32|Steve Harper|GK|England|wiki=Steve Harper
+[left]
+5|Ruel Fox|MF|England|wiki=Ruel Fox|club=Tottenham Hotspur
+11|Scott Sellars|MF|England|wiki=Scott Sellars|club=Bolton Wanderers
+12|Marc Hottiger|DF|Switzerland|wiki=Marc Hottiger|club=Everton
+21|Malcolm Allen|FW|Wales|wiki=Malcolm Allen (footballer)
+22|Ritchie Appleby|MF|England|wiki=Richard Appleby|club=Ipswich Town
+25|Nathan Murray|DF|England|wiki=Nathan Murray|club=Carlisle United

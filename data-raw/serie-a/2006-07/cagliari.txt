@@ -1,0 +1,39 @@
+# source: https://it.wikipedia.org/wiki/Cagliari_Calcio_2006-2007
+# verified: false
+# captain: David Suazo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Simone Aresti|GK|Italy|wiki=Simone Aresti
+2|Davide Marchini|MF|Italy|wiki=Davide Marchini
+3|Michele Canini|DF|Italy|wiki=Michele Canini
+4|Alessandro Budel|MF|Italy|wiki=Alessandro Budel
+5|Daniele Conti|MF|Italy|wiki=Daniele Conti
+6|Diego López|DF|Uruguay|wiki=Diego López (footballer, born August 1974)
+7|Mauro Esposito|FW|Italy|wiki=Mauro Esposito
+8|Alessandro Conticchio|MF|Italy|wiki=Alessandro Conticchio
+9|David Suazo|FW|Honduras|wiki=David Suazo
+10|Andrea Capone|FW|Italy|wiki=Andrea Capone
+13|Cristiano Del Grosso|DF|Italy|wiki=Cristiano Del Grosso
+14|Francesco Pisano|DF|Italy|wiki=Francesco Pisano
+15|Josè Semedo|DF|Portugal|wiki=José Semedo (footballer, born 1985)
+16|Davide Biondini|MF|Italy|wiki=Davide Biondini
+18|Simone Pepe|FW|Italy|wiki=Simone Pepe
+19|Tiziano Bruzzone|FW|Italy
+20|Paolo Bianco|DF|Italy|wiki=Paolo Bianco
+21|Leonardo Colucci|MF|Italy|wiki=Leonardo Colucci
+22|Joe Bizera|DF|Uruguay|wiki=Joe Bizera
+23|Antonio Langella|FW|Italy|wiki=Antonio Langella
+24|Antonino D'Agostino|MF|Italy|wiki=Antonino D'Agostino
+25|Antonio Chimenti|GK|Italy|wiki=Antonio Chimenti
+26|Andrea Peana|DF|Italy
+26|Marco Fortin|GK|Italy|wiki=Marco Fortin
+27|Giacomo Garau|DF|Italy
+28|Salvatore Burrai|MF|Italy|wiki=Salvatore Burrai
+29|Michele Ferri|DF|Italy|wiki=Michele Ferri
+31|Alessandro Agostini|DF|Italy|wiki=Alessandro Agostini
+32|Gabriel Peñalba|MF|Argentina|wiki=Gabriel Peñalba
+33|Roberto Puddu|FW|Italy
+35|Marco Mancosu|MF|Italy|wiki=Marco Mancosu
+[left]
+19|Andrea Cocco|FW|Italy|wiki=Andrea Cocco

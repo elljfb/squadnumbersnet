@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Chelsea_F.C._season
+# verified: false
+# captain: John Terry
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Petr Čech|GK|Czech Republic|wiki=Petr Čech
+2|Glen Johnson|DF|England|wiki=Glen Johnson
+2|Glen Johnson|DF|England|wiki=Glen Johnson (English footballer)
+3|Celestine Babayaro|DF|Nigeria|wiki=Celestine Babayaro
+4|Claude Makélélé|MF|France|wiki=Claude Makélélé
+5|Alexey Smertin|MF|Russia|wiki=Alexey Smertin
+6|Ricardo Carvalho|DF|Portugal|wiki=Ricardo Carvalho
+7|Adrian Mutu|FW|Romania|wiki=Adrian Mutu
+8|Frank Lampard|MF|England|wiki=Frank Lampard
+9|Mateja Kežman|FW|Serbia and Montenegro|wiki=Mateja Kežman
+10|Joe Cole|MF|England|wiki=Joe Cole
+11|Damien Duff|MF|Republic of Ireland|wiki=Damien Duff
+13|William Gallas|DF|France|wiki=William Gallas
+14|Geremi|MF|Cameroon|wiki=Geremi
+14|Geremi|MF|Cameroon|wiki=Geremi Njitap
+15|Didier Drogba|FW|Ivory Coast|wiki=Didier Drogba
+16|Arjen Robben|MF|Netherlands|wiki=Arjen Robben
+18|Wayne Bridge|DF|England|wiki=Wayne Bridge
+19|Scott Parker|MF|England|wiki=Scott Parker
+20|Paulo Ferreira|DF|Portugal|wiki=Paulo Ferreira
+22|Eiður Guðjohnsen|FW|Iceland|wiki=Eiður Guðjohnsen
+23|Carlo Cudicini|GK|Italy|wiki=Carlo Cudicini
+24|Mikael Forssell|FW|Finland|wiki=Mikael Forssell
+26|John Terry|DF|England|wiki=John Terry
+27|Jiří Jarošík|MF|Czech Republic|wiki=Jiří Jarošík
+29|Robert Huth|DF|Germany|wiki=Robert Huth
+30|Tiago|MF|Portugal|wiki=Tiago Mendes
+31|Filipe Oliveira|MF|Portugal|wiki=Filipe Oliveira (footballer, born 1984)
+32|Steven Watt|DF|Scotland|wiki=Steven Watt (footballer)
+33|Nuno Morais|MF|Portugal|wiki=Nuno Morais
+40|Lenny Pidgeley|GK|England|wiki=Lenny Pidgeley
+42|Anthony Grant|MF|England|wiki=Anthony Grant (English footballer)
+[left]
+17|Craig Rocastle|MF|England|wiki=Craig Rocastle|club=Sheffield Wednesday
+27|Alexis Nicolas|MF|Cyprus|wiki=Alexis Nicolas|club=Brighton & Hove Albion

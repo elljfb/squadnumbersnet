@@ -1,0 +1,139 @@
+{
+  "season": "2010-11",
+  "competition": "bundesliga",
+  "team": "bayern-munich",
+  "source": "https://it.wikipedia.org/wiki/Fu%C3%9Fball-Club_Bayern_M%C3%BCnchen_2010-2011",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "pdwacb",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "v5k2sh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "8egt3z",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "cx2vvz",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "eec9xz",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "73e68y",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6gdvr6",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9fqdmq",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "shamha",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "6qqkp8",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "z6qe8g",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "egdp73",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "cmwdzp",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "g85s8q",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "2a5d6t",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "dcp533",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "vcn22b",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "kpwtge",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "m4wh69",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "dv39jh",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "hkxr82",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "fpbg27",
+      "status": "left"
+    },
+    {
+      "number": 6,
+      "player": "dttesa",
+      "status": "left"
+    },
+    {
+      "number": 17,
+      "player": "txkna7",
+      "status": "left"
+    },
+    {
+      "number": 20,
+      "player": "2ksabw",
+      "status": "left"
+    },
+    {
+      "number": 27,
+      "player": "z8e7xy",
+      "status": "left"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "season": "2003-04",
+  "competition": "premier-league",
+  "team": "middlesbrough",
+  "source": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Middlesbrough_F.C._season",
+  "verified": false,
+  "captain": "9nbyk7",
+  "entries": [
+    {
+      "number": 1,
+      "player": "74kkqt",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "qj2sbm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "awyf5h",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zhdrqq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "p4a4rd",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "9nbyk7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "2wqs8m",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "n9tzzv",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "wmt3ef",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "a5cpx8",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "22srr8",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "tcj6sp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "33cwpn",
+      "status": "squad",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 15,
+      "player": "pge6pm",
+      "status": "squad",
+      "otherClub": "Leeds United",
+      "otherTeam": "leeds-united"
+    },
+    {
+      "number": 16,
+      "player": "cvpzb5",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "r5jtep",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "9evcg8",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "dzrtcp",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "wpp9dk",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "85wvmw",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "w2nskd",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "6yp8gd",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "jjjqdb",
+      "status": "squad",
+      "otherClub": "Chelsea",
+      "otherTeam": "chelsea"
+    },
+    {
+      "number": 28,
+      "player": "y5czzb",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "waj4hd",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "xxkaes",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "2vm3t5",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "5y2sx3",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "3sbd8w",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "kfrjkx",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "gw5bwf",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "ghdfw8",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "2zt44z",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ajzhbg",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "m9bwjx",
+      "status": "left",
+      "otherClub": "Sheffield United",
+      "otherTeam": "sheffield-united"
+    },
+    {
+      "number": 23,
+      "player": "ezscx3",
+      "status": "left"
+    },
+    {
+      "number": 26,
+      "player": "p9kzqc",
+      "status": "left",
+      "otherClub": "Millwall"
+    },
+    {
+      "number": 29,
+      "player": "bhbbkp",
+      "status": "left"
+    },
+    {
+      "number": 37,
+      "player": "38y67y",
+      "status": "left",
+      "otherClub": "Darlington"
+    },
+    {
+      "number": 41,
+      "player": "qsmcn7",
+      "status": "left",
+      "otherClub": "Colchester United"
+    },
+    {
+      "number": null,
+      "player": "6m6skz",
+      "status": "left",
+      "otherClub": "Sheffield Wednesday",
+      "otherTeam": "sheffield-wednesday"
+    }
+  ]
+}

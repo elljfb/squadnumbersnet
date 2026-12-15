@@ -1,0 +1,202 @@
+{
+  "season": "2023-24",
+  "competition": "ligue-1",
+  "team": "lorient",
+  "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_FC_Lorient_season",
+  "verified": false,
+  "captain": "2qmgw5",
+  "entries": [
+    {
+      "number": 1,
+      "player": "6tmn5e",
+      "status": "squad",
+      "otherClub": "Rennes",
+      "otherTeam": "rennes"
+    },
+    {
+      "number": 2,
+      "player": "xhj84w",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "rwxawp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "g27mq8",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "85bz3e",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "tcrnj4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ykc6ph",
+      "status": "squad",
+      "otherClub": "Bournemouth",
+      "otherTeam": "bournemouth"
+    },
+    {
+      "number": 11,
+      "player": "a6wyb7",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "czhhzp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "spdjxc",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "84fg6e",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "wd84xe",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2k6a7z",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "2qmgw5",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "rb7fgy",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ejwn9d",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "nptekj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "xcpnk7",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "tfpehq",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "wnqnve",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "tce8y9",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "zccqcg",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "r4kxkd",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "9rpks6",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "dh4rqk",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "knnnr2",
+      "status": "squad",
+      "otherClub": "Paris SG"
+    },
+    {
+      "number": 77,
+      "player": "mmyw5q",
+      "status": "squad"
+    },
+    {
+      "number": 93,
+      "player": "xtrnfa",
+      "status": "squad"
+    },
+    {
+      "number": 94,
+      "player": "9nps3p",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "ct5pzf",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "nqvwd6",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "zkd572",
+      "status": "loaned-out",
+      "otherClub": "Marseille",
+      "otherTeam": "marseille"
+    },
+    {
+      "number": null,
+      "player": "fgaq37",
+      "status": "loaned-out",
+      "otherClub": "Quevilly-Rouen"
+    },
+    {
+      "number": null,
+      "player": "rykbd7",
+      "status": "loaned-out",
+      "otherClub": "Saint-Étienne",
+      "otherTeam": "saint-etienne"
+    },
+    {
+      "number": null,
+      "player": "qzvnhb",
+      "status": "loaned-out",
+      "otherClub": "Beveren"
+    },
+    {
+      "number": null,
+      "player": "bvmvsq",
+      "status": "loaned-out",
+      "otherClub": "Almere City"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Bayer_04_Leverkusen_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|René Adler|GK|Germany|wiki=René Adler
+2|Karim Haggui|DF|Tunisia|wiki=Karim Haggui
+5|Manuel Friedrich|DF|Germany|wiki=Manuel Friedrich
+6|Simon Rolfes|MF|Germany|wiki=Simon Rolfes
+7|Tranquillo Barnetta|MF|Switzerland|wiki=Tranquillo Barnetta
+8|Paul Freier|MF|Germany|wiki=Paul Freier
+10|Theofanis Gekas|FW|Greece|wiki=Theofanis Gekas
+11|Stefan Kießling|FW|Germany|wiki=Stefan Kießling
+13|Dmitri Bulykin|FW|Russia|wiki=Dmitri Bulykin
+14|Sascha Dum|MF|Germany|wiki=Sascha Dum
+15|Hans Sarpei|DF|Ghana|wiki=Hans Sarpei
+16|Pirmin Schwegler|MF|Switzerland|wiki=Pirmin Schwegler
+17|Vratislav Greško|DF|Slovakia|wiki=Vratislav Greško
+19|Marcel Risse|MF|Germany|wiki=Marcel Risse
+20|Lukas Sinkiewicz|DF|Germany|wiki=Lukas Sinkiewicz
+22|Benedikt Fernandez|GK|Germany|wiki=Benedikt Fernandez
+23|Arturo Vidal|MF|Chile|wiki=Arturo Vidal
+25|Bernd Schneider|MF|Germany|wiki=Bernd Schneider (footballer)
+27|Gonzalo Castro|MF|Germany|wiki=Gonzalo Castro
+28|Carsten Ramelow|DF|Germany|wiki=Carsten Ramelow
+29|Jan-Ingwer Callsen-Bracker|DF|Germany|wiki=Jan-Ingwer Callsen-Bracker
+33|Stefan Reinartz|MF|Germany|wiki=Stefan Reinartz
+34|Erik Domaschke|GK|Germany|wiki=Erik Domaschke
+35|Kim Falkenberg|DF|Germany|wiki=Kim Falkenberg
+36|Sergej Barbarez|FW|Bosnia and Herzegovina|wiki=Sergej Barbarez
+45|Jens Hegeler|MF|Germany|wiki=Jens Hegeler
+53|Fabian Giefer|GK|Germany|wiki=Fabian Giefer
+[left]
+4|Ricardo Faty|MF|France|wiki=Ricardo Faty|club=Roma
+24|Assimiou Touré|DF|Togo|wiki=Assimiou Touré|club=VfL Osnabrück
+26|Michal Papadopulos|FW|Czech Republic|wiki=Michal Papadopulos|club=Energie Cottbus
+30|Dennis Schmidt|FW|Germany|wiki=Dennis Schmidt (footballer)|club=Wehen Wiesbaden

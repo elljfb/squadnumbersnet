@@ -1,0 +1,208 @@
+{
+  "season": "2012-13",
+  "competition": "serie-a",
+  "team": "torino",
+  "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Torino_FC_season",
+  "verified": false,
+  "captain": "rz6es3",
+  "entries": [
+    {
+      "number": 1,
+      "player": "k6m5ng",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "as93p9",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "tnzc58",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "cgavtg",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "bdcjme",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "sth3s7",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ar7x8t",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 8,
+      "player": "fxbkx3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rz6es3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "n2sch8",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "q83y9y",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "27rjr2",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "hasewv",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "2hf8nz",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "7y6dyp",
+      "status": "squad",
+      "otherClub": "Mallorca",
+      "otherTeam": "mallorca"
+    },
+    {
+      "number": 17,
+      "player": "nhdtc7",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ttqxb8",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "3t7t6p",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "j79j2s",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "xkx9nw",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7kchwf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "2yxdyn",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rm6jk9",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "6tmn5e",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "ygefre",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "h2r4yy",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "xvjy7x",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "8bay5e",
+      "status": "squad",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 35,
+      "player": "gktq9z",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "jc2eph",
+      "status": "squad"
+    },
+    {
+      "number": 51,
+      "player": "b6wdvs",
+      "status": "squad"
+    },
+    {
+      "number": 53,
+      "player": "s6vnzc",
+      "status": "squad"
+    },
+    {
+      "number": 69,
+      "player": "w9ejp5",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "rm89hc",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "7tfs6z",
+      "status": "squad"
+    },
+    {
+      "number": 86,
+      "player": "zz9czt",
+      "status": "squad",
+      "otherClub": "Genoa",
+      "otherTeam": "genoa"
+    },
+    {
+      "number": 93,
+      "player": "cr4wnz",
+      "status": "squad"
+    },
+    {
+      "number": 94,
+      "player": "xagaj7",
+      "status": "squad"
+    }
+  ]
+}

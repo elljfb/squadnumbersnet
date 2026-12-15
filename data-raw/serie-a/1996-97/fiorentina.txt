@@ -1,0 +1,34 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Fiorentina_1996-1997
+# verified: false
+# captain: Gabriel Batistuta
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Francesco Toldo|GK|Italy|wiki=Francesco Toldo
+2|Daniele Carnasciali|DF|Italy|wiki=Daniele Carnasciali
+3|Michele Serena|DF|Italy|wiki=Michele Serena
+4|Giovanni Piacentini|MF|Italy|wiki=Giovanni Piacentini
+5|Lorenzo Amoruso|DF|Italy|wiki=Lorenzo Amoruso
+6|Aldo Firicano|DF|Italy|wiki=Aldo Firicano
+7|Stefan Schwarz|MF|Sweden|wiki=Stefan Schwarz
+8|Francesco Baiano|FW|Italy|wiki=Francesco Baiano
+9|Gabriel Batistuta|FW|Argentina|wiki=Gabriel Batistuta
+10|Manuel Rui Costa|MF|Portugal|wiki=Rui Costa
+11|Luís Oliveira|FW|Belgium|wiki=Luís Oliveira
+12|Alessandro Zandonà|GK|Italy
+13|Danilo Stefani|MF|Italy
+14|Sandro Cois|MF|Italy|wiki=Sandro Cois
+15|Roberto Mirri|MF|Italy|wiki=Roberto Mirri
+16|Giulio Falcone|DF|Italy|wiki=Giulio Falcone
+17|Vittorio Pusceddu|DF|Italy|wiki=Vittorio Pusceddu
+18|Massimo Orlando|MF|Italy|wiki=Massimo Orlando
+19|Pasquale Padalino|DF|Italy|wiki=Pasquale Padalino
+20|Emiliano Bigica|MF|Italy|wiki=Emiliano Bigica
+21|Marco Vendrame|FW|Italy
+22|Gianmatteo Mareggini|GK|Italy|wiki=Gianmatteo Mareggini
+23|Anselmo Robbiati|FW|Italy|wiki=Anselmo Robbiati
+24|Andrea Mussi|FW|Italy
+26|Daniele Chiarini|DF|Italy|wiki=Daniele Chiarini
+29|Mirko Benin|MF|Italy
+30|Daniele Beltrammi|FW|Italy
+32|Andrei Kanchelskis|MF|Russia|wiki=Andrei Kanchelskis

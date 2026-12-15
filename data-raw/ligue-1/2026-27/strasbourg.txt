@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace
+# verified: false
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Filip Jörgensen|GK|Denmark|wiki=Filip Jörgensen|club=Chelsea
+4|Jeyland Mitchell|DF|Costa Rica|wiki=Jeyland Mitchell
+6|Ismaël Doukouré|DF|France|wiki=Ismaël Doukouré
+7|Sam Amo-Ameyaw|FW|England|wiki=Sam Amo-Ameyaw
+8|Maxi Oyedele|MF|Poland|wiki=Maxi Oyedele
+9|Joaquín Panichelli|FW|Argentina|wiki=Joaquín Panichelli
+10|Gio Reyna|MF|United States|wiki=Gio Reyna
+11|Sebastian Nanasi|FW|Sweden|wiki=Sebastian Nanasi
+12|Miłosz Piekutowski|GK|Poland|wiki=Miłosz Piekutowski
+14|Dário Essugo|MF|Portugal|wiki=Dário Essugo|club=Chelsea
+15|Mateo Del Blanco|DF|Argentina|wiki=Mateo Del Blanco
+16|Genesis Antwi|DF|Sweden|wiki=Genesis Antwi|club=Chelsea
+19|Fábio Baldé|FW|Portugal|wiki=Fábio Baldé
+20|Martial Godo|FW|Ivory Coast|wiki=Martial Godo
+21|Pape Demba Diop|MF|Senegal|wiki=Pape Demba Diop
+23|Diogo Sousa|MF|Portugal|wiki=Diogo Sousa (footballer, born 2006)
+24|Lucas Høgsberg|DF|Denmark|wiki=Lucas Høgsberg
+26|Omari Kellyman|MF|England|wiki=Omari Kellyman
+28|Tyrese Noubissie|MF|France|wiki=Tyrese Noubissie
+29|Samir El Mourabet|MF|Morocco|wiki=Samir El Mourabet
+30|Jacobo Ortega|FW|Spain|wiki=Jacobo Ortega
+31|Karim Coulibaly|DF|Germany|wiki=Karim Coulibaly (footballer, born 2007)
+36|Oso|DF|Spain|wiki=Oso (footballer)
+37|Ghianny Kodia|FW|France
+40|Conrad Harder|FW|Denmark|wiki=Conrad Harder|club=RB Leipzig
+42|Deivid Washington|FW|Brazil|wiki=Deivid Washington
+45|Benjamin Brantlind|MF|Sweden|wiki=Benjamin Brantlind
+80|Gessime Yassine|FW|Morocco|wiki=Gessime Yassine
+-|Hermann Malonga|DF|France|wiki=Hermann Malonga
+-|Sékou Mara|FW|France|wiki=Sékou Mara
+[loaned-out]
+-|Andrew Omobamidele|DF|Republic of Ireland|wiki=Andrew Omobamidele|club=Anderlecht
+-|Idrissa Sabaly|MF|France|club=Red Star
+-|Mathis Amougou|MF|France|wiki=Mathis Amougou|club=Toulouse
+-|Miloš Luković|FW|Serbia|wiki=Miloš Luković|club=1. FC Kaiserslautern
+-|Rayane Messi|FW|France|wiki=Rayane Messi|club=Al-Ettifaq
+-|Saïdou Sow|DF|Guinea|wiki=Saïdou Sow|club=Nantes
+-|Soumaïla Coulibaly|DF|France|wiki=Soumaïla Coulibaly (footballer, born 2003)|club=Watford
+-|Yoni Gomis|DF|France|wiki=Yoni Gomis|club=Beveren

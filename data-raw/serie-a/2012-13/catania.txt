@@ -1,0 +1,51 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Calcio_Catania_season
+# verified: false
+# captain: Marco Biagianti
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Alberto Frison|GK|Italy|wiki=Alberto Frison
+2|Alessandro Potenza|DF|Italy|wiki=Alessandro Potenza
+3|Nicolás Spolli|DF|Argentina|wiki=Nicolás Spolli
+4|Sergio Almirón|MF|Argentina|wiki=Sergio Bernardo Almirón
+5|Alexis Rolín|DF|Uruguay|wiki=Alexis Rolín
+6|Nicola Legrottaglie|DF|Italy|wiki=Nicola Legrottaglie
+8|Fabio Sciacca|MF|Italy|wiki=Fabio Sciacca
+9|Gonzalo Bergessio|FW|Argentina|wiki=Gonzalo Bergessio
+10|Francesco Lodi|MF|Italy|wiki=Francesco Lodi
+12|Giovanni Marchese|DF|Italy|wiki=Giovanni Marchese (footballer)
+13|Mariano Izco|MF|Argentina|wiki=Mariano Julio Izco
+14|Giuseppe Bellusci|DF|Italy|wiki=Giuseppe Bellusci
+15|Takayuki Morimoto|FW|Japan|wiki=Takayuki Morimoto
+16|Mario Paglialunga|MF|Argentina|wiki=Mario Paglialunga
+17|Alejandro Gómez|FW|Argentina|wiki=Alejandro Darío Gómez
+18|Błażej Augustyn|DF|Poland|wiki=Błażej Augustyn
+19|Lucas Castro|MF|Argentina|wiki=Lucas Castro
+21|Mariano Andújar|GK|Argentina|wiki=Mariano Andújar
+22|Pablo Álvarez|DF|Argentina|wiki=Pablo Sebastián Álvarez
+24|Adrián Ricchiuti|MF|Argentina|wiki=Adrián Ricchiuti
+26|Keko|FW|Spain|wiki=Keko (footballer, born 1991)
+27|Marco Biagianti|MF|Italy|wiki=Marco Biagianti
+28|Pablo Barrientos|MF|Argentina|wiki=Pablo Barrientos
+29|Pietro Terracciano|GK|Italy|wiki=Pietro Terracciano
+30|Amidu Salifu|MF|Ghana|wiki=Amidu Salifu|club=Fiorentina
+32|Edgar Çani|FW|Albania|wiki=Edgar Çani
+33|Ciro Capuano|DF|Italy|wiki=Ciro Capuano
+34|Giuseppe Messina|GK|Italy|wiki=Giuseppe Messina
+35|Souleymane Doukara|FW|Senegal|wiki=Souleymane Doukara
+[loaned-out]
+-|Alfredo Donnarumma|FW|Italy|wiki=Alfredo Donnarumma|club=Como
+-|Ameth Fall|FW|Senegal|wiki=Ameth Fall|club=Bellaria
+-|Andrea Catellani|FW|Italy|wiki=Andrea Catellani|club=Sassuolo
+-|Andrea D'Amico|MF|Italy|wiki=Andrea D'Amico (footballer)|club=Milazzo
+-|Cristian Llama|MF|Argentina|wiki=Cristian Llama|club=Fiorentina
+-|Cristian Suarino|MF|Italy|wiki=Cristian Suarino|club=Melfi
+-|Davide Lanzafame|FW|Italy|wiki=Davide Lanzafame|club=Grosseto
+-|Federico Moretti|MF|Italy|wiki=Federico Moretti|club=Modena
+-|Francesco Nicastro|FW|Italy|wiki=Francesco Nicastro|club=Bellaria
+-|Giordano Maccarone|DF|Italy|wiki=Giordano Maccarone|club=Bellaria
+-|Jean Mbida|DF|Cameroon|wiki=Jean Mbida|club=Gorica
+-|Luca Calapai|DF|Italy|wiki=Luca Calapai|club=Barletta
+-|Marco Fiore|MF|Italy|wiki=Marco Fiore|club=Bellaria
+-|Maxi López|FW|Argentina|wiki=Maxi López|club=Sampdoria
+-|Mirco Antenucci|FW|Italy|wiki=Mirco Antenucci|club=Spezia
+-|Raphael Martinho|MF|Brazil|wiki=Raphael Martinho|club=Hellas Verona

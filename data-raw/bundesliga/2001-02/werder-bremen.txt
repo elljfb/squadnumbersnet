@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2001%E2%80%9302_SV_Werder_Bremen_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Frank Rost|GK|Germany|wiki=Frank Rost
+2|Fabian Ernst|DF|Germany|wiki=Fabian Ernst
+3|Stefan Blank|DF|Germany|wiki=Stefan Blank
+4|Paul Stalteri|DF|Canada|wiki=Paul Stalteri
+5|Dieter Eilts|MF|Germany|wiki=Dieter Eilts
+6|Frank Baumann|MF|Germany|wiki=Frank Baumann (footballer)
+7|Ivan Klasnić|FW|Croatia|wiki=Ivan Klasnić
+8|Krisztián Lisztes|MF|Hungary|wiki=Krisztián Lisztes (footballer, born 1976)
+9|Rade Bogdanović|FW|FR Yugoslavia|wiki=Rade Bogdanović
+11|Ivica Banović|MF|Croatia|wiki=Ivica Banović
+12|Jakub Wierzchowski|GK|Poland|wiki=Jakub Wierzchowski
+14|Frank Verlaat|DF|Netherlands|wiki=Frank Verlaat
+15|Roberto Silva|FW|Peru|wiki=Roberto Silva (Peruvian footballer)
+16|Pascal Borel|GK|Germany|wiki=Pascal Borel
+17|Marco Bode|MF|Germany|wiki=Marco Bode
+19|Viktor Skrypnyk|DF|Ukraine|wiki=Viktor Skrypnyk
+20|Mladen Krstajić|DF|FR Yugoslavia|wiki=Mladen Krstajić
+21|Holger Wehlage|MF|Germany|wiki=Holger Wehlage
+22|Torsten Frings|MF|Germany|wiki=Torsten Frings
+23|Ludovic Magnin|DF|Switzerland|wiki=Ludovic Magnin
+24|Tim Borowski|MF|Germany|wiki=Tim Borowski
+25|Philip Salyer|DF|United States|wiki=Philip Salyer
+26|Simon Rolfes|MF|Germany|wiki=Simon Rolfes
+28|Razundara Tjikuzu|MF|Namibia|wiki=Razundara Tjikuzu
+29|Joey Di Iorio|FW|Australia|wiki=Joey Di Iorio
+30|Enrico Kern|FW|Germany|wiki=Enrico Kern
+31|Alexander Walke|GK|Germany|wiki=Alexander Walke
+32|Ailton|FW|Brazil|wiki=Aílton (footballer, born 1973)
+33|Mike Barten|DF|Germany|wiki=Mike Barten
+[left]
+13|Andree Wiedener|DF|Germany|wiki=Andree Wiedener|club=Eintracht Frankfurt
+18|Andi Herzog|MF|Austria|wiki=Andi Herzog|club=Rapid Vienna

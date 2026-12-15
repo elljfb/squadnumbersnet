@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_UC_Sampdoria_season
+# verified: false
+# captain: Angelo Palombo
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Júnior da Costa|GK|Brazil|wiki=Angelo da Costa Júnior
+2|Marcelo Estigarribia|MF|Paraguay|wiki=Marcelo Estigarribia|club=Deportivo Maldonado
+3|Andrea Costa|DF|Italy|wiki=Andrea Costa (footballer)
+4|Matías Rodríguez|DF|Argentina|wiki=Matías Rodríguez (footballer, born 1986)
+5|Renan|MF|Brazil|wiki=Renan Garcia
+6|Enzo Maresca|MF|Italy|wiki=Enzo Maresca
+7|Paolo Castellini|DF|Italy|wiki=Paolo Castellini
+8|Shkodran Mustafi|DF|Germany|wiki=Shkodran Mustafi
+9|Nicola Pozzi|FW|Italy|wiki=Nicola Pozzi
+10|Maxi López|FW|Argentina|wiki=Maxi López|club=Catania
+11|Gianni Munari|MF|Italy|wiki=Gianni Munari
+12|Fernando Tissone|MF|Argentina|wiki=Fernando Tissone
+12|Gianluca Sansone|FW|Italy|wiki=Gianluca Sansone
+13|Gaetano Berardi|DF|Switzerland|wiki=Gaetano Berardi
+14|Pedro Obiang|MF|Spain|wiki=Pedro Obiang
+15|Simon Poulsen|DF|Denmark|wiki=Simon Poulsen
+16|Andrea Poli|MF|Italy|wiki=Andrea Poli
+17|Angelo Palombo|MF|Italy|wiki=Angelo Palombo
+19|Lorenzo De Silvestri|DF|Italy|wiki=Lorenzo De Silvestri|club=Fiorentina
+21|Roberto Soriano|MF|Italy|wiki=Roberto Soriano
+22|Sergio Romero|GK|Argentina|wiki=Sergio Romero
+23|Éder|FW|Brazil|wiki=Éder (Italian footballer)
+25|Nenad Krstičić|MF|Serbia|wiki=Nenad Krstičić
+28|Daniele Gastaldello|DF|Italy|wiki=Daniele Gastaldello
+32|Tommaso Berni|GK|Italy|wiki=Tommaso Berni
+35|Jonathan Rossini|DF|Switzerland|wiki=Jonathan Rossini
+79|Davide Gavazzi|MF|Italy|wiki=Davide Gavazzi
+93|Anđelko Savić|FW|Switzerland|wiki=Anđelko Savić
+98|Mauro Icardi|FW|Argentina|wiki=Mauro Icardi

@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2024%E2%80%9325_AS_Roma_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Devyne Rensch|DF|Netherlands|wiki=Devyne Rensch
+3|Angeliño|DF|Spain|wiki=Angeliño
+4|Bryan Cristante|MF|Italy|wiki=Bryan Cristante
+5|Evan Ndicka|DF|Ivory Coast|wiki=Evan Ndicka
+7|Lorenzo Pellegrini|MF|Italy|wiki=Lorenzo Pellegrini
+9|Tammy Abraham|FW|England|wiki=Tammy Abraham
+11|Artem Dovbyk|FW|Ukraine|wiki=Artem Dovbyk
+12|Saud Abdulhamid|DF|Saudi Arabia|wiki=Saud Abdulhamid
+14|Eldor Shomurodov|FW|Uzbekistan|wiki=Eldor Shomurodov
+15|Mats Hummels|DF|Germany|wiki=Mats Hummels
+16|Leandro Paredes|MF|Argentina|wiki=Leandro Paredes
+17|Manu Koné|MF|France|wiki=Manu Koné
+18|Matías Soulé|FW|Argentina|wiki=Matías Soulé
+19|Zeki Çelik|DF|Turkey|wiki=Zeki Çelik
+21|Paulo Dybala|FW|Argentina|wiki=Paulo Dybala
+22|Mario Hermoso|DF|Spain|wiki=Mario Hermoso
+23|Gianluca Mancini|DF|Italy|wiki=Gianluca Mancini
+25|Victor Nelsson|DF|Denmark|wiki=Victor Nelsson
+26|Samuel Dahl|DF|Sweden|wiki=Samuel Dahl
+27|Lucas Gourna-Douath|MF|France|wiki=Lucas Gourna-Douath
+28|Enzo Le Fée|MF|France|wiki=Enzo Le Fée
+34|Anass Salah-Eddine|DF|Netherlands|wiki=Anass Salah-Eddine
+35|Tommaso Baldanzi|MF|Italy|wiki=Tommaso Baldanzi
+56|Alexis Saelemaekers|FW|Belgium|wiki=Alexis Saelemaekers
+59|Nicola Zalewski|MF|Poland|wiki=Nicola Zalewski
+61|Niccolò Pisilli|MF|Italy|wiki=Niccolò Pisilli
+89|Renato Marin|GK|Italy|wiki=Renato Marin
+92|Stephan El Shaarawy|FW|Italy|wiki=Stephan El Shaarawy
+95|Pierluigi Gollini|GK|Italy|wiki=Pierluigi Gollini
+98|Mathew Ryan|GK|Australia|wiki=Mathew Ryan
+99|Mile Svilar|GK|Serbia|wiki=Mile Svilar
+[loaned-out]
+8|Edoardo Bove|MF|Italy|wiki=Edoardo Bove|club=Fiorentina
+20|Ola Solbakken|FW|Norway|wiki=Ola Solbakken|club=Empoli
+24|Marash Kumbulla|DF|Albania|wiki=Marash Kumbulla|club=Espanyol
+55|Ebrima Darboe|MF|Gambia|wiki=Ebrima Darboe|club=Frosinone
+-|Davide Mastrantonio|GK|Italy|wiki=Davide Mastrantonio|club=Triestina
+-|Jan Oliveras|DF|Spain|wiki=Jan Oliveras|club=Dinamo Zagreb
+-|Luigi Cherubini|FW|Italy|wiki=Luigi Cherubini (footballer)|club=Carrarese
+-|Manuel Nardozi|FW|Italy|club=Parma
+-|Matteo Plaia|DF|Italy|club=Perugia
+-|Riccardo Pagano|MF|Italy|wiki=Riccardo Pagano|club=Catanzaro
+-|William Feola|DF|Italy|club=Como

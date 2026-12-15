@@ -1,0 +1,206 @@
+{
+  "season": "2020-21",
+  "competition": "ligue-1",
+  "team": "metz",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_FC_Metz_season",
+  "verified": false,
+  "captain": "5bzbxp",
+  "entries": [
+    {
+      "number": 2,
+      "player": "ve4t98",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "b49s75",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "9pxbsz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "t6mgz8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "3p356v",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ya7p87",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "5664bz",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rsespw",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "w9nh8w",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "4b64hm",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "bq945w",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "nge4f7",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "yrxpjd",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "8smf3v",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "vp33sd",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "abt4p3",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "gdmgre",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "vsef6h",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "bk6k77",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "5bzbxp",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "z3bxy2",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "ryr6wj",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jatjdy",
+      "status": "squad",
+      "otherClub": "Toulouse",
+      "otherTeam": "toulouse"
+    },
+    {
+      "number": 26,
+      "player": "y348dn",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "czchxg",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "d2px6a",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "5xt4hk",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "xs6rnc",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rwgcj8",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "gdn9f3",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "f72xzq",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "26hjfs",
+      "status": "loaned-out",
+      "otherClub": "Pau FC"
+    },
+    {
+      "number": null,
+      "player": "ytm3hg",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "5hprha",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "bexdnf",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "2wda8x",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    },
+    {
+      "number": null,
+      "player": "k6kyq9",
+      "status": "loaned-out",
+      "otherClub": "Seraing"
+    }
+  ]
+}

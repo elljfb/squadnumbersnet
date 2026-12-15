@@ -1,0 +1,57 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_Udinese_Calcio_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Morgan De Sanctis|GK|Italy|wiki=Morgan De Sanctis
+2|Cristián Zapata|DF|Colombia|wiki=Cristián Zapata
+3|Damiano Zenoni|DF|Italy|wiki=Damiano Zenoni
+4|Gaetano D'Agostino|MF|Italy|wiki=Gaetano D'Agostino
+5|Christian Obodo|MF|Nigeria|wiki=Christian Obodo
+6|Andrea Coda|DF|Italy|wiki=Andrea Coda
+7|Paulo Vitor Barreto|FW|Brazil|wiki=Paulo Vitor Barreto
+8|Giampiero Pinzi|MF|Italy|wiki=Giampiero Pinzi
+9|Vincenzo Iaquinta|FW|Italy|wiki=Vincenzo Iaquinta
+10|Antonio Di Natale|FW|Italy|wiki=Antonio Di Natale
+11|Sulley Muntari|MF|Ghana|wiki=Sulley Muntari
+13|Emanuele Politti|DF|Italy|wiki=Emanuele Politti
+14|Cesare Natali|DF|Italy|wiki=Cesare Natali
+15|Christian Tiboni|FW|Italy|wiki=Christian Tiboni
+16|Kelvin Matute|MF|Cameroon|wiki=Kelvin Matute
+17|Jarkko Hurme|DF|Finland|wiki=Jarkko Hurme
+18|Asamoah Gyan|FW|Ghana|wiki=Asamoah Gyan
+19|Felipe|DF|Brazil|wiki=Felipe dal Belo
+20|Andrea Dossena|DF|Italy|wiki=Andrea Dossena
+21|Tomáš Zápotočný|DF|Czech Republic|wiki=Tomáš Zápotočný
+22|Juan Surraco|MF|Uruguay|wiki=Juan Surraco
+23|Albin Hodža|FW|France|wiki=Albin Hodža
+25|Andrea Migliorini|MF|Italy|wiki=Andrea Migliorini
+26|Marco Motta|DF|Italy|wiki=Marco Motta
+27|José Montiel|MF|Paraguay|wiki=José Montiel (footballer)
+28|Gennaro Terminiello|GK|Italy|wiki=Gennaro Terminiello|club=Sorrento
+29|Raffaele De Martino|MF|Italy|wiki=Raffaele De Martino
+30|Igor Djuric|DF|Switzerland|wiki=Igor Djuric (Swiss footballer)
+31|Mohamadou Sissoko|DF|France|wiki=Mohamadou Sissoko
+32|Federico Gerardi|FW|Italy|wiki=Federico Gerardi
+33|Giovanni Langella|DF|Italy|wiki=Giovanni Langella
+34|Massimo Gotti|DF|Italy|wiki=Massimo Gotti
+35|Olsen Gallinelli|DF|Italy|wiki=Olsen Gallinelli
+40|Jani Virtanen|FW|Finland|wiki=Jani Tapani Virtanen
+58|Daniele Fornaio|MF|Italy|wiki=Daniele Fornaio
+59|Carlo Sciarrone|GK|Italy|wiki=Carlo Sciarrone
+66|Tomáš Sivok|DF|Czech Republic|wiki=Tomáš Sivok
+69|Sodinha|MF|Brazil|wiki=Sodinha
+70|Fabrizio Casazza|GK|Italy|wiki=Fabrizio Casazza
+82|Aleksandar Luković|DF|Serbia|wiki=Aleksandar Luković
+86|Guilherme Siqueira|DF|Brazil|wiki=Guilherme Siqueira
+87|Alessandro Osso|MF|Italy|wiki=Alessandro Osso
+88|Marco Murriero|GK|Italy|wiki=Marco Murriero
+90|Federico Laurito|FW|Argentina|wiki=Federico Laurito
+[left]
+12|Gabriele Paoletti|GK|Italy|wiki=Gabriele Paoletti|club=Messina
+16|Fernando Tissone|MF|Argentina|wiki=Fernando Tissone|club=Atalanta
+16|Michele Rinaldi|DF|Italy|wiki=Michele Rinaldi (footballer, born 1987)|club=Rimini
+21|Abel Aguilar|MF|Colombia|wiki=Abel Aguilar|club=Xerez
+23|Roman Eremenko|MF|Finland|wiki=Roman Eremenko|club=Siena
+24|Claudio Vargas|MF|Paraguay|wiki=Claudio Vargas (footballer, born 1985)|club=Treviso
+25|Piermario Morosini|MF|Italy|wiki=Piermario Morosini|club=Bologna
+77|Schumacher|FW|Brazil|wiki=Schumacher (footballer)|club=Ciudad de Murcia

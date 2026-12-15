@@ -1,0 +1,175 @@
+{
+  "season": "1999-00",
+  "competition": "bundesliga",
+  "team": "msv-duisburg",
+  "source": "https://en.wikipedia.org/wiki/1999%E2%80%932000_MSV_Duisburg_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 2,
+      "player": "eysnmh",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "4j6ggz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5sc8kz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "vmhgaz",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "rggcmy",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "dkqzax",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "ty9h39",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "6sqs9r",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "vrwqrb",
+      "status": "squad",
+      "otherClub": "Bayer Leverkusen",
+      "otherTeam": "bayer-leverkusen"
+    },
+    {
+      "number": 13,
+      "player": "kvne45",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "b2tsxv",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "g7ne7h",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "9xm99r",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wc2mtr",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "zqcrg4",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "hks8km",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "c4m496",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "b2f5t8",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2s6e7b",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "cqd7cn",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "btv33v",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "rbfm6d",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "kkssxa",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "r6t7wb",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "pwwtsk",
+      "status": "squad",
+      "otherClub": "Bayern Munich",
+      "otherTeam": "bayern-munich"
+    },
+    {
+      "number": 29,
+      "player": "6bh4mz",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "kegyk8",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "9x4kty",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "wa62aj",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "gz53e8",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "apjy4z",
+      "status": "left",
+      "otherClub": "AGF"
+    },
+    {
+      "number": 9,
+      "player": "n4ggdk",
+      "status": "left",
+      "otherClub": "Vejle Boldklub"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Kasper Schmeichel|GK|Denmark|wiki=Kasper Schmeichel
+2|Ritchie De Laet|DF|Belgium|wiki=Ritchie De Laet
+4|Danny Drinkwater|MF|England|wiki=Danny Drinkwater
+5|Wes Morgan|DF|Jamaica|wiki=Wes Morgan
+6|Robert Huth|DF|Germany|wiki=Robert Huth
+7|Dean Hammond|MF|England|wiki=Dean Hammond
+8|Matty James|MF|England|wiki=Matty James
+9|Jamie Vardy|FW|England|wiki=Jamie Vardy
+10|Andy King|MF|Wales|wiki=Andy King (footballer, born 1988)
+11|Marc Albrighton|MF|England|wiki=Marc Albrighton
+12|Ben Hamer|GK|England|wiki=Ben Hamer
+13|Daniel Amartey|DF|Ghana|wiki=Daniel Amartey
+14|N'Golo Kanté|MF|France|wiki=N'Golo Kanté
+15|Jeffrey Schlupp|MF|Ghana|wiki=Jeffrey Schlupp
+16|Tom Lawrence|MF|Wales|wiki=Tom Lawrence
+17|Danny Simpson|DF|England|wiki=Danny Simpson
+18|Liam Moore|DF|England|wiki=Liam Moore
+19|Andrej Kramarić|FW|Croatia|wiki=Andrej Kramarić
+20|Shinji Okazaki|FW|Japan|wiki=Shinji Okazaki
+22|Demarai Gray|MF|England|wiki=Demarai Gray
+23|Leonardo Ulloa|FW|Argentina|wiki=Leonardo Ulloa
+24|Nathan Dyer|MF|England|wiki=Nathan Dyer
+26|Riyad Mahrez|MF|Algeria|wiki=Riyad Mahrez
+27|Marcin Wasilewski|DF|Poland|wiki=Marcin Wasilewski
+28|Christian Fuchs|DF|Austria|wiki=Christian Fuchs
+29|Yohan Benalouane|DF|Tunisia|wiki=Yohan Benalouane
+30|Ben Chilwell|DF|England|wiki=Ben Chilwell
+32|Mark Schwarzer|GK|Australia|wiki=Mark Schwarzer
+33|Gökhan Inler|MF|Switzerland|wiki=Gökhan Inler
+36|Joe Dodoo|FW|England|wiki=Joe Dodoo

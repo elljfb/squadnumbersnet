@@ -1,0 +1,31 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2006-2007_de_l'AS_Saint-%C3%89tienne
+# verified: false
+# captain: Julien Sablé
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Jody Viviani|GK|France|wiki=Jody Viviani
+4|Vincent Hognon|DF|France|wiki=Vincent Hognon
+5|Damien Perquis|DF|France|wiki=Damien Perquis
+6|Zoumana Camara|DF|France|wiki=Zoumana Camara
+7|Siaka Tiéné|DF|Ivory Coast|wiki=Siaka Tiéné
+8|Araujo Ilan|FW|Brazil|wiki=Ilan (footballer)
+10|Fredy Guarín|MF|Colombia|wiki=Fredy Guarín
+11|Geoffrey Dernis|MF|France|wiki=Geoffrey Dernis
+13|Lamine Diatta|DF|Senegal|wiki=Lamine Diatta
+14|Pascal Feindouno|FW|Guinea|wiki=Pascal Feindouno
+16|Jérémie Janot|GK|France|wiki=Jérémie Janot
+17|Yohan Hautcœur|MF|France|wiki=Yohan Hautcœur
+18|Bafétimbi Gomis|FW|France|wiki=Bafétimbi Gomis
+19|Christophe Landrin|MF|France|wiki=Christophe Landrin
+21|Mouhamadou Dabo|DF|France|wiki=Mouhamadou Dabo
+22|Fousseni Diawara|DF|Mali|wiki=Fousseni Diawara
+23|Hérita Ilunga|DF|DR Congo|wiki=Hérita Ilunga
+24|Loïc Perrin|MF|France|wiki=Loïc Perrin
+25|Ignacio Piatti|MF|Argentina|wiki=Ignacio Piatti
+26|Moustapha Bayal Sall|MF|Senegal|wiki=Moustapha Bayal Sall
+27|Julien Sablé|MF|France|wiki=Julien Sablé
+29|Daniel Bilos|MF|Argentina|wiki=Daniel Bilos
+29|Matt Moussilou|FW|Congo|wiki=Matt Moussilou
+30|Jessy Moulin|GK|France|wiki=Jessy Moulin
+33|Maodomalick Faye|FW|Senegal|wiki=Maodomalick Faye

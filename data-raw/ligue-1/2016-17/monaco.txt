@@ -1,0 +1,56 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_AS_Monaco_FC_season
+# verified: false
+# captain: Radamel Falcao
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Danijel Subašić|GK|Croatia|wiki=Danijel Subašić
+2|Fabinho|DF|Brazil|wiki=Fabinho (footballer, born 1993)
+5|Jemerson|DF|Brazil|wiki=Jemerson
+6|Jorge|DF|Brazil|wiki=Jorge (footballer, born 1996)
+7|Nabil Dirar|MF|Morocco|wiki=Nabil Dirar
+8|João Moutinho|MF|Portugal|wiki=João Moutinho
+9|Radamel Falcao|FW|Colombia|wiki=Radamel Falcao
+10|Bernardo Silva|MF|Portugal|wiki=Bernardo Silva
+11|Guido Carrillo|FW|Argentina|wiki=Guido Carrillo
+14|Tiémoué Bakayoko|MF|France|wiki=Tiémoué Bakayoko
+16|Morgan De Sanctis|GK|Italy|wiki=Morgan De Sanctis
+17|Ivan Cavaleiro|FW|Portugal|wiki=Ivan Cavaleiro
+18|Valère Germain|FW|France|wiki=Valère Germain
+19|Djibril Sidibé|DF|France|wiki=Djibril Sidibé (footballer, born 1992)
+20|Adama Traoré|MF|Mali|wiki=Adama Traoré (footballer, born 28 June 1995)
+23|Benjamin Mendy|DF|France|wiki=Benjamin Mendy
+24|Andrea Raggi|DF|Italy|wiki=Andrea Raggi
+25|Kamil Glik|DF|Poland|wiki=Kamil Glik
+26|Gabriel Boschilia|MF|Brazil|wiki=Gabriel Boschilia
+27|Thomas Lemar|MF|France|wiki=Thomas Lemar
+28|Corentin Jean|FW|France|wiki=Corentin Jean
+29|Kylian Mbappé|FW|France|wiki=Kylian Mbappé
+30|Seydou Sy|GK|Senegal|wiki=Seydou Sy
+32|Marcel Tisserand|DF|DR Congo|wiki=Marcel Tisserand
+34|Abdou Diallo|DF|France|wiki=Abdou Diallo
+35|Kévin N'Doram|DF|France|wiki=Kévin N'Doram
+37|Irvin Cardona|FW|France|wiki=Irvin Cardona
+38|Almamy Touré|DF|Mali|wiki=Almamy Touré
+40|Loïc Badiashile|GK|France|wiki=Loïc Badiashile
+41|Yhoan Andzouana|MF|Congo|wiki=Yhoan Andzouana
+44|Adrien Bongiovanni|MF|Belgium|wiki=Adrien Bongiovanni
+45|Kouadio-Yves Dabila|DF|Ivory Coast|wiki=Kouadio-Yves Dabila
+45|Pierre-Daniel N'Guinda|DF|France|wiki=Pierre-Daniel N'Guinda
+46|Safwan Mbaé|DF|France|wiki=Safwan Mbaé
+47|Tristan Muyumba|MF|France|wiki=Tristan Muyumba
+-|Corentin Tirard|MF|France|wiki=Corentin Tirard
+-|Dylan Beaulieu|MF|France|wiki=Dylan Beaulieu
+[loaned-out]
+-|Allan Saint-Maximin|FW|France|wiki=Allan Saint-Maximin|club=Bastia
+-|Elderson Echiéjilé|DF|Nigeria|wiki=Elderson Echiéjilé|club=Sporting Gijón
+-|Gil Dias|MF|Portugal|wiki=Gil Dias|club=Rio Ave
+-|Ilyes Chaïbi|FW|France|wiki=Ilyes Chaïbi|club=Ajaccio
+-|Jonathan Mexique|MF|France|wiki=Jonathan Mexique|club=Red Star
+-|Lacina Traoré|FW|Ivory Coast|wiki=Lacina Traoré|club=Sporting Gijón
+-|Mehdi Beneddine|DF|France|wiki=Mehdi Beneddine|club=Cercle Brugge
+-|Paul Nardi|GK|France|wiki=Paul Nardi|club=Cercle Brugge
+-|Quentin Ngakoutou|FW|France|wiki=Quentin Ngakoutou|club=Union Saint-Gilloise
+-|Raphaël Diarra|DF|France|wiki=Raphaël Diarra|club=Cercle Brugge
+-|Rony Lopes|MF|Portugal|wiki=Rony Lopes|club=Lille
+-|Tafsir Chérif|FW|Guinea|wiki=Tafsir Chérif|club=Cercle Brugge
+-|Youssef Aït Bennasser|MF|Morocco|wiki=Youssef Aït Bennasser|club=Nancy

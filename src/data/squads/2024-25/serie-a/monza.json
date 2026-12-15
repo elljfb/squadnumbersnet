@@ -1,0 +1,225 @@
+{
+  "season": "2024-25",
+  "competition": "serie-a",
+  "team": "monza",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_AC_Monza_season",
+  "verified": false,
+  "captain": "c9qqas",
+  "entries": [
+    {
+      "number": 1,
+      "player": "8zpebf",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "5rt9qc",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "x5r4w9",
+      "status": "squad",
+      "otherClub": "Red Star Belgrade"
+    },
+    {
+      "number": 4,
+      "player": "5ab2jk",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "z67c68",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "epmvyp",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "5q4vg5",
+      "status": "squad",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 8,
+      "player": "xqz2h6",
+      "status": "squad",
+      "otherClub": "Bologna",
+      "otherTeam": "bologna"
+    },
+    {
+      "number": 10,
+      "player": "a8kzvr",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "fbqe36",
+      "status": "squad",
+      "otherClub": "Lazio",
+      "otherTeam": "lazio"
+    },
+    {
+      "number": 11,
+      "player": "c4bbta",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "bszqhh",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "sseqvh",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "m88azg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "b9qzz3",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "kg8dvm",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ke8vqk",
+      "status": "squad",
+      "otherClub": "AC Milan",
+      "otherTeam": "ac-milan"
+    },
+    {
+      "number": 19,
+      "player": "xr34fv",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "kqjqgf",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "f88hmw",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "b7345b",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "trmzd9",
+      "status": "squad",
+      "otherClub": "Inter Milan",
+      "otherTeam": "inter-milan"
+    },
+    {
+      "number": 24,
+      "player": "qmcc48",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "s94yyv",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "x5437d",
+      "status": "squad",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": 32,
+      "player": "c9qqas",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "tnzc58",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "3bk9dw",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "m796cm",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "e82c7m",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "x4tgpb",
+      "status": "squad",
+      "otherClub": "Fiorentina",
+      "otherTeam": "fiorentina"
+    },
+    {
+      "number": 44,
+      "player": "m5nayn",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "n5e4f7",
+      "status": "squad"
+    },
+    {
+      "number": 55,
+      "player": "3dmsbv",
+      "status": "squad"
+    },
+    {
+      "number": 57,
+      "player": "rcgx5x",
+      "status": "squad"
+    },
+    {
+      "number": 69,
+      "player": "cn2x55",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "djnkv3",
+      "status": "squad"
+    },
+    {
+      "number": 77,
+      "player": "j4r3br",
+      "status": "squad"
+    },
+    {
+      "number": 80,
+      "player": "gqrrwt",
+      "status": "squad"
+    },
+    {
+      "number": 84,
+      "player": "abz2qg",
+      "status": "squad"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "season": "2009-10",
+  "competition": "ligue-1",
+  "team": "lorient",
+  "source": "https://fr.wikipedia.org/wiki/Saison_2009-2010_du_FC_Lorient",
+  "verified": false,
+  "entries": [
+    {
+      "number": 22,
+      "player": "4wcffz",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "pjfza3",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "atcfcx",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3azeet",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "hckcc4",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "ea4tpf",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "vqyc8x",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "a3h7nm",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "6z9agf",
+      "status": "squad"
+    }
+  ]
+}

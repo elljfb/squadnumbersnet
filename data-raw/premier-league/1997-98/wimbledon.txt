@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/1997%E2%80%9398_Wimbledon_F.C._season
+# verified: false
+# captain: Robbie Earle
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Neil Sullivan|GK|Scotland|wiki=Neil Sullivan
+2|Kenny Cunningham|DF|Republic of Ireland|wiki=Kenny Cunningham
+3|Alan Kimble|DF|England|wiki=Alan Kimble
+4|Vinnie Jones|MF|Wales|wiki=Vinnie Jones
+5|Dean Blackwell|DF|England|wiki=Dean Blackwell
+6|Ben Thatcher|DF|England|wiki=Ben Thatcher
+7|Ceri Hughes|MF|Wales|wiki=Ceri Hughes
+8|Robbie Earle|MF|Jamaica|wiki=Robbie Earle
+9|Efan Ekoku|FW|Nigeria|wiki=Efan Ekoku
+10|Andy Roberts|MF|England|wiki=Andy Roberts (footballer)
+10|Dean Holdsworth|FW|England|wiki=Dean Holdsworth
+10|Ståle Solbakken|MF|Norway|wiki=Ståle Solbakken
+11|Marcus Gayle|FW|Jamaica|wiki=Marcus Gayle
+12|Chris Perry|DF|England|wiki=Chris Perry (English footballer)
+13|Paul Heald|GK|England|wiki=Paul Heald
+14|Jon Goodman|FW|Republic of Ireland|wiki=Jon Goodman
+15|Alan Reeves|DF|England|wiki=Alan Reeves (footballer)
+16|Michael Hughes|MF|Northern Ireland|wiki=Michael Hughes (footballer)
+17|Brian McAllister|DF|Scotland|wiki=Brian McAllister
+18|Neal Ardley|MF|England|wiki=Neal Ardley
+19|Stewart Castledine|MF|England|wiki=Stewart Castledine
+20|Mick Harford|FW|England|wiki=Mick Harford
+21|Duncan Jupp|DF|Scotland|wiki=Duncan Jupp
+22|Andy Clarke|FW|England|wiki=Andy Clarke (footballer)
+23|Jason Euell|FW|England|wiki=Jason Euell
+24|Peter Fear|MF|England|wiki=Peter Fear
+26|Carl Cort|FW|England|wiki=Carl Cort
+27|Damien Francis|MF|England|wiki=Damien Francis
+29|Carl Leaburn|FW|England|wiki=Carl Leaburn
+30|Peter Hawkins|DF|England|wiki=Peter Hawkins (footballer)
+32|Mark Kennedy|DF|Republic of Ireland|wiki=Mark Kennedy (footballer, born 1976)

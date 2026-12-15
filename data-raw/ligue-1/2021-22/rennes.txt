@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Stade_Rennais_FC_season
+# verified: false
+# captain: Hamari Traoré
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Romain Salin|GK|France|wiki=Romain Salin
+3|Adrien Truffert|DF|France|wiki=Adrien Truffert
+4|Loïc Badé|DF|France|wiki=Loïc Badé
+6|Nayef Aguerd|DF|Morocco|wiki=Nayef Aguerd
+7|Martin Terrier|FW|France|wiki=Martin Terrier
+8|Baptiste Santamaria|MF|France|wiki=Baptiste Santamaria
+9|Serhou Guirassy|FW|Guinea|wiki=Serhou Guirassy
+10|Eduardo Camavinga|MF|France|wiki=Eduardo Camavinga
+10|Kamaldeen Sulemana|FW|Ghana|wiki=Kamaldeen Sulemana
+11|Jérémy Doku|FW|Belgium|wiki=Jérémy Doku
+13|Junior Kadile|FW|France|wiki=Junior Kadile
+14|Benjamin Bourigeaud|MF|France|wiki=Benjamin Bourigeaud
+16|Alfred Gomis|GK|Senegal|wiki=Alfred Gomis
+17|Loum Tchaouna|FW|France|wiki=Loum Tchaouna
+18|Matthis Abline|FW|France|wiki=Matthis Abline
+19|Andy Diouf|FW|France|wiki=Andy Diouf
+20|Flavien Tait|MF|France|wiki=Flavien Tait
+21|Lovro Majer|MF|Croatia|wiki=Lovro Majer
+22|Lorenz Assignon|DF|France|wiki=Lorenz Assignon
+22|Romain Del Castillo|FW|France|wiki=Romain Del Castillo
+23|Warmed Omari|DF|France|wiki=Warmed Omari
+24|Gaëtan Laborde|FW|France|wiki=Gaëtan Laborde
+25|Birger Meling|DF|Norway|wiki=Birger Meling
+26|Lesley Ugochukwu|MF|France|wiki=Lesley Ugochukwu
+27|Hamari Traoré|DF|Mali|wiki=Hamari Traoré
+28|Jonas Martin|MF|France|wiki=Jonas Martin
+30|Pépé Bonet|GK|DR Congo|wiki=Pépé Bonet
+31|Jérémy Gelin|DF|France|wiki=Jérémy Gelin
+33|Jeanuël Belocian|MF|France|wiki=Jeanuël Belocian
+39|Mathys Tel|FW|France|wiki=Mathys Tel
+40|Doğan Alemdar|GK|Turkey|wiki=Doğan Alemdar
+[loaned-out]
+-|Franck Rivollier|FW|France|club=Stade Briochin
+-|James Léa Siliki|MF|Cameroon|wiki=James Léa Siliki|club=Middlesbrough
+-|Metehan Güçlü|FW|Turkey|wiki=Metehan Güçlü|club=FC Emmen
+-|Yann Gboho|MF|France|wiki=Yann Gboho|club=Vitesse

@@ -1,0 +1,44 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_SV_Werder_Bremen_season
+# verified: false
+# captain: Torsten Frings
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Tim Wiese|GK|Germany|wiki=Tim Wiese
+2|Sebastian Boenisch|DF|Poland|wiki=Sebastian Boenisch
+3|Petri Pasanen|DF|Finland|wiki=Petri Pasanen
+4|Naldo|DF|Brazil|wiki=Naldo (footballer, born 1982)
+5|Wesley|MF|Brazil|wiki=Wesley Lopes Beltrame
+6|Tim Borowski|MF|Germany|wiki=Tim Borowski
+7|Marko Arnautović|FW|Austria|wiki=Marko Arnautović
+8|Clemens Fritz|DF|Germany|wiki=Clemens Fritz
+9|Denni Avdić|FW|Sweden|wiki=Denni Avdić
+10|Marko Marin|MF|Germany|wiki=Marko Marin
+14|Aaron Hunt|MF|Germany|wiki=Aaron Hunt
+15|Sebastian Prödl|DF|Austria|wiki=Sebastian Prödl
+16|Mikaël Silvestre|DF|France|wiki=Mikaël Silvestre
+17|Said Husejinović|MF|Bosnia and Herzegovina|wiki=Said Husejinović
+18|Felix Kroos|MF|Germany|wiki=Felix Kroos
+19|Sandro Wagner|FW|Germany|wiki=Sandro Wagner
+20|Daniel Jensen|MF|Denmark|wiki=Daniel Jensen
+21|Sebastian Mielitz|GK|Germany|wiki=Sebastian Mielitz
+22|Torsten Frings|MF|Germany|wiki=Torsten Frings
+23|Hugo Almeida|FW|Portugal|wiki=Hugo Almeida
+24|Claudio Pizarro|FW|Peru|wiki=Claudio Pizarro
+25|Samuel|DF|Brazil|wiki=Samuel Firmino de Jesus
+27|Niklas Andersen|DF|Germany|wiki=Niklas Andersen
+28|Kevin Schindler|FW|Germany|wiki=Kevin Schindler
+29|Per Mertesacker|DF|Germany|wiki=Per Mertesacker
+31|Predrag Stevanović|MF|Serbia|wiki=Predrag Stevanović
+32|José-Alex Ikeng|MF|Germany|wiki=José-Alex Ikeng
+33|Christian Vander|GK|Germany|wiki=Christian Vander (footballer)
+35|Florian Trinks|MF|Germany|wiki=Florian Trinks
+36|Lennart Thy|FW|Germany|wiki=Lennart Thy
+37|Leon Balogun|DF|Germany|wiki=Leon Balogun
+41|Dominik Schmidt|DF|Germany|wiki=Dominik Schmidt
+42|Felix Wiedwald|GK|Germany|wiki=Felix Wiedwald
+43|Pascal Testroet|FW|Germany|wiki=Pascal Testroet
+44|Philipp Bargfrede|MF|Germany|wiki=Philipp Bargfrede
+46|Onur Ayık|FW|Turkey|wiki=Onur Ayık
+[left]
+9|Markus Rosenberg|FW|Sweden|wiki=Markus Rosenberg|club=Racing Santander
+45|Timo Perthel|DF|Germany|wiki=Timo Perthel|club=Sturm Graz

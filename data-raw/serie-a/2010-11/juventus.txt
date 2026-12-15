@@ -1,0 +1,39 @@
+# source: https://en.wikipedia.org/wiki/2010%E2%80%9311_Juventus_FC_season
+# verified: false
+# captain: Alessandro Del Piero
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Marco Motta|DF|Italy|wiki=Marco Motta
+3|Giorgio Chiellini|DF|Italy|wiki=Giorgio Chiellini
+4|Felipe Melo|MF|Brazil|wiki=Felipe Melo
+5|Mohamed Sissoko|MF|Mali|wiki=Mohamed Sissoko
+8|Claudio Marchisio|MF|Italy|wiki=Claudio Marchisio
+9|Vincenzo Iaquinta|FW|Italy|wiki=Vincenzo Iaquinta
+10|Alessandro Del Piero|FW|Italy|wiki=Alessandro Del Piero
+11|Amauri|FW|Italy|wiki=Amauri
+13|Alexander Manninger|GK|Austria|wiki=Alexander Manninger
+17|Armand Traoré|DF|France|wiki=Armand Traoré
+19|Leonardo Bonucci|DF|Italy|wiki=Leonardo Bonucci
+20|Davide Lanzafame|FW|Italy|wiki=Davide Lanzafame
+21|Zdeněk Grygera|DF|Czech Republic|wiki=Zdeněk Grygera
+23|Simone Pepe|MF|Italy|wiki=Simone Pepe
+25|Jorge Martínez|MF|Uruguay|wiki=Jorge Andrés Martínez
+26|Leandro Rinaudo|DF|Italy|wiki=Leandro Rinaudo
+27|Miloš Krasić|MF|Serbia|wiki=Miloš Krasić
+29|Paolo De Ceglie|DF|Italy|wiki=Paolo De Ceglie
+30|Marco Storari|GK|Italy|wiki=Marco Storari
+31|Marco Costantino|GK|Italy|wiki=Marco Costantino
+33|Nicola Legrottaglie|DF|Italy|wiki=Nicola Legrottaglie
+34|Vittorio Ferrero|DF|Italy
+35|Marcel Büchel|MF|Austria|wiki=Marcel Büchel
+36|Manuel Giandonato|MF|Italy|wiki=Manuel Giandonato
+37|Filippo Boniperti|MF|Italy|wiki=Filippo Boniperti
+38|Alberto Libertazzi|FW|Italy|wiki=Alberto Libertazzi
+39|Vincenzo Camilleri|DF|Italy|wiki=Vincenzo Camilleri
+40|Leonardo Spinazzola|MF|Italy|wiki=Leonardo Spinazzola
+41|Niccolò Giannetti|FW|Italy|wiki=Niccolò Giannetti
+42|Elio De Silvestro|MF|Italy|wiki=Elio De Silvestro
+45|Andrea De Paola|DF|Italy|wiki=Andrea De Paola
+46|Matteo Liviero|DF|Italy|wiki=Matteo Liviero
+47|Gianluca Di Salvia|GK|Italy
+48|Manfredi Sclopis|GK|Italy

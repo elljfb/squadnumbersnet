@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_West_Bromwich_Albion_F.C._season
+# verified: false
+# captain: Chris Brunt
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ben Foster|GK|England|wiki=Ben Foster (footballer)|club=Birmingham City
+2|Joe Mattock|DF|England|wiki=Joe Mattock
+3|Jonas Olsson|DF|Sweden|wiki=Jonas Olsson (footballer, born 1983)
+4|Marek Cech|DF|Slovakia|wiki=Marek Čech (Slovak footballer)
+5|Somen Tchoyi|MF|Cameroon|wiki=Somen Tchoyi
+6|Liam Ridgewell|DF|England|wiki=Liam Ridgewell
+7|James Morrison|MF|Scotland|wiki=James Morrison (footballer)
+8|Keith Andrews|MF|Republic of Ireland|wiki=Keith Andrews (footballer)
+9|Shane Long|FW|Republic of Ireland|wiki=Shane Long
+11|Chris Brunt|MF|Northern Ireland|wiki=Chris Brunt
+12|Steven Reid|DF|Republic of Ireland|wiki=Steven Reid
+13|Márton Fülöp|GK|Hungary|wiki=Márton Fülöp
+14|Jerome Thomas|MF|England|wiki=Jerome Thomas
+17|Graham Dorrans|MF|Scotland|wiki=Graham Dorrans
+18|Gonzalo Jara|DF|Chile|wiki=Gonzalo Jara (footballer, born 1985)
+19|Luke Daniels|GK|England|wiki=Luke Daniels
+20|Nicky Shorey|DF|England|wiki=Nicky Shorey
+21|Youssouf Mulumbu|MF|DR Congo|wiki=Youssouf Mulumbu
+21|Youssuf Mulumbu|MF|DR Congo|wiki=Youssuf Mulumbu
+22|Zoltán Gera|MF|Hungary|wiki=Zoltán Gera
+23|Gareth McAuley|DF|Northern Ireland|wiki=Gareth McAuley
+24|Peter Odemwingie|FW|Nigeria|wiki=Peter Odemwingie
+25|Craig Dawson|DF|England|wiki=Craig Dawson
+26|James Hurst|DF|England|wiki=James Hurst (footballer)
+27|Sam Mantom|MF|England|wiki=Sam Mantom
+28|Billy Jones|DF|England|wiki=Billy Jones (footballer, born 1987)
+29|George Thorne|MF|England|wiki=George Thorne (footballer)
+30|Gabriel Tamaș|DF|Romania|wiki=Gabriel Tamaș
+31|Simon Cox|FW|Republic of Ireland|wiki=Simon Cox (footballer, born 1987)
+32|Marc-Antoine Fortuné|FW|French Guiana|wiki=Marc-Antoine Fortuné
+33|Paul Scharner|MF|Austria|wiki=Paul Scharner
+43|Roman Bednář|FW|Czech Republic|wiki=Roman Bednář
+[loaned-out]
+15|Chris Wood|FW|New Zealand|wiki=Chris Wood (footballer, born 1991)|club=Bristol City
+16|Scott Allan|MF|Scotland|wiki=Scott Allan|club=Portsmouth
+34|Paul Downing|DF|England|wiki=Paul Downing (footballer)|club=Barnet
+35|Romaine Sawyers|MF|Saint Kitts and Nevis|wiki=Romaine Sawyers|club=Shrewsbury Town
+40|Liam O'Neil|DF|England|wiki=Liam O'Neil (footballer)|club=VPS
+41|Lateef Elford-Alliyu|FW|England|wiki=Lateef Elford-Alliyu|club=Bury
+-|Boaz Myhill|GK|Wales|wiki=Boaz Myhill|club=Birmingham City

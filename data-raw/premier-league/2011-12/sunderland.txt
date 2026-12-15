@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Sunderland_A.F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Craig Gordon|GK|Scotland|wiki=Craig Gordon
+2|Phil Bardsley|DF|Scotland|wiki=Phil Bardsley
+3|Asamoah Gyan|FW|Ghana|wiki=Asamoah Gyan
+3|Wayne Bridge|DF|England|wiki=Wayne Bridge
+4|Michael Turner|DF|England|wiki=Michael Turner (footballer, born 1983)
+5|Wes Brown|DF|England|wiki=Wes Brown
+6|Lee Cattermole|MF|England|wiki=Lee Cattermole
+7|Sebastian Larsson|MF|Sweden|wiki=Sebastian Larsson
+8|Craig Gardner|MF|England|wiki=Craig Gardner
+9|Fraizer Campbell|FW|England|wiki=Fraizer Campbell
+10|Connor Wickham|FW|England|wiki=Connor Wickham
+11|Kieran Richardson|MF|England|wiki=Kieran Richardson
+12|Matthew Kilgallon|DF|England|wiki=Matthew Kilgallon
+14|Jack Colback|MF|England|wiki=Jack Colback
+15|David Vaughan|MF|Wales|wiki=David Vaughan (footballer)
+16|John O'Shea|DF|Republic of Ireland|wiki=John O'Shea
+17|Ji Dong-Won|FW|South Korea|wiki=Ji Dong-Won
+18|David Meyler|MF|Republic of Ireland|wiki=David Meyler
+19|Titus Bramble|DF|England|wiki=Titus Bramble
+20|Keiren Westwood|GK|Republic of Ireland|wiki=Keiren Westwood
+21|Oumare Tounkara|FW|France|wiki=Oumare Tounkara
+22|Simon Mignolet|GK|Belgium|wiki=Simon Mignolet
+23|James McClean|MF|Republic of Ireland|wiki=James McClean
+24|Trevor Carson|GK|Northern Ireland|wiki=Trevor Carson
+25|Sotirios Kyrgiakos|DF|Greece|wiki=Sotirios Kyrgiakos
+26|Jordan Cook|FW|England|wiki=Jordan Cook
+27|Ahmed Elmohamady|MF|Egypt|wiki=Ahmed Elmohamady
+28|Stéphane Sessègnon|MF|Benin|wiki=Stéphane Sessègnon
+29|Anton Ferdinand|DF|England|wiki=Anton Ferdinand
+31|Ryan Noble|FW|England|wiki=Ryan Noble
+38|Craig Lynch|FW|England|wiki=Craig Lynch (English footballer)
+40|Louis Laing|DF|England|wiki=Louis Laing
+42|John Egan|DF|Republic of Ireland|wiki=John Egan (footballer, born 1992)
+52|Nicklas Bendtner|FW|Denmark|wiki=Nicklas Bendtner

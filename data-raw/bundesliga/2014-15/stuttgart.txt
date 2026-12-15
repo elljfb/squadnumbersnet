@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_VfB_Stuttgart_season
+# verified: false
+# captain: Christian Gentner
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sven Ulreich|GK|Germany|wiki=Sven Ulreich
+2|Gōtoku Sakai|DF|Japan|wiki=Gōtoku Sakai
+3|Daniel Schwaab|DF|Germany|wiki=Daniel Schwaab
+5|Karim Haggui|DF|Tunisia|wiki=Karim Haggui
+6|Georg Niedermeier|DF|Germany|wiki=Georg Niedermeier
+7|Martin Harnik|FW|Austria|wiki=Martin Harnik
+8|Moritz Leitner|MF|Germany|wiki=Moritz Leitner|club=Borussia Dortmund
+9|Vedad Ibišević|FW|Bosnia and Herzegovina|wiki=Vedad Ibišević
+10|Daniel Didavi|MF|Germany|wiki=Daniel Didavi
+11|Carlos Gruezo|MF|Ecuador|wiki=Carlos Armando Gruezo Arboleda
+13|Oriol Romeu|MF|Spain|wiki=Oriol Romeu|club=Chelsea
+16|Florian Klein|DF|Austria|wiki=Florian Klein
+17|Odisseas Vlachodimos|GK|Greece|wiki=Odisseas Vlachodimos
+18|Filip Kostić|MF|Serbia|wiki=Filip Kostić
+19|Timo Werner|FW|Germany|wiki=Timo Werner
+20|Christian Gentner|MF|Germany|wiki=Christian Gentner
+21|Adam Hloušek|MF|Czech Republic|wiki=Adam Hloušek
+22|Thorsten Kirschbaum|GK|Germany|wiki=Thorsten Kirschbaum
+23|Sercan Sararer|MF|Turkey|wiki=Sercan Sararer
+24|Antonio Rüdiger|DF|Germany|wiki=Antonio Rüdiger
+25|Mohammed Abdellaoue|FW|Norway|wiki=Mohammed Abdellaoue
+26|Raphael Holzhauser|MF|Austria|wiki=Raphael Holzhauser
+27|Tim Leibold|DF|Germany|wiki=Tim Leibold
+33|Daniel Ginczek|FW|Germany|wiki=Daniel Ginczek
+34|Konstantin Rausch|DF|Germany|wiki=Konstantin Rausch
+39|Robin Yalçın|MF|Germany|wiki=Robin Yalçın
+44|Alexandru Maxim|MF|Romania|wiki=Alexandru Maxim
+[left]
+14|Marco Rojas|MF|New Zealand|wiki=Marco Rojas|club=Greuther Fürth
+-|Kevin Stöger|MF|Austria|wiki=Kevin Stöger|club=1. FC Kaiserslautern
+-|Rastko Šuljagić|GK|Serbia|club=Dnipro Dnipropetrovsk

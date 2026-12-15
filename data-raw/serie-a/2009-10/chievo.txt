@@ -1,0 +1,34 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_ChievoVerona_2009-2010
+# verified: false
+# captain: Sergio Pellissier
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Michał Miśkiewicz|GK|Poland|wiki=Michał Miśkiewicz
+2|Santiago Morero|DF|Argentina|wiki=Santiago Morero
+3|Francesco Scardina|DF|Italy|wiki=Francesco Scardina
+4|Andrea Mantovani|DF|Italy|wiki=Andrea Mantovani
+5|Davide Mandelli|DF|Italy|wiki=Davide Mandelli
+6|Giampiero Pinzi|MF|Italy|wiki=Giampiero Pinzi
+7|Michele Marcolini|MF|Italy|wiki=Michele Marcolini
+8|Tommaso Bianchi|MF|Italy|wiki=Tommaso Bianchi
+9|Simone Bentivoglio|MF|Italy|wiki=Simone Bentivoglio
+10|Luciano|MF|Brazil|wiki=Luciano (footballer, born 1975)
+11|Pablo Granoche|FW|Uruguay|wiki=Pablo Granoche
+14|Alessandro Sbaffo|MF|Italy|wiki=Alessandro Sbaffo
+15|Manuel Iori|MF|Italy|wiki=Manuel Iori
+16|Luca Rigoni|MF|Italy|wiki=Luca Rigoni
+17|Bojan Jokić|DF|Slovenia|wiki=Bojan Jokić
+18|Lorenzo Squizzi|GK|Italy|wiki=Lorenzo Squizzi
+19|Luca Ariatti|MF|Italy|wiki=Luca Ariatti
+20|Gennaro Sardo|DF|Italy|wiki=Gennaro Sardo
+21|Nicolas Frey|DF|France|wiki=Nicolas Frey
+22|Elvis Abbruscato|FW|Italy|wiki=Elvis Abbruscato
+23|Erjon Bogdani|FW|Albania|wiki=Erjon Bogdani
+24|Lucas Finazzi|MF|Brazil|wiki=Lucas Finazzi
+27|Fabio Moro|DF|Italy|wiki=Fabio Moro
+28|Stefano Sorrentino|GK|Italy|wiki=Stefano Sorrentino
+31|Sergio Pellissier|FW|Italy|wiki=Sergio Pellissier
+33|Mario Yepes|DF|Colombia|wiki=Mario Yepes
+83|Marcos Ariel De Paula|FW|Brazil|wiki=Marcos de Paula
+90|Yonese Hanine|MF|Italy

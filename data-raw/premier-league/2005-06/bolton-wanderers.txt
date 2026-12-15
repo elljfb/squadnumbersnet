@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2005%E2%80%9306_Bolton_Wanderers_F.C._season
+# verified: false
+# captain: Kevin Nolan
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Ali Al Habsi|GK|Oman|wiki=Ali Al Habsi
+2|Nicky Hunt|DF|England|wiki=Nicky Hunt
+4|Kevin Nolan|MF|England|wiki=Kevin Nolan
+5|Bruno Ngotty|DF|France|wiki=Bruno Ngotty
+6|Gary Speed|MF|Wales|wiki=Gary Speed
+7|Stelios Giannakopoulos|MF|Greece|wiki=Stelios Giannakopoulos
+8|Iván Campo|MF|Spain|wiki=Iván Campo
+9|Henrik Pedersen|FW|Denmark|wiki=Henrik Pedersen (footballer)
+10|Jay-Jay Okocha|MF|Nigeria|wiki=Jay-Jay Okocha
+11|Ricardo Gardner|DF|Jamaica|wiki=Ricardo Gardner
+12|Ian Walker|GK|England|wiki=Ian Walker (footballer)
+14|Kevin Davies|FW|England|wiki=Kevin Davies
+15|Radhi Jaïdi|DF|Tunisia|wiki=Radhi Jaïdi
+16|Hidetoshi Nakata|MF|Japan|wiki=Hidetoshi Nakata
+17|Matt Jansen|FW|England|wiki=Matt Jansen
+18|Jared Borgetti|FW|Mexico|wiki=Jared Borgetti
+20|Ricardo Vaz Tê|FW|Portugal|wiki=Ricardo Vaz Tê
+21|El Hadji Diouf|FW|Senegal|wiki=El Hadji Diouf
+22|Jussi Jääskeläinen|GK|Finland|wiki=Jussi Jääskeläinen
+24|Joey O'Brien|MF|Republic of Ireland|wiki=Joey O'Brien
+25|Abdoulaye Faye|DF|Senegal|wiki=Abdoulaye Faye
+26|Tal Ben Haim|DF|Israel|wiki=Tal Ben Haim
+32|Jarosław Fojut|DF|Poland|wiki=Jarosław Fojut
+33|Johann Smith|FW|United States|wiki=Johann Smith
+39|Khalilou Fadiga|MF|Senegal|wiki=Khalilou Fadiga
+42|Robert Sissons|MF|England|wiki=Robert Sissons
+43|Sam Ashton|GK|England|wiki=Sam Ashton
+[left]
+17|Martin Djetou|DF|France|wiki=Martin Djetou
+23|Fabrice Fernandes|MF|France|wiki=Fabrice Fernandes

@@ -1,0 +1,33 @@
+# source: https://en.wikipedia.org/wiki/2006%E2%80%9307_SS_Lazio_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Angelo Peruzzi|GK|Italy|wiki=Angelo Peruzzi
+2|Guglielmo Stendardo|DF|Italy|wiki=Guglielmo Stendardo
+3|Riccardo Bonetto|DF|Italy|wiki=Riccardo Bonetto
+4|Fabio Firmani|MF|Italy|wiki=Fabio Firmani
+5|Massimo Mutarelli|MF|Italy|wiki=Massimo Mutarelli
+7|Manuel Belleri|DF|Italy|wiki=Manuel Belleri
+8|Luciano Zauri|DF|Italy|wiki=Luciano Zauri
+10|Roberto Baronio|MF|Italy|wiki=Roberto Baronio
+11|Stefano Mauri|MF|Italy|wiki=Stefano Mauri
+13|Sebastiano Siviglia|DF|Italy|wiki=Sebastiano Siviglia
+14|Tommaso Berni|GK|Italy|wiki=Tommaso Berni
+15|Modibo Diakité|DF|France|wiki=Modibo Diakité
+17|Igli Tare|FW|Albania|wiki=Igli Tare
+18|Tommaso Rocchi|FW|Italy|wiki=Tommaso Rocchi
+19|Goran Pandev|FW|North Macedonia|wiki=Goran Pandev
+20|Stephen Makinwa|FW|Nigeria|wiki=Stephen Makinwa
+21|Simone Inzaghi|FW|Italy|wiki=Simone Inzaghi
+24|Cristian Ledesma|MF|Argentina|wiki=Cristian Daniel Ledesma
+25|Cribari|DF|Brazil|wiki=Emílson Sánchez Cribari
+26|Gaby Mudingayi|MF|Belgium|wiki=Gaby Mudingayi
+29|Lorenzo De Silvestri|DF|Italy|wiki=Lorenzo De Silvestri
+32|Marco Ballotta|GK|Italy|wiki=Marco Ballotta
+68|Christian Manfredini|MF|Ivory Coast|wiki=Christian Manfredini
+77|Luis Jiménez|MF|Chile|wiki=Luis Antonio Jiménez
+85|Valon Behrami|MF|Switzerland|wiki=Valon Behrami
+[left]
+22|Massimo Oddo|DF|Italy|wiki=Massimo Oddo|club=AC Milan
+-|Alberto Quadri|MF|Italy|wiki=Alberto Quadri|club=Spezia
+-|Pasquale Foggia|MF|Italy|wiki=Pasquale Foggia|club=Reggina

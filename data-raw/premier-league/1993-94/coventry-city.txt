@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/1993%E2%80%9394_Coventry_City_F.C._season
+# verified: false
+# captain: Brian Borrows
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Steve Ogrizovic|GK|England|wiki=Steve Ogrizovic
+2|Brian Borrows|DF|England|wiki=Brian Borrows
+3|Steve Morgan|DF|England|wiki=Steve Morgan (footballer, born 1968)
+4|Peter Atherton|DF|England|wiki=Peter Atherton (footballer)
+5|Lee Hirst|DF|England|wiki=Lee Hirst
+6|David Rennie|DF|Scotland|wiki=David Rennie (footballer)
+7|John Williams|FW|England|wiki=John Williams (footballer born 1968)
+8|Lee Hurst|MF|England|wiki=Lee Hurst (footballer)
+9|Mick Harford|FW|England|wiki=Mick Harford
+10|Micky Quinn|FW|England|wiki=Micky Quinn
+11|Stewart Robson|MF|England|wiki=Stewart Robson
+12|Peter Ndlovu|FW|Zimbabwe|wiki=Peter Ndlovu
+13|Martin Davies|GK|Wales|wiki=Martin Davies (footballer)
+14|David Busst|DF|England|wiki=David Busst
+15|Paul Williams|DF|England|wiki=Paul Williams (footballer born 1969)
+16|Willie Boland|MF|Republic of Ireland|wiki=Willie Boland
+17|Roy Wegerle|FW|United States|wiki=Roy Wegerle
+18|Sean Flynn|MF|England|wiki=Sean Flynn (footballer)
+19|Tony Sheridan|MF|Republic of Ireland|wiki=Tony Sheridan (footballer)
+20|Phil Babb|DF|Republic of Ireland|wiki=Phil Babb
+21|Chris Marsden|MF|England|wiki=Chris Marsden|club=Huddersfield Town
+22|Leigh Jenkinson|MF|England|wiki=Leigh Jenkinson
+23|Jonathan Gould|GK|Scotland|wiki=Jonathan Gould (goalkeeper)
+24|Ally Pickering|DF|England|wiki=Ally Pickering
+25|Julian Darby|MF|England|wiki=Julian Darby
+26|Sandy Robertson|MF|Scotland|wiki=Sandy Robertson (footballer born 1971)
+28|Detsi Kruszynski|MF|Poland|wiki=Detsi Kruszynski
+29|John Gayle|MF|England|wiki=John Gayle (footballer)
+31|Tim Dalton|GK|Republic of Ireland|wiki=Tim Dalton
+32|Lloyd McGrath|MF|England|wiki=Lloyd McGrath
+33|Paul Bailey|MF|England|wiki=Paul Bailey (footballer)
+[left]
+21|Martyn Booty|DF|England|wiki=Martyn Booty|club=Crewe Alexandra

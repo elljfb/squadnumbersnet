@@ -1,0 +1,42 @@
+# source: https://en.wikipedia.org/wiki/2014%E2%80%9315_FC_Metz_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Johann Carrasso|GK|France|wiki=Johann Carrasso
+3|Jonathan Rivierez|DF|France|wiki=Jonathan Rivierez
+4|Sylvain Marchal|DF|France|wiki=Sylvain Marchal
+5|Guido Milán|DF|Argentina|wiki=Guido Milán
+6|Ferjani Sassi|MF|Tunisia|wiki=Ferjani Sassi
+7|Romain Rocchi|MF|France|wiki=Romain Rocchi
+8|Cheick Doukouré|MF|Ivory Coast|wiki=Cheick Doukouré
+9|Juan Manuel Falcón|FW|Venezuela|wiki=Juan Manuel Falcón
+10|Bouna Sarr|MF|Guinea|wiki=Bouna Sarr
+11|Federico Andrada|FW|Argentina|wiki=Federico Andrada|club=River Plate
+12|Kwame Nsor|FW|Ghana|wiki=Kwame Nsor
+13|Florent Malouda|MF|France|wiki=Florent Malouda
+14|Fadil Sido|MF|Burkina Faso|wiki=Fadil Sido
+15|Romain Métanire|DF|France|wiki=Romain Métanire
+16|Anthony Mfa Mezui|GK|Gabon|wiki=Anthony Mfa Mezui
+17|Fakhreddine Ben Youssef|FW|Tunisia|wiki=Fakhreddine Ben Youssef
+18|Jérémy Choplin|DF|France|wiki=Jérémy Choplin
+19|Thibaut Vion|FW|France|wiki=Thibaut Vion
+20|Modibo Maïga|FW|Mali|wiki=Modibo Maïga|club=West Ham
+21|Ahmed Kashi|MF|Algeria|wiki=Ahmed Kashi
+22|Kevin Lejeune|MF|France|wiki=Kevin Lejeune
+23|Yeni Ngbakoto|MF|France|wiki=Yeni Ngbakoto
+24|Gaëtan Bussmann|DF|France|wiki=Gaëtan Bussmann
+25|Guirane N'Daw|MF|Senegal|wiki=Guirane N'Daw
+26|Chris Philipps|DF|Luxembourg|wiki=Chris Philipps
+27|José Luis Palomino|DF|Argentina|wiki=José Luis Palomino
+28|Jānis Ikaunieks|MF|Latvia|wiki=Jānis Ikaunieks (footballer)
+29|Sergey Krivets|MF|Belarus|wiki=Sergey Krivets
+30|David Oberhauser|GK|France|wiki=David Oberhauser
+[loaned-out]
+-|Abdallah Ndour|DF|Senegal|club=Strasbourg
+-|Ali Bamba|DF|Ivory Coast|wiki=Ali Bamba|club=Seraing United
+-|Mayoro N'Doye-Baye|MF|Senegal|club=Strasbourg
+-|Médéric Deher|DF|France|club=Luçon
+-|Moussa Gueye|FW|Senegal|wiki=Moussa Gueye|club=Seraing United
+-|Popoola Saliu|MF|Nigeria|club=Seraing United
+-|Samy Kehli|MF|France|wiki=Samy Kehli|club=Seraing United
+-|Thomas Didillon|GK|France|club=Seraing United

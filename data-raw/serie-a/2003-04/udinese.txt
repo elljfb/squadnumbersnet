@@ -1,0 +1,35 @@
+# source: https://it.wikipedia.org/wiki/Udinese_Calcio_2003-2004
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Morgan De Sanctis|GK|Italy|wiki=Morgan De Sanctis
+2|Per Krøldrup|DF|Denmark|wiki=Per Krøldrup
+3|Asamoah Gyan|FW|Ghana|wiki=Asamoah Gyan
+4|Valerio Bertotto|DF|Italy|wiki=Valerio Bertotto
+6|Marek Jankulovski|DF|Czech Republic|wiki=Marek Jankulovski
+7|Lucas Castromán|MF|Argentina|wiki=Lucas Castromán
+8|David Pizarro|MF|Chile|wiki=David Pizarro
+9|Carsten Jancker|FW|Germany|wiki=Carsten Jancker
+10|Martin Jørgensen|MF|Denmark|wiki=Martin Jørgensen
+11|Dino Fava Passaro|FW|Italy|wiki=Dino Fava
+13|Giampiero Pinzi|MF|Italy|wiki=Giampiero Pinzi
+19|Felipe|DF|Brazil|wiki=Felipe (footballer, born July 1984)
+20|Néstor Sensini|DF|Argentina|wiki=Roberto Sensini
+21|Michele Pazienza|MF|Italy|wiki=Michele Pazienza
+22|Alberto|MF|Brazil|wiki=Alberto Valentim
+23|Alessandro Pierini|DF|Italy|wiki=Alessandro Pierini
+25|Henok Goitom|FW|ERI|wiki=Henok Goitom
+26|Mirko Pieri|DF|Italy|wiki=Mirko Pieri
+30|Diego Gavilán|MF|Paraguay|wiki=Diego Gavilán
+31|Fabio Rossitto|MF|Italy|wiki=Fabio Rossitto
+32|Sulley Muntari|MF|Ghana|wiki=Sulley Muntari
+67|Adriano Bonaiuti|GK|Italy|wiki=Adriano Bonaiuti
+79|Vincenzo Iaquinta|FW|Italy|wiki=Vincenzo Iaquinta
+90|Olivier Renard|GK|Belgium|wiki=Olivier Renard
+[left]
+3|Thomas Manfredini|DF|Italy|wiki=Thomas Manfredini
+5|Mohammed Gargo|DF|Ghana|wiki=Mohammed Gargo
+17|Siyabonga Nomvethe|FW|South Africa|wiki=Siyabonga Nomvethe
+18|Giuseppe Gemiti|DF|Germany|wiki=Giuseppe Gemiti
+28|Julio Gutiérrez|FW|Chile|wiki=Julio Gutiérrez (footballer)

@@ -1,0 +1,196 @@
+{
+  "season": "2018-19",
+  "competition": "ligue-1",
+  "team": "toulouse",
+  "source": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Toulouse_FC_season",
+  "verified": false,
+  "captain": "ffdc4k",
+  "entries": [
+    {
+      "number": 1,
+      "player": "rm2ybg",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "mws4dc",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "r5rtqn",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "hz57rw",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "fmben8",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "ffdc4k",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "2szrmy",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "2ysmp4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "jatjdy",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "8vbftg",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "vx845g",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "mtwd4z",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "try9hf",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "kdt9w8",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "2nwya3",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "yn222d",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "2ynyer",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ewdxyk",
+      "status": "squad",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 23,
+      "player": "cbbbwr",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "8aqrgq",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "t2tgva",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "nhysq5",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "8bks28",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "h5c478",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "zsbvmq",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "2qx53p",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "6q9s7s",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "27h2wh",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9cj4re",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9qrwh3",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "gs6gyw",
+      "status": "loaned-out",
+      "otherClub": "Amiens",
+      "otherTeam": "amiens"
+    },
+    {
+      "number": null,
+      "player": "v6vdpq",
+      "status": "loaned-out",
+      "otherClub": "Montpellier",
+      "otherTeam": "montpellier"
+    },
+    {
+      "number": null,
+      "player": "r3wwmc",
+      "status": "loaned-out",
+      "otherClub": "Ajaccio",
+      "otherTeam": "ajaccio"
+    },
+    {
+      "number": null,
+      "player": "xnranp",
+      "status": "loaned-out",
+      "otherClub": "Brest",
+      "otherTeam": "brest"
+    },
+    {
+      "number": null,
+      "player": "nqvwd6",
+      "status": "loaned-out",
+      "otherClub": "Pau"
+    }
+  ]
+}

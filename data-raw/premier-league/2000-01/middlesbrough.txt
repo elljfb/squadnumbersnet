@@ -1,0 +1,46 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Middlesbrough_F.C._season
+# verified: false
+# captain: Paul Ince
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Mark Schwarzer|GK|Australia|wiki=Mark Schwarzer
+2|Curtis Fleming|DF|Republic of Ireland|wiki=Curtis Fleming
+3|Dean Gordon|DF|England|wiki=Dean Gordon
+4|Steve Vickers|DF|England|wiki=Steve Vickers (footballer)
+5|Gianluca Festa|DF|Italy|wiki=Gianluca Festa
+6|Gary Pallister|DF|England|wiki=Gary Pallister
+7|Robbie Mustoe|MF|England|wiki=Robbie Mustoe
+8|Christian Karembeu|MF|France|wiki=Christian Karembeu
+9|Paul Ince|MF|England|wiki=Paul Ince
+10|Brian Deane|FW|England|wiki=Brian Deane
+11|Alen Bokšić|FW|Croatia|wiki=Alen Bokšić
+12|Keith O'Neill|MF|Republic of Ireland|wiki=Keith O'Neill (footballer)
+13|Marlon Beresford|GK|England|wiki=Marlon Beresford
+14|Paul Okon|MF|Australia|wiki=Paul Okon
+15|Neil Maddison|MF|England|wiki=Neil Maddison
+16|Joseph-Désiré Job|FW|Cameroon|wiki=Joseph-Désiré Job
+17|Ugo Ehiogu|DF|England|wiki=Ugo Ehiogu
+18|Andy Campbell|FW|England|wiki=Andy Campbell
+19|Hamilton Ricard|FW|Colombia|wiki=Hamilton Ricard
+20|Dean Windass|FW|England|wiki=Dean Windass
+22|Mark Summerbell|MF|England|wiki=Mark Summerbell
+23|Carlos Marinelli|MF|Argentina|wiki=Carlos Marinelli
+24|Phil Stamp|MF|England|wiki=Phil Stamp
+25|Mark Crossley|GK|Wales|wiki=Mark Crossley
+26|Noel Whelan|FW|England|wiki=Noel Whelan (footballer)
+27|Robbie Stockdale|DF|Scotland|wiki=Robbie Stockdale
+28|Colin Cooper|DF|England|wiki=Colin Cooper
+29|Jason Gavin|DF|Republic of Ireland|wiki=Jason Gavin (footballer)
+30|Stuart Parnaby|DF|England|wiki=Stuart Parnaby
+31|Alan Moore|MF|Republic of Ireland|wiki=Alan Moore (footballer)
+32|Steve Baker|DF|England|wiki=Steve Baker (footballer, born 1978)
+33|Anthony Ormerod|MF|England|wiki=Anthony Ormerod
+34|Chris Bennion|GK|Scotland|wiki=Chris Bennion
+35|Sean Kilgannon|MF|Scotland|wiki=Sean Kilgannon
+36|Mark Hudson|MF|England|wiki=Mark Hudson (footballer, born 1980)
+[left]
+17|Christian Ziege|DF|Germany|wiki=Christian Ziege|club=Liverpool
+20|Alun Armstrong|FW|England|wiki=Alun Armstrong (footballer)|club=Ipswich Town
+21|Craig Harrison|DF|England|wiki=Craig Harrison (footballer)|club=Crystal Palace
+35|Gary Walsh|GK|England|wiki=Gary Walsh|club=Bradford City
+-|Richard Kell|MF|England|wiki=Richard Kell (footballer)|club=Torquay United

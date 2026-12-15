@@ -1,0 +1,126 @@
+{
+  "season": "1995-96",
+  "competition": "la-liga",
+  "team": "compostela",
+  "source": "https://en.wikipedia.org/wiki/1995%E2%80%9396_SD_Compostela_season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "xn6qjn",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "eq4dbr",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "b2mmf8",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "x3kkm7",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "rhrzwp",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "e8xzkv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "r9dv94",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "yhv22y",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "kv389t",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "5a9faq",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "75vyrj",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "3zaqn6",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "2ht7vq",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "cqt5hc",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "kxb8r7",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "72ma7h",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "nw3xnq",
+      "status": "squad",
+      "otherClub": "Logroñés",
+      "otherTeam": "logrones"
+    },
+    {
+      "number": 18,
+      "player": "ysrfyx",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "qyp9mn",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "zmjmxy",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "g7x28q",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "28d9he",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "66wx23",
+      "status": "squad"
+    }
+  ]
+}

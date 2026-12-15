@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Olympique_Lyonnais_season
+# verified: false
+# captain: Houssem Aouar
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Anthony Lopes|GK|Portugal|wiki=Anthony Lopes
+2|Sinaly Diomandé|DF|Ivory Coast|wiki=Sinaly Diomandé
+3|Emerson|DF|Italy|wiki=Emerson Palmieri|club=Chelsea
+4|Castello Lukeba|DF|France|wiki=Castello Lukeba
+5|Jason Denayer|DF|Belgium|wiki=Jason Denayer
+6|Marcelo|DF|Brazil|wiki=Marcelo (footballer, born May 1987)
+7|Karl Toko Ekambi|FW|Cameroon|wiki=Karl Toko Ekambi
+8|Houssem Aouar|MF|France|wiki=Houssem Aouar
+9|Moussa Dembélé|FW|France|wiki=Moussa Dembélé (French footballer)
+10|Lucas Paquetá|MF|Brazil|wiki=Lucas Paquetá
+11|Tino Kadewere|FW|Zimbabwe|wiki=Tino Kadewere
+12|Henrique|DF|Brazil|wiki=Henrique (footballer, born 1994)
+14|Léo Dubois|DF|France|wiki=Léo Dubois
+15|Romain Faivre|MF|France|wiki=Romain Faivre
+16|Malcolm Barcola|GK|Togo|wiki=Malcolm Barcola
+17|Malo Gusto|DF|France|wiki=Malo Gusto
+18|Rayan Cherki|FW|France|wiki=Rayan Cherki
+19|Habib Keïta|MF|Mali|wiki=Habib Keïta
+20|Islam Slimani|FW|Algeria|wiki=Islam Slimani
+20|Tetê|MF|Brazil|wiki=Tetê|club=Shakhtar Donetsk
+21|Damien Da Silva|DF|France|wiki=Damien Da Silva
+22|Jeff Reine-Adélaïde|MF|France|wiki=Jeff Reine-Adélaïde
+23|Thiago Mendes|MF|Brazil|wiki=Thiago Mendes
+24|Pape Cheikh Diop|MF|Senegal|wiki=Pape Cheikh Diop
+25|Maxence Caqueret|MF|France|wiki=Maxence Caqueret
+27|Jérôme Boateng|DF|Germany|wiki=Jérôme Boateng
+27|Maxwel Cornet|DF|Ivory Coast|wiki=Maxwel Cornet
+28|Florent Da Silva|MF|France|wiki=Florent Da Silva
+28|Tanguy Ndombele|MF|France|wiki=Tanguy Ndombele|club=Tottenham Hotspur
+29|Xherdan Shaqiri|MF|Switzerland|wiki=Xherdan Shaqiri
+30|Julian Pollersbeck|GK|Germany|wiki=Julian Pollersbeck
+31|Lenny Pintor|FW|France|wiki=Lenny Pintor
+33|Bradley Barcola|FW|France|wiki=Bradley Barcola
+39|Bruno Guimarães|MF|Brazil|wiki=Bruno Guimarães
+40|Kayne Bonnevie|GK|France|wiki=Kayne Bonnevie
+52|Hugo Vogel|DF|France|wiki=Hugo Vogel (footballer)
+[loaned-out]
+-|Camilo|MF|Brazil|wiki=Camilo Reijers de Oliveira|club=Cuiabá
+-|Cenk Özkaçar|DF|Turkey|wiki=Cenk Özkaçar|club=Leuven
+-|Eli Wissa|FW|France|wiki=Eli Wissa|club=Villefranche
+-|Sofiane Augarreau|MF|France|wiki=Sofiane Augarreau|club=Virton
+-|Sofyan Cola|DF|France|wiki=Sofyan Cola|club=Bourg-en-Bresse
+-|Yaya Soumaré|FW|France|wiki=Yaya Soumaré|club=Annecy
+-|Youssouf Koné|DF|Mali|wiki=Youssouf Koné (footballer, born 1995)|club=Troyes

@@ -1,0 +1,36 @@
+# source: https://en.wikipedia.org/wiki/2023%E2%80%9324_RC_Celta_de_Vigo_season
+# verified: false
+# captain: Iago Aspas
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+2|Carl Starfelt|DF|Sweden|wiki=Carl Starfelt
+3|Óscar Mingueza|DF|Spain|wiki=Óscar Mingueza
+4|Unai Núñez|DF|Spain|wiki=Unai Núñez|club=Athletic Bilbao
+5|Renato Tapia|MF|Peru|wiki=Renato Tapia
+6|Carlos Dotor|MF|Spain|wiki=Carlos Dotor
+7|Carles Pérez|FW|Spain|wiki=Carles Pérez
+8|Fran Beltrán|MF|Spain|wiki=Fran Beltrán
+9|Tadeo Allende|FW|Argentina|wiki=Tadeo Allende
+10|Iago Aspas|FW|Spain|wiki=Iago Aspas
+11|Franco Cervi|FW|Argentina|wiki=Franco Cervi
+12|Anastasios Douvikas|FW|Greece|wiki=Anastasios Douvikas
+13|Iván Villar|GK|Spain|wiki=Iván Villar
+14|Luca de la Torre|MF|United States|wiki=Luca de la Torre
+15|Joseph Aidoo|DF|Ghana|wiki=Joseph Aidoo (Ghanaian footballer)
+16|Jailson|MF|Brazil|wiki=Jailson (footballer, born 1995)
+17|Jonathan Bamba|FW|Ivory Coast|wiki=Jonathan Bamba
+18|Jørgen Strand Larsen|FW|Norway|wiki=Jørgen Strand Larsen
+19|Williot Swedberg|MF|Sweden|wiki=Williot Swedberg
+20|Kevin Vázquez|DF|Spain|wiki=Kevin Vázquez
+21|Mihailo Ristić|DF|Serbia|wiki=Mihailo Ristić (footballer)
+22|Javier Manquillo|DF|Spain|wiki=Javier Manquillo
+23|Manu Sánchez|DF|Spain|wiki=Manu Sánchez (footballer, born 2000)
+24|Miguel Rodríguez|FW|Spain|wiki=Miguel Rodríguez (footballer, born April 2003)
+25|Vicente Guaita|GK|Spain|wiki=Vicente Guaita
+[loaned-out]
+-|Gonçalo Paciência|FW|Portugal|wiki=Gonçalo Paciência|club=VfL Bochum
+-|José Fontán|DF|Spain|wiki=José Fontán|club=Cartagena
+-|Julen Lobete|FW|Spain|wiki=Julen Lobete|club=Andorra
+-|Lautaro de León|FW|Uruguay|wiki=Lautaro de León|club=Mirandés
+-|Miguel Baeza|MF|Spain|wiki=Miguel Baeza (footballer)|club=Mirandés
+-|Sergio Carreira|DF|Spain|wiki=Sergio Carreira|club=Elche

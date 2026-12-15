@@ -1,0 +1,57 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_UC_Sampdoria_season
+# verified: false
+# captain: Fabio Quagliarella
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Emil Audero|GK|Italy|wiki=Emil Audero
+2|Bruno Amione|DF|Argentina|wiki=Bruno Amione|club=Hellas Verona
+3|Tommaso Augello|DF|Italy|wiki=Tommaso Augello
+5|Valerio Verre|MF|Italy|wiki=Valerio Verre
+7|Filip Đuričić|MF|Serbia|wiki=Filip Đuričić
+8|Tomás Rincón|MF|Venezuela|wiki=Tomás Rincón
+9|Manuel De Luca|FW|Italy|wiki=Manuel De Luca
+10|Sam Lammers|FW|Netherlands|wiki=Sam Lammers|club=Atalanta
+11|Abdelhamid Sabiri|MF|Morocco|wiki=Abdelhamid Sabiri
+13|Andrea Conti|DF|Italy|wiki=Andrea Conti (footballer, born 1994)
+14|Ronaldo Vieira|MF|England|wiki=Ronaldo Vieira (footballer, born 1998)
+15|Omar Colley|DF|Gambia|wiki=Omar Colley
+17|Bram Nuytinck|DF|Netherlands|wiki=Bram Nuytinck
+18|Ignacio Pussetto|FW|Argentina|wiki=Ignacio Pussetto|club=Watford
+19|Telasco Segovia|MF|Venezuela|wiki=Telasco Segovia
+20|Harry Winks|MF|England|wiki=Harry Winks|club=Tottenham Hotspur
+21|Jeison Murillo|DF|Colombia|wiki=Jeison Murillo
+22|Martin Turk|GK|Slovenia|wiki=Martin Turk|club=Parma
+23|Manolo Gabbiadini|FW|Italy|wiki=Manolo Gabbiadini
+27|Fabio Quagliarella|FW|Italy|wiki=Fabio Quagliarella
+28|Gerard Yepes|MF|Spain|wiki=Gerard Yepes
+29|Nicola Murru|DF|Italy|wiki=Nicola Murru
+30|Nicola Ravaglia|GK|Italy|wiki=Nicola Ravaglia
+31|Lorenzo Malagrida|MF|Italy|wiki=Lorenzo Malagrida
+36|Flavio Paoletti|MF|Italy|wiki=Flavio Paoletti
+37|Mehdi Léris|MF|Algeria|wiki=Mehdi Léris
+59|Alessandro Zanoli|DF|Italy|wiki=Alessandro Zanoli|club=Napoli
+70|Simone Trimboli|MF|Italy|wiki=Simone Trimboli
+-|Kaique Rocha|DF|Brazil|wiki=Kaique Rocha
+[loaned-out]
+-|Alex Ferrari|DF|Italy|wiki=Alex Ferrari (footballer)|club=Cremonese
+-|Antonino La Gumina|FW|Italy|wiki=Antonino La Gumina|club=Benevento
+-|Antonio Candreva|MF|Italy|wiki=Antonio Candreva|club=Salernitana
+-|Antonio Metlika|MF|Italy|wiki=Antonio Metlika|club=Sangiuliano
+-|Bartosz Bereszyński|DF|Poland|wiki=Bartosz Bereszyński|club=Napoli
+-|Emanuel Ercolano|DF|Italy|wiki=Emanuel Ercolano|club=Turris
+-|Erik Gerbi|FW|Italy|wiki=Erik Gerbi|club=Pro Sesto
+-|Ernesto Torregrossa|FW|Venezuela|wiki=Ernesto Torregrossa|club=Pisa
+-|Ertijon Gega|DF|Albania|wiki=Ertijon Gega|club=Vis Pesaro
+-|Fabio Depaoli|DF|Italy|wiki=Fabio Depaoli|club=Hellas Verona
+-|Felice D'Amico|FW|Italy|wiki=Felice D'Amico|club=Pro Sesto
+-|Francesco Caputo|FW|Italy|wiki=Francesco Caputo|club=Empoli
+-|Jeff Chabot|DF|Germany|wiki=Jeff Chabot|club=1. FC Köln
+-|Kristoffer Askildsen|MF|Norway|wiki=Kristoffer Askildsen|club=Lecce
+-|Leonardo Benedetti|DF|Italy|wiki=Leonardo Benedetti|club=Bari
+-|Lorenzo Campaner|DF|Italy|wiki=Lorenzo Campaner|club=Prato
+-|Marco Delle Monache|MF|Italy|wiki=Marco Delle Monache|club=Pescara
+-|Marco Somma|DF|Italy|wiki=Marco Somma|club=Pontedera
+-|Matteo Stoppa|FW|Italy|wiki=Matteo Stoppa|club=Palermo
+-|Maxime Leverbe|MF|France|wiki=Maxime Leverbe|club=Benevento
+-|Simone Giordano|DF|Italy|wiki=Simone Giordano|club=Ascoli
+-|Wladimiro Falcone|GK|Italy|wiki=Wladimiro Falcone|club=Lecce

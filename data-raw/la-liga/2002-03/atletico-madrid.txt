@@ -1,0 +1,29 @@
+# source: https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid_2002-2003
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Esteban Suárez|GK|Spain|wiki=Esteban (footballer)
+2|Txomin Nagore|DF|Spain|wiki=Txomin Nagore
+3|Jorge Otero|DF|Spain|wiki=Jorge Otero
+4|Mirsad Hibić|DF|Bosnia and Herzegovina|wiki=Mirsad Hibić
+5|José Antonio García Calvo|DF|Spain|wiki=José García Calvo
+6|Santiago Denia|DF|Spain|wiki=Santi Denia
+7|José María Movilla|MF|Spain|wiki=José María Movilla
+8|Demetrio Albertini|MF|Italy|wiki=Demetrio Albertini
+9|Fernando Torres|FW|Spain|wiki=Fernando Torres
+10|Fernando Correa|FW|Uruguay|wiki=Fernando Correa
+11|Jovan Stanković|MF|Yugoslavia|wiki=Jovan Stanković
+12|Sergi Barjuan|DF|Spain|wiki=Sergi Barjuán
+13|Germán Burgos|GK|Argentina|wiki=Germán Burgos
+14|Dani|MF|Portugal|wiki=Dani (footballer, born 1976)
+15|Carlos Aguilera Martín|DF|Spain|wiki=Carlos Aguilera (Spanish footballer)
+17|Lluís Carreras|MF|Spain|wiki=Lluís Carreras
+18|Emerson|MF|Brazil|wiki=Emerson (footballer, born 1972)
+19|Javi Moreno|FW|Spain|wiki=Javi Moreno (footballer, born 1974)
+20|Luis García|MF|Spain|wiki=Luis García (footballer, born 1978)
+21|Armando Álvarez|DF|Spain|wiki=Armando Álvarez (footballer)
+22|Fabricio Coloccini|DF|Argentina|wiki=Fabricio Coloccini
+23|José Mari|FW|Spain|wiki=José Mari (footballer, born 1978)
+24|Jorge Larena|MF|Spain|wiki=Jorge Larena
+25|Cosmin Contra|DF|Romania|wiki=Cosmin Contra

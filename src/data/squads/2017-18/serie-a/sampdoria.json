@@ -1,0 +1,166 @@
+{
+  "season": "2017-18",
+  "competition": "serie-a",
+  "team": "sampdoria",
+  "source": "https://en.wikipedia.org/wiki/2017%E2%80%9318_UC_Sampdoria_season",
+  "verified": false,
+  "captain": "5htftv",
+  "entries": [
+    {
+      "number": 1,
+      "player": "d27sqy",
+      "status": "squad"
+    },
+    {
+      "number": 1,
+      "player": "bk82pk",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "appj9x",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "p9wnxv",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "cw3rm4",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "n7e9q3",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "a8kzvr",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "p679s3",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "rmryc8",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "jj2ady",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "6qg6xm",
+      "status": "squad",
+      "otherClub": "Sassuolo",
+      "otherTeam": "sassuolo"
+    },
+    {
+      "number": 14,
+      "player": "phjmqn",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "gn34nv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "32vaw8",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "4an83e",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "5htftv",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "s86h3w",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "ca29r8",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "renhnd",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "q7wz69",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "fc477a",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "p38tzc",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "n6hvd7",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "c6c6wm",
+      "status": "squad"
+    },
+    {
+      "number": 72,
+      "player": "eyaqra",
+      "status": "squad",
+      "otherClub": "Benevento",
+      "otherTeam": "benevento"
+    },
+    {
+      "number": 90,
+      "player": "pqjgn2",
+      "status": "squad"
+    },
+    {
+      "number": 91,
+      "player": "pp5zza",
+      "status": "squad",
+      "otherClub": "Napoli",
+      "otherTeam": "napoli"
+    },
+    {
+      "number": 92,
+      "player": "dyefzd",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "pp962e",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "83s8hq",
+      "status": "squad"
+    }
+  ]
+}

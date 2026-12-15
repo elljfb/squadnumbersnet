@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid
+# verified: false
+# captain: Koke
+# collected: 2026-12-14 by scripts/collect-current-season.mjs
+[squad]
+1|Juan Musso|GK|Argentina|wiki=Juan Musso
+3|Obed Vargas|MF|Mexico|wiki=Obed Vargas
+4|Rodrigo Mendoza|MF|Spain|wiki=Rodrigo Mendoza
+5|Johnny Cardoso|MF|United States|wiki=Johnny Cardoso
+6|Koke|MF|Spain|wiki=Koke (footballer, born 1992)
+7|Lee Kang-in|MF|South Korea|wiki=Lee Kang-in
+8|Pablo Barrios|MF|Spain|wiki=Pablo Barrios (footballer)
+9|Alexander Sørloth|FW|Norway|wiki=Alexander Sørloth
+10|Álex Baena|MF|Spain|wiki=Álex Baena
+11|Ademola Lookman|FW|Nigeria|wiki=Ademola Lookman
+13|Jan Oblak|GK|Slovenia|wiki=Jan Oblak
+14|Marcos Llorente|DF|Spain|wiki=Marcos Llorente
+15|Jonathan David|FW|Canada|wiki=Jonathan David|club=Juventus
+16|Arnau Ortiz|MF|Spain|wiki=Arnau Ortiz
+17|Dávid Hancko|DF|Slovakia|wiki=Dávid Hancko
+18|Marc Pubill|DF|Spain|wiki=Marc Pubill
+19|Julián Alvarez|FW|Argentina|wiki=Julián Alvarez
+20|Giuliano Simeone|MF|Argentina|wiki=Giuliano Simeone
+21|Cristian Romero|DF|Argentina|wiki=Cristian Romero
+22|Alejandro Grimaldo|DF|Spain|wiki=Alejandro Grimaldo
+23|Morten Hjulmand|MF|Denmark|wiki=Morten Hjulmand
+24|Robin Le Normand|DF|Spain|wiki=Robin Le Normand
+25|Salvi Esquivel|GK|Spain|wiki=Salvi Esquivel
+30|Dani Martínez|DF|Spain|wiki=Dani Martínez
+[loaned-out]
+-|Carlos Martín|FW|Spain|wiki=Carlos Martín (footballer)|club=Hajduk Split
+-|Clément Lenglet|DF|France|wiki=Clément Lenglet|club=Benfica
+-|Horațiu Moldovan|GK|Romania|wiki=Horațiu Moldovan|club=Eyüpspor
+-|José María Giménez|DF|Uruguay|wiki=José María Giménez|club=Deportivo A Coruña
+-|Thomas Lemar|MF|France|wiki=Thomas Lemar|club=Elche

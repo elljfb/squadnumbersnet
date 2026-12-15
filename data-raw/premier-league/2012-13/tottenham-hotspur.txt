@@ -1,0 +1,35 @@
+# source: https://en.wikipedia.org/wiki/2012%E2%80%9313_Tottenham_Hotspur_F.C._season
+# verified: false
+# captain: Michael Dawson
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Heurelho Gomes|GK|Brazil|wiki=Heurelho Gomes
+2|Clint Dempsey|FW|United States|wiki=Clint Dempsey
+3|Danny Rose|DF|England|wiki=Danny Rose (footballer, born 1990)
+4|Younès Kaboul|DF|France|wiki=Younès Kaboul
+5|Jan Vertonghen|DF|Belgium|wiki=Jan Vertonghen
+6|Tom Huddlestone|MF|England|wiki=Tom Huddlestone
+7|Aaron Lennon|MF|England|wiki=Aaron Lennon
+8|Scott Parker|MF|England|wiki=Scott Parker
+10|Emmanuel Adebayor|FW|Togo|wiki=Emmanuel Adebayor
+11|Gareth Bale|FW|Wales|wiki=Gareth Bale
+13|William Gallas|DF|France|wiki=William Gallas
+15|David Bentley|MF|England|wiki=David Bentley
+16|Kyle Naughton|DF|England|wiki=Kyle Naughton
+18|Jermain Defoe|FW|England|wiki=Jermain Defoe
+19|Mousa Dembélé|MF|Belgium|wiki=Mousa Dembélé (Belgian footballer)
+20|Michael Dawson|DF|England|wiki=Michael Dawson (footballer)
+22|Gylfi Sigurðsson|MF|Iceland|wiki=Gylfi Sigurðsson
+23|Lewis Holtby|MF|Germany|wiki=Lewis Holtby
+24|Brad Friedel|GK|United States|wiki=Brad Friedel
+25|Hugo Lloris|GK|France|wiki=Hugo Lloris
+27|Iago Falque|MF|Spain|wiki=Iago Falque
+28|Kyle Walker|DF|England|wiki=Kyle Walker
+29|Jake Livermore|MF|England|wiki=Jake Livermore
+30|Sandro|MF|Brazil|wiki=Sandro (footballer, born 1989)
+31|Andros Townsend|MF|England|wiki=Andros Townsend
+32|Benoît Assou-Ekotto|DF|Cameroon|wiki=Benoît Assou-Ekotto
+33|Steven Caulker|DF|England|wiki=Steven Caulker
+37|Harry Kane|FW|England|wiki=Harry Kane
+46|Tom Carroll|MF|England|wiki=Tom Carroll (English footballer)
+57|Jordan Archer|GK|Scotland|wiki=Jordan Archer

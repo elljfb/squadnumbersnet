@@ -1,0 +1,178 @@
+{
+  "season": "1994-95",
+  "competition": "premier-league",
+  "team": "ipswich-town",
+  "source": "https://en.wikipedia.org/wiki/1994%E2%80%9395_Ipswich_Town_F.C._season",
+  "verified": false,
+  "entries": [
+    {
+      "number": 1,
+      "player": "8pg5zk",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "9t286y",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yws7e6",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "3a4xw2",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "bx9bjd",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "qr7zag",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "57my7a",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bdyfqh",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "ebs6qt",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "6mmaew",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "j6rr6c",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "s8dt2d",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "4t95xj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3t6m9h",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "hafagv",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "n2ewvh",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "3dwxs8",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "ztzeqc",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "wmtk4y",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "2rv7sa",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "5bf4kn",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "t9bnh2",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "26a7wg",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "svxrzh",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "4j34bg",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "pb3mpd",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "cfcbw9",
+      "status": "left",
+      "otherClub": "Arsenal",
+      "otherTeam": "arsenal"
+    },
+    {
+      "number": 15,
+      "player": "x3ax93",
+      "status": "left",
+      "otherClub": "Middlesbrough",
+      "otherTeam": "middlesbrough"
+    },
+    {
+      "number": 16,
+      "player": "ks48bd",
+      "status": "left",
+      "otherClub": "Bradford City",
+      "otherTeam": "bradford-city"
+    },
+    {
+      "number": 20,
+      "player": "e2r46z",
+      "status": "left",
+      "otherClub": "Hereford United"
+    },
+    {
+      "number": 30,
+      "player": "63eyrf",
+      "status": "left",
+      "otherClub": "Scunthorpe United"
+    },
+    {
+      "number": 32,
+      "player": "c7ztyv",
+      "status": "left",
+      "otherClub": "Kilmarnock"
+    }
+  ]
+}

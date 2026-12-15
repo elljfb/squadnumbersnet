@@ -1,0 +1,37 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Crystal_Palace_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Julián Speroni|GK|Argentina|wiki=Julián Speroni
+2|Danny Butterfield|DF|England|wiki=Danny Butterfield
+3|Danny Granville|DF|England|wiki=Danny Granville
+5|Mark Hudson|DF|England|wiki=Mark Hudson (footballer, born 1982)
+6|Tony Popovic|DF|Australia|wiki=Tony Popovic
+7|Wayne Routledge|MF|England|wiki=Wayne Routledge
+8|Andy Johnson|FW|England|wiki=Andrew Johnson (English footballer)
+9|Dougie Freedman|FW|Scotland|wiki=Dougie Freedman
+10|Sándor Torghelle|FW|Hungary|wiki=Sándor Torghelle
+11|Neil Shipperley|FW|England|wiki=Neil Shipperley
+12|Mikele Leigertwood|MF|England|wiki=Mikele Leigertwood
+14|Ben Watson|MF|England|wiki=Ben Watson (footballer, born July 1985)
+15|Aki Riihilahti|MF|Finland|wiki=Aki Riihilahti
+17|Michael Hughes|MF|Northern Ireland|wiki=Michael Hughes (footballer)
+18|Gary Borrowdale|DF|England|wiki=Gary Borrowdale
+19|Tom Soares|MF|England|wiki=Tom Soares
+20|Darren Powell|DF|England|wiki=Darren Powell
+21|Emmerson Boyce|DF|England|wiki=Emmerson Boyce
+22|Joonas Kolkka|MF|Finland|wiki=Joonas Kolkka
+23|Wayne Andrews|FW|England|wiki=Wayne Andrews (footballer)
+25|Fitz Hall|DF|England|wiki=Fitz Hall
+26|Gonzalo Sorondo|DF|Uruguay|wiki=Gonzalo Sorondo|club=Inter Milan
+27|Nicola Ventola|FW|Italy|wiki=Nicola Ventola|club=Inter Milan
+28|Gábor Király|GK|Hungary|wiki=Gábor Király
+32|Vasilios Lakis|MF|Greece|wiki=Vasilios Lakis
+34|Anthony Danze|MF|Australia|wiki=Anthony Danze
+[left]
+4|Shaun Derry|MF|England|wiki=Shaun Derry|club=Leeds United
+13|Cédric Berthelin|GK|France|wiki=Cédric Berthelin|club=RAEC Mons
+16|Tommy Black|MF|England|wiki=Tommy Black (footballer, born 1979)|club=Sheffield United
+23|Gareth Williams|FW|Wales|wiki=Gareth Williams (Welsh footballer)|club=Colchester United
+24|Iván Kaviedes|FW|Ecuador|wiki=Iván Kaviedes|club=Barcelona
+29|Sam Togwell|DF|England|wiki=Sam Togwell|club=Oxford United

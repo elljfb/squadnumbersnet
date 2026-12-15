@@ -1,0 +1,211 @@
+{
+  "season": "2021-22",
+  "competition": "ligue-1",
+  "team": "reims",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Stade_de_Reims_season",
+  "verified": false,
+  "captain": "nmzr3c",
+  "entries": [
+    {
+      "number": 1,
+      "player": "eqwpkm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "4wz55v",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "yhpp8a",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "k394he",
+      "status": "squad",
+      "otherClub": "Parma",
+      "otherTeam": "parma"
+    },
+    {
+      "number": 5,
+      "player": "nmzr3c",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "s4jbjh",
+      "status": "squad",
+      "otherClub": "Inter"
+    },
+    {
+      "number": 7,
+      "player": "25hs2g",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ks9sg3",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "z4fm83",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "5hw9xw",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "m99tqj",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "naz7p4",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "s48zqt",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "hxsqpx",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "87j52f",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "5whdcc",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "xkstz6",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "pmcgze",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "zwa6ey",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "7hs2ns",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "gfhyxq",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "w95v88",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "vjd9mz",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "6kd3z4",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "vy85yx",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "7as59p",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rvqjcq",
+      "status": "loaned-out",
+      "otherClub": "LASK"
+    },
+    {
+      "number": null,
+      "player": "4tyenh",
+      "status": "loaned-out",
+      "otherClub": "Zulte Waregem"
+    },
+    {
+      "number": null,
+      "player": "x653zj",
+      "status": "loaned-out",
+      "otherClub": "Boulogne",
+      "otherTeam": "boulogne"
+    },
+    {
+      "number": null,
+      "player": "9r6pb2",
+      "status": "loaned-out",
+      "otherClub": "Red Star"
+    },
+    {
+      "number": null,
+      "player": "y9qpfr",
+      "status": "loaned-out",
+      "otherClub": "Heracles Almelo"
+    },
+    {
+      "number": null,
+      "player": "yh7n5w",
+      "status": "loaned-out",
+      "otherClub": "Differdange"
+    },
+    {
+      "number": null,
+      "player": "qpesta",
+      "status": "loaned-out",
+      "otherClub": "Nîmes",
+      "otherTeam": "nimes"
+    },
+    {
+      "number": null,
+      "player": "gwtnbt",
+      "status": "loaned-out",
+      "otherClub": "Paços Ferreira"
+    },
+    {
+      "number": null,
+      "player": "rqpexs",
+      "status": "loaned-out",
+      "otherClub": "Marítimo"
+    },
+    {
+      "number": null,
+      "player": "n792fs",
+      "status": "loaned-out",
+      "otherClub": "Beerschot"
+    },
+    {
+      "number": null,
+      "player": "mys48h",
+      "status": "loaned-out",
+      "otherClub": "Orléans"
+    }
+  ]
+}

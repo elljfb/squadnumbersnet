@@ -1,0 +1,40 @@
+# source: https://en.wikipedia.org/wiki/2009%E2%80%9310_Aston_Villa_F.C._season
+# verified: false
+# captain: Stiliyan Petrov
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Brad Friedel|GK|United States|wiki=Brad Friedel
+2|Luke Young|DF|England|wiki=Luke Young (footballer born 1979)
+3|Wilfred Bouma|DF|Netherlands|wiki=Wilfred Bouma
+4|Steve Sidwell|MF|England|wiki=Steve Sidwell
+5|Richard Dunne|DF|Republic of Ireland|wiki=Richard Dunne
+6|Stewart Downing|MF|England|wiki=Stewart Downing
+7|Ashley Young|MF|England|wiki=Ashley Young
+8|James Milner|MF|England|wiki=James Milner
+10|John Carew|FW|Norway|wiki=John Carew
+11|Gabriel Agbonlahor|FW|England|wiki=Gabriel Agbonlahor
+12|Marc Albrighton|MF|England|wiki=Marc Albrighton
+14|Nathan Delfouneso|FW|England|wiki=Nathan Delfouneso
+15|Curtis Davies|DF|England|wiki=Curtis Davies
+16|Fabian Delph|MF|England|wiki=Fabian Delph
+18|Emile Heskey|FW|England|wiki=Emile Heskey
+19|Stiliyan Petrov|MF|Bulgaria|wiki=Stiliyan Petrov
+20|Nigel Reo-Coker|MF|England|wiki=Nigel Reo-Coker
+21|Nicky Shorey|DF|England|wiki=Nicky Shorey
+22|Brad Guzan|GK|United States|wiki=Brad Guzan
+23|Habib Beye|DF|Senegal|wiki=Habib Beye
+24|Carlos Cuéllar|DF|Spain|wiki=Carlos Cuéllar
+25|Stephen Warnock|DF|England|wiki=Stephen Warnock
+26|Craig Gardner|MF|England|wiki=Craig Gardner
+29|James Collins|DF|Wales|wiki=James Collins (footballer born 1983)
+33|Andy Marshall|GK|England|wiki=Andy Marshall
+45|Shane Lowry|MF|Australia|wiki=Shane Lowry (footballer)
+47|Ciaran Clark|DF|England|wiki=Ciaran Clark
+[left]
+9|Marlon Harewood|FW|England|wiki=Marlon Harewood
+27|Isaiah Osbourne|MF|England|wiki=Isaiah Osbourne
+44|Eric Lichaj|DF|United States|wiki=Eric Lichaj
+46|Barry Bannan|MF|Scotland|wiki=Barry Bannan
+48|Nathan Baker|DF|England|wiki=Nathan Baker (footballer)
+49|Chris Herd|MF|Australia|wiki=Chris Herd
+50|Jonathan Hogg|MF|England|wiki=Jonathan Hogg

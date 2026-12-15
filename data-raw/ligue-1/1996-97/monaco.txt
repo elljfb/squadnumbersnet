@@ -1,0 +1,28 @@
+# source: https://it.wikipedia.org/wiki/Association_Sportive_de_Monaco_Football_Club_1996-1997
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Fabien Barthez|GK|France|wiki=Fabien Barthez
+2|Patrick Blondeau|DF|France|wiki=Patrick Blondeau
+3|Éric Di Meco|DF|France|wiki=Éric Di Meco
+4|Martin Djetou|DF|France|wiki=Martin Djetou
+5|Franck Dumas|DF|France|wiki=Franck Dumas
+6|Emmanuel Petit|MF|France|wiki=Emmanuel Petit
+7|John Collins|MF|Scotland|wiki=John Collins (footballer, born 1968)
+8|Ali Benarbia|MF|Algeria|wiki=Ali Benarbia
+9|Sonny Anderson|FW|Brazil|wiki=Sonny Anderson
+10|Vincenzo Scifo|MF|Belgium|wiki=Enzo Scifo
+11|Marco Grassi|FW|Switzerland|wiki=Marco Grassi
+12|Thierry Henry|FW|France|wiki=Thierry Henry
+14|Laurent Viaud|MF|France|wiki=Laurent Viaud
+15|Sylvain Legwinski|MF|France|wiki=Sylvain Legwinski
+16|Stéphane Porato|GK|France|wiki=Stéphane Porato
+17|Philippe Léonard|DF|Belgium|wiki=Philippe Léonard
+18|Gilles Grimandi|MF|France|wiki=Gilles Grimandi
+19|Lilian Martin|DF|France|wiki=Lilian Martin
+20|Dan Petersen|FW|Denmark|wiki=Dan Petersen
+21|Manuel dos Santos|DF|France|wiki=Manuel dos Santos (footballer)
+22|David Trezeguet|FW|France|wiki=David Trezeguet
+23|Bruno Irles|DF|France|wiki=Bruno Irles
+24|Victor Ikpeba|FW|Nigeria|wiki=Victor Ikpeba

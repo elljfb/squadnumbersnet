@@ -1,0 +1,234 @@
+{
+  "season": "2021-22",
+  "competition": "bundesliga",
+  "team": "bayern-munich",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_FC_Bayern_Munich_season",
+  "verified": false,
+  "captain": "r9bejv",
+  "entries": [
+    {
+      "number": 1,
+      "player": "r9bejv",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "66bgjf",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "nsbqgp",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "t4demh",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "m8qptv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "meexdn",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "qehs8h",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "ye8e9f",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "rbd9ny",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "d53x68",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "nzdcxp",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "dgnt6p",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "kedc96",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "qyfqpn",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "yn63ya",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "tqpws9",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "8zfds4",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xq9jp7",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "eex38b",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "ahc7fq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "99d5zb",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "yqqn8r",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "egdp73",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "v2mk7w",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "qkstpe",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "69xm5v",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "j4vtxt",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "jq8z7e",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "xkhdxy",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "3vw86w",
+      "status": "squad"
+    },
+    {
+      "number": 42,
+      "player": "n98nag",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "py4gh9",
+      "status": "squad"
+    },
+    {
+      "number": 47,
+      "player": "tep524",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "wzdp93",
+      "status": "loaned-out",
+      "otherClub": "Dynamo Dresden"
+    },
+    {
+      "number": null,
+      "player": "pxp4q5",
+      "status": "loaned-out",
+      "otherClub": "Monaco",
+      "otherTeam": "monaco"
+    },
+    {
+      "number": null,
+      "player": "qqc6ft",
+      "status": "loaned-out",
+      "otherClub": "1. FC Köln",
+      "otherTeam": "koln"
+    },
+    {
+      "number": null,
+      "player": "edfyh7",
+      "status": "loaned-out",
+      "otherClub": "Holstein Kiel",
+      "otherTeam": "holstein-kiel"
+    },
+    {
+      "number": null,
+      "player": "b47qmn",
+      "status": "loaned-out",
+      "otherClub": "Anderlecht"
+    },
+    {
+      "number": null,
+      "player": "anankd",
+      "status": "loaned-out",
+      "otherClub": "Werder Bremen",
+      "otherTeam": "werder-bremen"
+    },
+    {
+      "number": null,
+      "player": "ghp626",
+      "status": "loaned-out",
+      "otherClub": "Slaven Belupo"
+    },
+    {
+      "number": null,
+      "player": "efag4t",
+      "status": "loaned-out",
+      "otherClub": "Sunderland",
+      "otherTeam": "sunderland"
+    },
+    {
+      "number": null,
+      "player": "cw3cc7",
+      "status": "loaned-out",
+      "otherClub": "Jahn Regensburg"
+    }
+  ]
+}

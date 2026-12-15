@@ -1,0 +1,34 @@
+# source: https://en.wikipedia.org/wiki/2000%E2%80%9301_Deportivo_Alav%C3%A9s_season
+# verified: false
+# captain: Antonio Karmona
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Martín Herrera|GK|Argentina|wiki=Martín Herrera
+2|Cosmin Contra|DF|Romania|wiki=Cosmin Contra
+3|Ibon Begoña|DF|Spain|wiki=Ibon Begoña
+4|Dan Eggen|DF|Norway|wiki=Dan Eggen
+5|Antonio Karmona|DF|Spain|wiki=Antonio Karmona
+6|Óscar Téllez|DF|Spain|wiki=Óscar Téllez
+7|Delfí Geli|DF|Spain|wiki=Delfí Geli
+9|Javi Moreno|FW|Spain|wiki=Javi Moreno (footballer, born 1974)
+10|Pablo Gómez|MF|Spain|wiki=Pablo Gómez (footballer)
+11|Magno Mocelin|FW|Brazil|wiki=Magno Mocelin
+14|Jordi Cruyff|MF|Netherlands|wiki=Jordi Cruyff
+15|Ivan Tomić|MF|FR Yugoslavia|wiki=Ivan Tomić|club=Roma
+16|Hermes Desio|MF|Argentina|wiki=Hermes Desio
+17|Raúl Gañán|DF|Spain|wiki=Raúl Gañán
+18|Martín Astudillo|MF|Argentina|wiki=Martín Astudillo
+19|Iván Alonso|FW|Uruguay|wiki=Iván Alonso
+20|Jorge Azkoitia|MF|Spain|wiki=Jorge Azkoitia
+21|Mario Rosas|MF|Spain|wiki=Mario Rosas
+23|Jurica Vučko|FW|Croatia|wiki=Jurica Vučko
+24|Pablo Brandán|MF|Argentina|wiki=Pablo Brandán
+25|Kike|GK|Spain|wiki=Kike Burgos
+26|Nacho Zaragoza|MF|Spain
+27|Asier Salcedo|MF|Spain|wiki=Asier Salcedo
+28|Josu Sarriegi|DF|Spain|wiki=Josu Sarriegi
+30|Epitié|FW|Spain|wiki=Juan Epitié Dyowe
+32|José Javier Etxarri|DF|Spain
+[left]
+8|Vlatko Đolonga|DF|Croatia|wiki=Vlatko Đolonga|club=Hajduk Split
+22|Josete|DF|Spain|wiki=José Tomás Valdominos|club=Lleida

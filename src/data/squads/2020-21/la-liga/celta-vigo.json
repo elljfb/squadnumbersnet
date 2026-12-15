@@ -1,0 +1,237 @@
+{
+  "season": "2020-21",
+  "competition": "la-liga",
+  "team": "celta-vigo",
+  "source": "https://en.wikipedia.org/wiki/2020%E2%80%9321_RC_Celta_de_Vigo_season",
+  "verified": false,
+  "captain": "ghytsw",
+  "entries": [
+    {
+      "number": 1,
+      "player": "42myxw",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "ghytsw",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "nhbncy",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "br5f8j",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4zsstr",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "w235sa",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "87xzns",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "a9f8tq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cqmgar",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "v8ey6f",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "vtfkns",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "z8k8rq",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "j9zpfx",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "49xz73",
+      "status": "squad",
+      "otherClub": "Boca Juniors"
+    },
+    {
+      "number": 16,
+      "player": "p54x45",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 17,
+      "player": "cj2pqr",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "85epxq",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "87agme",
+      "status": "squad",
+      "otherClub": "Mainz 05",
+      "otherTeam": "mainz"
+    },
+    {
+      "number": 20,
+      "player": "4tv5h9",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "azawnr",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "cwwwr8",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "h3p346",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "mz9hre",
+      "status": "squad",
+      "otherClub": "Sampdoria",
+      "otherTeam": "sampdoria"
+    },
+    {
+      "number": 25,
+      "player": "7kag4s",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "kwfnqx",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "zt2c32",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "vnzazr",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "f5hkss",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "ywvmq6",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "pfnjrc",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "7vhhc9",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "q8t2dr",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "pwhy52",
+      "status": "squad",
+      "otherClub": "Albacete",
+      "otherTeam": "albacete"
+    },
+    {
+      "number": 38,
+      "player": "vqbsdv",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "az49q3",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "6tk8xs",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "jshmm9",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7693qs",
+      "status": "loaned-out",
+      "otherClub": "Espanyol",
+      "otherTeam": "espanyol"
+    },
+    {
+      "number": null,
+      "player": "7gb29b",
+      "status": "loaned-out",
+      "otherClub": "Zaragoza",
+      "otherTeam": "zaragoza"
+    },
+    {
+      "number": null,
+      "player": "nhjwdf",
+      "status": "loaned-out",
+      "otherClub": "Málaga",
+      "otherTeam": "malaga"
+    },
+    {
+      "number": null,
+      "player": "gpvvra",
+      "status": "loaned-out",
+      "otherClub": "Sabadell"
+    },
+    {
+      "number": null,
+      "player": "f7dzxa",
+      "status": "loaned-out",
+      "otherClub": "Unionistas"
+    }
+  ]
+}

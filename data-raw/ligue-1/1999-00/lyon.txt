@@ -1,0 +1,31 @@
+# source: https://en.wikipedia.org/wiki/1999%E2%80%932000_Olympique_Lyonnais_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Grégory Coupet|GK|France|wiki=Grégory Coupet
+3|Patrice Carteron|DF|France|wiki=Patrice Carteron
+4|Florent Laville|DF|France|wiki=Florent Laville
+5|Jacek Bąk|DF|Poland|wiki=Jacek Bąk
+6|Philippe Violeau|MF|France|wiki=Philippe Violeau
+7|Sidney Govou|FW|France|wiki=Sidney Govou
+8|Pierre Laigle|MF|France|wiki=Pierre Laigle
+9|Sonny Anderson|FW|Brazil|wiki=Sonny Anderson
+10|Vikash Dhorasoo|MF|France|wiki=Vikash Dhorasoo
+11|Tony Vairelles|FW|France|wiki=Tony Vairelles
+12|Serge Blanc|DF|France|wiki=Serge Blanc (footballer)
+13|Hubert Fournier|DF|France|wiki=Hubert Fournier
+15|Christophe Delmotte|DF|France|wiki=Christophe Delmotte
+17|Jérémie Bréchet|DF|France|wiki=Jérémie Bréchet
+19|Steed Malbranque|MF|France|wiki=Steed Malbranque
+22|David Linarès|MF|France|wiki=David Linarès
+23|Sébastien Socié|GK|France
+24|Cédric Uras|DF|France|wiki=Cédric Uras
+27|Patrice Ouerdi|MF|France
+29|Roland Vieira|FW|France|wiki=Roland Vieira
+30|Angelo Hugues|GK|France|wiki=Angelo Hugues
+33|Florent Balmont|MF|France|wiki=Florent Balmont
+[left]
+2|Jean-Christophe Devaux|DF|France|wiki=Jean-Christophe Devaux|club=Servette
+14|Alain Caveglia|FW|France|wiki=Alain Caveglia|club=Nantes
+20|Frédéric Kanouté|FW|Mali|wiki=Frédéric Kanouté|club=West Ham United
+25|David Hellebuyck|MF|France|wiki=David Hellebuyck|club=Guingamp

@@ -1,0 +1,155 @@
+{
+  "season": "2022-23",
+  "competition": "ligue-1",
+  "team": "clermont",
+  "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Clermont_Foot_season",
+  "verified": false,
+  "captain": "b5453s",
+  "entries": [
+    {
+      "number": 2,
+      "player": "zg9scz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "3jgrrn",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "3hgsv3",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "tm6rhv",
+      "status": "squad",
+      "otherClub": "Spartak Moscow"
+    },
+    {
+      "number": 7,
+      "player": "4cckrx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zeenxq",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "cj86a7",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "bk6zgf",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "tdh8hj",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "7amapy",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "k9pevg",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "wkfw98",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "ehxsye",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "b5453s",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "5nxpa4",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "fycgxp",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "bnr92y",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "p2gsvb",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "yhywpf",
+      "status": "squad"
+    },
+    {
+      "number": 70,
+      "player": "ytc4wf",
+      "status": "squad"
+    },
+    {
+      "number": 91,
+      "player": "bvw49b",
+      "status": "squad"
+    },
+    {
+      "number": 95,
+      "player": "pzq83a",
+      "status": "squad"
+    },
+    {
+      "number": 97,
+      "player": "zzcad5",
+      "status": "squad"
+    },
+    {
+      "number": 99,
+      "player": "sxr766",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "gka2fz",
+      "status": "loaned-out",
+      "otherClub": "Austria Lustenau"
+    },
+    {
+      "number": null,
+      "player": "nqf8tt",
+      "status": "loaned-out",
+      "otherClub": "Moulins Yzeure"
+    },
+    {
+      "number": null,
+      "player": "zmpcxf",
+      "status": "loaned-out",
+      "otherClub": "Austria Lustenau"
+    },
+    {
+      "number": null,
+      "player": "r8rfxb",
+      "status": "loaned-out",
+      "otherClub": "Austria Lustenau"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# source: https://it.wikipedia.org/wiki/Associazione_Calcio_Siena_2006-2007
+# verified: false
+# captain: Enrico Chiesa
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from Italian Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Alexander Manninger|GK|Austria|wiki=Alex Manninger
+2|Paolo Negro|DF|Italy|wiki=Paolo Negro
+3|Cristian Molinaro|DF|Italy|wiki=Cristian Molinaro
+5|Ezio Brevi|MF|Italy|wiki=Ezio Brevi
+6|Paul Codrea|MF|Romania|wiki=Paul Codrea
+7|Mario Frick|FW|Liechtenstein|wiki=Mario Frick (footballer)
+8|Simone Vergassola|MF|Italy|wiki=Simone Vergassola
+9|Daniele Corvia|FW|Italy|wiki=Daniele Corvia
+10|Enrico Chiesa|FW|Italy|wiki=Enrico Chiesa
+11|Abdoulay Konko|DF|France|wiki=Abdoulay Konko
+13|Marcin Siedlarz|MF|Poland|wiki=Marcin Siedlarz
+14|Daniele Galloppa|MF|Italy|wiki=Daniele Galloppa
+16|Adriano Russo|DF|Italy|wiki=Adriano Russo
+17|Douglas Ricardo Packer|MF|Brazil|wiki=Douglas Packer
+18|Francesco Benussi|GK|Italy|wiki=Francesco Benussi
+20|Tomas Locatelli|FW|Italy|wiki=Tomas Locatelli
+21|Andrea Rossi|DF|Italy|wiki=Andrea Rossi (footballer)
+22|Alberto|MF|Brazil|wiki=Alberto Valentim
+23|Roman Erëmenko|MF|Finland|wiki=Roman Eremenko
+32|Massimo Maccarone|FW|Italy|wiki=Massimo Maccarone
+35|Francesco Cozza|MF|Italy|wiki=Francesco Cozza (footballer)
+36|Federico Melchiorri|FW|Italy|wiki=Federico Melchiorri
+38|Giovanni Bartolucci|DF|Italy|wiki=Giovanni Bartolucci
+50|Anssi Jaakkola|GK|Finland|wiki=Anssi Jaakkola
+77|Luca Antonini|MF|Italy|wiki=Luca Antonini
+81|Erjon Bogdani|FW|Albania|wiki=Erjon Bogdani
+83|Leandro Rinaudo|DF|Italy|wiki=Leandro Rinaudo
+90|Daniele Portanova|DF|Italy|wiki=Daniele Portanova
+[left]
+23|Roberto D'Aversa|MF|Italy|wiki=Roberto D'Aversa
+25|Gorazd Zajc|MF|Slovenia|wiki=Gorazd Zajc
+32|Vincent Candela|DF|France|wiki=Vincent Candela
+34|Andrea Masiello|DF|Italy|wiki=Andrea Masiello
+87|Alessio Arfè|GK|Italy
+99|Nicola Pavarini|GK|Italy|wiki=Nicola Pavarini

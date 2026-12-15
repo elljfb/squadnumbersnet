@@ -1,0 +1,38 @@
+# source: https://en.wikipedia.org/wiki/1996%E2%80%9397_Blackburn_Rovers_F.C._season
+# verified: false
+# captain: Tim Sherwood
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tim Flowers|GK|England|wiki=Tim Flowers
+2|Chris Coleman|DF|Wales|wiki=Chris Coleman (footballer)
+3|Jeff Kenna|DF|Republic of Ireland|wiki=Jeff Kenna
+4|Tim Sherwood|MF|England|wiki=Tim Sherwood
+5|Colin Hendry|DF|Scotland|wiki=Colin Hendry
+6|Graeme Le Saux|DF|England|wiki=Graeme Le Saux
+7|Stuart Ripley|MF|England|wiki=Stuart Ripley
+8|Kevin Gallacher|FW|Scotland|wiki=Kevin Gallacher
+9|Chris Sutton|FW|England|wiki=Chris Sutton
+10|Lars Bohinen|MF|Norway|wiki=Lars Bohinen
+11|Jason Wilcox|MF|England|wiki=Jason Wilcox
+12|Nicky Marker|DF|England|wiki=Nicky Marker
+13|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+14|Graham Fenton|MF|England|wiki=Graham Fenton
+15|Matty Holmes|MF|England|wiki=Matty Holmes
+16|Per Pedersen|FW|Denmark|wiki=Per Pedersen (footballer)
+17|Billy McKinlay|DF|Scotland|wiki=Billy McKinlay
+18|Niklas Gudmundsson|MF|Sweden|wiki=Niklas Gudmundsson
+19|Adam Reed|DF|England|wiki=Adam Reed (footballer born 1975)
+20|Henning Berg|DF|Norway|wiki=Henning Berg
+21|Georgios Donis|MF|Greece|wiki=Georgios Donis
+23|Garry Flitcroft|MF|England|wiki=Garry Flitcroft
+24|Paul Warhurst|DF|England|wiki=Paul Warhurst
+25|Ian Pearce|DF|England|wiki=Ian Pearce (footballer)
+26|Marlon Broomes|DF|England|wiki=Marlon Broomes
+27|Tony Whealing|DF|England
+28|Wayne Gill|MF|England|wiki=Wayne Gill
+29|Steve Hitchen|DF|England|wiki=Steve Hitchen
+30|James Beattie|FW|England|wiki=James Beattie (footballer)
+32|Damien Duff|MF|Republic of Ireland|wiki=Damien Duff
+33|Damien Johnson|DF|Northern Ireland|wiki=Damien Johnson
+34|Gary Croft|DF|England|wiki=Gary Croft
+35|James Thomas|FW|Wales|wiki=James Thomas (footballer, born 1979)

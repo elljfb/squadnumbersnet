@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/1998%E2%80%9399_Blackburn_Rovers_F.C._season
+# verified: false
+# captain: Jason Wilcox
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Tim Flowers|GK|England|wiki=Tim Flowers
+2|Jeff Kenna|DF|Republic of Ireland|wiki=Jeff Kenna
+3|Callum Davidson|DF|Scotland|wiki=Callum Davidson
+4|Tim Sherwood|MF|England|wiki=Tim Sherwood
+5|Darren Peacock|DF|England|wiki=Darren Peacock
+6|Stéphane Henchoz|DF|Switzerland|wiki=Stéphane Henchoz
+7|Garry Flitcroft|MF|England|wiki=Garry Flitcroft
+8|Kevin Gallacher|FW|Scotland|wiki=Kevin Gallacher
+9|Chris Sutton|FW|England|wiki=Chris Sutton
+10|Kevin Davies|FW|England|wiki=Kevin Davies
+11|Jason Wilcox|MF|England|wiki=Jason Wilcox
+12|Damien Duff|MF|Republic of Ireland|wiki=Damien Duff
+13|John Filan|GK|Australia|wiki=John Filan
+14|Martin Dahlin|FW|Sweden|wiki=Martin Dahlin
+14|Nathan Blake|FW|Wales|wiki=Nathan Blake
+15|Lee Carsley|MF|Republic of Ireland|wiki=Lee Carsley
+15|Sébastien Pérez|DF|France|wiki=Sébastien Pérez
+16|Marlon Broomes|DF|England|wiki=Marlon Broomes
+17|Billy McKinlay|MF|Scotland|wiki=Billy McKinlay
+18|Dario Marcolin|MF|Italy|wiki=Dario Marcolin|club=Lazio
+19|Damien Johnson|MF|Northern Ireland|wiki=Damien Johnson
+20|Gary Croft|DF|England|wiki=Gary Croft
+21|Jimmy Corbett|MF|England|wiki=Jimmy Corbett
+22|Alan Fettis|GK|Northern Ireland|wiki=Alan Fettis
+23|Christian Dailly|DF|Scotland|wiki=Christian Dailly
+24|Oumar Kondé|MF|Switzerland|wiki=Oumar Kondé
+26|James Thomas|FW|Wales|wiki=James Thomas (footballer, born 1979)
+27|David Dunn|MF|England|wiki=David Dunn
+28|Martin Taylor|DF|England|wiki=Martin Taylor (footballer born 1979)
+28|Martin Taylor|DF|England|wiki=Martin Taylor (footballer, born 1979)
+29|Wayne Gill|MF|England|wiki=Wayne Gill
+30|Anthony Williams|GK|Wales|wiki=Anthony Williams (Welsh footballer)
+31|Keith Gillespie|MF|Northern Ireland|wiki=Keith Gillespie
+32|Ashley Ward|FW|England|wiki=Ashley Ward
+33|Matt Jansen|FW|England|wiki=Matt Jansen
+34|Jason McAteer|MF|Republic of Ireland|wiki=Jason McAteer
+[left]
+18|Anders Andersson|MF|Sweden|wiki=Anders Andersson (footballer)|club=Aalborg
+24|Tore Pedersen|DF|Norway|wiki=Tore Pedersen|club=Eintracht Frankfurt
+25|David Worrell|DF|Republic of Ireland|wiki=David Worrell|club=Dundee United
+-|Graham Coughlan|DF|Republic of Ireland|wiki=Graham Coughlan|club=Livingston
+-|Luke Staton|MF|England|club=Bolton Wanderers

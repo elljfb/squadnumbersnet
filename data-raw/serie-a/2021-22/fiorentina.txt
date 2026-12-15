@@ -1,0 +1,53 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_ACF_Fiorentina_season
+# verified: false
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Pietro Terracciano|GK|Italy|wiki=Pietro Terracciano
+2|Lucas Martínez Quarta|DF|Argentina|wiki=Lucas Martínez Quarta
+3|Cristiano Biraghi|DF|Italy|wiki=Cristiano Biraghi
+4|Nikola Milenković|DF|Serbia|wiki=Nikola Milenković
+5|Giacomo Bonaventura|MF|Italy|wiki=Giacomo Bonaventura
+7|José Callejón|FW|Spain|wiki=José Callejón
+8|Riccardo Saponara|MF|Italy|wiki=Riccardo Saponara
+9|Arthur Cabral|FW|Brazil|wiki=Arthur Cabral
+9|Dušan Vlahović|FW|Serbia|wiki=Dušan Vlahović
+10|Gaetano Castrovilli|MF|Italy|wiki=Gaetano Castrovilli
+11|Jonathan Ikoné|FW|France|wiki=Jonathan Ikoné
+14|Youssef Maleh|MF|Morocco|wiki=Youssef Maleh
+15|Erick Pulgar|MF|Chile|wiki=Erick Pulgar
+17|Aleksa Terzić|DF|Serbia|wiki=Aleksa Terzić
+18|Lucas Torreira|MF|Uruguay|wiki=Lucas Torreira
+19|Krzysztof Piątek|FW|Poland|wiki=Krzysztof Piątek
+20|Germán Pezzella|DF|Argentina|wiki=Germán Pezzella
+22|Nicolás González|FW|Argentina|wiki=Nicolás González (footballer, born 1998)
+23|Lorenzo Venuti|DF|Italy|wiki=Lorenzo Venuti
+24|Marco Benassi|MF|Italy|wiki=Marco Benassi
+25|Antonio Rosati|GK|Italy|wiki=Antonio Rosati
+28|Filippo Distefano|FW|Italy|wiki=Filippo Distefano
+29|Álvaro Odriozola|DF|Spain|wiki=Álvaro Odriozola
+32|Alfred Duncan|MF|Ghana|wiki=Alfred Duncan
+33|Riccardo Sottil|FW|Italy|wiki=Riccardo Sottil
+34|Sofyan Amrabat|MF|Morocco|wiki=Sofyan Amrabat
+42|Alessandro Bianco|MF|Italy
+55|Matija Nastasić|DF|Serbia|wiki=Matija Nastasić
+69|Bartłomiej Drągowski|GK|Poland|wiki=Bartłomiej Drągowski
+91|Aleksandr Kokorin|FW|Russia|wiki=Aleksandr Kokorin
+98|Igor|DF|Brazil|wiki=Igor Julio
+[loaned-out]
+-|Alessandro Lovisa|DF|Italy|wiki=Alessandro Lovisa|club=Lucchese
+-|Christian Dalle Mura|DF|Italy|wiki=Christian Dalle Mura|club=Cremonese
+-|Christian Koffi|FW|France|wiki=Christian Koffi (footballer, born 2000)|club=Sète
+-|Christian Kouamé|FW|Ivory Coast|wiki=Christian Kouamé|club=Anderlecht
+-|Eduard Dutu|DF|Romania|club=Montevarchi
+-|Federico Chiesa|FW|Italy|wiki=Federico Chiesa|club=Juventus
+-|Gabriele Ferrarini|DF|Italy|wiki=Gabriele Ferrarini|club=Reggiana
+-|Gabriele Gori|FW|Italy|wiki=Gabriele Gori|club=Cosenza
+-|Jacob Rasmussen|DF|Denmark|wiki=Jacob Rasmussen|club=Vitesse
+-|Luca Ranieri|DF|Italy|wiki=Luca Ranieri|club=Salernitana
+-|Mattia Fiorini|DF|Italy|club=Fiorenzuola
+-|Niccolò Pierozzi|MF|Italy|club=Pro Patria
+-|Samuele Spalluto|FW|Italy|wiki=Samuele Spalluto|club=Gubbio
+-|Simone Ghidotti|GK|Italy|wiki=Simone Ghidotti|club=Gubbio
+-|Szymon Żurkowski|MF|Poland|wiki=Szymon Żurkowski|club=Empoli
+-|Tòfol Montiel|DF|Spain|wiki=Tòfol Montiel|club=Siena
+-|Toni Fruk|MF|Croatia|wiki=Toni Fruk|club=Gorica

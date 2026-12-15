@@ -1,0 +1,55 @@
+# source: https://en.wikipedia.org/wiki/2013%E2%80%9314_SS_Lazio_season
+# verified: false
+# captain: Stefano Mauri
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Etrit Berisha|GK|Albania|wiki=Etrit Berisha
+2|Michaël Ciani|DF|France|wiki=Michaël Ciani
+3|André Dias|DF|Brazil|wiki=André Dias
+4|Luca Crecco|MF|Italy|wiki=Luca Crecco
+5|Lucas Biglia|MF|Argentina|wiki=Lucas Biglia
+6|Stefano Mauri|MF|Italy|wiki=Stefano Mauri
+7|Felipe Anderson|MF|Brazil|wiki=Felipe Anderson
+10|Ederson|MF|Brazil|wiki=Ederson Honorato Campos
+11|Miroslav Klose|FW|Germany|wiki=Miroslav Klose
+14|Keita Baldé|FW|Spain|wiki=Keita Baldé
+15|Álvaro González|MF|Uruguay|wiki=Álvaro Rafael González
+17|Bruno Pereirinha|MF|Portugal|wiki=Bruno Pereirinha
+19|Senad Lulić|MF|Bosnia and Herzegovina|wiki=Senad Lulić
+20|Giuseppe Biava|DF|Italy|wiki=Giuseppe Biava
+21|Gaël Kakuta|MF|France|wiki=Gaël Kakuta|club=Chelsea
+22|Federico Marchetti|GK|Italy|wiki=Federico Marchetti
+23|Ogenyi Onazi|MF|Nigeria|wiki=Ogenyi Onazi
+24|Cristian Ledesma|MF|Italy|wiki=Cristian Daniel Ledesma
+25|Riccardo Serpieri|DF|Italy|wiki=Riccardo Serpieri
+26|Ștefan Radu|DF|Romania|wiki=Ștefan Radu
+27|Lorik Cana|DF|Albania|wiki=Lorik Cana
+29|Abdoulay Konko|DF|France|wiki=Abdoulay Konko
+30|Emiliano Alfaro|FW|Uruguay|wiki=Emiliano Alfaro
+34|Brayan Perea|FW|Colombia|wiki=Brayan Perea
+39|Luis Pedro Cavanda|DF|Belgium|wiki=Luis Pedro Cavanda
+46|Hélder Postiga|FW|Portugal|wiki=Hélder Postiga|club=Valencia
+55|Guido Guerrieri|GK|Italy|wiki=Guido Guerrieri
+58|Joseph Minala|MF|Cameroon|wiki=Joseph Minala
+85|Diego Novaretti|DF|Argentina|wiki=Diego Novaretti
+87|Antonio Candreva|MF|Italy|wiki=Antonio Candreva
+95|Thomas Strakosha|GK|Albania|wiki=Thomas Strakosha
+-|Alessandro Tuia|DF|Italy|wiki=Alessandro Tuia
+-|Enrico Zampa|MF|Italy|wiki=Enrico Zampa
+-|Sani Emmanuel|FW|Nigeria
+[loaned-out]
+9|Antonio Rozzi|FW|Italy|wiki=Antonio Rozzi|club=Real Madrid Castilla
+16|Danilo Cataldi|MF|Italy|wiki=Danilo Cataldi|club=Crotone
+28|Vinícius Freitas|DF|Brazil|wiki=Vinícius Freitas|club=Padova
+-|Alberto De Francesco|MF|Italy|wiki=Alberto De Francesco|club=Ischia
+-|Alessandro Berardi|GK|Italy|club=Salernitana
+-|Alessio Luciani|DF|Italy|wiki=Alessio Luciani|club=Salernitana
+-|Andrea Sbraga|DF|Italy|club=Carrarese
+-|Aurimas Vilkaitis|DF|Lithuania|wiki=Aurimas Vilkaitis|club=Nocerina
+-|Ettore Mendicino|FW|Italy|wiki=Ettore Mendicino|club=Salernitana
+-|Gianmarco Falasca|MF|Italy|club=Cuneo
+-|Giuseppe Capua|DF|Italy|club=Salernitana
+-|Giuseppe Sculli|FW|Italy|wiki=Giuseppe Sculli|club=Genoa
+-|Luca Crescenzi|DF|Italy|wiki=Luca Crescenzi|club=Pisa
+-|Riccardo Perpetuini|MF|Italy|wiki=Riccardo Perpetuini|club=Salernitana
+-|Seyi Adeleke|DF|Nigeria|wiki=Seyi Adeleke|club=Biel-Bienne

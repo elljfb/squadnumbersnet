@@ -1,0 +1,47 @@
+# source: https://en.wikipedia.org/wiki/2022%E2%80%9323_Eintracht_Frankfurt_season
+# verified: false
+# captain: Sebastian Rode
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Kevin Trapp|GK|Germany|wiki=Kevin Trapp
+2|Evan Ndicka|DF|France|wiki=Evan Ndicka
+4|Jérôme Onguéné|DF|Cameroon|wiki=Jérôme Onguéné
+5|Hrvoje Smolčić|DF|Croatia|wiki=Hrvoje Smolčić
+6|Kristijan Jakić|MF|Croatia|wiki=Kristijan Jakić
+7|Ajdin Hrustić|MF|Australia|wiki=Ajdin Hrustic
+8|Djibril Sow|MF|Switzerland|wiki=Djibril Sow
+9|Randal Kolo Muani|FW|France|wiki=Randal Kolo Muani
+10|Filip Kostić|MF|Serbia|wiki=Filip Kostić
+11|Faride Alidou|FW|Germany|wiki=Faride Alidou
+15|Daichi Kamada|MF|Japan|wiki=Daichi Kamada
+17|Sebastian Rode|MF|Germany|wiki=Sebastian Rode
+18|Almamy Touré|DF|Mali|wiki=Almamy Touré
+19|Rafael Santos Borré|FW|Colombia|wiki=Rafael Santos Borré
+20|Makoto Hasebe|MF|Japan|wiki=Makoto Hasebe
+21|Lucas Alario|FW|Argentina|wiki=Lucas Alario
+22|Timothy Chandler|DF|United States|wiki=Timothy Chandler
+23|Jens Petter Hauge|MF|Norway|wiki=Jens Petter Hauge
+24|Aurélio Buta|DF|Portugal|wiki=Aurélio Buta
+25|Christopher Lenz|DF|Germany|wiki=Christopher Lenz
+26|Éric Junior Dina Ebimbe|MF|France|wiki=Éric Junior Dina Ebimbe|club=Paris Saint-Germain
+27|Mario Götze|FW|Germany|wiki=Mario Götze
+28|Marcel Wenig|MF|Germany|wiki=Marcel Wenig
+29|Jesper Lindstrøm|MF|Denmark|wiki=Jesper Lindstrøm
+30|Ali Akman|FW|Turkey|wiki=Ali Akman
+30|Paxten Aaronson|MF|United States|wiki=Paxten Aaronson
+31|Jens Grahl|GK|Germany|wiki=Jens Grahl
+32|Philipp Max|DF|Germany|wiki=Philipp Max|club=PSV Eindhoven
+33|Luca Pellegrini|DF|Italy|wiki=Luca Pellegrini (footballer, born 1999)
+35|Tuta|DF|Brazil|wiki=Tuta (footballer, born 1999)
+36|Ansgar Knauff|MF|Germany|wiki=Ansgar Knauff|club=Borussia Dortmund
+39|Gonçalo Paciência|FW|Portugal|wiki=Gonçalo Paciência
+40|Diant Ramaj|GK|Germany|wiki=Diant Ramaj
+41|Simon Simoni|GK|Albania|wiki=Simon Simoni
+42|Mehdi Loune|MF|Germany
+46|Dario Gebuhr|DF|Germany|wiki=Dario Gebuhr
+48|Nacho Ferri|FW|Spain|wiki=Nacho Ferri
+49|Jan Schröder|DF|Germany
+[left]
+-|Antonio Foti|MF|Cyprus|wiki=Antonio Foti|club=Hannover 96
+-|Igor Matanović|FW|Germany|wiki=Igor Matanović|club=FC St. Pauli
+-|Ragnar Ache|FW|Germany|wiki=Ragnar Ache|club=Greuther Fürth

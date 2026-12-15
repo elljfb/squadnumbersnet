@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2020%E2%80%9321_Deportivo_Alav%C3%A9s_season
+# verified: false
+# captain: Fernando Pacheco
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Fernando Pacheco|GK|Spain|wiki=Fernando Pacheco
+1|Fernando Pacheco|GK|Spain|wiki=Fernando Pacheco Flores
+2|Tachi|DF|Spain|wiki=Tachi (footballer)
+3|Rubén Duarte|DF|Spain|wiki=Rubén Duarte
+4|Rodrigo Ely|DF|Brazil|wiki=Rodrigo Ely
+5|Víctor Laguardia|DF|Spain|wiki=Víctor Laguardia
+6|Rodrigo Battaglia|MF|Argentina|wiki=Rodrigo Battaglia|club=Sporting CP
+7|Lucas Pérez|FW|Spain|wiki=Lucas Pérez
+8|Tomás Pina|MF|Spain|wiki=Tomás Pina
+8|Tomás Pina|MF|Spain|wiki=Tomás Pina Isla
+9|Joselu|FW|Spain|wiki=Joselu
+10|John Guidetti|FW|Sweden|wiki=John Guidetti
+11|Luis Rioja|FW|Spain|wiki=Luis Rioja
+13|Antonio Sivera|GK|Spain|wiki=Antonio Sivera
+14|Deyverson|FW|Brazil|wiki=Deyverson|club=Palmeiras
+15|Javier Muñoz|MF|Spain|wiki=Javier Muñoz (Spanish footballer)
+16|Édgar Méndez|MF|Spain|wiki=Édgar Méndez
+17|Adrián Marín|DF|Spain|wiki=Adrián Marín Gómez
+17|Iñigo Córdoba|FW|Spain|wiki=Iñigo Córdoba|club=Athletic Bilbao
+18|Burgui|MF|Spain|wiki=Burgui
+19|Manu García|MF|Spain|wiki=Manu García (footballer, born 1986)
+20|Pere Pons|MF|Spain|wiki=Pere Pons
+21|Martín Aguirregabiria|DF|Spain|wiki=Martín Aguirregabiria
+22|Florian Lejeune|DF|France|wiki=Florian Lejeune|club=Newcastle United
+23|Ximo Navarro|DF|Spain|wiki=Ximo Navarro (footballer, born 1990)
+24|Jota|MF|Spain|wiki=Jota (Spanish footballer)
+26|Javi López|DF|Spain|wiki=Javier López Carballo
+27|Sergi García|DF|Spain|wiki=Sergi García Pérez
+29|Borja Sainz|MF|Spain|wiki=Borja Sainz
+30|Abdallahi Mahmoud|DF|Mauritania|wiki=Abdallahi Mahmoud
+31|Aritz Castro|GK|Spain|wiki=Aritz Castro
+37|Facundo Pellistri|MF|Uruguay|wiki=Facundo Pellistri|club=Manchester United
+37|Tomás Tavares|DF|Portugal|wiki=Tomás Tavares
+39|Stephane Paul Keller|DF|Cameroon|wiki=Stephane Paul Keller
+[loaned-out]
+-|Antonio Perera|MF|Spain|wiki=Antonio Perera|club=Istra 1961
+-|Carlos Isaac|DF|Spain|wiki=Carlos Isaac (footballer)|club=Albacete
+-|Einar Galilea|DF|Spain|wiki=Einar Galilea|club=Istra 1961
+-|José Luis Rodríguez|MF|Panama|wiki=José Luis Rodríguez (footballer, born 1998)|club=Lugo
+-|Olivier Verdon|DF|Benin|wiki=Olivier Verdon|club=Ludogorets Razgrad
+-|Rafa Navarro|DF|Spain|wiki=Rafa Navarro (footballer, born 1994)|club=Istra 1961
+-|Rafa Páez|DF|Spain|wiki=Rafael Páez|club=Istra 1961
+-|Ramón Miérez|FW|Argentina|wiki=Ramón Miérez|club=Osijek
+-|Saúl García|DF|Spain|wiki=Saúl García Cabrero|club=Sporting Gijón

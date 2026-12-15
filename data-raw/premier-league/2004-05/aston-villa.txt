@@ -1,0 +1,28 @@
+# source: https://en.wikipedia.org/wiki/2004%E2%80%9305_Aston_Villa_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Thomas Sørensen|GK|Denmark|wiki=Thomas Sørensen
+2|Mark Delaney|DF|Wales|wiki=Mark Delaney (footballer)
+3|Jlloyd Samuel|DF|Trinidad and Tobago|wiki=Jlloyd Samuel
+4|Olof Mellberg|DF|Sweden|wiki=Olof Mellberg
+5|Martin Laursen|DF|Denmark|wiki=Martin Laursen
+6|Gareth Barry|MF|England|wiki=Gareth Barry
+7|Lee Hendrie|MF|England|wiki=Lee Hendrie
+8|Gavin McCann|MF|England|wiki=Gavin McCann
+9|Juan Pablo Ángel|FW|Colombia|wiki=Juan Pablo Ángel
+10|Darius Vassell|FW|England|wiki=Darius Vassell
+11|Nolberto Solano|MF|Peru|wiki=Nolberto Solano
+12|Thomas Hitzlsperger|MF|Germany|wiki=Thomas Hitzlsperger
+13|Stefan Postma|GK|Netherlands|wiki=Stefan Postma
+14|Eric Djemba-Djemba|MF|Cameroon|wiki=Eric Djemba-Djemba
+14|Marcus Allbäck|FW|Sweden|wiki=Marcus Allbäck
+15|Ulises de la Cruz|DF|Ecuador|wiki=Ulises de la Cruz
+16|Mathieu Berson|MF|France|wiki=Mathieu Berson
+17|Peter Whittingham|MF|England|wiki=Peter Whittingham
+18|Carlton Cole|FW|England|wiki=Carlton Cole
+19|Liam Ridgewell|DF|England|wiki=Liam Ridgewell
+22|Luke Moore|FW|England|wiki=Luke Moore
+24|Steven Davis|MF|Northern Ireland|wiki=Steven Davis
+26|Stefan Moore|FW|England|wiki=Stefan Moore
+-|Ronny Johnsen|DF|Norway|wiki=Ronny Johnsen

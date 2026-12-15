@@ -1,0 +1,239 @@
+{
+  "season": "2007-08",
+  "competition": "premier-league",
+  "team": "derby-county",
+  "source": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Derby_County_F.C._season",
+  "verified": false,
+  "captain": "y5m42y",
+  "entries": [
+    {
+      "number": 1,
+      "player": "gtb4mm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "9m5wz3",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "4bn5fq",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "m52jem",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jwqhvh",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "zbvfmw",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "tm8g43",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "3tdenx",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "k76nwp",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "s4vk2m",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "yad5n4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "tspw8e",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "efna97",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "md2mtr",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "dx3rzs",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "dpegcx",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "fey59z",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "evzrey",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "g6yv5f",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3dfege",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "5b4zge",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "6t99ym",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "3nbdxm",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "jrdw5m",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "37jm9v",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "pxmsvh",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "zmwj5q",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "5s6weq",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "9nndk6",
+      "status": "squad",
+      "otherClub": "Tottenham"
+    },
+    {
+      "number": 41,
+      "player": "xj97cg",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "y5m42y",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "bbbmf2",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "9y8r5t",
+      "status": "left",
+      "otherClub": "Norwich City",
+      "otherTeam": "norwich-city"
+    },
+    {
+      "number": 8,
+      "player": "kzcnym",
+      "status": "left",
+      "otherClub": "Leicester City",
+      "otherTeam": "leicester-city"
+    },
+    {
+      "number": 9,
+      "player": "25h9m8",
+      "status": "left",
+      "otherClub": "Leicester City",
+      "otherTeam": "leicester-city"
+    },
+    {
+      "number": 11,
+      "player": "xnr4mz",
+      "status": "left",
+      "otherClub": "Hull City",
+      "otherTeam": "hull-city"
+    },
+    {
+      "number": 12,
+      "player": "svhnva",
+      "status": "left",
+      "otherClub": "Barnsley",
+      "otherTeam": "barnsley"
+    },
+    {
+      "number": 18,
+      "player": "443z6s",
+      "status": "left",
+      "otherClub": "Stoke City",
+      "otherTeam": "stoke-city"
+    },
+    {
+      "number": 21,
+      "player": "m9cd7k",
+      "status": "left",
+      "otherClub": "Motherwell"
+    },
+    {
+      "number": 26,
+      "player": "f3pcxh",
+      "status": "left",
+      "otherClub": "Toronto FC"
+    },
+    {
+      "number": 27,
+      "player": "pge6pm",
+      "status": "left",
+      "otherClub": "Manchester City",
+      "otherTeam": "manchester-city"
+    },
+    {
+      "number": 43,
+      "player": "2rtkcq",
+      "status": "left",
+      "otherClub": "Ipswich Town",
+      "otherTeam": "ipswich-town"
+    }
+  ]
+}

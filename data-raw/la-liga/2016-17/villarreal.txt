@@ -1,0 +1,43 @@
+# source: https://en.wikipedia.org/wiki/2016%E2%80%9317_Villarreal_CF_season
+# verified: false
+# captain: Mateo Musacchio
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Sergio Asenjo|GK|Spain|wiki=Sergio Asenjo
+2|Mario Gaspar|DF|Spain|wiki=Mario Gaspar Pérez
+3|José Ángel|DF|Spain|wiki=José Ángel Valdés|club=Porto
+4|Alfred N'Diaye|MF|Senegal|wiki=Alfred N'Diaye
+5|Mateo Musacchio|DF|Argentina|wiki=Mateo Musacchio
+6|Víctor Ruiz|DF|Spain|wiki=Víctor Ruiz (Spanish footballer)
+6|Víctor Ruiz|DF|Spain|wiki=Víctor Ruiz (Spanish footballer, born 1989)
+7|Denis Cheryshev|MF|Russia|wiki=Denis Cheryshev
+8|Jonathan dos Santos|MF|Mexico|wiki=Jonathan dos Santos
+9|Roberto Soldado|FW|Spain|wiki=Roberto Soldado
+10|Alexandre Pato|FW|Brazil|wiki=Alexandre Pato
+11|Jaume Costa|DF|Spain|wiki=Jaume Costa
+12|Álvaro|DF|Spain|wiki=Álvaro González Soberón
+13|Andrés Fernández|GK|Spain|wiki=Andrés Fernández (footballer, born December 1986)|club=Porto
+14|Manu Trigueros|MF|Spain|wiki=Manu Trigueros
+15|Adrián|FW|Spain|wiki=Adrián López|club=Porto
+16|Rodri|MF|Spain|wiki=Rodri (footballer, born 1996)
+16|Rodrigo Hernández|MF|Spain|wiki=Rodrigo Hernández Cascante
+17|Cédric Bakambu|FW|DR Congo|wiki=Cédric Bakambu
+18|Nicola Sansone|FW|Italy|wiki=Nicola Sansone
+19|Samu Castillejo|MF|Spain|wiki=Samu Castillejo
+20|Roberto Soriano|MF|Italy|wiki=Roberto Soriano
+21|Bruno|MF|Spain|wiki=Bruno Soriano
+22|Antonio Rukavina|DF|Serbia|wiki=Antonio Rukavina
+23|Daniele Bonera|DF|Italy|wiki=Daniele Bonera
+24|Rafael Santos Borré|FW|Colombia|wiki=Rafael Santos Borré|club=Atlético Madrid
+25|Mariano Barbosa|GK|Argentina|wiki=Mariano Barbosa
+27|Aitor Cantalapiedra|FW|Spain|wiki=Aitor Cantalapiedra
+29|Leonardo Suárez|MF|Argentina|wiki=Leonardo Suárez
+39|Mario González Gutiérrez|FW|Spain|wiki=Mario González Gutiérrez
+47|Pau Torres|DF|Spain|wiki=Pau Torres (footballer, born 1997)
+[loaned-out]
+-|Adrián Marín|DF|Spain|wiki=Adrián Marín Gómez|club=Leganés
+-|Akram Afif|FW|Qatar|wiki=Akram Afif|club=Sporting de Gijón
+-|Alfonso Pedraza|MF|Spain|wiki=Alfonso Pedraza|club=Leeds United
+-|Cristian Espinoza|FW|Argentina|wiki=Cristian Espinoza|club=Real Valladolid
+-|Matías Nahuel|MF|Spain|wiki=Matías Nahuel|club=Real Betis
+-|Pablo Íñiguez|DF|Spain|wiki=Pablo Íñiguez|club=Rayo Vallecano

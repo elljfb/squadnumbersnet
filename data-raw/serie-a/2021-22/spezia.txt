@@ -1,0 +1,49 @@
+# source: https://en.wikipedia.org/wiki/2021%E2%80%9322_Spezia_Calcio_season
+# verified: false
+# captain: Giulio Maggiore
+# collected: 2026-12-15 by scripts/collect-history.mjs
+[squad]
+1|Jeroen Zoet|GK|Netherlands|wiki=Jeroen Zoet
+6|Mehdi Bourabia|MF|Morocco|wiki=Mehdi Bourabia|club=Sassuolo
+7|Jacopo Sala|DF|Italy|wiki=Jacopo Sala
+8|Viktor Kovalenko|MF|Ukraine|wiki=Viktor Kovalenko (footballer)|club=Atalanta
+9|Rey Manaj|FW|Albania|wiki=Rey Manaj|club=Barcelona
+10|Daniele Verde|FW|Italy|wiki=Daniele Verde
+11|Emmanuel Gyasi|FW|Ghana|wiki=Emmanuel Gyasi
+13|Arkadiusz Reca|DF|Poland|wiki=Arkadiusz Reca|club=Atalanta
+14|Jakub Kiwior|DF|Poland|wiki=Jakub Kiwior
+15|Petko Hristov|DF|Bulgaria|wiki=Petko Hristov
+17|Suf Podgoreanu|FW|Israel|wiki=Suf Podgoreanu
+18|M'Bala Nzola|FW|Angola|wiki=M'Bala Nzola
+19|Ebrima Colley|FW|Gambia|wiki=Ebrima Colley|club=Atalanta
+20|Simone Bastoni|DF|Italy|wiki=Simone Bastoni
+21|Salva Ferrer|DF|Spain|wiki=Salva Ferrer
+22|Janis Antiste|FW|France|wiki=Janis Antiste
+25|Giulio Maggiore|MF|Italy|wiki=Giulio Maggiore
+27|Kelvin Amian|DF|France|wiki=Kelvin Amian
+28|Martin Erlic|DF|Croatia|wiki=Martin Erlic
+28|Martin Erlić|DF|Croatia|wiki=Martin Erlić|club=Sassuolo
+29|Eddie Salcedo|FW|Italy|wiki=Eddie Salcedo|club=Inter
+31|Aimar Sher|MF|Sweden|wiki=Aimar Sher
+33|Kevin Agudelo|MF|Colombia|wiki=Kevin Agudelo|club=Genoa
+39|Aurélien Nguiamba|MF|France|wiki=Aurélien Nguiamba
+40|Petar Zovko|GK|Bosnia and Herzegovina|wiki=Petar Zovko
+43|Dimitris Nikolaou|DF|Greece|wiki=Dimitris Nikolaou
+44|David Strelec|FW|Slovakia|wiki=David Strelec
+77|Nicolò Bertola|DF|Italy|wiki=Nicolò Bertola
+80|Niccolò Pietra|MF|Italy|wiki=Niccolò Pietra
+88|Léo Sena|MF|Brazil|wiki=Léo Sena
+94|Ivan Provedel|GK|Italy|wiki=Ivan Provedel
+99|Diego Zuppel|FW|Italy|wiki=Diego Zuppel
+[loaned-out]
+-|Elio Capradossi|DF|Italy|wiki=Elio Capradossi|club=SPAL
+-|Emil Holm|DF|Sweden|wiki=Emil Holm (footballer)|club=SønderjyskE
+-|Emil Kornvig|MF|Denmark|wiki=Emil Kornvig|club=SønderjyskE
+-|Kleis Bozhanaj|FW|Albania|wiki=Kleis Bozhanaj|club=Casa Pia
+-|Leandro Sanca|FW|Portugal|wiki=Leandro Sanca|club=Casa Pia
+-|Lorenzo Colombini|DF|Italy|wiki=Lorenzo Colombini|club=Giana Erminio
+-|Luca Vignali|DF|Italy|wiki=Luca Vignali|club=Como
+-|Matteo Figoli|MF|Italy|wiki=Matteo Figoli|club=Carrarese
+-|Mikael Egill Ellertsson|FW|Iceland|wiki=Mikael Egill Ellertsson|club=SPAL
+-|Ognjen Stijepović|FW|Montenegro|wiki=Ognjen Stijepović|club=Pistoiese
+-|Samuel Mráz|FW|Slovakia|wiki=Samuel Mráz|club=Slovan Bratislava

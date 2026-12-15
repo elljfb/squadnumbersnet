@@ -1,0 +1,41 @@
+# source: https://en.wikipedia.org/wiki/2011%E2%80%9312_Newcastle_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Steve Harper|GK|England|wiki=Steve Harper (footballer)
+2|Fabricio Coloccini|DF|Argentina|wiki=Fabricio Coloccini
+3|Davide Santon|DF|Italy|wiki=Davide Santon
+4|Yohan Cabaye|MF|France|wiki=Yohan Cabaye
+5|Danny Simpson|DF|England|wiki=Danny Simpson
+6|Mike Williamson|DF|England|wiki=Mike Williamson (footballer)
+7|Joey Barton|MF|England|wiki=Joey Barton
+8|Danny Guthrie|MF|England|wiki=Danny Guthrie
+9|Papiss Cissé|FW|Senegal|wiki=Papiss Cissé
+10|Hatem Ben Arfa|MF|France|wiki=Hatem Ben Arfa
+11|Peter Løvenkrands|FW|Denmark|wiki=Peter Løvenkrands
+13|Mehdi Abeid|MF|Algeria|wiki=Mehdi Abeid
+14|James Perch|DF|England|wiki=James Perch
+15|Dan Gosling|MF|England|wiki=Dan Gosling
+16|Ryan Taylor|DF|England|wiki=Ryan Taylor (footballer, born 1984)
+17|Alan Smith|MF|England|wiki=Alan Smith (footballer, born 1980)
+18|Jonás Gutiérrez|MF|Argentina|wiki=Jonás Gutiérrez
+19|Demba Ba|FW|Senegal|wiki=Demba Ba
+20|Leon Best|FW|Republic of Ireland|wiki=Leon Best
+22|Sylvain Marveaux|MF|France|wiki=Sylvain Marveaux
+23|Shola Ameobi|FW|Nigeria|wiki=Shola Ameobi
+24|Cheick Tioté|MF|Ivory Coast|wiki=Cheick Tioté
+25|Gabriel Obertan|MF|France|wiki=Gabriel Obertan
+26|Tim Krul|GK|Netherlands|wiki=Tim Krul
+27|Steven Taylor|DF|England|wiki=Steven Taylor (footballer)
+28|Sammy Ameobi|MF|England|wiki=Sammy Ameobi
+29|Haris Vučkić|MF|Slovenia|wiki=Haris Vučkić
+30|Nile Ranger|FW|England|wiki=Nile Ranger
+31|Shane Ferguson|MF|Northern Ireland|wiki=Shane Ferguson
+32|Ryan Donaldson|FW|England|wiki=Ryan Donaldson
+34|James Tavernier|DF|England|wiki=James Tavernier
+35|Rob Elliot|GK|Republic of Ireland|wiki=Rob Elliot
+-|Christophe Lowinsky|DF|Martinique|wiki=Christophe Lowinsky
+-|Valentin Gjokaj|DF|Switzerland|wiki=Valentin Gjokaj
+[left]
+21|Fraser Forster|GK|England|wiki=Fraser Forster|club=Celtic
+33|Ole Söderberg|GK|Sweden|wiki=Ole Söderberg|club=Molde

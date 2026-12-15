@@ -1,0 +1,208 @@
+{
+  "season": "2025-26",
+  "competition": "bundesliga",
+  "team": "koln",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_1._FC_K%C3%B6ln_season",
+  "verified": false,
+  "captain": "8v25e4",
+  "entries": [
+    {
+      "number": 1,
+      "player": "8v25e4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "w5ma6x",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "xafznq",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "54jtdd",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3ateb2",
+      "status": "squad",
+      "otherClub": "Mainz 05",
+      "otherTeam": "mainz"
+    },
+    {
+      "number": 6,
+      "player": "3sz6rk",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "a4w56y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "278fkx",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "p3reff",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "nvaff5",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "y84ckt",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "664nv4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "mqbzmd",
+      "status": "squad",
+      "otherClub": "VfL Wolfsburg",
+      "otherTeam": "wolfsburg"
+    },
+    {
+      "number": 17,
+      "player": "kz25hf",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "cgqhg3",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "bzs3g9",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "xratt2",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "pkv3dh",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "v2cwvv",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "qaj78e",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "bk3np5",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "3vyths",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "zftedm",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "qxnqey",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "t93hm9",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "ggaycr",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "vmaaby",
+      "status": "squad",
+      "otherClub": "Palermo",
+      "otherTeam": "palermo"
+    },
+    {
+      "number": 33,
+      "player": "2gh7f3",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "efcygr",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "r58rt3",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "4psb9f",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "3vwghw",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "5c68k4",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "wr5nya",
+      "status": "squad",
+      "otherClub": "Valencia",
+      "otherTeam": "valencia"
+    },
+    {
+      "number": 40,
+      "player": "prfd7h",
+      "status": "squad"
+    },
+    {
+      "number": 44,
+      "player": "5938x3",
+      "status": "squad"
+    },
+    {
+      "number": 46,
+      "player": "za9w9w",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ewrn44",
+      "status": "squad"
+    }
+  ]
+}

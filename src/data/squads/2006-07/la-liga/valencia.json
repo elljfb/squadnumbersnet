@@ -1,0 +1,214 @@
+{
+  "season": "2006-07",
+  "competition": "la-liga",
+  "team": "valencia",
+  "source": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Valencia_CF_season",
+  "verified": false,
+  "captain": "jfaqfe",
+  "entries": [
+    {
+      "number": 1,
+      "player": "mwaxy8",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "6skx9d",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "wb8aqr",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "snpze4",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "3rw8gv",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "jfaqfe",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "jamav9",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "6x87hy",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "zc5zkm",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "3gw6vx",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "se8css",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "8kp939",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "jyfbw8",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "9kfye4",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bc5npy",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "q3gx7x",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "q36ahe",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "t5y6sz",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "c7k3qm",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "6ankxb",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "cgc86q",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "mxheyw",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "wvftfj",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "t3zm2x",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "crs4a9",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "xvkdaa",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "tah9cv",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "2r6bn3",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "srtdjt",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "5fddq4",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "q6re8d",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "v8gzvt",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "fmbj3e",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "an35pw",
+      "status": "squad"
+    },
+    {
+      "number": 36,
+      "player": "ak7gwy",
+      "status": "squad"
+    },
+    {
+      "number": 37,
+      "player": "w8mhrj",
+      "status": "squad"
+    },
+    {
+      "number": 38,
+      "player": "dwkm5d",
+      "status": "squad"
+    },
+    {
+      "number": 39,
+      "player": "s4meq4",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "nfaaff",
+      "status": "left",
+      "otherClub": "Roma",
+      "otherTeam": "roma"
+    },
+    {
+      "number": 12,
+      "player": "abecrt",
+      "status": "left",
+      "otherClub": "Torino",
+      "otherTeam": "torino"
+    }
+  ]
+}

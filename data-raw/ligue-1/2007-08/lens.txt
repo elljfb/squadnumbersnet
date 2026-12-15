@@ -1,0 +1,34 @@
+# source: https://fr.wikipedia.org/wiki/Saison_2007-2008_du_Racing_Club_de_Lens
+# verified: false
+# captain: Vitorino Hilton
+# collected: 2026-12-15 by scripts/collect-history.mjs
+# note: from French Wikipedia; wiki= links are the English articles it links to
+[squad]
+1|Vedran Runje|GK|Croatia|wiki=Vedran Runje
+2|Marco Ramos|DF|Portugal|wiki=Marco Ramos (footballer)
+3|Vitorino Hilton|DF|Brazil|wiki=Vitorino Hilton
+4|Adama Coulibaly|DF|Mali|wiki=Adama Coulibaly (footballer, born 1980)
+6|Kader Mangane|MF|Senegal|wiki=Kader Mangane
+7|Razak Boukari|MF|France|wiki=Razak Boukari
+8|Toifilou Maoulida|FW|France|wiki=Toifilou Maoulida
+9|Loïc Rémy|FW|France|wiki=Loïc Rémy
+10|Éric Carrière|MF|France|wiki=Eric Carrière
+11|Nadir Belhadj|DF|Algeria|wiki=Nadir Belhadj
+13|David Pollet|FW|Belgium|wiki=David Pollet
+14|Kévin Monnet-Paquet|FW|France|wiki=Kévin Monnet-Paquet
+15|Fabien Laurenti|DF|France|wiki=Fabien Laurenti
+16|Ronan Le Crom|GK|France|wiki=Ronan Le Crom
+17|Lucien Aubey|DF|France|wiki=Lucien Aubey
+18|Olivier Monterrubio|MF|France|wiki=Olivier Monterrubio
+21|Sidi Keita|MF|Mali|wiki=Sidi Yaya Keita
+22|Jonathan Lacourt|MF|France|wiki=Jonathan Lacourt
+23|Nenad Kovačević|MF|Serbia|wiki=Nenad Kovačević
+24|Bedsenté Gomis|MF|France
+25|Milan Biševac|DF|Serbia|wiki=Milan Biševac
+26|Yohan Démont|DF|France|wiki=Yohan Demont
+27|Aruna Dindane|FW|Ivory Coast|wiki=Aruna Dindane
+28|Julien Sablé|MF|France|wiki=Julien Sablé
+32|Mounir Diane|MF|Morocco|wiki=Mounir Diane
+33|Samuel Camille|DF|France|wiki=Samuel Camille
+35|Frédéric Gaillard|DF|France|wiki=Frédéric Gaillard
+40|Arnaud Brocard|GK|France|wiki=Arnaud Brocard

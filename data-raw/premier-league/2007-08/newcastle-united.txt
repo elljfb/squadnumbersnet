@@ -1,0 +1,45 @@
+# source: https://en.wikipedia.org/wiki/2007%E2%80%9308_Newcastle_United_F.C._season
+# verified: false
+# collected: 2026-12-14 by scripts/collect-premier-league.mjs
+[squad]
+1|Shay Given|GK|Republic of Ireland|wiki=Shay Given
+2|Stephen Carr|DF|Republic of Ireland|wiki=Stephen Carr
+3|José Enrique|DF|Spain|wiki=José Enrique (footballer, born 1986)
+4|David Rozehnal|DF|Czech Republic|wiki=David Rozehnal
+5|Emre Belözoğlu|MF|Turkey|wiki=Emre Belözoğlu
+6|Cláudio Caçapa|DF|Brazil|wiki=Cláudio Caçapa
+7|Joey Barton|MF|England|wiki=Joey Barton
+9|Obafemi Martins|FW|Nigeria|wiki=Obafemi Martins
+10|Michael Owen|FW|England|wiki=Michael Owen
+11|Damien Duff|MF|Republic of Ireland|wiki=Damien Duff
+13|Steve Harper|GK|England|wiki=Steve Harper
+14|Charles N'Zogbia|MF|France|wiki=Charles N'Zogbia
+15|Lamine Diatta|DF|Senegal|wiki=Lamine Diatta
+15|Nolberto Solano|MF|Peru|wiki=Nolberto Solano
+16|James Milner|MF|England|wiki=James Milner (footballer)
+16|James Milner|MF|England|wiki=James Milner
+17|Alan Smith|FW|England|wiki=Alan Smith (footballer, born 1980)
+20|Geremi|DF|Cameroon|wiki=Geremi
+20|Geremi|MF|Cameroon|wiki=Geremi Njitap
+21|Habib Beye|DF|Senegal|wiki=Habib Beye
+22|Nicky Butt|MF|England|wiki=Nicky Butt
+23|Shola Ameobi|FW|England|wiki=Shola Ameobi
+25|Abdoulaye Faye|DF|Senegal|wiki=Abdoulaye Faye
+26|Peter Ramage|DF|England|wiki=Peter Ramage
+27|Steven Taylor|DF|England|wiki=Steven Taylor (footballer)
+30|David Edgar|DF|Canada|wiki=David Edgar (soccer, born 1987)
+35|Ben Tozer|DF|England|wiki=Ben Tozer
+36|Mark Viduka|FW|Australia|wiki=Mark Viduka
+38|Kazenga LuaLua|MF|DR Congo|wiki=Kazenga LuaLua
+39|Andy Carroll|FW|England|wiki=Andy Carroll
+-|Lance Davids|MF|South Africa|wiki=Lance Davids
+-|Sam Filler|GK|England|wiki=Sam Filler
+-|Tomáš Hanzel|DF|Slovakia|wiki=Tomáš Hanzel
+[left]
+8|Kieron Dyer|MF|England|wiki=Kieron Dyer|club=West Ham United
+19|Albert Luque|FW|Spain|wiki=Albert Luque|club=Ajax
+32|Paul Huntington|DF|England|wiki=Paul Huntington|club=Leeds United
+33|Celestine Babayaro|DF|Nigeria|wiki=Celestine Babayaro
+35|Matty Pattison|MF|South Africa|wiki=Matty Pattison|club=Norwich City
+37|James Troisi|FW|Australia|wiki=James Troisi
+-|Alex Patterson|MF|England|wiki=Alex Patterson (footballer)|club=Eckerd Tritons

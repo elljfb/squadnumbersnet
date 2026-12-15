@@ -1,0 +1,170 @@
+{
+  "season": "2015-16",
+  "competition": "ligue-1",
+  "team": "montpellier",
+  "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Montpellier_HSC_season",
+  "verified": false,
+  "captain": "zrkrmf",
+  "entries": [
+    {
+      "number": 1,
+      "player": "jjxpd4",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "pmxmtm",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "zamsvd",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "zrkrmf",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "naqfbq",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "myp7ft",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "xjreqy",
+      "status": "squad",
+      "otherClub": "Trabzonspor"
+    },
+    {
+      "number": 10,
+      "player": "5rvxj6",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "gxcb4y",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "j9ctjy",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "xv2z9v",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "ed7gsg",
+      "status": "squad",
+      "otherClub": "Paradou"
+    },
+    {
+      "number": 16,
+      "player": "ewvwpr",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "2spnke",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "wnnnwe",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "mbp5fd",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "yytv6z",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "s82shq",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "kv8jnf",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "jskwwr",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "qj93ad",
+      "status": "squad"
+    },
+    {
+      "number": 26,
+      "player": "javap5",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "qaca4n",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "s4qetk",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "dpm2wx",
+      "status": "squad"
+    },
+    {
+      "number": 31,
+      "player": "dzc2g9",
+      "status": "squad"
+    },
+    {
+      "number": 32,
+      "player": "jwxbch",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "azk3ee",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "ns42qk",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "ra2jqv",
+      "status": "loaned-out",
+      "otherClub": "Orléans"
+    },
+    {
+      "number": null,
+      "player": "p7bfsp",
+      "status": "loaned-out",
+      "otherClub": "Nîmes",
+      "otherTeam": "nimes"
+    }
+  ]
+}

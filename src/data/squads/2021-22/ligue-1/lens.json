@@ -1,0 +1,197 @@
+{
+  "season": "2021-22",
+  "competition": "ligue-1",
+  "team": "lens",
+  "source": "https://en.wikipedia.org/wiki/2021%E2%80%9322_RC_Lens_season",
+  "verified": false,
+  "captain": "r5rtqn",
+  "entries": [
+    {
+      "number": 1,
+      "player": "awt9df",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "vavews",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "g6a7hz",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "4vqses",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "5qwg4t",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "gxcb4y",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "6mgk4x",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "8w8y3y",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "hq4gmt",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "z3xadx",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "3t9sy7",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "gvs8cj",
+      "status": "squad",
+      "otherClub": "Paris SG"
+    },
+    {
+      "number": 15,
+      "player": "2nwya3",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "bgqm83",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "r5rtqn",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "m7nmqe",
+      "status": "squad"
+    },
+    {
+      "number": 20,
+      "player": "djt7k6",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "c4gbnt",
+      "status": "squad"
+    },
+    {
+      "number": 22,
+      "player": "d9njxj",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "7yy935",
+      "status": "squad"
+    },
+    {
+      "number": 24,
+      "player": "kv6vbt",
+      "status": "squad"
+    },
+    {
+      "number": 25,
+      "player": "2szrmy",
+      "status": "squad"
+    },
+    {
+      "number": 27,
+      "player": "9wegf7",
+      "status": "squad"
+    },
+    {
+      "number": 28,
+      "player": "n2pfta",
+      "status": "squad"
+    },
+    {
+      "number": 29,
+      "player": "yh2b9n",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "z4y7ch",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "xwajzg",
+      "status": "squad"
+    },
+    {
+      "number": 33,
+      "player": "p27m7w",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "h5mtp2",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "fktqj9",
+      "status": "squad"
+    },
+    {
+      "number": 40,
+      "player": "esc9xy",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "9znbk4",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "rrcpzz",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "7m672x",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "d4w33y",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "he7jnw",
+      "status": "squad"
+    },
+    {
+      "number": null,
+      "player": "gf9m3q",
+      "status": "loaned-out",
+      "otherClub": "Orléans"
+    }
+  ]
+}
