@@ -1,6 +1,6 @@
 # squadnumbers.net
 
-Football squad numbers, season by season. Static Astro site, hosted on GitLab Pages.
+Football squad numbers, season by season. Static Astro site, hosted on GitHub Pages.
 
 ## Commands
 
@@ -180,9 +180,15 @@ The importer also removes player records no squad uses any more, and strips foot
 
 ## Hosting
 
-The site is published with GitLab Pages. `.gitlab-ci.yml` builds it on every push to the default branch and
-publishes `dist/` (GitLab 17.9+, which allows a folder other than `public/`). Add the custom domain
-(squadnumbers.net) under the project's **Deploy > Pages** settings and point DNS at GitLab as it describes.
+The site is published with GitHub Pages. `.github/workflows/deploy.yml` builds it with Astro's official action on
+every push to `main` (or by hand from the Actions tab) and deploys `dist/`. One-time setup:
+
+1. In the repo's **Settings > Pages**, set **Source** to "GitHub Actions".
+2. Add the custom domain there (squadnumbers.net, which `public/CNAME` also sets), point DNS at GitHub as it
+   describes, and tick **Enforce HTTPS** once the certificate is issued.
+
+GitHub Pages limits: 1 GB per published site (the build is about 280 MB), a soft 100 GB a month of bandwidth, and
+10 minutes per deployment. If traffic outgrows that, put a CDN in front or move host.
 
 Why not Cloudflare: the build is about 20,000 files (one per player, team, season and number page), which is
 at Cloudflare Workers' free limit for static assets. `wrangler.jsonc` and `npm run deploy` are left in place in
