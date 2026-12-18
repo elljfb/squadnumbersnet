@@ -1,0 +1,135 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import ArticleFigure from '../../components/ArticleFigure.astro';
+import P from '../../components/P.astro';
+import PlayerLink from '../../components/PlayerLink.astro';
+import PositionBars from '../../components/PositionBars.astro';
+import { allCompetitions, POSITION_LABEL, squadsFor, url, type Assignment } from '../../lib/data';
+import { positionsByEra } from '../../lib/article-data';
+
+const sevens = await positionsByEra(7);
+const eights = await positionsByEra(8);
+const elevens = await positionsByEra(11);
+const nines = await positionsByEra(9);
+const tens = await positionsByEra(10);
+const leagues = await Promise.all((await allCompetitions()).map(async (c) => ({ c, eras: await positionsByEra(7, c.id) })));
+const fw = (eras: typeof sevens, era: number) => `${eras[era].share.FW}%`;
+
+// Premier League number 7s in one season, by club.
+const premierSevens = async (season: string) =>
+  (await squadsFor({ season, competition: 'premier-league' })).flatMap((s) => s.squad.filter((a) => a.number === 7));
+const [then, now] = await Promise.all([premierSevens('2003-04'), premierSevens('2026-27')]);
+const forwards = (list: Assignment[]) => list.filter((a) => a.player.position === 'FW').length;
+---
+<ArticleLayout slug="number-7-became-a-forwards-shirt">
+  <p>
+    Ask someone in England to picture a number 7 and you can guess their age from the answer. One generation sees <P id="vbfwwj" /> bending a
+    cross in from the right. The next sees <P id="8587yt" />. Younger fans might say <P id="7vpwfy" />.
+  </p>
+  <p>
+    Beckham was a midfielder. Ronaldo and Saka are forwards. We wanted to know whether that's just three famous examples or a real
+    change, so we counted every number 7 in our squad lists for Europe's five biggest leagues and looked at where they played.
+  </p>
+
+  <h2>One in four, then more than half</h2>
+  <p>
+    It's a real change. Between 1993 and 2003, {fw(sevens, 0)} of number 7s were forwards and {sevens[0].share.MF}% were
+    midfielders. Since 2019 it's the other way round: {fw(sevens, 3)} forwards, {sevens[3].share.MF}% midfielders.
+  </p>
+  <PositionBars title="Who wears number 7, all five leagues" eras={sevens} />
+  <p>
+    It didn't happen gradually, either. The share of forwards barely moved in the 2000s, even with Ronaldo, <P id="qje8bc" /> and{' '}
+    <P id="kttnex" /> all wearing it. It grew in the 2010s, then jumped by more than 20 points in the years since 2019.
+  </p>
+  <ArticleFigure image="beckham">David Beckham takes a free kick in December 1999, in his third season as Manchester United's number 7.</ArticleFigure>
+
+  <h2>This season's number 7s</h2>
+  <p>
+    The Premier League shows it as clearly as anywhere. In 2003–04 we have {then.length} number 7s, and {forwards(then)} were forwards. This
+    season it's {forwards(now)} out of {now.length}:
+  </p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Club</th><th scope="col">Number 7, 2026–27</th><th scope="col">Position</th></tr></thead>
+      <tbody>
+        {now.map((a) => (
+          <tr>
+            <td><a href={url.team(a.team)}>{a.team.shortName}</a></td>
+            <td><PlayerLink player={a.player} /></td>
+            <td>{POSITION_LABEL[a.player.position]}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    It isn't a clean sweep. Go back to 2003–04 and Manchester United's 7 was a teenage Ronaldo. Now it's Mason Mount, a midfielder.
+  </p>
+
+  <h2>Spain got there first</h2>
+  <p>
+    The leagues haven't moved together. La Liga's 7 was already a forward's number nearly half the time in the 1990s, when Raúl was starting his long run in it at Real
+    Madrid. In the Premier League it stayed a midfielder's number until very recently.
+  </p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th scope="col">Number 7s who are forwards</th>{sevens.map((e) => <th scope="col">{e.label}</th>)}</tr>
+      </thead>
+      <tbody>
+        {leagues.map(({ c, eras }) => (
+          <tr>
+            <td><a href={url.leagueNumber(c, 7)}>{c.name}</a></td>
+            {eras.map((e) => <td>{e.share.FW}%</td>)}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Where did the midfielders go?</h2>
+  <p>
+    Mostly, the job went. In a 4-4-2 the number 7 was the right midfielder, who was expected to cross the ball and also track back and help the
+    full-back. A lot of teams now play with three up front. The wide player starts higher up the pitch, often on the side
+    opposite their stronger foot, and is there to score.
+  </p>
+  <p>
+    The 11 tells the same story from the other wing. Forwards had {fw(elevens, 1)} of number 11s from 2003 to 2011 and
+    have {fw(elevens, 3)} now.
+  </p>
+  <p>
+    Meanwhile, the 8 has gone the other way and become a purer midfielder's number. In the 1990s {fw(eights, 0)} of 8s were forwards, usually the
+    second striker in a pair. Now it's {fw(eights, 3)}.
+  </p>
+  <PositionBars title="Who wears number 8, all five leagues" eras={eights} />
+  <p>
+    Two numbers have hardly needed to change. The 9 has always been a striker's shirt, and is now even more so, at {fw(nines, 3)}. And the 10 is
+    still the hardest to pin down: {fw(tens, 3)} forwards and {tens[3].share.MF}% midfielders.
+  </p>
+  <ArticleFigure image="saka">Bukayo Saka in 2025. He moved from 77 to 7 at Arsenal in 2020.</ArticleFigure>
+
+  <h2>A word of caution</h2>
+  <p>
+    Some of this is about words rather than football. A winger in 1996 was usually listed as a midfielder. A player doing much the same
+    thing today is often listed as a forward. Our positions follow how squad lists describe each player, so part of the rise will be a change in the label, and we can't say
+    how much.
+  </p>
+  <p>
+    The labels can look odd, too. Liverpool's 7, <a href={url.leagueNumber('premier-league', 7)}>Florian Wirtz</a>, counts as a midfielder
+    here. Newcastle's, Joelinton, counts as a forward because that's what he was listed as for years, even though he has long since
+    moved into midfield. You could argue about both.
+  </p>
+  <p>
+    Even so, the labels changed because the job did. The wide player with 7 on their back used to be there to supply the striker. Now they're
+    expected to be one of the scorers.
+  </p>
+
+  <Fragment slot="notes">
+    <p>
+      Figures are from our squad lists for the Premier League, Serie A, La Liga, Bundesliga and Ligue 1, from 1993–94 to 2026–27. Each player counts
+      once for every season they're listed in the number. Every player has one position in our records, the one they've been
+      given most often, so someone who changed role is counted the same way throughout. Percentages are rounded, and some La Liga and Ligue 1
+      squads are missing. The explanation of why it changed is our own reading. Checked on 18 December 2026.
+    </p>
+  </Fragment>
+</ArticleLayout>

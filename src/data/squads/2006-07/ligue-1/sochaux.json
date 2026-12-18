@@ -17,7 +17,7 @@
     },
     {
       "number": 3,
-      "player": "249p5n",
+      "player": "xy62vf",
       "status": "squad"
     },
     {
@@ -121,6 +121,16 @@
       "status": "squad"
     },
     {
+      "number": 23,
+      "player": "jgr9tt",
+      "status": "squad"
+    },
+    {
+      "number": 23,
+      "player": "zz9czt",
+      "status": "squad"
+    },
+    {
       "number": 25,
       "player": "8p6eb7",
       "status": "squad"
@@ -138,6 +148,11 @@
     {
       "number": 28,
       "player": "3j6f7f",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "mhywvx",
       "status": "squad"
     }
   ]

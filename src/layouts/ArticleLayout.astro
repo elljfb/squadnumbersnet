@@ -1,0 +1,69 @@
+---
+import { getImage } from 'astro:assets';
+import BaseLayout from './BaseLayout.astro';
+import ArticleCards from '../components/ArticleCards.astro';
+import ArticleFigure from '../components/ArticleFigure.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { articleImages } from '../lib/article-images';
+import { articles, getArticle } from '../lib/articles';
+import { SITE_NAME } from '../lib/site';
+
+interface Props {
+  slug: string;
+}
+const article = getArticle(Astro.props.slug);
+const others = articles.filter((a) => a.slug !== article.slug).slice(0, 3);
+const site = Astro.site!;
+const page = new URL(`/articles/${article.slug}/`, site).href;
+const share = await getImage({ src: articleImages[article.image].src, width: 1200, height: 630, fit: 'cover', position: articleImages[article.image].focus ?? 'center', format: 'jpg' });
+const shareUrl = new URL(share.src, site).href;
+const updated = article.updated ?? article.published;
+const longDate = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const publisher = { '@type': 'Organization', name: SITE_NAME, url: site.href, logo: new URL('/logo.png', site).href };
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: article.title,
+  description: article.description,
+  image: [shareUrl],
+  datePublished: article.published,
+  dateModified: updated,
+  inLanguage: 'en-GB',
+  mainEntityOfPage: page,
+  author: publisher,
+  publisher,
+};
+---
+<BaseLayout title={article.title} description={article.description} image={shareUrl} type="article">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <div class="wrap">
+    <article class="article">
+      <header class="page-head">
+        <Breadcrumbs items={[{ label: 'Articles', href: '/articles/' }, { label: article.shortTitle }]} />
+        <h1>{article.title}</h1>
+        <p class="lede">{article.standfirst}</p>
+        <p class="muted byline">
+          By {SITE_NAME} · <time datetime={article.published}>{longDate(article.published)}</time>
+          {updated !== article.published && <> · Updated <time datetime={updated}>{longDate(updated)}</time></>}
+        </p>
+      </header>
+      <ArticleFigure image={article.image} lead>{article.caption}</ArticleFigure>
+      <slot />
+      <section class="article-notes">
+        <h2>Sources and method</h2>
+        <slot name="notes" />
+        <ul>
+          {article.sources.map((s) => <li><a href={s.href} rel="noopener">{s.label}</a></li>)}
+        </ul>
+        <p>
+          Spotted a mistake? <a href="/contact/">Tell us</a> and we'll put it right. There's more on where the numbers come
+          from on the <a href="/about/">about page</a>.
+        </p>
+      </section>
+    </article>
+    <section>
+      <h2>More articles</h2>
+      <ArticleCards articles={others} heading="h3" />
+    </section>
+  </div>
+</BaseLayout>

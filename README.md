@@ -12,11 +12,19 @@ Football squad numbers, season by season. Static Astro site, hosted on GitHub Pa
 | `npm run check`  | Type-check `.astro` and `.ts` files                      |
 | `npm run import` | Rebuild `src/data/players.json` + squads from `data-raw/` |
 | `npm run wiki:resolve` | Check which players' Wikipedia titles redirect elsewhere, so renamed articles still match (run before `import` after collecting) |
+| `npm run wiki:births` | Look up linked players' birth years, so the importer can spot links to the wrong person (run after `wiki:resolve`) |
 | `npm run collect:current` | Download the current season's squads for other leagues from Wikipedia (see below) |
 | `npm run collect:pl` | Download historical Premier League squads from Wikipedia into `data-raw/` (see below) |
 | `npm run collect:history` | Download every past season of Serie A, La Liga, Bundesliga and Ligue 1 since squad numbers began (see below) |
 | `npm run badges:footylogos` | Download missing club badges from footylogos.com and link them in `teams.json` (see below) |
 | `npm run deploy` | Build and `wrangler deploy` to Cloudflare (old option, not used: see Hosting below) |
+
+## Articles
+
+Each article is a page in `src/pages/articles/`, with its title, date, sources and main photo in `src/lib/articles.ts`.
+Figures come from `src/lib/article-data.ts`, so tables follow the squad data; check the text still agrees after a big data fix.
+Photos go in `src/assets/articles/` and need an entry in `src/lib/article-images.ts` with the photographer, licence and source.
+Only use photos whose licence allows commercial use (not NC or ND).
 
 ## Data
 
@@ -168,6 +176,21 @@ are looked up next time; `--refresh` checks them all again). The importer matche
 title leads to and merges any duplicate players it finds. Redirects to lists, season pages or clubs
 aren't followed, since different players can redirect there; see `data-raw/_reports/wiki-titles.md`.
 
+### Players with the same name
+
+Wikipedia squads sometimes link the wrong person, and older rows often have no link at all. The importer keeps
+namesakes apart with two checks (details in `scripts/import-raw.mjs`):
+
+- **Age.** `npm run wiki:births` saves each linked player's birth year from Wikidata in `data-raw/_wiki-births.json`.
+  A link is ignored for squads where that player would have been under 14 or over 47. Birth years aren't published
+  on the site. If Wikidata has one wrong, add it to `CORRECTIONS` in `scripts/resolve-wiki-births.mjs`.
+- **Years apart.** A row with only a name isn't joined to a player whose nearest squad is many seasons away.
+
+`data-raw/_reports/import.md` lists the links ignored and the long gaps that were still joined. To settle one by
+hand, give the row the right `wiki=` or `id=`.
+
+A player's position is the one they're listed under most often.
+
 The importer also removes player records no squad uses any more, and strips footnote markers
 († ‡ * ¤) from names.
 
@@ -187,7 +210,7 @@ every push to `main` (or by hand from the Actions tab) and deploys `dist/`. One-
 2. Add the custom domain there (squadnumbers.net, which `public/CNAME` also sets), point DNS at GitHub as it
    describes, and tick **Enforce HTTPS** once the certificate is issued.
 
-GitHub Pages limits: 1 GB per published site (the build is about 280 MB), a soft 100 GB a month of bandwidth, and
+GitHub Pages limits: 1 GB per published site (the build is about 340 MB), a soft 100 GB a month of bandwidth, and
 10 minutes per deployment. If traffic outgrows that, put a CDN in front or move host.
 
 Why not Cloudflare: the build is about 20,000 files (one per player, team, season and number page), which is
@@ -221,7 +244,7 @@ get promoted and relegated and players transfer.
 | `/teams/` | Clubs grouped by current league |
 | `/teams/[team]/`, `/teams/[team]/[season]/` | Club (latest squad + seasons); club in one season |
 | `/players/` | Site-wide search (loads `/search/players.json` on first use; supports `?q=`) + league links |
-| `/players/[slug-id]/` | Player's number history. Only for players who have worn a number and are either in a current squad or appear in 2+ seasons (`hasPlayerPage` in `src/lib/data.ts`); others are listed without a link |
+| `/players/[slug-id]/` | Player's number history. Only for players who have worn a number and are either in a current squad or appear in 2+ seasons (`hasPlayerPage` in `src/lib/data.ts`); others are listed without a link. The text is worked out from the data in `src/lib/player-facts.ts`. Pages with under three numbered seasons are `noindex` and left out of the sitemap, unless the player is in a current squad and we know who had the shirt before |
 | `/numbers/`, `/numbers/[n]/` | Current-season numbers across all leagues, grouped by league |
 | `/about/`, `/contact/`, `/privacy/`, `/terms/` | Static pages (privacy and terms are drafts) |
 

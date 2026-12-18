@@ -97,7 +97,7 @@ td.muted, .muted { color: var(--ink-soft); }
 tbody tr:hover { background: #f8fafc; }
 
 /* ---- shirt number ---- */
-.shirt { display: inline-grid; place-items: center; font-family: var(--font-num); font-weight: 900; border-radius: 8px; line-height: 1; letter-spacing: -0.03em; box-shadow: inset 0 -3px 0 rgba(0,0,0,.15); }
+.shirt { flex: none; display: inline-grid; place-items: center; font-family: var(--font-num); font-weight: 900; border-radius: 8px; line-height: 1; letter-spacing: -0.03em; box-shadow: inset 0 -3px 0 rgba(0,0,0,.15); }
 .shirt.sm { width: 38px; height: 34px; font-size: 1rem; }
 .shirt.md { width: 56px; height: 50px; font-size: 1.5rem; }
 .shirt.lg { width: 96px; height: 86px; font-size: 2.75rem; border-radius: 14px; }
@@ -164,3 +164,54 @@ tbody tr:hover { background: #f8fafc; }
 .player-search .results { list-style: none; margin: 0 0 1rem; padding: 0; max-width: 640px; }
 .player-search .results li { padding: .4rem 0; border-bottom: 1px solid var(--line); }
 .player-search .results li:last-child { border-bottom: 0; }
+
+/* ---- player page ---- */
+.shirt-line { list-style: none; margin: 1.25rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
+.shirt-line li { display: flex; align-items: center; gap: .6rem; }
+.shirt-line small { display: block; color: var(--ink-soft); font-size: .82rem; }
+.player-text { max-width: 70ch; }
+.player-text ul { margin: 0; padding-left: 1.25rem; }
+.player-text li { margin-bottom: .35rem; }
+.inline { display: inline-flex; align-items: center; gap: .5rem; }
+.mates { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: .25rem 1.5rem; }
+.mates .muted, .small-note { font-size: .875rem; }
+.small-note { margin-top: .75rem; }
+
+/* ---- articles ---- */
+.article { max-width: 760px; }
+.article > p, .article > ul, .article > ol { font-size: 1.06rem; line-height: 1.7; }
+.article > ul li, .article > ol li { margin-bottom: .4rem; }
+.article > .table-wrap { margin: 1.5rem 0; }
+.byline { margin: 0; font-size: .92rem; }
+.article blockquote { margin: 1.5rem 0; padding: .25rem 0 .25rem 1.25rem; border-left: 4px solid var(--accent); font-size: 1.15rem; }
+.article blockquote p { margin: 0 0 .25rem; }
+.article blockquote footer { font-size: .9rem; color: var(--ink-soft); }
+.article-figure { margin: 1.75rem 0; }
+.article-figure img { width: 100%; height: auto; border-radius: var(--radius); }
+.article-figure.tall { max-width: 360px; }
+.article-figure figcaption { margin-top: .5rem; font-size: .9rem; color: var(--ink-soft); }
+.article-figure .credit { font-size: .8rem; }
+.article-notes { margin-top: 2.5rem; padding-top: .25rem; border-top: 1px solid var(--line); font-size: .92rem; color: var(--ink-soft); }
+.article-notes h2 { font-size: 1.1rem; margin-top: 1rem; color: var(--ink); }
+.article-cards { list-style: none; margin: 1rem 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.article-cards .card { padding: 0; overflow: hidden; }
+.article-cards img { width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: cover; }
+.article-cards .card > div { padding: 1rem 1.1rem; }
+.article-cards h2, .article-cards h3 { font-size: 1.1rem; margin: 0 0 .4rem; }
+.article-cards p { margin: 0; color: var(--ink-soft); font-size: .93rem; }
+
+/* ---- stacked bars (who wears a number, by position) ---- */
+.bars { margin: 1.5rem 0; }
+.bars figcaption { font-weight: 700; margin-bottom: .6rem; }
+.bars .key { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; margin: 0 0 .75rem; padding: 0; list-style: none; font-size: .88rem; color: var(--ink-soft); }
+.bars .key i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: .4rem; vertical-align: -1px; }
+.bars .row { display: grid; grid-template-columns: 88px 1fr; align-items: center; gap: .6rem; margin-bottom: .45rem; font-size: .9rem; }
+.bars .bar { display: flex; gap: 2px; height: 28px; }
+.bars .bar span { display: grid; place-items: center; min-width: 0; font-size: .82rem; font-weight: 700; color: #060a14; }
+.bars .bar span:last-child { border-radius: 0 4px 4px 0; }
+.bars .df { background: #00b894; }
+.bars .mf { background: #257de0; }
+.bars .fw { background: #f47230; }
+.bars details { margin-top: .75rem; font-size: .9rem; }
+.bars summary { cursor: pointer; color: var(--link); margin-bottom: .5rem; }
+@media (max-width: 640px) { .bars .bar span { font-size: .68rem; } }

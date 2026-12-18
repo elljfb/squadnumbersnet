@@ -14,7 +14,8 @@
     "badges:footylogos": "node scripts/fetch-badges-footylogos.mjs",
     "collect:current": "node scripts/collect-current-season.mjs",
     "collect:history": "node scripts/collect-history.mjs",
-    "wiki:resolve": "node scripts/resolve-wiki-titles.mjs"
+    "wiki:resolve": "node scripts/resolve-wiki-titles.mjs",
+    "wiki:births": "node scripts/resolve-wiki-births.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",

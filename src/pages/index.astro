@@ -1,6 +1,8 @@
 ---
 import PlayerLink from '../components/PlayerLink.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import ArticleCards from '../components/ArticleCards.astro';
+import { articles } from '../lib/articles';
 import { SITE_NAME, SITE_TAGLINE } from '../lib/site';
 import TeamMark from '../components/TeamMark.astro';
 import { allPlayers, currentSeason, leagueSeasonsFor, squadsFor, numbersInUse, url } from '../lib/data';
@@ -75,6 +77,10 @@ const websiteLd = {
       </section>
     ))}
     <p><a href={url.leagues()}>All leagues →</a></p>
+
+    <h2>Articles</h2>
+    <ArticleCards articles={articles.slice(0, 3)} heading="h3" />
+    <p><a href="/articles/">All articles →</a></p>
 
     <h2>Popular numbers</h2>
     <div class="number-grid" style="max-width: 360px">

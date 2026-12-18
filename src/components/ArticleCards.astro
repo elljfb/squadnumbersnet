@@ -1,0 +1,25 @@
+---
+import { Image } from 'astro:assets';
+import { articleImages } from '../lib/article-images';
+import type { Article } from '../lib/articles';
+
+interface Props {
+  articles: Article[];
+  heading?: 'h2' | 'h3';
+}
+const { articles, heading: Heading = 'h2' } = Astro.props;
+---
+<ul class="article-cards">
+  {articles.map((a) => {
+    const image = articleImages[a.image];
+    return (
+      <li class="card">
+        <Image src={image.src} alt="" width={640} height={400} fit="cover" position={image.focus ?? 'center'} loading="lazy" />
+        <div>
+          <Heading><a href={`/articles/${a.slug}/`}>{a.title}</a></Heading>
+          <p>{a.description}</p>
+        </div>
+      </li>
+    );
+  })}
+</ul>

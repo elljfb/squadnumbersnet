@@ -6,6 +6,101 @@
   "verified": false,
   "entries": [
     {
+      "number": 1,
+      "player": "y8stxm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jk6mrz",
+      "status": "squad"
+    },
+    {
+      "number": 4,
+      "player": "5r798z",
+      "status": "squad"
+    },
+    {
+      "number": 5,
+      "player": "epw4tx",
+      "status": "squad"
+    },
+    {
+      "number": 6,
+      "player": "rh2z2g",
+      "status": "squad"
+    },
+    {
+      "number": 7,
+      "player": "463dxc",
+      "status": "squad"
+    },
+    {
+      "number": 8,
+      "player": "bxzv9m",
+      "status": "squad"
+    },
+    {
+      "number": 9,
+      "player": "bsazj4",
+      "status": "squad"
+    },
+    {
+      "number": 10,
+      "player": "mssdpr",
+      "status": "squad"
+    },
+    {
+      "number": 11,
+      "player": "zr2bf4",
+      "status": "squad"
+    },
+    {
+      "number": 12,
+      "player": "6jemmc",
+      "status": "squad"
+    },
+    {
+      "number": 13,
+      "player": "9t563g",
+      "status": "squad"
+    },
+    {
+      "number": 14,
+      "player": "wb8ev9",
+      "status": "squad"
+    },
+    {
+      "number": 15,
+      "player": "qtajgf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "6cgvfy",
+      "status": "squad"
+    },
+    {
+      "number": 17,
+      "player": "33v9er",
+      "status": "squad"
+    },
+    {
+      "number": 18,
+      "player": "6cfx4c",
+      "status": "squad"
+    },
+    {
+      "number": 19,
+      "player": "9bqmpc",
+      "status": "squad"
+    },
+    {
+      "number": 21,
+      "player": "gt56zw",
+      "status": "squad"
+    },
+    {
       "number": 22,
       "player": "4wcffz",
       "status": "squad"
@@ -31,6 +126,11 @@
       "status": "squad"
     },
     {
+      "number": 27,
+      "player": "qr2h5j",
+      "status": "squad"
+    },
+    {
       "number": 28,
       "player": "ea4tpf",
       "status": "squad"
@@ -48,6 +148,11 @@
     {
       "number": 33,
       "player": "6z9agf",
+      "status": "squad"
+    },
+    {
+      "number": 34,
+      "player": "wgt9xt",
       "status": "squad"
     }
   ]

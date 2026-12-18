@@ -3,9 +3,31 @@
 # collected: 2026-12-15 by scripts/collect-history.mjs
 # note: from French Wikipedia; wiki= links are the English articles it links to
 [squad]
-26|Yoric Ravet|DF|Unknown|wiki=Yoric Ravet
-27|Milivoje Vitakić|DF|Unknown|wiki=Milivoje Vitakić
-28|Danijel Ljuboja|DF|Unknown|wiki=Danijel Ljuboja
-29|Jimmy Mainfroi|DF|Unknown|wiki=Jimmy Mainfroi
-30|Ronan Le Crom|DF|Unknown|wiki=Ronan Le Crom
-31|Mustafa Kučuković|DF|Unknown|wiki=Mustafa Kučuković
+1|Jody Viviani|GK|France|wiki=Jody Viviani
+2|Laurent Courtois|MF|France|wiki=Laurent Courtois
+3|Sandy Paillot|DF|France|wiki=Sandy Paillot
+5|Martial Robin|DF|France|wiki=Martial Robin
+6|Alaixys Romao|MF|Togo|wiki=Alaixys Romao
+7|Nicolas Dieuze|MF|France|wiki=Nicolas Dieuze
+8|Sofiane Feghouli|MF|France|wiki=Sofiane Feghouli
+9|Josip Tadić|FW|Croatia|wiki=Josip Tadić
+10|Laurent Batlles|MF|France|wiki=Laurent Batlles
+12|Bostjan Cesar|DF|Slovenia|wiki=Boštjan Cesar
+14|David Jemmali|DF|Tunisia|wiki=David Jemmali
+15|Zoran Rendulić|DF|Serbia|wiki=Zoran Rendulić
+16|Brice Maubleu|GK|France|wiki=Brice Maubleu
+17|Nassim Akrour|FW|Algeria|wiki=Nassim Akrour
+18|Laurent Macquet|MF|France|wiki=Laurent Macquet
+19|Pierre Boya|FW|Cameroon|wiki=Pierre Boya
+20|Sho Ito|FW|Japan|wiki=Sho Ito
+21|Jimmy Juan|MF|France|wiki=Jimmy Juan
+22|Daisuke Matsui|MF|Japan|wiki=Daisuke Matsui
+23|David Sauget|DF|France|wiki=David Sauget
+24|Jonathan Tinhan|MF|France
+25|Hugo Cianci|DF|France
+26|Yoric Ravet|FW|France|wiki=Yoric Ravet
+27|Milivoje Vitakić|DF|Serbia|wiki=Milivoje Vitakić
+28|Danijel Ljuboja|FW|Serbia|wiki=Danijel Ljuboja
+29|Jimmy Mainfroi|DF|France|wiki=Jimmy Mainfroi
+30|Ronan Le Crom|GK|France|wiki=Ronan Le Crom
+31|Mustafa Kučuković|FW|Germany|wiki=Mustafa Kučuković

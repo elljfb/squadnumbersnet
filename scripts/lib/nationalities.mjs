@@ -58,6 +58,8 @@ const ISO_CODES = {
   JUG: 'Yugoslavia', SUN: 'Soviet Union', CSK: 'Czechoslovakia', SCG: 'Serbia and Montenegro', DDR: 'East Germany',
   GBR: 'United Kingdom', 'GB-ENG': 'England', 'GB-SCT': 'Scotland', 'GB-WLS': 'Wales', 'GB-NIR': 'Northern Ireland',
   SCT: 'Scotland', WLS: 'Wales',
+  MLD: 'Moldova', FAR: 'Faroe Islands', SOM: 'Somalia', MCO: 'Monaco', MAC: 'Macau', PRK: 'North Korea', RDC: 'DR Congo', HOL: 'Netherlands',
+  NZ: 'New Zealand',
 };
 
 /** Country names as French and Italian Wikipedia write them, where they differ from English. */
@@ -84,6 +86,10 @@ const FOREIGN_NAMES = {
   Madagascar: 'Madagascar', Maurice: 'Mauritius', Togo: 'Togo', Mali: 'Mali', Niger: 'Niger', Ghana: 'Ghana', Gabon: 'Gabon',
   Congo: 'Congo', Angola: 'Angola', Burundi: 'Burundi', Rwanda: 'Rwanda', Kenya: 'Kenya', Burkina: 'Burkina Faso',
   Germania: 'Germany', Inghilterra: 'England', Francia: 'France', Spagna: 'Spain', Brasile: 'Brazil', Olanda: 'Netherlands',
+  Italia: 'Italy', Grecia: 'Greece', Libia: 'Libya', 'Serbia e Montenegro': 'Serbia and Montenegro',
+  'République Démocratique du Congo': 'DR Congo', 'République du Congo': 'Congo', "République d'Irlande": 'Republic of Ireland',
+  'République fédérale de Yougoslavie': 'FR Yugoslavia', 'Nouvelle-Calédonie': 'New Caledonia', Vénézuéla: 'Venezuela',
+  'Serbie-et-Monténégro': 'Serbia and Montenegro', Bretagne: 'France',
   'Paesi Bassi': 'Netherlands', Svizzera: 'Switzerland', Svezia: 'Sweden', Danimarca: 'Denmark', Argentina: 'Argentina',
 };
 
@@ -92,12 +98,13 @@ const NAME_ALIASES = {
   'Czechia': 'Czech Republic', 'Democratic Republic of the Congo': 'DR Congo', 'Türkiye': 'Turkey',
   'Korea Republic': 'South Korea', 'USA': 'United States', 'The Gambia': 'Gambia',
   'Holland': 'Netherlands', 'Congo DR': 'DR Congo', 'Bosnia': 'Bosnia and Herzegovina', 'Macedonia': 'North Macedonia',
+  'Republic of Kosovo': 'Kosovo', 'Guinea Bissau': 'Guinea-Bissau', 'Turkiye': 'Turkey', 'brasil': 'Brazil',
 };
 
 /** Returns [countryName, recognised]. Unrecognised values are passed through for the report. */
 export function nationalityFrom(value) {
   // Italian Wikipedia gives a period for historical flags: "GEO 1990-2004", "COD 1997-2003".
-  const v = value.trim().replace(/^([A-Z]{3})\s+\d{4}(?:\s*-\s*\d{4})?$/, '$1');
+  const v = value.trim().replace(/^([A-Z]{3})\s+\d{4}(?:\s*-\s*\d{4})?$/, '$1').replace(/^(\p{L}{4,})\s+\d{4}(?:\s*-\s*\d{4})?$/u, '$1'); // also "Libia 1977-2011"
   if (NATIONALITY_CODES[v.toUpperCase()]) return [NATIONALITY_CODES[v.toUpperCase()], true];
   if (ISO_CODES[v.toUpperCase()]) return [ISO_CODES[v.toUpperCase()], true];
   if (NAME_ALIASES[v]) return [NAME_ALIASES[v], true];

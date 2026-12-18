@@ -6,6 +6,21 @@
   "verified": false,
   "entries": [
     {
+      "number": 1,
+      "player": "y8stxm",
+      "status": "squad"
+    },
+    {
+      "number": 2,
+      "player": "jk6mrz",
+      "status": "squad"
+    },
+    {
+      "number": 3,
+      "player": "cm9m8b",
+      "status": "squad"
+    },
+    {
       "number": 4,
       "player": "vp3pcx",
       "status": "squad"
@@ -58,6 +73,11 @@
     {
       "number": 15,
       "player": "qtajgf",
+      "status": "squad"
+    },
+    {
+      "number": 16,
+      "player": "6cgvfy",
       "status": "squad"
     },
     {
@@ -118,6 +138,16 @@
     {
       "number": 29,
       "player": "es6672",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "3ws4eg",
+      "status": "squad"
+    },
+    {
+      "number": 35,
+      "player": "a3h7nm",
       "status": "squad"
     }
   ]

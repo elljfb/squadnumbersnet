@@ -3,6 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import ShirtNumber from '../../components/ShirtNumber.astro';
 import TeamMark from '../../components/TeamMark.astro';
+import PlayerLink from '../../components/PlayerLink.astro';
+import { playerFacts, spanLabel } from '../../lib/player-facts';
 import { playersWithPages, playerHistory, playerParam, url, POSITION_LABEL, type Player } from '../../lib/data';
 
 export async function getStaticPaths() {
@@ -12,6 +14,8 @@ export async function getStaticPaths() {
 
 const { player } = Astro.props as { player: Player };
 const history = await playerHistory(player.id);
+const facts = await playerFacts(player);
+const lineage = facts.spells.filter((s) => s.before.length || s.after.length);
 const current = history.find((a) => a.status === 'squad' && a.season.current) ?? history[0];
 const parent = history.find((a) => a.status === 'loaned-out' && a.season.id === current?.season.id);
 
@@ -34,7 +38,7 @@ const jsonLd = {
   url: new URL(url.player(player), Astro.site).href,
 };
 ---
-<BaseLayout title={`${player.name} squad number`} description={`${summary} Full squad number history: ${numbersWorn} ${numbersWorn === 1 ? 'number' : 'numbers'} at ${clubs} ${clubs === 1 ? 'club' : 'clubs'}.`}>
+<BaseLayout title={`${player.name} squad number`} description={`${summary} Full squad number history: ${numbersWorn} ${numbersWorn === 1 ? 'number' : 'numbers'} at ${clubs} ${clubs === 1 ? 'club' : 'clubs'}.`} noindex={!facts.indexable}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <div class="wrap">
     <header class="page-head">
@@ -64,7 +68,76 @@ const jsonLd = {
       )}
     </p>
 
-    <h2>Squad number history</h2>
+    {facts.spells.length > 1 && (
+      <ol class="shirt-line" aria-label="Shirts worn, oldest first">
+        {facts.spells.map((s) => (
+          <li>
+            <ShirtNumber number={s.number} team={s.team} size="md" />
+            <span><strong>{s.team.shortName}</strong><small>{spanLabel(s.seasons)}</small></span>
+          </li>
+        ))}
+      </ol>
+    )}
+
+    {facts.career.length > 0 && (
+      <section class="player-text">
+        <h2>{player.name}’s shirt numbers</h2>
+        {facts.career.map((p) => <p set:html={p} />)}
+      </section>
+    )}
+
+    {facts.rarity.length > 0 && (
+      <section class="player-text">
+        <h2>Is {facts.numbers[0].number} a usual number for a {POSITION_LABEL[player.position].toLowerCase()}?</h2>
+        {facts.rarity.map((p) => <p set:html={p} />)}
+      </section>
+    )}
+
+    {facts.records.length > 0 && (
+      <section class="player-text">
+        <h2>Records</h2>
+        <ul>{facts.records.map((p) => <li set:html={p} />)}</ul>
+      </section>
+    )}
+
+    {lineage.length > 0 && (
+      <section>
+        <h2>Who wore the shirt before and after</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Shirt</th><th>{player.name}</th><th>Before</th><th>After</th></tr></thead>
+            <tbody>
+              {lineage.map((s) => (
+                <tr>
+                  <td><span class="inline"><ShirtNumber number={s.number} team={s.team} /><a href={url.team(s.team)}>{s.team.shortName}</a></span></td>
+                  <td>{spanLabel(s.seasons)}</td>
+                  {[s.before, s.after].map((side, i) => (
+                    <td>
+                      {side.map((h) => <div><PlayerLink player={h.player} /> <span class="muted">{h.season.label}</span></div>)}
+                      {!side.length && <span class="muted">{i === 1 && s.seasons.at(-1)!.current ? 'Still worn' : 'Not in our records'}</span>}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    {facts.mates.length > 0 && (
+      <section>
+        <h2>Longest-running team-mates</h2>
+        <p class="muted">Players in the same squad as {player.name} for the most seasons.</p>
+        <ul class="mates">
+          {facts.mates.map((m) => (
+            <li><PlayerLink player={m.player} /> <span class="muted">{m.seasons} seasons, {m.teams.map((t) => t.shortName).join(' and ')}</span></li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <h2>Season by season</h2>
     <div class="table-wrap">
       <table>
         <thead>
@@ -76,7 +149,7 @@ const jsonLd = {
               <td><a href={url.teamSeason(a.team, a.season)}>{a.season.label}</a></td>
               <td class="num">
                 {a.number !== null
-                  ? <a href={url.number(a.number)} title={`Everyone wearing #${a.number}`}><ShirtNumber number={a.number} team={a.team} /></a>
+                  ? <a href={url.leagueNumber(a.competition, a.number)} title={`Everyone to wear #${a.number} in ${a.competition.name}`}><ShirtNumber number={a.number} team={a.team} /></a>
                   : <ShirtNumber number={null} team={a.team} />}
               </td>
               <td><span style="display:inline-flex;align-items:center;gap:.5rem"><TeamMark team={a.team} size="sm" /><a href={url.team(a.team)}>{a.team.name}</a></span></td>
@@ -93,5 +166,10 @@ const jsonLd = {
         </tbody>
       </table>
     </div>
+    <p class="muted small-note">
+      Covers the Premier League, Serie A, La Liga, Bundesliga and Ligue 1 only, so seasons elsewhere aren’t shown.
+      {facts.missing.length > 0 && <>We’re missing the squad list for {facts.missing.slice(0, 4).map((m) => `${m.team.shortName} in ${m.season.label}`).join(', ')}{facts.missing.length > 4 ? ` and ${facts.missing.length - 4} more` : ''}. </>}
+      <a href="/about/">How the data is collected</a>
+    </p>
   </div>
 </BaseLayout>

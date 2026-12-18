@@ -17,6 +17,11 @@
     },
     {
       "number": 3,
+      "player": "5nmscq",
+      "status": "squad"
+    },
+    {
+      "number": 3,
       "player": "fgg6c2",
       "status": "squad"
     },
@@ -46,6 +51,11 @@
       "status": "squad"
     },
     {
+      "number": 10,
+      "player": "jcm547",
+      "status": "squad"
+    },
+    {
       "number": 11,
       "player": "7n7x8n",
       "status": "squad"
@@ -72,7 +82,7 @@
     },
     {
       "number": 16,
-      "player": "249p5n",
+      "player": "nyrtd3",
       "status": "squad"
     },
     {
@@ -123,6 +133,11 @@
     {
       "number": 29,
       "player": "p2tkw3",
+      "status": "squad"
+    },
+    {
+      "number": 30,
+      "player": "8ebc73",
       "status": "squad"
     },
     {

@@ -311,7 +311,7 @@ const id = (x: Id) => (typeof x === 'string' ? x : x.id);
  * taken by other pages, so no competition id may use them (checked in load()).
  */
 export const RESERVED_ROOT_SEGMENTS = new Set([
-  'leagues', 'seasons', 'teams', 'players', 'numbers', 'search',
+  'leagues', 'seasons', 'teams', 'players', 'numbers', 'search', 'articles',
   'about', 'contact', 'privacy', 'terms', '404', 'badges', '_astro',
 ]);
 

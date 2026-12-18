@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCards from '../../components/ArticleCards.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { articles } from '../../lib/articles';
+---
+<BaseLayout title="Articles about squad numbers" description="Stories behind football's squad numbers, with figures from 30 years of squad lists in Europe's five biggest leagues.">
+  <div class="wrap">
+    <header class="page-head">
+      <Breadcrumbs items={[{ label: 'Articles' }]} />
+      <h1>Articles</h1>
+      <p class="lede">
+        Stories behind the numbers on the shirts. The figures come from our own squad records, which cover Europe's five
+        biggest leagues back to the 1990s.
+      </p>
+    </header>
+    <ArticleCards articles={articles} />
+  </div>
+</BaseLayout>

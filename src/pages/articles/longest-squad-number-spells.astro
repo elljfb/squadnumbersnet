@@ -1,0 +1,121 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import ArticleFigure from '../../components/ArticleFigure.astro';
+import P from '../../components/P.astro';
+import PlayerLink from '../../components/PlayerLink.astro';
+import ShirtNumber from '../../components/ShirtNumber.astro';
+import { url } from '../../lib/data';
+import { longestSpells } from '../../lib/article-data';
+
+const all = await longestSpells(15);
+const spells = all.filter((s) => s.seasons >= 16);
+const fifteens = all.filter((s) => s.seasons === 15);
+---
+<ArticleLayout slug="longest-squad-number-spells">
+  <p>
+    A shirt number used to last 90 minutes. Teams lined up from 1 to 11, and if you lost your place you lost your number.
+    Permanent squad numbers, which reached the Premier League in 1993 and the other big leagues soon after, changed that. A player
+    could now keep one for a whole career.
+  </p>
+  <p>
+    Very few have. We took every player in our records for the Premier League, Serie A, La Liga, the Bundesliga and Ligue 1,
+    and counted the seasons each had spent in the same number at the same club. Only {spells.length} have reached 16.
+  </p>
+
+  <h2>16 seasons or more in the same shirt</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">No.</th><th scope="col">Player</th><th scope="col">Seasons</th><th scope="col">Club</th><th scope="col">From</th><th scope="col">To</th></tr></thead>
+      <tbody>
+        {spells.map((s) => (
+          <tr>
+            <td class="num"><ShirtNumber number={s.number} team={s.team} /></td>
+            <td><PlayerLink player={s.player} /></td>
+            <td><strong>{s.seasons}</strong></td>
+            <td><a href={url.team(s.team)}>{s.team.shortName}</a></td>
+            <td>{s.first.label}</td>
+            <td>{s.active ? 'Still going' : s.last.label}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="muted small-note">
+    Only seasons in the top five leagues count. Buffon and Del Piero were with Juventus in Serie B in 2006–07, and Pellissier
+    was with Chievo there in 2007–08, so those seasons aren't included.
+  </p>
+
+  <h2>Giggs, out on his own</h2>
+  <p>
+    <P id="7ay5vs" /> is top with 21 seasons, and even that sells him short. He made his Manchester United debut in March 1991,
+    two years before squad numbers arrived. Once they did, the 11 was his from 1993–94 until he retired in 2014.
+  </p>
+  <p>
+    It has been through several pairs of hands since. Adnan Januzaj, Anthony Martial, Mason Greenwood, Rasmus Højlund and Joshua
+    Zirkzee have all been listed in <a href={url.leagueNumber('premier-league', 11)}>number 11</a> for
+    United. That's five players in 13 seasons, after one player in 21.
+  </p>
+  <ArticleFigure image="giggs">Ryan Giggs in April 2009, during his 16th season as Manchester United's number 11.</ArticleFigure>
+
+  <h2>Italy's one-club men</h2>
+  <p>
+    <P id="vyv8kp" /> is next with 20, all for Roma. He didn't start in the 10. Our records have him in 20 and then 17 before he
+    got it in 1997. The club hasn't rushed to replace him: no Roma player is listed in 10 in any season since he left. One of his
+    shirts has been further than most, though. In August 2017 the one from his last match was launched into space on a rocket from French Guiana.
+  </p>
+  <p>
+    <P id="z8agwy" /> had 19 seasons in Inter's number 4, and the club officially retired it in 2015. Milan did the same with{' '}
+    <P id="nyq3sx" />'s 3, with one condition: if a son of his makes the first team, he can have it. <P id="8y8h2f" /> was given
+    Roberto Baggio's old 10 at Juventus in 1995, and kept it even when the club was sent down to Serie B.
+  </p>
+  <p>
+    The least famous name near the top may have the best story. <P id="snvmmg" /> wore 31 for little Chievo until he was 40. When he
+    finished in 2019 the club retired the number as well.
+  </p>
+  <ArticleFigure image="pellissier">Sergio Pellissier, Chievo's number 31, before a friendly at Cardiff in August 2013.</ArticleFigure>
+
+  <h2>It's often the odd numbers that stick</h2>
+  <p>
+    You might expect a list like this to be full of 7s, 9s and 10s. It isn't. Seven of the {spells.length} numbers are higher than 11,
+    including Terry's 26, Carragher's 23, Müller's 25 and Bell's 16.
+  </p>
+  <p>
+    There's a likely reason. Established players already have the low numbers, so youngsters are given what's left over. If
+    one of them becomes a star, the leftover number can become theirs. <P id="5edn4h" /> had 26 from his first season in Chelsea's
+    squad and never swapped it, even as captain. In his last match, against Sunderland in May 2017, the substitution
+    board went up for him in the 26th minute.
+  </p>
+  <ArticleFigure image="terry">John Terry's 26, against Bolton Wanderers in December 2010.</ArticleFigure>
+  <p>
+    <P id="fmh646" /> did the same with 23 at Liverpool. <P id="egdp73" /> is the only player to reach 17 seasons in Germany,
+    and nobody has been listed in Bayern's 25 since he left in 2025.
+  </p>
+
+  <h2>Who is still going?</h2>
+  <p>
+    Two of them can still climb. <P id="r9bejv" /> has been Bayern's number 1 since 2011, and <P id="mw9dff" /> has had 16 at Mainz
+    for just as long. Bell rarely makes headlines outside Germany, but on this count he's level with Sergio Ramos and Marcelo. One more
+    season each would put the pair level with Carragher and Müller.
+  </p>
+  <p>
+    Giggs looks safe. To match him, Neuer and Bell would both need five more seasons after this one, and Neuer turned 40 in March.
+  </p>
+
+  <h2>Just outside the table</h2>
+  <p>These players have 15 seasons in one number at one club in our records:</p>
+  <ul>
+    {fifteens.map((s) => (
+      <li><PlayerLink player={s.player} />: number {s.number} at {s.team.name}{s.active ? ', and still going' : ''}</li>
+    ))}
+  </ul>
+
+  <Fragment slot="notes">
+    <p>
+      We counted the seasons in which a player is listed with the same number in a club's league squad, up to and including 2026–27,
+      which is still being played. Our records start when each league adopted squad numbers: 1993–94 in England, 1995–96 in Italy, Spain
+      and Germany, and 1996–97 in France. Some La Liga and Ligue 1 squads are missing, so a player there could have a longer
+      run than we show. Saint-Étienne's 2007–08 squad is one of them, which may have cost Loïc Perrin a place in the table.
+      Checked on 18 December 2026.
+    </p>
+  </Fragment>
+</ArticleLayout>

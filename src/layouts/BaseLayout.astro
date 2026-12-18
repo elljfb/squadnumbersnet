@@ -8,9 +8,13 @@ interface Props {
   /** Set false to show the title as-is (e.g. home page). */
   suffix?: boolean;
   noindex?: boolean;
+  /** Picture shown when the page is shared. Absolute URL; defaults to the logo. */
+  image?: string;
+  /** Open Graph type. */
+  type?: 'website' | 'article';
 }
 
-const { title, description = 'The football squad number database: every shirt number at every club, season by season.', suffix = true, noindex = false } = Astro.props;
+const { title, description = 'The football squad number database: every shirt number at every club, season by season.', suffix = true, noindex = false, image, type = 'website' } = Astro.props;
 const fullTitle = suffix ? `${title} | ${SITE_NAME}` : title;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const path = Astro.url.pathname;
@@ -21,6 +25,7 @@ const nav = [
   { href: '/teams/', label: 'Teams' },
   { href: '/players/', label: 'Players' },
   { href: '/numbers/', label: 'Numbers' },
+  { href: '/articles/', label: 'Articles' },
   { href: '/about/', label: 'About' },
 ];
 const year = new Date().getFullYear();
@@ -39,12 +44,12 @@ const year = new Date().getFullYear();
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#0a1a3a" />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={type} />
     <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={new URL('/logo.png', Astro.site)} />
+    <meta property="og:image" content={image ?? new URL('/logo.png', Astro.site)} />
     <meta name="twitter:card" content="summary_large_image" />
     {noindex && <meta name="robots" content="noindex" />}
     <slot name="head" />

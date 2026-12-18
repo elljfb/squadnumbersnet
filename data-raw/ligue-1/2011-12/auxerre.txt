@@ -3,11 +3,11 @@
 # collected: 2026-12-15 by scripts/collect-history.mjs
 # note: from French Wikipedia; wiki= links are the English articles it links to
 [squad]
-1|Jo-Gook Jung|FW|South Korea|wiki=Jung Jo-gook
-1|Maxime Bourgeois|FW|France|wiki=Maxime Bourgeois
+-|Jo-Gook Jung|FW|South Korea|wiki=Jung Jo-gook
+-|Maxime Bourgeois|FW|France|wiki=Maxime Bourgeois
 1|Olivier Sorin|GK|France|wiki=Olivier Sorin
-1|Steeven Langil|MF|France|wiki=Steeven Langil
-1|Willy Maeyens|GK|France
+-|Steeven Langil|MF|France|wiki=Steeven Langil
+-|Willy Maeyens|GK|France
 2|Cédric Hengbart|DF|France|wiki=Cédric Hengbart
 2|Vincent Acapandié|MF|France
 2|Yonathan Del Valle|FW|Venezuela|wiki=Yonathan Del Valle

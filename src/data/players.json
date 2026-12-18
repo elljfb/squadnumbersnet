@@ -1,12 +1,5 @@
 [
   {
-    "id": "249p5n",
-    "name": "20px",
-    "slug": "20px",
-    "nationality": "Unknown",
-    "position": "MF"
-  },
-  {
     "id": "escb5k",
     "name": "A. Briotti",
     "slug": "a-briotti",
@@ -317,7 +310,7 @@
     "name": "Aaron Zehnter",
     "slug": "aaron-zehnter",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Aaron Zehnter"
   },
   {
@@ -397,7 +390,7 @@
     "name": "Abdallahi Mahmoud",
     "slug": "abdallahi-mahmoud",
     "nationality": "Mauritania",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Abdallahi Mahmoud"
   },
   {
@@ -729,7 +722,7 @@
     "name": "Abdoul Razzagui Camara",
     "slug": "abdoul-camara",
     "nationality": "Guinea",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Abdoul Camara"
   },
   {
@@ -1034,7 +1027,7 @@
     "name": "Abeiku Quansah",
     "slug": "abeiku-quansah",
     "nationality": "Ghana",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Abeiku Quansah"
   },
   {
@@ -1382,7 +1375,7 @@
     "name": "Achraf Lazaar",
     "slug": "achraf-lazaar",
     "nationality": "Morocco",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Achraf Lazaar"
   },
   {
@@ -1462,7 +1455,7 @@
     "name": "Adam Bodzek",
     "slug": "adam-bodzek",
     "nationality": "Poland",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Adam Bodzek"
   },
   {
@@ -1994,7 +1987,7 @@
     "name": "Adam Willis",
     "slug": "adam-willis",
     "nationality": "England",
-    "position": "FW",
+    "position": "DF",
     "wiki": "Adam Willis (footballer)"
   },
   {
@@ -2063,6 +2056,13 @@
   },
   {
     "id": "dsavkp",
+    "name": "Adama Diakité",
+    "slug": "adama-diakite",
+    "nationality": "France",
+    "position": "FW"
+  },
+  {
+    "id": "js6j2n",
     "name": "Adama Diakité",
     "slug": "adama-diakite",
     "nationality": "France",
@@ -2183,7 +2183,7 @@
     "id": "f54jc3",
     "name": "Adeílson Pereira de Mello",
     "slug": "adeilson-pereira-de-mello",
-    "nationality": "Unknown",
+    "nationality": "Brazil",
     "position": "FW",
     "wiki": "Adeílson"
   },
@@ -2683,7 +2683,7 @@
     "name": "Adrián Embarba",
     "slug": "adri-embarba",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Adri Embarba"
   },
   {
@@ -3113,7 +3113,7 @@
     "id": "ds9rh5",
     "name": "Adrien Faviana",
     "slug": "adrien-faviana",
-    "nationality": "Unknown",
+    "nationality": "France",
     "position": "DF"
   },
   {
@@ -3129,7 +3129,7 @@
     "name": "Adrien Hunou",
     "slug": "adrien-hunou",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Adrien Hunou"
   },
   {
@@ -3137,7 +3137,7 @@
     "name": "Adrien Lebeau",
     "slug": "adrien-lebeau",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Adrien Lebeau"
   },
   {
@@ -3523,7 +3523,7 @@
     "name": "Ahmed Elmohamady",
     "slug": "ahmed-elmohamady",
     "nationality": "Egypt",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Ahmed Elmohamady"
   },
   {
@@ -3831,7 +3831,7 @@
     "name": "Aimo Stefano Diana",
     "slug": "aimo-diana",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Aimo Diana"
   },
   {
@@ -3847,7 +3847,7 @@
     "name": "Ainsley Maitland-Niles",
     "slug": "ainsley-maitland-niles",
     "nationality": "England",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Ainsley Maitland-Niles"
   },
   {
@@ -4036,7 +4036,7 @@
     "name": "Ajani Burchall",
     "slug": "ajani-burchall",
     "nationality": "Bermuda",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Ajani Burchall"
   },
   {
@@ -4568,7 +4568,7 @@
     "name": "Alan Rogers",
     "slug": "alan-rogers",
     "nationality": "England",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Alan Rogers (footballer, born 1977)"
   },
   {
@@ -4592,7 +4592,7 @@
     "name": "Alan Smith",
     "slug": "alan-smith",
     "nationality": "England",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Alan Smith (footballer, born 1980)"
   },
   {
@@ -4679,7 +4679,7 @@
     "name": "Alassane Pléa",
     "slug": "alassane-plea",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Alassane Pléa"
   },
   {
@@ -4711,7 +4711,7 @@
     "name": "Alban Joinel",
     "slug": "alban-joinel",
     "nationality": "France",
-    "position": "DF",
+    "position": "GK",
     "wiki": "Jean-Luc Joinel"
   },
   {
@@ -5134,7 +5134,7 @@
   },
   {
     "id": "z9vezb",
-    "name": "Alberto Di Chiara (II)",
+    "name": "Alberto Di Chiara",
     "slug": "alberto-di-chiara",
     "nationality": "Italy",
     "position": "DF",
@@ -5285,7 +5285,7 @@
     "name": "Alberto Lora",
     "slug": "alberto-lora",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Alberto Lora"
   },
   {
@@ -5872,7 +5872,7 @@
     "name": "Alejandro Gómez",
     "slug": "alejandro-gomez",
     "nationality": "Argentina",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Papu Gómez"
   },
   {
@@ -5882,6 +5882,13 @@
     "nationality": "Uruguay",
     "position": "DF",
     "wiki": "Alejandro González (Uruguayan footballer)"
+  },
+  {
+    "id": "7p9x78",
+    "name": "Alejandro González",
+    "slug": "alejandro-gonzalez",
+    "nationality": "Uruguay",
+    "position": "DF"
   },
   {
     "id": "sdat3x",
@@ -5928,7 +5935,7 @@
     "name": "Alejandro Pozo",
     "slug": "alejandro-pozo",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Alejandro Pozo"
   },
   {
@@ -6032,7 +6039,7 @@
     "name": "Aleksandar Ignjovski",
     "slug": "aleksandar-ignjovski",
     "nationality": "Serbia",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Aleksandar Ignjovski"
   },
   {
@@ -6190,7 +6197,7 @@
     "name": "Aleksandar Tonev",
     "slug": "aleksandar-tonev",
     "nationality": "Bulgaria",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Aleksandar Tonev"
   },
   {
@@ -6348,7 +6355,7 @@
     "name": "Alen Halilović",
     "slug": "alen-halilovic",
     "nationality": "Croatia",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Alen Halilović"
   },
   {
@@ -6706,7 +6713,7 @@
     "id": "z32499",
     "name": "Alessandro Cucciari",
     "slug": "alessandro-cucciari",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "MF",
     "wiki": "Alessandro Cucciari"
   },
@@ -7039,6 +7046,13 @@
     "nationality": "Italy",
     "position": "DF",
     "wiki": "Alessandro Marcandalli"
+  },
+  {
+    "id": "ps5z79",
+    "name": "Alessandro Marcandalli",
+    "slug": "alessandro-marcandalli",
+    "nationality": "Italy",
+    "position": "FW"
   },
   {
     "id": "2aw5dk",
@@ -7613,7 +7627,7 @@
     "name": "Alessio Manzoni",
     "slug": "alessio-manzoni",
     "nationality": "Italy",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Alessio Manzoni"
   },
   {
@@ -7857,7 +7871,7 @@
     "name": "Álex Blanco",
     "slug": "alex-blanco",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Álex Blanco (footballer, born 1998)"
   },
   {
@@ -7982,7 +7996,7 @@
     "name": "Álex Collado",
     "slug": "alex-collado",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Álex Collado"
   },
   {
@@ -8150,7 +8164,7 @@
     "name": "Alex Iwobi",
     "slug": "alex-iwobi",
     "nationality": "Nigeria",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Alex Iwobi"
   },
   {
@@ -8579,6 +8593,13 @@
     "name": "Álex Sánchez",
     "slug": "alex-sanchez",
     "nationality": "Spain",
+    "position": "FW"
+  },
+  {
+    "id": "j7sf3p",
+    "name": "Álex Sánchez",
+    "slug": "alex-sanchez",
+    "nationality": "Spain",
     "position": "MF"
   },
   {
@@ -8642,7 +8663,7 @@
     "name": "Álex Sola",
     "slug": "alex-sola",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "DF",
     "wiki": "Álex Sola"
   },
   {
@@ -8829,7 +8850,7 @@
     "name": "Alexander Esswein",
     "slug": "alexander-esswein",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Alexander Esswein"
   },
   {
@@ -9002,7 +9023,7 @@
     "name": "Alexander Meier",
     "slug": "alexander-meier",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Alexander Meier"
   },
   {
@@ -9359,7 +9380,7 @@
     "name": "Alexandre Lauray",
     "slug": "alexandre-lauray",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Alexandre Lauray"
   },
   {
@@ -9380,7 +9401,7 @@
   },
   {
     "id": "xvahxh",
-    "name": "Alexandre Martinović",
+    "name": "Alexandre Martinovic",
     "slug": "alexandre-martinovic",
     "nationality": "France",
     "position": "GK",
@@ -9588,7 +9609,7 @@
     "name": "Alexis Alégué",
     "slug": "alexis-alegue",
     "nationality": "Cameroon",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Alexis Alégué"
   },
   {
@@ -9636,7 +9657,7 @@
     "name": "Alexis Claude-Maurice",
     "slug": "alexis-claude-maurice",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Alexis Claude-Maurice"
   },
   {
@@ -10504,7 +10525,7 @@
     "name": "Alireza Jahanbakhsh",
     "slug": "alireza-jahanbakhsh",
     "nationality": "Iran",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Alireza Jahanbakhsh"
   },
   {
@@ -10568,7 +10589,7 @@
     "name": "Allan",
     "slug": "allan",
     "nationality": "Brazil",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Allan (footballer, born 1991)"
   },
   {
@@ -10889,14 +10910,6 @@
     "wiki": "Alun Armstrong (footballer)"
   },
   {
-    "id": "ca9hya",
-    "name": "Álvaro",
-    "slug": "alvaro",
-    "nationality": "Spain",
-    "position": "GK",
-    "wiki": "Álvaro Benito"
-  },
-  {
     "id": "wwxeye",
     "name": "Álvaro",
     "slug": "alvaro",
@@ -10943,6 +10956,14 @@
     "nationality": "Spain",
     "position": "MF",
     "wiki": "Álvaro Bastida"
+  },
+  {
+    "id": "ca9hya",
+    "name": "Álvaro Benito",
+    "slug": "alvaro",
+    "nationality": "Spain",
+    "position": "MF",
+    "wiki": "Álvaro Benito"
   },
   {
     "id": "6d5cxv",
@@ -11076,7 +11097,7 @@
     "name": "Álvaro Jiménez",
     "slug": "alvaro-jimenez",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Álvaro Jiménez (Spanish footballer)"
   },
   {
@@ -11236,7 +11257,7 @@
     "name": "Álvaro Vadillo",
     "slug": "alvaro-vadillo",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Álvaro Vadillo"
   },
   {
@@ -12527,7 +12548,7 @@
     "name": "André Hoffmann",
     "slug": "andre-hoffmann",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "André Hoffmann (footballer)"
   },
   {
@@ -12956,7 +12977,7 @@
     "name": "Andrea Colpani",
     "slug": "andrea-colpani",
     "nationality": "Italy",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Andrea Colpani"
   },
   {
@@ -13035,6 +13056,13 @@
     "nationality": "Italy",
     "position": "MF",
     "wiki": "Andrea D'Amico (footballer)"
+  },
+  {
+    "id": "yq6zvq",
+    "name": "Andrea D'Amico",
+    "slug": "andrea-damico",
+    "nationality": "Italy",
+    "position": "GK"
   },
   {
     "id": "ynfrfy",
@@ -13165,7 +13193,7 @@
     "name": "Andrea Gasbarroni",
     "slug": "andrea-gasbarroni",
     "nationality": "Italy",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Andrea Gasbarroni"
   },
   {
@@ -13424,6 +13452,13 @@
     "nationality": "Italy",
     "position": "DF",
     "wiki": "Andrea Natali"
+  },
+  {
+    "id": "4rzmen",
+    "name": "Andrea Natali",
+    "slug": "andrea-natali",
+    "nationality": "Italy",
+    "position": "GK"
   },
   {
     "id": "ernfqj",
@@ -14009,7 +14044,7 @@
     "name": "Andreas Ludwig",
     "slug": "andreas-ludwig",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Andreas Ludwig"
   },
   {
@@ -14286,7 +14321,7 @@
     "id": "tykjqz",
     "name": "Andrei Moțoc",
     "slug": "andrei-motoc",
-    "nationality": "MLD",
+    "nationality": "Moldova",
     "position": "DF",
     "wiki": "Andrei Motoc"
   },
@@ -14351,7 +14386,7 @@
     "name": "Andrejs Štolcers",
     "slug": "andrejs-stolcers",
     "nationality": "Latvia",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Andrejs Štolcers"
   },
   {
@@ -14776,7 +14811,7 @@
     "id": "vsy4vs",
     "name": "Andrias Edmundsson",
     "slug": "andrias-edmundsson",
-    "nationality": "FAR",
+    "nationality": "Faroe Islands",
     "position": "DF",
     "wiki": "Andrias Edmundsson"
   },
@@ -14857,7 +14892,7 @@
     "name": "Andros Townsend",
     "slug": "andros-townsend",
     "nationality": "England",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Andros Townsend"
   },
   {
@@ -15607,7 +15642,7 @@
     "name": "Ángel Di María",
     "slug": "angel-di-maria",
     "nationality": "Argentina",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Ángel Di María"
   },
   {
@@ -16219,7 +16254,7 @@
     "name": "Ante Čović",
     "slug": "ante-covic",
     "nationality": "Croatia",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Ante Covic"
   },
   {
@@ -16471,7 +16506,7 @@
     "name": "Anthony Knockaert",
     "slug": "anthony-knockaert",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Anthony Knockaert"
   },
   {
@@ -16737,6 +16772,13 @@
     "wiki": "Anthony Sichi"
   },
   {
+    "id": "d3s542",
+    "name": "Anthony Sirufo",
+    "slug": "anthony-sirufo",
+    "nationality": "France",
+    "position": "DF"
+  },
+  {
     "id": "9vef2y",
     "name": "Anthony Stokes",
     "slug": "anthony-stokes",
@@ -16813,7 +16855,7 @@
     "name": "Antoine Buron",
     "slug": "antoine-buron",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Antoine Buron"
   },
   {
@@ -17419,7 +17461,7 @@
     "name": "Antonio Di Gaudio",
     "slug": "antonio-di-gaudio",
     "nationality": "Italy",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Antonio Di Gaudio"
   },
   {
@@ -17708,7 +17750,7 @@
     "name": "Antonio Mazzotta",
     "slug": "antonio-mazzotta",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Antonio Mazzotta"
   },
   {
@@ -18029,7 +18071,7 @@
     "name": "Antonio Valencia",
     "slug": "antonio-valencia",
     "nationality": "Ecuador",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Antonio Valencia"
   },
   {
@@ -18125,7 +18167,7 @@
     "name": "Antoniu Roca",
     "slug": "antoniu-roca",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Antoniu Roca"
   },
   {
@@ -18196,7 +18238,7 @@
     "name": "Anuar",
     "slug": "anuar-tuhami",
     "nationality": "Morocco",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Anuar Tuhami"
   },
   {
@@ -18472,7 +18514,7 @@
     "name": "Ariel Ortega",
     "slug": "ariel-ortega",
     "nationality": "Argentina",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Ariel Ortega"
   },
   {
@@ -18488,7 +18530,7 @@
     "name": "Arif Ekin",
     "slug": "arif-ekin",
     "nationality": "Turkey",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Arif Ekin"
   },
   {
@@ -18828,7 +18870,7 @@
     "name": "Armenteros",
     "slug": "emiliano-armenteros",
     "nationality": "Argentina",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Emiliano Armenteros"
   },
   {
@@ -19389,7 +19431,7 @@
     "name": "Arthur Moses",
     "slug": "arthur-moses",
     "nationality": "Ghana",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Arthur Moses"
   },
   {
@@ -19407,6 +19449,13 @@
     "nationality": "Belgium",
     "position": "MF",
     "wiki": "Arthur Piedfort"
+  },
+  {
+    "id": "wgt9xt",
+    "name": "Arthur Tekendo",
+    "slug": "arthur-tekendo",
+    "nationality": "Cameroon",
+    "position": "MF"
   },
   {
     "id": "g7dzth",
@@ -19739,7 +19788,7 @@
     "name": "Ashley Young",
     "slug": "ashley-young",
     "nationality": "England",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Ashley Young"
   },
   {
@@ -19946,7 +19995,7 @@
     "name": "Athirson",
     "slug": "athirson",
     "nationality": "Brazil",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Athirson"
   },
   {
@@ -20405,7 +20454,7 @@
     "name": "Axel Tape",
     "slug": "axel-tape",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Axel Tape"
   },
   {
@@ -20624,7 +20673,7 @@
     "id": "9meyyn",
     "name": "Ayub Daud",
     "slug": "ayub-daud",
-    "nationality": "SOM",
+    "nationality": "Somalia",
     "position": "FW",
     "wiki": "Ayub Daud"
   },
@@ -20917,14 +20966,14 @@
     "name": "Baïssama Sankoh",
     "slug": "baissama-sankoh",
     "nationality": "Guinea",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Baïssama Sankoh"
   },
   {
     "id": "m2ch9g",
     "name": "Bajram Mustafa-Muzaqi",
     "slug": "bajram-mustafa-muzaqi",
-    "nationality": "Republic of Kosovo",
+    "nationality": "Kosovo",
     "position": "MF",
     "wiki": "Bajram Mustafa-Muzaqi"
   },
@@ -20973,7 +21022,7 @@
     "name": "Bakary Sako",
     "slug": "bakary-sako",
     "nationality": "Mali",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Bakary Sako"
   },
   {
@@ -21142,6 +21191,13 @@
     "nationality": "Romania",
     "position": "MF",
     "wiki": "Bănel Nicoliță"
+  },
+  {
+    "id": "7ttqwq",
+    "name": "Bangoura",
+    "slug": "bangoura",
+    "nationality": "Guinea",
+    "position": "DF"
   },
   {
     "id": "525qrg",
@@ -21446,7 +21502,7 @@
     "name": "Bartol Franjić",
     "slug": "bartol-franjic",
     "nationality": "Croatia",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Bartol Franjić"
   },
   {
@@ -22077,7 +22133,7 @@
     "name": "Ben Marshall",
     "slug": "ben-marshall",
     "nationality": "England",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Ben Marshall (footballer)"
   },
   {
@@ -22106,7 +22162,7 @@
     "id": "ks8jrs",
     "name": "Ben Old",
     "slug": "ben-old",
-    "nationality": "NZ",
+    "nationality": "New Zealand",
     "position": "FW",
     "wiki": "Ben Old"
   },
@@ -23018,7 +23074,7 @@
     "id": "sbvc69",
     "name": "Benni McCarthy",
     "slug": "benni-mccarthy",
-    "nationality": "SAF",
+    "nationality": "South Africa",
     "position": "FW",
     "wiki": "Benni McCarthy"
   },
@@ -23273,7 +23329,7 @@
     "name": "Bernard Allou",
     "slug": "bernard-allou",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Bernard Allou"
   },
   {
@@ -23883,7 +23939,7 @@
     "name": "Billal Brahimi",
     "slug": "billal-brahimi",
     "nationality": "Algeria",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Billal Brahimi"
   },
   {
@@ -23954,7 +24010,7 @@
     "name": "Billy Ketkeophomphone",
     "slug": "billy-ketkeophomphone",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Billy Ketkeophomphone"
   },
   {
@@ -23970,7 +24026,7 @@
     "name": "Billy McKinlay",
     "slug": "billy-mckinlay",
     "nationality": "Scotland",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Billy McKinlay"
   },
   {
@@ -24413,7 +24469,7 @@
     "name": "Bobby Howe",
     "slug": "bobby-howe",
     "nationality": "England",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Bobby Howe (footballer, born 1973)"
   },
   {
@@ -25465,7 +25521,7 @@
     "name": "Brandon Soppy",
     "slug": "brandon-soppy",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Brandon Soppy"
   },
   {
@@ -26693,7 +26749,7 @@
     "name": "Bryan Bergougnoux",
     "slug": "bryan-bergougnoux",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Bryan Bergougnoux"
   },
   {
@@ -27647,7 +27703,7 @@
     "id": "zmqtkg",
     "name": "Candeloro Roberto Assenzio",
     "slug": "candeloro-roberto-assenzio",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "MF"
   },
   {
@@ -27688,14 +27744,6 @@
     "nationality": "Angola",
     "position": "MF",
     "wiki": "Capita (footballer)"
-  },
-  {
-    "id": "x6fc43",
-    "name": "captain",
-    "slug": "c",
-    "nationality": "Germany",
-    "position": "MF",
-    "wiki": "Captain (association football)"
   },
   {
     "id": "2zhz6q",
@@ -27915,7 +27963,7 @@
     "name": "Carlão",
     "slug": "carlao",
     "nationality": "Brazil",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Carlão (footballer, born January 1986)"
   },
   {
@@ -28624,7 +28672,7 @@
     "name": "Carlos Gurpegi",
     "slug": "carlos-gurpegui",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Carlos Gurpegui"
   },
   {
@@ -28857,6 +28905,13 @@
     "nationality": "Spain",
     "position": "MF",
     "wiki": "Carlos Ramos García"
+  },
+  {
+    "id": "gkzj7k",
+    "name": "Carlos Ramos",
+    "slug": "carlos-ramos",
+    "nationality": "Spain",
+    "position": "MF"
   },
   {
     "id": "hfscse",
@@ -29109,7 +29164,7 @@
     "name": "Carmine Gautieri",
     "slug": "carmine-gautieri",
     "nationality": "Italy",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Carmine Gautieri"
   },
   {
@@ -29231,7 +29286,7 @@
     "name": "Carsten Ramelow",
     "slug": "carsten-ramelow",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Carsten Ramelow"
   },
   {
@@ -29255,7 +29310,7 @@
     "name": "Carsten Wolters",
     "slug": "carsten-wolters",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Carsten Wolters"
   },
   {
@@ -30374,7 +30429,7 @@
     "name": "Charles Devineau",
     "slug": "charles-devineau",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Charles Devineau"
   },
   {
@@ -30414,7 +30469,7 @@
     "name": "Charles N'Zogbia",
     "slug": "charles-nzogbia",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Charles N'Zogbia"
   },
   {
@@ -30655,6 +30710,13 @@
     "wiki": "Charlie Ward (footballer)"
   },
   {
+    "id": "xjqyft",
+    "name": "Charlie Ward",
+    "slug": "charlie-ward",
+    "nationality": "England",
+    "position": "MF"
+  },
+  {
     "id": "rkhdqs",
     "name": "Charlison Benschop",
     "slug": "charlison-benschop",
@@ -30893,7 +30955,7 @@
     "name": "Cheikh Tidiane Sabaly",
     "slug": "cheikh-sabaly",
     "nationality": "Senegal",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Cheikh Sabaly"
   },
   {
@@ -31050,7 +31112,7 @@
     "name": "Chiedozie Ogbene",
     "slug": "chiedozie-ogbene",
     "nationality": "Republic of Ireland",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Chiedozie Ogbene"
   },
   {
@@ -32074,7 +32136,7 @@
     "id": "q37tjw",
     "name": "Christian Cesaretti",
     "slug": "christian-cesaretti",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "FW",
     "wiki": "Cristian Cesaretti"
   },
@@ -32149,19 +32211,11 @@
     "wiki": "Christian Demirtaş"
   },
   {
-    "id": "w363py",
-    "name": "Christian Derflinger",
-    "slug": "christian-derflinger",
-    "nationality": "Austria",
-    "position": "MF",
-    "wiki": "Christian Derflinger"
-  },
-  {
     "id": "by9734",
     "name": "Christian Díaz",
     "slug": "christian-diaz",
     "nationality": "Argentina",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Christian Díaz"
   },
   {
@@ -32325,7 +32379,7 @@
     "name": "Christian Groß",
     "slug": "christian-gross",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Christian Groß"
   },
   {
@@ -32404,7 +32458,7 @@
     "name": "Christian Karembeu",
     "slug": "christian-karembeu",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Christian Karembeu"
   },
   {
@@ -32419,7 +32473,7 @@
     "id": "mtqe5c",
     "name": "Christian Kinkela",
     "slug": "christian-kinkela",
-    "nationality": "RDC",
+    "nationality": "DR Congo",
     "position": "MF",
     "wiki": "Christian Kinkela"
   },
@@ -32476,7 +32530,7 @@
     "name": "Christian Lell",
     "slug": "christian-lell",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Christian Lell"
   },
   {
@@ -32727,7 +32781,7 @@
     "name": "Christian Rahn",
     "slug": "christian-rahn",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Christian Rahn"
   },
   {
@@ -32992,7 +33046,7 @@
     "name": "Christian Ziege",
     "slug": "christian-ziege",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Christian Ziege"
   },
   {
@@ -33594,7 +33648,7 @@
     "name": "Christopher Nkunku",
     "slug": "christopher-nkunku",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Christopher Nkunku"
   },
   {
@@ -34192,7 +34246,7 @@
     "id": "xeqk44",
     "name": "Claudio Coralli",
     "slug": "claudio-coralli",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "FW",
     "wiki": "Claudio Coralli"
   },
@@ -34414,7 +34468,7 @@
     "name": "Claudiu Keserü",
     "slug": "claudiu-keseru",
     "nationality": "Romania",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Claudiu Keșerü"
   },
   {
@@ -34486,7 +34540,7 @@
     "name": "Claus Thomsen",
     "slug": "claus-thomsen",
     "nationality": "Denmark",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Claus Thomsen"
   },
   {
@@ -34534,7 +34588,7 @@
     "name": "Clemens Fritz",
     "slug": "clemens-fritz",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Clemens Fritz"
   },
   {
@@ -34868,7 +34922,7 @@
     "name": "Cole Campbell",
     "slug": "cole-campbell",
     "nationality": "United States",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Cole Campbell"
   },
   {
@@ -35035,7 +35089,7 @@
     "name": "Collin Benjamin",
     "slug": "collin-benjamin",
     "nationality": "Namibia",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Collin Benjamin"
   },
   {
@@ -35563,8 +35617,15 @@
     "name": "Costinha",
     "slug": "costinha",
     "nationality": "Portugal",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Costinha"
+  },
+  {
+    "id": "9p2fv4",
+    "name": "Costinha",
+    "slug": "costinha",
+    "nationality": "Portugal",
+    "position": "DF"
   },
   {
     "id": "chqfhw",
@@ -36062,7 +36123,7 @@
     "name": "Cristian Hidalgo",
     "slug": "cristian",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Cristian Hidalgo"
   },
   {
@@ -36355,7 +36416,7 @@
     "name": "Cristiano Lombardi",
     "slug": "cristiano-lombardi",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Cristiano Lombardi"
   },
   {
@@ -36712,7 +36773,7 @@
     "name": "Cyril Rool",
     "slug": "cyril-rool",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Cyril Rool"
   },
   {
@@ -36964,7 +37025,7 @@
     "name": "Dale Stephens",
     "slug": "dale-stephens",
     "nationality": "England",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Dale Stephens (footballer)"
   },
   {
@@ -37383,7 +37444,7 @@
     "id": "gztz8s",
     "name": "Damir Stojak",
     "slug": "damir-stojak",
-    "nationality": "Serbia e Montenegro",
+    "nationality": "Serbia and Montenegro",
     "position": "FW",
     "wiki": "Damir Stojak"
   },
@@ -37655,7 +37716,7 @@
     "name": "Dani Bouzas",
     "slug": "dani-bouzas",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Dani Bouzas"
   },
   {
@@ -38258,7 +38319,7 @@
     "name": "Daniel Borimirov",
     "slug": "daniel-borimirov",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Daniel Borimirov"
   },
   {
@@ -39101,14 +39162,6 @@
     "wiki": "Daniel Wass"
   },
   {
-    "id": "tjfb5t",
-    "name": "Daniel Wein",
-    "slug": "daniel-wein",
-    "nationality": "Germany",
-    "position": "DF",
-    "wiki": "Daniel Wein"
-  },
-  {
     "id": "v2s9xx",
     "name": "Daniel Yáñez",
     "slug": "daniel-yanez",
@@ -39144,7 +39197,7 @@
     "id": "kkdqdv",
     "name": "Daniele Adani",
     "slug": "daniele-adani",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF",
     "wiki": "Daniele Adani"
   },
@@ -39168,7 +39221,7 @@
     "id": "hpvg3z",
     "name": "Daniele Balli",
     "slug": "daniele-balli",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "GK",
     "wiki": "Daniele Balli"
   },
@@ -39238,7 +39291,7 @@
     "id": "vbsx7h",
     "name": "Daniele Buzzegoli",
     "slug": "daniele-buzzegoli",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "MF",
     "wiki": "Daniele Buzzegoli"
   },
@@ -39781,7 +39834,7 @@
     "name": "Danilo Pereira",
     "slug": "danilo-pereira",
     "nationality": "Portugal",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Danilo Pereira"
   },
   {
@@ -41677,7 +41730,7 @@
     "id": "9qfpcy",
     "name": "David Cardoso",
     "slug": "david-cardoso",
-    "nationality": "MAC",
+    "nationality": "Macau",
     "position": "DF",
     "wiki": "David Cardoso"
   },
@@ -42247,7 +42300,7 @@
     "name": "David Hillier",
     "slug": "david-hillier",
     "nationality": "England",
-    "position": "DF",
+    "position": "MF",
     "wiki": "David Hillier"
   },
   {
@@ -42571,7 +42624,7 @@
     "name": "David López",
     "slug": "david-lopez",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "David López (footballer, born 1989)"
   },
   {
@@ -43544,7 +43597,7 @@
     "id": "y52zqc",
     "name": "Davide Arigò",
     "slug": "davide-arigo",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "MF"
   },
   {
@@ -43748,7 +43801,7 @@
     "name": "Davide Di Gennaro",
     "slug": "davide-di-gennaro",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Davide Di Gennaro"
   },
   {
@@ -44291,7 +44344,7 @@
     "name": "Davor Vugrinec",
     "slug": "davor-vugrinec",
     "nationality": "Croatia",
-    "position": "DF",
+    "position": "FW",
     "wiki": "Davor Vugrinec"
   },
   {
@@ -44734,7 +44787,7 @@
     "name": "Dejan Kulusevski",
     "slug": "dejan-kulusevski",
     "nationality": "Sweden",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Dejan Kulusevski"
   },
   {
@@ -44742,7 +44795,7 @@
     "name": "Dejan Lazarević",
     "slug": "dejan-lazarevic",
     "nationality": "Slovenia",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Dejan Lazarević (footballer)"
   },
   {
@@ -44923,7 +44976,7 @@
     "name": "Delron Buckley",
     "slug": "delron-buckley",
     "nationality": "South Africa",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Delron Buckley"
   },
   {
@@ -44963,7 +45016,7 @@
     "name": "Demarai Gray",
     "slug": "demarai-gray",
     "nationality": "Jamaica",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Demarai Gray"
   },
   {
@@ -45243,14 +45296,6 @@
     "wiki": "Denis Odoi"
   },
   {
-    "id": "4h3msa",
-    "name": "Denis Perger",
-    "slug": "denis-perger",
-    "nationality": "Slovenia",
-    "position": "DF",
-    "wiki": "Denis Perger"
-  },
-  {
     "id": "zdpp2v",
     "name": "Denis Petrić",
     "slug": "denis-petric",
@@ -45518,14 +45563,6 @@
     "nationality": "Denmark",
     "position": "DF",
     "wiki": "Dennis Cagara"
-  },
-  {
-    "id": "egm5n6",
-    "name": "Dennis Chessa",
-    "slug": "dennis-chessa",
-    "nationality": "Germany",
-    "position": "MF",
-    "wiki": "Dennis Chessa"
   },
   {
     "id": "w8zg2v",
@@ -46100,7 +46137,7 @@
     "name": "Devante Parker",
     "slug": "devante-parker",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Devante Parker"
   },
   {
@@ -46314,13 +46351,6 @@
     "nationality": "Brazil",
     "position": "GK",
     "wiki": "Dida (footballer, born 1973)"
-  },
-  {
-    "id": "zb6zp6",
-    "name": "Dida",
-    "slug": "dida",
-    "nationality": "brasil",
-    "position": "GK"
   },
   {
     "id": "8zme7c",
@@ -46875,7 +46905,7 @@
     "name": "Diego Laxalt",
     "slug": "diego-laxalt",
     "nationality": "Uruguay",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Diego Laxalt"
   },
   {
@@ -48472,7 +48502,7 @@
     "name": "Domenico Morfeo",
     "slug": "domenico-morfeo",
     "nationality": "Italy",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Domenico Morfeo"
   },
   {
@@ -48702,7 +48732,7 @@
     "name": "Dominik Kohr",
     "slug": "dominik-kohr",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Dominik Kohr"
   },
   {
@@ -49506,7 +49536,7 @@
     "name": "Duncan Watmore",
     "slug": "duncan-watmore",
     "nationality": "England",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Duncan Watmore"
   },
   {
@@ -49657,7 +49687,7 @@
     "name": "Dwight Yorke",
     "slug": "dwight-yorke",
     "nationality": "Trinidad and Tobago",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Dwight Yorke"
   },
   {
@@ -50068,7 +50098,7 @@
     "name": "Eden Hazard",
     "slug": "eden-hazard",
     "nationality": "Belgium",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Eden Hazard"
   },
   {
@@ -50315,7 +50345,7 @@
     "name": "Edimilson Fernandes",
     "slug": "edimilson-fernandes",
     "nationality": "Switzerland",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Edimilson Fernandes"
   },
   {
@@ -50409,7 +50439,7 @@
     "id": "hsacb3",
     "name": "Ednilson",
     "slug": "ednilson",
-    "nationality": "Guinea Bissau",
+    "nationality": "Guinea-Bissau",
     "position": "MF",
     "wiki": "Ednilson"
   },
@@ -50567,7 +50597,7 @@
     "name": "Edon Zhegrova",
     "slug": "edon-zhegrova",
     "nationality": "Kosovo",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Edon Zhegrova"
   },
   {
@@ -51185,7 +51215,7 @@
     "name": "El Hadji Diouf",
     "slug": "el-hadji-diouf",
     "nationality": "Senegal",
-    "position": "MF",
+    "position": "FW",
     "wiki": "El Hadji Diouf"
   },
   {
@@ -51543,7 +51573,7 @@
     "name": "Eliesse Ben Seghir",
     "slug": "eliesse-ben-seghir",
     "nationality": "Morocco",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Eliesse Ben Seghir"
   },
   {
@@ -51662,7 +51692,7 @@
     "name": "Eliseu",
     "slug": "eliseu",
     "nationality": "Portugal",
-    "position": "DF",
+    "position": "FW",
     "wiki": "Eliseu"
   },
   {
@@ -52579,7 +52609,7 @@
     "name": "Emiliano Buendía",
     "slug": "emiliano-buendia",
     "nationality": "Argentina",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Emiliano Buendía"
   },
   {
@@ -52649,7 +52679,7 @@
     "name": "Emiliano Rigoni",
     "slug": "emiliano-rigoni",
     "nationality": "Argentina",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Emiliano Rigoni"
   },
   {
@@ -52918,7 +52948,7 @@
     "name": "Emmanuel Eboué",
     "slug": "emmanuel-eboue",
     "nationality": "Ivory Coast",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Emmanuel Eboué"
   },
   {
@@ -54004,7 +54034,7 @@
     "name": "Eren Dinkçi",
     "slug": "eren-dinkci",
     "nationality": "Turkey",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Eren Dinkçi"
   },
   {
@@ -54078,6 +54108,14 @@
     "nationality": "France",
     "position": "DF",
     "wiki": "Eric Bocat"
+  },
+  {
+    "id": "zckzba",
+    "name": "Éric Boniface",
+    "slug": "eric-boniface",
+    "nationality": "France",
+    "position": "DF",
+    "wiki": "Éric Boniface"
   },
   {
     "id": "f5djv5",
@@ -54283,7 +54321,7 @@
     "name": "Éric Rabésandratana",
     "slug": "eric-rabesandratana",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Éric Rabésandratana"
   },
   {
@@ -54480,7 +54518,7 @@
     "id": "k67k7m",
     "name": "Erik Jendrišek",
     "slug": "erik-jendrisek",
-    "nationality": "Slovakia",
+    "nationality": "Slovenia",
     "position": "FW",
     "wiki": "Erik Jendrišek"
   },
@@ -55012,7 +55050,7 @@
     "name": "Esteban Nicolás González",
     "slug": "esteban-gonzalez",
     "nationality": "Argentina",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Esteban González (footballer, born 1978)"
   },
   {
@@ -55060,7 +55098,7 @@
     "name": "Ethan Ampadu",
     "slug": "ethan-ampadu",
     "nationality": "Wales",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Ethan Ampadu"
   },
   {
@@ -55138,7 +55176,7 @@
     "name": "Ethan Nwaneri",
     "slug": "ethan-nwaneri",
     "nationality": "England",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Ethan Nwaneri"
   },
   {
@@ -55196,13 +55234,6 @@
     "nationality": "England",
     "position": "GK",
     "wiki": "Etienne Green"
-  },
-  {
-    "id": "mm6zfm",
-    "name": "Etienne Scholz",
-    "slug": "etienne-scholz",
-    "nationality": "Switzerland",
-    "position": "MF"
   },
   {
     "id": "77t9p7",
@@ -55675,7 +55706,7 @@
     "name": "Ezequiel Schelotto",
     "slug": "ezequiel-schelotto",
     "nationality": "Italy",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Ezequiel Schelotto"
   },
   {
@@ -55777,7 +55808,7 @@
     "name": "Fabián Canobbio",
     "slug": "fabian-canobbio",
     "nationality": "Uruguay",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Fabián Canobbio"
   },
   {
@@ -55857,7 +55888,7 @@
     "name": "Fabian Johnson",
     "slug": "fabian-johnson",
     "nationality": "United States",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Fabian Johnson"
   },
   {
@@ -56086,7 +56117,7 @@
     "name": "Fabiano",
     "slug": "fabiano",
     "nationality": "Brazil",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Fabiano (footballer, born 1982)"
   },
   {
@@ -56235,7 +56266,7 @@
     "name": "Fabien Lavoyer",
     "slug": "fabien-lavoyer",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Fabien Lavoyer"
   },
   {
@@ -56572,7 +56603,7 @@
     "name": "Fabio Firmani",
     "slug": "fabio-firmani",
     "nationality": "Italy",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Fabio Firmani"
   },
   {
@@ -56973,7 +57004,7 @@
     "name": "Fabrice Fiorèse",
     "slug": "fabrice-fiorese",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Fabrice Fiorèse"
   },
   {
@@ -56988,7 +57019,7 @@
     "name": "Fabrice Hartmann",
     "slug": "fabrice-hartmann",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Fabrice Hartmann"
   },
   {
@@ -57083,7 +57114,7 @@
     "id": "btj68d",
     "name": "Fabrizio Amendola",
     "slug": "fabrizio-amendola",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF"
   },
   {
@@ -57145,7 +57176,7 @@
     "id": "qvfct4",
     "name": "Fabrizio Ficini",
     "slug": "fabrizio-ficini",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "MF",
     "wiki": "Fabrizio Ficini"
   },
@@ -57383,7 +57414,7 @@
     "name": "Faik Sakar",
     "slug": "faik-sakar",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Faik Sakar"
   },
   {
@@ -57581,7 +57612,7 @@
     "name": "Faride Alidou",
     "slug": "faride-alidou",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Faride Alidou"
   },
   {
@@ -57911,7 +57942,7 @@
     "name": "Federico Bernardeschi",
     "slug": "federico-bernardeschi",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Federico Bernardeschi"
   },
   {
@@ -58463,7 +58494,7 @@
     "id": "786s65",
     "name": "Felice Piccolo",
     "slug": "felice-piccolo",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF",
     "wiki": "Felice Piccolo"
   },
@@ -58471,7 +58502,7 @@
     "id": "ef79kf",
     "name": "Felice Prevete",
     "slug": "felice-prevete",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "MF"
   },
   {
@@ -58526,7 +58557,7 @@
     "name": "Felipe Anderson",
     "slug": "felipe-anderson",
     "nationality": "Brazil",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Felipe Anderson"
   },
   {
@@ -59002,7 +59033,7 @@
     "name": "Férébory Doré",
     "slug": "ferebory-dore",
     "nationality": "Congo",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Férébory Doré"
   },
   {
@@ -59140,6 +59171,13 @@
     "wiki": "Fernando (footballer, born 1992)"
   },
   {
+    "id": "b4nz7e",
+    "name": "Fernando",
+    "slug": "fernando",
+    "nationality": "Brazil",
+    "position": "DF"
+  },
+  {
     "id": "hvsncq",
     "name": "Fernando Abreu",
     "slug": "fernando-abreu",
@@ -59271,7 +59309,7 @@
     "name": "Fernando Forestieri",
     "slug": "fernando-forestieri",
     "nationality": "Argentina",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Fernando Forestieri"
   },
   {
@@ -59327,7 +59365,7 @@
     "name": "Fernando Marqués",
     "slug": "fernando-marques",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Fernando Marqués"
   },
   {
@@ -59535,7 +59573,7 @@
     "name": "Fernando Vega",
     "slug": "fernando-vega",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Fernando Vega (footballer, born 1984)"
   },
   {
@@ -59876,7 +59914,7 @@
     "name": "Filip Trojan",
     "slug": "filip-trojan",
     "nationality": "Czech Republic",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Filip Trojan"
   },
   {
@@ -59988,7 +60026,7 @@
     "name": "Filippo Costa",
     "slug": "filippo-costa",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Filippo Costa"
   },
   {
@@ -60122,7 +60160,7 @@
     "id": "ts5ggf",
     "name": "Filippo Moia",
     "slug": "filippo-moia",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF"
   },
   {
@@ -60397,7 +60435,7 @@
     "name": "Fitzroy Simpson",
     "slug": "fitzroy-simpson",
     "nationality": "Jamaica",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Fitzroy Simpson"
   },
   {
@@ -61082,7 +61120,7 @@
     "name": "Florian Thauvin",
     "slug": "florian-thauvin",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Florian Thauvin"
   },
   {
@@ -61162,7 +61200,7 @@
     "name": "Floyd Ayité",
     "slug": "floyd-ayite",
     "nationality": "Togo",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Floyd Ayité"
   },
   {
@@ -61311,7 +61349,7 @@
     "name": "Fousseni Diabaté",
     "slug": "fousseni-diabate",
     "nationality": "Mali",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Fousseni Diabaté"
   },
   {
@@ -61495,7 +61533,7 @@
     "name": "França",
     "slug": "franca",
     "nationality": "Brazil",
-    "position": "MF",
+    "position": "FW",
     "wiki": "França (footballer, born 1976)"
   },
   {
@@ -62036,7 +62074,7 @@
     "name": "Francesco Modesto",
     "slug": "francesco-modesto",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Francesco Modesto"
   },
   {
@@ -62076,7 +62114,7 @@
     "name": "Francesco Palmieri",
     "slug": "francesco-palmieri",
     "nationality": "Italy",
-    "position": "GK",
+    "position": "FW",
     "wiki": "Francesco Palmieri (footballer)"
   },
   {
@@ -62460,7 +62498,7 @@
     "name": "Francis Llacer",
     "slug": "francis-llacer",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Francis Llacer"
   },
   {
@@ -62609,7 +62647,7 @@
     "name": "Francisco Jémez Martín",
     "slug": "paco-jemez",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "DF",
     "wiki": "Paco Jémez"
   },
   {
@@ -63190,6 +63228,14 @@
     "wiki": "Franco Russo"
   },
   {
+    "id": "jk6mrz",
+    "name": "Franco Sebastian Sosa",
+    "slug": "franco-sebastian-sosa",
+    "nationality": "Argentina",
+    "position": "DF",
+    "wiki": "Franco Sosa (footballer, born 1981)"
+  },
+  {
     "id": "jp8ah5",
     "name": "Franco Semioli",
     "slug": "franco-semioli",
@@ -63218,7 +63264,7 @@
     "name": "Franco Vázquez",
     "slug": "franco-vazquez",
     "nationality": "Argentina",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Franco Vázquez"
   },
   {
@@ -63242,7 +63288,7 @@
     "name": "François Bellugou",
     "slug": "francois-bellugou",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "François Bellugou"
   },
   {
@@ -63320,7 +63366,7 @@
     "name": "François Mughe",
     "slug": "francois-regis-mughe",
     "nationality": "Cameroon",
-    "position": "MF",
+    "position": "FW",
     "wiki": "François Mughe"
   },
   {
@@ -63665,7 +63711,7 @@
     "name": "Frankie Hejduk",
     "slug": "frankie-hejduk",
     "nationality": "United States",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Frankie Hejduk"
   },
   {
@@ -64067,7 +64113,7 @@
     "name": "Frédéric Mendy",
     "slug": "frederic-mendy",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Frédéric Mendy (footballer, born 1973)"
   },
   {
@@ -64099,7 +64145,7 @@
     "name": "Frédéric Nimani",
     "slug": "frederic-nimani",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Frédéric Nimani"
   },
   {
@@ -64825,7 +64871,7 @@
     "name": "Gabriel Strefezza",
     "slug": "espeto",
     "nationality": "Brazil",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Gabriel Strefezza"
   },
   {
@@ -66744,7 +66790,7 @@
     "name": "Gennaro Scarlato",
     "slug": "gennaro-scarlato",
     "nationality": "Italy",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Gennaro Scarlato"
   },
   {
@@ -66776,7 +66822,7 @@
     "name": "Genrïx Şmïdtgal'",
     "slug": "heinrich-schmidtgal",
     "nationality": "Kazakhstan",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Heinrich Schmidtgal"
   },
   {
@@ -66784,7 +66830,7 @@
     "name": "Geoff Cameron",
     "slug": "geoff-cameron",
     "nationality": "United States",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Geoff Cameron"
   },
   {
@@ -67155,7 +67201,7 @@
     "id": "bpbg7d",
     "name": "Georges Gope-Fenepej",
     "slug": "georges-gope-fenepej",
-    "nationality": "Nouvelle-Calédonie",
+    "nationality": "New Caledonia",
     "position": "FW",
     "wiki": "Georges Gope-Fenepej"
   },
@@ -67684,7 +67730,7 @@
     "name": "Germán Valera",
     "slug": "german-valera",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Germán Valera"
   },
   {
@@ -67708,7 +67754,7 @@
     "name": "Gernot Plassnegger",
     "slug": "gernot-plassnegger",
     "nationality": "Austria",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Gernot Plassnegger"
   },
   {
@@ -67883,7 +67929,7 @@
     "name": "Gheorghe Popescu",
     "slug": "gheorghe-popescu",
     "nationality": "Romania",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Gheorghe Popescu"
   },
   {
@@ -67974,7 +68020,7 @@
     "name": "Giacomo Calò",
     "slug": "giacomo-calo",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Giacomo Calò"
   },
   {
@@ -68294,7 +68340,7 @@
     "name": "Giandomenico Mesto",
     "slug": "giandomenico-mesto",
     "nationality": "Italy",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Giandomenico Mesto"
   },
   {
@@ -68762,7 +68808,7 @@
     "name": "Gianluigi Lentini",
     "slug": "gianluigi-lentini",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Gianluigi Lentini"
   },
   {
@@ -69052,7 +69098,7 @@
     "name": "Gil Dias",
     "slug": "gil-dias",
     "nationality": "Portugal",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Gil Dias"
   },
   {
@@ -69870,7 +69916,7 @@
     "name": "Giovanni Pasquale",
     "slug": "giovanni-pasquale",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Giovanni Pasquale"
   },
   {
@@ -70064,7 +70110,7 @@
     "name": "Giuliano Simeone",
     "slug": "giuliano-simeone",
     "nationality": "Argentina",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Giuliano Simeone"
   },
   {
@@ -70502,7 +70548,7 @@
     "id": "4y74gx",
     "name": "Giuseppe Oliva",
     "slug": "giuseppe-oliva",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF"
   },
   {
@@ -70573,7 +70619,7 @@
     "id": "3n2s3h",
     "name": "Giuseppe Santoro",
     "slug": "giuseppe-santoro",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "GK"
   },
   {
@@ -70625,6 +70671,13 @@
   },
   {
     "id": "5f33sr",
+    "name": "Giuseppe Toscano",
+    "slug": "giuseppe-toscano",
+    "nationality": "Italy",
+    "position": "MF"
+  },
+  {
+    "id": "g73rma",
     "name": "Giuseppe Toscano",
     "slug": "giuseppe-toscano",
     "nationality": "Italy",
@@ -70978,6 +71031,13 @@
     "nationality": "Spain",
     "position": "DF",
     "wiki": "Gonzalo Pereira"
+  },
+  {
+    "id": "ey6g8a",
+    "name": "Gonzalo",
+    "slug": "gonzalo",
+    "nationality": "Spain",
+    "position": "MF"
   },
   {
     "id": "7kzf3r",
@@ -71705,7 +71765,7 @@
     "name": "Greg Halford",
     "slug": "greg-halford",
     "nationality": "England",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Greg Halford"
   },
   {
@@ -71893,7 +71953,7 @@
     "id": "qq966z",
     "name": "Grégory Campi",
     "slug": "gregory-campi",
-    "nationality": "MCO",
+    "nationality": "Monaco",
     "position": "MF",
     "wiki": "Grégory Campi"
   },
@@ -71942,7 +72002,7 @@
     "name": "Grégory Leca",
     "slug": "gregory-leca",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Grégory Leca"
   },
   {
@@ -72052,7 +72112,7 @@
     "id": "9jhkzk",
     "name": "Grenddy Perozo",
     "slug": "grenddy-perozo",
-    "nationality": "Vénézuéla",
+    "nationality": "Venezuela",
     "position": "DF",
     "wiki": "Grenddy Perozo"
   },
@@ -72414,6 +72474,13 @@
     "wiki": "Guillaume Dietsch"
   },
   {
+    "id": "cm9m8b",
+    "name": "Guillaume Gégousse",
+    "slug": "guillaume-gegousse",
+    "nationality": "France",
+    "position": "DF"
+  },
+  {
     "id": "tybd54",
     "name": "Guillaume Gigliotti",
     "slug": "guillaume-gigliotti",
@@ -72450,7 +72517,7 @@
     "name": "Guillaume Lacour",
     "slug": "guillaume-lacour",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Guillaume Lacour"
   },
   {
@@ -72497,7 +72564,7 @@
     "name": "Guillaume Norbert",
     "slug": "guillaume-norbert",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Guillaume Norbert"
   },
   {
@@ -73287,7 +73354,7 @@
     "name": "Hakim El Bounadi",
     "slug": "hakim-el-bounadi",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Hakim El Bounadi"
   },
   {
@@ -73351,7 +73418,7 @@
     "name": "Halil Altıntop",
     "slug": "halil-altintop",
     "nationality": "Turkey",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Halil Altıntop"
   },
   {
@@ -73574,7 +73641,7 @@
     "id": "nphv5f",
     "name": "Han Kwang-song",
     "slug": "han-kwang-song",
-    "nationality": "PRK",
+    "nationality": "North Korea",
     "position": "FW",
     "wiki": "Han Kwang-song"
   },
@@ -74012,7 +74079,7 @@
     "name": "Harry Kewell",
     "slug": "harry-kewell",
     "nationality": "Australia",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Harry Kewell"
   },
   {
@@ -74068,7 +74135,7 @@
     "name": "Harry Wilson",
     "slug": "harry-wilson",
     "nationality": "Wales",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Harry Wilson (footballer, born 1997)"
   },
   {
@@ -74100,7 +74167,7 @@
     "name": "Harvey Barnes",
     "slug": "harvey-barnes",
     "nationality": "England",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Harvey Barnes"
   },
   {
@@ -74201,7 +74268,7 @@
     "name": "Hassan Ahamada",
     "slug": "hassan-ahamada",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Hassan Ahamada"
   },
   {
@@ -74312,7 +74379,7 @@
     "name": "Håvard Nordtveit",
     "slug": "havard-nordtveit",
     "nationality": "Norway",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Håvard Nordtveit"
   },
   {
@@ -74366,7 +74433,7 @@
     "name": "Hazem Emam",
     "slug": "hazem-emam",
     "nationality": "Egypt",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Hazem Emam"
   },
   {
@@ -74518,7 +74585,7 @@
     "name": "Heiko Gerber",
     "slug": "heiko-gerber",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Heiko Gerber"
   },
   {
@@ -74749,7 +74816,7 @@
     "name": "Hendrik Hahne",
     "slug": "hendrik-hahne",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Hendrik Hahne"
   },
   {
@@ -75119,7 +75186,7 @@
     "name": "Henry Onyekuru",
     "slug": "henry-onyekuru",
     "nationality": "Nigeria",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Henry Onyekuru"
   },
   {
@@ -75268,7 +75335,7 @@
     "name": "Hernán Pérez",
     "slug": "hernan-perez",
     "nationality": "Paraguay",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Hernán Pérez (footballer, born 1989)"
   },
   {
@@ -75459,7 +75526,7 @@
     "name": "Hicham Mahou",
     "slug": "hicham-mahou",
     "nationality": "France",
-    "position": "DF",
+    "position": "FW",
     "wiki": "Hicham Mahou"
   },
   {
@@ -75814,7 +75881,7 @@
     "name": "Horst Steffen",
     "slug": "horst-steffen",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Horst Steffen"
   },
   {
@@ -76014,6 +76081,13 @@
     "nationality": "Portugal",
     "position": "DF",
     "wiki": "Hugo Carreira"
+  },
+  {
+    "id": "pye8zy",
+    "name": "Hugo Cianci",
+    "slug": "hugo-cianci",
+    "nationality": "France",
+    "position": "DF"
   },
   {
     "id": "b4saxx",
@@ -77292,7 +77366,7 @@
     "name": "Idrissa Gueye",
     "slug": "idrissa-gueye",
     "nationality": "Senegal",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Idrissa Gueye"
   },
   {
@@ -77345,7 +77419,7 @@
     "id": "ghbbre",
     "name": "Ighli Vannucchi",
     "slug": "ighli-vannucchi",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "MF",
     "wiki": "Ighli Vannucchi"
   },
@@ -77744,7 +77818,7 @@
     "name": "Igor Zubeldia",
     "slug": "igor-zubeldia",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Igor Zubeldia"
   },
   {
@@ -78177,7 +78251,7 @@
     "name": "Ilyas Chaira",
     "slug": "ilyas-chaira",
     "nationality": "Morocco",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Ilyas Chaira"
   },
   {
@@ -78614,7 +78688,7 @@
     "name": "Iñigo Vicente",
     "slug": "inigo-vicente",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Iñigo Vicente"
   },
   {
@@ -78842,7 +78916,7 @@
     "name": "Isaac Cuenca",
     "slug": "isaac-cuenca",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Isaac Cuenca"
   },
   {
@@ -79167,8 +79241,15 @@
     "name": "Isma",
     "slug": "isma",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Isma Piñera"
+  },
+  {
+    "id": "t68h2v",
+    "name": "Isma",
+    "slug": "isma",
+    "nationality": "Spain",
+    "position": "MF"
   },
   {
     "id": "drvr52",
@@ -79697,7 +79778,7 @@
     "name": "Iván Alejo",
     "slug": "ivan-alejo",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Iván Alejo"
   },
   {
@@ -79800,7 +79881,7 @@
     "name": "Iván Campo",
     "slug": "ivan-campo",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Iván Campo"
   },
   {
@@ -79984,7 +80065,7 @@
     "name": "Ivan Javorčić",
     "slug": "ivan-javorcic",
     "nationality": "Croatia",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Ivan Javorčić"
   },
   {
@@ -80167,7 +80248,7 @@
     "name": "Ivan Perišić",
     "slug": "ivan-perisic",
     "nationality": "Croatia",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Ivan Perišić"
   },
   {
@@ -80302,7 +80383,7 @@
     "name": "Iván Sánchez",
     "slug": "ivan",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Iván Sánchez (footballer)"
   },
   {
@@ -80374,7 +80455,7 @@
     "name": "Ivan Tomić",
     "slug": "ivan-tomic",
     "nationality": "Serbia and Montenegro",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Ivan Tomić"
   },
   {
@@ -80443,7 +80524,7 @@
     "id": "dbfpnn",
     "name": "Ivano Baldanzeddu",
     "slug": "ivano-baldanzeddu",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF",
     "wiki": "Ivano Baldanzeddu"
   },
@@ -80689,7 +80770,7 @@
     "name": "Izet Hajrović",
     "slug": "izet-hajrovic",
     "nationality": "Bosnia and Herzegovina",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Izet Hajrović"
   },
   {
@@ -80912,7 +80993,7 @@
     "name": "Jack Grealish",
     "slug": "jack-grealish",
     "nationality": "England",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Jack Grealish"
   },
   {
@@ -81087,7 +81168,7 @@
     "name": "Jack Wilshere",
     "slug": "jack-wilshere",
     "nationality": "England",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Jack Wilshere"
   },
   {
@@ -81448,7 +81529,7 @@
     "id": "8baa8v",
     "name": "Jacopo Stazzi",
     "slug": "jacopo-stazzi",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF"
   },
   {
@@ -81526,7 +81607,7 @@
     "name": "Jaden Philogene",
     "slug": "jaden-philogene",
     "nationality": "England",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Jaden Philogene"
   },
   {
@@ -81709,7 +81790,7 @@
     "name": "Jairo",
     "slug": "jairo",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Jairo Samperio"
   },
   {
@@ -81725,7 +81806,7 @@
     "name": "Jairo Izquierdo",
     "slug": "jairo-izquierdo",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Jairo Izquierdo"
   },
   {
@@ -82269,8 +82350,8 @@
     "id": "6jemmc",
     "name": "James Fanchone",
     "slug": "james-fanchone",
-    "nationality": "Unknown",
-    "position": "DF",
+    "nationality": "France",
+    "position": "MF",
     "wiki": "James Fanchone"
   },
   {
@@ -82486,7 +82567,7 @@
     "name": "James Rodríguez",
     "slug": "james-rodriguez",
     "nationality": "Colombia",
-    "position": "FW",
+    "position": "MF",
     "wiki": "James Rodríguez"
   },
   {
@@ -83085,7 +83166,7 @@
     "name": "Jan Kirchhoff",
     "slug": "jan-kirchhoff",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Jan Kirchhoff"
   },
   {
@@ -84446,7 +84527,7 @@
     "name": "Javi Guerra",
     "slug": "javi-guerra",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Javi Guerra (footballer, born 1982)"
   },
   {
@@ -84470,7 +84551,7 @@
     "name": "Javi Hernández",
     "slug": "javi-hernandez",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "DF",
     "wiki": "Javi Hernández (footballer, born 1998)"
   },
   {
@@ -84566,7 +84647,7 @@
     "name": "Javi Martínez",
     "slug": "javi-martinez",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Javi Martínez"
   },
   {
@@ -84680,6 +84761,13 @@
     "nationality": "Spain",
     "position": "MF",
     "wiki": "Javi Rubio (footballer, born 1984)"
+  },
+  {
+    "id": "t97vw5",
+    "name": "Javi Rubio",
+    "slug": "javi-rubio",
+    "nationality": "Spain",
+    "position": "MF"
   },
   {
     "id": "kzpc49",
@@ -84963,7 +85051,7 @@
     "name": "Javier Llabrés",
     "slug": "javi-llabres",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Javier Llabrés"
   },
   {
@@ -84987,7 +85075,7 @@
     "name": "Javier Manjarín",
     "slug": "javier-manjarin",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "FW",
     "wiki": "Javier Manjarín"
   },
   {
@@ -85019,7 +85107,7 @@
     "name": "Javier Mascherano",
     "slug": "javier-mascherano",
     "nationality": "Argentina",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Javier Mascherano"
   },
   {
@@ -85043,7 +85131,7 @@
     "name": "Javier Olaizola",
     "slug": "javier-olaizola",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Javier Olaizola"
   },
   {
@@ -85586,6 +85674,13 @@
     "nationality": "France",
     "position": "MF",
     "wiki": "Jean-Baptiste Pierazzi"
+  },
+  {
+    "id": "ae373h",
+    "name": "Jean-baptiste Racae",
+    "slug": "jean-baptiste-racae",
+    "nationality": "France",
+    "position": "DF"
   },
   {
     "id": "8jkffn",
@@ -86242,7 +86337,7 @@
     "name": "Jefferson Farfán",
     "slug": "jefferson-farfan",
     "nationality": "Peru",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Jefferson Farfán"
   },
   {
@@ -86351,7 +86446,7 @@
     "id": "mfadg2",
     "name": "Jehad Muntasser",
     "slug": "jehad-muntasser",
-    "nationality": "Libia 1977-2011",
+    "nationality": "Libya",
     "position": "MF",
     "wiki": "Jehad Muntasser"
   },
@@ -86447,7 +86542,7 @@
     "name": "Jens Hegeler",
     "slug": "jens-hegeler",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Jens Hegeler"
   },
   {
@@ -86540,7 +86635,7 @@
     "name": "Jens Odgaard",
     "slug": "jens-odgaard",
     "nationality": "Denmark",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Jens Odgaard"
   },
   {
@@ -86641,7 +86736,7 @@
     "name": "Jeong Woo-yeong",
     "slug": "jeong-woo-yeong",
     "nationality": "South Korea",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Jeong Woo-yeong"
   },
   {
@@ -86737,7 +86832,7 @@
     "name": "Jérémie Boga",
     "slug": "jeremie-boga",
     "nationality": "Ivory Coast",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Jérémie Boga"
   },
   {
@@ -86917,8 +87012,8 @@
     "id": "mg7hzs",
     "name": "Jérémy Huyghebaert",
     "slug": "jeremy-huyghebaert",
-    "nationality": "Unknown",
-    "position": "GK",
+    "nationality": "Belgium",
+    "position": "DF",
     "wiki": "Jérémy Huyghebaert"
   },
   {
@@ -86975,6 +87070,13 @@
     "nationality": "France",
     "position": "FW",
     "wiki": "Jérémy Ménez"
+  },
+  {
+    "id": "cg8rt2",
+    "name": "Jérémy Messiba",
+    "slug": "jeremy-messiba",
+    "nationality": "France",
+    "position": "DF"
   },
   {
     "id": "bec9e7",
@@ -87325,7 +87427,7 @@
     "name": "Jérôme Roussillon",
     "slug": "jerome-roussillon",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Jérôme Roussillon"
   },
   {
@@ -87491,7 +87593,7 @@
     "name": "Jesper Lindstrøm",
     "slug": "jesper-lindstrom",
     "nationality": "Denmark",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Jesper Lindstrøm"
   },
   {
@@ -87737,7 +87839,7 @@
     "name": "Jesús Navas",
     "slug": "jesus-navas",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Jesús Navas"
   },
   {
@@ -87873,8 +87975,15 @@
     "name": "Jesús Vázquez",
     "slug": "jesus-vazquez",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Jesús Vázquez (footballer, born 1980)"
+  },
+  {
+    "id": "74cxmt",
+    "name": "Jesús Vázquez",
+    "slug": "jesus-vazquez",
+    "nationality": "Spain",
+    "position": "MF"
   },
   {
     "id": "sd4h97",
@@ -88374,7 +88483,7 @@
     "name": "Jo Tessem",
     "slug": "jo-tessem",
     "nationality": "Norway",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Jo Tessem"
   },
   {
@@ -88612,7 +88721,7 @@
     "name": "João Félix",
     "slug": "joao-felix",
     "nationality": "Portugal",
-    "position": "MF",
+    "position": "FW",
     "wiki": "João Félix"
   },
   {
@@ -88780,7 +88889,7 @@
     "name": "Joaquín",
     "slug": "joaquin",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Joaquín (footballer, born 1981)"
   },
   {
@@ -88947,7 +89056,7 @@
     "name": "Jochen Seitz",
     "slug": "jochen-seitz",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Jochen Seitz"
   },
   {
@@ -89105,7 +89214,7 @@
     "name": "Joe Gelhardt",
     "slug": "joe-gelhardt",
     "nationality": "England",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Joe Gelhardt"
   },
   {
@@ -90179,7 +90288,7 @@
     "name": "Johannes van den Bergh",
     "slug": "johannes-van-den-bergh",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Johannes van den Bergh"
   },
   {
@@ -90573,6 +90682,13 @@
     "wiki": "John Karelse"
   },
   {
+    "id": "tc4835",
+    "name": "John Licina",
+    "slug": "john-licina",
+    "nationality": "France",
+    "position": "DF"
+  },
+  {
     "id": "n55csm",
     "name": "John Lukic",
     "slug": "john-lukic",
@@ -90727,7 +90843,7 @@
     "name": "John Patrick",
     "slug": "john-patrick",
     "nationality": "Republic of Ireland",
-    "position": "DF",
+    "position": "MF",
     "wiki": "John Patrick (footballer, born 2003)"
   },
   {
@@ -91222,7 +91338,7 @@
     "name": "Jon Magunazelaia",
     "slug": "jon-magunazelaia",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Jon Magunazelaia"
   },
   {
@@ -91515,7 +91631,7 @@
     "name": "Jonas Hector",
     "slug": "jonas-hector",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Jonas Hector"
   },
   {
@@ -91625,8 +91741,8 @@
     "id": "3azeet",
     "name": "Jonas Sakuwaha",
     "slug": "jonas-sakuwaha",
-    "nationality": "Unknown",
-    "position": "DF",
+    "nationality": "Zambia",
+    "position": "MF",
     "wiki": "Jonas Sakuwaha"
   },
   {
@@ -92055,7 +92171,7 @@
     "name": "Jonathan Jäger",
     "slug": "jonathan-jager",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Jonathan Jäger"
   },
   {
@@ -92095,7 +92211,7 @@
     "name": "Jonathan Leko",
     "slug": "jonathan-leko",
     "nationality": "England",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Jonathan Leko"
   },
   {
@@ -92151,7 +92267,7 @@
     "name": "Jonathan Norbye",
     "slug": "jonathan-norbye",
     "nationality": "Norway",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Jonathan Norbye"
   },
   {
@@ -92239,7 +92355,7 @@
     "name": "Jonathan Santana",
     "slug": "jonathan-santana",
     "nationality": "Paraguay",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Jonathan Santana"
   },
   {
@@ -92287,7 +92403,7 @@
     "name": "Jonathan Spector",
     "slug": "jonathan-spector",
     "nationality": "United States",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Jonathan Spector"
   },
   {
@@ -92303,7 +92419,7 @@
     "name": "Jonathan Tinhan",
     "slug": "jonathan-tinhan",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Jonathan Tinhan"
   },
   {
@@ -92505,6 +92621,13 @@
     "wiki": "Jony Rodríguez"
   },
   {
+    "id": "x8jgpz",
+    "name": "Jony",
+    "slug": "jony",
+    "nationality": "Spain",
+    "position": "FW"
+  },
+  {
     "id": "m6ste2",
     "name": "Jony Álamo",
     "slug": "jony-alamo",
@@ -92627,7 +92750,7 @@
     "name": "Jordan Cook",
     "slug": "jordan-cook",
     "nationality": "England",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Jordan Cook"
   },
   {
@@ -93223,7 +93346,7 @@
     "name": "Jörg Heinrich",
     "slug": "jorg-heinrich",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Jörg Heinrich"
   },
   {
@@ -93846,6 +93969,13 @@
     "wiki": "José Amavisca"
   },
   {
+    "id": "8x9qwb",
+    "name": "Jose Angel",
+    "slug": "jose-angel",
+    "nationality": "Spain",
+    "position": "DF"
+  },
+  {
     "id": "84hkkf",
     "name": "José Ángel",
     "slug": "jose-angel",
@@ -94016,7 +94146,7 @@
     "name": "Jose Baxter",
     "slug": "jose-baxter",
     "nationality": "England",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Jose Baxter"
   },
   {
@@ -94150,7 +94280,7 @@
     "name": "José Clayton",
     "slug": "jose-clayton",
     "nationality": "Tunisia",
-    "position": "MF",
+    "position": "DF",
     "wiki": "José Clayton"
   },
   {
@@ -94819,12 +94949,11 @@
     "position": "FW"
   },
   {
-    "id": "cqt5hc",
+    "id": "2ndgmp",
     "name": "José Ramón",
     "slug": "jose-ramon",
     "nationality": "Spain",
-    "position": "FW",
-    "wiki": "José Ramón (footballer, born 1968)"
+    "position": "FW"
   },
   {
     "id": "w5bkcf",
@@ -94832,6 +94961,14 @@
     "slug": "jose-ramon-dacosta",
     "nationality": "Spain",
     "position": "DF"
+  },
+  {
+    "id": "cqt5hc",
+    "name": "José Ramón González",
+    "slug": "jose-ramon",
+    "nationality": "Spain",
+    "position": "MF",
+    "wiki": "José Ramón (footballer, born 1968)"
   },
   {
     "id": "2kqrfq",
@@ -95660,7 +95797,7 @@
     "name": "Josip Brekalo",
     "slug": "josip-brekalo",
     "nationality": "Croatia",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Josip Brekalo"
   },
   {
@@ -95684,7 +95821,7 @@
     "name": "Josip Iličić",
     "slug": "josip-ilicic",
     "nationality": "Slovenia",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Josip Iličić"
   },
   {
@@ -96181,7 +96318,7 @@
     "name": "Juan Carlos",
     "slug": "juan-carlos",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Juan Carlos Moreno (Spanish footballer)"
   },
   {
@@ -96285,7 +96422,7 @@
     "name": "Juan Carlos Menseguez",
     "slug": "juan-carlos-menseguez",
     "nationality": "Argentina",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Juan Carlos Menseguez"
   },
   {
@@ -96729,7 +96866,7 @@
     "name": "Juan Pablo Caffa",
     "slug": "juan-pablo-caffa",
     "nationality": "Argentina",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Juan Pablo Caffa"
   },
   {
@@ -97103,7 +97240,7 @@
     "name": "Juanjo Narváez",
     "slug": "juanjo-narvaez",
     "nationality": "Colombia",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Juanjo Narváez"
   },
   {
@@ -97111,7 +97248,7 @@
     "name": "Juankar",
     "slug": "juan-carlos",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Juan Carlos (footballer, born 1990)"
   },
   {
@@ -97342,7 +97479,7 @@
     "name": "Julen Lobete",
     "slug": "julen-lobete",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Julen Lobete"
   },
   {
@@ -97894,7 +98031,7 @@
     "name": "Julien Faubert",
     "slug": "julien-faubert",
     "nationality": "Martinique",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Julien Faubert"
   },
   {
@@ -97902,7 +98039,7 @@
     "name": "Julien Faussurier",
     "slug": "julien-faussurier",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Julien Faussurier"
   },
   {
@@ -98140,7 +98277,7 @@
     "name": "Julio César de León",
     "slug": "julio-cesar-de-leon",
     "nationality": "Honduras",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Julio César de León"
   },
   {
@@ -98331,7 +98468,7 @@
     "name": "Junior",
     "slug": "junior",
     "nationality": "Brazil",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Júnior (footballer, born 1977)"
   },
   {
@@ -98457,7 +98594,7 @@
     "name": "Junior Hoilett",
     "slug": "junior-hoilett",
     "nationality": "Canada",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Junior Hoilett"
   },
   {
@@ -98535,7 +98672,7 @@
     "name": "Junior Sambia",
     "slug": "junior-sambia",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Junior Sambia"
   },
   {
@@ -99218,7 +99355,7 @@
     "name": "Kai Havertz",
     "slug": "kai-havertz",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Kai Havertz"
   },
   {
@@ -99226,7 +99363,7 @@
     "name": "Kai Herdling",
     "slug": "kai-herdling",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Kai Herdling"
   },
   {
@@ -99384,7 +99521,7 @@
     "name": "Kaká",
     "slug": "kaka",
     "nationality": "Brazil",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Kaká"
   },
   {
@@ -99512,7 +99649,7 @@
     "name": "Kamaldeen Sulemana",
     "slug": "kamaldeen-sulemana",
     "nationality": "Ghana",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Kamaldeen Sulemana"
   },
   {
@@ -99544,7 +99681,7 @@
     "name": "Kamel Ghilas",
     "slug": "kamel-ghilas",
     "nationality": "Algeria",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Kamel Ghilas"
   },
   {
@@ -99584,7 +99721,7 @@
     "name": "Kamil Grosicki",
     "slug": "kamil-grosicki",
     "nationality": "Poland",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Kamil Grosicki"
   },
   {
@@ -99744,7 +99881,7 @@
     "name": "Karamoko Dembélé",
     "slug": "karamoko-dembele",
     "nationality": "England",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Karamoko Dembélé"
   },
   {
@@ -99824,7 +99961,7 @@
     "name": "Karim Bellarabi",
     "slug": "karim-bellarabi",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Karim Bellarabi"
   },
   {
@@ -100227,7 +100364,7 @@
     "name": "Kasey McAteer",
     "slug": "kasey-mcateer",
     "nationality": "Republic of Ireland",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Kasey McAteer"
   },
   {
@@ -100449,7 +100586,7 @@
     "name": "Keagan Dolly",
     "slug": "keagan-dolly",
     "nationality": "South Africa",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Keagan Dolly"
   },
   {
@@ -100465,7 +100602,7 @@
     "name": "Keanan Bennetts",
     "slug": "keanan-bennetts",
     "nationality": "England",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Keanan Bennetts"
   },
   {
@@ -100473,7 +100610,7 @@
     "name": "Keane Lewis-Potter",
     "slug": "keane-lewis-potter",
     "nationality": "England",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Keane Lewis-Potter"
   },
   {
@@ -100920,7 +101057,7 @@
     "name": "Ken Sema",
     "slug": "ken-sema",
     "nationality": "Sweden",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Ken Sema"
   },
   {
@@ -101437,7 +101574,7 @@
     "name": "Kévin Constant",
     "slug": "kevin-constant",
     "nationality": "Guinea",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Kévin Constant"
   },
   {
@@ -101537,14 +101674,6 @@
     "wiki": "Kevin Foley (footballer, born 1984)"
   },
   {
-    "id": "c75ek7",
-    "name": "Kevin Friesenbichler",
-    "slug": "kevin-friesenbichler",
-    "nationality": "Austria",
-    "position": "FW",
-    "wiki": "Kevin Friesenbichler"
-  },
-  {
     "id": "gdd635",
     "name": "Kevin Gage",
     "slug": "kevin-gage",
@@ -101620,7 +101749,7 @@
     "name": "Kevin Großkreutz",
     "slug": "kevin-grosskreutz",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Kevin Großkreutz"
   },
   {
@@ -101960,7 +102089,7 @@
     "name": "Kévin Monnet-Paquet",
     "slug": "kevin-monnet-paquet",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Kévin Monnet-Paquet"
   },
   {
@@ -102143,7 +102272,7 @@
     "name": "Kevin Rüegg",
     "slug": "kevin-ruegg",
     "nationality": "Switzerland",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Kevin Rüegg"
   },
   {
@@ -102303,7 +102432,7 @@
     "name": "Kevin Vogt",
     "slug": "kevin-vogt",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Kevin Vogt"
   },
   {
@@ -102383,7 +102512,7 @@
     "name": "Keyliane Abdallah",
     "slug": "keyliane-abdallah",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Keyliane Abdallah"
   },
   {
@@ -102646,7 +102775,7 @@
     "name": "Kieran Richardson",
     "slug": "kieran-richardson",
     "nationality": "England",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Kieran Richardson"
   },
   {
@@ -102718,7 +102847,7 @@
     "name": "Kike Barja",
     "slug": "kike-barja",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Kike Barja"
   },
   {
@@ -103156,7 +103285,7 @@
     "name": "Kjetil Rekdal",
     "slug": "kjetil-rekdal",
     "nationality": "Norway",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Kjetil Rekdal"
   },
   {
@@ -104457,7 +104586,7 @@
     "name": "Lamine Gueye",
     "slug": "lamine-gueye",
     "nationality": "Senegal",
-    "position": "DF",
+    "position": "FW",
     "wiki": "Lamine Gueye (footballer)"
   },
   {
@@ -104726,7 +104855,7 @@
     "name": "Lars Jungnickel",
     "slug": "lars-jungnickel",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Lars Jungnickel"
   },
   {
@@ -104835,7 +104964,7 @@
     "name": "Lass Bangoura",
     "slug": "lass-bangoura",
     "nationality": "Guinea",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Lass Bangoura"
   },
   {
@@ -104875,7 +105004,7 @@
     "name": "Lasse Günther",
     "slug": "lasse-gunther",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "FW",
     "wiki": "Lasse Günther"
   },
   {
@@ -105096,7 +105225,7 @@
     "name": "Laurent Casanova",
     "slug": "laurent-casanova",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Laurent Casanova (footballer)"
   },
   {
@@ -105350,7 +105479,7 @@
     "name": "Laurenz Dehl",
     "slug": "laurenz-dehl",
     "nationality": "Germany",
-    "position": "GK",
+    "position": "MF",
     "wiki": "Laurenz Dehl"
   },
   {
@@ -105438,7 +105567,7 @@
     "name": "Lawrence Aidoo",
     "slug": "lawrence-aidoo",
     "nationality": "Ghana",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Lawrence Aidoo"
   },
   {
@@ -105849,7 +105978,7 @@
     "name": "Lee Briscoe",
     "slug": "lee-briscoe",
     "nationality": "England",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Lee Briscoe"
   },
   {
@@ -106390,7 +106519,7 @@
     "name": "Lennard Maloney",
     "slug": "lennard-maloney",
     "nationality": "United States",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Lennard Maloney"
   },
   {
@@ -106852,7 +106981,7 @@
     "name": "Leon Dajaku",
     "slug": "leon-dajaku",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Leon Dajaku"
   },
   {
@@ -107192,7 +107321,7 @@
     "name": "Leonardo Migliónico",
     "slug": "leonardo-miglionico",
     "nationality": "Uruguay",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Leonardo Migliónico"
   },
   {
@@ -108488,7 +108617,7 @@
     "name": "Lloyd Palun",
     "slug": "lloyd-palun",
     "nationality": "Gabon",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Lloyd Palun"
   },
   {
@@ -108692,7 +108821,7 @@
     "name": "Loïc Poujol",
     "slug": "loic-poujol",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Loïc Poujol"
   },
   {
@@ -108740,7 +108869,7 @@
     "name": "Lolo",
     "slug": "lolo",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Lolo (footballer, born 1984)"
   },
   {
@@ -109404,7 +109533,7 @@
     "name": "Lorik Cana",
     "slug": "lorik-cana",
     "nationality": "Albania",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Lorik Cana"
   },
   {
@@ -110306,7 +110435,7 @@
     "name": "Luca Gentili",
     "slug": "luca-gentili",
     "nationality": "Italy",
-    "position": "DF",
+    "position": "GK",
     "wiki": "Luca Gentili (footballer, born 1972)"
   },
   {
@@ -110455,7 +110584,7 @@
     "name": "Luca Marrone",
     "slug": "luca-marrone",
     "nationality": "Italy",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Luca Marrone"
   },
   {
@@ -110592,6 +110721,13 @@
     "wiki": "Luca Pellegrini (footballer, born 1999)"
   },
   {
+    "id": "29fa6v",
+    "name": "Luca Pellegrini",
+    "slug": "luca-pellegrini",
+    "nationality": "Italy",
+    "position": "MF"
+  },
+  {
     "id": "npfv8d",
     "name": "Luca Percassi",
     "slug": "luca-percassi",
@@ -110721,7 +110857,7 @@
     "id": "jjtx8c",
     "name": "Luca Saudati",
     "slug": "luca-saudati",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "FW",
     "wiki": "Luca Saudati"
   },
@@ -111113,7 +111249,7 @@
     "name": "Lucas Da Cunha",
     "slug": "lucas-da-cunha",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Lucas Da Cunha"
   },
   {
@@ -111177,13 +111313,6 @@
     "name": "Lucas Freitas",
     "slug": "lucas-freitas",
     "nationality": "Brazil",
-    "position": "DF"
-  },
-  {
-    "id": "ypcrtb",
-    "name": "Lucas Genkinger",
-    "slug": "lucas-genkinger",
-    "nationality": "Germany",
     "position": "DF"
   },
   {
@@ -111694,7 +111823,7 @@
     "name": "Luciano Galletti",
     "slug": "luciano-galletti",
     "nationality": "Argentina",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Luciano Galletti"
   },
   {
@@ -111869,7 +111998,7 @@
     "name": "Ludovic Giuly",
     "slug": "ludovic-giuly",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Ludovic Giuly"
   },
   {
@@ -112298,7 +112427,7 @@
     "name": "Luis Advíncula",
     "slug": "luis-advincula",
     "nationality": "Peru",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Luis Advíncula"
   },
   {
@@ -112466,7 +112595,7 @@
     "name": "Luis García",
     "slug": "luis-garcia",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Luis García (footballer, born 1981)"
   },
   {
@@ -112522,7 +112651,7 @@
     "name": "Luis Henrique",
     "slug": "luis-henrique",
     "nationality": "Brazil",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Luis Henrique (footballer, born 2001)"
   },
   {
@@ -113084,14 +113213,6 @@
     "wiki": "Lukas Görtler"
   },
   {
-    "id": "vby275",
-    "name": "Lukas Grill",
-    "slug": "lukas-grill",
-    "nationality": "Germany",
-    "position": "DF",
-    "wiki": "Lukas Grill (footballer, born 1993)"
-  },
-  {
     "id": "hqq7mg",
     "name": "Lukáš Haraslín",
     "slug": "lukas-haraslin",
@@ -113618,7 +113739,7 @@
     "name": "Luke Wilkshire",
     "slug": "luke-wilkshire",
     "nationality": "Australia",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Luke Wilkshire"
   },
   {
@@ -114031,7 +114152,7 @@
     "name": "Magaye Gueye",
     "slug": "magaye-gueye",
     "nationality": "Senegal",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Magaye Gueye"
   },
   {
@@ -114557,7 +114678,7 @@
     "name": "Malik Tillman",
     "slug": "malik-tillman",
     "nationality": "United States",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Malik Tillman"
   },
   {
@@ -114661,7 +114782,7 @@
     "name": "Mamadou Diallo",
     "slug": "mamadou-diallo",
     "nationality": "Senegal",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Mamadou Diallo (footballer, born 1982)"
   },
   {
@@ -115453,6 +115574,13 @@
     "wiki": "Manuel De Luca"
   },
   {
+    "id": "adtsme",
+    "name": "Manuel De Luca",
+    "slug": "manuel-de-luca",
+    "nationality": "Italy",
+    "position": "FW"
+  },
+  {
     "id": "p78vpd",
     "name": "Manuel Dos Santos",
     "slug": "manuel-dos-santos",
@@ -115808,7 +115936,7 @@
     "id": "cmt6n2",
     "name": "Manuel Vallaurio",
     "slug": "manuel-vallaurio",
-    "nationality": "MCO",
+    "nationality": "Monaco",
     "position": "GK"
   },
   {
@@ -116906,7 +117034,7 @@
     "name": "Marcell Jansen",
     "slug": "marcell-jansen",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Marcell Jansen"
   },
   {
@@ -117770,7 +117898,7 @@
     "name": "Marco Franceschetti",
     "slug": "marco-franceschetti",
     "nationality": "Italy",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Marco Franceschetti"
   },
   {
@@ -118306,7 +118434,7 @@
     "name": "Marco Richter",
     "slug": "marco-richter",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Marco Richter"
   },
   {
@@ -118314,7 +118442,7 @@
     "name": "Marco Rigoni",
     "slug": "marco-rigoni",
     "nationality": "Italy",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Marco Rigoni"
   },
   {
@@ -118864,7 +118992,7 @@
     "name": "Marcos Llorente",
     "slug": "marcos-llorente",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Marcos Llorente"
   },
   {
@@ -118944,7 +119072,7 @@
     "name": "Marcos Tébar",
     "slug": "marcos-tebar",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Marcos Tébar"
   },
   {
@@ -119008,7 +119136,7 @@
     "name": "Marcus Coco",
     "slug": "marcus-coco",
     "nationality": "Guadeloupe",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Marcus Coco"
   },
   {
@@ -119278,7 +119406,7 @@
     "name": "Marek Koźmiński",
     "slug": "marek-kozminski",
     "nationality": "Poland",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Marek Koźmiński"
   },
   {
@@ -120235,7 +120363,7 @@
     "name": "Marius Courcoul",
     "slug": "marius-courcoul",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Marius Courcoul"
   },
   {
@@ -120306,7 +120434,7 @@
     "name": "Marius Wolf",
     "slug": "marius-wolf",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Marius Wolf"
   },
   {
@@ -121035,7 +121163,7 @@
     "name": "Mark Williams",
     "slug": "mark-williams",
     "nationality": "Northern Ireland",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Mark Williams (footballer, born 1970)"
   },
   {
@@ -121091,7 +121219,7 @@
     "name": "Markel Susaeta",
     "slug": "markel-susaeta",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Markel Susaeta"
   },
   {
@@ -121257,7 +121385,7 @@
     "name": "Marko Pajač",
     "slug": "marko-pajac",
     "nationality": "Croatia",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Marko Pajač"
   },
   {
@@ -123077,7 +123205,7 @@
     "name": "Marvin Gakpa",
     "slug": "marvin-gakpa",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Marvin Gakpa"
   },
   {
@@ -123659,7 +123787,7 @@
     "name": "Massimo Carrera",
     "slug": "massimo-carrera",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Massimo Carrera"
   },
   {
@@ -123723,7 +123851,7 @@
     "name": "Massimo Gobbi",
     "slug": "massimo-gobbi",
     "nationality": "Italy",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Massimo Gobbi"
   },
   {
@@ -124134,7 +124262,7 @@
     "name": "Mateusz Klich",
     "slug": "mateusz-klich",
     "nationality": "Poland",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Mateusz Klich"
   },
   {
@@ -124262,7 +124390,7 @@
     "name": "Matheus Nunes",
     "slug": "matheus-nunes",
     "nationality": "Portugal",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Matheus Nunes"
   },
   {
@@ -124453,7 +124581,7 @@
     "name": "Mathias Pereira Lage",
     "slug": "mathias-pereira-lage",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Mathias Pereira Lage"
   },
   {
@@ -125032,7 +125160,7 @@
     "name": "Matías Nahuel",
     "slug": "matias-nahuel",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Matías Nahuel"
   },
   {
@@ -125224,7 +125352,7 @@
     "name": "Mats Wieffer",
     "slug": "mats-wieffer",
     "nationality": "Netherlands",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Mats Wieffer"
   },
   {
@@ -126145,7 +126273,7 @@
     "name": "Matteo Saccani",
     "slug": "matteo-saccani",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Matteo Saccani"
   },
   {
@@ -126167,7 +126295,7 @@
     "id": "s2shjx",
     "name": "Matteo Serafini",
     "slug": "matteo-serafini",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "FW",
     "wiki": "Matteo Serafini"
   },
@@ -126594,7 +126722,7 @@
     "name": "Matthias Jaissle",
     "slug": "matthias-jaissle",
     "nationality": "Germany",
-    "position": "GK",
+    "position": "DF",
     "wiki": "Matthias Jaissle"
   },
   {
@@ -126797,7 +126925,7 @@
     "name": "Matthieu Delpierre",
     "slug": "matthieu-delpierre",
     "nationality": "France",
-    "position": "FW",
+    "position": "DF",
     "wiki": "Matthieu Delpierre"
   },
   {
@@ -126986,7 +127114,7 @@
     "name": "Mattia Felici",
     "slug": "mattia-felici",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Mattia Felici"
   },
   {
@@ -126994,7 +127122,7 @@
     "name": "Mattia Ferraro",
     "slug": "mattia-ferraro",
     "nationality": "Italy",
-    "position": "MF"
+    "position": "FW"
   },
   {
     "id": "7rxsvy",
@@ -127469,7 +127597,7 @@
     "name": "Mauricio Isla",
     "slug": "mauricio-isla",
     "nationality": "Chile",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Mauricio Isla"
   },
   {
@@ -127909,7 +128037,7 @@
     "name": "Mauro Minelli",
     "slug": "mauro-minelli",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Mauro Minelli"
   },
   {
@@ -128448,6 +128576,13 @@
     "wiki": "Maxime Gonalons"
   },
   {
+    "id": "qe5vak",
+    "name": "Maxime Jasse",
+    "slug": "maxime-jasse",
+    "nationality": "France",
+    "position": "DF"
+  },
+  {
     "id": "gtzycb",
     "name": "Maxime Josse",
     "slug": "maxime-josse",
@@ -128547,7 +128682,7 @@
     "name": "Maximilian Beier",
     "slug": "maximilian-beier",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Maximilian Beier"
   },
   {
@@ -128643,13 +128778,6 @@
     "nationality": "Germany",
     "position": "DF",
     "wiki": "Maximilian Rohr"
-  },
-  {
-    "id": "mbbdcr",
-    "name": "Maximilian Rothenbücher",
-    "slug": "maximilian-rothenbucher",
-    "nationality": "Germany",
-    "position": "MF"
   },
   {
     "id": "jwktj9",
@@ -129088,7 +129216,7 @@
     "name": "Mehmet Ekici",
     "slug": "mehmet-ekici",
     "nationality": "Turkey",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Mehmet Ekici"
   },
   {
@@ -130977,7 +131105,7 @@
     "name": "Michel Bastos",
     "slug": "michel-bastos",
     "nationality": "Brazil",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Michel Bastos"
   },
   {
@@ -131341,7 +131469,7 @@
     "id": "46fs5k",
     "name": "Michele Menicozzo",
     "slug": "michele-menicozzo",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF"
   },
   {
@@ -131365,7 +131493,7 @@
     "name": "Michele Nicoletti",
     "slug": "michele-nicoletti",
     "nationality": "Italy",
-    "position": "MF"
+    "position": "GK"
   },
   {
     "id": "49322g",
@@ -131467,7 +131595,7 @@
     "name": "Michu",
     "slug": "michu",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Michu"
   },
   {
@@ -131571,7 +131699,7 @@
     "name": "Mickaël Firmin",
     "slug": "mickael-firmin",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Mickaël Firmin"
   },
   {
@@ -131830,7 +131958,7 @@
     "name": "Miguel Ángel Angulo",
     "slug": "miguel-angulo",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Miguel Ángel Angulo"
   },
   {
@@ -132132,7 +132260,7 @@
     "name": "Miguel Rodríguez",
     "slug": "miguel-rodriguez",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Miguel Rodríguez (footballer, born April 2003)"
   },
   {
@@ -132537,7 +132665,7 @@
     "name": "Mike Marsh",
     "slug": "mike-marsh",
     "nationality": "England",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Mike Marsh (footballer)"
   },
   {
@@ -132888,7 +133016,7 @@
     "name": "Mikel San José",
     "slug": "mikel-san-jose",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Mikel San José"
   },
   {
@@ -133189,7 +133317,7 @@
     "name": "Mile Sterjovski",
     "slug": "mile-sterjovski",
     "nationality": "Australia",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Mile Sterjovski"
   },
   {
@@ -133485,7 +133613,7 @@
     "name": "Miquel Palanca",
     "slug": "miguel-palanca",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Miguel Palanca"
   },
   {
@@ -133610,7 +133738,7 @@
     "id": "kv9me3",
     "name": "Mirko Conte",
     "slug": "mirko-conte",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF",
     "wiki": "Mirko Conte"
   },
@@ -134927,6 +135055,13 @@
     "wiki": "Monchu"
   },
   {
+    "id": "8fx8sd",
+    "name": "Monchu",
+    "slug": "monchu",
+    "nationality": "Spain",
+    "position": "MF"
+  },
+  {
     "id": "rwxawp",
     "name": "Montassar Talbi",
     "slug": "montassar-talbi",
@@ -134987,7 +135122,7 @@
     "name": "Moreno Torricelli",
     "slug": "moreno-torricelli",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Moreno Torricelli"
   },
   {
@@ -135051,7 +135186,7 @@
     "name": "Morgan Guilavogui",
     "slug": "morgan-guilavogui",
     "nationality": "Guinea",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Morgan Guilavogui"
   },
   {
@@ -135358,7 +135493,7 @@
     "name": "Mory Diaw",
     "slug": "mory-diaw",
     "nationality": "Senegal",
-    "position": "FW",
+    "position": "GK",
     "wiki": "Mory Diaw"
   },
   {
@@ -135473,7 +135608,7 @@
   },
   {
     "id": "na5fjq",
-    "name": "Mouhamadou Fallou Sarr U21",
+    "name": "Mouhamadou Fallou Sarr",
     "slug": "mouhamadou-fallou-sarr-u21",
     "nationality": "Senegal",
     "position": "GK"
@@ -135725,6 +135860,14 @@
     "wiki": "Moussa N'Diaye (footballer, born 1979)"
   },
   {
+    "id": "wk72av",
+    "name": "Moussa Narry",
+    "slug": "moussa-narry",
+    "nationality": "Ghana",
+    "position": "MF",
+    "wiki": "Moussa Narry"
+  },
+  {
     "id": "6kav72",
     "name": "Moussa Niakhaté",
     "slug": "moussa-niakhate",
@@ -135948,7 +136091,7 @@
     "name": "Muhammed Damar",
     "slug": "muhammed-damar",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Muhammed Damar"
   },
   {
@@ -136098,7 +136241,7 @@
     "name": "Mustafa Kučuković",
     "slug": "mustafa-kucukovic",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "FW",
     "wiki": "Mustafa Kučuković"
   },
   {
@@ -136282,7 +136425,7 @@
     "name": "Nabil El Zhar",
     "slug": "nabil-el-zhar",
     "nationality": "Morocco",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Nabil El Zhar"
   },
   {
@@ -136290,7 +136433,7 @@
     "name": "Nabil Fekir",
     "slug": "nabil-fekir",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Nabil Fekir"
   },
   {
@@ -136346,7 +136489,7 @@
     "name": "Nacer Barazite",
     "slug": "nacer-barazite",
     "nationality": "Netherlands",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Nacer Barazite"
   },
   {
@@ -136655,7 +136798,7 @@
     "name": "Naïs Djouahra",
     "slug": "nais-djouahra",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Naïs Djouahra"
   },
   {
@@ -136697,6 +136840,13 @@
     "nationality": "South Korea",
     "position": "MF",
     "wiki": "Nam Tae-hee"
+  },
+  {
+    "id": "gt56zw",
+    "name": "Namaie Mendy",
+    "slug": "namaie-mendy",
+    "nationality": "France",
+    "position": "DF"
   },
   {
     "id": "2bjf54",
@@ -137201,7 +137351,7 @@
     "name": "Nathan Ngoumou",
     "slug": "nathan-ngoumou",
     "nationality": "Cameroon",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Nathan Ngoumou"
   },
   {
@@ -137264,7 +137414,7 @@
     "name": "Nathan Tella",
     "slug": "nathan-tella",
     "nationality": "Nigeria",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Nathan Tella"
   },
   {
@@ -137453,7 +137603,7 @@
     "id": "kaqdt2",
     "name": "Nduka Morisson Ozokwo",
     "slug": "nduka-morisson-ozokwo",
-    "nationality": "Unknown",
+    "nationality": "Nigeria",
     "position": "MF",
     "wiki": "Nduka Ozokwo"
   },
@@ -137557,7 +137707,7 @@
     "name": "Neeskens Kebano",
     "slug": "neeskens-kebano",
     "nationality": "DR Congo",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Neeskens Kebano"
   },
   {
@@ -138087,7 +138237,7 @@
     "id": "c3dnde",
     "name": "Nenad Bjeković",
     "slug": "nenad-bjekovic",
-    "nationality": "République fédérale de Yougoslavie",
+    "nationality": "FR Yugoslavia",
     "position": "FW",
     "wiki": "Nenad Bjeković (footballer, born 1974)"
   },
@@ -138200,7 +138350,7 @@
     "name": "Nenê",
     "slug": "nene",
     "nationality": "Brazil",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Nenê (footballer, born 1981)"
   },
   {
@@ -139192,7 +139342,7 @@
     "id": "hpdpsm",
     "name": "Nicola Ascoli",
     "slug": "nicola-ascoli",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF",
     "wiki": "Nicola Ascoli"
   },
@@ -139618,7 +139768,7 @@
     "name": "Nicolai Müller",
     "slug": "nicolai-muller",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Nicolai Müller"
   },
   {
@@ -139626,7 +139776,7 @@
     "name": "Nicolai Rapp",
     "slug": "nicolai-rapp",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Nicolai Rapp"
   },
   {
@@ -139830,7 +139980,7 @@
     "name": "Nicolas Dieuze",
     "slug": "nicolas-dieuze",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Nicolas Dieuze"
   },
   {
@@ -139965,7 +140115,7 @@
     "name": "Nicolas Goussé",
     "slug": "nicolas-gousse",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Nicolas Goussé"
   },
   {
@@ -140076,7 +140226,7 @@
     "name": "Nicolas Marin",
     "slug": "nicolas-marin",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Nicolas Marin"
   },
   {
@@ -140243,7 +140393,7 @@
     "name": "Nicolas Savinaud",
     "slug": "nicolas-savinaud",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Nicolas Savinaud"
   },
   {
@@ -140492,7 +140642,7 @@
     "name": "Nicolò Zaniolo",
     "slug": "nicolo-zaniolo",
     "nationality": "Italy",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Nicolò Zaniolo"
   },
   {
@@ -140707,7 +140857,7 @@
     "name": "Nikita Rukavytsya",
     "slug": "nikita-rukavytsya",
     "nationality": "Australia",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Nikita Rukavytsya"
   },
   {
@@ -140739,7 +140889,7 @@
     "name": "Niklas Beste",
     "slug": "niklas-beste",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Jan-Niklas Beste"
   },
   {
@@ -140780,13 +140930,6 @@
     "nationality": "Germany",
     "position": "MF",
     "wiki": "Niklas Hauptmann"
-  },
-  {
-    "id": "c8vmpj",
-    "name": "Niklas Horn",
-    "slug": "niklas-horn",
-    "nationality": "Germany",
-    "position": "MF"
   },
   {
     "id": "ghtsds",
@@ -141730,7 +141873,7 @@
     "name": "Noah Sarenren Bazee",
     "slug": "noah-sarenren-bazee",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Noah Sarenren Bazee"
   },
   {
@@ -141738,7 +141881,7 @@
     "name": "Noah Weisshaupt",
     "slug": "noah-weisshaupt",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Noah Weißhaupt"
   },
   {
@@ -141879,7 +142022,7 @@
     "name": "Noha Lemina",
     "slug": "noha-lemina",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Noha Lemina"
   },
   {
@@ -142679,13 +142822,6 @@
     "wiki": "Juanjo Olalla"
   },
   {
-    "id": "ke4kg8",
-    "name": "Olalla",
-    "slug": "olalla",
-    "nationality": "Spain",
-    "position": "DF"
-  },
-  {
     "id": "jtq3st",
     "name": "Olarenwaju Kayode",
     "slug": "olarenwaju-kayode",
@@ -142952,7 +143088,7 @@
     "name": "Oliver Hampel",
     "slug": "oliver-hampel",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Oliver Hampel"
   },
   {
@@ -143002,14 +143138,6 @@
     "nationality": "Germany",
     "position": "DF",
     "wiki": "Oliver Kreuzer"
-  },
-  {
-    "id": "ks7nh5",
-    "name": "Oliver Markoutz",
-    "slug": "oliver-markoutz",
-    "nationality": "Austria",
-    "position": "FW",
-    "wiki": "Oliver Markoutz"
   },
   {
     "id": "37chqa",
@@ -143093,7 +143221,7 @@
     "name": "Oliver Schröder",
     "slug": "oliver-schroder",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Oliver Schröder"
   },
   {
@@ -143263,7 +143391,7 @@
     "name": "Olivier Deman",
     "slug": "olivier-deman",
     "nationality": "Belgium",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Olivier Deman"
   },
   {
@@ -143325,7 +143453,7 @@
     "name": "Olivier Monterrubio",
     "slug": "olivier-monterrubio",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Olivier Monterrubio"
   },
   {
@@ -143902,7 +144030,7 @@
     "name": "Opa Nguette",
     "slug": "opa-nguette",
     "nationality": "Senegal",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Opa Nguette"
   },
   {
@@ -144165,7 +144293,7 @@
     "name": "Óscar de Marcos",
     "slug": "oscar-de-marcos",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Óscar de Marcos"
   },
   {
@@ -144196,7 +144324,7 @@
     "id": "5crkb5",
     "name": "Oscar Ewolo",
     "slug": "oscar-ewolo",
-    "nationality": "République du Congo",
+    "nationality": "Congo",
     "position": "MF",
     "wiki": "Oscar Ewolo"
   },
@@ -144277,7 +144405,7 @@
     "name": "Oscar López",
     "slug": "oscar-lopez",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Óscar López (footballer, born 1980)"
   },
   {
@@ -145012,7 +145140,7 @@
     "name": "Oussama Tannane",
     "slug": "oussama-tannane",
     "nationality": "Morocco",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Oussama Tannane"
   },
   {
@@ -145454,7 +145582,7 @@
     "name": "Pablo de Blasis",
     "slug": "pablo-de-blasis",
     "nationality": "Argentina",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Pablo de Blasis"
   },
   {
@@ -145470,7 +145598,7 @@
     "name": "Pablo Díaz",
     "slug": "pablo",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Pablo Díaz (footballer, born 1971)"
   },
   {
@@ -145496,6 +145624,13 @@
     "nationality": "Spain",
     "position": "DF",
     "wiki": "Pablo Fernández (footballer)"
+  },
+  {
+    "id": "eqvn6n",
+    "name": "Pablo Fernández",
+    "slug": "pablo-fernandez",
+    "nationality": "Spain",
+    "position": "MF"
   },
   {
     "id": "k73d7y",
@@ -145701,7 +145836,7 @@
     "name": "Pablo Pagis",
     "slug": "pablo-pagis",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Pablo Pagis"
   },
   {
@@ -145836,7 +145971,7 @@
     "name": "Pablo Torre",
     "slug": "pablo-torre",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Pablo Torre (footballer)"
   },
   {
@@ -145978,7 +146113,7 @@
     "name": "Paco Soares",
     "slug": "paco-soares",
     "nationality": "Brazil",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Paco Soares"
   },
   {
@@ -146095,7 +146230,7 @@
     "id": "zgnbdg",
     "name": "Panagiotis Gonias",
     "slug": "panagiotis-gonias",
-    "nationality": "Grecia",
+    "nationality": "Greece",
     "position": "MF",
     "wiki": "Takis Gonias"
   },
@@ -146308,7 +146443,7 @@
     "name": "Paolo Faragò",
     "slug": "paolo-farago",
     "nationality": "Italy",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Paolo Faragò"
   },
   {
@@ -146666,6 +146801,13 @@
     "wiki": "Pape Gueye"
   },
   {
+    "id": "dw58xy",
+    "name": "Pape Habib Sow",
+    "slug": "pape-habib-sow",
+    "nationality": "Senegal",
+    "position": "DF"
+  },
+  {
     "id": "rb6zy5",
     "name": "Pape Ibnou Ba",
     "slug": "pape-ibnou-ba",
@@ -146956,7 +147098,7 @@
     "name": "Pascal Feindouno",
     "slug": "pascal-feindouno",
     "nationality": "Guinea",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Pascal Feindouno"
   },
   {
@@ -147097,6 +147239,13 @@
     "nationality": "Germany",
     "position": "FW",
     "wiki": "Pascal Testroet"
+  },
+  {
+    "id": "nyrtd3",
+    "name": "Pascal Villechalane",
+    "slug": "pascal-villechalane",
+    "nationality": "France",
+    "position": "GK"
   },
   {
     "id": "qfkeq3",
@@ -147596,6 +147745,14 @@
     "position": "MF"
   },
   {
+    "id": "5nmscq",
+    "name": "Patrick Guillou",
+    "slug": "patrick-guillou",
+    "nationality": "France",
+    "position": "DF",
+    "wiki": "Patrick Guillou"
+  },
+  {
     "id": "pcqacx",
     "name": "Patrick Helmes",
     "slug": "patrick-helmes",
@@ -147608,7 +147765,7 @@
     "name": "Patrick Herrmann",
     "slug": "patrick-herrmann",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Patrick Herrmann"
   },
   {
@@ -147791,7 +147948,7 @@
     "name": "Patrick Roberts",
     "slug": "patrick-roberts",
     "nationality": "England",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Patrick Roberts"
   },
   {
@@ -147846,7 +148003,7 @@
     "name": "Patrick Vieira",
     "slug": "patrick-vieira",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Patrick Vieira"
   },
   {
@@ -148619,7 +148776,7 @@
     "name": "Paul Mahorn",
     "slug": "paul-mahorn",
     "nationality": "England",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Paul Mahorn"
   },
   {
@@ -148699,7 +148856,7 @@
     "name": "Paul Merson",
     "slug": "paul-merson",
     "nationality": "England",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Paul Merson"
   },
   {
@@ -148922,7 +149079,7 @@
     "name": "Paul Shaw",
     "slug": "paul-shaw",
     "nationality": "England",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Paul Shaw (footballer)"
   },
   {
@@ -148970,7 +149127,7 @@
     "name": "Paul Stalteri",
     "slug": "paul-stalteri",
     "nationality": "Canada",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Paul Stalteri"
   },
   {
@@ -149128,7 +149285,7 @@
     "name": "Paul-Georges Ntep",
     "slug": "paul-georges-ntep",
     "nationality": "Cameroon",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Paul-Georges Ntep"
   },
   {
@@ -149248,7 +149405,7 @@
     "name": "Paulo César",
     "slug": "paulo-cesar",
     "nationality": "Brazil",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Paulo César (footballer, born 1978)"
   },
   {
@@ -150195,7 +150352,7 @@
     "name": "Peque Fernández",
     "slug": "peque-fernandez",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Gerard Fernández"
   },
   {
@@ -150299,7 +150456,7 @@
     "name": "Pérez",
     "slug": "perez",
     "nationality": "Spain",
-    "position": "FW"
+    "position": "DF"
   },
   {
     "id": "e5ajvm",
@@ -151654,7 +151811,7 @@
     "name": "Philippe Coutinho",
     "slug": "philippe-coutinho",
     "nationality": "Brazil",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Philippe Coutinho"
   },
   {
@@ -151956,7 +152113,7 @@
     "id": "tmzytm",
     "name": "Pierpaolo Ruiz",
     "slug": "pierpaolo-ruiz",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "MF"
   },
   {
@@ -151971,7 +152128,7 @@
     "name": "Pierre Aristouy",
     "slug": "pierre-aristouy",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Pierre Aristouy"
   },
   {
@@ -152330,7 +152487,7 @@
     "id": "fmewp9",
     "name": "Pietro Arcidiacono",
     "slug": "pietro-arcidiacono",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "FW"
   },
   {
@@ -152505,7 +152662,7 @@
     "name": "Pinga",
     "slug": "pinga",
     "nationality": "Brazil",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Pinga (footballer, born 1981)"
   },
   {
@@ -152686,7 +152843,7 @@
     "name": "Pol Lirola",
     "slug": "pol-lirola",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Pol Lirola"
   },
   {
@@ -152779,7 +152936,7 @@
     "name": "Portu",
     "slug": "portu",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Portu"
   },
   {
@@ -153275,7 +153432,7 @@
     "name": "Rachid Ghezzal",
     "slug": "rachid-ghezzal",
     "nationality": "Algeria",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Rachid Ghezzal"
   },
   {
@@ -153746,7 +153903,7 @@
     "name": "Rafaël Dias",
     "slug": "rafael-dias",
     "nationality": "Portugal",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Rafaël Dias"
   },
   {
@@ -153929,8 +154086,8 @@
     "id": "cathn7",
     "name": "Raffaele Ametrano",
     "slug": "raffaele-ametrano",
-    "nationality": "Italia",
-    "position": "DF",
+    "nationality": "Italy",
+    "position": "MF",
     "wiki": "Raffaele Ametrano"
   },
   {
@@ -153992,7 +154149,7 @@
     "name": "Raffaele Longo",
     "slug": "raffaele-longo",
     "nationality": "Italy",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Raffaele Longo"
   },
   {
@@ -154062,7 +154219,7 @@
     "id": "kvyhk2",
     "name": "Raffaele Sorriso",
     "slug": "raffaele-sorriso",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "GK"
   },
   {
@@ -154086,7 +154243,7 @@
     "name": "Rafik Bouderbal",
     "slug": "rafik-bouderbal",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Rafik Bouderbal"
   },
   {
@@ -154118,7 +154275,7 @@
     "name": "Rafik Messali",
     "slug": "rafik-messali",
     "nationality": "Algeria",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Rafik Messali"
   },
   {
@@ -154536,7 +154693,7 @@
     "name": "Rambert",
     "slug": "sebastian-rambert",
     "nationality": "Argentina",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Sebastián Rambert"
   },
   {
@@ -154576,7 +154733,7 @@
     "name": "Ramon",
     "slug": "ramon",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "DF",
     "wiki": "Ramón González (footballer, born 1974)"
   },
   {
@@ -154719,7 +154876,7 @@
     "name": "Randy Nteka",
     "slug": "randy-nteka",
     "nationality": "Angola",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Randy Nteka"
   },
   {
@@ -155248,7 +155405,7 @@
     "name": "Raúl García",
     "slug": "raul-garcia",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Raúl García (footballer, born 1986)"
   },
   {
@@ -155402,6 +155559,13 @@
     "wiki": "Raúl Parra"
   },
   {
+    "id": "xzm4dk",
+    "name": "Raul Rodriguez",
+    "slug": "raul-rodriguez",
+    "nationality": "Spain",
+    "position": "FW"
+  },
+  {
     "id": "3rsf66",
     "name": "Raúl Rodríguez",
     "slug": "raul-rodriguez",
@@ -155534,7 +155698,7 @@
     "name": "Rayan Cherki",
     "slug": "rayan-cherki",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Rayan Cherki"
   },
   {
@@ -155581,7 +155745,7 @@
     "name": "Rayan Souici",
     "slug": "rayan-souici",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Rayan Souici"
   },
   {
@@ -155644,7 +155808,7 @@
     "name": "Razak Boukari",
     "slug": "razak-boukari",
     "nationality": "Togo",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Razak Boukari"
   },
   {
@@ -155659,7 +155823,7 @@
     "name": "Razundara Tjikuzu",
     "slug": "razundara-tjikuzu",
     "nationality": "Namibia",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Razundara Tjikuzu"
   },
   {
@@ -156097,7 +156261,7 @@
     "name": "Rémi Garde",
     "slug": "remi-garde",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Rémi Garde"
   },
   {
@@ -156145,7 +156309,7 @@
     "name": "Rémi Oudin",
     "slug": "remi-oudin",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Rémi Oudin"
   },
   {
@@ -156192,7 +156356,7 @@
     "name": "Rémy Cabella",
     "slug": "remy-cabella",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Rémy Cabella"
   },
   {
@@ -156327,7 +156491,7 @@
     "id": "9snn9r",
     "name": "Renato Dossena",
     "slug": "renato-dossena",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "GK"
   },
   {
@@ -156375,7 +156539,7 @@
     "name": "Renato Tapia",
     "slug": "renato-tapia",
     "nationality": "Peru",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Renato Tapia"
   },
   {
@@ -156625,7 +156789,7 @@
     "id": "czkajb",
     "name": "Rey Volpato",
     "slug": "rej-volpato",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "FW",
     "wiki": "Rej Volpato"
   },
@@ -156666,8 +156830,16 @@
     "name": "Rhys Bennett",
     "slug": "rhys-bennett",
     "nationality": "England",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Rhys Bennett (footballer, born 1991)"
+  },
+  {
+    "id": "6mcpah",
+    "name": "Rhys Bennett",
+    "slug": "rhys-bennett",
+    "nationality": "England",
+    "position": "DF",
+    "wiki": "Rhys Bennett (footballer, born 2003)"
   },
   {
     "id": "qkv2sp",
@@ -157101,7 +157273,7 @@
     "name": "Riccardo Bonetto",
     "slug": "riccardo-bonetto",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Riccardo Bonetto"
   },
   {
@@ -157896,7 +158068,7 @@
     "id": "hh8cqj",
     "name": "Richard Vanigli",
     "slug": "richard-vanigli",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF",
     "wiki": "Richard Vanigli"
   },
@@ -158158,7 +158330,7 @@
     "name": "Ridle Baku",
     "slug": "ridle-baku",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Ridle Baku"
   },
   {
@@ -158349,7 +158521,7 @@
     "name": "Ritsu Dōan",
     "slug": "ritsu-doan",
     "nationality": "Japan",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Ritsu Dōan"
   },
   {
@@ -158703,6 +158875,13 @@
     "wiki": "Robbie Weir"
   },
   {
+    "id": "pxqehc",
+    "name": "Rober",
+    "slug": "rober",
+    "nationality": "Spain",
+    "position": "DF"
+  },
+  {
     "id": "tftp5a",
     "name": "Rober Correa",
     "slug": "rober",
@@ -159010,7 +159189,7 @@
     "name": "Robert Navarro",
     "slug": "robert-navarro",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Robert Navarro (footballer)"
   },
   {
@@ -159056,7 +159235,7 @@
     "id": "nbprg2",
     "name": "Robert Popov",
     "slug": "robert-popov",
-    "nationality": "Unknown",
+    "nationality": "North Macedonia",
     "position": "DF",
     "wiki": "Robert Popov"
   },
@@ -159112,7 +159291,7 @@
     "name": "Robert Skov",
     "slug": "robert-skov",
     "nationality": "Denmark",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Robert Skov"
   },
   {
@@ -159358,7 +159537,7 @@
     "name": "Roberto Canella",
     "slug": "roberto-canella",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "DF",
     "wiki": "Roberto Canella"
   },
   {
@@ -159973,7 +160152,7 @@
     "name": "Robin Hack",
     "slug": "robin-hack",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Robin Hack"
   },
   {
@@ -160060,7 +160239,7 @@
     "name": "Robin Quaison",
     "slug": "robin-quaison",
     "nationality": "Sweden",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Robin Quaison"
   },
   {
@@ -160878,7 +161057,7 @@
     "name": "Rolando Aarons",
     "slug": "rolando-aarons",
     "nationality": "England",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Rolando Aarons"
   },
   {
@@ -161083,7 +161262,7 @@
     "name": "Romain Philippoteaux",
     "slug": "romain-philippoteaux",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Romain Philippoteaux"
   },
   {
@@ -161257,7 +161436,7 @@
     "name": "Roman Neustädter",
     "slug": "roman-neustadter",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Roman Neustädter"
   },
   {
@@ -161567,7 +161746,7 @@
     "name": "Ronald Maul",
     "slug": "ronald-maul",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Ronald Maul"
   },
   {
@@ -161591,7 +161770,7 @@
     "name": "Ronaldinho",
     "slug": "ronaldinho",
     "nationality": "Brazil",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Ronaldinho"
   },
   {
@@ -162466,7 +162645,7 @@
     "name": "Rubén Vargas",
     "slug": "ruben-vargas",
     "nationality": "Switzerland",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Rubén Vargas"
   },
   {
@@ -163271,7 +163450,7 @@
     "name": "Ryan Mendes",
     "slug": "ryan-mendes",
     "nationality": "Cape Verde",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Ryan Mendes"
   },
   {
@@ -163318,7 +163497,7 @@
     "name": "Ryan Sessegnon",
     "slug": "ryan-sessegnon",
     "nationality": "England",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Ryan Sessegnon"
   },
   {
@@ -163405,7 +163584,7 @@
     "name": "Ryo Miyaichi",
     "slug": "ryo-miyaichi",
     "nationality": "Japan",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Ryō Miyaichi"
   },
   {
@@ -163593,7 +163772,7 @@
     "name": "Sadik Fofana",
     "slug": "sadik-fofana",
     "nationality": "Togo",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Sadik Fofana"
   },
   {
@@ -163980,7 +164159,7 @@
     "name": "Salomon Olembé",
     "slug": "salomon-olembe",
     "nationality": "Cameroon",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Salomon Olembé"
   },
   {
@@ -164082,7 +164261,7 @@
     "id": "9e976x",
     "name": "Salvatore Accursi",
     "slug": "salvatore-accursi",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF"
   },
   {
@@ -164136,14 +164315,14 @@
     "id": "bxxpja",
     "name": "Salvatore Caturano",
     "slug": "salvatore-caturano",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "FW"
   },
   {
     "id": "kyr8bg",
     "name": "Salvatore D'Alterio",
     "slug": "salvatore-dalterio",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF",
     "wiki": "Salvatore D'Alterio"
   },
@@ -164215,7 +164394,7 @@
     "name": "Salvatore Gambino",
     "slug": "salvatore-gambino",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Salvatore Gambino"
   },
   {
@@ -164472,7 +164651,7 @@
     "name": "Sam Greenwood",
     "slug": "sam-greenwood",
     "nationality": "England",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Sam Greenwood (footballer)"
   },
   {
@@ -164844,7 +165023,7 @@
     "name": "Samir Carruthers",
     "slug": "samir-carruthers",
     "nationality": "Republic of Ireland",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Samir Carruthers"
   },
   {
@@ -164980,7 +165159,7 @@
     "name": "Samu",
     "slug": "samu",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Samu García"
   },
   {
@@ -165003,7 +165182,7 @@
     "name": "Samu Castillejo",
     "slug": "samu-castillejo",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Samu Castillejo"
   },
   {
@@ -165011,7 +165190,7 @@
     "name": "Samú Costa",
     "slug": "samu-costa",
     "nationality": "Portugal",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Samú Costa"
   },
   {
@@ -165123,7 +165302,7 @@
     "name": "Samuel Chukwueze",
     "slug": "samuel-chukwueze",
     "nationality": "Nigeria",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Samuel Chukwueze"
   },
   {
@@ -165520,7 +165699,7 @@
     "id": "33n7aj",
     "name": "Samuele Pizza",
     "slug": "samuele-pizza",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "MF"
   },
   {
@@ -165560,7 +165739,7 @@
     "name": "Samuele Vignato",
     "slug": "samuele-vignato",
     "nationality": "Italy",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Samuele Vignato"
   },
   {
@@ -166224,7 +166403,7 @@
     "name": "Saša Kalajdžić",
     "slug": "sasa-kalajdzic",
     "nationality": "Austria",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Saša Kalajdžić"
   },
   {
@@ -167322,7 +167501,7 @@
     "name": "Sebastián Dubarbier",
     "slug": "sebastian-dubarbier",
     "nationality": "Argentina",
-    "position": "DF",
+    "position": "FW",
     "wiki": "Sebastián Dubarbier"
   },
   {
@@ -167369,7 +167548,7 @@
     "name": "Sebastián Fernández",
     "slug": "sebastian-fernandez",
     "nationality": "Uruguay",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Sebastián Fernández (footballer, born 1985)"
   },
   {
@@ -168509,7 +168688,7 @@
     "name": "Seol Ki-hyeon",
     "slug": "seol-ki-hyeon",
     "nationality": "South Korea",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Seol Ki-hyeon"
   },
   {
@@ -168564,7 +168743,7 @@
     "name": "Serdar Gürler",
     "slug": "serdar-gurler",
     "nationality": "Turkey",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Serdar Gürler"
   },
   {
@@ -169946,7 +170125,7 @@
     "name": "Shaun Byrne",
     "slug": "shaun-byrne",
     "nationality": "Republic of Ireland",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Shaun Byrne (footballer, born 1981)"
   },
   {
@@ -170161,7 +170340,7 @@
     "name": "Sheyi Ojo",
     "slug": "sheyi-ojo",
     "nationality": "England",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Sheyi Ojo"
   },
   {
@@ -170406,7 +170585,7 @@
     "name": "Sidney Sam",
     "slug": "sidney-sam",
     "nationality": "Germany",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Sidney Sam"
   },
   {
@@ -170445,7 +170624,7 @@
     "id": "v373xq",
     "name": "Sieb Dijkstra",
     "slug": "sieb-dijkstra",
-    "nationality": "HOL",
+    "nationality": "Netherlands",
     "position": "GK",
     "wiki": "Sieb Dijkstra"
   },
@@ -170912,7 +171091,7 @@
     "name": "Simon Grayson",
     "slug": "simon-grayson",
     "nationality": "England",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Simon Grayson"
   },
   {
@@ -171116,14 +171295,6 @@
     "wiki": "Simon Royce"
   },
   {
-    "id": "mtne4s",
-    "name": "Simon Seferings",
-    "slug": "simon-seferings",
-    "nationality": "Germany",
-    "position": "FW",
-    "wiki": "Simon Seferings"
-  },
-  {
     "id": "8awwhd",
     "name": "Simon Simoni",
     "slug": "simon-simoni",
@@ -171240,7 +171411,7 @@
     "name": "Simon Webster",
     "slug": "simon-webster",
     "nationality": "England",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Simon Webster (footballer)"
   },
   {
@@ -171320,7 +171491,7 @@
     "name": "Simone Bastoni",
     "slug": "simone-bastoni",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Simone Bastoni"
   },
   {
@@ -171506,7 +171677,7 @@
     "id": "nnap7r",
     "name": "Simone Eramo",
     "slug": "simone-eramo",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF"
   },
   {
@@ -171984,7 +172155,7 @@
     "name": "Siriki Dembélé",
     "slug": "siriki-dembele",
     "nationality": "Scotland",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Siriki Dembélé"
   },
   {
@@ -172016,7 +172187,7 @@
     "name": "Sisi",
     "slug": "sisi",
     "nationality": "Spain",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Sisi (footballer)"
   },
   {
@@ -172143,7 +172314,7 @@
     "name": "Sławomir Chałaśkiewicz",
     "slug": "slawomir-chalaskiewicz",
     "nationality": "Poland",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Sławomir Chałaśkiewicz"
   },
   {
@@ -172279,7 +172450,7 @@
     "name": "Sofiane Diop",
     "slug": "sofiane-diop",
     "nationality": "Morocco",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Sofiane Diop"
   },
   {
@@ -173693,7 +173864,7 @@
     "name": "Stefano Argilli",
     "slug": "stefano-argilli",
     "nationality": "Italy",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Stefano Argilli"
   },
   {
@@ -174635,7 +174806,7 @@
     "name": "Stéphane Diarra",
     "slug": "stephane-diarra",
     "nationality": "Ivory Coast",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Stéphane Diarra"
   },
   {
@@ -174643,7 +174814,7 @@
     "name": "Stéphane Dumont",
     "slug": "stephane-dumont",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Stéphane Dumont"
   },
   {
@@ -174729,7 +174900,7 @@
     "name": "Stéphane Mbia",
     "slug": "stephane-mbia",
     "nationality": "Cameroon",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Stéphane Mbia"
   },
   {
@@ -176064,7 +176235,7 @@
     "name": "Steven Naismith",
     "slug": "steven-naismith",
     "nationality": "Scotland",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Steven Naismith"
   },
   {
@@ -176119,7 +176290,7 @@
     "name": "Steven Reid",
     "slug": "steven-reid",
     "nationality": "Republic of Ireland",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Steven Reid"
   },
   {
@@ -177117,7 +177288,7 @@
     "name": "Sylvain Wiltord",
     "slug": "sylvain-wiltord",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Sylvain Wiltord"
   },
   {
@@ -177760,7 +177931,7 @@
     "name": "Ted Lavie",
     "slug": "ted-lavie",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Ted Lavie"
   },
   {
@@ -178265,7 +178436,7 @@
     "name": "Theo Walcott",
     "slug": "theo-walcott",
     "nationality": "England",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Theo Walcott"
   },
   {
@@ -178376,7 +178547,7 @@
     "name": "Thiago Fernández",
     "slug": "thiago-fernandez",
     "nationality": "Argentina",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Thiago Fernández"
   },
   {
@@ -179140,7 +179311,7 @@
     "name": "Thomas Hoersen",
     "slug": "thomas-hoersen",
     "nationality": "Germany",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Thomas Hoersen"
   },
   {
@@ -179739,7 +179910,7 @@
     "name": "Thore Jacobsen",
     "slug": "thore-jacobsen",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Thore Jacobsen"
   },
   {
@@ -180234,7 +180405,7 @@
     "name": "Tim Hofmann",
     "slug": "tim-hofmann",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Tim Hofmann"
   },
   {
@@ -180415,7 +180586,7 @@
     "name": "Tim Skarke",
     "slug": "tim-skarke",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Tim Skarke"
   },
   {
@@ -181313,7 +181484,7 @@
     "name": "Tòfol Montiel",
     "slug": "cristobal-montiel",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Tòfol Montiel"
   },
   {
@@ -181968,7 +182139,7 @@
     "name": "Tomas Locatelli",
     "slug": "tomas-locatelli",
     "nationality": "Italy",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Tomas Locatelli"
   },
   {
@@ -182317,7 +182488,7 @@
     "name": "Tommaso Baldanzi",
     "slug": "tommaso-baldanzi",
     "nationality": "Italy",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Tommaso Baldanzi"
   },
   {
@@ -182815,7 +182986,7 @@
     "name": "Toni Dovale",
     "slug": "toni",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Toni Dovale"
   },
   {
@@ -182823,7 +182994,7 @@
     "name": "Toni Fernández",
     "slug": "toni-fernandez",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Toni Fernández"
   },
   {
@@ -183379,7 +183550,7 @@
     "name": "Torben Müsel",
     "slug": "torben-musel",
     "nationality": "Germany",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Torben Müsel"
   },
   {
@@ -183528,7 +183699,7 @@
     "name": "Tote",
     "slug": "tote",
     "nationality": "Spain",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Tote (footballer)"
   },
   {
@@ -183773,7 +183944,7 @@
     "name": "Tripy Makonda",
     "slug": "tripy-makonda",
     "nationality": "France",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Tripy Makonda"
   },
   {
@@ -184041,7 +184212,7 @@
     "name": "Txomin Nagore",
     "slug": "txomin-nagore",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Txomin Nagore"
   },
   {
@@ -184506,7 +184677,7 @@
     "name": "Ulysses Llanez",
     "slug": "ulysses-llanez",
     "nationality": "United States",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Ulysses Llanez"
   },
   {
@@ -184598,7 +184769,7 @@
     "name": "Ümit Korkmaz",
     "slug": "umit-korkmaz",
     "nationality": "Austria",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Ümit Korkmaz"
   },
   {
@@ -185247,7 +185418,7 @@
     "name": "Valentín Barco",
     "slug": "valentin-barco",
     "nationality": "Argentina",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Valentín Barco"
   },
   {
@@ -185414,7 +185585,7 @@
     "name": "Valentino Lazaro",
     "slug": "valentino-lazaro",
     "nationality": "Austria",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Valentino Lazaro"
   },
   {
@@ -185775,7 +185946,7 @@
     "id": "d3j2np",
     "name": "Vasco Morelli",
     "slug": "vasco-morelli",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "MF"
   },
   {
@@ -185998,7 +186169,7 @@
     "name": "Veljko Paunović",
     "slug": "veljko-paunovic",
     "nationality": "Serbia",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Veljko Paunović"
   },
   {
@@ -186155,7 +186326,7 @@
     "name": "Vicente Sánchez",
     "slug": "vicente-sanchez",
     "nationality": "Uruguay",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Vicente Sánchez"
   },
   {
@@ -186811,6 +186982,13 @@
     "nationality": "Nigeria",
     "position": "GK",
     "wiki": "Vincent Enyeama"
+  },
+  {
+    "id": "wqe9tk",
+    "name": "Vincent Faivre",
+    "slug": "vincent-faivre",
+    "nationality": "France",
+    "position": "MF"
   },
   {
     "id": "4bgs59",
@@ -187610,7 +187788,7 @@
     "id": "qgejjk",
     "name": "Vittorio Bernardo",
     "slug": "vittorio-bernardo",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "FW"
   },
   {
@@ -187663,7 +187841,7 @@
     "id": "bxfw89",
     "name": "Vittorio Tosto",
     "slug": "vittorio-tosto",
-    "nationality": "Italia",
+    "nationality": "Italy",
     "position": "DF",
     "wiki": "Vittorio Tosto"
   },
@@ -187956,7 +188134,7 @@
     "name": "Vlado Šmit",
     "slug": "vlado-smit",
     "nationality": "Serbia",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Vlado Šmit"
   },
   {
@@ -189398,7 +189576,7 @@
     "name": "Willian",
     "slug": "willian",
     "nationality": "Brazil",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Willian (footballer, born 1988)"
   },
   {
@@ -189454,7 +189632,7 @@
     "name": "Williot Swedberg",
     "slug": "williot-swedberg",
     "nationality": "Sweden",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Williot Swedberg"
   },
   {
@@ -189713,6 +189891,13 @@
     "wiki": "Wolfgang Hesl"
   },
   {
+    "id": "d5k2ka",
+    "name": "Won-kwang Cho",
+    "slug": "won-kwang-cho",
+    "nationality": "Unknown",
+    "position": "FW"
+  },
+  {
     "id": "4wz55v",
     "name": "Wout Faes",
     "slug": "wout-faes",
@@ -189820,7 +190005,7 @@
     "name": "Xabier Eskurza",
     "slug": "xabier-eskurza",
     "nationality": "Spain",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Xabier Eskurza"
   },
   {
@@ -190532,7 +190717,7 @@
     "name": "Yann Gboho",
     "slug": "yann-gboho",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Yann Gboho"
   },
   {
@@ -190644,7 +190829,7 @@
     "name": "Yannick Bolasie",
     "slug": "yannick-bolasie",
     "nationality": "DR Congo",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Yannick Bolasie"
   },
   {
@@ -190700,7 +190885,7 @@
     "name": "Yannick Fischer",
     "slug": "yannick-fischer",
     "nationality": "France",
-    "position": "MF",
+    "position": "DF",
     "wiki": "Yannick Fischer"
   },
   {
@@ -191004,7 +191189,7 @@
     "name": "Yassin Fekir",
     "slug": "yassin-fekir",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Yassin Fekir"
   },
   {
@@ -191052,7 +191237,7 @@
     "name": "Yassine Benzia",
     "slug": "yassine-benzia",
     "nationality": "Algeria",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Yassine Benzia"
   },
   {
@@ -191110,6 +191295,13 @@
     "nationality": "Cameroon",
     "position": "DF",
     "wiki": "Banana Yaya"
+  },
+  {
+    "id": "qr2h5j",
+    "name": "Yaya Diané",
+    "slug": "yaya-diane",
+    "nationality": "Guinea",
+    "position": "FW"
   },
   {
     "id": "s22x4f",
@@ -191171,7 +191363,7 @@
     "name": "Yazid Mansouri",
     "slug": "yazid-mansouri",
     "nationality": "Algeria",
-    "position": "DF",
+    "position": "MF",
     "wiki": "Yazid Mansouri"
   },
   {
@@ -191241,7 +191433,7 @@
     "name": "Yeni Ngbakoto",
     "slug": "yeni-ngbakoto",
     "nationality": "DR Congo",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Yeni Ngbakoto"
   },
   {
@@ -191384,7 +191576,7 @@
     "name": "Yoan Gouffran",
     "slug": "yoan-gouffran",
     "nationality": "France",
-    "position": "MF",
+    "position": "FW",
     "wiki": "Yoan Gouffran"
   },
   {
@@ -191584,7 +191776,7 @@
     "name": "Yohan Mollo",
     "slug": "yohan-mollo",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Yohan Mollo"
   },
   {
@@ -191630,7 +191822,7 @@
     "id": "kajkft",
     "name": "Yohann Rivière",
     "slug": "yohann-riviere",
-    "nationality": "Bretagne",
+    "nationality": "France",
     "position": "FW",
     "wiki": "Yohann Rivière"
   },
@@ -191861,7 +192053,7 @@
     "name": "Youri Djorkaeff",
     "slug": "youri-djorkaeff",
     "nationality": "France",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Youri Djorkaeff"
   },
   {
@@ -193067,7 +193259,7 @@
     "name": "Zinedine Ferhat",
     "slug": "zinedine-ferhat",
     "nationality": "Algeria",
-    "position": "FW",
+    "position": "MF",
     "wiki": "Zinedine Ferhat"
   },
   {

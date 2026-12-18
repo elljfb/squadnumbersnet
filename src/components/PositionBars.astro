@@ -1,0 +1,48 @@
+---
+// How the positions of players wearing a number have changed: one 100% bar per era.
+import type { EraShare } from '../lib/article-data';
+
+interface Props {
+  title: string;
+  eras: EraShare[];
+}
+const { title, eras } = Astro.props;
+const parts = [
+  { key: 'DF', css: 'df', label: 'Defenders' },
+  { key: 'MF', css: 'mf', label: 'Midfielders' },
+  { key: 'FW', css: 'fw', label: 'Forwards' },
+] as const;
+---
+<figure class="bars">
+  <figcaption>{title}</figcaption>
+  <ul class="key" aria-hidden="true">
+    {parts.map((p) => <li><i class={p.css}></i>{p.label}</li>)}
+  </ul>
+  <div aria-hidden="true">
+    {eras.map((e) => (
+      <div class="row">
+        <div>{e.label}</div>
+        <div class="bar">
+          {parts.filter((p) => e.share[p.key] > 0).map((p) => (
+            <span class={p.css} style={`flex:${e.share[p.key]}`} title={`${p.label}, ${e.label}: ${e.share[p.key]}%`}>
+              {e.share[p.key] >= 8 ? `${e.share[p.key]}%` : ''}
+            </span>
+          ))}
+        </div>
+      </div>
+    ))}
+  </div>
+  <details>
+    <summary>See the figures as a table</summary>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Seasons</th>{parts.map((p) => <th scope="col">{p.label}</th>)}<th scope="col">Entries</th></tr></thead>
+        <tbody>
+          {eras.map((e) => (
+            <tr><td>{e.label}</td>{parts.map((p) => <td>{e.share[p.key]}%</td>)}<td>{e.total}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </details>
+</figure>

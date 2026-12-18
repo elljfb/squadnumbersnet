@@ -1,0 +1,149 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import ArticleFigure from '../../components/ArticleFigure.astro';
+import P from '../../components/P.astro';
+import PlayerLink from '../../components/PlayerLink.astro';
+import { POSITION_LABEL, squadsFor, url, type Assignment } from '../../lib/data';
+
+// Delap signed in June 2025 and first wore 9 at the Club World Cup, so he's listed in the squad for the
+// season that had just ended. Count him from 2025–26.
+const tooEarly = (a: Assignment) => a.player.id === 'yz5spy' && a.season.id === '2024-25';
+const spells: { holders: Assignment[]; first: string; last: string; seasons: number }[] = [];
+for (const s of (await squadsFor({ team: 'chelsea' })).reverse()) {
+  const holders = [...s.squad, ...s.left].filter((a) => a.number === 9 && !tooEarly(a));
+  const key = holders.map((a) => a.player.id).join();
+  const prev = spells.at(-1);
+  if (prev && prev.holders.map((a) => a.player.id).join() === key) {
+    prev.last = s.season.label;
+    prev.seasons++;
+  } else spells.push({ holders, first: s.season.label, last: s.season.label, seasons: 1 });
+}
+---
+<ArticleLayout slug="chelsea-number-9-curse">
+  <p>
+    In August 2022 Thomas Tuchel was asked why nobody at <a href={url.team('chelsea')}>Chelsea</a> was wearing number 9.
+    Managers usually bat this sort of question away. Tuchel didn't.
+  </p>
+  <blockquote>
+    <p>"It's cursed, it's cursed, people tell me it's cursed."</p>
+    <footer>Thomas Tuchel, then Chelsea manager, August 2022</footer>
+  </blockquote>
+  <p>
+    It hadn't been left open for tactical reasons, he said. Players just didn't seem to want it. A few weeks later Pierre-Emerick
+    Aubameyang arrived and took it. He was gone within a year.
+  </p>
+  <p>
+    So is there anything in it? We went through Chelsea's squad lists for every season since the Premier League brought in
+    squad numbers in 1993, and noted who had the 9.
+  </p>
+
+  <h2>Every Chelsea number 9 since 1993</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Seasons</th><th scope="col">Number 9</th><th scope="col">Position</th><th scope="col">Total</th></tr></thead>
+      <tbody>
+        {spells.map((s) => (
+          <tr>
+            <td>{s.first === s.last ? s.first : `${s.first} to ${s.last}`}</td>
+            {s.holders.length ? (
+              <>
+                <td>{s.holders.map((a) => <PlayerLink player={a.player} />)}</td>
+                <td>{POSITION_LABEL[s.holders[0].player.position]}</td>
+                <td>{s.seasons}</td>
+              </>
+            ) : (
+              <>
+                <td class="muted">Nobody listed</td>
+                <td class="muted">–</td>
+                <td class="muted">–</td>
+              </>
+            )}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Before the trouble started</h2>
+  <p>
+    The early years look fairly normal. <P id="y5rem3" /> had it first, followed by <P id="epyepw" /> and then <P id="q88nc7" />,
+    who kept it for three seasons. <P id="dwdrak" /> was an early warning: he cost £10m in 1999, scored one league goal and
+    left after a year.
+  </p>
+  <p>
+    Nobody was calling it cursed, though, because the next man in made it look easy. <P id="mq5y3g" /> arrived for a club-record
+    £15m in 2000, scored 23 league goals in his first season and won the Premier League Golden Boot. He wore 9 for four seasons.
+  </p>
+  <ArticleFigure image="hasselbaink">Jimmy Floyd Hasselbaink in 2013. He was Chelsea's number 9 for four seasons.</ArticleFigure>
+
+  <h2>A defender in the 9</h2>
+  <p>
+    Then came a run of one-season tenants. <P id="bzhvyz" /> lasted a year in it, and so did <P id="y8gjpc" />. What happened
+    next is the oddest entry on the list. In 2006–07 Chelsea's number 9 was <P id="rveesn" />, a Dutch defender.
+  </p>
+  <p>
+    There was no grand plan. Boulahrouz got it because it was one of the numbers going spare when he signed. After one season it
+    went to <P id="s4yhw6" />, a midfielder who had come from Reading on a free transfer, and he had it for a year
+    too. So for two years running, Chelsea's centre-forward number belonged to someone who wasn't a forward at all.
+  </p>
+  <ArticleFigure image="boulahrouz">Khalid Boulahrouz in May 2007, near the end of his season as Chelsea's number 9.</ArticleFigure>
+
+  <h2>Torres and the £50m question</h2>
+  <p>
+    If the curse has a face, it belongs to <P id="yg65xv" />. He signed from Liverpool on 31 January 2011 for a
+    reported £50m, a British record at the time, having worn 9 at Anfield. At Chelsea he went on a run of 24 games
+    without a goal, which only ended against Leicester City in the FA Cup in March 2012.
+  </p>
+  <p>
+    Yet Torres is also the only number 9 since Hasselbaink to keep the shirt for more than two seasons, and he won the Champions
+    League, the Europa League and the FA Cup while he had it. Plenty of players would take that kind of bad luck.
+  </p>
+
+  <h2>Expensive names, short stays</h2>
+  <p>After Torres, the list starts to read like a set of warnings:</p>
+  <ul>
+    <li><P id="jbcchk" /> had it on loan in 2015–16 and scored once.</li>
+    <li><P id="65tyb4" /> cost a reported £60m in 2017. A year later he swapped to 29, for his twin sons' birthday on 29 July.</li>
+    <li><P id="9mwgfx" /> came on loan for the second half of 2018–19. Chelsea chose not to extend it.</li>
+    <li><P id="c9n3be" /> returned for £97.5m in August 2021, then a club record. Less than a year later he was back at Inter on loan.</li>
+    <li><P id="9jh9bp" /> took it in September 2022, weeks after Tuchel's remark, and left the following July.</li>
+  </ul>
+  <p>
+    The nearest thing to an exception is <P id="2x74rf" />, who wore it for two seasons after coming back from loans elsewhere.
+  </p>
+  <ArticleFigure image="abraham">Tammy Abraham at Norwich in August 2019, his first month as Chelsea's number 9.</ArticleFigure>
+
+  <h2>The titles they won without one</h2>
+  <p>
+    Here's what the curse story leaves out. Chelsea have won the league five times since Hasselbaink left. In three of those
+    seasons, 2009–10, 2014–15 and 2016–17, our squad list doesn't have a number 9 at all.
+  </p>
+  <p>
+    The goals came from other numbers. <P id="ba56gj" /> started in 15 and moved to 11. <P id="2234ga" /> wore 39.{' '}
+    <P id="q6pbaz" /> had 19 for all three of his seasons, and two of them ended with the title. Chelsea could
+    find a striker. Their best ones just had something else on their backs.
+  </p>
+  <p>
+    To us that makes the curse look like a pattern with an ordinary cause. A club that changes its strikers often will get through
+    number 9s quickly. And when the shirt is free, it tends to go to whoever has just arrived, along with all the pressure that
+    comes with a big fee.
+  </p>
+
+  <h2>Delap, and a fresh start</h2>
+  <p>
+    The latest to struggle was <P id="yz5spy" />, a reported £30m signing from Ipswich in June 2025. He ended 2025–26
+    on a run of 26 matches without a goal. The 9 then went to <P id="rb5mdj" />, who had spent his first year at the club in 20.
+  </p>
+  <p>
+    It doesn't seem to have worried him. On 24 August 2026 he scored against Fulham after 31 seconds, the fastest goal the Premier
+    League has seen in an opening round of matches. Ask again in May.
+  </p>
+
+  <Fragment slot="notes">
+    <p>
+      The table comes from our Chelsea squad lists, 1993–94 to 2026–27. They mostly show the squad as it stood at the end of a
+      season, so someone who gave up the number or left part-way through can be missing. We count Delap from 2025–26, although he
+      first wore 9 at the Club World Cup in June 2025. Transfer fees are the figures reported at the time. Checked on 18 December 2026.
+    </p>
+  </Fragment>
+</ArticleLayout>

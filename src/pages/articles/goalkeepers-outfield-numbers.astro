@@ -1,0 +1,141 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import ArticleFigure from '../../components/ArticleFigure.astro';
+import P from '../../components/P.astro';
+import PlayerLink from '../../components/PlayerLink.astro';
+import ShirtNumber from '../../components/ShirtNumber.astro';
+import { allCompetitions, url } from '../../lib/data';
+import { keepersInOutfieldNumbers, seasonList, wornNumbers } from '../../lib/article-data';
+
+const rows = (await keepersInOutfieldNumbers()).sort(
+  (a, b) => b.number - a.number || a.seasons[0].startYear - b.seasons[0].startYear,
+);
+const keepers = new Set(rows.map((r) => r.player.id)).size;
+
+const worn = (await wornNumbers()).filter((a) => a.player.position === 'GK');
+const allKeepers = new Set(worn.map((a) => a.player.id)).size;
+const leagues = (await allCompetitions()).map((c) => {
+  const list = worn.filter((a) => a.competition.id === c.id);
+  const counts = new Map<number, number>();
+  for (const a of list) counts.set(a.number, (counts.get(a.number) ?? 0) + 1);
+  const top = [...counts].sort((a, b) => b[1] - a[1]).slice(0, 4);
+  return { c, top: top.map(([number, n]) => ({ number, pct: Math.round((100 * n) / list.length) })) };
+});
+---
+<ArticleLayout slug="goalkeepers-outfield-numbers">
+  <p>
+    Goalkeepers wear 1. If they don't, they wear 12 or 13, or something up in the twenties and thirties. Numbers 2 to 11 are for
+    everyone else. It's one of the few traditions that squad numbers didn't break.
+  </p>
+  <p>
+    Almost didn't, anyway. Our records cover {allKeepers.toLocaleString('en-GB')} goalkeepers who have had a number in Europe's five biggest
+    leagues since the 1990s. Just {keepers} of them are listed in a number between 2 and 11.
+  </p>
+
+  <h2>The full list</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">No.</th><th scope="col">Goalkeeper</th><th scope="col">Club</th><th scope="col">When</th></tr></thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr>
+            <td class="num"><ShirtNumber number={r.number} team={r.team} /></td>
+            <td><PlayerLink player={r.player} /></td>
+            <td><a href={url.team(r.team)}>{r.team.shortName}</a></td>
+            <td>{seasonList(r.seasons)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Lupatelli's bet</h2>
+  <p>
+    The best known is <P id="fpmv5m" />. In 2001 he moved from Roma to Chievo, who were about to play in Serie A for the first
+    time. He spent two seasons there as the goalkeeper with 10 on his back.
+  </p>
+  <p>
+    He'd made a bet with friends that he would do it, and he did. In most countries the 10 goes to the most gifted player in
+    the team. In Italy, where it has belonged to Baggio, Del Piero and Totti, giving it to the goalkeeper was a very good joke.
+  </p>
+  <p>
+    Chievo seem to have enjoyed it, because years later they tried it the other way round. In 2016–17 their number 1 was{' '}
+    <P id="acg63p" />, a midfielder.
+  </p>
+
+  <h2>Rui Patrício's tribute</h2>
+  <p>
+    The only Premier League entry has a more serious story. In July 2017 the Wolves goalkeeper <P id="zch4r9" /> was found to have
+    acute leukaemia, after routine pre-season blood tests came back abnormal. He went into remission but retired the following
+    summer.
+  </p>
+  <p>
+    That same summer Wolves signed <P id="rzdrjy" />, Portugal's first-choice keeper, who could have expected to walk into the number 1. He
+    asked for 11 instead, so that Ikeme's number stayed empty.
+  </p>
+  <p>
+    It stayed that way for all three of his seasons. We have nobody listed as Wolves' number 1 from 2018–19 to 2020–21. José Sá took it in 2021,
+    after Patrício had left for Roma.
+  </p>
+  <ArticleFigure image="ikeme">Carl Ikeme playing for Wolves in April 2014.</ArticleFigure>
+
+  <h2>Italy's serial offenders</h2>
+  <p>
+    Nearly everyone else on the list played in Serie A. <P id="x4qjns" /> did it in two different numbers at Parma, with 7 in 2005–06 and
+    5 for the two seasons after. Before that he'd had 37, and he later wore 70 at Napoli.
+  </p>
+  <p>
+    <P id="bk82pk" /> wore 2 for three seasons at Sampdoria, where the 1 already belonged to somebody else, and went back to
+    2 when he moved to SPAL. <P id="bgg6bp" /> had 5 and then 3 at Crotone, again behind an established number 1. <P id="cv3hfm" /> went from 1 to 7 to
+    8 at Perugia.
+  </p>
+  <p>
+    Then there's <P id="9rzfyv" />, who was Modena's number 11 in 2003–04. He was back in more normal goalkeeping numbers by the time he
+    went back to Lazio, where in May 2008, aged 44, he became the oldest player to appear in a Serie A match.
+  </p>
+  <ArticleFigure image="ballotta">Marco Ballotta speaking to Italian television in October 2007, during his last season at Lazio.</ArticleFigure>
+
+  <h2>Why Italy?</h2>
+  <p>
+    Partly because it was allowed. Serie A lets players pick anything from 1 to 99, and keepers get no special treatment. France
+    was the opposite. Until 2022, Ligue 1 reserved 1 and 16 for goalkeepers, and gave them 40 if a club needed an extra one. Spain limits
+    the first-team squad to 1 to 25.
+  </p>
+  <p>You can see those rules in the numbers keepers have actually worn. These are the four most common in each league:</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">League</th><th scope="col" colspan="4">Most common goalkeeper numbers, and share of all keepers listed</th></tr></thead>
+      <tbody>
+        {leagues.map(({ c, top }) => (
+          <tr>
+            <td><a href={url.league(c)}>{c.name}</a></td>
+            {top.map((t) => <td><strong>{t.number}</strong> <span class="muted">{t.pct}%</span></td>)}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    In France and Spain a handful of numbers cover most keepers. In Italy, England and Germany they're spread much more thinly after the
+    number 1.
+  </p>
+
+  <h2>And outfield players in the 1?</h2>
+  <p>
+    That's rarer still. De Guzmán is the only outfield player in our records with a number 1. But it has happened elsewhere, and on
+    bigger stages.
+  </p>
+  <p>
+    Argentina numbered their 1982 World Cup squad in alphabetical order, which gave the 1 to Osvaldo Ardiles, a midfielder. (They
+    made an exception for Diego Maradona, who kept his 10.) And in 2013 Edgar Davids gave himself the number 1 as player-manager
+    of Barnet, in the fifth tier of English football. He said he was going to set a trend. He didn't.
+  </p>
+
+  <Fragment slot="notes">
+    <p>
+      The list covers goalkeepers in our league squad lists for the top five leagues, up to 2026–27. Several of the older Italian entries rest on a
+      single source, Italian Wikipedia's season pages, and we haven't been able to check them against club records. Some older squads are
+      missing altogether, so there may be others we haven't found. Checked on 18 December 2026.
+    </p>
+  </Fragment>
+</ArticleLayout>

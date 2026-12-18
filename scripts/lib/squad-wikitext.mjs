@@ -83,7 +83,11 @@ export function params(body) {
 /** "[[Article (dab)|Shown]]" -> { name: "Shown", wiki: "Article (dab)" }, also {{sortname}} and plain text. */
 export function parseName(raw) {
   // Markers next to the name ({{dagger}}, {{efn}}…) aren't part of it; keep only {{sortname}}.
-  let s = raw.replace(/\{\{(?!\s*sort\s*name)[^{}]*\}\}/gi, '').trim();
+  // Nor is a captain marker, "([[Captain (association football)|c]])", or an image such as a flag.
+  let s = raw
+    .replace(/\(?[\s']*\[\[\s*captain\b[^\]]*\]\][\s']*\)?/gi, '')
+    .replace(/\[\[\s*(?:file|image|fichier|immagine)\s*:[^\]]*\]\]/gi, '')
+    .replace(/\{\{(?!\s*sort\s*name)[^{}]*\}\}/gi, '').trim();
   const sortname = s.match(/^\{\{\s*sort\s*name\s*\|([\s\S]*)\}\}$/i);
   if (sortname) {
     const p = params('sortname|' + sortname[1]);
@@ -93,7 +97,7 @@ export function parseName(raw) {
   }
   const link = s.match(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/);
   if (link) return { name: clean(link[2] ?? link[1]).replace(/[†‡*]+/g, "").trim(), wiki: clean(link[1]) };
-  return { name: clean(s).replace(/[†‡*]+/g, "").trim(), wiki: undefined };
+  return { name: clean(s).replace(/[†‡*]+/g, "").replace(/\s*\(\s*\)?\s*$/, '').trim(), wiki: undefined };
 }
 
 /** Plain text of a wikitext fragment. */

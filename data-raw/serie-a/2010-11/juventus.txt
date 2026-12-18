@@ -2,7 +2,10 @@
 # verified: false
 # captain: Alessandro Del Piero
 # collected: 2026-12-15 by scripts/collect-history.mjs
+# note: Buffon and Grosso added from the Italian Wikipedia season article
 [squad]
+1|Gianluigi Buffon|GK|Italy|wiki=Gianluigi Buffon
+6|Fabio Grosso|DF|Italy|wiki=Fabio Grosso
 2|Marco Motta|DF|Italy|wiki=Marco Motta
 3|Giorgio Chiellini|DF|Italy|wiki=Giorgio Chiellini
 4|Felipe Melo|MF|Brazil|wiki=Felipe Melo

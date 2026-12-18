@@ -3,12 +3,33 @@
 # collected: 2026-12-15 by scripts/collect-history.mjs
 # note: from French Wikipedia; wiki= links are the English articles it links to
 [squad]
-22|Maxime Barthelmé|DF|Unknown|wiki=Maxime Barthelmé
-23|Yazid Mansouri|DF|Unknown|wiki=Yazid Mansouri
-24|Antoine Buron|DF|Unknown|wiki=Antoine Buron
-25|Jonas Sakuwaha|DF|Unknown|wiki=Jonas Sakuwaha
-26|Grégory Bourillon|DF|Unknown|wiki=Grégory Bourillon
-28|Pierre Ducasse|DF|Unknown|wiki=Pierre Ducasse (footballer)
-29|Sylvain Marchal|DF|Unknown|wiki=Sylvain Marchal
-30|Alban Joinel|DF|Unknown|wiki=Jean-Luc Joinel
-33|Cheick Doukouré|DF|Unknown|wiki=Cheick Doukouré
+1|Lionel Cappone|GK|France|wiki=Lionel Cappone
+2|Franco Sebastian Sosa|DF|Argentina|wiki=Franco Sosa (footballer, born 1981)
+4|Laurent Koscielny|DF|France|wiki=Laurent Koscielny
+5|Benjamin Genton|DF|France|wiki=Benjamin Genton
+6|Gabriel Peñalba|MF|Argentina|wiki=Gabriel Peñalba
+7|Arnold Mvuemba|MF|France|wiki=Arnold Mvuemba
+8|Yann Jouffre|MF|France|wiki=Yann Jouffre
+9|Kevin Gameiro|FW|France|wiki=Kevin Gameiro
+10|Olivier Monterrubio|FW|France|wiki=Olivier Monterrubio
+11|Sigamary Diarra|MF|Mali|wiki=Sigamary Diarra
+12|James Fanchone|FW|France|wiki=James Fanchone
+13|Sebastián Dubarbier|FW|Argentina|wiki=Sebastián Dubarbier
+14|Arnaud Le Lan|DF|France|wiki=Arnaud Le Lan
+15|Jérémy Morel|DF|France|wiki=Jérémy Morel
+16|Fabien Audard|GK|France|wiki=Fabien Audard
+17|Maxime Baca|DF|France|wiki=Maxime Baca
+18|Morgan Amalfitano|MF|France|wiki=Morgan Amalfitano
+19|Marama Vahirua|FW|France|wiki=Marama Vahirua
+21|Namaie Mendy|DF|France
+22|Maxime Barthelmé|MF|France|wiki=Maxime Barthelmé
+23|Yazid Mansouri|MF|Algeria|wiki=Yazid Mansouri
+24|Antoine Buron|MF|France|wiki=Antoine Buron
+25|Jonas Sakuwaha|MF|Zambia|wiki=Jonas Sakuwaha
+26|Grégory Bourillon|DF|France|wiki=Grégory Bourillon
+27|Yaya Diané|FW|Guinea
+28|Pierre Ducasse|MF|France|wiki=Pierre Ducasse (footballer)
+29|Sylvain Marchal|DF|France|wiki=Sylvain Marchal
+30|Alban Joinel|GK|France|wiki=Jean-Luc Joinel
+33|Cheick Doukouré|MF|France|wiki=Cheick Doukouré
+34|Arthur Tekendo|MF|Cameroon

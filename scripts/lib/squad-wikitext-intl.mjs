@@ -139,6 +139,7 @@ export function parseSquadsFr(wikitext) {
  * or as small tables:
  *   !colspan="3"| Gardiens
  *   | 16|| [[Fichier:Flag of France.svg|20px]] [[Teddy Richert]]
+ * or as one table with a position in every row.
  */
 function parseFrLists(text) {
   const head = [...text.matchAll(/^(={2,4})\s*(.*?)\s*\1\s*$/gm)].find((h) => /effectif/i.test(clean(h[2])) && !/réserve|jeunes|féminin/i.test(h[2]));
@@ -149,23 +150,33 @@ function parseFrLists(text) {
   const body = end < 0 ? rest : rest.slice(0, end);
   const rows = [];
   let position;
+  const labelled = (text) => {
+    const l = text.toLowerCase();
+    if (/gardien/.test(l)) return 'GK';
+    if (/défenseur|defenseur/.test(l)) return 'DF';
+    if (/milieu/.test(l)) return 'MF';
+    if (/attaquant/.test(l)) return 'FW';
+    return undefined;
+  };
+  const add = (number, nameCell, natRaw, pos) => {
+    const { name, wiki } = parseName(nameCell);
+    if (!name || !pos) return;
+    const [nationality, natOk] = nationalityFrom(natRaw);
+    rows.push({ section: 'squad', number: numberOf(number), name, wiki, position: pos, nationality, natOk, captain: false });
+  };
   for (const line of body.split('\n')) {
-    const label = clean(line).toLowerCase();
-    if (!/\[\[/.test(line) || /^!/.test(line)) {
-      if (/gardien/.test(label)) position = 'GK';
-      else if (/défenseur|defenseur/.test(label)) position = 'DF';
-      else if (/milieu/.test(label)) position = 'MF';
-      else if (/attaquant/.test(label)) position = 'FW';
+    const bullet = line.match(/^\*\s*(?:\{\{\s*([A-Z]{3})-d\s*\}\}\s*)?(\d{1,2})\s*(\[\[[^\]]+\]\])/);
+    if (bullet) { add(bullet[2], bullet[3], bullet[1] ?? '', position); continue; }
+    if (/^\|\s*\d{1,2}\s*\|\|/.test(line)) {
+      const [num, nameCell, ...others] = line.slice(1).split('||');
+      // Some tables give each row its own position and country: "|9||[[Kevin Gameiro]]||Attaquant||…||{{France}}".
+      const own = others.map((c) => labelled(clean(c))).find(Boolean);
+      const flag = nameCell.match(/Flag[ _]of[ _](?:the[ _])?([^.\]|]+)\.svg/i)?.[1].replace(/_/g, ' ').replace(/ \(.*\)$/, '');
+      const country = others.map((c) => c.trim().match(/^\{\{\s*([^{}|\d]+?)\s*\}\}$/)?.[1]).find((c) => c && nationalityFrom(c)[1]);
+      add(num, nameCell, flag ?? country ?? '', own ?? position);
       continue;
     }
-    const bullet = line.match(/^\*\s*(?:\{\{\s*([A-Z]{3})-d\s*\}\}\s*)?(\d{1,2})\s*(\[\[[^\]]+\]\])/);
-    const table = line.match(/^\|\s*(\d{1,2})\s*\|\|\s*(?:\[\[(?:Fichier|File|Image):Flag of ([^.\]|]+)\.svg[^\]]*\]\]\s*)?(\[\[[^\]]+\]\])/i);
-    if (!position || (!bullet && !table)) continue;
-    const [num, natRaw, link] = bullet ? [bullet[2], bullet[1] ?? '', bullet[3]] : [table[1], (table[2] ?? '').replace(/^the /, ''), table[3]];
-    const { name, wiki } = parseName(link);
-    if (!name) continue;
-    const [nationality, natOk] = nationalityFrom(natRaw);
-    rows.push({ section: 'squad', number: numberOf(num), name, wiki, position, nationality, natOk, captain: false });
+    position = (!/\[\[/.test(line) || /^!/.test(line) ? labelled(clean(line)) : undefined) ?? position;
   }
   return rows;
 }

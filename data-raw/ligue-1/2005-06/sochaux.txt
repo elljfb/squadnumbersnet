@@ -3,7 +3,7 @@
 # collected: 2026-12-15 by scripts/collect-history.mjs
 # note: from French Wikipedia; wiki= links are the English articles it links to
 [squad]
-1|20px|GK|Unknown
+1|Alexandre Martinovic|GK|France
 2|Rabiu Afolabi|DF|Nigeria|wiki=Rabiu Afolabi
 3|Cédric Rey|DF|France
 4|Miranda|DF|Brazil|wiki=Miranda (footballer, born 1984)
@@ -17,6 +17,7 @@
 12|Mickaël Isabey|MF|France|wiki=Michaël Isabey
 13|Badara Séne|MF|Senegal|wiki=Badara Sène (footballer)
 14|Johann Lonfat|MF|Switzerland|wiki=Johann Lonfat
+15|Won-kwang Cho|FW|Unknown
 16|Teddy Richert|GK|France|wiki=Teddy Richert
 17|Mohamed Kader Touré|FW|Togo|wiki=Mohamed Kader
 18|Guirane N'Daw|MF|Senegal|wiki=Guirane N'Daw
@@ -24,12 +25,15 @@
 20|Jean Calvé|DF|France|wiki=Jean Calvé
 21|Souleymane Diawara|DF|Senegal|wiki=Souleymane Diawara
 22|Duško Tošić|DF|Serbia and Montenegro|wiki=Duško Tošić
-24|20px|DF|Unknown
+23|Benjamin Genghini|MF|France
+24|Pape Habib Sow|DF|Senegal
 25|Arnaud Bühler|DF|Switzerland|wiki=Arnaud Bühler
 26|Mevlüt Erding|FW|Turkey|wiki=Mevlüt Erdinç
 27|Omar Daf|DF|Senegal|wiki=Omar Daf
+28|Fabien Lavoyer|DF|France
 29|Jaouad Zaïri|FW|Morocco|wiki=Jaouad Zairi
 29|Weldon|FW|Brazil|wiki=Weldon (footballer)
+30|Jérémy Deichelbohrer|GK|France
 31|Mourad Meghni|MF|Algeria|wiki=Mourad Meghni
 32|Ahmed Farag|MF|Egypt
 34|Maxime Josse|DF|France|wiki=Maxime Josse

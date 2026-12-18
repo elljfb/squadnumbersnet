@@ -1,0 +1,14 @@
+---
+// A player mentioned in an article, by permanent id: <P id="yg65xv" /> or <P id="yg65xv">Torres</P>.
+import PlayerLink from './PlayerLink.astro';
+import { getDb, hasPlayerPage, url } from '../lib/data';
+
+interface Props {
+  id: string;
+}
+const { id } = Astro.props;
+const player = (await getDb()).players.get(id);
+if (!player) throw new Error(`Article mentions an unknown player id: ${id}`);
+const own = Astro.slots.has('default');
+---
+{own ? (hasPlayerPage(player) ? <a href={url.player(player)}><slot /></a> : <slot />) : <PlayerLink player={player} />}

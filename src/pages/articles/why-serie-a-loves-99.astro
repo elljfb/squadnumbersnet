@@ -1,0 +1,158 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import ArticleFigure from '../../components/ArticleFigure.astro';
+import P from '../../components/P.astro';
+import PlayerLink from '../../components/PlayerLink.astro';
+import { allCompetitions, url, type Player, type Team } from '../../lib/data';
+import { wornNumbers } from '../../lib/article-data';
+
+const worn = await wornNumbers();
+const all99 = worn.filter((a) => a.number === 99);
+
+// Who wore 99 for the most seasons, and where.
+const people = new Map<string, { player: Player; teams: Map<string, Team>; seasons: Set<string> }>();
+for (const a of all99) {
+  const p = people.get(a.player.id) ?? { player: a.player, teams: new Map(), seasons: new Set() };
+  p.teams.set(a.team.id, a.team);
+  p.seasons.add(a.season.id);
+  people.set(a.player.id, p);
+}
+const regulars = [...people.values()].filter((p) => p.seasons.size >= 5).sort((a, b) => b.seasons.size - a.seasons.size || a.player.name.localeCompare(b.player.name));
+
+const leagues = (await allCompetitions())
+  .map((c) => {
+    const rows = worn.filter((a) => a.competition.id === c.id);
+    const recent = rows.filter((a) => a.season.startYear >= 2019);
+    return {
+      c,
+      wearers: new Set(rows.filter((a) => a.number === 99).map((a) => a.player.id)).size,
+      different: new Set(rows.map((a) => a.number)).size,
+      high: (100 * recent.filter((a) => a.number >= 70).length) / recent.length,
+    };
+  })
+  .sort((a, b) => b.wearers - a.wearers || b.different - a.different);
+const italy = leagues.find((l) => l.c.id === 'serie-a')!;
+const forwards = [...people.values()].filter((p) => p.player.position === 'FW').length;
+const keepers = [...people.values()].filter((p) => p.player.position === 'GK').length;
+---
+<ArticleLayout slug="why-serie-a-loves-99">
+  <p>
+    When <P id="cw9ecc" /> signed for Sampdoria in 2007, he wanted to wear 18. A team-mate had it. He'd have taken 10 as well, but <P id="dj989f">Francesco Flachi</P>{' '}
+    had that. So Cassano did a sum. Nine plus nine is 18, and he took 99. It was also, he said, a nod to the Brazilian Ronaldo,
+    who was wearing it at Milan.
+  </p>
+  <p>
+    He liked it so much that he kept it at Milan, Inter and Parma, and then back at Sampdoria. In England this would have been a
+    talking point for months. In Italy it was nothing unusual.
+  </p>
+
+  <h2>How much more Italian is it?</h2>
+  <p>
+    Our records have {people.size} players who have worn 99 in Europe's five biggest leagues. {italy.wearers} of them did it in Serie A.
+  </p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">League</th><th scope="col">Players in 99</th><th scope="col">Different numbers worn, 1–99</th><th scope="col">Share numbered 70+, since 2019</th>
+        </tr>
+      </thead>
+      <tbody>
+        {leagues.map((l) => (
+          <tr>
+            <td><a href={url.league(l.c)}>{l.c.name}</a></td>
+            <td>{l.wearers}</td>
+            <td>{l.different}</td>
+            <td>{l.high.toFixed(1)}%</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    It isn't only 99. Every number from 1 to 99 has been worn by somebody in Serie A, and about one player in nine there now has a number of 70 or
+    above. In the Premier League it's closer to one in 50. Since 2019 there has been just one in Germany, and none in Spain.
+  </p>
+
+  <h2>The summer everything changed</h2>
+  <p>
+    Italy didn't start out like this. When Serie A moved to permanent squad numbers in 1995, players were at first limited to
+    low ones. The highest we have in any season up to 1999–2000 is 42.
+  </p>
+  <p>
+    Now they can pick anything from 1 to 99, and our lists show when that began. In 1999–2000 the highest number in Serie A was
+    41. In 2000–01 it was 99. Two players took it straight
+    away: <P id="wykw6j" />, a goalkeeper at Parma, and <P id="jjtx8c" />, a striker at Perugia. Guardalben liked it enough to wear 99 at Piacenza and
+    Palermo too. At Parma, one of his fellow goalkeepers that season was a young <P id="3hdmqp" />, who had picked 77.
+  </p>
+
+  <h2>If you can't have 9, have two</h2>
+  <p>
+    The obvious reason to choose 99 is that somebody else has the 9. <P id="h2n2eh" /> joined Milan in January 2007, when the 9 belonged
+    to Filippo Inzaghi, and doubled it.
+  </p>
+  <p>
+    He had been on the other side of that at Inter. When Ronaldo took the 9 there in 1998, Iván Zamorano had to give it up. Zamorano
+    moved to 18 and had a small plus sign added between the digits, so that his shirt read 1+8. It's still the best piece of squad-number arithmetic there has been.
+  </p>
+  <p>
+    That helps explain who goes for it. Of the {people.size} players, {forwards} were forwards. But {keepers} were goalkeepers, including the
+    best known of the lot.
+  </p>
+
+  <h2>Donnarumma's 99</h2>
+  <p>
+    <P id="hf4t8j" /> was 16 when he broke into the Milan team in 2015, in the number 99. He was born in 1999, so it suited him. It stayed on
+    his back for six seasons, by which time he was one of the most sought-after goalkeepers in the world.
+  </p>
+  <ArticleFigure image="donnarumma">Gianluigi Donnarumma in Milan's 99 before he turned 18, against Bayern Munich in July 2016.</ArticleFigure>
+  <p>
+    Then he moved to Paris Saint-Germain and ran into French rules. Ligue 1 limited its numbers, so 99 wasn't allowed, and he wore 50 in 2021–22. A year
+    later the league opened up everything from 1 to 99, and he got it back. By 2024–25 he'd settled for a plain old 1.
+  </p>
+  <p>
+    The rule change did more than help Donnarumma. Our Ligue 1 lists don't have a single 99 before 2022. Since then
+    there have been {leagues.find((l) => l.c.id === 'ligue-1')!.wearers} players in it.
+  </p>
+
+  <h2>The 99 regulars</h2>
+  <p>These players have worn 99 in five or more seasons in our records:</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Player</th><th scope="col">Clubs where they wore it</th><th scope="col">Seasons</th></tr></thead>
+      <tbody>
+        {regulars.map((p) => (
+          <tr>
+            <td><PlayerLink player={p.player} /></td>
+            <td>{[...p.teams.values()].map((t, i) => <>{i > 0 && ', '}<a href={url.team(t)}>{t.shortName}</a></>)}</td>
+            <td>{p.seasons.size}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What about England?</h2>
+  <p>
+    The Premier League has no 99s in our records at all. Nothing in the numbering system has stopped clubs going high: {leagues.find((l) => l.c.id === 'premier-league')!.different}{' '}
+    different numbers have been worn there, and a few reach the nineties. It's a matter of taste. English clubs tend to give the biggest numbers
+    to academy players, who swap them for something smaller when they can.
+  </p>
+  <p>
+    The number has been seen in English football, though. In December 2019 Liverpool put out a very young side for a League Cup quarter-final, and Tom
+    Hill wore 99 in it.
+  </p>
+  <p>
+    Italian players tend to hang on to theirs. Stephan El Shaarawy has had <a href={url.number(92)}>92</a>, the year he was born, at Milan, Roma and Genoa.
+    Duván Zapata has worn <a href={url.number(91)}>91</a> at four Italian clubs, and Alessandro Bastoni has <a href={url.number(95)}>95</a> at
+    Inter. Once a number like that belongs to you, why would you want a 9?
+  </p>
+
+  <Fragment slot="notes">
+    <p>
+      Counts are from our squad lists up to 2026–27, and each player is counted once per league. Players out on loan are counted at
+      the club they were playing for. Some La Liga and Ligue 1 squads are missing, but both leagues capped their numbers in the years
+      affected. Checked on 18 December 2026.
+    </p>
+  </Fragment>
+</ArticleLayout>
